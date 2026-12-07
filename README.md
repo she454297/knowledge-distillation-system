@@ -2,6 +2,10 @@
 
 用户本地 `D:\知识库\my-agent` 的完整系统快照。独立于课程作业专题仓库，保留两套现有系统和所有原始工作目录。
 
+已完成导入：**8,692个文件、121,722,376字节**，保留原有目录结构。云端校验与展开任务已成功，所有文件SHA256与快照清单一致。
+
+[浏览完整系统](my-agent/) ｜ [浏览章节知识库](my-agent/distill-20261207/) ｜ [查看导入验证](https://github.com/she454297/knowledge-distillation-system/actions/runs/47840015024)
+
 ## 目录
 
 - `my-agent/01-rules`：证据、知识元、关系与工作流规则。
@@ -15,7 +19,7 @@
 
 ## 运行
 
-Python 3.10+。旧工作库可在 `my-agent` 下运行 `powershell -ExecutionPolicy Bypass -File run.ps1 test`、`run.ps1 check`。旧库脚本以其原README为准。
+Python 3.10+。先在仓库根目录运行 `python -m pip install -r requirements.txt` 安装章节系统使用的PyYAML。旧工作库可在 `my-agent` 下运行 `powershell -ExecutionPolicy Bypass -File run.ps1 test`、`run.ps1 check`。旧库脚本以其原README为准。
 
 章节系统在 `my-agent/distill-20261207` 下运行 `python tools/adapt.py stats`；类型校验为 `python tools/adapt.py check`。该系统使用PyYAML；其他依赖以源码import和实际功能为准。执行写入命令前建议另存分支。
 
