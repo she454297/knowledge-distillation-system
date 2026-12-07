@@ -1,0 +1,50 @@
+name: Import complete knowledge distillation system
+on:
+  push:
+    paths:
+      - 'system-snapshot.zip.*'
+      - '.github/workflows/import-system.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-system
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and expand snapshot
+        shell: python
+        run: |
+          import pathlib,json,hashlib,zipfile
+          root=pathlib.Path.cwd()
+          m=json.loads((root/'snapshot-manifest.json').read_text(encoding='utf-8'))
+          archive=root/'system-snapshot.zip'
+          with archive.open('wb') as out:
+              for item in m['archive_parts']:
+                  data=(root/item['file']).read_bytes()
+                  assert hashlib.sha256(data).hexdigest()==item['sha256'],item['file']
+                  out.write(data)
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==m['archive_sha256']
+          with zipfile.ZipFile(archive) as z:
+              assert len(z.infolist())==m['files']
+              for item in z.infolist():
+                  target=(root/item.filename).resolve()
+                  assert target.is_relative_to(root/'my-agent'),item.filename
+              z.extractall(root)
+          for item in m['entries']:
+              data=(root/item['path']).read_bytes()
+              assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256'],item['path']
+          archive.unlink()
+          print(f"Verified {m['files']} files")
+      - name: Commit expanded system
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- my-agent
+          if ! git diff --cached --quiet; then
+            git commit -m "Import complete verified knowledge distillation system"
+            git push origin HEAD:main
+          fi
