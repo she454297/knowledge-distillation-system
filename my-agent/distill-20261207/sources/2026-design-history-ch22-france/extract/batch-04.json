@@ -1,0 +1,1073 @@
+{
+ "doc_id": "2026-design-history-ch22-france",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-salon-arts-menagers-ch22",
+   "title": "家居艺术沙龙（Salon des Arts Ménagers）",
+   "description": "1923 年成立的年度沙龙，完全独立于艺术家-装饰家协会，表明两次大战之间法国设计理念的分裂：SAD 关注工艺师以限量版方式制作奢侈家具与装饰品，家居艺术沙龙则试图展示各种大批量制造的家居用品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Salon des Arts Ménagers（家居艺术沙龙）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "1923年年度“家居艺术沙龙”成立"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "独立的年度展览组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "成为一个完全独立于艺术家-装饰家协会的组织"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "1923年年度“家居艺术沙龙”成立"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "朱勒斯-路易斯·布莱顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "沙龙的创建者是朱勒斯-路易斯·布莱顿（Jules-Louis Breton, 1872—1940）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "大批量制造的家居用品；省力家用设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "家居艺术沙龙则试图展示各种大批量制造的家居用品"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "朱勒斯-路易斯·布莱顿；弗朗西斯·伯纳德、雅克·内森-加拉蒙、让·卡吕（海报设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "组织者开始用创始平面设计师设计的年度海报宣传沙龙"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展场与观众规模",
+     "state": "not_found",
+     "scope": "展场与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "家居艺术沙龙则试图展示各种大批量制造的家居用品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一座城市，两个沙龙，两套关于“好生活”的定义。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-breton-jl-ch22",
+   "title": "朱勒斯-路易斯·布莱顿",
+   "description": "家居艺术沙龙的创建者，法国国家科学与工业研究和发明办公室的创建者与第一任总监；他强烈支持发明家在创造新家居用品中承担职责，在沙龙中组织竞赛把消费者、工程师、设计师聚到一起。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jules-Louis Breton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "朱勒斯-路易斯·布莱顿（Jules-Louis Breton, 1872—1940）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1940",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "朱勒斯-路易斯·布莱顿（Jules-Louis Breton, 1872—1940）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "官员；国家研究与发明机构创建者；沙龙组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "他是法国国家科学与工业研究和发明办公室的创建者和第一任总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "家居艺术沙龙；家庭住宅装修比赛与公寓设计展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "在沙龙中，他组织了许多竞赛"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "法国国家科学与工业研究和发明办公室（第一任总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "法国国家科学与工业研究和发明办公室的创建者和第一任总监"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任期与政治职务",
+     "state": "not_found",
+     "scope": "任期与职务本章无据",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "他是法国国家科学与工业研究和发明办公室的创建者和第一任总监"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把发明家请进家居展，是一次制度性的越界。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-housewife-audience-ch22",
+   "title": "以家庭主妇为首要对象",
+   "description": "据历史学家马丁·塞加朗，家居艺术沙龙年度展览的首要对象是家庭主妇：展览试图向她们介绍省力的家用设备、高效率的方法与优良品位的评价标准；布莱顿提高家务劳动效率与质量的目标，与波莱特·博尼格 1926 年创办的“家庭组织协会”相似，后者在提高家务效率方面与美国克里斯汀·弗雷德里克斯及各地相似组织作用类似。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把家庭主妇视为设计的第一受众",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "年度展览的首要对象是家庭主妇"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以省力设备、高效方法与品位标准三件事构成展览内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "展览试图向她们介绍一些省力的家用设 备，以及高效率的方法和优良品位的评价标准"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马丁·塞加朗（研究者）；朱勒斯-路易斯·布莱顿；波莱特·博尼格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "正如历史学家马丁·塞加朗所指出的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与美国克里斯汀·弗雷德里克斯等家政效率运动并行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "与美国的克里斯汀·弗雷德里克斯和其他地方的相似组织所起的作用类似"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该协会的会员与活动细节",
+     "state": "not_found",
+     "scope": "会员与活动本章无据",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "波莱特·博尼格（生卒不详）1926年创办的“家庭组织协会”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计史的观众席上，第一次坐满了家庭主妇。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-salon-mediation-ch22",
+   "title": "沙龙作为制造商与消费者的媒介",
+   "description": "布莱顿在沙龙中组织许多竞赛，把消费者、工程师、设计师与其他关系家居生活品质的人聚到一起；沙龙通过论坛让各环节的人参与讨论，对新家居用品的发明产生巨大促进作用；它还鼓励制造商采纳最初为医院、学校与监狱创造的机器。在这个意义上，家居艺术沙龙作为制造商与消费者之间的媒介，作用与德意志制造联盟类似。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展览可以是产业与消费者之间的转换装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "“家居艺术沙龙”作为制造商与消费者之间的媒介，作用与德意志制造联盟类似"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以竞赛与论坛把不同角色放进同一场讨论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "在沙龙中，他组织了许多竞赛，将消费者、工程师、设计师和其他与家居生活品质相关的人聚到一起"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "机构机器被转用到家庭，是效率扩散的具体路径",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "这些沙龙也鼓励制造商采纳一些最初为医院、学校和监狱等机构创造的机器"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "早期展昂贵用品并配制服女佣，后期转向小而低成本的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "早期沙龙展出一些昂贵的家居用品，还经常伴着一些穿制服的女佣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记竞赛的题目与获奖名单",
+     "state": "not_found",
+     "scope": "竞赛题目本章无据",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "在沙龙中，他组织了许多竞赛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "博览会不只是展示，它也可以是产业的会议桌。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-whole-home-design-ch22",
+   "title": "从单件用品到整体家居与科学化厨房",
+   "description": "随着沙龙发展，组织者开始提倡整体家居设计而非单件用品设计：1930 年沙龙举办家庭住宅装修比赛，1936 与 1937 年沙龙则为法国家庭（尤其工薪阶层）设计公寓；据塞加朗，其影响之一是法国厨房被重新改造为分离空间，厨房内的特定功能按科学管理原则搭配为连贯的设备组合。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展会的对象从“物品”转向“整套住宅”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "他们开始提倡整体家居设计而不是单件用品设计"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以住宅装修比赛与工薪阶层公寓设计推进整体方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1930年的沙龙举办了一场家庭住宅装修比赛"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "厨房被重构为分离空间，按科学管理原则组合设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "法国厨房被重新改造为分离的空间，厨房内特定的功能按照科学管理的原则，搭配为连贯的设备组合"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1936 与 1937 年沙龙面向工薪阶层家庭设计公寓",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "而1936年和1937年的沙龙则是为法国家庭，尤其是工薪阶层设计公寓"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参赛方案数量与建成情况",
+     "state": "not_found",
+     "scope": "方案与建成本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1930年的沙龙举办了一场家庭住宅装修比赛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "厨房成为“设备组合”，是设计史里最安静的一次革命。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-mechanical-marie-ch22",
+   "title": "“机械玛丽”沙龙标志（1930）",
+   "description": "弗朗西斯·伯纳德为 1930 年家居艺术沙龙展览海报创作的沙龙标志：一个内含齿轮的女性形象，被称为“机械玛丽”，代表以机械化的家居设备替代薄弱的家务工作；此后沙龙年度海报由伯纳德、内森-加拉蒙、让·卡吕等创始平面设计师设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "“机械玛丽”（Mécanique Marie）沙龙标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "这个标志被称为“机械玛丽”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览标志与海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "伯纳德为1930年展览的海报创作了沙龙标志"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗朗西斯·伯纳德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "如弗朗西斯·伯纳德（Francis Bernard, 1900—1979）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1930",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "伯纳德为1930年展览的海报创作了沙龙标志"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "家居艺术沙龙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "组织者开始用创始平面设计师设计的年度海报宣传沙龙"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "印刷材料本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "采用了一个内含齿轮的女性形象"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以齿轮化女性形象喻机械化设备替代家务劳动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "代表了以机械化的家居设备替代薄弱的家务工作"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该标志与 1930 年海报，不含其他年度海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "伯纳德为1930年展览的海报创作了沙龙标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报的印量与张贴范围",
+     "state": "not_found",
+     "scope": "印量本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "采用了一个内含齿轮的女性形象"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把主妇画成齿轮，是最直白的一次现代性宣传。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-uam-salon-rift-ch22",
+   "title": "SAD、UAM 与沙龙之间的合作破裂",
+   "description": "仅有一次 SAD 展览中的活跃设计师参加沙龙展：1934 年，许多从 SAD 退出的设计师组成的“现代艺术联盟”（UAM）在沙龙举办了一次作品特展；但 UAM 的设计师对艺术更有兴趣，而沙龙组织者又怀疑 SAD 的设计可能过于昂贵，未来合作因此减少。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "机构间的定位差异使合作无法持续",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "但“现代艺术联盟”（UAM）的设计师对艺术更有兴趣，而沙龙组织者又怀疑SAD的设计可能过于昂贵"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "1934 年 UAM 在沙龙举办唯一一次特展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "那是在1934年，许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "UAM；家居艺术沙龙组织者；SAD",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "仅有一次艺术家-装饰家协会展览中的活跃设计师参加了沙龙展"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "“过于昂贵”的怀疑阻断了后续合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "减少了未来卓有成效的合作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该特展的展品与评论",
+     "state": "not_found",
+     "scope": "展品与评论本章无据",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "在沙龙举办了一次作品特展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个要艺术，一个要便宜——两句话就够结束合作。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-dautry-ch22",
+   "title": "拉乌尔·多特里",
+   "description": "火车工程师，20 世纪 20 年代后期为法国国家铁路主持火车设计；1926 年委托建筑师与设计师亨利·帕孔监督铁路机车、客车车厢与多座车站的设计，并与帕孔聘请卡桑德拉、菲克斯-马尔索、朱诺等海报设计师宣传铁路。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Raoul Dautry",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "拉乌尔·多特里（Raoul Dautry, 1880—1951）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1951",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "拉乌尔·多特里（Raoul Dautry, 1880—1951）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "铁路工程师；铁路设计项目主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "多特里是一名火车工程师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "法国国家铁路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "在20世纪20年代后期为法国国家铁路所做的火车设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "委托帕孔主持的机车、车厢与车站设计体系；铁路海报宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他1926年委托建筑师和设计师亨利·帕孔（Henri Pacon, 1882—1946）监督铁路机车和客车车厢，以及许多火车站的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在铁路公司的正式职务名",
+     "state": "not_found",
+     "scope": "职务名本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "多特里是一名火车工程师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个工程师，把整条铁路当成一件产品来设计。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-pacon-ch22",
+   "title": "亨利·帕孔",
+   "description": "建筑师与设计师，1926 年受多特里委托监督法国国家铁路的机车、客车车厢与多座车站设计；重新设计 1931—1932 年的 241-101 Etat 火车，成为法国火车的模板；并为铁路工人设计低成本住宅与巴黎、勒阿弗尔、沙特尔的车站，以钢筋混凝土剥去古典外衣赋予现代外观。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henri Pacon",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "建筑师和设计师亨利·帕孔（Henri Pacon, 1882—1946）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1946",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "亨利·帕孔（Henri Pacon, 1882—1946）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；铁路设计监督者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他1926年委托建筑师和设计师亨利·帕孔（Henri Pacon, 1882—1946）监督铁路机车和客车车厢"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "241-101 Etat 机车；铁路工人住宅；巴黎、勒阿弗尔与沙特尔车站",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "帕孔重新设计了1931年到1932年的241-101 Etat火车"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "法国国家铁路（受多特里委托）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他1926年委托建筑师和设计师亨利·帕孔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与事务所",
+     "state": "not_found",
+     "scope": "教育与事务所本章无据",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕孔还为铁路工人设计了低成本住宅以及巴黎、勒阿弗尔和沙特尔的一些火车站"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把古典外衣剥掉，钢筋混凝土就成了现代。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-railway-design-strategy-ch22",
+   "title": "法国国家铁路的整体设计策略",
+   "description": "多特里与帕孔的努力成果之一是一套复杂的铁路设计策略：以建筑师统一监督机车、车厢与车站，同时聘知名海报设计师（卡桑德拉、菲克斯-马尔索、朱诺）作宣传；帕孔与多特里在法国铁路中的作用类似英国弗兰克·皮克之于伦敦地铁；项目持续到二战被中断，战后未获同等关注，但法国铁路被许多人认为是欧洲最好的。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "企业形象需要车辆、建筑与海报同步设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他们努力的成果的一部分是一套复杂的铁路设计策略"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以一名建筑师统辖硬件，以海报设计师统辖宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "多特里和帕孔聘请了知名海报设计师A.M.卡桑德拉、皮埃尔·菲克斯-马尔索（Pierre Fix-Masseau, 1869—1967）和J.P.朱诺（生卒不详）宣传铁路"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉乌尔·多特里；亨利·帕孔；A. M. 卡桑德拉；菲克斯-马尔索；朱诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "卡桑德拉为某些火车和铁路设计的经典海报"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与英国弗兰克·皮克之于伦敦地铁的角色相当",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "多特里和帕孔在法国铁路中起到的作用类似英国的弗兰克·皮克之于伦敦地铁"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "法国铁路被许多人认为是欧洲最好的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "法国铁路被许多人认为是欧洲最好的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该策略的预算与执行年限",
+     "state": "not_found",
+     "scope": "预算与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "铁路的设计项目一直持续到了二战而被中断"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个国家的现代形象，常常是由铁路先做出来的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-241-101-etal-ch22",
+   "title": "241-101 Etat 机车（1931—1932）",
+   "description": "帕孔重新设计的法国国家铁路机车，成为法国火车的模板；但与诺曼·贝尔·盖迪斯一年后在《地平线》中提出的火车相比，它大大缺乏应有的流线型。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "241-101 Etat 机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "帕孔重新设计了1931年到1932年的241-101 Etat火车"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "蒸汽机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "帕孔重新设计了1931年到1932年的241-101 Etat火车"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·帕孔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "帕孔重新设计了1931年到1932年的241-101 Etat火车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931—1932",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "帕孔重新设计了1931年到1932年的241-101 Etat火车"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "法国国家铁路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "在20世纪20年代后期为法国国家铁路所做的火车设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "车体材料本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "它成为法国火车的模板"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "作为法国火车的统一模板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "它成为法国火车的模板"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该型机车，不含同期客车车厢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "帕孔重新设计了1931年到1932年的241-101 Etat火车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与运用线路",
+     "state": "not_found",
+     "scope": "产量与线路本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "它成为法国火车的模板"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "法国的模板机车，输给了美国的流线型想象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-pacon-railway-housing-ch22",
+   "title": "帕孔的铁路工人住宅",
+   "description": "帕孔为法国国家铁路工人设计的低成本住宅；他通过使用钢筋混凝土并剥去古典风格的外衣，使这类住宅获得现代外观。同批设计中还包括巴黎、勒阿弗尔与沙特尔的车站。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "低成本工人住宅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕孔还为铁路工人设计了低成本住宅"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "法国（铁路沿线，具体地点本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕孔还为铁路工人设计了低成本住宅以及巴黎、勒阿弗尔和沙特尔的一些火车站"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·帕孔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕孔还为铁路工人设计了低成本住宅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢筋混凝土",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "他通过使用钢筋混凝土材料和剥去古典风格的外衣"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "法国国家铁路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕孔还为铁路工人设计了低成本住宅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记住宅数量、户型与建成年代",
+     "state": "not_found",
+     "scope": "数量与年代本章无据",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "赋予了它们现代的外观"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "混凝土不需要装饰，就已经是“现代”的宣言。",
+   "questions": ""
+  }
+ ]
+}

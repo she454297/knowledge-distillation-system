@@ -1,0 +1,677 @@
+{
+ "doc_id": "2026-design-history-ch05-asia-africa-americas",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-divergent-paths-after-rome-ch05",
+   "title": "罗马陨落后的分途发展",
+   "description": "罗马衰落后欧洲文化与经济衰退，希腊罗马世界之外各地区沿自身道路发展，以实用技术保障生存与繁荣，商品有余则转向贸易。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "各地区未受罗马统治的世界沿自身路径发展实用技术并发展贸易",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "罗马陨落之后，欧洲经历了一段时期的文化和经济衰退，而希腊罗马文化影响之外的世界其他地区则继续沿着自身的道路发展，却不料随后遭遇了欧洲殖民扩张。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这一判断构成本章跨区域比较的总纲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "世界人民在这段时期创造出了实用的方式方法，保障了自己的生存与繁荣。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "罗马陨落之后，欧洲经历了一段时期的文化和经济衰退，而希腊罗马文化影响之外的世界其他地区则继续沿着自身的道路发展，却不料随后遭遇了欧洲殖民扩张。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把设计史的比较单位从欧洲中心转为多区域并行。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-china-lead-india-caste-ch05",
+   "title": "中国技术领先与印度种姓制约",
+   "description": "中国自公元前2世纪尝试组装线生产、发展陶瓷漆器并发明首个活字系统；日本依赖中国技术；印度受种姓制度阻碍，生产力进展缓慢，但精于钢刃。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "中国在组装线与印刷上领先，印度工艺受种姓制度限制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "中国早在公元前2世纪就开始尝试组装线生产技术。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "日本在此期严重依赖中国的先进技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "日本比中国落后很多，在此期间严重依赖中国的先进技术。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "印度以优质钢材制成匕首与剑远销海外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "得益于丰富的优质钢材，印度工匠也成为生产匕首和剑的专家，这些产品远销海外。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "中国早在公元前2世纪就开始尝试组装线生产技术。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "解释同一时期亚洲三地技术节奏差异的制度成因。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-terracotta-modular-production-ch05",
+   "title": "兵马俑的模块化生产组织",
+   "description": "秦陵陶俑由官窑以高度严密的组织生产，每个俑由七大部分分别塑造后以湿黏土粘接，小队工人在监工下用有限基本部件组合，姿势差异来自组合方式而非个体雕塑。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "陶俑以有限模块组合生产，工人只手工添加眉目等细节",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "不使用流水装配线，而是小队在监工管理下共用相同部件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "生产过程不采用装配线，而是小队工人在监工的管理下使用相同的、数量有限的基本部件进行制作。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "模块使用与团队组织标志中国对批量生产技术的自觉探索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把\"工厂式\"管理追溯到秦代官营作坊，早于欧洲同类组织。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-terracotta-army-ch05",
+   "title": "秦始皇陵兵马俑",
+   "description": "秦始皇陵随葬陶俑军阵，实际等身、数量以千计，由官窑以模块组合方式批量制作，陶工姓名印刻于俑身。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "随葬陶俑组成的军阵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "西安帝陵的发现就证明了这个事实，里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "黏土塑造后烧制，部件以湿黏土粘接",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "秦始皇于公元前221年统一中国前后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "中国第一个皇帝秦始皇于公元前221年统一中国，这时中国已经可以熟练地运用大规模的技术生产陶俑。"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "官窑组织，陶工掌握陶瓷模块制造与组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "负责生产这些陶俑的是具有高度严密组织的官窑。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指西安帝陵出土的陶俑军阵，不含其他秦陵陪葬品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "西安帝陵的发现就证明了这个事实，里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其生产组织与模块方法，不涉军阵编制与艺术评价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "工人手工添加如眉毛等小细节时，使每个陶俑会略有不同。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以实物证明公元前3世纪中国已具备模块化批量生产的组织能力。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-early-factory-lacquer-ch05",
+   "title": "早期工厂式生产制度与漆器分工",
+   "description": "公元前206年至公元220年间，工厂式生产在汉代漆器制造中作用显著：漆器由朝廷控制工厂生产供皇室与官署，工匠分漆匠、轮金工、画家、抛光工，皆受监工监管；青铜铸造亦有类似小型分工。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "漆器生产劳动分工明确，工种分立并受监工监管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "漆器为奢侈品，主要供皇室与朝廷机构官员使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各 种朝廷机构的官员使用。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "青铜器铸造采用组合模具，同样存在多种技术专长的分工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他们皆由监工监管，在使用组合模具的青铜器铸造中也存在类似的小型分工，而这一过程中也包含了几种不同技术专长的工匠。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "说明工序分工并非工业革命独有，官营奢侈品作坊已具备。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-chinese-junk-design-ch05",
+   "title": "中式帆船的设计特征",
+   "description": "中式帆船以方形船尾与平底船体区别于腓尼基船型，帆可向内转向以适应顶风航行，适合狂风暴雨海区；历代为贸易与战争改良，明代舰队规模可达数百艘。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "方尾平底与可转向的帆使其适应顶风与恶劣海况",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与腓尼基战船横帆不同，中式帆可转向以顶风航行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "与腓尼基战船的横帆不同，中式帆船的帆可以向内转向以适应顶风航行。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "明代军事指挥官曾指挥多达四百艘船的舰队作战",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "到明朝（15至17世纪期间），军事指挥官 曾指挥着多达400艘船的舰队投入战斗。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以船型说明中国在流体性能与操纵性上的独立解决路径。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-chinese-junk-ch05",
+   "title": "中式帆船（junk）",
+   "description": "中国传统海船船型，方尾平底、帆可转向，被视为适合暴风海区的高效设计，汉代以后历代为贸易与军事目的持续改良。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "中国传统海洋帆船船型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "一个明显的例子是被称为“舢板”（junk）的中国船舶设计。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "高效设计，特别适合航行于狂风暴雨的海区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "历史学家H.沃灵顿·史密斯（H.Warrington Smyth）认为，中式帆船是一种高效的设计，特别适合航行于狂风暴雨的海区。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记船体材料与构造细节",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指作为船型的 junk，不含具体某艘船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "汉代之后的朝代继续为贸易尤其是战争等特殊目的改良帆船。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其船型特征与适应性，不涉具体造船工场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "中国造船传统中少见的被西方技术史明确评价为\"高效\"的案例。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-harness-waterwheel-ch05",
+   "title": "胸带马具与立式水轮机的早期应用",
+   "description": "中国发明防止马匹窒息的胸带马具，汉代已广泛应用，欧洲迟至8世纪才出现；公元前1世纪中国已用立式水轮机驱动杵锤为稻谷脱壳并为铁炉风箱提供动力。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "胸带马具在汉代广泛应用，欧洲至8世纪才出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "在其他发明方面，中国还发明了防止马匹窒息的胸带马具。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "立式水轮机驱动杵锤脱壳与铁炉风箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "但是，早在公元前1世纪，中国就开始利用垂直水轮机驱动杵锤进行稻谷去壳以及为铁熔炉的风箱提供动力。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "有学者以水车工业应用较晚为由主张其自地中海传入，与早期杵锤用水轮证据相左",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "尽管亚当·卢卡斯认为，由于直到3世纪末至5世纪初，中国才将装有水平和垂直水轮机的水车应用于工业用途，这表明它们是进口自地中海地区；"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "在其他发明方面，中国还发明了防止马匹窒息的胸带马具。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "动力与役畜技术的领先期差是本章比较技术节奏的关键证据。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-commercial-organization-ch05",
+   "title": "宋代的商业组织与全国市场",
+   "description": "宋代商人投资贸易船舶、建立合伙与股份公司、分离股东与管理层，并按商品类别组织行会以设定价格、分配批发与零售；全国性市场体系随之形成，小窑厂、榨油商等小企业亦从中获利。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商人以合伙与股份公司组织贸易，股东与管理者分离",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他们建立伙伴关系和股份公司，将股东和管理者分开，在大城市他们组织了根据所售商品分类的行会。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "按所售商品分类的行会可设定价格并在批发商与店主间分配销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他们建立伙伴关系和股份公司，将股东和管理者分开，在大城市他们组织了根据所售商品分类的行会。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "全国性市场体系发展，小窑厂、陶器店、榨油商等小企业获利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "一个全国性的市场体系发展了起来，造福了许多人的财富走向繁荣进步。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他们建立伙伴关系和股份公司，将股东和管理者分开，在大城市他们组织了根据所售商品分类的行会。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把商业制度纳入设计史的生产条件，解释规模化工艺需求来源。",
+   "questions": "",
+   "batch": "batch-01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-paper-money-ch05",
+   "title": "世界最早的纸币与城市膨胀",
+   "description": "宋代城市人口爆炸式增长，汴梁与临安人口超过百万，为当时世界最大城市之一；为促进国内贸易并弥补铸币铜缺口，朝廷推出世界最早的纸币，初期限区使用，后以金银储备支撑全国通行。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "宋朝廷推出世界上最早的纸币以补铜缺口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "为了促进国内贸易和弥补铸币出现的铜缺口，宋朝廷推出了世界上最早的纸币，这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "汴梁与临安人口超过一百万，为当时世界最大城市之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "伴随着城市的快速扩张，人口出现爆炸式增长，超过一百万人口的汴梁和临安都是当时世界上最大的城市之一。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "纸币初期限区使用，后在金银储备支撑下全国通行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "为了促进国内贸易和弥补铸币出现的铜缺口，宋朝廷推出了世界上最早的纸币，这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "为了促进国内贸易和弥补铸币出现的铜缺口，宋朝廷推出了世界上最早的纸币，这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "货币形态创新直接服务于大规模商品流通，是设计史的制度侧条件。",
+   "questions": "",
+   "batch": "batch-01"
+  }
+ ]
+}

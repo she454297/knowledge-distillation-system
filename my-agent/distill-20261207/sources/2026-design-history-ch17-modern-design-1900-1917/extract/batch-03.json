@@ -1,0 +1,1926 @@
+{
+ "doc_id": "2026-design-history-ch17-modern-design-1900-1917",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-ford-henry-ch17",
+   "title": "亨利·福特",
+   "description": "1863—1947 年的美国汽车制造者，1896 年造出四轮机动车的自行车机械师；由劳动密集的外包装配起步，最终发展出机械化流水线作业，1908 年推出最便宜的 T 型车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Ford（亨利·福特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "亨利·福特（Henry Ford, 1863—1947年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1863—1947 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "亨利·福特（Henry Ford, 1863—1947年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "自行车机械师出身、汽车制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "一个在1896年制作出了四轮机动车的自行车机械师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "A 型车；T 型车（1908）；高地公园工厂的底盘装配流水线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "生产了他的第一台汽车，“Model A”型汽车"
+      },
+      {
+       "block": "S0050",
+       "quote": "1908年，福特制造了最便宜的车，“Model T”型汽车"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "与奥茨同样认识到欧洲制造商未意识到的事实：在合理价格面前，更广泛的人群会来购买汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "福特认识到一个欧洲制造商未意识到的事实：在合理的价格面前，更广泛的人群会来购买汽车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其生产组织与车型，未记其早年经历与公司股权",
+     "state": "inferred",
+     "basis": "早年经历与股权本章未记",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "一直保持独立并最终发展出机械化流水线作业模式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章唯一被写成\"生产方式发明者\"的人物：贡献不在车型，而在组织。",
+   "questions": "\"一直保持独立\"这一句暗示福特拒绝并入通用，独立性与生产模式选择或有关联。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-ford-mass-production-ch17",
+   "title": "以低价换规模的美式大规模生产",
+   "description": "福特认识到在合理价格面前更广泛的人群会购买汽车，由此以降低生产成本为持续目标；1908 年的 T 型车为当时最便宜的车，1910 年高地公园工厂以每十秒一台的速度生产，产量由 1910 年的 32,000 台增至 1916 年的 735,000 台。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "福特认识到在合理的价格面前更广泛的人群会来购买汽车，因此一直探索降低生产成本的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "在合理的价格面前，更广泛的人群会来购买汽车"
+      },
+      {
+       "block": "S0050",
+       "quote": "一直以来，他都在探索降低生产成本的方式"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1910 年密歇根高地公园新厂以每十秒一台的速度生产 T 型车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "1910年，福特在密歇根的高地公园开了一家新的工厂，在这里Model T型汽车以每十秒一台的速度进行生产"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "产量由 1910 年的 32,000 台增长到 1916 年的 735,000 台，公司产量超过任何一家欧洲公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "产量由1910年的32,000台增长到1916年的735,000台"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "最初福特以从外部供应商定购零部件的劳动密集型方式生产第一台 A 型车，并凭合理价格大量销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "最初，福特采用从外部供应商定购零部件的劳动密集型作业方式生产了他的第一台汽车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给价格、成本与利润数据",
+     "state": "inferred",
+     "basis": "价格与成本数据本章无据",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "产量由1910年的32,000台增长到1916年的735,000台"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"每十秒一台\"是本章唯一给出的节拍数据，它把\"大规模生产\"从概念变成可计量的时间。",
+   "questions": "产量增长与价格下降的对应关系本章未列，须存疑不补。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "assembly",
+   "role": "subject",
+   "id": "procedure-moving-assembly-line-ch17",
+   "title": "福特高地公园的流水线装配",
+   "description": "以连续传送带把部件送到工人手边、以时间与动作研究使操作流程化，最终形成底盘装配流水线；底盘组装时间由 12 小时以上降至不到 3 小时。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "流水线装配（连续传送带＋流程化操作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "福特最经典的革新是组装了一条安装底盘流水线"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "以机器尽可能代替人工，并在无法替代时加快工人动作以配合机器效率",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "福特公司试图尽可能地以机器代替人工生产"
+      },
+      {
+       "block": "S0051",
+       "quote": "加速他们的动作来配合机器的效率"
+      }
+     ]
+    },
+    {
+     "key": "period_developed",
+     "value": "1910 年高地公园工厂开工后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "1910年，福特在密歇根的高地公园开了一家新的工厂"
+      }
+     ]
+    },
+    {
+     "key": "developed_by",
+     "value": "福特公司工具部门与生产管理人员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "福特的工作人员推出了新的机器以增加产量，如同工具部门能发明的一样快"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "标准化零部件、传送带、工位与工时定额",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "福特安装了连续的传送带把需要的部件传送到他们的手边"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "① 以时间与动作研究把工人操作流程化；② 安装连续传送带把部件送到手边；③ 工人随传送带节奏作业；④ 以底盘装配流水线完成总装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "福特尝试通过对时间和动作的研究将工人们的操作流程化"
+      },
+      {
+       "block": "S0051",
+       "quote": "因此，工人需要跟着传动带的节奏来跟上整个过程"
+      }
+     ]
+    },
+    {
+     "key": "parameters",
+     "value": "底盘组装时间由 12 小时以上减少到不到 3 小时",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这条组装线将底盘组装时间从12小时以上减少到不到3小时"
+      }
+     ]
+    },
+    {
+     "key": "division_of_labour",
+     "value": "工人固定在工位，由传送带决定作业节奏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "而不是让他们离开工位去获取部件"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "T 型车整车；产量由 1910 年 32,000 台增至 1916 年 735,000 台",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "产量由1910年的32,000台增长到1916年的735,000台"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记节拍设定方法、工位数量与工时研究的具体数据",
+     "state": "inferred",
+     "basis": "工时研究方法与工位数本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这条组装线将底盘组装时间从12小时以上减少到不到3小时"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "十二小时到三小时，是本章最硬的一项设计成果：它由流程而非产品外形实现。",
+   "questions": "这套方法的代价写在下一张卡上：技术要求降低，工人陷入机器式劳作。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-highland-park-ch17",
+   "title": "福特高地公园工厂",
+   "description": "1910 年福特在密歇根高地公园开设的新工厂，T 型车在此以每十秒一台的速度生产，并首次装配底盘流水线。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "福特高地公园工厂（Highland Park, Michigan）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "图 17.06：福特工厂，高地公园，密歇根，1910 年。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1910 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "1910年，福特在密歇根的高地公园开了一家新的工厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "密歇根州高地公园",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "福特在密歇根的高地公园开了一家新的工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "T 型车以每十秒一台的速度生产（产量增长数据见\"以低价换规模的美式大规模生产\"卡）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "在这里Model T型汽车以每十秒一台的速度进行生产"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "T 型车整车装配；底盘装配流水线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "福特最经典的革新是组装了一条安装底盘流水线"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "亨利·福特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "1910年，福特在密歇根的高地公园开了一家新的工厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记厂区面积、工人数与设备清单",
+     "state": "inferred",
+     "basis": "厂区与设备数据本章无据",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "福特工厂，高地公园，密歇根，1910 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一座工厂成为设计史对象，是因为它规定了此后所有工业产品的生产节拍。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-galamb-joseph-ch17",
+   "title": "约瑟夫·加兰",
+   "description": "1881—1955 年的福特公司首席设计师，机械工程师，曾在匈牙利学习；1907 年带队开发实验性\"汽车犁\"，1917 年开始生产第一批量产轻型拖拉机\"福特森 F 型\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Galamb（约瑟夫·加兰）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "约瑟夫·加兰（Joseph Galamb, 1881—1955年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1955 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "约瑟夫·加兰（Joseph Galamb, 1881—1955年）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "机械工程师，曾在匈牙利学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "是一名机械工程师，曾在匈牙利学习"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "福特公司首席设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "福特公司首席设计师约瑟夫·加兰（Joseph Galamb, 1881—1955年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1907 年实验性\"汽车犁\"；1917 年福特森 F 型轻型拖拉机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "1907年，在他带领下，公司开发了一台具有实验性的拖拉机"
+      },
+      {
+       "block": "S0055",
+       "quote": "1917年，他开始生产“福特森F型”，这是第一批量产轻型拖拉机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其职务与两项产品，未记其在福特的具体年限与团队",
+     "state": "inferred",
+     "basis": "任职年限与团队本章未记",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "福特公司首席设计师约瑟夫·加兰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "福特的首席\"设计师\"是机械工程师而非造型师，这印证了本章对德莱赛式设计师退场的判断。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fordson-f-ch17",
+   "title": "福特森 F 型拖拉机",
+   "description": "1917 年开始生产的第一批量产轻型拖拉机，采用汽车零部件与福特汽车的部分生产技术；存在遇小沟壑容易翻倒的严重技术缺陷，但仍在几年内占据美国市场主要份额并出口，尤其是苏维埃俄国。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "轻型拖拉机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "这是第一批量产轻型拖拉机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·加兰带领开发（前身 1907 年的\"汽车犁\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "1907年，在他带领下，公司开发了一台具有实验性的拖拉机"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1917 年开始生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "1917年，他开始生产“福特森F型”"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "福特公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "他开始生产“福特森F型”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "采用汽车零部件制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "它采用汽车零部件制造"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "应用福特汽车的一些生产技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "它应用了福特汽车的 一些生产技术"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "最初被称为\"汽车犁\"而非拖拉机，属汽车技术向农业机械的转移；存在遇小沟壑容易翻倒的严重技术缺陷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "这台机器最初被称为“汽车犁”，而不是拖拉机"
+      },
+      {
+       "block": "S0055",
+       "quote": "在遇到小沟壑时容易翻倒"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "几年内占据美国市场主要销售份额，并出口国外，尤其是苏维埃俄国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "但它还是在几年内占据了美国市场的主要销售份额并很快开始销往国外"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号参数、产量与存世实物",
+     "state": "not_found",
+     "scope": "参数与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "这是第一批量产轻型拖拉机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记来源、缺陷与销路，未记马力、重量与结构细节",
+     "state": "inferred",
+     "basis": "技术参数本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "它应用了福特汽车的 一些生产技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"汽车犁\"三字点明其血统：农业机械的现代化在美国走的是汽车零件复用的路。",
+   "questions": "一款有翻车缺陷的机器仍占主要份额，说明市场缺乏替代品，而非产品优良。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-deskilling-critique-ch17",
+   "title": "流水线的去技能化及其批判",
+   "description": "大规模机械化不仅降低成本，也降低对工人技术的要求：流水线使很多人无需培训即可胜任，但同时使工人陷入机器式的劳作，这正是莫里斯与艺术与手工艺改革者所批判的工厂体系。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这种大规模的机械化不仅降低了成本也降低了对工人技术的要求；流水线使很多人不需要培训就可以胜任这份工作，但同时这也使工人陷入机器式的劳作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这种大规模的机械化不仅降低了成本也降低了对工人技术的要求"
+      },
+      {
+       "block": "S0054",
+       "quote": "但同时这也使工人陷入机器式的劳作"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "威廉·莫里斯及艺术与手工艺改革者（作为批判方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这正是威廉·莫里斯以及艺术与手工艺改革者所批判的工厂体系"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "福特以时间与动作研究使操作流程化，工人须跟随传送带节奏，不得离开工位取件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "工人需要跟着传动带的节奏来跟上整个过程"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "效率与技能在此互为代价：产量提升以工人自主性的削减为前提",
+     "state": "inferred",
+     "basis": "由\"降低成本\"与\"降低技术要求\"两句对读推得，作者未作此概括",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "降低了对工人技术的要求"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未引莫里斯原文，也未给工人工资与流动率数据",
+     "state": "inferred",
+     "basis": "莫里斯原文与工人数据本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这正是威廉·莫里斯以及艺术与手工艺改革者所批判的工厂体系"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条把第 10 章的工艺美术运动批判接到 1913 年的流水线上：批判对象未变，规模变了。",
+   "questions": "福特本人反感汽车时尚却造就了最彻底的标准化，这一矛盾如何解释？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-carriage-design-school-ch17",
+   "title": "国家车厢制造协会的车厢制造学院（后更名纽约车辆设计工艺技术学院）",
+   "description": "1880 年由美国国家车厢制造协会在大都会艺术博物馆创办，为纽约以外的学生提供晚课；1900 年后马车需求减少，学院转而教授汽车外形设计并更名。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "车厢制造学院 → 纽约车辆设计工艺技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "国家车厢制造协会于1880年在大都会艺术博物馆创办了一所车厢制造学院"
+      },
+      {
+       "block": "S0057",
+       "quote": "更名为“纽约车辆设计工艺技术学院”"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "行业公会（国家车厢制造协会）创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "国家车厢制造协会于1880年在大都会艺术博物馆创办了一所车厢制造学院"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1880 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "国家车厢制造协会于1880年在大都会艺术博物馆创办了一所车厢制造学院"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "初设于大都会艺术博物馆，为纽约以外学生开设晚课",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "该学院为住在纽约以外的学生提供晚课及相关课程"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "校长安德鲁·E.约翰逊主持更名与课程转向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "它的校长安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）主持了这一变革"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1900 年后马车需求减少，学院转而教授汽车外形设计并更名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "1900年之后，当马车的需求减少，学院转而教授汽车的外形设计"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "约翰逊任校长数十年间监管并培训 2,000 名以上学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "约翰逊监管并培训了2,000名以上的学生"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记学制、课程表与经费来源",
+     "state": "inferred",
+     "basis": "课程表与经费本章无据",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "该学院为住在纽约以外的学生提供晚课及相关课程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所马车车厢学校改教汽车外形，1900 年前后的产业转换在教育机构里留下最清晰的痕迹。",
+   "questions": "汽车造型教育最初寄生在马车业公会之下，这一出身决定了它早期的\"车身\"视角。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-johnson-andrew-ch17",
+   "title": "安德鲁·E.约翰逊",
+   "description": "1854—1943 年的美国设计教育者，任车厢制造学院（后纽约车辆设计工艺技术学院）校长，主持由马车向汽车外形设计的课程转向，数十年间培训 2,000 名以上学生。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Andrew E. Johnson（安德鲁·E.约翰逊）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1854—1943 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育者、学院校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "它的校长安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）主持了这一变革"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "数十年间监管并培训 2,000 名以上学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "在担任校长的几十年内，约翰逊监管并培训了2,000名以上的学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "主持学院由马车车厢转向汽车外形设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "主持了这一变革"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其本人训练背景与著述",
+     "state": "inferred",
+     "basis": "训练背景与著述本章无据",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "它的校长安德鲁·E.约翰逊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的学生名单横跨通用汽车创始人、车身厂设计师与制造者，说明一所行业学校可以塑造整个产业的人脉。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-durant-william-ch17",
+   "title": "威廉·C.杜兰特",
+   "description": "1861—1974 年的美国汽车企业家，通用汽车的创始人，曾为约翰逊主持的车厢制造学院学生，是该校出身者中的行业佼佼者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William C. Durant（威廉·C.杜兰特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "通用汽车的创始人威廉·C.杜兰特（William C. Durant, 1861—1974年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1861—1974 年（本章所记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "威廉·C.杜兰特（William C. Durant, 1861—1974年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "通用汽车创始人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "通用汽车的创始人威廉·C.杜兰特"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "出身于约翰逊主持的车厢制造学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "其中不乏行业中的佼佼者，如通用汽车的创始人威廉·C.杜兰特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创办通用汽车（本章未记具体年份与过程）",
+     "state": "not_found",
+     "scope": "其创办过程本章无据",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "通用汽车的创始人威廉·C.杜兰特"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在学院学生名单中出现，未记其企业与并购活动；所记生卒年与通行说法不同，须存疑",
+     "state": "disputed",
+     "conflict": "本章所记生卒年 1861—1974 与杜兰特的通行生卒年不符，疑为原文排印或译本之误，本章未作说明",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "通用汽车的创始人威廉·C.杜兰特（William C. Durant, 1861—1974年）"
+      },
+      {
+       "block": "S0057",
+       "quote": "其中不乏行业中的佼佼者，如通用汽车的创始人威廉·C.杜兰特"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与凯迪拉克、别克、通用三者的关系说明：美国汽车业的组织者多出自车身与马车行业，而非发动机行业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-kettering-charles-ch17",
+   "title": "查尔斯·凯特林",
+   "description": "1876—1958 年的美国工程师，1909 年离开国家先进出纳公司，与人合办代顿工程试验公司（德科），改进汽车照明与点火系统并发明电启动，1912 年为凯迪拉克采用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Kettering（查尔斯·凯特林）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "查尔斯·凯特林（Charles Kettering, 1876—1958年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1958 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "查尔斯·凯特林（Charles Kettering, 1876—1958年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师、企业合办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他在1909年离开了国家先进出纳公司，并与人合办了代顿工程试验公司（德科）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "改进汽车照明与点火系统；发明电启动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "在德科改进了汽车的照明和点火系统并发明了电启动后"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "国家先进出纳公司（1909 年前）；代顿工程试验公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他在1909年离开了国家先进出纳公司"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "电启动于 1912 年被凯迪拉克采用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这项发明在1912年被凯迪拉克使用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其创业与两项发明，未记其教育背景与专利数",
+     "state": "inferred",
+     "basis": "教育与专利本章未记",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "查尔斯·凯特林（Charles Kettering, 1876—1958年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "电启动把手摇起动这一体力动作取消，是\"电器进入汽车\"的第一步，也直接扩大了女性用户群（本章未言）。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-delco-ch17",
+   "title": "代顿工程试验公司（德科）",
+   "description": "1909 年由凯特林与人合办，专事设计车载电器设备；改进汽车照明与点火系统并发明电启动，1916 年成为通用汽车子公司，开始服务除凯迪拉克以外的其他大型汽车品牌。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "代顿工程试验公司（德科，Dayton Engineering Laboratories Co.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "并与人合办了代顿工程试验公司（德科）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1909 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他在1909年离开了国家先进出纳公司，并与人合办了代顿工程试验公司（德科）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "查尔斯·凯特林与合伙人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "并与人合办了代顿工程试验公司（德科）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "车载电器设备：照明、点火系统、电启动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "以期设 计车载电器设备"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1912 年电启动被凯迪拉克采用；1916 年成为通用汽车子公司，服务其他大型品牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这项发明在1912年被凯迪拉克使用"
+      },
+      {
+       "block": "S0058",
+       "quote": "1916年，德科成为通用汽车的子公司，开始服务于除凯迪拉克以外的其他大型汽车品牌"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模、专利归属与产品目录",
+     "state": "inferred",
+     "basis": "规模与专利本章无据",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "代顿工程试验公司（德科）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "配套企业被整车集团收购，是本章\"总装＋配套\"结构在美国走向垂直整合的证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-wright-flyer-ch17",
+   "title": "莱特兄弟的第一架动力飞机（1903）",
+   "description": "威尔伯与奥维尔·莱特这两位自行车机械师设计的动力飞机，1903 年试飞成功；最初设计有两个向外扩展的机翼用以捕捉气流，定型前在风道中试验过 200 个以上模型。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "动力飞机（双翼）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "图 17.07：威尔伯和奥维尔·莱特，第一架动力飞机，1903 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "威尔伯·莱特、奥维尔·莱特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "威尔伯（Wilbur, 1867—1912年）和奥维尔·莱特（Orville Wright, 1871—1948年）这两位自行车机械师"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1903 年试飞成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他们的设计在1903年试飞成功"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记机体材料（同期滑翔机用柳木骨与棉纤维，见李林塔尔条）",
+     "state": "not_found",
+     "scope": "机体材料本章无据",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他们的设计在1903年试飞成功"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "先以滑翔机试验，再在风道中测试 200 个以上模型，最后定型并加装动力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "莱特兄弟在研发第一台引擎驱动飞机之前也曾试验过一系列的滑翔机"
+      },
+      {
+       "block": "S0065",
+       "quote": "他们在风道中试验过200个以上的模型"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "最初设计有两个向外扩展的机翼用以捕捉气流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "他们最初设计的飞机有两个扩张出去的翅膀用以捕捉气流（图17.07）"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "动力飞行试验；后转为军用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "莱特兄弟二人以他们的发明在1909年赢得了美国军方的购机合同"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章图 17.07 为其图版，版权 Library of Congress",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "图 17.07：威尔伯和奥维尔·莱特，第一架动力飞机，1903 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记翼展、发动机功率与飞行距离",
+     "state": "not_found",
+     "scope": "尺寸与功率本章无据",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "第一架动力飞机，1903 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记试验方法与年份，未记技术参数与试飞细节",
+     "state": "inferred",
+     "basis": "参数与试飞数据本章无据",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他们的设计在1903年试飞成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "风道里 200 个模型，是本卡最硬的方法论证据：飞机的成功来自系统试验，而非灵感。",
+   "questions": "《有人认为皮尔斯的竹架单翼机同期出现》——优先权的模糊性在本章被明确保留。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-wright-brothers-ch17",
+   "title": "威尔伯与奥维尔·莱特",
+   "description": "1867—1912 年的威尔伯与 1871—1948 年的奥维尔，两位自行车机械师，第一架动力飞机的设计者，1903 年试飞成功，1909 年赢得美国军方购机合同。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wilbur Wright（1867—1912）／Orville Wright（1871—1948）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "威尔伯（Wilbur, 1867—1912年）和奥维尔·莱特（Orville Wright, 1871—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "威尔伯 1867—1912 年；奥维尔 1871—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "威尔伯（Wilbur, 1867—1912年）和奥维尔·莱特（Orville Wright, 1871—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "自行车机械师、飞机设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "这两位自行车机械师被认为是第一架动力飞机的设计者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一架动力飞机（1903 年试飞成功）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他们的设计在1903年试飞成功"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "1909 年赢得美国军方购机合同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "莱特兄弟二人以他们的发明在1909年赢得了美国军方的购机合同"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被视为第一架动力飞机的设计者；但并非 20 世纪初唯一操作大型飞行器的人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "但他们并不是20世纪初期唯一操作大型航天器的人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其身份、试飞与合同，未记专利号与公司经营",
+     "state": "inferred",
+     "basis": "专利与经营本章未记",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "这两位自行车机械师被认为是第一架动力飞机的设计者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "自行车作坊出飞机，与同一作坊出汽车构成一条主线：轻量金属结构与链条传动是两者的共同技术底。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-lilienthal-otto-ch17",
+   "title": "奥托·李林塔尔",
+   "description": "1848—1896 年的德国飞行先驱，1891 年在柏林附近试飞以柳木骨与棉纤维制作的滑翔机，未及为其加装机械动力即遇难。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Otto Lilienthal（奥托·李林塔尔）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1848—1896 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德国飞行试验者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）在柏林附近试飞了由柳木骨和棉纤维制作的滑翔机"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "柳木骨与棉纤维滑翔机（1891）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "1891年，德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）在柏林附近试飞了由柳木骨和棉纤维制作的滑翔机"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "未及为滑翔机加装机械动力即遇难",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "但他还没来得及为他的滑翔机加装机械动力就遇难了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其试飞次数与著述",
+     "state": "inferred",
+     "basis": "试飞次数与著述本章无据",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "在柏林附近试飞了由柳木骨和棉纤维制作的滑翔机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的失败位置说明了分工：滑翔（气动）与动力（内燃机）在 1890 年代仍分属两条技术线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-santos-dumont-ch17",
+   "title": "阿尔贝托·桑托斯-杜蒙特",
+   "description": "1873—1932 年的巴西发明家，在巴黎试验充氦气的飞船，1906 年成功制作欧洲第一架飞机。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alberto Santos-Dumont（阿尔贝托·桑托斯－杜蒙特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "一位巴西发明家阿尔贝托·桑托斯－杜蒙特（Alberto Santos-Dumont, 1873—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "阿尔贝托·桑托斯－杜蒙特（Alberto Santos-Dumont, 1873—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "巴西发明家、飞行器试验者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "一位巴西发明家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "充氦飞船系列；1906 年欧洲第一架飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "在1906年他成功制作了欧洲第一架飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其在巴黎的试验与欧洲首架飞机的成果，未记其设计细节",
+     "state": "inferred",
+     "basis": "设计细节本章无据",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "在巴黎开始试验配备引擎的飞船"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"充氦因此更轻\"一句把材料选择与飞行能力直接挂钩，是本章少见的材料决定论表述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-bleriot-louis-ch17",
+   "title": "路易·布莱里奥",
+   "description": "法国飞行家，1909 年飞越英吉利海峡，推动了飞行器在欧洲的发展。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis Blériot（路易斯·布莱里奥）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "法国人路易斯·布莱里奥（Louis Blériot）在1909年飞跃英国海峡"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "法国飞行家、飞机制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "法国人路易斯·布莱里奥（Louis Blériot）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1909 年飞越英吉利海峡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "在1909年飞跃英国海峡"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "此举推动了航天器在欧洲的发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这推动了航天器在欧洲的发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其机型、飞行时间与生卒年",
+     "state": "not_found",
+     "scope": "机型与生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "在1909年飞跃英国海峡"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次跨海飞行成为欧洲航空业的动员令：技术演示在此直接转化为产业投资。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-junkers-hugo-ch17",
+   "title": "雨果·容克斯",
+   "description": "1859—1935 年的德国飞机设计师与制造者，1910 年取得双翼飞机专利，同年在德绍建立航空制造企业。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hugo Junkers（雨果·容克斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "德国人雨果·容克斯（Hugo Junkers, 1859—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1859—1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "德国人雨果·容克斯（Hugo Junkers, 1859—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "飞机设计师与制造企业创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "并且在德国德绍建造了一家成功的航天制造企业"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "1910 年取得双翼飞机专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1910年，德国人雨果·容克斯（Hugo Junkers, 1859—1935年）拿到了双翼飞机的专利权"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "德绍的航空制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "在德国德绍建造了一家成功的航天制造企业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全金属结构探索与具体机型",
+     "state": "inferred",
+     "basis": "机型与材料试验本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "拿到了双翼飞机的专利权"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "专利与工厂同年落地，德国航空业的\"技术—产业\"闭环比其他国家更紧。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-italian-air-raid-1911-ch17",
+   "title": "意大利飞机空袭的黎波里（1911）",
+   "description": "1911 年意大利飞行员驾驶装配内燃机的飞机空袭位于的黎波里的阿拉伯坦克连；次年英国皇家飞行军队配备两支空中侦查军，一战期间双方均在军事配置中配备航空力量。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "空中军事行动（首次空袭之一）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "意大利飞行员驾驶装配内燃机的飞机空袭了位于黎波里的阿拉伯坦克连"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "容克斯取得专利的 1910 年之次年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1910年，德国人雨果·容克斯（Hugo Junkers, 1859—1935年）拿到了双翼飞机的专利权"
+      },
+      {
+       "block": "S0065",
+       "quote": "次年，意大利飞行员驾驶装配内燃机的飞机空袭了位于黎波里的阿拉伯坦克连"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "的黎波里（利比亚）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "空袭了位于黎波里的阿拉伯坦克连"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "意大利飞行员；阿拉伯坦克连",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "意大利飞行员"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以装配内燃机的飞机对地面装甲单位实施空袭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "驾驶装配内燃机的飞机空袭"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "1912 年英国皇家飞行军队配备两支空中侦查军；一战期间双方均配备航空力量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1912年，英国皇家飞行军队配备了两支空中侦查军"
+      },
+      {
+       "block": "S0065",
+       "quote": "一战期间，对峙的双方都在各自的军事配置上配备了航空力量"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记一句，未记空袭的战果、机数与指挥官",
+     "state": "inferred",
+     "basis": "战果与机数本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "空袭了位于黎波里的阿拉伯坦克连"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "飞机从试验物变成武器只用了八年，此后军用订单成为航空业的主要资金源。",
+   "questions": "原文记\"1911\"用\"次年\"表述，参照前句容克斯 1910 年专利，可推为 1911 年。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-pearse-richard-ch17",
+   "title": "理查德·皮尔斯",
+   "description": "1877—1953 年的新西兰人，其竹架单翼飞机被认为与莱特兄弟的飞机同期出现，是早期动力飞行优先权争议的一方。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Pearse（理查德·皮尔斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "新西兰人理查德·皮尔斯（Richard Pearse, 1877—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "新西兰人理查德·皮尔斯（Richard Pearse, 1877—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "飞行器制作者（本章未记职业）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "新西兰人理查德·皮尔斯（Richard Pearse, 1877—1953年）的竹架单翼飞机"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "竹架单翼飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "的竹架单翼飞机与莱特兄弟的飞机是同一时期出现的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其飞机与年代，未记试飞记录与制造细节；\"有人认为\"表明优先权未定",
+     "state": "inferred",
+     "basis": "试飞记录本章无据，优先权本章未判定",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "有人认为，新西兰人理查德·皮尔斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把\"第一架\"写成有争议的判断，是本章对发明史叙事的谨慎之处。",
+   "questions": "竹架单翼与莱特的双翼在结构路线上相反，材料与气动取向的差异本章未论。"
+  }
+ ]
+}

@@ -1,0 +1,2862 @@
+{
+ "doc_id": "2026-design-history-ch18-avant-garde",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-cubism-ch18",
+   "title": "立体主义（法国，1907—1920 年代）",
+   "description": "兴起于法国、参与者不尽为法国人的先锋派运动，在所有先锋派运动中对商业艺术与图形设计影响最大；分析性时期（1909—1912）拆解并重组对象，以视觉线索代替自然主义构图，继而发明拼贴与粘贴；综合时期（1912 年起至 20 世纪 20 年代）转向更易读的图式。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "艺术运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在所有的先锋派运动中，立体主义对商业艺术和图形设计的影响最大"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "分析性时期 1909—1912；综合时期始于 1912 年，持续到 20 世纪 20 年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家"
+      },
+      {
+       "block": "S0036",
+       "quote": "立体主义画派的下一个阶段是综合立体画派，始于1912年，大约持续到20世纪20年代"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "法国（参与者不尽为法国人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "立体主义是一场兴起于法国的运动，虽然不是所有参与运动的艺术家都来自法国"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "拆解与重组对象；以局部代替整体；拼贴与粘贴；文字与数字入画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "他们分析、拆分、又重组对象"
+      },
+      {
+       "block": "S0032",
+       "quote": "布拉克在画的表面用钢印刻了一些文字和数字"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "毕加索、布拉克；综合时期另有格里斯、格瑞兹、梅青格尔、莱热、德劳内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "胡安·格里斯（Juan Gris, 1887—1927年）、阿尔伯特·格瑞兹（Albert Gleizes, 1881—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "画商与批评（瓦克塞尔命名）；阿波利奈尔的论文集；期刊与诗集插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "批评家路易斯·瓦克塞尔（Louis Vauxcelles）发现乔治·布拉克把所有东西都精简成立方体"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "由塞尚对形式元素的强调铺垫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "在保罗·塞尚的领导下，抽象派艺术得以推进"
+      }
+     ]
+    },
+    {
+     "key": "contested_boundaries",
+     "value": "对建筑与装饰艺术影响微弱，与绘画影响不成比例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "立体主义对建筑学和装饰艺术只有微弱的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该运动的展览与画商人名",
+     "state": "inferred",
+     "basis": "展览与画商本章未记",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "立体主义对商业艺术和图形设计的影响最大"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "在所有先锋派里，只有立体主义直接改写了版面语汇——因为它把\"片段\"变成了可排版的东西。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-apollinaire-ch18",
+   "title": "纪尧姆·阿波利奈尔",
+   "description": "立体主义的领军支持者。1913 年出版论文集《立体主义画家》，把立体主义界定为\"针对艺术创新\"而非艺术模仿，并勾画四种立体主义，其中一种命名为俄耳甫斯立体主义；受马拉美以文字与图像呼唤本质的启发，创制\"视觉诗\"（calligramme），1916 年结集为《视觉诗》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Guillaume Apollinaire",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "本章未记生卒年",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；艺术批评者；视觉诗作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "一个立体主义的领军支持者"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《立体主义画家》（1913）；《视觉诗》（1916）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）"
+      },
+      {
+       "block": "S0051",
+       "quote": "是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《文字海洋》（1914）；《雨》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗"
+      },
+      {
+       "block": "S0051",
+       "quote": "其他的诗篇中最出名的也许是《雨》（Il Pleut）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其《视觉诗》影响了众多国家想创造现代诗形式的诗人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "《视觉诗》影响了众多国家的诗人，那些诗人想创造一种现代诗的形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与画商的合作关系与战时经历",
+     "state": "not_found",
+     "scope": "画商关系与战时经历本章无据",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "批评与创作在他身上是同一件事：先给运动命名，再给页面立法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-cubism-innovation-not-mimesis-ch18",
+   "title": "立体主义\"针对的不是艺术模仿，而是艺术创新\"",
+   "description": "阿波利奈尔在《立体主义画家》中主张：立体主义与旧学派不同，其目标不是模仿自然，而是创新；立体主义者不用自然主义风格描绘主体，而是构造一套新的词汇去描述人像或静物，构图自有其布局合理性。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "绘画的合法性来自构造新词汇，而非逼真再现对象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "“立体主义针对的不是艺术模仿，而是艺术创新”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "纪尧姆·阿波利奈尔（提出与辩护）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "一个立体主义的领军支持者"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "以视觉线索与片段取代自然主义构图，构图自有合理性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "而是构造一个新的词汇去描述一个人像或静止的生命，他的构图有自己的布局合理性所在"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "分析性立体主义绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "他们分析、拆分、又重组对象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该主张在当时的反对意见",
+     "state": "inferred",
+     "basis": "反对意见本章未记",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "他的构图有自己的布局合理性所在"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一句批评宣言，替此后所有\"抽象是否合法\"的争论先划了界。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-picasso-ch18",
+   "title": "巴勃罗·毕加索",
+   "description": "1881—1973 年，分析性立体主义（1909—1912）两位最杰出画家之一。1906 年《亚维农的少女》以多切面方法描绘女性身体、并用不止一种透视法，被认为首次为深层次立体主义技巧提供基础；1912 年《有藤椅的静物》以粘贴油布与麻绳把画作变成物质对象，1912 年《苏士酒的酒瓶》几乎全由物体碎片组成。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pablo Picasso, 1881—1973 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "巴勃罗·毕加索（Pablo Picasso, 1881—1973年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1973 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "巴勃罗·毕加索（Pablo Picasso, 1881—1973年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；拼贴作者；舞台美术设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "他1917年为俄罗斯芭蕾舞团的芭蕾舞《游行》（Parade）设计的 布景和服装"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《亚维农的少女》（1906）；《有藤椅的静物》（1912）；《苏士酒的酒瓶》（1912）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）"
+      },
+      {
+       "block": "S0033",
+       "quote": "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "乔治·布拉克（同期并行探索）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "《亚维农的少女》被很多学者视为立体主义技巧的基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "对很多学者而言，毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）首次为深层次的立体主义技巧提供一个基础"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生平行事与工作室情况",
+     "state": "not_found",
+     "scope": "生平行事本章无据",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "巴勃罗·毕加索（Pablo Picasso, 1881—1973年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的作用不是\"发明风格\"，而是把画从窗口变成物件——这一步让拼贴成为可能。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-braque-ch18",
+   "title": "乔治·布拉克",
+   "description": "1882—1963 年，分析性立体主义两位最杰出画家之一。1907 年在埃斯塔克把所见房屋画成三维平面，批评家瓦克塞尔由此提出\"立方体\"之说；1911 年《葡萄牙人》隐藏人物形象、以钢印在画面刻文字与数字；1912 年作首幅\"粘贴画\"《水果盘和玻璃盘》，以墙纸的假木纹与速写局部融合。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Georges Braque, 1882—1963 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "乔治·布拉克（Georges Braque, 1882—1963年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1963 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "乔治·布拉克（Georges Braque, 1882—1963年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；粘贴画作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "布拉克创作了他首幅“粘贴画”（papier collé）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《葡萄牙人》（1911）；《水果盘和玻璃盘》；《单簧管》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）"
+      },
+      {
+       "block": "S0034",
+       "quote": "并把作品命名为《水果盘和玻璃盘》（Fruit Dish and Glass）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "巴勃罗·毕加索（同期并行探索）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "巴勃罗·毕加索（Pablo Picasso, 1881—1973年）和乔治·布拉克（Georges Braque, 1882—1963年）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "“立体主义”之名由批评家瓦克塞尔就其画作提出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "批评家路易斯·瓦克塞尔（Louis Vauxcelles）发现乔治·布拉克把所有东西都精简成立方体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其战时负伤与战后风格",
+     "state": "not_found",
+     "scope": "战时与战后经历本章无据",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "乔治·布拉克（Georges Braque, 1882—1963年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "名字由批评家给出，方法由画家给出——\"立体主义\"从一开始就是误称。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-demoiselles-avignon-ch18",
+   "title": "《亚维农的少女》（1906）",
+   "description": "毕加索 1906 年画作，描绘五个来自巴塞罗那红灯区的妓女；以多切面方法描绘女性身体并置于棱角分明的背景，画面同时使用不止一种透视法（正视与俯视并置），并混入几张抽象非洲面具，面具为正面而身体为背面。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "油画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "巴勃罗·毕加索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "毕加索用多切面的方法描绘女性的身体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1906 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "油画颜料与画布（本章未记尺寸与颜料种类）",
+     "state": "inferred",
+     "basis": "尺寸与颜料本章未记",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "毕加索用多切面的方法描绘女性的身体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以多透视并置与面具形态拆解再现，为立体主义技巧奠基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "这幅画用了不止一种透视画法，毕加索把对一个女性直接的视图和一张小桌子的部分俯视图结合起来"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记收藏地与尺寸",
+     "state": "not_found",
+     "scope": "收藏地与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "《亚维农的少女》（Les Demoiselles d'Avignon）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创作过程与草图",
+     "state": "inferred",
+     "basis": "创作过程与草图本章未记",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "他同时在画中混合了几张抽象的非洲面具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "非洲面具在这里不是装饰，而是\"另一种观看方式\"的入口——这是形式借用的关键一刻。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-analytic-cubism-ch18",
+   "title": "分析性立体主义（1909—1912）",
+   "description": "以分析、拆分、重组对象为方法，使所画对象可经视觉线索而非自然主义构图被理解；依赖线索提示或物体片段代表整体，画面空间被压平，主题被专业术语模糊化，但从未被完全抛弃。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "对象可被拆成片段并以线索提示，观者据线索重建对象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "他们分析、拆分、又重组对象，所以所画的对象可以通过视觉线索而不是以往自然主义性质的构图被理解"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "巴勃罗·毕加索；乔治·布拉克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "到 1910 年两人各自创造的术语几乎模糊或掩盖了绘画主题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "到1910年，布拉克和毕加索各自创造了一个专业术语，这几乎模糊或掩盖了他们的绘画主题"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《葡萄牙人》（1911）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）"
+      },
+      {
+       "block": "S0032",
+       "quote": "但他隐藏了人物形象，而在由线条和平面组成的茂密的灌木丛中，只用轻微色调上的不同以作区分"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "后期转向拼贴与粘贴，片段由\"画出的\"变为\"贴上的\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "拼贴画和粘贴画的发明出现在分析性立体主义时期的后期"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该时期的具体作品年表",
+     "state": "inferred",
+     "basis": "作品年表本章未列",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "在1909年到1912年分析性立体主义时期"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把对象拆成线索，等于把观看变成解码——这一步直接通向平面设计的信息分层。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-portuguese-braque-ch18",
+   "title": "《葡萄牙人》（1911）",
+   "description": "布拉克 1911 年画作，本应是音乐家肖像，但人物形象被隐藏，仅在由线条与平面组成的密丛中靠轻微色调差异区分；画面表面以钢印刻上文字与数字，打破透视错觉，提醒观者这是一件实物。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "油画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "乔治·布拉克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）描绘的应该是一位音乐家的肖像"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1911 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "油画颜料、画布与钢印字（本章未记尺寸）",
+     "state": "inferred",
+     "basis": "尺寸与颜料本章未记",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "布拉克在画的表面用钢印刻了一些文字和数字"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以钢印文字打破透视错觉，使画作被认作实物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "画中的元素打破了透视图的空间错觉，并且时刻提醒着看画者这幅画是一个实"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记收藏地",
+     "state": "not_found",
+     "scope": "收藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "《葡萄牙人》（La Portugaise）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记钢印文字的具体内容",
+     "state": "not_found",
+     "scope": "钢印文字内容本章无据",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "用钢印刻了一些文字和数字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字母第一次以\"实物\"而非\"书写\"的身份进入油画——这是文字与图像关系的一次重排。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-collage-papier-colle-ch18",
+   "title": "拼贴（collage）与粘贴（papier collé）",
+   "description": "把实物（油布、墙纸、报纸、麻绳）粘贴到画布上的做法：毕加索 1912 年《有藤椅的静物》以真实油布压在藤椅照片上并以麻绳环绕画布，布拉克数月后以两张墙纸的假木纹作成首幅\"粘贴画\"。其效果是让局部代替整体、使画作成为物质对象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以实物片段代替描绘，使画面成为可触摸的物质对象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”（collage）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "巴勃罗·毕加索（拼贴）；乔治·布拉克（粘贴画）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "在毕加索首次制造拼贴画的数月后，布拉克创作了他首幅“粘贴画”（papier collé）"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1912 年，巴黎（毕加索《有藤椅的静物》在先，布拉克粘贴画数月后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning）"
+      },
+      {
+       "block": "S0034",
+       "quote": "在毕加索首次制造拼贴画的数月后，布拉克创作了他首幅“粘贴画”（papier collé）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "片段可作现实的暗示与线索，突破只靠直观视觉描述对象的局限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "艺术家可以采用图像片段作为现实物体的暗示和线索，创作新的描绘方式"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《有藤椅的静物》；《水果盘和玻璃盘》；《单簧管》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "他还创作了其他的作品，如《单簧管》（Still Life with Tenora）（图18.04）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "解放了艺术构图的思想，使局部代替整体成为通用手法",
+     "state": "inferred",
+     "basis": "本章把影响限于绘画构图层面，未论设计转用",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "这种新的描绘手法，突破了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记拼贴所用材料的商业来源",
+     "state": "inferred",
+     "basis": "材料来源本章未深论",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "而这个藤椅是工业生产出来的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "拼贴是设计思维进入绘画的入口：从此\"选取\"与\"并置\"本身即是创作。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-still-life-chair-caning-ch18",
+   "title": "《有藤椅的静物》（1912）",
+   "description": "毕加索 1912 年作，以报纸、玻璃、柠檬片、椅子碎片的拼合描绘咖啡厅；把一块真实油布放在工业生产出的藤椅照片上，并以一条麻绳环绕画布，确保画作被当作物质化的物体。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "拼贴画（油画布上粘贴实物）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "巴勃罗·毕加索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他通过结合部分报纸、玻璃、柠檬片、椅子碎片，描绘了一个咖啡厅"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "毕加索以他1912年的作品《有藤椅的静物》"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "油布（工业生产的藤椅印纹）、麻绳、报纸、颜料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他呈现椅子的方式是把一块真实的油布放在藤椅照片上，而这个藤椅是工业生产出来的"
+      },
+      {
+       "block": "S0033",
+       "quote": "毕加索用一条麻绳环绕他的画"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以实物与绳索把画作确认为物质对象，而非窗口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "以确保这幅画会被当成物质化的物体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记尺寸与收藏地",
+     "state": "not_found",
+     "scope": "尺寸与收藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "《有藤椅的静物》（Still Life With Chair Caning）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记油布印纹的工业生产来源",
+     "state": "inferred",
+     "basis": "印纹来源本章未记",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "而这个藤椅是工业生产出来的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "画框里出现了工业印纹的藤椅——日常材料第一次以\"现成物\"身份进入艺术。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-synthetic-cubism-ch18",
+   "title": "综合立体主义（1912 年起）",
+   "description": "立体主义的第二阶段，始于 1912 年，持续到 20 世纪 20 年代；格里斯、格瑞兹、梅青格尔、莱热、德劳内等人在布拉克与毕加索的基础上分途发展，一路朝更易识别的对象片段与整齐线性构图，一路朝更具解释性与装饰性的色彩风格。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "从\"拆解对象\"转向\"构造画面\"：以可识别片段与色彩组织重建图式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "立体主义画派的下一个阶段是综合立体画派，始于1912年，大约持续到20世纪20年代"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "胡安·格里斯；阿尔伯特·格瑞兹；吉恩·梅青格尔；费尔南德·莱热；罗伯特·德劳内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "像胡安·格里斯（Juan Gris, 1887—1927年）、阿尔伯特·格瑞兹（Albert Gleizes, 1881—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "由分析性立体主义的片段手法发展而来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "他们开始研究布拉克和毕加索创始的立体主义，并把立体主义向不同的方向发展"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "格里斯把片段嵌入整齐的线性构图；莱热转向具解释性与装饰性的风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "格里斯把物体片段嵌入到整齐分布的线性构图中"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "装饰性趋势日后见于莱热的城市题材与毕加索的舞台设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各人的理论文本与展览",
+     "state": "inferred",
+     "basis": "理论文本与展览本章未记",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "并把立体主义向不同的方向发展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从\"分析\"到\"综合\"，实际是立体主义向平面设计与装饰靠拢的过程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gris-ch18",
+   "title": "胡安·格里斯",
+   "description": "1887—1927 年，综合立体主义代表画家之一；把物体片段嵌入整齐分布的线性构图，把立体主义引向更简单易懂的方向（描绘生活与肖像、构建容易识别的对象片段）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Juan Gris, 1887—1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "胡安·格里斯（Juan Gris, 1887—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "胡安·格里斯（Juan Gris, 1887—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "格里斯把物体片段嵌入到整齐分布的线性构图中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "具体作品本章无据",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "格里斯把物体片段嵌入到整齐分布的线性构图中"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其构图法被莱热追随",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "追随格里斯的风格，莱热采用丰富的色彩描绘城市生活"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在综合立体主义段落中提及",
+     "state": "inferred",
+     "basis": "本章无其专段",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "格里斯把物体片段嵌入到整齐分布的线性构图中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把立体主义\"整理\"成可读的秩序——这是它得以进入商业图形的技术前提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-leger-ch18",
+   "title": "费尔南德·莱热",
+   "description": "1881—1955 年，综合立体主义代表画家之一；偏好描绘当代生活，融合写实技艺朝更具解释性与装饰性的风格发展；1919 年《城市》以电线杆、电网、公寓楼片段参照海报构图；1918 年起与诗人桑德拉尔合作，为其《我是凶手》与《世界末日》作插图。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fernand Léger, 1881—1955 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "费尔南德·莱热（Fernand Léger, 1881—1955年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1955 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "费尔南德·莱热（Fernand Léger, 1881—1955年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；书籍插图作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "起初，费尔南德·莱热为布莱斯·桑德拉尔的诗《我是凶手》（J'ai tué）（I Killed）画插图"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "布莱斯·桑德拉尔（诗人，1918 年起合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "1918年，费尔南德·莱热开始与诗人布莱斯·桑德拉尔（Blaise Cendrars, 1897—1961年）合作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《城市》（1919）；《我是凶手》与《世界末日》插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "莱热1919年的画作《城市》（The City）"
+      },
+      {
+       "block": "S0040",
+       "quote": "又为他的《巴黎圣母院的天使记录的世界末日》（La fin du monde filmée par l'ange de Notre Dame）作了插图"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其构图参照海报，把城市生活译成规整布局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "参照海报的构图，公寓楼的一部分和两个看不清脸的人在向前走"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其战后转向与壁画事业",
+     "state": "not_found",
+     "scope": "战后经历本章无据",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "费尔南德·莱热（Fernand Léger, 1881—1955年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是立体主义画家中最像版面设计师的一位：电线杆就是画面的分栏线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-leger-city-ch18",
+   "title": "《城市》（1919）",
+   "description": "莱热 1919 年画作，采用让观众更易理解的绘画技巧；以丰富色彩描绘城市生活，前景画一根电线杆与几段电网，参照海报构图安排公寓楼的一部分与两个看不清脸的行人，布局规整。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "油画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "莱热1919年的画作《城市》（The City）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "费尔南德·莱热",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "莱热1919年的画作《城市》（The City）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "油画颜料与画布（本章未记尺寸）",
+     "state": "inferred",
+     "basis": "尺寸与颜料本章未记",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "莱热采用丰富的色彩描绘城市生活"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以海报式构图组织城市片段，使画面易读而具装饰性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "参照海报的构图，公寓楼的一部分和两个看不清脸的人在向前走"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记收藏地",
+     "state": "not_found",
+     "scope": "收藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "《城市》（The City）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与海报设计的直接关系",
+     "state": "inferred",
+     "basis": "与海报业的关系本章未论",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "这幅图布局规整，也简述了城市的生活感受"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"参照海报的构图\"——一句短评把绘画与招贴的边界抹掉了。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-leger-sandrar-illustrations-ch18",
+   "title": "莱热为桑德拉尔两部书所作的插图（1918—1919）",
+   "description": "莱热 1918 年起为桑德拉尔《我是凶手》画插图，翌年为《巴黎圣母院的天使记录的世界末日》作插图；构图虚实结合，沿用布拉克与毕加索的文字片段手法；《世界末日》以彩色印刷复制，把\"十二月三十一日\"等词作为构图的正式元素。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "书籍插图（彩色印刷）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "《世界末日》（La fin du monde）采用彩色印刷术进行了复制"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "费尔南德·莱热",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "费尔南德·莱热为布莱斯·桑德拉尔的诗《我是凶手》（J'ai tué）（I Killed）画插图"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1918 年起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "1918年，费尔南德·莱热开始与诗人布莱斯·桑德拉尔（Blaise Cendrars, 1897—1961年）合作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "彩色印刷油墨与纸张（本章未记印数）",
+     "state": "inferred",
+     "basis": "印数与纸张开本本章未记",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "《世界末日》（La fin du monde）采用彩色印刷术进行了复制"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把诗句中的日期等词作为构图的正式元素，使视觉与文本同步",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "像“十二月三十一日”这样的词，在他立体主义派的插图中是一个正规的元素"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记两部书的插图，未记份数与版本",
+     "state": "not_found",
+     "scope": "份数与版本本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "又为他的《巴黎圣母院的天使记录的世界末日》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版者与印数",
+     "state": "not_found",
+     "scope": "出版者与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "《世界末日》（La fin du monde）采用彩色印刷术进行了复制"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "画家为诗人配图，最后变成画家把诗排进画面——文字与图像在此互换位置。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bottle-of-suze-ch18",
+   "title": "《苏士酒的酒瓶》（1912）",
+   "description": "毕加索 1912 年拼贴作品，几乎全由物体碎片组成：报纸专栏、墙纸条、一枚开胃酒的标签与一片彩纸；酒瓶、玻璃与桌子以不同透视角度展示，但都容易辨认。其后装饰性趋势在其舞台设计与《三个音乐家》中更突出。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "拼贴画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "1912年《苏士酒的酒瓶》（Bottle of Suze）几乎都是由物体碎片组成"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "巴勃罗·毕加索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "1912年《苏士酒的酒瓶》（Bottle of Suze）几乎都是由物体碎片组成：报纸专栏、墙纸条、一枚开胃酒的标签和一片彩纸"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "1912年《苏士酒的酒瓶》（Bottle of Suze）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "报纸、墙纸、酒标、彩纸（粘贴于基底）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "报纸专栏、墙纸条、一枚开胃酒的标签和一片彩纸"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以多透视展示同一组对象，使碎片仍可辨认",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "虽然酒瓶、玻璃和桌子以不同的透视角度展示"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记收藏地",
+     "state": "not_found",
+     "scope": "收藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "《苏士酒的酒瓶》（Bottle of Suze）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各碎片的具体来源刊物",
+     "state": "not_found",
+     "scope": "碎片来源本章无据",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "报纸专栏、墙纸条"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "碎片越具体，画面越抽象——这正是拼贴的悖论，也是现代版面广告的语法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-orphism-ch18",
+   "title": "俄耳甫斯主义（Orphism，1912—1913 年前后）",
+   "description": "阿波利奈尔在《立体主义画家》中勾画的四种立体主义之一，称其画家\"从他们自己创作的元素中作画\"；领军者为罗伯特·德劳内，1913 年起以彩色圆圈与旋转形状组成的\"盘型\"素材取代其他题材，其色彩理论经索尼娅·德拉奈－特克进入服装与纺织品设计。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "绘画流派（立体主义的一支）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1913 年德劳内转向“盘型”素材（阿波利奈尔同年论文集中归类）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "到1913年，德劳内为了使用彩色的圆圈和其他旋转形状组成的“盘型”素材，放弃了其他所有题材"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "法国（巴黎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "以自创的色环与旋转形状作曲；强调和谐用色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这种画的好处在于它们可以表达和谐的用色"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "罗伯特·德劳内；索尼娅·德拉奈－特克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "服装与纺织品设计；诗集装订与插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "她是第一个将俄甫耳斯主义的一些颜色理论运用到衣服和纺织品设计的"
+      }
+     ]
+    },
+    {
+     "key": "naming_history",
+     "value": "由批评家阿波利奈尔命名并归类",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在《立体主义画家》中，阿波利奈尔勾画了四种立体主义"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该派的展览与理论文本",
+     "state": "inferred",
+     "basis": "展览与理论文本本章未记",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "唯一一个由批评家命名、又由设计师落地的立体主义分支——它的出口是布料。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-delaunay-robert-ch18",
+   "title": "罗伯特·德劳内",
+   "description": "1885—1941 年，俄耳甫斯主义领军艺术家；早期作品取材埃菲尔铁塔、圣塞维林教堂、橄榄球运动员与飞行员布莱里奥；1913 年起放弃其他题材，专用彩色圆圈与旋转形状组成的\"盘型\"素材，以表达和谐用色。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Robert Delaunay, 1885—1941 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "罗伯特·德劳内（Robert Delaunay, 1885—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1941 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "罗伯特·德劳内（Robert Delaunay, 1885—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "埃菲尔铁塔、圣塞维林教堂、橄榄球运动员与飞行员布莱里奥题材的早期作品；1913 年起的“盘型”系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他早期的作品参考了埃菲尔铁塔、圣塞维林（Saint Séverin）教堂、橄榄球运动员及法国飞行员布莱里奥"
+      },
+      {
+       "block": "S0045",
+       "quote": "到1913年，德劳内为了使用彩色的圆圈和其他旋转形状组成的“盘型”素材，放弃了其他所有题材"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "索尼娅·德拉奈－特克（妻，色彩理论转入装饰艺术）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这个实用意义的颜色是德劳内的妻子索尼娅·德拉奈-特克（Sonia Delaunay-Terk, 1885—1979年）带到装饰艺术和设计领域来的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其理论著作与展览",
+     "state": "not_found",
+     "scope": "理论著作与展览本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从铁塔到色环，他把\"看城市\"变成了\"看光的结构\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-delaunay-sonia-ch18",
+   "title": "索尼娅·德拉奈－特克",
+   "description": "1885—1979 年，第一个把俄耳甫斯主义的颜色理论运用于衣服与纺织品设计者；为诗集设计抽象装订；与桑德拉尔合作《跨西伯利亚和法国小珍妮的散文》（1913），以水彩围绕文本空白作画，页首绘跨西伯利亚快车路线图。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sonia Delaunay-Terk, 1885—1979 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "索尼娅·德拉奈-特克（Sonia Delaunay-Terk, 1885—1979年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1979 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "索尼娅·德拉奈-特克（Sonia Delaunay-Terk, 1885—1979年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；纺织品与服装设计者；书籍装帧与插图作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "她是第一个将俄甫耳斯主义的一些颜色理论运用到衣服和纺织品设计的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《跨西伯利亚和法国小珍妮的散文》（与桑德拉尔合作，1913）；抽象诗集装订",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "图 18.06: 索尼娅·德拉奈－特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913 年。"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "罗伯特·德劳内（夫）；布莱斯·桑德拉尔（诗人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "这首诗在桑德拉尔的一页平行诗行和他妻子的画中展开"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以水彩围绕文本空白处作画，书首置路线图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "桑德拉尔的妻子用水彩围绕着文本的空白处画画，在文本章节的顶部有一幅地图，那是跨西伯利亚快车的路线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其纺织设计的客户与产量",
+     "state": "not_found",
+     "scope": "客户与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "运用到衣服和纺织品设计的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她做的事后来叫\"跨媒介\"：同一套色彩语法，用在画布、书页和布料上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-prose-du-transsiberien-ch18",
+   "title": "《跨西伯利亚和法国小珍妮的散文》（1913）",
+   "description": "桑德拉尔与索尼娅·德拉奈－特克合作的图文诗集，1913 年出版；以平行诗行与彩画并置，字体与颜色随心境变化，页首有跨西伯利亚快车路线图；桑德拉尔决定印 150 份，并预期诗的长度与埃菲尔铁塔等高。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "La Prose du Transsibérien et de la petite Jehanne de France",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "《跨西伯利亚和法国小珍妮的散文》，书内页，1913 年。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "图文诗集（折叠长卷式）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "这首诗在桑德拉尔的一页平行诗行和他妻子的画中展开"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "布莱斯·桑德拉尔（诗）；索尼娅·德拉奈－特克（画）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "索尼娅·德拉奈－特克和布莱斯·桑德拉尔"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1913 年出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "1913年出版。这首诗讲述了火车之旅的故事"
+      }
+     ]
+    },
+    {
+     "key": "editions",
+     "value": "印 150 份",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "桑德拉尔决定要印刷150份诗歌复制品"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "彩色水彩围绕文本空白，页首置路线图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "在文本章节的顶部有一幅地图，那是跨西伯利亚快车的路线"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "火车之旅的叙事，字体与颜色随心境变化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "为了表达旅程中变化的心境，这首诗的印刷字体、字体颜色都是多变的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版者与售价",
+     "state": "not_found",
+     "scope": "出版者与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "桑德拉尔决定要印刷150份诗歌复制品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把书做成一张长卷：读者展开的不是页，而是旅程的长度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-calligramme-ch18",
+   "title": "视觉诗（calligramme）",
+   "description": "阿波利奈尔受马拉美以文字与图像呼唤本质的做法启发而创制的诗文形式：由成像的文本组成，图像与诗歌主题吻合；其布局可按字体大小、字体风格、文字在页面与图形中的位置表达不同含义，读法不依预定顺序。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "文字排列成图像，图像的形状本身即诗句的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "这种诗文形式由一个成像的文本组成，并且图像与诗歌主题相吻合"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "纪尧姆·阿波利奈尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式，叫“视觉诗”（calligramme）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "承马拉美以文字与图像对本质的呼唤",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "阿波利奈尔被马拉美这种通过用文字和图像对本质的刺激性呼唤所打动"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "阅读顺序由字体、位置决定，可多义并置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "具体取决于字体的大小，所选用的字体风格，文字在页面中和图形中的位置"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《文字海洋》（1914）；《雨》；《心灵、王冠和镜子》；《小车》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗"
+      },
+      {
+       "block": "S0051",
+       "quote": "还有《心灵、王冠和镜子》（Coeur Coronne et Miroir）"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "德拉克称之为\"拼贴画\"，语言片段以视觉排列而非既定顺序出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "正如约翰纳·德拉克（Johanna Drucker）所说，这首诗是一种拼贴画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记\"calligramme\"一词的造词过程",
+     "state": "not_found",
+     "scope": "造词过程本章无据",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "叫“视觉诗”（calligramme）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把诗排成图形，是 20 世纪\"文字即图像\"观念的第一次完整宣言。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-calligrammes-ch18",
+   "title": "《视觉诗》（Calligrammes，1916）",
+   "description": "阿波利奈尔 1916 年出版的视觉诗集，《文字海洋》即收入其中；名篇另有《雨》（文字排布如大片雨水）、《心灵、王冠和镜子》（三个独立文本与标题对象相关）、《小车》（排版如沿路行驶的汽车）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Calligrammes（《视觉诗》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "诗集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "图 18.07: 纪尧姆·阿波利奈尔，“雨”，《视觉诗》，1916 年。"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "纪尧姆·阿波利奈尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "纪尧姆·阿波利奈尔，“雨”，《视觉诗》，1916 年"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "他1916年的书《视觉诗》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "《文字海洋》《雨》《心灵、王冠和镜子》《小车》《心在淌血的鸽子与喷泉》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "其他的诗篇中最出名的也许是《雨》（Il Pleut）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "以文字排布成像，随主题改变版式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "里面文字的排布就像一大片雨水（图18.07）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版者与印数",
+     "state": "not_found",
+     "scope": "出版者与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "《视觉诗》，1916 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本诗集同时是一本版面作品集——后来的字体设计师从中学会了\"排版即修辞\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-sic-ch18",
+   "title": "《SIC》（1916—1919）",
+   "description": "皮埃尔·阿尔伯特－比罗特于 1916 至 1919 年出版并编辑的先锋派杂志；页面由不同作者的视觉诗、先锋派艺术家的线条画与木版画、偶尔以不寻常排列出现的混合字体文本组成，是比罗特对实验性印刷样式最重要的贡献。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "SIC",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "是1916至1919年期间先锋派杂志SIC的出版人和编辑"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "先锋派杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "是1916至1919年期间先锋派杂志SIC的出版人和编辑"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "皮埃尔·阿尔伯特－比罗特（出版人兼编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "诗人皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot, 1876—1967年），是1916至1919年期间先锋派杂志SIC的出版人和编辑"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1916—1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "是1916至1919年期间先锋派杂志SIC的出版人和编辑"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "视觉诗、线条画、木版画与混合字体文本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "杂志页面由不同作者写的视觉诗、先锋派艺术家的线条画和木版画，及偶尔以不寻常的排列出现的混合字体文本组成"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "推广多种形式的视觉诗，拥护阿波利奈尔的《视觉诗》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "他不仅受阿波利奈尔启发，还大力地推广了多种形式的视觉诗"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与发行量",
+     "state": "not_found",
+     "scope": "期数与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "是1916至1919年期间先锋派杂志SIC的出版人和编辑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份小杂志把\"版面实验\"变成可订阅的日常——先锋派的传播靠这类刊物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-albert-birot-ch18",
+   "title": "皮埃尔·阿尔伯特－比罗特",
+   "description": "1876—1967 年，诗人，1916 至 1919 年先锋派杂志《SIC》的出版人与编辑；受阿波利奈尔启发并大力推广视觉诗，发明《诗歌海报》（poème-affiche）与《诗歌招贴》（poème-pancarte）两种形式，均采用潦草的广告字体。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pierre Albert-Birot, 1876—1967 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot, 1876—1967年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1967 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot, 1876—1967年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；杂志出版人与编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "是1916至1919年期间先锋派杂志SIC的出版人和编辑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《诗歌海报》《诗歌招贴》；《月亮诗集》海报诗（1924）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "《诗歌海报》（poème-affiche）和《诗歌招贴》（poème-pancarte）的诗歌形式都采用了潦草的广告字体（图18.08）"
+      },
+      {
+       "block": "S0074",
+       "quote": "图 18.08：皮埃尔·阿尔伯特·比罗特，海报诗，《月亮诗集》，1924年。"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《SIC》杂志的页面设计与其视觉诗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "比罗特对实验性印刷样式最重要的贡献是他的SIC杂志设计"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其诗体形式被视作阿波利奈尔主张的延伸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "像阿波利奈尔主张的那样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其戏剧与晚期著作",
+     "state": "not_found",
+     "scope": "戏剧与晚期著作本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot, 1876—1967年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把诗做成海报，等于承认诗的读者站在街上——这是先锋派最务实的一次转身。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-albert-birot-poeme-affiche-ch18",
+   "title": "《月亮诗集》海报诗（1924）",
+   "description": "阿尔伯特－比罗特所作海报诗，属其《诗歌海报》一体：采用潦草的广告字体，把诗句排成招贴的样子，使诗以广告的视觉强度出现在公共空间。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "海报诗（poème-affiche）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图 18.08：皮埃尔·阿尔伯特·比罗特，海报诗，《月亮诗集》，1924年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "皮埃尔·阿尔伯特－比罗特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "皮埃尔·阿尔伯特·比罗特，海报诗，《月亮诗集》，1924年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "《月亮诗集》，1924年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷招贴（纸张与油墨，本章未记开本）",
+     "state": "inferred",
+     "basis": "开本与印数本章未记",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "都采用了潦草的广告字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以广告字体的视觉强度承载诗句",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "《诗歌海报》（poème-affiche）和《诗歌招贴》（poème-pancarte）的诗歌形式都采用了潦草的广告字体（图18.08）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记图 18.08 一件，未记尺寸与藏地",
+     "state": "not_found",
+     "scope": "尺寸与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "海报诗，《月亮诗集》，1924年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其张贴场合",
+     "state": "inferred",
+     "basis": "张贴场合本章未记",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图 18.08：皮埃尔·阿尔伯特·比罗特，海报诗，《月亮诗集》，1924年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "诗贴在墙上，读者走过——这是\"阅读\"被重新定义的一刻。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-czech-cubism-ch18",
+   "title": "捷克建筑与装饰艺术中的立体主义（1910 年代）",
+   "description": "布拉格一小部分建筑设计师——古卡尔、乔乔升、霍夫曼、贾尼亚克——从立体主义中找到新的艺术语言，用以脱离附近维也纳工坊的影响；他们把切面作为装饰基本图案，并引入家具与平面设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "立体主义在布拉格被当作摆脱维也纳影响、建立本地现代语言的工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "从立体主义中找到了新的艺术语言，这些艺术语言可以帮助他们脱离附近维也纳工坊的影响"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "约瑟夫·古卡尔；约瑟夫·乔乔升；霍夫曼；帕维尔·贾尼亚克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "如约瑟夫·古卡尔（Josef Gočár, 1880—1945年）、约瑟夫·乔乔升（Josef Chochol, 1880—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "布拉格装饰艺术工业需要复兴，且需与维也纳工坊区分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "同年，为了复兴布拉格的装饰艺术工业"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "切面成为装饰艺术的基本图案，并进入平面设计；协会以复兴装饰艺术工业为目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "为了复兴布拉格的装饰艺术工业，贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "家具；协会展览目录页；酒吧海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "梅尼协会展览的目录页以及一家酒吧的海报中采用了切面"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "与法国立体主义不同：此处落在建筑与日用品而非绘画",
+     "state": "inferred",
+     "basis": "本章以法国情形为对照，未直接比较",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "立体主义对建筑学和装饰艺术只有微弱的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该路线的建成作品数量",
+     "state": "not_found",
+     "scope": "建成作品数量本章无据",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "在布拉格，有一小部分捷克建筑设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一套形式语汇，在巴黎是绘画问题，在布拉格是民族建筑问题——接受史从来是本地史。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-pud-ch18",
+   "title": "布拉格艺术协会（PUD，1912 年）",
+   "description": "1912 年由贾尼亚克、古卡尔、乔乔升为复兴布拉格装饰艺术工业而建立的艺术协会（Prague Artistic Workshops）；像对待建筑一样，把切面手法用于家具与日用品设计。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Prague Artistic Workshops（PUD，布拉格艺术协会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会（Prague Artistic Workshops）（PUD）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1912 年（与贾尼亚克家具论文同年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "在1912年一篇关于家具的文章《家具和其他物品》（Furniture and Other Matters）中"
+      },
+      {
+       "block": "S0077",
+       "quote": "同年，为了复兴布拉格的装饰艺术工业，贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "布拉格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "为了复兴布拉格的装饰艺术工业"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "帕维尔·贾尼亚克；约瑟夫·古卡尔；约瑟夫·乔乔升",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家具与装饰艺术品（以切面为基本图案）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "像对待建筑一样，他们把切面的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其存续时间与产量",
+     "state": "not_found",
+     "scope": "存续时间与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "建立了布拉格艺术协会（Prague Artistic Workshops）（PUD）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "协会的目的写得很直白：不是艺术革新，而是\"复兴装饰艺术工业\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-janak-ch18",
+   "title": "帕维尔·贾尼亚克",
+   "description": "1882—1956 年，布拉格建筑师与理论者。1912 年撰《家具和其他物品》，主张家具在标准层面只有实用意义、在更高精神生活状态上则是艺术品；反对建筑中功能主义占主导，并把这一论断引入装饰艺术；同年与古卡尔、乔乔升建立布拉格艺术协会。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pavel Janák, 1882—1956 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕维尔·贾尼亚克（Pavel Janák, 1882—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1956 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕维尔·贾尼亚克（Pavel Janák, 1882—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；理论者；协会创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《家具和其他物品》（1912）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "在1912年一篇关于家具的文章《家具和其他物品》（Furniture and Other Matters）中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "布拉格艺术协会（1912，共同创办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "在1912年一篇关于家具的文章《家具和其他物品》（Furniture and Other Matters）中"
+      },
+      {
+       "block": "S0077",
+       "quote": "贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会（Prague Artistic Workshops）（PUD）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其反功能主义主张被引入装饰艺术领域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "正如贾尼亚克反对建筑学中功能主义占主导地位那样，布拉格的艺术家把这一论断引入装饰艺术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建成作品与教学职务",
+     "state": "not_found",
+     "scope": "建成作品与教学职务本章无据",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "帕维尔·贾尼亚克（Pavel Janák, 1882—1956年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"家具只有实用意义，除非它进入更高的精神生活\"——这句话把日用品推上了审美辩论的台面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-brunner-ch18",
+   "title": "弗雷夫雨果·布鲁内尔",
+   "description": "1886—1928 年，雕塑艺术家梅尼协会会员；把立体主义的切面手法用于平面项目——梅尼协会展览的目录页与一家酒吧的海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vratislav Hugo Brunner, 1886—1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "弗雷夫雨果·布鲁内尔（Vratislav Hugo Brunner, 1886—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "弗雷夫雨果·布鲁内尔（Vratislav Hugo Brunner, 1886—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；梅尼协会会员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "是雕塑艺术家梅尼协会（Manes Association of Plastic Artists）的会员"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "梅尼协会展览目录页；酒吧海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "在几个平面项目，梅尼协会展览的目录页以及一家酒吧的海报中采用了切面"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "梅尼协会（雕塑艺术家协会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "是雕塑艺术家梅尼协会（Manes Association of Plastic Artists）的会员"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其书籍设计与作品年份",
+     "state": "not_found",
+     "scope": "作品年份与书籍设计本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "在几个平面项目"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "切面从建筑转到目录页与海报，说明捷克路线真正的落点是印刷品。",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,774 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-26",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-cranbrook-baermann-report-1941-ch28",
+   "title": "贝尔曼1941年克兰布鲁克学院评估报告",
+   "description": "1941年沙里宁邀请贝尔曼领导新工业设计系并评估学院；其严格课程体系建议受到抵触，改革与汽车设计系计划均告失败。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "1941年，沙里宁从帕萨迪纳邀请沃尔特·贝尔曼领导新建立的工业设计系"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1941年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "1941年，沙里宁从帕萨迪纳邀请沃尔特·贝尔曼领导新建立的工业设计系"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "贝尔曼被要求就学院现在和未来准备报告，提出最大成绩来自成就卓越教师与学徒式学生的关系，觉得氛围\"浪漫\"，建议为本科、研究生及大专项目设置严格课程体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "贝尔曼被要求就克兰布鲁克学院的现在和未来准备一份报告"
+      },
+      {
+       "block": "S0322",
+       "quote": "贝尔曼提出学校最大的成绩来自成就卓越的教师和他们学徒式的学生之间的关系"
+      },
+      {
+       "block": "S0322",
+       "quote": "他觉得这种氛围非常“浪漫”，并建议为本科、研究生以及大专项目设置一套严格的课程体系"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "建议受到很大抵触，贝尔曼短期任教后离开并在华盛顿国防办公室任职；与戈登·布厄瑞格商议创办汽车设计系、使学院靠近底特律汽车制造商的计划也化为泡影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "他的建议受到了很大抵触，他在克兰布鲁克短期任教后离开，在华盛顿的国防办公室找到了一份工作"
+      },
+      {
+       "block": "S0322",
+       "quote": "与汽车设计师戈登·布厄瑞格（Gordon Buehrig）商议创办汽车设计系，使克兰布鲁克学院靠近底特律的汽车制造商的计划也化为泡影"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记报告全文",
+     "state": "not_found",
+     "scope": "报告全文未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "贝尔曼被要求就克兰布鲁克学院的现在和未来准备一份报告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示师徒式社区与体系化课程之间的张力。",
+   "questions": "报告全文需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-eero-saarinen-ch28",
+   "title": "埃罗·沙里宁（Eero Saarinen）",
+   "description": "沙里宁之子，曾在克兰布鲁克学习并任教，与查尔斯·埃姆斯共获 MOMA\"有机家居设计\"竞赛一等奖。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eero Saarinen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "沙里宁的儿子埃罗（Eero, 1910—1961）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "克兰布鲁克教师；设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "一些曾经在克兰布鲁克学习过的学生，20世纪30年代开始在这里任教，其中包括沙里宁的儿子埃罗"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与查尔斯·埃姆斯一起获得MOMA\"有机家居设计\"竞赛一等奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "埃姆斯和埃罗·沙里宁一起获得了MOMA（现代艺术博物馆）“有机家居设计”竞赛一等奖"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1910—1961",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "沙里宁的儿子埃罗（Eero, 1910—1961）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整建筑作品",
+     "state": "not_found",
+     "scope": "完整建筑作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "他也曾在克兰布鲁克学院教授工业设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是克兰布鲁克第二代中连接建筑与家具的关键人物。",
+   "questions": "完整建筑作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-charles-eames-ch28",
+   "title": "查尔斯·埃姆斯（Charles Eames）",
+   "description": "曾在克兰布鲁克教授工业设计，与埃罗·沙里宁共获 MOMA\"有机家居设计\"竞赛一等奖。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Eames",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "查尔斯·埃姆斯（Charles Eames, 1907—1978）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "克兰布鲁克工业设计教师；设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "他也曾在克兰布鲁克学院教授工业设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与埃罗·沙里宁一起获得MOMA\"有机家居设计\"竞赛一等奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "埃姆斯和埃罗·沙里宁一起获得了MOMA（现代艺术博物馆）“有机家居设计”竞赛一等奖"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1978",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "查尔斯·埃姆斯（Charles Eames, 1907—1978）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整家具作品",
+     "state": "not_found",
+     "scope": "完整家具作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "查尔斯·埃姆斯（Charles Eames, 1907—1978）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的获奖作品是克兰布鲁克方式首次集中亮相。",
+   "questions": "完整家具作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-ray-kaiser-eames-ch28",
+   "title": "蕾·恺撒·埃姆斯（Ray Kaiser Eames）",
+   "description": "曾在克兰布鲁克学习并于20世纪30年代开始在这里任教的设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ray Kaiser Eames",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "蕾·恺撒·埃姆斯（Ray Kaiser Eames, 1912—1988）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "曾在克兰布鲁克学习并任教的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "一些曾经在克兰布鲁克学习过的学生，20世纪30年代开始在这里任教"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未在此处列举其具体作品",
+     "state": "not_found",
+     "scope": "具体作品未见于本章此处",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "蕾·恺撒·埃姆斯（Ray Kaiser Eames, 1912—1988）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1912—1988",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "蕾·恺撒·埃姆斯（Ray Kaiser Eames, 1912—1988）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未在此处记其研究边界",
+     "state": "not_found",
+     "scope": "研究边界未见于本章此处",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "蕾·恺撒·埃姆斯（Ray Kaiser Eames, 1912—1988）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是克兰布鲁克第二代设计师群的成员。",
+   "questions": "具体作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-harry-bertoia-ch28",
+   "title": "哈里·贝尔托亚（Harry Bertoia）",
+   "description": "克兰布鲁克学生时期即负责管理银和金属车间，其项目与其他车间一样出色。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Harry Bertoia",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "哈里·贝尔托亚（Harry Bertoia, 1915—1978）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "银和金属车间管理者；设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "贝尔托亚还是学生的时候，就负责管理银和金属车间"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "学生时期负责管理银和金属车间，该车间项目与其他车间一样出色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "贝尔托亚还是学生的时候，就负责管理银和金属车间，这个车间的项目和其他车间一样出色"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1915—1978",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "哈里·贝尔托亚（Harry Bertoia, 1915—1978）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体金属作品",
+     "state": "not_found",
+     "scope": "具体金属作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "哈里·贝尔托亚（Harry Bertoia, 1915—1978）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现工作车间由学生自主管理的克兰布鲁克模式。",
+   "questions": "具体金属作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-pipsan-swanson-ch28",
+   "title": "皮普姗·斯旺森（Pipsan Swanson）",
+   "description": "沙里宁之女，曾在克兰布鲁克学习并任教，培养家具设计的学生。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pipsan Swanson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "他的女儿皮普姗·斯旺森（Pipsan Swanson, 1905—1979）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "克兰布鲁克教师；家具设计教学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "皮普姗·斯旺森培养家具设计的学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "培养家具设计的学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "皮普姗·斯旺森培养家具设计的学生"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1905—1979",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "他的女儿皮普姗·斯旺森（Pipsan Swanson, 1905—1979）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体家具作品",
+     "state": "not_found",
+     "scope": "具体家具作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "皮普姗·斯旺森培养家具设计的学生"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她延续了沙里宁家族在克兰布鲁克的教学角色。",
+   "questions": "具体家具作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-harry-weese-ch28",
+   "title": "哈利·威斯（Harry Weese）",
+   "description": "曾在克兰布鲁克学习并任教，其家具在1941年\"有机家居设计展\"展出。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Harry Weese",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "哈利·威斯（Harry Weese, 1915—1998）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "曾在克兰布鲁克学习并任教的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "一些曾经在克兰布鲁克学习过的学生，20世纪30年代开始在这里任教"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "其家具在1941年\"有机家居设计展\"展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在现代艺术博物馆1941年“有机家居设计展”上展出的令人印象深刻的作品中"
+      },
+      {
+       "block": "S0324",
+       "quote": "哈利·威斯和本杰明·鲍德温的家具"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1915—1998",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "哈利·威斯（Harry Weese, 1915—1998）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品",
+     "state": "not_found",
+     "scope": "完整作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "哈利·威斯（Harry Weese, 1915—1998）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是克兰布鲁克家具脉络在战后延续的代表。",
+   "questions": "完整作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-benjamin-baldwin-ch28",
+   "title": "本杰明·鲍德温（Benjamin Baldwin）",
+   "description": "曾在克兰布鲁克学习并任教，其家具在1941年\"有机家居设计展\"展出。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Benjamin Baldwin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "本杰明·鲍德温（Benjamin Baldwin, 1913—1993）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "曾在克兰布鲁克学习并任教的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "一些曾经在克兰布鲁克学习过的学生，20世纪30年代开始在这里任教"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "其家具在1941年\"有机家居设计展\"展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在现代艺术博物馆1941年“有机家居设计展”上展出的令人印象深刻的作品中"
+      },
+      {
+       "block": "S0324",
+       "quote": "哈利·威斯和本杰明·鲍德温的家具"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1913—1993",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "本杰明·鲍德温（Benjamin Baldwin, 1913—1993）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品",
+     "state": "not_found",
+     "scope": "完整作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "本杰明·鲍德温（Benjamin Baldwin, 1913—1993）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与威斯一同代表克兰布鲁克家具的展览成果。",
+   "questions": "完整作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-moma-organic-home-design-1941-ch28",
+   "title": "现代艺术博物馆1941年\"有机家居设计展\"",
+   "description": "MOMA 举办的展览与配套竞赛，克兰布鲁克学生、前学生和教师的作品集中亮相。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在现代艺术博物馆1941年“有机家居设计展”上展出"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1941年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "现代艺术博物馆1941年“有机家居设计展”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "克兰布鲁克的学生、前学生和教师设计的作品参展；MOMA 并举办\"有机家居设计\"竞赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "克兰布鲁克方式的力量首先表现在克兰布鲁克的学生、前学生和教师设计的在现代艺术博物馆1941年“有机家居设计展”上展出的令人印象深刻的作品中"
+      },
+      {
+       "block": "S0323",
+       "quote": "获得了MOMA（现代艺术博物馆）“有机家居设计”竞赛一等奖"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "展出查尔斯·埃姆斯与埃罗·沙里宁的获奖作品、哈利·威斯与本杰明·鲍德温的家具以及玛丽安·斯特伦格尔的编织作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "其中包括查尔斯·埃姆斯和埃罗·沙里宁的获奖作品、哈利·威斯和本杰明·鲍德温的家具以及玛丽安·斯特伦格尔的编织作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记全部参展作品",
+     "state": "not_found",
+     "scope": "全部参展作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "令人印象深刻的作品中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是克兰布鲁克方式获得全国性认可的起点。",
+   "questions": "全部参展作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cranbrook-craft-technology-ch28",
+   "title": "克兰布鲁克的工艺与技术并重理念",
+   "description": "植根艺术与手工艺传统、经过现代斯堪的纳维亚感性过滤；学生对工艺充满感情又尊重技术，热衷材料实验。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "克兰布鲁克社区植根于对艺术和手工艺传统的强烈认同，又经过现代斯堪的纳维亚感性的过滤；学生对工艺充满感情、尊重技术，热衷实验各种材料与重大突破，尤其在家具设计方面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "克兰布鲁克社区植根于对艺术和手工艺传统的强烈认同，又经过现代斯堪的纳维亚的感性的过滤"
+      },
+      {
+       "block": "S0324",
+       "quote": "他们对工艺充满感情，并且尊重技术，热衷于实验各种材料和重大突破，尤其在家具设计方面"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "许多纽约移民现代主义设计师来自德国、奥地利或匈牙利，从这些国家的现代工艺美术运动中吸取理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "同时，许多纽约的移民现代主义设计师来自德国、奥地利或匈牙利，他们从这些国家的现代工艺美术运动中吸取了理念"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "战前学院与美国产业界联系较少，但20世纪30年代末在这里学习的学生后来为美国设计带来重要的新方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "虽然，战前学院与美国产业界的联系较少，但20世纪30年代末，在这里学习的学生后来为美国设计带来了重要的新方法"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该理念的正式宣言",
+     "state": "not_found",
+     "scope": "正式宣言未见于本章",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "克兰布鲁克方式的力量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释了克兰布鲁克与纽约移民现代主义的气质差异。",
+   "questions": "正式宣言需另查。"
+  }
+ ]
+}

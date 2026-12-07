@@ -1,0 +1,1515 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-filippo-marinetti-ch27",
+   "title": "菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）",
+   "description": "未来主义奠基者、诗人；一战后成为法西斯运动中央委员会成员，资助未来主义展但对政治权力保持距离。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Filippo Tommaso Marinetti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "墨索里尼和未来主义的奠基者菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）来往甚密"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；未来主义奠基者；法西斯运动中央委员会成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "未来主义的奠基者菲利波·托马索·马里内蒂"
+      },
+      {
+       "block": "S0033",
+       "quote": "战后，马里内蒂成为法西斯运动中央委员会的成 员"
+      },
+      {
+       "block": "S0033",
+       "quote": "但与政治家相比，他更是一位诗人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1919年第一届战后未来主义展（获墨索里尼资助）；《自由的未来主义的诗》；1929年「飞行绘画」展；1938年《未来主义陶瓷宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "墨索里尼资助了1919年第一届战后未来主义展"
+      },
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1919年出版了他的著作《自由的未来主义的诗》（Les Mots en Liberté Futuriste）"
+      },
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1929年确实举办了一场新的未来主义的宣言——“飞行绘画”展（Aeropittura）"
+      },
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《自由的未来主义的诗》（1919）；《未来主义陶瓷宣言》（1938）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1919年出版了他的著作《自由的未来主义的诗》（Les Mots en Liberté Futuriste）"
+      },
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "对变革的极端渴望与墨索里尼务实而有策略的方式形成矛盾；被容忍但远离政治或文化权力位置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他对变革的极端渴望很快与墨索里尼务实而有策略的方式形成了矛盾"
+      },
+      {
+       "block": "S0033",
+       "quote": "但让他们远离政治或文化上的权力位置"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整著作目录",
+     "state": "not_found",
+     "scope": "生卒年与完整著作目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "未来主义的奠基者菲利波·托马索·马里内蒂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是未来主义与法西斯复杂关系的中心人物。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-second-futurism-ch27",
+   "title": "第二未来主义运动",
+   "description": "一战后马里内蒂招募新成员形成的后期未来主义，与战前先锋运动相区别，作品数量不多但同样激进。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "movement",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "他们属于后来所称的“第二未来主义运动”，以区别于早期的那场广受争议的先锋派艺术运动"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "第一次世界大战之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "第一次世界大战前，墨索里尼和未来主义的奠基者菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）来往甚密"
+      },
+      {
+       "block": "S0034",
+       "quote": "马里内蒂战后一直为未来主义运动招募新成员"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "艺术家、设计师和建筑师创造的新作品，尽管数量不多，但与战前绘画、建筑画和印刷作品一样激进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "这些在这一时期自称为未来主义者的艺术家、设计师和建筑师创造了一些新作品，尽管数量不多，但和波丘尼（Boccioni）、卡拉（Carra）、巴拉（Balla）战前的绘画，圣·艾利亚（Sant'Elia）的建筑画或马里内蒂（Marinetti）和阿德格·索菲斯（Ardengo Soffici）最早的印刷作品一样激进"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "马里内蒂；巴拉；德佩罗；奥比索拉；普拉蒂尼；帕纳吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂战后一直为未来主义运动招募新成员"
+      },
+      {
+       "block": "S0035",
+       "quote": "贾科莫·巴拉(Giacomo Balla, 1871—1958)和福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）"
+      },
+      {
+       "block": "S0050",
+       "quote": "维尼西奥·帕拉蒂尼（Vinicio Paladini, 1902—1971）和伊沃·帕纳吉（Ivo Pannaggi, 1901—1981）"
+      }
+     ]
+    },
+    {
+     "key": "contested_boundaries",
+     "value": "很难说未来主义都倾向法西斯主义；一些人与国家项目合作，另一些与法西斯政党并无联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "因此，我们很难说未来主义都倾向法西斯主义"
+      },
+      {
+       "block": "S0058",
+       "quote": "虽然马里内蒂在整个20世纪30年代都与墨索里尼 保持联系，但其他未来主义者与法西斯政党并无联系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出第二未来主义的完整成员名单",
+     "state": "not_found",
+     "scope": "完整成员名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂战后一直为未来主义运动招募新成员"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是理解战前先锋派如何在法西斯时期转型的关键概念。",
+   "questions": "成员名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-aeropittura-ch27",
+   "title": "飞行绘画（Aeropittura）",
+   "description": "马里内蒂 1929 年发起的未来主义新宣言，展出与航空相关的绘画和雕塑，呼应法西斯对飞行的兴趣。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "与航空相关的绘画和雕塑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "展出一些与航空相关的绘画和雕塑"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "「飞行绘画」展（Aeropittura）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1929年确实举办了一场新的未来主义的宣言——“飞行绘画”展（Aeropittura）"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1929年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1929年确实举办了一场新的未来主义的宣言——“飞行绘画”展（Aeropittura）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1929年确实举办了一场新的未来主义的宣言"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "未来主义对飞机和飞翔的兴趣与法西斯对飞行的兴趣如出一辙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "未来主义对飞机和飞翔的兴趣与法西斯对飞行的兴趣如出一辙"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1923年组建航空航天部，将军事和民用航空合并；1926年担任航空部长的伊塔诺·巴尔博在1933年带领24架意大利S-55飞机完成罗马到芝加哥「世纪成就展」的往返飞行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "意大利1923年组建了航空航天部，将军事和民用航空合并在一起，成为英国之后第二个这么做的国家"
+      },
+      {
+       "block": "S0034",
+       "quote": "1926年担任航空部长的伊塔诺·巴尔博（Italo Balbo），在1933年完成了一场惊人的壮举，他带领24架意大利S-55飞机，完成了从罗马到伊利诺伊州芝加哥“世纪成就展”的往返飞行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记「飞行绘画」宣言的原文条款",
+     "state": "not_found",
+     "scope": "宣言条款未见于本章",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "马里内蒂在1929年确实举办了一场新的未来主义的宣言"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它连接了未来主义美学与法西斯航空宣传。",
+   "questions": "宣言原文需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-italo-balbo-ch27",
+   "title": "伊塔诺·巴尔博（Italo Balbo）",
+   "description": "1926 年任航空部长；1933 年率 24 架萨沃亚-马尔凯蒂 S-55 飞机从罗马飞往芝加哥，成为法西斯现代化象征。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Italo Balbo",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "1926年担任航空部长的伊塔诺·巴尔博（Italo Balbo）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空部长；飞行员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "1926年担任航空部长的伊塔诺·巴尔博（Italo Balbo）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1933年带领24架意大利S-55飞机，完成从罗马到芝加哥「世纪成就展」的往返飞行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "1933年完成了一场惊人的壮举，他带领24架意大利S-55飞机，完成了从罗马到伊利诺伊州芝加哥“世纪成就展”的往返飞行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整履历",
+     "state": "not_found",
+     "scope": "生卒年与履历未见于本章",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "1926年担任航空部长的伊塔诺·巴尔博（Italo Balbo）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的跨洋飞行是法西斯政权技术宣传的标志性事件。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-futurist-reconstruction-manifesto-ch27",
+   "title": "《世界的未来主义重建》宣言",
+   "description": "1915 年巴拉与德佩罗撰写的宣言，呼吁创造适应动态世界的新物品，成为未来主义手工物品的宣言基础。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "去创造适应一个动态世界的新物品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "其中他们呼吁去创造适应一个动态世界的新物品"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "《世界的未来主义重建》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "1915年，贾科莫·巴拉(Giacomo Balla, 1871—1958)和福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）撰写了一份宣言《世界的未来主义重建》"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1915年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "1915年，贾科莫·巴拉(Giacomo Balla, 1871—1958)和福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）撰写了一份宣言《世界的未来主义重建》"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "贾科莫·巴拉；福尔图纳托·德佩罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "贾科莫·巴拉(Giacomo Balla, 1871—1958)和福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）撰写了一份宣言"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "空中音乐会；可变形服装；轮转影印塑料噪声喷泉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "观看一架飞机起飞可能得到一场空中音乐会；改变环境的需要可能引出可变形服装的创意；将速度和噪声组合起来可能产生轮转影印塑料噪声喷泉的想法"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "这些作品并不实际，但它们代表了一种适应新现代环境的可能性的视角",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "虽然这些作品并不实际，但它们代表了一种适应新现代环境的可能性的视角"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未引宣言全文",
+     "state": "not_found",
+     "scope": "宣言全文未见于本章",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "撰写了一份宣言《世界的未来主义重建》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是未来主义从平面转向物品设计的关键文本。",
+   "questions": "宣言全文需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-giacomo-balla-ch27",
+   "title": "贾科莫·巴拉（Giacomo Balla）",
+   "description": "未来主义核心人物，1915—1920 年绘制大量带图案的台灯、地毯、靠垫、扇子与瓷砖草图，制作木屏风、椅子和梳妆台。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giacomo Balla",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "贾科莫·巴拉(Giacomo Balla, 1871—1958)"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1871—1958",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "贾科莫·巴拉(Giacomo Balla, 1871—1958)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "未来主义艺术家；设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "他用木质飞机组成巨大的花朵和植物，来强调他和德佩罗的“人造景观”的概念"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1915—1920年台灯与灯罩、地毯、靠垫、扇子、瓷砖草图；木质屏风、椅子和梳妆台；1928年一套彩色咖啡器皿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "1915年到1920年间，巴拉绘制了许多草图，包括带图案的台灯和灯罩、地毯、靠垫、扇子和瓷砖"
+      },
+      {
+       "block": "S0036",
+       "quote": "他制作了木质屏风、椅子和梳妆台，上面有色彩鲜亮的弧形和带角度的图形"
+      },
+      {
+       "block": "S0039",
+       "quote": "包括1928年的一套彩色咖啡器皿（彩图37）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其美学中心是对运动、速度和力量线的兴趣；未来主义装饰器物对商品设计影响甚微",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "他们美学的中心是对运动、速度和力量线的兴趣，这让他们创造了大量新奇的作品"
+      },
+      {
+       "block": "S0048",
+       "quote": "未来主义装饰器物具有非凡的美学趣味，但对商品设计影响甚微"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品清单",
+     "state": "not_found",
+     "scope": "作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "巴拉绘制了许多草图"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是从未来主义绘画转向物品设计的代表。",
+   "questions": "需另查其完整作品目录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fortunato-depero-ch27",
+   "title": "福尔图纳托·德佩罗（Fortunato Depero）",
+   "description": "未来主义最活跃的设计师之一，创办「德佩罗艺术之家」，设计家具、玩具、挂毯与广告，并以「字体建筑」闻名。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fortunato Depero",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "未来主义设计师；广告艺术家；插画家；展览设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "德佩罗在法西斯时期是这两者中比较活跃的一位"
+      },
+      {
+       "block": "S0040",
+       "quote": "他还充当了广告艺术家和插画家，与许多客户开展合作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1919年创办「德佩罗艺术之家」；罗马「魔鬼酒店」三个主题房间；1927年《德佩罗未来主义》；1927年蒙扎双年展出版社展厅；1932年《未来主义公共艺术的宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1919年在他的家乡——罗韦雷托，他创办了他的“德佩罗艺术之家”"
+      },
+      {
+       "block": "S0040",
+       "quote": "特别著名的是他为罗马的“魔鬼酒店”所做的狂野的装饰设计"
+      },
+      {
+       "block": "S0040",
+       "quote": "1927年，德佩罗和一位飞行员和未来主义者费德勒·阿扎瑞（1895—1930）合作，出版了一本他的广告平面设计的著作《德佩罗未来主义》"
+      },
+      {
+       "block": "S0043",
+       "quote": "德佩罗最耗费心力的广告项目是1927年为贝斯提尼、图米内利和特里尔（Bestetti, Tuminelli & Treves）出版社设计的展厅"
+      },
+      {
+       "block": "S0040",
+       "quote": "1932年他出版了新书《未来主义公共艺术的宣言》"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "堪培利公司（Campari）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "特别是生产开胃酒和其他饮料的堪培利公司（Campari），他为他们设计了许多使用抽象形象和装饰的古怪广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品清单",
+     "state": "not_found",
+     "scope": "作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "德佩罗最耗费心力的广告项目"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是未来主义广告与「字体建筑」的主要实践者。",
+   "questions": "需另查其完整作品目录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-depero-casa-darte-ch27",
+   "title": "德佩罗艺术之家（Casa d'Arte Depero）",
+   "description": "德佩罗 1919 年在罗韦雷托创办的手工工坊，模仿巴拉的「艺术之家」，制作家具、玩具、挂毯、枕头和衣服。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "德佩罗艺术之家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1919年在他的家乡——罗韦雷托，他创办了他的“德佩罗艺术之家”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1919年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1919年在他的家乡——罗韦雷托，他创办了他的“德佩罗艺术之家”"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "罗韦雷托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1919年在他的家乡——罗韦雷托"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "福尔图纳托·德佩罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "他创办了他的“德佩罗艺术之家”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "一次性或使用次数有限的家具、玩具、挂毯、枕头和衣服",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "德佩罗设计一次性或使用次数有限的家具、玩具、挂毯、枕头和衣服"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "他的妻子带领一小队妇女编织挂毯和织物、缝纫衣服和枕头；另一队男人制作家具和主要为木质的玩具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "他的妻子带领一小队妇女，编织挂毯和织物。她们也缝纫衣服和枕头，在上面绣上德佩罗的设计。另一队男人制作家具和主要为木质的玩具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其存续时间与雇员规模",
+     "state": "not_found",
+     "scope": "存续时间与规模未见于本章",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "他创办了他的“德佩罗艺术之家”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现未来主义「手工制作动态物品」的矛盾实践。",
+   "questions": "存续时间需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "source_document",
+   "id": "publication-depero-futurista-ch27",
+   "title": "《德佩罗未来主义》（Depero Futurista）",
+   "description": "德佩罗与费德勒·阿扎瑞 1927 年出版的广告平面设计著作，用两颗螺钉和螺母装订，以实物形式表达未来主义理念。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《德佩罗未来主义》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "出版了一本他的广告平面设计的著作《德佩罗未来主义》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "广告平面设计著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "出版了一本他的广告平面设计的著作《德佩罗未来主义》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "1927年，德佩罗和一位飞行员和未来主义者费德勒·阿扎瑞（1895—1930）合作"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "福尔图纳托·德佩罗；费德勒·阿扎瑞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "德佩罗和一位飞行员和未来主义者费德勒·阿扎瑞（1895—1930）合作，出版了一本他的广告平面设计的著作"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "没有采用普通装订，页面和封面用两颗螺钉和螺母订起来，将这本书的未来主义理念以实物的形式表达出来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "这本书没 有采用普通装订，页面和封面用两颗螺钉和螺母订起来，将这本书的未来主义理念以实物的形式表达出来（图27.03）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其印量与再版情况",
+     "state": "not_found",
+     "scope": "印量与再版未见于本章",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "出版了一本他的广告平面设计的著作《德佩罗未来主义》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是未来主义书籍设计把「物体化」推向极端的代表。",
+   "questions": "印量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-typographic-architecture-ch27",
+   "title": "德佩罗的「字体建筑」概念",
+   "description": "把巨大的三维字母贴到建筑立面与柱子、展架上的做法，将建筑与广告牌结合，源自未来主义「动态物体」理念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "是德佩罗所称的“字体建筑”的典型例子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "是德佩罗所称的“字体建筑”的典型例子"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "福尔图纳托·德佩罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "德佩罗所称的“字体建筑”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1927年为贝斯提尼、图米内利和特里尔出版社设计的蒙扎展厅；巨大的三维字母拼出出版社名字；建筑每侧都有字母组成的柱子；展架形状也像巨大字母；1932年里贝拉和德尔·瑞兹为法西斯革命展设计的主立面受其影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "这个小建筑上贴着巨大的三维字母，拼出出版社的名字"
+      },
+      {
+       "block": "S0043",
+       "quote": "建筑的每一侧都有字母组成的柱子，重复立面上的字母（图27.04）"
+      },
+      {
+       "block": "S0043",
+       "quote": "德佩罗在建筑内继续使用字体的建筑 方式，展架的形状也像是巨大的字母"
+      },
+      {
+       "block": "S0043",
+       "quote": "蒙扎展厅却似乎影响了后来为法西斯政府设计的一些建筑，它们的立面上使用了巨大三维字母"
+      },
+      {
+       "block": "S0043",
+       "quote": "1927年为贝斯提尼、图米内利和特里尔（Bestetti, Tuminelli & Treves）出版社设计的展厅"
+      },
+      {
+       "block": "S0027",
+       "quote": "1932年在罗马举办的“法西斯革命展”"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "这种建筑和广告牌的组合与他和巴拉1915年在《世界的未来主义重建》中倡导的“动态物体”相关",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "这种建筑和广告牌的组合与他和巴拉1915年在《世界的未来主义重建》中倡导的“动态物体”相关"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "德佩罗也曾探索将三维形态用在绘画和广告插图上，作为一种使它们更加动态的方式；这种技巧也常常在许多法西斯海报和杂志封面上看到",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "德佩罗也曾探索将三维形态用在绘画和广告插图上，作为一种使它们更加动态的方式"
+      },
+      {
+       "block": "S0043",
+       "quote": "这种技巧也常常在许多法西斯海报和杂志封面上看到"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这一术语的系统理论文本",
+     "state": "not_found",
+     "scope": "系统理论文本未见于本章",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "是德佩罗所称的“字体建筑”的典型例子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是未来主义字体实验通向法西斯展览语言的桥梁。",
+   "questions": "术语理论文本需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "building-bestetti-exhibition-pavilion-ch27",
+   "title": "贝斯提尼、图米内利和特里尔出版社展厅",
+   "description": "德佩罗 1927 年为第 3 届蒙扎双年展设计的小型建筑，外立面和展架均由巨大三维字母构成。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "贝斯提尼、图米内利和特里尔出版社展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "德佩罗最耗费心力的广告项目是1927年为贝斯提尼、图米内利和特里尔（Bestetti, Tuminelli & Treves）出版社设计的展厅"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "它是为了第3届蒙扎双年展而建造的"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "蒙扎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "它是为了第3届蒙扎双年展而建造的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "福尔图纳托·德佩罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "德佩罗最耗费心力的广告项目是1927年为贝斯提尼、图米内利和特里尔（Bestetti, Tuminelli & Treves）出版社设计的展厅"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "这个小建筑上贴着巨大的三维字母，拼出出版社的名字；建筑的每一侧都有字母组成的柱子；展架的形状也像是巨大的字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "这个小建筑上贴着巨大的三维字母，拼出出版社的名字"
+      },
+      {
+       "block": "S0043",
+       "quote": "建筑的每一侧都有字母组成的柱子，重复立面上的字母（图27.04）"
+      },
+      {
+       "block": "S0043",
+       "quote": "德佩罗在建筑内继续使用字体的建筑 方式，展架的形状也像是巨大的字母"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与现存状况",
+     "state": "not_found",
+     "scope": "尺寸与现存状况未见于本章",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "这个小建筑上贴着巨大的三维字母，拼出出版社的名字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是「字体建筑」概念最完整的实物例证。",
+   "questions": "现存状况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-pippo-rizzo-ch27",
+   "title": "皮波·里佐（Pippo Rizzo）",
+   "description": "将未来主义理念带到西西里巴勒莫的设计师，在「艺术之家」组织团队制作家具、装饰品、时装和广告。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pippo Rizzo",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "其中有皮波·里佐（1897—1934）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—1934",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "皮波·里佐（1897—1934）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "未来主义设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "其他未来主义者 建立了工作室制作各种手工物品和广告"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在巴勒莫「艺术之家」制作家具、装饰品、时装设计和广告；1923—1930年作品在蒙扎和米兰装饰艺术展展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他将未来主义的理念往南带去了西西里的巴勒莫"
+      },
+      {
+       "block": "S0044",
+       "quote": "在他自己的“艺术之家”，里佐组织了一支团队制作家具和其他装饰品，也做一些时装设计和广告"
+      },
+      {
+       "block": "S0044",
+       "quote": "从1923年到1930年之间，这个工作室的作品不仅在本地，也在蒙扎和米兰的一些大型装饰艺术和设计展上展出"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品清单",
+     "state": "not_found",
+     "scope": "作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "皮波·里佐（1897—1934）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他显示未来主义手工工坊模式向意大利南部的扩散。",
+   "questions": "生卒年与作品清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-tullio-dorbisola-ch27",
+   "title": "图立诺·D.奥比索拉",
+   "description": "诗人、辩论家和艺术家，在马佐蒂之家设计制造未来主义陶瓷；创造「航空陶瓷」一词。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "本章未给拉丁字母原文拼写，仅作「图立诺·D.奥比索拉」",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "奥比索拉小镇上，图立诺·D.奥比索拉（1899—1971）在他父亲创建的陶瓷厂“马佐蒂之家”设计和制造未来主义陶瓷作品"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1971",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "图立诺·D.奥比索拉（1899—1971）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷设计师；诗人；辩论家；艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "奥比索拉，既是一位诗人和辩论家，又是艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "弧形花瓶、未来主义盘子、花朵开胃菜盘、抛射体花瓶、电「糖果」；1938年《未来主义陶瓷宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他给它们起了一些奇怪的名字，例如弧形花瓶、未来主义盘子、花朵开胃菜盘、抛射体花瓶以及电“糖果”（图27.05）"
+      },
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "1938年与马里内蒂合著《未来主义陶瓷宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给其拉丁字母原文拼写",
+     "state": "not_found",
+     "scope": "原文拼写未见于本章",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "图立诺·D.奥比索拉（1899—1971）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是未来主义陶瓷与「航空陶瓷」概念的提出者。",
+   "questions": "原文拼写需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-mazzotti-casa-darte-ch27",
+   "title": "马佐蒂之家",
+   "description": "奥比索拉父亲创建的陶瓷厂，后成为未来主义陶瓷生产基地，邀请多位未来主义设计师设计可生产的陶瓷制品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "马佐蒂之家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在他父亲创建的陶瓷厂“马佐蒂之家”设计和制造未来主义陶瓷作品"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "奥比索拉小镇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "奥比索拉小镇上"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "奥比索拉的父亲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在他父亲创建的陶瓷厂“马佐蒂之家”"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "图立诺·D.奥比索拉；米诺·罗索；布鲁诺·莫那；法尔法（维托里奥·奥斯瓦尔多·托马斯尼）；贝妮代塔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "奥比索拉邀请了其他一些未来主义设计师为工厂设计可生产的陶瓷制品"
+      },
+      {
+       "block": "S0045",
+       "quote": "其中包括雕塑家米诺·罗索（1904—1963）；布鲁诺·莫那（1907—1998）；法尔法（Farfa）"
+      },
+      {
+       "block": "S0045",
+       "quote": "以及马里内蒂的妻子贝妮代塔（Benedetta, 1897—1977），她设计“壁画装饰盘”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "未来主义陶瓷制品；部分装饰着飞机图案，被称为「飞机未来主义者」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "马佐蒂工厂制造的一些未来主义陶瓷制品装饰着飞机的图案，因此人们将他们称为“飞机未来主义者”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与产量",
+     "state": "not_found",
+     "scope": "创立年份与产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在他父亲创建的陶瓷厂“马佐蒂之家”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是未来主义理念进入可生产陶瓷设计的少数案例。",
+   "questions": "产量与年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "object_type",
+   "role": "subject",
+   "id": "term-aeroceramics-ch27",
+   "title": "航空陶瓷（aeroceramics）",
+   "description": "奥比索拉创造的词语，指马佐蒂工厂生产的、装饰飞机图案的未来主义陶瓷制品。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "aeroceramics",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他创造了“航空陶瓷”（aeroceramics）这个词语"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "航空陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他创造了“航空陶瓷”（aeroceramics）这个词语"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "object_type",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "马佐蒂工厂制造的一些未来主义陶瓷制品装饰着飞机的图案"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "装饰飞机图案的未来主义陶瓷制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "马佐蒂工厂制造的一些未来主义陶瓷制品装饰着飞机的图案，因此人们将他们称为“飞机未来主义者”"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "由奥比索拉创造，与1938年《未来主义陶瓷宣言》相联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他创造了“航空陶瓷”（aeroceramics）这个词语，1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出该词更早用例",
+     "state": "not_found",
+     "scope": "更早用例未见于本章",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他创造了“航空陶瓷”（aeroceramics）这个词语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标定了未来主义对航空意象的陶瓷化转译。",
+   "questions": "更早用例需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "source_document",
+   "id": "publication-futurist-ceramics-manifesto-ch27",
+   "title": "《未来主义陶瓷宣言》",
+   "description": "奥比索拉与马里内蒂 1938 年出版的宣言，挑战塞夫尔和威尼斯陶瓷传统及庞蒂的古典理念陶瓷。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《未来主义陶瓷宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "宣言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1938年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "图立诺·D.奥比索拉；菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1938年他和马里内蒂一起出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "试图以他的作品挑战更传统的塞夫尔和威尼斯陶瓷，以及由设计师吉奥·庞蒂为理查德-吉诺里陶瓷公司设计的基于古典理念的意大利陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他试图以他的作品挑战更传统的塞夫尔和威尼斯陶瓷，以及更贴近家居生活的、由设计师吉奥·庞蒂为理查德·吉诺瑞陶瓷公司（Richard-Ginori）设计的基于古典理念的意大利陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未引宣言全文",
+     "state": "not_found",
+     "scope": "宣言全文未见于本章",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "出版了《未来主义陶瓷宣言》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是未来主义陶瓷的理论声明。",
+   "questions": "宣言全文需另查。"
+  }
+ ]
+}

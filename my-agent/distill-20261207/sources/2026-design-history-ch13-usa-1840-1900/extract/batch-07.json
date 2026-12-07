@@ -1,0 +1,1321 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-elbert-hubbard-ch13",
+   "title": "阿尔伯特·哈伯德",
+   "description": "原肥皂推销员，1894年参观莫里斯的默顿修道院后迷恋工艺美术美学与生活方式，回纽约东奥罗拉仿凯姆斯科特方式手工印刷，1895年创办《非利士人》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Elbert Hubbard（1856—1915年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "阿尔伯特·哈伯德（Elbert Hubbard, 1856—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家；出版者；工艺美术运动推广者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "哈伯德是一位成功的企业家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "东奥罗拉手工艺社群；《非利士人》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "在1895年，他创办了《非利士人》（The Philistine）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其社群与出版事业，不记其著作全目",
+     "state": "inferred",
+     "basis": "来源只作经历简述",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "他以前是肥皂推销员"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "哈伯德把工艺美术运动变成可参观、可购买的生活方式产品，是本章\"商业化\"路径的极端案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-the-philistine-ch13",
+   "title": "《非利士人》",
+   "description": "哈伯德1895年创办，由小众文学杂志演化为其思想传播媒介，把新艺术思想与拉斯金等人的文字调和，通俗易懂地送达全国读者。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Philistine",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "在1895年，他创办了《非利士人》（The Philistine）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与思想杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "这一刊物由一本小众的文学杂志演化成为他自身思想的传播媒介"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "阿尔伯特·哈伯德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他创办了《非利士人》（The Philistine）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1895年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "在1895年，他创办了《非利士人》（The Philistine）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "把新艺术思想与拉斯金等人的文字调和，通俗易懂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "将这些思想与拉斯金等人的文字调和在一起。"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "全国各地的读者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "但它还是将新的艺术思想带给了全国各地的读者们。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与内容取向，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作性质说明",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "这一刊物由一本小众的文学杂志演化成为他自身思想的传播媒介"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-roycroft-ch13",
+   "title": "东奥罗拉手工艺者社群",
+   "description": "哈伯德在纽约东奥罗拉建立的手工艺者与学徒社群，松散仿照阿什比的英国行会；雇员被称为\"皇家佃农\"，生产\"布道\"家具变体、皮革与金属工艺品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "东奥罗拉手工艺者社群（Roycroft）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "19世纪90年代中，具体年份来源未记",
+     "state": "not_found",
+     "scope": "来源只记1894年参观后建立，未记具体成立年",
+     "evidence": []
+    },
+    {
+     "key": "locations",
+     "value": "纽约东奥罗拉，布法罗附近",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "哈伯德回到纽约的东奥罗拉，在布法罗附近。"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "阿尔伯特·哈伯德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "哈伯德建立起手工艺者和学徒的工作社群"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "\"布道\"家具变体；皮革制品；金属工艺品；手工印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "这些被称为皇家佃农的雇员生产出了斯蒂克利的“布道”家具的变体以及一些皮革制品和金属工艺品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其组织方式与产品，不记其财务与劳资细节",
+     "state": "inferred",
+     "basis": "来源只作组织类比",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "它以最为松散的方式仿照了阿什比的英国祁坪凯姆敦的手工艺行会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "东奥罗拉说明美国工艺美术运动的中试规模：既有行会外观，又保持企业式严格管控。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-dard-hunter-ch13",
+   "title": "达得·亨特",
+   "description": "东奥罗拉工匠中设计出众者，被哈伯德派往纽约学习铅条镶嵌玻璃，回来后制造枝形吊灯、壁灯与台灯等固定照明装置，图样含花朵、蜻蜓与自欧洲杂志收集的集合图样。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dard Hunter（1883—1966年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "但达得·亨特（Dard Hunter, 1883—1966年）的设计却十分出众。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；照明器具制作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "哈伯德派亨特去纽约学习铅条镶嵌玻璃的制作。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "枝形吊灯、壁灯与台灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "他开始制造各种固定照明装置，如枝形吊灯、壁灯和台灯（图13.10）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其在东奥罗拉的照明设计，不记其后期造纸研究",
+     "state": "inferred",
+     "basis": "来源只作此段叙述",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "但达得·亨特（Dard Hunter, 1883—1966年）的设计却十分出众。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "亨特是东奥罗拉唯一被点名的出众设计者，其灯具把工艺美术的植物母题带进电气照明。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-dard-hunter-lamp-ch13",
+   "title": "达得·亨特台灯",
+   "description": "亨特在东奥罗拉制作的固定照明装置之一，装饰图样包括花朵、蜻蜓等自然图像，以及从《装饰艺术》《德国艺术与装饰》等欧洲杂志收集的集合图样。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "亨特台灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "图 13.10: 达得·亨特，台灯。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "照明器具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "如枝形吊灯、壁灯和台灯（图13.10）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "达得·亨特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "图 13.10: 达得·亨特，台灯。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铅条镶嵌玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "哈伯德派亨特去纽约学习铅条镶嵌玻璃的制作。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以自然图像与欧洲杂志集合图样作装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "亨特的装饰图样包括自然图像，如花朵和蜻蜓"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "东奥罗拉手工艺者社群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "他开始制造各种固定照明装置"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记图13.10所载台灯，不记亨特其他灯具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "图 13.10: 达得·亨特，台灯。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形制与装饰来源，不记尺寸与存藏",
+     "state": "inferred",
+     "basis": "来源以图注为据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "图 13.10: 达得·亨特，台灯。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-edward-bok-ch13",
+   "title": "爱德华·博克",
+   "description": "《淑女之家杂志》编辑、设计改革家，先在杂志上发起改进美国火车车厢过分华丽装饰的运动，继而呼吁居家装饰改进，发布《有品位和没品位》系列册页。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edward Bok（1863—1930年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "1863—1930年）编辑，这位设计改革家"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "杂志编辑；设计改革家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "这位设计改革家在《淑女之家杂志》成功地发起了一场运动"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《有品位和没品位》系列册页",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其杂志改革与册页，不记其自传",
+     "state": "inferred",
+     "basis": "来源只作改革叙述",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "改进了美国火车车厢的过分华丽的装饰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "博克代表\"通过大众杂志而非工坊\"改造美国品位的路线，与斯蒂克利形成传播方式上的分工。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "manual",
+   "role": "context",
+   "id": "publication-good-taste-bad-taste-ch13",
+   "title": "《有品位和没品位》",
+   "description": "博克在《淑女之家杂志》发布的系列册页，向读者解释为何某些家居设计得好而其他设计得不好；并指派威尔·布拉德利绘制模仿沃塞与司各特风格的室内图。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Good Taste and Bad Taste",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "系列册页",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "爱德华·博克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "这位设计改革家"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未记出版年",
+     "state": "not_found",
+     "scope": "来源只记其在《淑女之家杂志》发布，未记年份",
+     "evidence": []
+    },
+    {
+     "key": "contents",
+     "value": "解释某些家居设计得好而其他设计得不好的原因",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "意在向读者解释为什么某些家居设计得很好而其他的设计得不好。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "威尔·布拉德利绘制的室内图，模仿沃塞与司各特风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "他指派平面设计师威尔·布拉德利（Will Bradley）画了一系列室内图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其性质、内容与插图，不记各册页目次",
+     "state": "inferred",
+     "basis": "来源只作说明",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-mass-magazine-taste-ch13",
+   "title": "大众杂志作为工艺美术趣味的传播渠道",
+   "description": "《美丽的家》与《淑女之家杂志》等大众杂志把工艺美术运动的趣味推向家庭读者，博克以火车车厢装饰与居家装饰的改良运动示范了杂志的议程设置能力。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "大众杂志是工艺美术运动趣味进入家庭的主要渠道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "工艺美术运动的趣味得以推广的另一种方式是大众性杂志"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "爱德华·博克；《美丽的家》《淑女之家杂志》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "先改火车车厢装饰，再推居家装饰，并配系列册页解释优劣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "把工艺美术样式带入中产阶级家庭的日常审美",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "博克钟爱工艺美术运动的样式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记杂志渠道与议程，不记各刊发行量",
+     "state": "inferred",
+     "basis": "来源只作渠道说明",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "工艺美术运动的趣味得以推广的另一种方式是大众性杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-morris-chair-us-ch13",
+   "title": "莫里斯椅（美国大众市场版）",
+   "description": "仿飞利浦·韦伯为莫里斯公司设计的椅子，笨重、有厚重扶手椅腿与斜靠椅背，通常以天鹅绒或皮革包裹，是家具产业卖得最好的商品之一。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "莫里斯椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "人们称之为“莫里斯椅”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "扶手椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "有一种舒适的椅子，人们称之为“莫里斯椅”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "仿飞利浦·韦伯为莫里斯公司所作设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Morris & Co.）设计的一种椅子"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "天鹅绒或皮革包裹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "通常以天鹅绒或皮革来包裹"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "厚重扶手与椅腿，斜靠椅背",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "莫里斯椅是一种笨重的 家具，有厚重的扶手和椅腿以及斜靠的椅背。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以舒适与厚重感复制英国原作的外观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在受工艺美术运动启示，为大众市场生产的家具中，有一种舒适的椅子"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "家具产业卖得最好的商品之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "是家具产业卖得最好的商品之一"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记美国大众市场仿制的莫里斯椅类型，不指认具体厂商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "人们称之为“莫里斯椅”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形制与市场地位，不记专利与产地",
+     "state": "inferred",
+     "basis": "来源只作类型说明",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Morris & Co.）设计的一种椅子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莫里斯椅是本章\"风格被抽离社会理想、只剩外观\"的最佳例证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-tobey-furniture-ch13",
+   "title": "托比家具公司",
+   "description": "芝加哥家具公司，先销售斯蒂克利\"布道\"家具，后推职员泰曼的产品；泰曼自1898年统领装饰部，并在门店设莫里斯纪念室陈列莫里斯公司设计的壁纸、织物、彩色玻璃与家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Tobey Furniture Company（托比家具公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "芝加哥的托比家具公司（Tobey Furniture Company）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未记成立年",
+     "state": "not_found",
+     "scope": "来源只记其销售与人事，未记成立年份",
+     "evidence": []
+    },
+    {
+     "key": "locations",
+     "value": "芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "芝加哥的托比家具公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "\"布道\"家具；泰曼设计的工艺美术风格家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "一开始，托比公司销售了一个批次的古斯塔夫·斯蒂克利设计的“布道”家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产品来源与陈列，不记其经营数据",
+     "state": "inferred",
+     "basis": "来源只作定位说明",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "则试图销售更为货真价实的工艺美术运动风格的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-joseph-twyman-ch13",
+   "title": "约瑟夫·泰曼",
+   "description": "托比公司装饰部主管（1898年起），被视为工艺美术运动理念在美国最杰出的诠释者；与特里格斯同为芝加哥威廉·莫里斯社团创始者，在门店设莫里斯纪念室。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Twyman（1842—1904年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "约瑟夫·泰曼（Joseph Twyman, 1842—1904年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具装饰设计师；部门主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "泰曼自1898年开始统领托比公司的装饰部"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "托比公司的工艺美术风格家具与莫里斯纪念室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "他还在托比公司的门店里设立了莫里斯纪念室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其职位与设计主张，不记其作品目录",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "这是工艺美术运动理念在美国最杰出的诠释者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "泰曼代表\"货真价实\"路线：以陈列与教育而非廉价仿制来销售工艺美术家具。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "lecture_series",
+   "role": "subject",
+   "id": "event-wright-machine-art-speech-ch13",
+   "title": "赖特\"机器的工艺美术\"演讲",
+   "description": "1901年3月6日赖特在霍尔馆对芝加哥工艺美术运动社团所作演讲，堪称开山之作；主张机器若用得好也能创造出极具审美品质的东西，反驳莫里斯对机器的抵触。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "公开演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1901年3月6日",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "这篇 1901 年 3 月 6 日 在霍尔馆对芝加哥工艺美术运动社团所做的演讲堪称开山之作。"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "芝加哥霍尔馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "在霍尔馆对芝加哥工艺美术运动社团所做的演讲"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "芝加哥工艺美术运动社团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "对芝加哥工艺美术运动社团所做的演讲"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "弗兰克·劳埃德·赖特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以机器可创造审美品质为论点，反驳莫里斯对机器的抵触",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "他以此反驳莫里斯对于机器的那种抵触。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "一篇被视为开山之作的演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "堪称开山之作"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "把机器嫁接到以简单替代烦琐的现代美学之上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "而是因为他试图将它嫁接到一种新的现代美学之上，这种美学以简单替代过往风格的烦琐。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记演讲时间、场合与论点，不记其发表版本",
+     "state": "inferred",
+     "basis": "来源只作评述",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "这篇 1901 年 3 月 6 日 在霍尔馆对芝加哥工艺美术运动社团所做的演讲堪称开山之作。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这篇演讲是本章的转折点：把机器从工艺美术运动的敌人改为现代美学的工具。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frank-lloyd-wright-ch13",
+   "title": "弗兰克·劳埃德·赖特",
+   "description": "美国建筑师，1901年作\"机器的工艺美术\"演讲，主张机器可创造审美品质；将室内设计视为统一空间，桌椅、灯具、壁柜与彩色玻璃窗交相辉映。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frank Lloyd Wright（1867—1959年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；家具与室内设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "罗比住宅及其餐厅家具套件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其演讲与住宅室内设计，不记其建筑作品全目",
+     "state": "inferred",
+     "basis": "来源只作相关叙述",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "赖特为其早先设计的许多房屋构思了家具样式。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "赖特把\"统一空间\"的设计方法带入家具，是本章从工艺美术过渡到现代主义的关键人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-wright-machine-aesthetic-ch13",
+   "title": "赖特的机器美学主张",
+   "description": "机器若用得好可创造出极具审美品质的东西；他批判大众市场盛行的镂刻伤害木料的精纯，认为机器最适合于简约的、审美的，并呼唤能发挥机器优势的新一代艺术家与设计师。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "机器用得好可创造审美品质，且最适合于简约的审美",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "他的论点是，机器如果用得好，也可以创造出极具审美品质的东西来。"
+      },
+      {
+       "block": "S0173",
+       "quote": "按照赖特的观点，机器是最适合于简约的、审美的"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "弗兰克·劳埃德·赖特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "大众市场的镂刻伤害木料的精纯；木料作为材料有其内在艺术潜质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "他强烈批判盛行于大众市场的镂刻，认为这是“伤害它的（木料的）的那种精纯，作为一种材料，它（木料）有其内在的艺术潜质”。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "美国家具业已广泛使用机器半个多世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "如前所述，在美国的家具制造业中，机器已经广泛地使用了半个多世纪了。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "把机器嫁接到以简单替代烦琐的现代美学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "而是因为他试图将它嫁接到一种新的现代美学之上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其机器美学论点，不记其演讲全文",
+     "state": "inferred",
+     "basis": "来源只作论点转述",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "他的论点是，机器如果用得好，也可以创造出极具审美品质的东西来。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一主张直接反转了莫里斯的机器观，为20世纪美国现代设计提供了理论出口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-robi-house-dining-set-ch13",
+   "title": "罗比住宅餐厅家具套件",
+   "description": "赖特为芝加哥罗比住宅（1908—1910）设计的餐厅套件，喜用平正家具，部分椅背与桌架用板条，与彩色玻璃窗、灯具、壁柜共同构成统一空间。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "罗比住宅餐厅套件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "餐厅家具套件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗兰克·劳埃德·赖特；乔治·聂德肯协作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "罗比住宅业主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这幢房子建于1908年至1910年（图13.11）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1908—1910年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这幢房子建于1908年至1910年（图13.11）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木材；板条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "有些椅背和桌子支架上还用了板条。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "平正家具，椅背与桌架用板条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "赖特很喜欢平正的家具，有些椅背和桌子支架上还用了板条。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "家具与彩色玻璃窗、灯具、壁柜共同构成统一空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "他将他的室内设计看作统一的空间，桌椅、灯具、壁柜和橱柜都要与彩色玻璃窗的设计交相辉映。"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "聂德肯-沃尔布里奇公司负责制图与监制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "该公司专门制作设计图和透视图，并负责监督装修的生产"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记罗比住宅餐厅套件，不记赖特其他住宅家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形制与空间关系，不记单件尺寸",
+     "state": "inferred",
+     "basis": "来源只作描述",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "赖特很喜欢平正的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这套家具把\"统一空间\"落到实处：家具不再是独立物件，而是建筑界面的延伸。",
+   "questions": ""
+  }
+ ]
+}

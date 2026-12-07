@@ -1,0 +1,1529 @@
+{
+ "doc_id": "2026-design-history-ch07-cultural-encounters",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-slave-trade-ch07",
+   "title": "跨大西洋奴隶贸易",
+   "description": "16至17世纪欧洲国家从非洲购买奴隶用于殖民地。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "贸易与殖民",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这一时期，奴隶贸易开始在国家间进行。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "16世纪起，17世纪扩大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "16世纪，欧洲的主要国家派遣船只到遥远的世界各地寻找可供交易的香料和商品"
+      },
+      {
+       "block": "S0008",
+       "quote": "在17世纪，奴隶被卖到荷兰、英国、法国和其他欧洲国家。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "葡萄牙1472年到刚果、1553年开始在非洲贸易；奴隶被运至加勒比、北美南部、拉美与巴西",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "探险至西非贝宁（Benin）的葡萄牙人在1472年率先来到刚果王国，但直到1553年才开始在非洲进行贸易。"
+      },
+      {
+       "block": "S0008",
+       "quote": "英国人把奴隶运至加勒比地区和位于北美洲南部的殖民地，西班牙人把奴隶运至拉丁美洲的殖民地，葡萄牙人则将他们运去了巴西。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "奴隶贸易为非洲海岸王国输入大量奢华物件，却未助其加入欧洲制造业，反而损失人口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "奴隶贸易为非洲海岸王国输入了大量的奢华物件，像布匹、五金器具、烈酒和火器，但这些东西对于非洲加入18世纪萌芽于欧洲的制造业没有任何帮助。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述贸易流向与后果，不记全部人数",
+     "state": "inferred",
+     "basis": "来源未给精确数字",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "非洲国家损失了无数原本能为自身工业发展所用的人口。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-spanish-conquest-ch07",
+   "title": "西班牙征服美洲",
+   "description": "1519至1521年科尔蒂斯征服阿兹特克。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "征服",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "1519年，西班牙将领荷南·科尔蒂斯（Hernán Cortés）和他的军队乘船抵达墨西哥。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1519—1521年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "1519年，西班牙将领荷南·科尔蒂斯（Hernán Cortés）和他的军队乘船抵达墨西哥。"
+      },
+      {
+       "block": "S0024",
+       "quote": "1521年，在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷之后，阿兹特克被西班牙人征服。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "科尔蒂斯1519年抵达墨西哥，1521年特诺奇提特兰沦陷后阿兹特克被征服",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "1519年，西班牙将领荷南·科尔蒂斯（Hernán Cortés）和他的军队乘船抵达墨西哥。"
+      },
+      {
+       "block": "S0024",
+       "quote": "1521年，在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷之后，阿兹特克被西班牙人征服。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "战乱与疾病夺去大量土著生命，原生文明被欧洲农业矿业取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "西班牙人在中美洲和南美洲进行的其他征服战争引起了战乱与疾病，其间夺去了大量土著人的生命，原生高度发展的文明被欧洲新形式的农业、矿业取代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记征服过程与后果，不记全部战役",
+     "state": "inferred",
+     "basis": "来源作概括",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "美洲大陆的自然和人口资源都遭受剥削。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-african-gender-craft-ch07",
+   "title": "非洲工匠的性别分工",
+   "description": "非洲工匠类型与性别紧密相关。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "锻工和木工一般是男人的职业，而女人的职业则倾向于陶工和织工；这种联系一般不会有变化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "锻工和木工一般是男人的职业，而女人的职业则倾向于陶工和织工。"
+      },
+      {
+       "block": "S0015",
+       "quote": "总的来说，非洲的工匠类型和性别紧密相关，而这种联系一般不会有变化。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的分工惯例，不记各地例外",
+     "state": "inferred",
+     "basis": "来源作概述",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "农业在17世纪的非洲仍占据着主导地位，工匠在农活之外才会去制造工艺品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "tradition",
+   "role": "subject",
+   "id": "culture-tlingit-ch07",
+   "title": "特林吉特",
+   "description": "西北方擅长织工与木雕的部落。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "传统",
+     "state": "inferred",
+     "basis": "来源以部落技艺叙述",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "像特林吉特（Tlingit）这样的部落擅长织工和木雕技术。"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "来源未给具体区间",
+     "state": "not_found",
+     "basis": "S0071 未给年代",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "在西北方，像特林吉特（Tlingit）这样的部落擅长织工和木雕技术。"
+      }
+     ],
+     "scope": "来源该段未给年代"
+    },
+    {
+     "key": "defining_traits",
+     "value": "长排房屋、图腾柱和仪式面具上呈现精密复杂的象征图形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "特林吉特的长排房屋、图腾柱和仪式面具上呈现出精密复杂的象征图形，这也展示出他们精湛的木雕工艺水平。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技艺与象征图形，不记部落社会组织",
+     "state": "inferred",
+     "basis": "来源另述西南方",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "她们制造出来的工具既美观又实用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "place",
+   "sub_type": "town",
+   "role": "subject",
+   "id": "place-jamestown-ch07",
+   "title": "詹姆斯敦",
+   "description": "1607年第一批英国殖民者聚居地。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "modern_name",
+     "value": "詹姆斯敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。"
+      }
+     ]
+    },
+    {
+     "key": "place_type",
+     "value": "殖民地聚落",
+     "state": "inferred",
+     "basis": "来源作殖民地叙述",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦"
+      }
+     ]
+    },
+    {
+     "key": "administrative_context",
+     "value": "今弗吉尼亚州",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其建立与殖民属性，不记城镇沿革",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "在此之前，瓦尔特·罗里爵士（Sir Walter Raleigh）曾试图在洛亚诺克岛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-raleigh-ch07",
+   "title": "瓦尔特·罗里",
+   "description": "试图在洛亚诺克岛建立英国殖民地的爵士。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sir Walter Raleigh",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "瓦尔特·罗里爵士（Sir Walter Raleigh）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "爵士；殖民尝试者",
+     "state": "inferred",
+     "basis": "来源述其尝试",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "瓦尔特·罗里爵士（Sir Walter Raleigh）曾试图在洛亚诺克岛"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "试图在洛亚诺克岛建立英国殖民地，但未成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "曾试图在洛亚诺克岛（Roanoke Island，位于今北卡罗来纳州）上建立一块英国殖民地，但没有成功。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这次失败尝试，不记其其他事迹",
+     "state": "inferred",
+     "basis": "来源只提此事",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "但没有成功。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-plantation-workshop-ch07",
+   "title": "南方种植园工坊",
+   "description": "黑人奴隶为白人主人制造器具的生产组织。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "南方种植园工坊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "他们谙熟木工、金属加工、缝纫等各种技艺。"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "黑人奴隶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "奴隶无论男女，都能为其白人主人制造工具、餐具、衣物甚至武器。"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木工、金属加工、缝纫；工具、餐具、衣物、武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "他们谙熟木工、金属加工、缝纫等各种技艺。"
+      },
+      {
+       "block": "S0074",
+       "quote": "奴隶无论男女，都能为其白人主人制造工具、餐具、衣物甚至武器。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记奴隶技艺与产出，不记种植园经济全过程",
+     "state": "inferred",
+     "basis": "来源只作论断",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "黑奴是南方工业生产的支柱。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "tradition",
+   "role": "subject",
+   "id": "culture-puritan-settlers-ch07",
+   "title": "新英格兰清徒移民",
+   "description": "1635年超过20,000名移民抵达新英格兰，多为英国清教徒。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "传统",
+     "state": "inferred",
+     "basis": "来源以移民群体叙述",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "其中大多数是英国的清教徒"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1635年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "到了1635年，超过20,000名移民抵达了新英格兰"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "拒绝奢靡享受、提倡勤俭节制；高度独立和自给自足；一个家庭即一个小工坊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "他们把一种拒绝奢靡享受、提倡勤俭节制的生活方式带到了美洲大陆。"
+      },
+      {
+       "block": "S0076",
+       "quote": "于是，高度独立和自给自足的观念在移民中生成。"
+      },
+      {
+       "block": "S0076",
+       "quote": "一个家庭即是一个小工坊，成人和孩子都要出力来满足家庭所需。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其生活方式与自给观念，不记宗教改革史",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "他们希望以宗教改革的信条改良英国国教。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-axe-ch07",
+   "title": "新英格兰改良斧",
+   "description": "欧洲短柄斧经加重、加刃、加长柄改进的伐木工具。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "斧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "例如欧洲的短柄斧，前端和钝头末端都增加了重量，这样挥舞起来更顺手、更精确。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "加重使挥舞更顺手精确；加刃使伐木工不用停下磨斧，工作时间翻倍；加长加弯斧柄使挥舞更轻松",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "例如欧洲的短柄斧，前端和钝头末端都增加了重量，这样挥舞起来更顺手、更精确。"
+      },
+      {
+       "block": "S0077",
+       "quote": "在某些情况下，斧头上会再增加一面刃，伐木工不用停下来磨斧子，可用于工作的时间也就翻了一倍。"
+      },
+      {
+       "block": "S0077",
+       "quote": "另一个改进是把斧柄加长加弯并重新塑形，这样挥舞起增加重量的斧头就更为轻松了。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指新英格兰改良的斧，不推及其他斧类",
+     "state": "inferred",
+     "basis": "来源特指此地",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "从欧洲带来的 斧头和长柄镰刀经过几代人的不断改良，效率变得越来越高。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记改良方式与效果，不记制造工艺",
+     "state": "inferred",
+     "basis": "来源未述工艺",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "可用于工作的时间也就翻了一倍。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0077 只述改良方式，未写斧身材质"
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-tool-improvement-ch07",
+   "title": "殖民地工具改良理念",
+   "description": "务实普通人改良工具，重功能轻装饰。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "改良斧头和镰刀的人既不是工匠也不是工程师，而是务实的普通人；他们更愿制造最有效率的工具而非奢侈品，更关注功能性而非装饰效果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "改良斧头和镰刀的人既不是工匠也不是工程师，他们是务实的普通人"
+      },
+      {
+       "block": "S0080",
+       "quote": "他们自给自足，这就意味着，他们更愿意制造最有效率的工具而非奢侈品，他们也因此更加关注工具的功能性而非装饰效果或视觉风格。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源对该理念的表述，不记全部社会背景",
+     "state": "inferred",
+     "basis": "来源作论断",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "工具的不断改进最终为美洲生产力的发展提供了坚实的基础。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-william-mary-ch07",
+   "title": "威廉-玛丽风格",
+   "description": "1700年引入殖民地、遵循格利特·杰森设计思想的家具风格。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "这种“威廉-玛丽”（William and Mary）风格遵循了英国家具工匠格利特·杰森（Gerrit Jensen, 1680—1715年）的设计思想"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1700年引入",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "1700年，新任皇家总督向殖民地引进了装饰华丽堂皇的巴洛克风格家具。"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "装饰华丽堂皇的巴洛克风格，受精巧的意大利和荷兰风格影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "在精巧的意大利和荷兰风格影响下，这种“威廉-玛丽”（William and Mary）风格遵循了英国家具工匠格利特·杰森"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记风格来源与设计思想，不记全部器物",
+     "state": "inferred",
+     "basis": "来源只作定位",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "代表了富裕的殖民者和英国皇室的品位（图7.09）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-queen-anne-ch07",
+   "title": "安妮女王风格",
+   "description": "更关注形制而非装饰的殖民地家具风格。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "殖民地另一种典雅的家具风格是安妮女王（Queen Anne）风格。"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "来源未给具体区间",
+     "state": "not_found",
+     "basis": "S0083 未给年代",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "殖民地另一种典雅的家具风格是安妮女王（Queen Anne）风格。"
+      }
+     ],
+     "scope": "来源该段未给年代"
+    },
+    {
+     "key": "defining_traits",
+     "value": "更关注形制而不是装饰；桌腿优雅的落脚弧度借鉴自希腊和罗马；曲线灵感来自四脚动物腿部外形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这种风格更关注形制而不是装饰，桌腿处颇具特色的优雅的落脚弧度设计借鉴自希腊和罗马。"
+      },
+      {
+       "block": "S0083",
+       "quote": "曲线造型的灵感来源于四脚动物的腿部外形"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形制特征，不记全部器物",
+     "state": "inferred",
+     "basis": "来源只作延伸",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "不仅在家具制作中有所体现，在保暖锅和其他装饰性物件中，以及后来的炉子和冰箱等家庭用具的制造中也有采用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-windsor-chair-ch07",
+   "title": "温莎椅",
+   "description": "英国乡下细轴靠背椅，1725年前后在殖民地流行。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "椅子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "原来只在 英国乡下使用的细轴靠背的温莎(Windsor)椅(图7.10)代表着流行的第三种风格"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "细轴靠背",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "原来只在 英国乡下使用的细轴靠背的温莎(Windsor)椅"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "1725年前后从费城开始出现各式仿制品；进入殖民地各阶层家庭、酒馆、旅店及户外场合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "1725年前后从费城开始，人们制造出了各式各样的仿制品。"
+      },
+      {
+       "block": "S0083",
+       "quote": "温莎椅进入了殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指温莎椅这一类，不指单件",
+     "state": "inferred",
+     "basis": "来源作类别叙述",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "温莎(Windsor)椅(图7.10)代表着流行的第三种风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记形制与流行，不记各Variant",
+     "state": "inferred",
+     "basis": "来源只作定位",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这种风格最终也被认定为美国殖民地风格。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0083 只述靠背形制与流行，未写材质"
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-colonial-print-control-ch07",
+   "title": "殖民地印刷管控与实用取向",
+   "description": "早期殖民地印刷受管控，以宗教读物、单面活页和官方文件为主。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "总督对印刷业热情不高、英国严格管控，官员害怕煽动宣传；宗教读物、单面活页和官方文件成早期美国印刷品主要内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "最初，总督们对于印刷业热情不高，因此印刷业发展缓慢。"
+      },
+      {
+       "block": "S0105",
+       "quote": "印刷业在当时的英国被严格管控，而在殖民地的英国官员则害怕印刷业会助长煽动宣传文字的传播。"
+      },
+      {
+       "block": "S0105",
+       "quote": "这样一来，宗教读物、单 面活页和官方文件就成了早期美国印刷品的主要内容。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述管控与内容取向，不记各殖民地法令",
+     "state": "inferred",
+     "basis": "来源只举一例",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "为了向土著印第安人传播基督教义，美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-colonial-print-expansion-ch07",
+   "title": "18世纪殖民地印刷业扩张",
+   "description": "18世纪二三十年代印刷业急速扩张，费城纽约成印刷中心。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "行业扩张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "经历了17世纪的缓慢发展后，印刷业在18世纪二三十年代迎来了急速扩张。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "18世纪二三十年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "印刷业在18世纪二三十年代迎来了急速扩张。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "出版社开遍美洲殖民地，继波士顿之后费城和纽约成最重要印刷中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "出版社开遍了美洲殖民地，继波士顿之后，费城和纽约成为最重要的印刷中心。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "业务侧重表单证书等法律文件；不断从英国和荷兰进口印刷字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "18世纪的美国印刷业很大程度上还是实用性的行业，其业务侧重于表单、证书等法律文件"
+      },
+      {
+       "block": "S0106",
+       "quote": "印刷商们不断地从英国和荷兰进口印刷字体，然后配上罗马字体封面和相应的斜体字即复印成书。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记扩张、中心与业务取向，不记各出版社名录",
+     "state": "inferred",
+     "basis": "来源作论断",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "印刷业快速膨胀的一个重要推力是新闻出版业的兴起"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-dunlap-ch07",
+   "title": "约翰·当列普",
+   "description": "1776年印制《独立宣言》的印刷商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Dunlap",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "约翰·当列普（John Dunlap）印制。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷商",
+     "state": "inferred",
+     "basis": "来源述其印制",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "1776 年 7 月 4 日，约翰·当列普（John Dunlap）印制。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1776年7月4日印制《独立宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "图 7.12：《独立宣言》，1776 年 7 月 4 日，约翰·当列普（John Dunlap）印制。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这次印制，不记其其他印本",
+     "state": "inferred",
+     "basis": "来源只提此事",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "1776 年 7 月 4 日"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-franklin-ad-ch07",
+   "title": "富兰克林的报纸广告革新",
+   "description": "分隔广告栏、欢迎图片广告、整合版面。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把广告栏目分开、上下留白并加分隔线；比同行更欢迎图片式广告；把小块空间整合成半幅或全幅版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "首先，他把各个广告栏目分开，上下方留白，并加入分隔线。"
+      },
+      {
+       "block": "S0152",
+       "quote": "此外，他比英国和美国同行都更欢迎图片式广告，他把报纸上的小块空间整合成更适合广告商的半幅或全幅版面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述广告版式革新，不记全部广告客户",
+     "state": "inferred",
+     "basis": "来源只作建议",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "他还建议把广告客户的名字加入到精心设计的页眉中，用装饰性的外框包裹出一份紧凑的推广广告。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-goa-press-ch07",
+   "title": "果阿印刷厂",
+   "description": "印度第一家出版社，葡萄牙人设立以传播宗教读物。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "果阿印刷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "印度第一家出版社果阿印刷厂成立在果阿，一座临近东南海岸的葡萄牙殖民城市。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "果阿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "印度第一家出版社果阿印刷厂成立在果阿"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "葡萄牙文宗教读物；1679年出版葡文与泰米尔语字典；三名德国印刷匠制作泰米尔铅字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "葡萄牙人成立这家出版社的目的在于传播宗教读物。"
+      },
+      {
+       "block": "S0175",
+       "quote": "但在1679年出版了一部葡文和当地泰米尔语（Tamil）的字典。"
+      },
+      {
+       "block": "S0175",
+       "quote": "三名从德国哈雷（Halle）来的印刷匠制作了泰米尔铅字并带到了果阿，这是印度语中的第一套金属活字。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设立、语言与铅字，不记全部书目",
+     "state": "inferred",
+     "basis": "来源只举首本",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "最早的印刷图书是一本宗教宣传册，出现于1556年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "technique_name",
+   "role": "subject",
+   "id": "term-indo-european-cabinet-ch07",
+   "title": "印欧风格橱柜",
+   "description": "嵌骨装饰的淡色家具。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "嵌骨装饰家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "海岸地区，主要体现在以嵌骨装饰的淡色家具上。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "嵌骨装饰家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "以嵌骨装饰的淡色家具上。"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以嵌骨装饰的淡色家具，见于印度海岸地区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "海岸地区，主要体现在以嵌骨装饰的淡色家具上。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本条指印度海岸地区的嵌骨家具，不推及其他地区",
+     "state": "inferred",
+     "basis": "来源特指海岸地区",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "海岸地区，主要体现在以嵌骨装饰的淡色家具上。"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "technique_name",
+     "state": "inferred",
+     "basis": "依来源所述工艺",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "以嵌骨装饰的淡色家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记装饰特征，不记器物全形",
+     "state": "inferred",
+     "basis": "来源只作图注",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "图 7.15：置于桌子上的橱柜，黑檀木，内嵌象牙与微砌马赛克，古吉拉特邦"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-calico-prohibition-ch07",
+   "title": "英国白棉布进口禁令",
+   "description": "1720和1721年英国颁布两项禁止进口白棉布法案。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "贸易禁令",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "于是，1720年和1721年英国政府在各种游说下颁布了两项禁止进口白棉布的法案。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1720年和1721年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "1720年和1721年英国政府在各种游说下颁布了两项禁止进口白棉布的法案。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "白棉布在英国广为流行威胁羊毛纺织业，政府颁布两项禁令",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "这种布料在英国广为流行，甚至威胁到了它的羊毛纺织业。"
+      },
+      {
+       "block": "S0173",
+       "quote": "于是，1720年和1721年英国政府在各种游说下颁布了两项禁止进口白棉布的法案。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "促进英国国内用进口原料生产白棉布，白棉布取代羊毛成首屈一指产业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "这就促进了英国国内用进口原材料生产白棉布纺织业的发展，并使得白棉布取代羊毛，成为英国首屈一指的产业。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记禁令与产业后果，不记游说细节",
+     "state": "inferred",
+     "basis": "来源只作补述",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "印度纺织品营销成就深远，给莫卧儿宫廷带来可观的收入"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-korean-printing-office-ch07",
+   "title": "朝鲜印刷处",
+   "description": "1392年朝鲜国王设立、专门制作活字和印刷图书的机构。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "印刷处（Printing Office）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "1392年，朝鲜国王设立印刷处(Printing Office)，专门制作活字和印刷图书。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1392年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "1392年，朝鲜国王设立印刷处(Printing Office)"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "制作活字和印刷图书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "专门制作活字和印刷图书。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设立与职能，不记历次刊印",
+     "state": "inferred",
+     "basis": "来源只作论断",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-sakoku-ch07",
+   "title": "日本闭关锁国",
+   "description": "1633至1639年德川幕府发布法令消除外来影响。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "锁国政策",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "德川幕府的统治者施行了闭关锁国政策。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1633年至1639年；1854年正式结束",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "1633年至1639年发布的这一系列法令基本消除了外来的印记。"
+      },
+      {
+       "block": "S0223",
+       "quote": "这一政策于1854年正式结束。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "天主教被宣布非法、外国传教士被驱逐，唯一例外是荷兰人，中国一直是贸易伙伴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "天主教被宣布为非法存在，包括耶稣会在内的外国传教士都遭到驱逐。"
+      },
+      {
+       "block": "S0223",
+       "quote": "唯一的例外是荷兰人，他们似乎不太热衷于劝化，而中国则一直是日本的贸易伙伴。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "经历200多年闭关锁国，日本科技落后，需加倍努力追赶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "经历了200多年的闭关锁国，日本没能同世界其他国家一样在科学技术上取得发展，因此不得不加倍努力追赶其他国家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记政策内容与后果，不记全部外交史",
+     "state": "inferred",
+     "basis": "来源只作开放背景",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "美国船队长官马休·佩里（Matthew Perry）率领四艘船在1853年抵达日本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

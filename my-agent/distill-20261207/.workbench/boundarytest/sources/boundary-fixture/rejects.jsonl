@@ -1,0 +1,5 @@
+{"batch": "batch-01", "title": "字体家族甲", "type": "work", "errors": ["子类 `typeface_family` 不在 `work` 受控表内：['typeface']"]}
+{"batch": "batch-01", "title": "字体家族乙", "type": "work", "errors": ["子类 `typeface_family` 不在 `work` 受控表内：['typeface']"]}
+{"batch": "batch-01", "title": "字体家族丙", "type": "work", "errors": ["子类 `typeface_family` 不在 `work` 受控表内：['typeface']"]}
+{"batch": "batch-02", "title": "某份执照", "type": "work", "errors": ["字段 `licence_no` 未在 `work` 契约中登记"]}
+{"batch": "batch-02", "title": "某政府", "type": "polity", "errors": ["类型 `polity`（政治主体）处于 dormant，须先按 active_if 激活：设计史中出现以立法"]}

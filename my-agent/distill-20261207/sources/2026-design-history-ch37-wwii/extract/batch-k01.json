@@ -1,0 +1,525 @@
+{
+ "doc_id": "2026-design-history-ch37-wwii",
+ "batch": "batch-k01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-german-tank-production-ch37",
+   "title": "德国坦克的盲目生产与改型压力",
+   "description": "缺乏足够实验的盲目生产使许多坦克出现机械故障，虽最终补救，却损失大量人力、物力与时间；德国的军事努力又直接迫使苏联加强 T-34 改造，而德厂因盟军轰炸无法生产足够的豹式坦克。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "缺乏足够实验的盲目生产导致了许多坦克存在机械故障。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "缺乏足够实验的盲目生产导致了许多坦克存在机械故障。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "事实上，德国的军事努力也直接迫使了苏联加强对T-34坦克的改造，但是德国的工厂却由于盟军的轰炸而无法生产足够的豹式坦克。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "事实上，德国的军事努力也直接迫使了苏联加强对T-34坦克的改造，但是德国的工厂却由于盟军的轰炸而无法生产足够的豹式坦克。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "缺乏足够实验的盲目生产导致了许多坦克存在机械故障。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计竞赛的胜负由产能与试验制度决定，而非单件性能。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-humber-ffw-ch37",
+   "title": "亨伯 FFW 无线电车",
+   "description": "英国亨伯公司为军队生产的轻型车辆之一，装两套无线装置与可拆卸车身，地面使用时充当无线中心或指挥台；其货车用1939年轿车底盘，装无线装置、地图表与现场作业设备，无线电池可接主发动机充电。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "军用轻型无线电车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "亨伯FFW（Humber FFW）安装了两个无线装置和一个可拆卸的身体，可以在地面上当作无线中心或指挥台使用。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "1939年轿车底盘改装（金属车身）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "亨伯货车使用了1939年的轿车底盘，安装了无线装置、映射表以及进行现场操作所需的设备，用于无线装置的电池可以连接到主发动机进行充电。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "福特、莫里斯、亨伯等汽车厂转产军用轻型车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "汽车制造商福特（Ford）、莫里斯（Morris）和亨伯（Humber）为军队生产轻型汽车。"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "地面无线中心或指挥台；电池可接主发动机充电",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "亨伯FFW（Humber FFW）安装了两个无线装置和一个可拆卸的身体，可以在地面上当作无线中心或指挥台使用。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记产量、型号细分与存世实物",
+     "state": "not_found",
+     "scope": "本章该产品相关块",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "亨伯货车使用了1939年的轿车底盘，安装了无线装置、映射表以及进行现场操作所需的设备，用于无线装置的电池可以连接到主发动机进行充电。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "亨伯FFW（Humber FFW）安装了两个无线装置和一个可拆卸的身体，可以在地面上当作无线中心或指挥台使用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "民用车厂转产，把轿车底盘直接改成移动指挥节点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-lct-landing-craft-ch37",
+   "title": "LCT 登陆艇与 LSD 浮动船坞",
+   "description": "为回应丘吉尔1940年中期提出“可载至少三辆重型坦克的两栖舰艇”的要求，三军培训与发展中心开发 LCT 马克一号，1941年克里特岛撤离中作用显著但仍有改进余地；工程师沿增大尺寸、增加载坦克数方向改进，其进化版为可载登陆艇、两栖车辆与部队的浮动船坞“LSD码头”，在登陆区兼作修船坞，英美海军均建造。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "为了响应温斯顿·丘吉尔在1940年中期提出的设计可以承载至少三辆重型坦克的两栖舰艇的要求，三军培训与发展中心开发了LCT马克一号登陆艇坦克（LCT Mark1）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "为了响应温斯顿·丘吉尔在1940年中期提出的设计可以承载至少三辆重型坦克的两栖舰艇的要求，三军培训与发展中心开发了LCT马克一号登陆艇坦克（LCT Mark1）。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "登陆舰“LSD码头”是LCT马克一号的进化版。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "登陆舰“LSD码头”是LCT马克一号的进化版。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "为了响应温斯顿·丘吉尔在1940年中期提出的设计可以承载至少三辆重型坦克的两栖舰艇的要求，三军培训与发展中心开发了LCT马克一号登陆艇坦克（LCT Mark1）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一条需求—原型—实战—放大的清晰迭代链。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-british-radar-ch37",
+   "title": "英国皇家空军的雷达研究",
+   "description": "除新飞行器外，英国皇家空军研究中心在海军部与陆军部课题上亦活跃，重点为雷达，科学家与工程师以不同思路设想其用途，包括集成到早期预警系统中；雷达研究始于1934年航空部设立的防空科学研究委员会，其使命是研发空军防御空袭所需技术。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英国皇家空军研究中心的重点是研发雷达，尽管科学家与工程师按照不同的方式考虑其用途，包括将雷达集成到早期预警系统中。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "英国皇家空军研究中心的重点是研发雷达，尽管科学家与工程师按照不同的方式考虑其用途，包括将雷达集成到早期预警系统中。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "雷达的研究开始于防空科学研究委员会， 该委员会由航空部成立于1934年，其使命是研发英国皇家空军在防御恐怖袭击中使用的技术。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "雷达的研究开始于防空科学研究委员会， 该委员会由航空部成立于1934年，其使命是研发英国皇家空军在防御恐怖袭击中使用的技术。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "英国皇家空军研究中心的重点是研发雷达，尽管科学家与工程师按照不同的方式考虑其用途，包括将雷达集成到早期预警系统中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术起点是防空体制，而非武器本身。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-tre-gee-ch37",
+   "title": "电信研究所与 GEE 导航系统",
+   "description": "1940年蒂泽德集团开始鲍德西研究站工作，迁至沃斯麦特勒佛村后改名电信研究所（TRE），由罗威主持并积极推动雷达与相关技术；迪皮开发的无线电导航系统 GEE 用于英国轰炸机，借一系列发射器的定位信号提高轰炸精度并把飞机安全带返基地。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1940年，蒂泽德集团（Tizard）开始了鲍德西研究站的工作，并搬迁至沃斯麦特勒佛（Worth Matravers）的一个村庄中，将名字变更为电信研究所（TRE）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "1940年，蒂泽德集团（Tizard）开始了鲍德西研究站的工作，并搬迁至沃斯麦特勒佛（Worth Matravers）的一个村庄中，将名字变更为电信研究所（TRE）。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "R.J.迪皮（R.J. Dippy, 生卒不详）开发的无线电导航系统（GEE）用于英国轰炸机从而来提高轰炸精确度并将飞机安全地带回基地。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "R.J.迪皮（R.J. Dippy, 生卒不详）开发的无线电导航系统（GEE）用于英国轰炸机从而来提高轰炸精确度并将飞机安全地带回基地。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "1940年，蒂泽德集团（Tizard）开始了鲍德西研究站的工作，并搬迁至沃斯麦特勒佛（Worth Matravers）的一个村庄中，将名字变更为电信研究所（TRE）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "导航既是投弹精度问题，也是机组生存率问题。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-kitchen-planning-book-ch37",
+   "title": "《厨房规划》与一体化厨房",
+   "description": "该书以合理案例对照不合理设计，此后毕秋、弗雷德里克与法兰克福厨房设计者舒特·利奥茨基提出多种示例，从把必要设备集中到最小空间的“一体化厨房”，到以低隔断与餐厅分离的更大操作空间；该书还处理燃气热水器的设计与放置，那是主办方的主要关注点。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这本书旨在提供有关厨房规划的合理例子，给那些不合理设计作为参考。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这本书旨在提供有关厨房规划的合理例子，给那些不合理设计作为参考。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《厨房规划》还解决了燃气热水器的设计和放置，这也是这本书的主办人的主要关注点。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "《厨房规划》还解决了燃气热水器的设计和放置，这也是这本书的主办人的主要关注点。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这本书旨在提供有关厨房规划的合理例子，给那些不合理设计作为参考。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "家务合理化研究与设备厂商的推广诉求在同一本书里合流。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-dalton-hounsfield-ch37",
+   "title": "标准化构想：道尔顿与亨斯菲尔德",
+   "description": "道尔顿提出社会主义构想，认为标准化产品可缩小阶级差距、降低制造成本而使商品更可负担；发明家亨斯菲尔德的“国家机动车计划”与之不谋而合——他原做泵设计，1913年初已造出小型经济车样机，1920年设特洛伊有限公司生产“特洛伊经济实用车”，初期受关注而销量渐衰，后靠造货车维持。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "休·道尔顿（Hugh Dalton）提出社会主义构想，认为标准化产品会减少各个阶级之间的差距，同时也可以让制造不那么昂贵，商品也因此而更加实惠。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "休·道尔顿（Hugh Dalton）提出社会主义构想，认为标准化产品会减少各个阶级之间的差距，同时也可以让制造不那么昂贵，商品也因此而更加实惠。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1920年，他成立了特洛伊有限公司（Trojan Ltd），这家公司生产了一些亨斯菲尔德称之为“特洛伊经济实用车”的小型汽车。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "1920年，他成立了特洛伊有限公司（Trojan Ltd），这家公司生产了一些亨斯菲尔德称之为“特洛伊经济实用车”的小型汽车。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "休·道尔顿（Hugh Dalton）提出社会主义构想，认为标准化产品会减少各个阶级之间的差距，同时也可以让制造不那么昂贵，商品也因此而更加实惠。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“标准化即平等”的观念，为战后福利国家设计提供理论前提。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-national-motor-vehicle-ch37",
+   "title": "1942年“实用型国家机动车”计划",
+   "description": "1942年亨斯菲尔德向英国政府提议制造“实用型国家机动车”，欲使政府批准设计的汽车与经济实用型家具、服装构成一套完整标准体系；其车不为驾驶爱好者而设，面向偶尔代步与短途出行者，主体尽可能简单标准，理念与保时捷设计的大众汽车乃至菲亚特500截然不同。贸易部未采纳，但方案为战后“人人平等获得低成本标准化住房与产品”的愿景助力。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1942年，亨斯菲尔德（Hounsfield）向英国政府提议制造“实用型国家机动车”，这种汽车 将使政府批准设计的汽车与经济实用型家具和服装形成一套完整的标准体系。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "1942年，亨斯菲尔德（Hounsfield）向英国政府提议制造“实用型国家机动车”，这种汽车 将使政府批准设计的汽车与经济实用型家具和服装形成一套完整的标准体系。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "虽然贸易部最终没有采纳“实用型国家机动车计划”，但是亨斯菲尔德的方案还是为战后英国的发展方向提供了一点助力，当时英国的愿景是使所有人平等获得低成本的标准化住房和产品来确保每个人的幸福。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "虽然贸易部最终没有采纳“实用型国家机动车计划”，但是亨斯菲尔德的方案还是为战后英国的发展方向提供了一点助力，当时英国的愿景是使所有人平等获得低成本的标准化住房和产品来确保每个人的幸福。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "1942年，亨斯菲尔德（Hounsfield）向英国政府提议制造“实用型国家机动车”，这种汽车 将使政府批准设计的汽车与经济实用型家具和服装形成一套完整的标准体系。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "被否决的方案，反而预告了战后英国的设计政策方向。",
+   "questions": "",
+   "batch": "batch-k01"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-japan-colonial-crafts-ch37",
+   "title": "“皇民化”政策与殖民地工艺",
+   "description": "1930年代日本在中国台湾推行“皇民化”政策，以一系列改革把台湾整合进更大的帝国规划，朝鲜亦同；此后日本对两地工艺生产与工业潜力产生兴趣，殖民官员尤重可出口的竹制品，而传统木偶剧院玩偶等产品则渐次退场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "上世纪30年代日本在中国台湾推行“皇民化”政策，这项政策包括一系列的改革措施，意图把台湾整合到一个更庞大的日本帝国规划中去。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "上世纪30年代日本在中国台湾推行“皇民化”政策，这项政策包括一系列的改革措施，意图把台湾整合到一个更庞大的日本帝国规划中去。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "殖民地官员尤其对可以出口的竹制品感兴趣，而这些地区的其他产品比如传统木偶剧院的玩偶则慢慢退出了历史舞台。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "殖民地官员尤其对可以出口的竹制品感兴趣，而这些地区的其他产品比如传统木偶剧院的玩偶则慢慢退出了历史舞台。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "上世纪30年代日本在中国台湾推行“皇民化”政策，这项政策包括一系列的改革措施，意图把台湾整合到一个更庞大的日本帝国规划中去。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "殖民工艺政策以出口为导向，淘汰了内需型手艺。",
+   "questions": "",
+   "batch": "batch-k01"
+  }
+ ]
+}

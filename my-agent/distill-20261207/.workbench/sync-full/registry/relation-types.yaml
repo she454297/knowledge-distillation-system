@@ -1,0 +1,74 @@
+# 关系谓词契约 relation-types.yaml
+# 版本 0.1.0  日期 2026-12-03
+#
+# 只登记「在设计史建模中真正需要区分方向与端点」的谓词。
+# 宁可少，不可含糊：凡是「相关」「影响」这类无法确定端点的说法，一律不准入。
+# 每个谓词都给出 subject / object 允许的类型，校验器据此拒绝跨类误用。
+
+meta:
+  version: 0.1.0
+  strictness: 未登记的谓词即非法；不得在卡片里临时造词。
+
+predicates:
+
+  # ── 设计与生产 ────────────────────────────────
+  - {key: designed_by, zh: 由……设计, subject: [work, building], object: [person, institution], inverse: designs, note: "厂内集体设计写 institution；个人与机构同时存在时分两条"}
+  - {key: attributed_to, zh: 归属（存疑）, subject: [work, building, archive], object: [person, institution], inverse: has_attributed_work, note: "来源存疑或旧归属；与 designed_by 互斥使用"}
+  - {key: manufactured_by, zh: 由……制造, subject: [work], object: [institution], inverse: manufactures, note: "授权生产用 licensed_to，不写 manufactured_by"}
+  - {key: produced_at, zh: 生产于, subject: [work], object: [building, place], inverse: site_of_production, note: "厂址是 place，厂房是 building，二者择准确者"}
+  - {key: licensed_to, zh: 授权生产, subject: [work], object: [institution], inverse: licensed_from, note: "须有授权事实；仅有相似外观不得推定"}
+  - {key: employs_procedure, zh: 采用工艺, subject: [work, institution], object: [procedure], inverse: applied_in, note: "只连已建卡的工序；不确定不连"}
+  - {key: uses_material, zh: 使用材料, subject: [work, building, procedure], object: [term], inverse: used_in, note: "object 须为 term(material)"}
+
+  # ── 版本与真伪 ────────────────────────────────
+  - {key: variant_of, zh: 为……的变体, subject: [work], object: [work], inverse: has_variant, note: "改款、改尺寸、换材料；不用于完全无关的两件"}
+  - {key: reissue_of, zh: 为……的再版, subject: [work], object: [work], inverse: reissued_as, note: "停产后再版；给再版年份"}
+  - {key: copy_of, zh: 为……的复制, subject: [work, archive], object: [work, archive], inverse: copied_as, note: "有据的复制行为；疑似仿制用 counterfeit_of"}
+  - {key: counterfeit_of, zh: 被认定为仿制, subject: [work], object: [work], inverse: counterfeited_as, note: "须有认定依据，不写疑似"}
+  - {key: instance_of, zh: 为……的实物实例, subject: [work], object: [work], inverse: has_instance, note: "仅在实物单独建卡时使用"}
+
+  # ── 委托与所有 ────────────────────────────────
+  - {key: commissioned_by, zh: 由……委托, subject: [work, building, event], object: [person, institution, polity], inverse: commissioned, note: "委托方与购买者分开；单次委托亦可链 event(commission)"}
+  - {key: owned_by, zh: 属……所有, subject: [institution, work], object: [person, family, institution], inverse: owns, note: "所有权与保管权分开"}
+  - {key: held_by, zh: 由……收藏保管, subject: [work, archive], object: [institution], inverse: holds, note: "馆藏关系；不等于所有权"}
+  - {key: succeeded_by, zh: 由……承继, subject: [institution, procedure, culture], object: [institution, procedure, culture], inverse: succeeds, note: "法人更替、工艺替代、形态演变三类不可混用"}
+
+  # ── 组织与人 ──────────────────────────────────
+  - {key: member_of, zh: 为……成员, subject: [person], object: [institution, family], inverse: has_member, note: "成员资格须由章程或名册支持；受雇不等于成员"}
+  - {key: employed_by, zh: 受雇于, subject: [person], object: [institution], inverse: employs, note: "给职位与起止"}
+  - {key: partner_of, zh: 与……合伙, subject: [person, institution], object: [person, institution], inverse: partner_of, note: "对称关系；须有合伙事实"}
+  - {key: trained_under, zh: 受业于, subject: [person], object: [person, institution], inverse: trained, note: "正式授业与受影响分开，后者不入正式关系"}
+  - {key: founded, zh: 创办, subject: [person, family], object: [institution], inverse: founded_by, note: "创办与首任管理者分开"}
+  - {key: directed, zh: 主持, subject: [person], object: [institution], inverse: directed_by, note: "校长、厂长、主编等职务"}
+
+  # ── 空间 ──────────────────────────────────────
+  - {key: located_at, zh: 位于, subject: [institution, building, event, work], object: [place], inverse: location_of, note: "work 仅在固定安置时使用"}
+  - {key: within, zh: 在……之内, subject: [place, building], object: [place], inverse: contains, note: "空间包含；不用于行政隶属"}
+
+  # ── 文本与证据 ────────────────────────────────
+  - {key: published_by, zh: 由……出版, subject: [publication], object: [institution], inverse: publishes, note: "出版者与印刷者分开"}
+  - {key: authored_by, zh: 由……著述, subject: [publication, archive], object: [person, institution], inverse: authored, note: "编者、译者另记角色"}
+  - {key: documents, zh: 记载了, subject: [archive, publication], object: [work, building, institution, person, event, procedure], inverse: documented_in, note: "证据关系；描述对象而非题材"}
+  - {key: depicts, zh: 描绘了, subject: [work, archive], object: [work, building, place, person], inverse: depicted_in, note: "图像内容；与被描绘对象的本体分开"}
+
+  # ── 展示与评价 ────────────────────────────────
+  - {key: exhibited_at, zh: 展出于, subject: [work], object: [event], inverse: exhibited, note: "object 须为 event(exhibition/fair)"}
+  - {key: organized_by, zh: 由……组织, subject: [event], object: [person, institution], inverse: organized, note: "主办、承办分开"}
+  - {key: awarded, zh: 获奖, subject: [work, person, institution], object: [event], inverse: awarded_to, note: "object 须为 event(award)"}
+
+  # ── 观念与形态 ────────────────────────────────
+  - {key: proposed_by, zh: 由……提出, subject: [idea, term], object: [person, institution], inverse: proposed, note: "提出与传播分开"}
+  - {key: applies_idea, zh: 实践了……主张, subject: [work, institution, procedure], object: [idea], inverse: applied_by, note: "须有来源说明其实践方式"}
+  - {key: associated_with, zh: 与……相关（有据的归属关系）, subject: [culture], object: [person, institution, work, place], inverse: associated_culture, note: "仅用于文化形态与其载体的归属，不用于模糊联想"}
+  - {key: exemplifies, zh: 是……的典型例证, subject: [work, building], object: [culture, idea], inverse: exemplified_by, note: "须有来源明确将其置于该形态内"}
+
+  # ── 事件链 ────────────────────────────────────
+  - {key: preceded_by, zh: 前于, subject: [event, institution], object: [event, institution], inverse: followed_by, note: "时间先后不等于因果"}
+  - {key: caused, zh: 导致, subject: [event, procedure], object: [event, institution], inverse: caused_by, note: "须有来源支持因果判断，不凭先后"}
+
+# 卡片内关系表的写法
+card_relation_columns:
+  - {key: predicate, zh: 谓词, rule: "本文件登记的 key；不接受自由文本"}
+  - {key: target, zh: 目标, rule: "已有卡用相对路径或 id；未建卡端点写名称并标 pending"}
+  - {key: scope, zh: 语境, rule: "时间、角色、适用部位；不给泛泛说明"}
+  - {key: evidence, zh: 证据, rule: "可回访定位或 evd-id；不得只重复谓词名"}

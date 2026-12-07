@@ -1,0 +1,1055 @@
+{
+ "doc_id": "2026-design-history-ch23-britain",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "lecture_series",
+   "role": "subject",
+   "id": "event-bbc-design-modern-life-ch23",
+   "title": "BBC「设计与现代生活」广播谈话",
+   "description": "1933 年 BBC 在其广播节目中开办的系列谈话，主题涵盖家具、时尚、厨房设计、建筑与城市规划。工业设计协会因主张提升设计品质而非某种特定形式，在该系列中占绝对传播优势；主席弗兰克·皮克在总结中反复申说「功能适用性」。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "广播谈话系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1933年，除了伦敦及其分布世界的工作室和办公室的现代家具任务之外"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "英国（BBC 广播）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "主题从家具、时尚到厨房设计、建筑与城市规划；工业设计协会主导传播；皮克作总结",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一谈话节目的主题很广泛，从家具、时尚到厨房设计、建筑和城市规划等方面都有"
+      },
+      {
+       "block": "S0045",
+       "quote": "弗兰克·皮克是工业设计协会的主席，他在谈话的总结中反复地提到工业设计协会的“功能适用性”这一主题"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "英国广播公司（BBC）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "「功能适用性」成为英国政府推广优秀设计的基础和依据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一主题随后成为英国政府努力推广优秀设计的基础和依据"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的讲者名单与播出期数",
+     "state": "not_found",
+     "scope": "讲者与期数本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一谈话节目的主题很广泛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计改良第一次借助大众广播进入家庭客厅：说服对象从制造商转向了消费者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-functional-fitness-ch23",
+   "title": "「功能适用性」",
+   "description": "工业设计协会的核心主张：提升设计品质不在于推行某种特定形式，而在于产品对用途的适用程度。此说经皮克在 BBC 谈话中反复申说，随后成为英国政府推广优秀设计的基础与依据。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "提升设计品质而不仅仅在于某种特别的形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "工业设计协会主张提升设计品质而不仅仅在于某种特别的形式"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "工业设计协会；弗兰克·皮克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "弗兰克·皮克是工业设计协会的主席"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "功能适用性（fitness for purpose）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他在谈话的总结中反复地提到工业设计协会的“功能适用性”这一主题"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "成为英国政府推广优秀设计的基础和依据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一主题随后成为英国政府努力推广优秀设计的基础和依据"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该原则的首次提出者与提出年份",
+     "state": "not_found",
+     "scope": "首次提出本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他在谈话的总结中反复地提到工业设计协会的“功能适用性”这一主题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国「优良设计」的判准不是风格而是适用：这让保守派与现代派都能接受同一套话术。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-gorrell-report-ch23",
+   "title": "《优秀设计与日常用品的生产与展览》（戈雷尔报告）",
+   "description": "英国商业部在 BBC 谈话前一年发布的报告，因由洛德·戈雷尔主持而称「戈雷尔报告」。它力推并鼓励优秀设计，主张通过更多展览、重视艺术教育、激励制造商使用工业设计师来提升社会整体设计水平；直接促成 1933 年艺术与工业委员会的成立。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "优秀设计与日常用品的生产与展览（戈雷尔报告）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "名称为“优秀设计与日常用品的生产与展览”"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "政府报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "英国商业部发布了一项报告"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "BBC 谈话前一年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "在 BBC 访谈节目的前一年，英国商业部发布了一项报告"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "英国商业部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "英国商业部发布了一项报告"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "主张更多展览、重视艺术教育、激励制造商使用工业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "尤其是提倡通过更多的展览、重视艺术教育和激励制造商去使用工业设计师来提升社会整体的设计水平"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记报告篇幅、章节与委员名单",
+     "state": "not_found",
+     "scope": "篇幅与委员名单本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项报告特别力推和鼓励优秀设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份政府报告把「设计」写进产业政策：展览、教育、雇佣设计师三条并行。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-gorrell-ch23",
+   "title": "洛德·戈雷尔",
+   "description": "主持英国商业部「优秀设计与日常用品的生产与展览」报告的官员，该报告因此以其名行世，称「戈雷尔报告」。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lord Gorrell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项报告是洛德·戈雷尔（Lord Gorrell）主持的"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "政府报告主持人；公务官员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项报告是洛德·戈雷尔（Lord Gorrell）主持的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "戈雷尔报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "因而后来被称为“戈雷尔报告”"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "英国商业部（主持报告）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "英国商业部发布了一项报告"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年本章未记",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项报告是洛德·戈雷尔（Lord Gorrell）主持的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整姓名、爵位由来与其他职务",
+     "state": "not_found",
+     "scope": "完整姓名与职务本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项报告是洛德·戈雷尔（Lord Gorrell）主持的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以主持人命名的报告：英国设计政策的一次官僚化起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-council-industry-art-ch23",
+   "title": "艺术与工业委员会",
+   "description": "1933 年由英国商业部设立的设计促进机构，弗兰克·皮克任主席；成员含实业家、设计师与批评家，其中只有一名女性。虽由政府设立却无年度资助，须按项目向政府寻求经费，是第一个由政府机构任命的设计促进组织之一。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艺术与工业委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "促成商业部 1933 年成立了艺术与工业委员会"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "促成商业部 1933 年成立了艺术与工业委员会"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "尽管艺术与工业委员会是由政府成立的"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "弗兰克·皮克（主席）；实业家、设计师与批评家若干（仅一名女性）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "艺术与工业委员会是由弗兰克·皮克作为主席领导的"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "政府设立的设计促进机构（无年度拨款）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "但是并没有政府的年度资助，于是委员会不得不以项目基础来向政府寻求财政支持"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "发布设计报告；推动海外贸易政策认可设计；向国内消费者传播优秀设计价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "20世纪30年代，艺术与工业委员会发布过好几个报告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记委员会人数、任期与报告清单",
+     "state": "not_found",
+     "scope": "人数与报告清单本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这个委员会的成员包括实业家、设计师和批评家，其中只有一个是女性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "政府设机构但不给钱：英国设计政策的典型妥协——有名义权威，无稳定资源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-dorland-hall-ch23",
+   "title": "多兰大厅英国工业艺术展",
+   "description": "1933 年借戈雷尔报告之势在伦敦多兰大厅举办的大型展览，焦点为室内艺术，划分若干优秀设计对象区域，并设建筑师与设计师作品合集，参展者从奥利弗·希尔到希玛耶夫、科茨等大陆现代主义者。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "工业艺术展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1933年，通过戈雷尔报告的努力"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伦敦多兰大厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以室内艺术为焦点；划分优秀设计对象区域；设建筑师与设计师作品合集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这次展览的焦点是室内艺术，展览也划分成好几个优秀设计对象的区域，以及一个由不同领域的建筑师和设计师的设计集合"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "设计推广群体（借戈雷尔报告之势）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "奥利弗·希尔；塞吉·希玛耶夫；威尔斯·科茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）和威尔斯·科茨（Wells Coates）之类坚定的大陆现代主义者的作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展期、观众人数与展品清单",
+     "state": "not_found",
+     "scope": "展期与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "大量的展览彰显着工业设计协会关于优秀现代设计的哲学理念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国现代设计第一次以「国家展」规模亮相，却在商业吸引力上败给了《每日邮报》的家居展。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-british-art-in-industry-ch23",
+   "title": "「工业中的英国艺术」展",
+   "description": "1935 年在伦敦举行、由皇家艺术研究院与英国皇家艺术学会赞助的展览；批评家认为展出作品很独特，但部分作品构思较差。它与 1933 年多兰大厅展共同传播了优秀设计概念，却在吸引大众方面不及年度英国工业展会与「理想家居展」。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "工业艺术展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1935年，“工业中的英国艺术”展览在伦敦举行"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1935年，“工业中的英国艺术”展览在伦敦举行"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伦敦（柏林顿宫）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "两年之后的柏林顿宫展（Burlington House）"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "由皇家艺术研究院与英国皇家艺术学会赞助；展出当代工业艺术作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "皇家艺术研究院；英国皇家艺术学会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "批评家认为作品独特，但有的构思比较差",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "批评家认为该展览展出的作品很独特，只是有的作品构思比较差"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展品数量与展期",
+     "state": "not_found",
+     "scope": "展品与展期本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把设计送进皇家艺术研究院：合法性的获得，也意味着趣味的妥协。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-oliver-hill-ch23",
+   "title": "奥利弗·希尔",
+   "description": "英国建筑师与设计师，1933 年多兰大厅展参展者之一；为玻璃制造商皮尔金顿兄弟公司设计了一件法国现代风格的玻璃家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Oliver Hill",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔（Oliver Hill, 1887—1968）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔（Oliver Hill, 1887—1968）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为皮尔金顿兄弟公司设计的玻璃家具（多兰大厅展）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "独立执业（本章未记事务所）",
+     "state": "not_found",
+     "scope": "事务所本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑作品与训练背景",
+     "state": "not_found",
+     "scope": "建筑作品本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国参展者中的「法国派」：同场与大陆现代主义者并置，显出两条路线的分歧。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-hill-pilkington-glass-furniture-ch23",
+   "title": "皮尔金顿玻璃家具",
+   "description": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司设计的一件玻璃家具，属法国现代风格，1933 年在多兰大厅英国工业艺术展展出。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "玻璃家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥利弗·希尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "皮尔金顿兄弟公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1933 年伦敦多兰大厅英国工业艺术展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1933年，通过戈雷尔报告的努力"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收这一件玻璃家具，不含希尔的其他设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该件品类、尺寸与存世情况",
+     "state": "not_found",
+     "scope": "品类与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "设计了一件法国现代风格的玻璃家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "材料商赞助设计展的早期样本：展览不只是趣味宣传，也是建材的市场推广。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-coates-minimum-plan-ch23",
+   "title": "科茨的「最低限度平面」",
+   "description": "科茨在多兰大厅展上呈现的设计原则，实为其 1920 年代在新法兰克福及德国其他住宅项目中所提倡的简单平面形式的「高层次消费者版本」——同一原则被剥离社会议程后进入英国展厅。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以最简单的平面形式组织居住空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "科茨的“最低限度平面”设计原则是为了迎合高层次消费者的一个版本"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "威尔斯·科茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "科茨的“最低限度平面”设计原则"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "源自其在新法兰克福与德国住宅项目中的实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "20世纪20年代他在新法兰克福（Neue Frankfurt）和德国其他房屋项目中所提倡的简单平面形式"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "同一原则在英国被改为面向高层次消费者的版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "是为了迎合高层次消费者的一个版本"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该原则的具体平面尺寸与技术指标",
+     "state": "not_found",
+     "scope": "技术指标本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "和德国其他房屋项目中所提倡的简单平面形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "社会住宅的技术被搬进高端展厅——形式保留，分配问题被删除。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-good-design-exhibitions-failure-ch23",
+   "title": "优良设计展的大众失效",
+   "description": "本章对 1933 多兰大厅展与 1935 柏林顿宫展的判断：两者传播了优秀设计概念，却在吸引大众方面失败，远不及 1915 年起的年度英国工业展会与 1908 年《每日邮报》发起的「理想家居展」。失败本身暗示：简单形式与便宜价格的现代产品在英国仍未获充分接受。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这些展览在吸引大众方面并不成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "但是相比这些产品的更广泛的商业展览来说，这些展览在吸引大众方面并不成功"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "未给予英国消费者最在意的传统与价格足够重视",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "但是也没有给予英国消费者最在意的传 统与价格这两点以足够的重视"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "商业展如 1915 年起的英国工业展会与 1908 年《每日邮报》理想家居展更能吸引人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "比如相比 1915 年开始的年度英国工业展会，以及 1908 年由《每日邮报》发起的“理想家居展”"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "暗示简单形式与便宜价格的现代产品在英国仍未被充分接受",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "而这在英国仍然不是被那么充分地接受"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各展的观众统计数字",
+     "state": "not_found",
+     "scope": "观众统计本章无据",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "人们来参加这些展览，说明公众在新的室内设计风格方面的趣味倾向"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计改革者赢得了话语，输掉了人流：说服中产的关键仍是传统与价格。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-bbc-interior-limited-impact-ch23",
+   "title": "BBC 室内设计的示范限度",
+   "description": "本章的判断：BBC 广播大厦是英国现代主义阵营的主要成功，但对国内家具市场而言只是一个政府行为项目，在提升现代主义兴趣方面并无多大作为。被采用的设计仅使一部分建筑师与批评家继续支持现代主义理念——不那么激进，却吸引着一群忠实的追随者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "对国内家具市场来说，它只是一个政府行为的项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "但是对于国内家具市场来说，它只是一个政府行为的项目，在提升现代主义兴趣方面并没有多大作为"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "示范效应局限于建筑师与批评家的小圈子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "一部分建筑师与批评家之后仍继续支持着现代主义理念"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "BBC 广播大厦是英国现代主义阵营中一个主要成功的方面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "BBC 广播大楼是英国现代主义阵营中一个主要成功的方面"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "吸引的只是不那么激进的忠实追随者，未改变大众市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "尽管不那么激进，但他们吸引着一群忠实的追随者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记广播大厦家具的实际订购数量与后续市场影响",
+     "state": "not_found",
+     "scope": "订购量与市场影响本章无据",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "在提升现代主义兴趣方面并没有多大作为"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "单点样板无法改变产业结构：一个项目做成，不等于一条生产线转向。",
+   "questions": ""
+  }
+ ]
+}

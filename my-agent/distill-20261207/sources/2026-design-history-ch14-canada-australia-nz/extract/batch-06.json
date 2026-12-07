@@ -1,0 +1,1195 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-aesthetic-movement-australia-ch14",
+   "title": "唯美主义与工艺美术运动传入澳大利亚",
+   "description": "英国美学与工艺美术运动的影响传至澳大利亚，在墨尔本、悉尼最明显，阿德莱德亦然；它们反对建筑与家具中厚重的古典风格。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英国美学与工艺美术运动影响传至澳大利亚，反对厚重的古典风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "英国美学和工艺美术运动的影响也传至澳大利亚"
+      },
+      {
+       "block": "S0095",
+       "quote": "它反对建筑和家具中的厚重的古典风格"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "影响在作为生产与商业中心的墨尔本、悉尼最明显，在阿德莱德亦然",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "这在作为生产和商业中心的墨尔本和悉尼非常明显，在更为遥远的都市也是很明显的，如阿德莱德"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1888年墨尔本百年展上瓦拉赫兄弟公司仿法式城堡，陈列文艺复兴式家具；八年前日本厅的简朴展品与之形成比照",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "为参加1888年墨尔本百年展，瓦拉赫兄弟公司仿制了一幢法式城堡，里面的文艺复兴式家具和15世纪的哥特式餐厅大相径庭"
+      },
+      {
+       "block": "S0095",
+       "quote": "而八年前在另一次墨尔本大展中的日本厅展出的简朴的日本展品则与此形成比照"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记风格传入与展览对照，不记各店铺名录",
+     "state": "inferred",
+     "basis": "来源只作风格判断",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "它们以其亲近自然而得到人们的赞赏"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "subject",
+   "id": "institution-wallach-bros-ch14",
+   "title": "瓦拉赫兄弟公司",
+   "description": "悉尼的古典家具商行与卖场，部分家具在自家车间制作、部分自海外进口；1888年为墨尔本百年展仿制法式城堡陈列文艺复兴式家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "瓦拉赫兄弟公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "悉尼的家具商行瓦拉赫兄弟公司是古典家具卖场"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "悉尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "悉尼的家具商行瓦拉赫兄弟公司是古典家具卖场"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "古典家具；自有车间制作；海外进口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "有些家具是在自己的车间里制成的，有些是从海外进口的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其经营方式与一次展陈，不记其存货目录",
+     "state": "inferred",
+     "basis": "来源只作经营描述",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "瓦拉赫兄弟公司是古典家具卖场"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "subject",
+   "id": "institution-kosmic-co-ch14",
+   "title": "考斯麦克有限公司",
+   "description": "悉尼的\"自由之屋\"，销售来自伦敦\"自由之家\"的产品及查尔斯·罗伯特·阿什比的手工艺行会产品；并以本地木材按简约工艺美术风格为客户制作家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Kosmic Co.（考斯麦克有限公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "考斯梅克有限公司（Kosmic Co.）的“自由之屋”"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "悉尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "在悉尼，考斯梅克有限公司（Kosmic Co.）的“自由之屋”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "进口\"自由之家\"产品；阿什比手工艺行会产品；本地木材定制家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "在展示着来自“自由之家”的产品以及查尔斯·罗伯特·阿什比的手工艺行会产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其销售与定制，不记其店面设计",
+     "state": "inferred",
+     "basis": "来源只作经营描述",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "考斯梅克公司还用当地的木材以简约的工艺美术运动风格为客户制作家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "subject",
+   "id": "institution-james-marshall-ch14",
+   "title": "詹姆斯·马歇尔公司",
+   "description": "阿德莱德的家具生产与销售商，出品带唯美主义意蕴的家具；1885年左右以澳大利亚黑木制作带雕花靠背与内嵌瓷片的长靠椅。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "James Marshall & Company（詹姆斯·马歇尔公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "詹姆斯·马歇尔公司（James Marshall & Company）生产和出售带有唯美主义意蕴的家具"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "阿德莱德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "在阿德莱德，詹姆斯·马歇尔公司（James Marshall & Company）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "唯美主义风格家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "生产和出售带有唯美主义意蕴的家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产品取向与一件长靠椅，不记其全部产品线",
+     "state": "inferred",
+     "basis": "来源只作产品交代",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "该公司在1885年左右用澳大利亚黑木制作了一种长靠椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-marshall-couch-ch14",
+   "title": "詹姆斯·马歇尔公司的长靠椅",
+   "description": "1885年左右以澳大利亚黑木制成，带雕花靠背与内嵌瓷片，是唯美主义风格在殖民地家具上的例证；它在远离其文脉的地方生产，糅合了更久远的家居风格元素。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "长靠椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "该公司在1885年左右用澳大利亚黑木制作了一种长靠椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "长靠椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "用澳大利亚黑木制作了一种长靠椅"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885年左右",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "该公司在1885年左右用澳大利亚黑木制作了一种长靠椅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "澳大利亚黑木；内嵌瓷片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "用澳大利亚黑木制作了一种长靠椅，带有雕花靠背和内嵌瓷片"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以雕花靠背与瓷片镶嵌表达唯美主义意蕴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "生产和出售带有唯美主义意蕴的家具"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "詹姆斯·马歇尔公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "詹姆斯·马歇尔公司（James Marshall & Company）生产和出售带有唯美主义意蕴的家具"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记这一件长靠椅，不记该公司其他家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "该公司在1885年左右用澳大利亚黑木制作了一种长靠椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记材质与装饰，不记其设计者",
+     "state": "inferred",
+     "basis": "来源只作风格定位",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "这张椅子是在远离其文脉的地方生产的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ruskin-influence-australia-ch14",
+   "title": "拉斯金影响是澳大利亚艺术与设计之争的核心",
+   "description": "据伯格，约翰·拉斯金的影响是19世纪后期澳大利亚艺术与设计之争的核心内容，这在早期设计教育者与部分建筑师中尤其显著，特别是阿德莱德与珀斯。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "拉斯金的影响是19世纪后期澳大利亚艺术与设计之争的核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "19世纪后期澳大利亚艺术与设计之争的核心内容"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这一影响在早期设计教育者与部分建筑师中非常显著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "这在早期的设计教育者和一些建筑师中非常显著，尤其在阿德莱德和珀斯"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1893年左右墨尔本的建筑师、艺术家、手工艺者与画廊工作者成立组织，讨论艺术与日常生活的关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "在1893年左右，一些墨尔本的建筑师、艺术家、手工艺者和画廊工作者成立了一个组织，讨论艺术与日常生活的关系的问题"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "该主题正是拉斯金与莫里斯所关注的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "而这正是拉斯金和威廉·莫里斯所关注的主题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记影响的范围与议题，不记各人的具体主张",
+     "state": "inferred",
+     "basis": "来源转述他人判断",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "正如历史学家迈克尔·伯格（Michael Bogle）所指出的那样"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-melbourne-arts-crafts-body-ch14",
+   "title": "墨尔本的工艺美术组织",
+   "description": "1893年左右由墨尔本的建筑师、艺术家、手工艺者与画廊工作者组成，讨论艺术与日常生活的关系；1895年创办《工艺美术》期刊。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "墨尔本的工艺美术组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "一些墨尔本的建筑师、艺术家、手工艺者和画廊工作者成立了一个组织"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1893年左右",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "在1893年左右，一些墨尔本的建筑师、艺术家、手工艺者和画廊工作者成立了一个组织"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "墨尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "一些墨尔本的建筑师、艺术家、手工艺者和画廊工作者"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "讨论会；期刊出版；艺术与工艺展会提倡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "讨论艺术与日常生活的关系的问题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其成立与议题，不记其成员名录",
+     "state": "inferred",
+     "basis": "来源只作组织交代",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "成立了一个组织，讨论艺术与日常生活的关系的问题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-arts-and-crafts-melbourne-ch14",
+   "title": "《工艺美术》",
+   "description": "墨尔本工艺美术组织1895年创办的期刊，持续到1898年；以英国1893年《工艺美术论集》为蓝本，刊登金工、家具、彩色玻璃等主题文章。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《工艺美术》（Arts and Crafts）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1895年至1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "在1895年，他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊，它一直持续到1898年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊、底本与题材，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作刊物介绍",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "刊登各类文章，涉及金工、家具、彩色玻璃等主题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cochrane-arts-crafts-assessment-ch14",
+   "title": "科克伦对《工艺美术》的评价",
+   "description": "科克伦认为该刊对拉斯金式与莫里斯式理想的散播在当时的澳大利亚不切实际，但认可它提倡三项改革：建立艺术教育体制、形成手工业行会、定期举办艺术与工艺展会。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "该刊的理想散播不切实际，但推动了艺术教育、行会与展会三项改革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "历史学家格雷斯·科克伦（Grace Cochrane）认为它对于拉斯金式和莫里斯式理想的散播在当时的澳大利亚是不切实际的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "尽管如此，她仍认可该刊提倡的三项重大改革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "尽管如此，她还是认可了它对于三个重大改革的提倡"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "三项改革为建立艺术教育体制、形成手工业行会、定期举办艺术和工艺展会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "一是建立艺术教育体制，二是形成手工业行会，三是定期举办艺术和工艺展会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一评价，不记科克伦的其他论断",
+     "state": "inferred",
+     "basis": "来源转述他人评价",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "历史学家格雷斯·科克伦（Grace Cochrane）认为"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-ngv-industrial-art-course-ch14",
+   "title": "维多利亚国家美术馆的实用美术课程",
+   "description": "维多利亚国家美术馆总监伯纳德·霍尔基于组织讨论，把实用美术课程引入美术馆下属学校；课程由建筑师珀切斯教授，学生做出受中世纪家具影响的靠椅、柜子与箱子。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "课程设置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "基于讨论将一种实用美术课程引入国家美术馆各下属学校"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "组织成立讨论之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "基于讨论将一种实用美术课程引入国家美术馆各下属学校"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "霍尔推动设课，珀切斯授课，学生制作受中世纪家具影响的器物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授"
+      },
+      {
+       "block": "S0099",
+       "quote": "他的学生们造出了各种各样的受到中世纪家具影响的靠椅、柜子和箱子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记课程设立与教学产出，不记课时与学制",
+     "state": "inferred",
+     "basis": "来源只作经过说明",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "将一种实用美术课程引入国家美术馆各下属学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-guyon-purchas-ch14",
+   "title": "盖伊恩·珀切斯",
+   "description": "建筑师，墨尔本工艺美术组织成员，在维多利亚国家美术馆下属学校教授实用美术课程，学生制作受中世纪家具影响的器物。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Guyon Purchas（1862—1940年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；实用美术教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "国家美术馆下属学校的实用美术课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其教学，不记其建筑作品",
+     "state": "inferred",
+     "basis": "来源只作任职交代",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-built-in-furniture-australia-ch14",
+   "title": "澳大利亚建筑师的内置家具",
+   "description": "受工艺美术观念影响的建筑师在设计的房屋里安装大量内置式家具，减少对古典风格大件家具的需求，并在工程中起用制作家具、彩色玻璃与壁炉柴架的手工艺者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "建筑师以内置家具减少古典大件家具的需求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "其他受到工艺美术运动观念影响的建筑师将许多内置式家具安装在他们设计的房屋里"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这样减少了对于古典风格的大件家具的需求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "这样就减少了对于古典风格的大件家具的需求"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "同时在项目中起用制作家具、彩色玻璃与壁炉柴架一类金属器具的手工艺者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "同时，他们还在项目中用了许多手工艺者，尤其是那些制作家具、彩色玻璃和制作壁炉柴架一类金属器具的人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记内置家具与工匠协作，不记具体住宅案例",
+     "state": "inferred",
+     "basis": "来源只作做法说明",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "将许多内置式家具安装在他们设计的房屋里"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条与第 13 章美国\"内置家具\"（震颤派与普尔曼车厢）合看，说明内置化是19世纪跨地域的共同策略。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-mashman-bros-ch14",
+   "title": "马什曼兄弟公司",
+   "description": "悉尼附近的陶瓷企业，澳大利亚陶瓷界领袖；主人曾在英格兰皇家道尔顿学徒，公司主产家用粗陶器，包括管道、接口与烟囱顶管。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "马什曼兄弟公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "悉尼附近的马什曼兄弟公司是澳大利亚陶瓷界的领袖"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "悉尼附近",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "悉尼附近的马什曼兄弟公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家用粗陶器；管道、接口、烟囱顶管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "公司主要生产家用粗陶器，包括管道、接口以及烟囱顶管"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "公司主人曾在英格兰皇家道尔顿学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "这家公司的主人曾经在英格兰皇家道尔顿学徒"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产品与训练背景，不记其窑炉与产量",
+     "state": "inferred",
+     "basis": "来源只作需求说明",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "这些东西随着19世纪悉尼北岸的建筑热潮变得供不应求"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-bendigo-pottery-ch14",
+   "title": "本迪戈陶瓷厂",
+   "description": "建于1857年的澳大利亚陶瓷厂，与阿德莱德陶瓷和排水管工厂、诺思科特陶瓷厂同属19世纪建立的陶瓷企业。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "本迪戈陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "其他陶瓷厂包括建于1857年的本迪戈陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1857年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "其他陶瓷厂包括建于1857年的本迪戈陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "陶瓷器皿",
+     "state": "inferred",
+     "basis": "来源只记建厂年代",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "人们在 19 世纪建立起一些生产陶瓷和玻璃的工厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记建厂年代，不记其产品与存续",
+     "state": "inferred",
+     "basis": "来源只列举厂名",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "其他陶瓷厂包括建于1857年的本迪戈陶瓷厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-joseph-ross-ch14",
+   "title": "约瑟夫·罗斯",
+   "description": "澳大利亚首批玻璃制品的生产者，1865年在悉尼恒心玻璃制品厂制造玻璃瓶；其工厂1894年拆毁。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Ross（约1836—1909年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "约瑟夫·罗斯（Joseph Ross，约1836—1909年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "玻璃制造者；工厂主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "他在悉尼的恒心玻璃制品厂制造玻璃瓶"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "恒心玻璃制品厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "他在悉尼的恒心玻璃制品厂制造玻璃瓶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其玻璃生产，不记其经营细节",
+     "state": "inferred",
+     "basis": "来源只作存续交代",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "罗斯的工厂在1894年拆毁"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-australian-glass-co-ch14",
+   "title": "澳大利亚玻璃制品公司",
+   "description": "建于1878年，生产玻璃杯、玻璃水瓶、玻璃灯罩与玻璃糖罐；1915年与其他几家玻璃厂联营成立澳大利亚玻璃制造有限公司，后者是澳洲第一个雇佣工业设计师的企业。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Australian Glass Company（澳大利亚玻璃制品公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "澳大利亚玻璃制品公司（Australian Glass Company），该公司建于1878年"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1878年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "该公司建于1878年"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "玻璃杯；玻璃水瓶；玻璃灯罩；玻璃糖罐",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "生产玻璃杯、玻璃水瓶、玻璃灯罩以及玻璃糖罐"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1915年联营成立澳大利亚玻璃制造有限公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建立、产品与合并，不记其市场份额",
+     "state": "inferred",
+     "basis": "来源只作产品列举",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "生产玻璃杯、玻璃水瓶、玻璃灯罩以及玻璃糖罐"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-agm-ch14",
+   "title": "澳大利亚玻璃制造有限公司",
+   "description": "1915年由几家玻璃厂联营成立，在澳洲是第一个雇佣工业设计师的企业。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Australian Glass Manufacturers Company Ltd（澳大利亚玻璃制造有限公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "于1915年联营成立了澳大利亚玻璃制造有限公司（Australian Glass Manufacturers Company Ltd）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1915年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公司"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "第一个雇佣工业设计师的澳洲企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "在澳洲，这家公司是第一个雇佣工业设计师的企业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其成立与雇佣制度，不记其产品线",
+     "state": "inferred",
+     "basis": "来源只记首创地位",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "在澳洲，这家公司是第一个雇佣工业设计师的企业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是全章唯一出现\"工业设计师\"这一职业称谓的澳大利亚企业，时间已在1915年。",
+   "questions": ""
+  }
+ ]
+}

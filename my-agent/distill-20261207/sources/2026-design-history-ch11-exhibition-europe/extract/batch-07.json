@@ -1,0 +1,881 @@
+{
+ "doc_id": "2026-design-history-ch11-exhibition-europe",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-artemis-yagou-ch11",
+   "title": "阿特密斯·雅格",
+   "description": "研究希腊设计史的学者，认为希腊工业直到19世纪60年代后期才起飞。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Artemis Yagou",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "阿特密斯·雅格（Artemis Yagou）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "希腊设计史研究者",
+     "state": "inferred",
+     "basis": "来源以研究者身份引用",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "阿特密斯·雅格（Artemis Yagou）认为"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "关于希腊工业起飞时间与手工艺文化的研究",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "希腊工业直到19世纪60年代后期才开始起飞"
+      },
+      {
+       "block": "S0177",
+       "quote": "如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其被本文引用的判断，不记全部著作",
+     "state": "inferred",
+     "basis": "来源只作引用",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "如阿特密斯·雅格所指出的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以她的判断说明希腊工业化起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-greek-late-industrialization-ch11",
+   "title": "希腊工业化迟滞的判断",
+   "description": "来源引雅格所述，希腊工业直到19世纪60年代后期才起飞，此前农业占优势且贫富工具分化极端。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "希腊工业直到19世纪60年代后期才开始起飞，在此之前并没有工业化或者即使是原始的工业化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "阿特密斯·雅格（Artemis Yagou）认为，希腊工业直到19世纪60年代后期才开始起飞，在此之前，并没有工业化或者即使是原始的工业化。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "阿特密斯·雅格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "阿特密斯·雅格（Artemis Yagou）认为"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "农业占优势；富商地主与缺乏工具的农业劳动者分化极端；一小群工匠提供基本需求；富人进口欧洲奢侈品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "在整个19世纪，希腊是一个农业占优势的国家，富有的商人及地主与没有什么工具从事农业劳动的人之间分化非常极端。"
+      },
+      {
+       "block": "S0174",
+       "quote": "也有一小群提供人们基本需求的工匠。"
+      },
+      {
+       "block": "S0174",
+       "quote": "富人们从国外尤其是欧洲进口奢侈品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述判断，不推及全部希腊经济史",
+     "state": "inferred",
+     "basis": "来源另记例外",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "一个例外是希腊高超的造船技艺"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以此说明希腊与欧洲工业化国家的差距。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-athens-school-arts-ch11",
+   "title": "雅典艺术学院",
+   "description": "1837年在奥森统治时期建立的学院，设工艺系、工业技艺系和美术系。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "雅典艺术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "一个艺术学院在雅典建立起来"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1837年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "早在 1837 年，在奥森的第一统治时期，一个艺术学院在雅典建立起来。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "雅典",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "一个艺术学院在雅典建立起来"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "工艺系；工业技艺系；美术系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "该学院有三个系：非全日制学生的工艺系、全日制学生的工业技艺系教授冶金、木工、钟表制作和其他方面的课程；一个全日制美术系教授绘画、雕塑和建筑。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记系科设置与建立年，不记全部教师名录",
+     "state": "inferred",
+     "basis": "来源只作师资说明",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "包括聘请法国曾经跟随画家安格尔学习的艺术家执教油画方面课程。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把该学院列为希腊手工艺文化发展的第一件事。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-greek-pavilion-1851-ch11",
+   "title": "1851年水晶宫希腊馆",
+   "description": "希腊为1851年伦敦水晶宫展览准备的场馆，突出原材料和手工艺产品并由《伦敦画报》提及。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "展览场馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1851年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "为1851年伦敦水晶宫展览中的希腊场馆"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "希腊馆突出原材料和手工艺产品；展出教会木雕与十字架雕刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品。"
+      },
+      {
+       "block": "S0177",
+       "quote": "在展览的工艺品目录中令人瞩目的是艺术学院教授莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）所做的教会木雕和另一位宗教人士的十字架雕刻，该教会木雕获得一枚金牌。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "教会木雕获得一枚金牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "该教会木雕获得一枚金牌。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "《伦敦画报》提到雅典艺术学院，视其为博览会推动艺术发展目的的体现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "《伦敦画报》也提到了雅典艺术学院，认识到它的存在是为体现博览会推动艺术发展的目的和建立出于此种意图的学校作例证。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记希腊馆展品与评价，不记全部参展国",
+     "state": "inferred",
+     "basis": "来源只作对照背景",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "一边是高度工业化的国家如英国、法国、德国以及美国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以希腊馆说明工业化程度差异与批评家的比较。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-olympia-national-exhibition-ch11",
+   "title": "奥林匹亚国家展览",
+   "description": "水晶宫之后希腊组织的国家展览，用于推销本国工业、农业和畜牧业产品。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国家展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "被称作奥林匹亚的国家展览的组织"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "第一届1859年；随后至1888年又举办四次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "第一届是1859年在雅典，随后直到1888年举办了另外四次"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "雅典",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "第一届是1859年在雅典"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "水晶宫参展的显著影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "对于尝试工业化的希腊来说，水晶宫的一个显著影响是"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展览用于推销希腊本国的工业、农业以及畜牧业产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "该展览是为了推销希腊本国的工业、农业以及畜牧业产品。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "确认希腊能够在欧洲国家中找到自己的位置，对经济现代化有价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "在伦敦参展的另一个结果是确认希腊能够在欧洲国家找到一个自己的位置，这种不定时的成果对于经济现代化而言是有价值的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展览目的与时间，不记全部展品",
+     "state": "inferred",
+     "basis": "来源只作频率说明",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "尽管这个国家展最初是想办成年度展的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该展览说明水晶宫对希腊工业化的后续影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-didot-greek-type-ch11",
+   "title": "迪多特希腊字体",
+   "description": "迪多特1805年完成的希腊字体，在一个多世纪里成为希腊使用最广泛的字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "迪多特完成于1805年的字体"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "迪多特希腊字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "迪多特的希腊字体传达出一种结实、开阔的感觉"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿姆布罗伊斯·费曼·迪多特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "传达结实、开阔的感觉，是手写体特征与后来现代希腊体理性主义特征的中和",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "如杰瑞·列奥尼达（Gerry Leonidas）所指出的，迪多特的希腊字体传达出一种结实、开阔的感觉，它是手写体特征和后来的现代希腊体理性主义特征的中和（图11.16）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指迪多特1805年完成的字体，不推及巴斯克维尔或波多尼字体",
+     "state": "inferred",
+     "basis": "来源以单一字体为对象",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "迪多特完成于1805年的字体在至少一个世纪里成为希腊使用最为广泛的字体。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述风格评价，不记全部字模",
+     "state": "inferred",
+     "basis": "来源另记背景",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "迪多特对希腊有着很深的热爱，训练了一名希腊印刷工"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其在至少一个世纪里是希腊使用最广泛的字体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "context",
+   "id": "person-didot-ch11",
+   "title": "阿姆布罗伊斯·费曼·迪多特",
+   "description": "设计希腊字体的印刷工人，完成1805年希腊字体并捐印刷机给独立后的希腊。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ambroise Firmin Didot",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷工人；字体设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "许多杰出的印刷工人，尤其是约翰·巴斯克维尔（John Baskerville）、吉姆巴提斯塔·波多尼（Giambattista Bodoni）和阿姆布罗伊斯·费曼·迪多特（Ambroise Firmin Didot）参与设计了希腊字体"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1805年希腊字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "迪多特完成于1805年的字体在至少一个世纪里成为希腊使用最为广泛的字体。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其希腊字体与捐赠，不记全部印刷事业",
+     "state": "inferred",
+     "basis": "来源只作捐赠说明",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "将他的第一批印刷机之一捐献给了独立战争之后的希腊供其使用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其字体是手写体与现代希腊理性主义的中和。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-garamond-greek-type-ch11",
+   "title": "加拉蒙希腊字体",
+   "description": "16世纪40年代加拉蒙以希腊书吏手迹刻出的三个尺寸希腊字体，主导希腊字体设计至18世纪。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "加拉蒙希腊字体",
+     "state": "inferred",
+     "basis": "来源未给独立题名",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "克洛德·加拉蒙（Claude Garamond）以另外一位希腊书吏的手迹为基础进行设计，于16世纪40年代刻出了一种三个尺寸的希腊字体。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "字体样本",
+     "state": "inferred",
+     "basis": "来源以字体为对象",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "刻出了一种三个尺寸的希腊字体"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "16世纪40年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "于16世纪40年代刻出了一种三个尺寸的希腊字体"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "克洛德·加拉蒙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "克洛德·加拉蒙（Claude Garamond）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记字体来源与主导期，不记全部字模",
+     "state": "inferred",
+     "basis": "来源只作时期说明",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "加拉蒙字体主导着希腊字体设计，一直延续到18世纪。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为阿尔丁字体精神的后继。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-ephemeris-ch11",
+   "title": "《新闻》（Ephemeris）",
+   "description": "1790年出现的第一份希腊文报纸，出版于维也纳而非奥斯曼帝国统治的希腊地区。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《新闻》（Ephemeris）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "第一份希腊文报纸《新闻》（Ephemeris）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "第一份希腊文报纸"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1790年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "出现于1790年"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "维也纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "尽管它出版于维也纳而不是多数希腊人生活的奥斯曼帝国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、年份与出版地，不记全部期号",
+     "state": "inferred",
+     "basis": "来源另作印刷背景",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "系统化印刷直到独立战争时才在希腊开始采用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明希腊启蒙思想在海外印刷的传播。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-hellenikos-tachydromos-ch11",
+   "title": "《希腊邮报》",
+   "description": "1836年起一周两期的双语报纸，包含一些最早的报纸广告。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《希腊邮报》（Hellenikos Tachydromos）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "《希腊邮报》（Hellenikos Tachydromos）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "inferred",
+     "basis": "来源以报纸叙述",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "许多报纸是双语的"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1836年起一周两期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "起初在1836年是一周两期"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "包含一些最早的报纸广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "包含一些最早的报纸广告。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与广告，不记全部期号",
+     "state": "inferred",
+     "basis": "来源另记广告内容",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "其中的大部分是简单的宣告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该报说明希腊早期报纸广告的出现。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-greek-newspaper-advertising-ch11",
+   "title": "希腊早期报纸广告",
+   "description": "来源所述19世纪希腊报纸广告从简单文字告白到加入边界、装饰和插图的发展。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这些广告的设计受流行的维多利亚风格的影响，尽管他们在尝试装饰时起初是很温和的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "如同玛利亚·尼古拉斯（Maria Nicholas）所展示出来的，这些广告的设计受流行的维多利亚风格的影响，尽管他们在尝试装饰时起初是很温和的。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "玛利亚·尼古拉斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "如同玛利亚·尼古拉斯（Maria Nicholas）所展示出来的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "大部分广告只是方块形的文字稿件；19世纪40年代起一些广告出现边界和不同画家的装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "大部分广告只是方块形的文字稿件，虽然从19世纪40年代开始，一些广告出现了边界和不同画家的装饰。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "第一份印刷插图广告的报纸是1864年的《黎明》，推动插图运用迅速增长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述广告形式演变，不写成完整广告史",
+     "state": "inferred",
+     "basis": "来源只作时期说明",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "这种方式在19世纪后期达到了顶峰。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以木刻、尺子、字体、边界和空白等元素说明广告视觉设计。",
+   "questions": ""
+  }
+ ]
+}

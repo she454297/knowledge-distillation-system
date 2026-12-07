@@ -1,0 +1,1180 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-jugendstil-ch12",
+   "title": "青年风格（Jugendstil）",
+   "description": "德国人的新艺术风格，名称取自慕尼黑文学杂志《青年》。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Jugendstil",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "为“青年风格”（Jugendstil），相当于德国人的新艺术风格（Art Nouveau），做好了准备"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "青年风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "为“青年风格”（Jugendstil），相当于德国人的新艺术风格（Art Nouveau），做好了准备"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "相当于德国人的新艺术风格（Art Nouveau）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "相当于德国人的新艺术风格（Art Nouveau），做好了准备"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "运动的名字取自首次出版于1896年的慕尼黑文学杂志《青年》（Jugend）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "风格名",
+     "state": "inferred",
+     "basis": "来源以风格指称",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "德国人的新艺术风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记名称来源与所指风格，不记德国新艺术全部形态",
+     "state": "inferred",
+     "basis": "来源另记产业背景",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "在 1873 至 1913 年间，德国迅速成长为一支产业力量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以命名史把德国新艺术与杂志出版关联起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-jugend-ch12",
+   "title": "《青年》（Jugend）",
+   "description": "首次出版于1896年的慕尼黑文学杂志，青年风格由此得名。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Jugend",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "慕尼黑的文学杂志《青年》（Jugend）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1896年首次出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "乔治·赫斯创办并任编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "该杂志 由艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "艺术和文学中的新动向以及精神性主题，如自然崇拜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "杂志将其内容奉献给了艺术和文学中的新动向以及精神性主题，如自然崇拜"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、创办与内容取向，不记各期目录",
+     "state": "inferred",
+     "basis": "来源另列供稿人",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "主要艺术家和插图师有汉斯·克里斯坦森（Hans Christensen, 1866—1945年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为青年风格命名与传播的起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-george-hirth-ch12",
+   "title": "乔治·赫斯",
+   "description": "艺术家和哲学家，《青年》杂志的创办人与编辑。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Hirth",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1841—1916年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家和哲学家；《青年》创办人与编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "该杂志 由艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创办并主编《青年》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "创办并任编辑，杂志将其内容奉献给了艺术和文学中的新动向以及精神性主题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其创办与编辑身份，不记全部哲学著述",
+     "state": "inferred",
+     "basis": "来源只作内容举例",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "杂志将其内容奉献给了艺术和文学中的新动向以及精神性主题，如自然崇拜"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为青年风格命名刊物的主持者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-jugend-cover-policy-ch12",
+   "title": "《青年》每期更换封面与报头",
+   "description": "来源所述《青年》每期更换封面、并允许艺术家设计与封面一致的新报头的编辑做法。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "《青年》杂志每一期的封面都要更换，它允许艺术家设计一个与封面设计相一致的新报头",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "《青年》杂志每一期的封面都要更换，它允许艺术家设计一个与封面设计相一致的新报头。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "杂志将内容奉献给艺术和文学中的新动向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "杂志将其内容奉献给了艺术和文学中的新动向以及精神性主题，如自然崇拜"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "主要艺术家和插图师也都非常活跃地从事装饰艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "他们所有人也都非常活跃地从事装饰艺术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记封面与报头的编辑做法，不推断为所有青年风格刊物的通例",
+     "state": "inferred",
+     "basis": "来源另记《潘》的地位",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "它是第一份记录德国新艺术和文学以与国外类似做法相呼应的杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明杂志作为新艺术平面实验载体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-pan-ch12",
+   "title": "《潘》（Pan）",
+   "description": "1895年在柏林首次发行的文学杂志，《青年》是对它的呼应。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Pan",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "《青年》是对另一份文学杂志《潘》（1895—1900年）的呼应"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "另一份文学杂志《潘》（1895—1900年）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1895—1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "《青年》是对另一份文学杂志《潘》（1895—1900年）的呼应"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "创建人之一是艺术批评家朱尔斯·麦耶-格拉非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "创建人之一是艺术批评家朱尔斯·麦耶-格拉非，他在杂志面世不久后去了巴黎"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "以奥托·艾克曼首次做出来的书页边缘小插图为特色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "《潘》以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色（彩图41）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与平面特色，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作影响评价",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "《潘》中新的平面装饰和字体为后来主流印刷和书籍设计的发展准备好了道路"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为德国新艺术平面与字体实验的先行刊物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-otto-eckmann-ch12",
+   "title": "奥托·艾克曼",
+   "description": "新艺术风格平面艺术家，为《潘》作书页边缘小插图，并设计艾克曼体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Otto Eckmann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "奥托·艾克曼（Otto Eckmann, 1865—1902年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1865—1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "奥托·艾克曼（Otto Eckmann, 1865—1902年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "新艺术风格平面艺术家；字体设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "《潘》以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色"
+      },
+      {
+       "block": "S0161",
+       "quote": "艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe)中进一步传播着他关于字体设计的想法。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《潘》书页边缘小插图；艾克曼体；《艾克曼体范例》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色"
+      },
+      {
+       "block": "S0149",
+       "quote": "被称作艾克曼体（图12.16）"
+      },
+      {
+       "block": "S0161",
+       "quote": "艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe)中进一步传播着他关于字体设计的想法。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述平面与字体活动，不记全部绘画作品",
+     "state": "inferred",
+     "basis": "来源另记字体比较",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "与奥理奥勒体相似，艾克曼体不是直接从罗马字体中发展出来的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其连接《潘》装饰美学与铸造字体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-eckmann-typeface-ch12",
+   "title": "艾克曼体",
+   "description": "1900年由鲁哈德斯铸造厂把艾克曼字母表铸成的金属字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥托·艾克曼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "鲁哈德斯铸造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记被铸造成金属字体的艾克曼体",
+     "state": "inferred",
+     "basis": "来源只记铸造后的字体",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记字体身份与铸造，不记后续无衬线字体谱系",
+     "state": "inferred",
+     "basis": "来源另记字体用途",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "尽管艾克曼体相对于正文更适合于书籍、杂志的标题和题头"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为德国第一种反映现代感性的字体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-klingspor-foundry-ch12",
+   "title": "鲁哈德斯铸造厂／柯林斯坡铸造厂",
+   "description": "铸造艾克曼体、后成为柯林斯坡铸造厂的德国字体铸造厂。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "鲁哈德斯铸造厂（Rudhard'sche Foundry），后为柯林斯坡铸造厂（Klingspor Foundry）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）。该厂厂长为卡尔·柯林斯坡（Karl Klingspor），工厂不久也变成柯林斯坡铸造厂（Klingspor Foundry）。"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "厂长卡尔·柯林斯坡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "该厂厂长为卡尔·柯林斯坡（Karl Klingspor）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "铸造艾克曼字母表与装饰；发布伯恩斯－施密特体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "将一种艾克曼字母表铸造成金属字体"
+      },
+      {
+       "block": "S0171",
+       "quote": "随着艾克曼体的成功，卡尔·柯林斯坡决定发布另一种由青年风格设计师设计的字体伯恩斯－施密特体（Behrens-Schrift）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述字体铸造活动，不记该厂全部产品目录",
+     "state": "inferred",
+     "basis": "来源只作产品线补充",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "除了艾克曼的大写、小写字母表外，铸造厂还铸造了他的一些装饰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明青年风格字体进入商业铸造。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-boecklin-typeface-ch12",
+   "title": "博科林体（Böcklin）",
+   "description": "由奥托·韦斯特发布、以德国象征主义画家阿诺德·博科林命名的折衷主义字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "或许这些字体中传播最为广泛的是博科林体（Böcklin）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥托·韦斯特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "韦斯特亲自设计了这一字体"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "由斯图加特（Stuttgart）的舍特哲色利·奥托·韦斯特（Schriftgiesserei Otto Weisert）发布的一种折衷主义字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以德国象征主义画家阿诺德·博科林的名字命名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "以德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记博科林体这一字体产品",
+     "state": "inferred",
+     "basis": "来源只记该字体",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "或许这些字体中传播最为广泛的是博科林体（Böcklin）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述命名与形式来源，不记全部新奇字体",
+     "state": "inferred",
+     "basis": "来源另记形式来源",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "设计师将比利时和法国新艺术的流畅线条转移到字体上"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为青年风格字体中传播最广的一例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-behrens-schrift-ch12",
+   "title": "伯恩斯－施密特体（Behrens-Schrift）",
+   "description": "由建筑师皮特·伯恩斯设计、柯林斯坡决定发布的字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "卡尔·柯林斯坡决定发布另一种由青年风格设计师设计的字体伯恩斯－施密特体（Behrens-Schrift）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "皮特·伯恩斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "由建筑师皮特·伯恩斯（图12.18）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "与艾克曼不同，伯恩斯用钢笔写他的字母，探索一种不太流畅的风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "与艾克曼不同，伯恩斯用钢笔写他的字母，探索一种不太流畅的风格"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记伯恩斯－施密特体这一字体产品",
+     "state": "inferred",
+     "basis": "来源只记该字体",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "由青年风格设计师设计的字体伯恩斯－施密特体（Behrens-Schrift）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述字体形态与比较，不记伯恩斯全部建筑作品",
+     "state": "inferred",
+     "basis": "来源另记字体比较",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在用于正文时，伯恩斯－施密特体有一种与威廉·莫里斯的乔叟体相似的稠密感"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明青年风格字体的另一种取向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-die-insel-ch12",
+   "title": "《岛》（Die Insel）",
+   "description": "以德国与欧洲艺术家作品为主的杂志，繁衍出因色－沃莱革出版公司。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Die Insel",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "这些杂志的作品包括《彩色的鸟》（Die Bunte Vogel）和《岛》（Die Insel,"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "这是一份以德国艺术家"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1899—1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "1899—1902年）。这是一份以德国艺术家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与性质，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "虽然《岛》是一份肤浅出版物"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明杂志向现代书籍出版机构的转化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "context",
+   "id": "institution-insel-verlag-ch12",
+   "title": "因色－沃莱革出版公司",
+   "description": "由《岛》繁衍出的莱比锡出版公司，以设计良好的现代书籍闻名。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "因色－沃莱革（Insel-Verlag）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "但它却繁衍出了莱比锡出版公司因色－沃莱革（Insel-Verlag）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "以设计良好的现代书籍而闻名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "该公司以设计良好的现代书籍而闻名"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "伯恩斯设计的一艘在圆圈里的帆船公司标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "伯恩斯设计了公司的标志，一艘在圆圈里的帆船，该标志被用作封面设计、版权标记、标签和水印"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述机构与标志，不记全部出版书目",
+     "state": "inferred",
+     "basis": "来源另列早期书目",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》（Also Sprach Zarathustra）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明青年风格向现代书籍设计的延伸。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-stefan-george-schrift-ch12",
+   "title": "斯特凡－乔治－思瑞福特体",
+   "description": "诗人斯特凡·乔治用以出版自己诗集、以无衬线圆形字母为特色的字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "他用自己的“斯特凡－乔治－思瑞福特”体出版了几本诗集，这种字体以无衬线的圆形字母为特色"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "斯特凡·乔治",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "与法国象征主义运动有关联的诗人斯特凡·乔治（Stefan George, 1868—1933年）以诗音步（poetic meter）、标点和模糊图像进行试验"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记由奥托·凡·霍顿在柏林的字体铸造厂发布的该字体",
+     "state": "inferred",
+     "basis": "来源只记该次发布",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "该字体于1907年被奥托·凡·霍顿（Otto von Holten）在柏林的字体铸造厂以四点的尺寸发布出来。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记字体身份与发布，不记全部诗集书目",
+     "state": "inferred",
+     "basis": "来源只作字形描述",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "这种字体以无衬线的圆形字母为特色"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为诗人自造字体的一例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-simplicissimus-ch12",
+   "title": "《同步画派》（Simplicissimus）",
+   "description": "1896年首次发行于慕尼黑的讽刺周刊，以幽默插图和政治卡通为特色。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Simplicissimus",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "讽刺周刊《同步画派》（Simplicissimus）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "讽刺周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "重要的青年风格出版物还包括讽刺周刊《同步画派》（Simplicissimus）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1896年首次发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "1896年首次发行于慕尼黑，与《青年》杂志同一年"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以传统幽默插图和政治卡通为特色，而不是神秘人物或抽象装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "然而，《同步画派》以传统幽默插图和政治卡通为特色（图12.19），而不是神秘人物或抽象装饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与内容特色，不记各期目录",
+     "state": "inferred",
+     "basis": "来源另列供稿人",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "其他为《同步画派》绘图的艺术家包括奥乐夫·古尔布朗森（Olaf Gulbrannson, 1873—1958年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明青年风格出版物中的讽刺取向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-thomas-theodor-heine-ch12",
+   "title": "汤姆斯·西奥多·黑恩",
+   "description": "《同步画派》联合创办人与主要人物，以图画和促销海报批评社会各阶层。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Thomas Theodore Heine",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "汤姆斯·西奥多·黑恩（Thomas Theodore Heine, 1867—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1867—1948年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "汤姆斯·西奥多·黑恩（Thomas Theodore Heine, 1867—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "《同步画派》联合创办人；图画与促销海报作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "《同步画派》联合创办人汤姆斯·西奥多·黑恩（Thomas Theodore Heine, 1867—1948年）是杂志背后的主要人物，他的图画和促销海报批评从中产阶级和贵族阶级到军人的所有人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《同步画派》图画与促销海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "他的图画和促销海报批评从中产阶级和贵族阶级到军人的所有人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其在该刊的角色，不记全部绘画与书籍设计",
+     "state": "inferred",
+     "basis": "来源另记合伙人",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "他的合伙人是出版商阿尔伯特·兰根（Albert Langen, 1869—1909年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为《同步画派》讽刺平面风格的代表。",
+   "questions": ""
+  }
+ ]
+}

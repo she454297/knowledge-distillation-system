@@ -1,0 +1,156 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-19",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-commercial-art-client-structure-ch21",
+   "title": "商业艺术的委托结构与城市中心",
+   "description": "商业艺术的委托人多数是中小企业家，这使艺术家得以开展独立创作或得到适当支持；其设计内容涵盖商店橱窗与零售空间、海报、信笺抬头与商务卡片、字母、日历与章程、报纸广告、包装与公司商标，以及杂志标题封面；书籍设计被视为与版式设计更近似的独立艺术；柏林与慕尼黑最终成为图像设计的活动中心。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "委托人的规模决定了设计者的自主度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "商业艺术的委托人多数是中小企业家，这使得艺术家们得以开展独立的创作活动或得到适当地支持"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以一份委托内容的清单界定“商业艺术”的外延",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "他们承担的设计内容包括商店橱窗和零售空间、海报、信笺抬头和商务卡片、字母、日历和章程、报纸广告、包装和公司商标"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "书籍设计被归入与版式更近的独立艺术，而非商业艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "书籍设计也被视作与版式设计更为近似的独立艺术"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "柏林与慕尼黑成为图像设计的活动中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "即便商业艺术在德国许多城市中相继开展，但柏林和慕尼黑最终成为图像设计的活动中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各类委托的数量与报酬水平",
+     "state": "not_found",
+     "scope": "数量与报酬本章无据",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "商业艺术的委托人多数是中小企业家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "谁下单，决定了设计师能走多远。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bauhaus-alumni-halle-ch21",
+   "title": "包豪斯旧人进入哈雷的团队",
+   "description": "奥特、迪克曼与弗里德兰德-维尔登海恩等包豪斯曾经的学生加入马克斯在哈雷的团队：奥特掌纺织工作室并倾向开放式艺术实验而非机械化生产；迪克曼管理家具工作室，设计皆用木材或悬臂钢；弗里德兰德-维尔登海恩完成柏林皇家瓷厂在哈雷的订单。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "包豪斯的方法在别校被重做，且方向常被改写",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "一些包豪斯曾经的学生"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "贝妮塔·奥特；埃里希·迪克曼；玛格丽特·弗里德兰德-维尔登海恩；沃尔夫冈·廷佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "贝妮塔·奥特（Benita Otte, 1892—1976）、埃里希·迪克曼（Erich Dieckmann, 1896—1944）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "奥特的课程更倾艺术实验，而非德绍式的机械化生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "她在这里开设的课程更倾向于开放式的艺术实验，而非如德绍那样具有发展前景的机械化生产"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "迪克曼的家具只用木材或悬臂钢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他所有的设计都是用木材或悬臂钢制成的家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这批人入职哈雷的具体年份",
+     "state": "not_found",
+     "scope": "入职年份本章无据",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "都加入了马克斯的团队"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "包豪斯关门之前，它的方法已经从后门搬进了别的学校。",
+   "questions": ""
+  }
+ ]
+}

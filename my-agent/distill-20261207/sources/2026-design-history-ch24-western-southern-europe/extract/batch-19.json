@@ -1,0 +1,1557 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-19",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-spanish-civil-war-ch24",
+   "title": "西班牙内战（1936—1939）",
+   "description": "1936 年 7 月军事政变引发，由弗兰科率领的国民军队于 1939 年 4 月击败共和党。前因是第二共和国时期左右冲突与 1934 年 10 月工人革命推动左派人民阵线胜选。德国纳粹与意大利法西斯援助弗兰科，苏联支持共和党并组织国际纵队。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "内战（政治军事冲突）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0342",
+       "quote": "左派的政策和行动激起了1936年7月的军事政变，从而引发了内战"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1936 年 7 月—1939 年 4 月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0342",
+       "quote": "1936年7月的军事政变"
+      },
+      {
+       "block": "S0342",
+       "quote": "他的国民军队最终于1939年4月击败共和党"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "西班牙全境",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "但他们仍在全国范围内激起了残酷的战争"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "第二共和国时期左右强烈冲突；1934 年 10 月工人革命推动左派人民阵线胜选，其政策激起军事政变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0342",
+       "quote": "1934年10月的工人革命推动了左派人民阵线的选举胜利"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "政变 → 德意援助国民军、苏联支持共和党并组国际纵队 → 1939 年 4 月共和党失败",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0342",
+       "quote": "他的国民军队最终于1939年4月击败共和党"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "弗兰科（国民军）；共和党政府；德国纳粹；意大利法西斯；苏联；国际纵队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "弗兰科寻求并接受来自德国纳粹和意大利法西斯的军事援助，苏联则支持共和党人"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "共和党失败，弗兰科独裁开始；多数活跃设计师被迫流亡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "大多数活跃的设计师，不论他们身处国内还是国外，都被迫流亡"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记战损、伤亡与各阶段战役",
+     "state": "not_found",
+     "scope": "战损与战役本章无据",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "但他们仍在全国范围内激起了残酷的战争"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章把内战当作设计史的分水岭：它既催生了最强的宣传海报，也终结了整个职业群体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "actor",
+   "id": "institution-republican-propaganda-ch24",
+   "title": "共和党宣传机构（宣传部、马德里防卫委员会、宣传委员会）",
+   "description": "战争开始不久共和国政府成立宣传部制作大量海报；马德里防卫委员会设有专门负责宣传与新闻的部门；巴塞罗那的宣传委员会积极为海报提供素材，阿拉贡、瓦伦西亚等城市亦然。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "宣传部（共和国政府）；马德里防卫委员会（Junta Delegada de Defensa de Madrid）；宣传委员会（Commissariat of Propaganda，巴塞罗那）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0345",
+       "quote": "战争开始后不久，共和国政府成立了宣传部来制作大量海报"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "政府宣传机构（含专门部门与地方委员会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0345",
+       "quote": "共和国政府成立了宣传部"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马德里；巴塞罗那；阿拉贡；瓦伦西亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0345",
+       "quote": "在巴塞罗那，宣传委员会（Commissariat of Propaganda）积极为海报提供素材，阿拉贡（Aragon）、瓦伦西亚和其他城市亦复如是"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "海报制作；宣传与新闻素材供给；组织工作室与平版印刷车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0344",
+       "quote": "他们组织了各种工作室和平版印刷车间来制作海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各机构成立与撤销的确切日期与人员编制",
+     "state": "not_found",
+     "scope": "日期与编制本章无据",
+     "evidence": [
+      {
+       "block": "S0345",
+       "quote": "战争开始后不久，共和国政府成立了宣传部来制作大量海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "共和党的宣传优势来自组织化：把海报生产纳入政府与委员会体系，而不是靠个人热情。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-sindicat-dibuixants-ch24",
+   "title": "专业设计师联盟（Sindicat de Dibuixants Profesionals）",
+   "description": "1936 年由巴塞罗那一群激进艺术家与设计师创立，是内战中最早加入共和党事业的组织之一，成员包括赫利奥斯·戈麦斯、马蒂·巴斯、卡尔斯·丰奇塞雷与洛伦佐·戈尼伊。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Sindicat de Dibuixants Profesionals（专业设计师联盟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”（Sindicat de Dibuixants Profesionals）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "设计师行业工会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "1936年创立了“专业设计师联盟”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1936 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "巴塞罗那",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "最先加入共和党事业的人当中有巴塞罗那一群激进的艺术家和设计师"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "赫利奥斯·戈麦斯；马蒂·巴斯；卡尔斯·丰奇塞雷；洛伦佐·戈尼伊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "其中包括赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）、马蒂·巴斯、卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）和洛伦佐·戈尼伊"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "内战宣传海报（多采用平版印刷）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "大多数海报都是采用平版印刷的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记会员数与存续时间",
+     "state": "not_found",
+     "scope": "会员与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个设计师工会成为宣传主力，说明西班牙内战的平面设计是有组织的集体行动。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-helios-gomez-ch24",
+   "title": "赫利奥斯·戈麦斯",
+   "description": "1905—1956。巴塞罗那艺术家与设计师，1936 年参与创立「专业设计师联盟」，为最早加入共和党事业的成员之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Helios Gómez",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1905—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；设计师；海报设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "一群激进的艺术家和设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战宣传海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "其中包括赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "专业设计师联盟（1936 年共同创立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "戈麦斯在内战宣传网络中属「创始成员」，本章只记其组织身份，未记作品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-carles-fontsere-ch24",
+   "title": "卡尔斯·丰奇塞雷",
+   "description": "1916—2007。巴塞罗那设计师，1936 年参与创立「专业设计师联盟」，为最早加入共和党事业者之一；是名单中最年轻的一代。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Carles Fontseré",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1916—2007",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；海报设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战宣传海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "专业设计师联盟（1936 年共同创立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "丰奇塞雷 1936 年时年仅二十，本章以他标示内战宣传的「青年一代」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-goni-and-you-ch24",
+   "title": "《「你，你为胜利做了什么？」》海报",
+   "description": "戈尼伊 1938 年设计，题名 And you, what have you done for victory?。借鉴弗莱格的美国一战征兵海报以及其后摩尔（Dmitri Moor）的俄国十月革命海报（见第 20 章）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "And you, what have you done for victory?",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "戈尼伊在1938年设计了《“你，你为胜利做了什么？”》（And you, what have you done for victory?）这张海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "内战动员海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "戈尼伊在1938年设计了《“你，你为胜利做了什么？”》"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "洛伦佐·戈尼伊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "戈尼伊在1938年设计了"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "共和党宣传机构（本章未指明具体单位）",
+     "state": "inferred",
+     "basis": "本章只记其为内战共和党阵营宣传，未指明委托机构",
+     "evidence": [
+      {
+       "block": "S0344",
+       "quote": "海报是他们宣传活动的核心"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1938 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "戈尼伊在1938年设计了"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "（And you, what have you done for victory?）这张海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以直接质问式题名动员个人，构图借鉴美国一战征兵与俄国革命海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "借鉴自詹姆斯·蒙哥马利·弗莱格（James Montgomery Flagg）的美国一战征兵海报"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该海报，不含戈尼伊其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "（And you, what have you done for victory?）这张海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸、印量与张贴范围",
+     "state": "not_found",
+     "scope": "尺寸与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "戈尼伊在1938年设计了《“你，你为胜利做了什么？”》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张海报同时引用美国和俄国的先例：宣传图像的国际语法在 1930 年代已经成型。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josep-bardasano-ch24",
+   "title": "何塞普·巴达萨诺",
+   "description": "1910—1979。内战共和党阵营海报设计者之一，作品以平版印刷为主。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josep Bardasano",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·巴达萨诺（Josep Bardasano, 1910—1979）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1910—1979",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·巴达萨诺（Josep Bardasano, 1910—1979）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战平版印刷海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "大多数海报都是采用平版印刷的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·巴达萨诺（Josep Bardasano, 1910—1979）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "巴达萨诺属内战海报的「职业作者」群体，本章以名单方式记录。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josep-espert-ch24",
+   "title": "何塞普·艾斯博特",
+   "description": "1907—卒年不详。内战共和党阵营海报设计者之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josep Espert",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·艾斯博特（Josep Espert 1907—?）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—?（本章原注）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·艾斯博特（Josep Espert 1907—?）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·艾斯博特（Josep Espert 1907—?）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其卒年、教育背景与作品",
+     "state": "not_found",
+     "scope": "卒年与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞普·艾斯博特（Josep Espert 1907—?）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「卒年不详」在本章战时人物中反复出现，本身即是流亡与战乱的证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jose-briones-ch24",
+   "title": "何塞·布里奥内斯",
+   "description": "1905—1975。内战共和党阵营海报设计者之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "José Briones",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞·布里奥内斯（José Briones, 1905—1975）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1905—1975",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞·布里奥内斯（José Briones, 1905—1975）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞·布里奥内斯（José Briones, 1905—1975）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "何塞·布里奥内斯（José Briones, 1905—1975）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布里奥内斯补完内战海报作者名单，本章对他无更多记录。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-aixafem-el-feixisme-ch24",
+   "title": "《粉碎法西斯主义》（Aixafem el Feixisme）",
+   "description": "以卡塔拉·匹克的一张照片为主体，为加泰罗尼亚宣传委员会制作，约 1936 年（图 24.31）。照片上一个农民脚踩在象征法西斯主义的有裂痕的纳粹十字标志上。本章评为内战时期最有影响力的海报之一。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Aixafem el Feixisme",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "题为《粉碎法西斯主义》（Aixafem el Feixisme）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "摄影海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "普雷·卡塔拉·匹克（照片作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "图 24.31：普雷·卡塔拉·匹克，《粉碎法西斯主义》，约 1936 年。"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "加泰罗尼亚宣传委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "这是为加泰罗尼亚宣传委员会而制作的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "约 1936 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "《粉碎法西斯主义》，约 1936 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "照片；印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以脚踩裂痕纳粹十字的农民形象，把反法西斯立场压缩为一个动作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "照片上一个农民脚踩在象征法西斯主义的有裂痕的纳粹十字标志上"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.31",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "图 24.31：普雷·卡塔拉·匹克，《粉碎法西斯主义》，约 1936 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该海报，不含卡塔拉·匹克其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "题为《粉碎法西斯主义》（Aixafem el Feixisme）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸、印量与署名设计师（仅记照片作者）",
+     "state": "not_found",
+     "scope": "尺寸与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体的海报是内战时期最有影响力的海报之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张照片而非一幅构图成就了这张海报：内战宣传的最高效力来自摄影的直接性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-manuel-monleon-ch24",
+   "title": "曼纽尔·蒙莱昂",
+   "description": "1904—1976。瓦伦西亚设计师，与雷诺一样以照片合成方式制作内战海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Manuel Monleón",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "曼纽尔·蒙莱昂（Manuel Monleón, 1904—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "曼纽尔·蒙莱昂（Manuel Monleón, 1904—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；照片合成作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "以照片合成的方式来制作海报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "照片合成内战海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "以照片合成的方式来制作海报"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "何塞普·雷诺（同乡同道，非合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "则与他的瓦伦西亚（Valencian）同胞何塞普·雷诺（Josep Renau）一样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "曼纽尔·蒙莱昂（Manuel Monleón, 1904—1976）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瓦伦西亚一地出了蒙莱昂与雷诺两位照片合成者，本章据此指出技术流派的地域性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-renau-agricultural-poster-ch24",
+   "title": "雷诺农业宣传海报",
+   "description": "内战期间雷诺为共产党设计的号召力强大的摄影蒙太奇海报，结合摄影与喷枪技术。以富有战斗性的符号作农业宣传：敌人的一只大手伸向田野试图阻止农民耕种，一把刺刀插了进去（彩图24）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "农业宣传海报（何塞普·雷诺）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "他在海报中使用富有战斗性的符号进行农业宣传"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "摄影蒙太奇宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "雷诺为共产党设计了号召力强大的摄影蒙太奇海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "何塞普·雷诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "雷诺为共产党设计了号召力强大的摄影蒙太奇海报，其中结合了摄影和喷枪技术"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "西班牙共产党",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "雷诺为共产党设计了号召力强大的摄影蒙太奇海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "摄影；喷枪绘制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "其中结合了摄影和喷枪技术"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以敌人巨手阻止耕种、刺刀插入的戏剧化动作动员农业生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "海报中敌人的一只大手伸向田野，试图阻止农民耕种它。而为了阻止这只手，一个刺刀插了进去"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "彩图 24",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "一个刺刀插了进去（彩图24）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该农业宣传海报，不含雷诺其他内战海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "他在海报中使用富有战斗性的符号进行农业宣传"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸、印量与张贴范围",
+     "state": "not_found",
+     "scope": "尺寸与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "其中结合了摄影和喷枪技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把「生产」画成搏斗，是内战海报把经济议题军事化的典型手法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "building-paris-1937-spanish-pavilion-ch24",
+   "title": "1937 年巴黎世界博览会西班牙馆",
+   "description": "由理性主义建筑师塞尔特与路易斯·拉卡萨设计，为共和党政府首脑拉戈·卡瓦列罗推动的项目，旨在为共和党从国外获得经济与政治支持。馆内有毕加索《格尔尼卡》、米罗巨幅壁画，以及雷诺《加泰罗尼亚农民的反抗》系列壁画式照片；目的是通过描绘社会与地区性日常生产活动展现西班牙的现代感。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "1937 年巴黎世界博览会西班牙馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "世界博览会国家馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·尤伊斯·塞尔特；路易斯·拉卡萨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "共和党政府（拉戈·卡瓦列罗推动）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "这是共和党政府首脑拉戈·卡瓦列罗推动的项目"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1937 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "陈列《格尔尼卡》、米罗巨幅壁画与雷诺的系列壁画式照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "除了有毕加索的《格尔尼卡》和琼·米罗（Joan Miro）的巨幅壁画外，还有雷诺拍摄的名为《加泰罗尼亚农民的反抗》（Catalan Peasant in Revolt）的一系列壁画式照片"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记展馆材料与结构",
+     "state": "not_found",
+     "scope": "材料与结构本章无据",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "heritage_status",
+     "value": "本章未记其拆除与重建情况",
+     "state": "not_found",
+     "scope": "现状本章无据",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展馆面积、结构与展陈细目",
+     "state": "not_found",
+     "scope": "面积与展陈本章无据",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一座展馆里，绘画（《格尔尼卡》）、摄影（雷诺）与建筑（塞尔特）被编成同一句话——这是本章最完整的一次「总体宣传」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-guernica-ch24",
+   "title": "《格尔尼卡》（Guernica）",
+   "description": "毕加索 1937 年为巴黎世界博览会西班牙馆绘制的大型壁画，描绘德国轰炸西班牙小镇格尔尼卡的场景；由雷诺以共和党政府美术总干事的身份委托。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Guernica",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "除了有毕加索的《格尔尼卡》"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "大型壁画（绘画）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "巴勃罗·毕加索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "共和党政府（雷诺委托）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0355",
+       "quote": "他还委托毕加索创作了大型壁画来描绘德国轰炸西班牙小镇格尔尼卡（Guernica）的场景"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1937 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记颜料与画幅尺寸",
+     "state": "not_found",
+     "scope": "颜料与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "为西班牙馆绘制壁画"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以大型壁画描绘德国轰炸格尔尼卡的场景，服务于共和党的国际宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0355",
+       "quote": "他还委托毕加索创作了大型壁画来描绘德国轰炸西班牙小镇格尔尼卡（Guernica）的场景"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收《格尔尼卡》，不含毕加索其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "除了有毕加索的《格尔尼卡》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记画幅尺寸、创作周期与展出后的去向",
+     "state": "not_found",
+     "scope": "尺寸与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一件由政府部门委托、为国际公关而作的作品，后来成为 20 世纪最著名的战争图像。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-luis-lacasa-ch24",
+   "title": "路易斯·拉卡萨",
+   "description": "1899—1966。理性主义建筑师，与塞尔特共同设计 1937 年巴黎世界博览会西班牙馆。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Luis Lacasa",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "路易斯·拉卡萨（Luis Lacasa, 1899—1966）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1966",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "路易斯·拉卡萨（Luis Lacasa, 1899—1966）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师（理性主义）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴黎世界博览会西班牙馆（与塞尔特合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "约瑟夫·尤伊斯·塞尔特（共同设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "路易斯·拉卡萨（Luis Lacasa, 1899—1966）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "拉卡萨与塞尔特的合作把西班牙理性主义推上国际展台，也是这一代建筑师最后的公共项目之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-civil-war-poster-sources-ch24",
+   "title": "内战海报的三条风格来源",
+   "description": "本章对内战海报风格来源的分类：一是借用第一次世界大战海报的叙述手法；二是采用布尔什维克革命或苏维埃社会主义现实主义中肌肉战士的英雄描绘；三是反映流畅的装饰（Deco）广告风格。连电影海报也成为灵感与技艺的来源。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "内战海报的风格来自三条线索：一战叙事手法、苏维埃英雄描绘、装饰广告风格；电影海报亦为来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "有的借用第一次世界大战海报的叙述手法，有的采用了来自布尔什维克革命（Bolshevik Revolution）或苏维埃社会主义现实主义（Soviet Socialist Realism）肌肉战士的英雄描绘手法"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "内战期间共和党在政治宣传上取得优势，海报是宣传活动的核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0344",
+       "quote": "虽然共和党人缺少物资，但他们在政治宣传中取得了优势"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "主题从维护军事团结到生产更多食物，并争取对不同左派政党的支持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0344",
+       "quote": "海报的主题从维护军事团结到生产更多食物"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "本章未记提出该分类的具体论者",
+     "state": "not_found",
+     "scope": "分类提出者本章无据",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "这些海报的风格和主题各不相同"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各来源在海报总量中的比例",
+     "state": "not_found",
+     "scope": "比例本章无据",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "这些海报的风格和主题各不相同"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章用「三条来源」把内战海报从「宣传」还原为「风格的混合体」。",
+   "questions": ""
+  }
+ ]
+}

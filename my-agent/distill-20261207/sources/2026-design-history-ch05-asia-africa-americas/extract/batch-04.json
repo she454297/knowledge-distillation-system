@@ -1,0 +1,836 @@
+{
+ "doc_id": "2026-design-history-ch05-asia-africa-americas",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-zhang-xu-ch05",
+   "title": "张旭",
+   "description": "唐代书法家、官员，唐玄宗朝任职，饮中八仙之一，以草书最著名，风格据传受舞者启发。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "张旭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "唐代著名的书法家有张旭（生卒年不详）和怀素（725—785年）。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书法家、官员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "张旭是唐玄宗统治时期的一名官员，被誉为饮中八仙之一。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《古诗四帖》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "这在其据传是他的书法作品《古诗四帖》中表现得十分明显。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "唐代著名的书法家有张旭（生卒年不详）和怀素（725—785年）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其草书风格与《古诗四帖》归属，不涉真伪鉴定",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "其草书风格据说是受一位舞者的启发。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "草书风格被描述为受表演动作启发，是书法与身体动态关联的早期例证。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-huai-su-ch05",
+   "title": "怀素",
+   "description": "唐代僧人、书法家，入长安后受杰出诗人关注，草书举世闻名。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "怀素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "僧人、书法家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "以草书闻名，本章未列具体作品名",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名。"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "入首都长安后得到杰出诗人关注",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其身份与草书声誉，不列作品谱系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "怀素是一个和尚，在进入首都长安后得到杰出诗人们的关注，其草书书法举世闻名。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与张旭并列为唐代草书的两个标杆。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-bisheng-movable-type-ch05",
+   "title": "毕昇活字印刷术",
+   "description": "沈括在1088年《梦溪笔谈》中记载毕昇约1045年发明活字印刷，领先欧洲古腾堡；毕昇以胶泥刻字烧成陶字模，一宇一印，按需编排、字模可重复使用，其动机是雕版费时且一版只能用一次。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "毕昇在1045年左右发明活字印刷，领先于欧洲古腾堡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "胶泥刻字烧成陶字模，一字一印，可重复使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "毕昇使用胶泥片刻字，然后烧制成陶一字一印，使用时根据需要的文字编排，字模可以重复使用。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "发明动机是雕版费时费力且一版仅用一次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "毕昇原为印刷的雕版工，他发现雕版费时费力，仅能使用一次，新书就需要雕新版，从而启发了他发明了活字版印刷的方法。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "活字的核心是字模复用，此思路比欧洲早约四百年。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bi-sheng-ch05",
+   "title": "毕昇",
+   "description": "北宋印刷工匠，原为雕版工，约1045年发明胶泥活字印刷，事迹经沈括《梦溪笔谈》记载。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "毕昇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕版工、活字印刷发明者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "毕昇原为印刷的雕版工，他发现雕版费时费力，仅能使用一次，新书就需要雕新版，从而启发了他发明了活字版印刷的方法。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "胶泥活字印刷术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "毕昇原为印刷的雕版工，他发现雕版费时费力，仅能使用一次，新书就需要雕新版，从而启发了他发明了活字版印刷的方法。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "990—1051年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章所记全部来自沈括转述，未见其印本实物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术发明者身份为工匠而非士人，其事迹靠文人笔记留存。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-shen-kuo-ch05",
+   "title": "沈括",
+   "description": "北宋科学家、官员，1088年刊《梦溪笔谈》，记载毕昇活字印刷术，是该项发明的主要文献来源。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "沈括",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "科学家、官员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《梦溪笔谈》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1031—1095年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其作为活字印刷的记述者，不涉其其他著述",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术史的传递依赖文人笔记，沈括是关键的中间人。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "pub-mengxi-bitan-ch05",
+   "title": "《梦溪笔谈》",
+   "description": "沈括1088年成书的笔记，其中记载毕昇约1045年发明的活字印刷术，是该项技术最早的文献记录。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《梦溪笔谈》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "笔记体著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1088年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "记载毕昇活字印刷术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只用其活字印刷条，不涉全书内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "活字印刷唯一的早期一手记载。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-wang-zhen-wooden-type-ch05",
+   "title": "王祯木活字与转轮字盘",
+   "description": "元代官员王祯约1298年以刻字木块替代胶泥字模，并设计固定排列文字的框架；其最重要贡献是旋转台上的字盘，可更有效储存字符，并依韵书音调建立两表（押韵类型表与常用字表）配数字检索。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "王祯以木块刻字替代胶泥，并设计固定排列的框架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "旋转字盘按韵表与常用字表配数字检索字符",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "系统涉及押韵类型表与最常用字符表两张表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他的系统涉及两张表，一张是从书中得来的押韵类型表，另一张是最常用的字符表。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从字模材料转向检索系统，是活字工艺的组织性突破。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-wang-zhen-ch05",
+   "title": "王祯",
+   "description": "元代官员，约1298年改良木活字并创制转轮字盘与韵表检索系统。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "王祯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "官员、活字印刷改良者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "木活字与转轮字盘",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1290—1333年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其活字改良，不涉其农书等其他著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把活字从\"能排\"推进到\"可检索\"。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-rotary-type-rack-ch05",
+   "title": "转轮排版架",
+   "description": "王祯设计的旋转台字盘，用于存放活字，可更有效储存与取用字符；配合按韵分类的两张字表与数字编号检索。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "活字储存与检索装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记字盘材质",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以旋转取字替代逐架翻检，提高排字效率",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "王祯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "根据中国官方韵律书中的音调，王祯创建了一个整合汉字的系统。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指转轮字盘装置，不含其韵表体例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "每个文字都配有一个数字，当合适的数字被点到时，字符块即被 图 5.05：旋转排版板，中国，年代不详。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只据文字描述，无实物或图样细节",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把仓储与检索做成机械装置，是活字排印的系统性设计。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-huang-tingjian-ch05",
+   "title": "黄庭坚",
+   "description": "宋代书法家、画家、诗人，主张书法为自我表达媒介，代表作《廉颇蔺相如列传》卷近六十英尺、近一千二百字。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "黄庭坚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "黄庭坚（1045—1105年）是宋代杰出的书法家，他不仅在书法方面有卓越之处，也是一位著名的画家和诗人。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书法家、画家、诗人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "黄庭坚（1045—1105年）是宋代杰出的书法家，他不仅在书法方面有卓越之处，也是一位著名的画家和诗人。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《廉颇蔺相如列传》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1045—1105年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "黄庭坚（1045—1105年）是宋代杰出的书法家，他不仅在书法方面有卓越之处，也是一位著名的画家和诗人。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其书法主张与该卷，不涉诗学成就",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "像前辈一样，他相信书法应该是一个自我表达的媒介。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "书法被明确表述为自我表达，且作品被读作政治隐喻。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-lianpo-linxiangru-ch05",
+   "title": "《廉颇蔺相如列传》卷",
+   "description": "黄庭坚1095年所书长卷，近六十英尺、近一千二百字，写公元前3世纪赵国两名官员的竞争，文字被解读为北宋党争隐喻，黄因此被贬。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "书法长卷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纸本墨书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1095年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "黄庭坚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他的主要作品是《廉颇蔺相如列传》（1095年），卷轴近60英尺长，有近1,200个文字。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该长卷，不含其他传本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "它描述了公元前3世纪赵国两名官员的竞争，然而其中的文字却被解读为北宋政治的党派相争，诠释了北宋的政治背景。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其尺寸、内容与政治解读，不涉递藏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "它描述了公元前3世纪赵国两名官员的竞争，然而其中的文字却被解读为北宋政治的党派相争，诠释了北宋的政治背景。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "书写内容与政治处境的互文，使书法成为政治表达。",
+   "questions": "",
+   "batch": "batch-04"
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "doc_id": "2026-design-history-ch33-africa",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-italian-colonial-architecture-ch33",
+   "title": "意大利殖民建筑与本土文化象征",
+   "description": "意大利建筑师为厄立特里亚与利比亚的办事处、酒店、市场、银行与剧院设计标志性建筑。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-tripoli-trade-fair-ch33",
+   "title": "的黎波里贸易展览会",
+   "description": "1927至1939年一年一度举办，首届布局遵循米兰展会先例，1936年展出利比亚艺术馆。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "第1届展会的布局遵循米兰年度展会的先例。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "第1届展会的布局遵循米兰年度展会的先例。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "“本土应用艺术政府办公室”组织博览会和展览，特别是一年一度的黎波里贸易博览会。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "“本土应用艺术政府办公室”组织博览会和展览，特别是一年一度的黎波里贸易博览会。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-ufficio-arti-applicate-ch33",
+   "title": "本土应用艺术政府办公室",
+   "description": "意大利殖民政府设立，组织博览会与展览，1929年成为艺术与手工艺学校以推广应用艺术教学。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "朱塞佩·沃尔皮（Giuseppe Volpi）发展地方产业（主要包括农业）的举措之一，是成立了“本土应用艺术政府办公室”（the Ufficio Governativo delle Arte Applicate Indigene），以增强地方应用艺术的发展，特别是珠宝制作、金属加工和织毯。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "朱塞佩·沃尔皮（Giuseppe Volpi）发展地方产业（主要包括农业）的举措之一，是成立了“本土应用艺术政府办公室”（the Ufficio Governativo delle Arte Applicate Indigene），以增强地方应用艺术的发展，特别是珠宝制作、金属加工和织毯。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "在制定针对土著手工艺的政策时，意大利人效仿了法国在北非的做法。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "在制定针对土著手工艺的政策时，意大利人效仿了法国在北非的做法。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "朱塞佩·沃尔皮（Giuseppe Volpi）发展地方产业（主要包括农业）的举措之一，是成立了“本土应用艺术政府办公室”（the Ufficio Governativo delle Arte Applicate Indigene），以增强地方应用艺术的发展，特别是珠宝制作、金属加工和织毯。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-libya-indigenous-crafts-ch33",
+   "title": "利比亚本土手工艺政策",
+   "description": "1935年设立穆斯林本土艺术和手工艺学校，设妇女专区培训装饰艺术，将本土工艺当作真实文化典范。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "的黎波里塔尼亚“真实”生活的象征，本土手工艺成为了20世纪20年代末至30年代旅游业扩张发展中的主旨。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "的黎波里塔尼亚“真实”生活的象征，本土手工艺成为了20世纪20年代末至30年代旅游业扩张发展中的主旨。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1935 年，巴尔博创立了 “穆斯林本土艺术和手工艺学校” （Muslim School of Indigenous",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1935 年，巴尔博创立了 “穆斯林本土艺术和手工艺学校” （Muslim School of Indigenous"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "Arts and Crafts），其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "Arts and Crafts），其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "的黎波里塔尼亚“真实”生活的象征，本土手工艺成为了20世纪20年代末至30年代旅游业扩张发展中的主旨。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-carlo-rava-ch33",
+   "title": "卡洛·恩里科·拉瓦",
+   "description": "1940年米兰三年展展出殖民地设计方案与设备，主张手工艺复兴但反对延续利比亚民俗主题。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "在1940年米兰第七届建筑与设计三年展上，拉瓦展出了自己的殖民地设计方案。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "在1940年米兰第七届建筑与设计三年展上，拉瓦展出了自己的殖民地设计方案。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "拉瓦将展品分类，包括家具、家居用品和旅行设备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "拉瓦将展品分类，包括家具、家居用品和旅行设备。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "拉瓦支持手工艺复兴，但反对延续利比亚民俗主题，他认为这些是利比亚传统文化的典范。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "拉瓦支持手工艺复兴，但反对延续利比亚民俗主题，他认为这些是利比亚传统文化的典范。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-04"
+  }
+ ]
+}

@@ -1,0 +1,1683 @@
+{
+  "total": 185,
+  "by_type": {
+    "building": 1,
+    "civilization": 8,
+    "culture": 23,
+    "event": 4,
+    "person": 31,
+    "place": 20,
+    "political-entity": 8,
+    "procedure": 9,
+    "publication": 4,
+    "term": 57,
+    "work": 20
+  },
+  "units": [
+    {
+      "ku_id": "buildings/parthenon",
+      "type": "building",
+      "title": "帕特农神庙（Parthenon）",
+      "name_en": "Parthenon",
+      "sub_type": "待定（神庙）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/aegean",
+      "type": "civilization",
+      "title": "爱琴海文明（Aegean civilisation）",
+      "name_en": "Aegean civilisation",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/china-early",
+      "type": "civilization",
+      "title": "中国早期文明（Early Chinese civilisation）",
+      "name_en": "Early Chinese civilisation",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/egypt",
+      "type": "civilization",
+      "title": "埃及文明（Egyptian civilisation）",
+      "name_en": "Egyptian civilisation",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/greek-civilization",
+      "type": "civilization",
+      "title": "希腊文明（Greek civilisation）",
+      "name_en": "Greek civilisation",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/indus-valley",
+      "type": "civilization",
+      "title": "印度河流域文明（Indus Valley civilisation）",
+      "name_en": "Indus Valley civilisation",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/mesopotamia",
+      "type": "civilization",
+      "title": "美索不达米亚文明（Mesopotamia）",
+      "name_en": "Mesopotamia",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/roman-civilization",
+      "type": "civilization",
+      "title": "罗马文明（Roman civilisation）",
+      "name_en": "Roman civilisation",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "civilizations/sumer",
+      "type": "civilization",
+      "title": "苏美尔文明（Sumer）",
+      "name_en": "Sumer",
+      "sub_type": "待定",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/acheulean",
+      "type": "culture",
+      "title": "阿舍利（Acheulean）",
+      "name_en": "Acheulean",
+      "sub_type": "待定（石器工具传统）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/aurignacian",
+      "type": "culture",
+      "title": "奥瑞纳（Aurignacian）",
+      "name_en": "Aurignacian",
+      "sub_type": "待定（石器工具传统）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/cishan",
+      "type": "culture",
+      "title": "磁山文化（Cishan culture）",
+      "name_en": "Cishan culture",
+      "sub_type": "待定（新石器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/cycladic",
+      "type": "culture",
+      "title": "基克拉迪文化（Cycladic）",
+      "name_en": "Cycladic culture",
+      "sub_type": "待定（爱琴海文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/dawenkou",
+      "type": "culture",
+      "title": "大汶口文化（Dawenkou culture）",
+      "name_en": "Dawenkou culture",
+      "sub_type": "待定（新石器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/erligang",
+      "type": "culture",
+      "title": "二里岗文化（Erligang culture）",
+      "name_en": "Erligang culture",
+      "sub_type": "待定（早期青铜时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/erlitou",
+      "type": "culture",
+      "title": "二里头文化（Erlitou culture）",
+      "name_en": "Erlitou culture",
+      "sub_type": "待定（早期青铜时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/hallstatt",
+      "type": "culture",
+      "title": "哈尔斯塔特文化（Hallstatt）",
+      "name_en": "Hallstatt culture",
+      "sub_type": "待定（欧洲铁器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/harappan",
+      "type": "culture",
+      "title": "哈拉帕文化（Harappan）",
+      "name_en": "Harappan culture",
+      "sub_type": "待定（印度河流域文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/jomon",
+      "type": "culture",
+      "title": "绳文（Jomon）",
+      "name_en": "Jomon",
+      "sub_type": "待定（陶器文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/la-tene",
+      "type": "culture",
+      "title": "拉坦诺文化（La Tène）",
+      "name_en": "La Tène culture",
+      "sub_type": "待定（欧洲铁器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/longshan",
+      "type": "culture",
+      "title": "龙山文化（Longshan culture）",
+      "name_en": "Longshan culture",
+      "sub_type": "待定（新石器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/minoan",
+      "type": "culture",
+      "title": "米诺斯（克里特）文明（Minoan / Cretan civilisation）",
+      "name_en": "Minoan (Cretan) civilisation",
+      "sub_type": "待定（爱琴海青铜时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/mousterian",
+      "type": "culture",
+      "title": "莫斯特（Mousterian）",
+      "name_en": "Mousterian",
+      "sub_type": "待定（石器工具传统）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/mycenaean",
+      "type": "culture",
+      "title": "迈锡尼文明（Mycenaean civilisation）",
+      "name_en": "Mycenaean civilisation",
+      "sub_type": "待定（爱琴海青铜时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/oldowan",
+      "type": "culture",
+      "title": "奥杜韦文化（Oldowan）",
+      "name_en": "Oldowan",
+      "sub_type": "待定（工具制造传统，sub_type 枚举第三步待补）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/olmec",
+      "type": "culture",
+      "title": "奥尔梅克文化（Olmec）",
+      "name_en": "Olmec culture",
+      "sub_type": "待定（中美洲早期文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/peiligang",
+      "type": "culture",
+      "title": "裴李岗文化（Peiligang culture）",
+      "name_en": "Peiligang culture",
+      "sub_type": "待定（新石器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/ubaid",
+      "type": "culture",
+      "title": "奥贝德文化（Ubaid）",
+      "name_en": "Ubaid",
+      "sub_type": "待定（史前/早期文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/urnfield",
+      "type": "culture",
+      "title": "瓮棺文化（Urnfield culture）",
+      "name_en": "Urnfield culture",
+      "sub_type": "待定（欧洲青铜时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/uruk",
+      "type": "culture",
+      "title": "乌鲁克文化（Uruk）",
+      "name_en": "Uruk",
+      "sub_type": "待定（早期文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/yangshao-culture",
+      "type": "culture",
+      "title": "仰韶文化（Yangshao culture）",
+      "name_en": "Yangshao culture",
+      "sub_type": "待定（新石器时代文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "cultures/zapotec",
+      "type": "culture",
+      "title": "萨巴特克文化（Zapotec）",
+      "name_en": "Zapotec culture",
+      "sub_type": "待定（中美洲早期文化）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "events/battle-of-kadesh",
+      "type": "event",
+      "title": "卡迭石之战（Battle of Kadesh）",
+      "name_en": "Battle of Kadesh",
+      "sub_type": "historical_occurrence",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "events/fall-of-rome-476",
+      "type": "event",
+      "title": "罗马陷落（Fall of Rome, 476）",
+      "name_en": "Fall of Rome (476)",
+      "sub_type": "historical_occurrence",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "events/persian-conquest-of-babylon",
+      "type": "event",
+      "title": "波斯征服巴比伦（Persian conquest of Babylon）",
+      "name_en": "Persian conquest of Babylon",
+      "sub_type": "historical_occurrence",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "events/vesuvius-eruption-79",
+      "type": "event",
+      "title": "维苏威火山爆发（Eruption of Mt. Vesuvius, 79）",
+      "name_en": "Eruption of Mt. Vesuvius (79)",
+      "sub_type": "historical_occurrence",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/adam-lucas",
+      "type": "person",
+      "title": "亚当·卢卡斯（Adam Lucas）",
+      "name_en": "Adam Lucas",
+      "sub_type": "待定（学者）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/amasis-painter",
+      "type": "person",
+      "title": "阿玛西斯（Amasis）",
+      "name_en": "Amasis (painter)",
+      "sub_type": "待定（画家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/archimedes",
+      "type": "person",
+      "title": "阿基米德（Archimedes）",
+      "name_en": "Archimedes",
+      "sub_type": "待定（数学家/发明家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/byzas",
+      "type": "person",
+      "title": "拜占斯（Byzas）",
+      "name_en": "Byzas",
+      "sub_type": "待定（国王）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/cheops-khufu",
+      "type": "person",
+      "title": "基奥普斯／胡夫（Cheops / Khufu）",
+      "name_en": "Cheops (Khufu)",
+      "sub_type": "待定（法老）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/christopher-stringer",
+      "type": "person",
+      "title": "克里斯托弗·斯特林格（Christopher Stringer）",
+      "name_en": "Christopher Stringer",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/constantine",
+      "type": "person",
+      "title": "康斯坦丁大帝（Constantine）",
+      "name_en": "Constantine",
+      "sub_type": "待定（皇帝）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/croesus",
+      "type": "person",
+      "title": "克利萨斯王（Croesus）",
+      "name_en": "Croesus",
+      "sub_type": "待定（君主）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/ctesibius",
+      "type": "person",
+      "title": "亚历山大的特西比乌斯（Ctesibius of Alexandria）",
+      "name_en": "Ctesibius of Alexandria",
+      "sub_type": "待定（发明家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/cyrus-the-great",
+      "type": "person",
+      "title": "居鲁士大帝（Cyrus the Great）",
+      "name_en": "Cyrus the Great",
+      "sub_type": "待定（君主）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/daniel-wilson",
+      "type": "person",
+      "title": "丹尼尔·威尔逊（Daniel Wilson）",
+      "name_en": "Daniel Wilson",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/darius-i",
+      "type": "person",
+      "title": "大流士一世（Darius I）",
+      "name_en": "Darius I",
+      "sub_type": "待定（君主）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/euphronios",
+      "type": "person",
+      "title": "欧弗洛尼奥斯（Euphronios）",
+      "name_en": "Euphronios",
+      "sub_type": "待定（陶艺画家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/exekias",
+      "type": "person",
+      "title": "埃克塞基亚斯（Exekias）",
+      "name_en": "Exekias",
+      "sub_type": "待定（陶艺家/画家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/hero-alexandria",
+      "type": "person",
+      "title": "亚历山大的希罗（Hero of Alexandria）",
+      "name_en": "Hero of Alexandria",
+      "sub_type": "待定（理论家/实验者）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/hetepheres",
+      "type": "person",
+      "title": "赫特弗瑞丝（Hetepheres）",
+      "name_en": "Hetepheres",
+      "sub_type": "待定（王后）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/jurgensen-thomsen",
+      "type": "person",
+      "title": "克里斯蒂安·斯泰恩森·托姆森（Jurgensen Thomsen）",
+      "name_en": "Jurgensen Thomsen",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/lewis-mumford",
+      "type": "person",
+      "title": "刘易斯·芒福德（Lewis Mumford）",
+      "name_en": "Lewis Mumford",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/louis-leakey",
+      "type": "person",
+      "title": "路易斯·利基（Louis Leakey）",
+      "name_en": "Louis Leakey",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/marek-kohn",
+      "type": "person",
+      "title": "马雷克·科恩（Marek Kohn）",
+      "name_en": "Marek Kohn",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/milford-wolpoff",
+      "type": "person",
+      "title": "米尔福德·沃尔波夫（Milford Wolpoff）",
+      "name_en": "Milford Wolpoff",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/pericles",
+      "type": "person",
+      "title": "伯里克利（Pericles）",
+      "name_en": "Pericles",
+      "sub_type": "待定（政治家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/phidias",
+      "type": "person",
+      "title": "菲狄亚斯（Phidias）",
+      "name_en": "Phidias",
+      "sub_type": "待定（雕塑家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/philon-byzantium",
+      "type": "person",
+      "title": "拜占庭的菲隆（Philon of Byzantium）",
+      "name_en": "Philon of Byzantium",
+      "sub_type": "待定（发明家/工程师）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/plato",
+      "type": "person",
+      "title": "柏拉图（Plato）",
+      "name_en": "Plato",
+      "sub_type": "待定（哲学家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/plutarch",
+      "type": "person",
+      "title": "普鲁塔克（Plutarch）",
+      "name_en": "Plutarch",
+      "sub_type": "待定（史家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/polykleitos",
+      "type": "person",
+      "title": "波留克列特斯（Polykleitos）",
+      "name_en": "Polykleitos",
+      "sub_type": "待定（雕塑家）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/romulus-augustus",
+      "type": "person",
+      "title": "罗慕路斯·奥古斯都（Romulus Augustus）",
+      "name_en": "Romulus Augustus",
+      "sub_type": "待定（皇帝）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/sarah-allan",
+      "type": "person",
+      "title": "莎拉·艾兰（Sarah Allan）",
+      "name_en": "Sarah Allan",
+      "sub_type": "待定（学者）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/steven-mithen",
+      "type": "person",
+      "title": "史蒂芬·米森（Steven Mithen）",
+      "name_en": "Steven Mithen",
+      "sub_type": "scholar",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "persons/tutankhamen",
+      "type": "person",
+      "title": "图坦卡蒙（Tutankhamen）",
+      "name_en": "Tutankhamen",
+      "sub_type": "待定（法老）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/altamira",
+      "type": "place",
+      "title": "阿尔塔米拉（Altamira）",
+      "name_en": "Altamira",
+      "sub_type": "待定（洞穴遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/arnhem-land",
+      "type": "place",
+      "title": "阿纳姆地（Arnhem Land）",
+      "name_en": "Arnhem Land",
+      "sub_type": "待定（区域）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/byblos",
+      "type": "place",
+      "title": "比布鲁斯（Byblos）",
+      "name_en": "Byblos",
+      "sub_type": "待定（城市）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/carthage",
+      "type": "place",
+      "title": "迦太基（Carthage）",
+      "name_en": "Carthage",
+      "sub_type": "待定（城市/殖民地）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/chanhu-daro",
+      "type": "place",
+      "title": "昌胡达罗（Chanhu-Daro）",
+      "name_en": "Chanhu-Daro",
+      "sub_type": "待定（城市/遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/constantinople",
+      "type": "place",
+      "title": "君士坦丁堡（Constantinople）",
+      "name_en": "Constantinople",
+      "sub_type": "待定（城市）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/egypt",
+      "type": "place",
+      "title": "埃及（Egypt）",
+      "name_en": "Egypt",
+      "sub_type": "待定（区域）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/hallstatt",
+      "type": "place",
+      "title": "哈尔斯塔特（Hallstatt）",
+      "name_en": "Hallstatt",
+      "sub_type": "待定（遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/harappa",
+      "type": "place",
+      "title": "哈拉帕（Harappa）",
+      "name_en": "Harappa",
+      "sub_type": "待定（城市/遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/herculaneum",
+      "type": "place",
+      "title": "赫库兰尼姆（Herculaneum）",
+      "name_en": "Herculaneum",
+      "sub_type": "待定（古城遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/knossos",
+      "type": "place",
+      "title": "克诺索斯（Knossos）",
+      "name_en": "Knossos",
+      "sub_type": "待定（城市/遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/langdale-pike",
+      "type": "place",
+      "title": "兰代尔派克（Langdale Pike）",
+      "name_en": "Langdale Pike",
+      "sub_type": "待定（遗址/工场）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/lascaux",
+      "type": "place",
+      "title": "拉斯科（Lascaux）",
+      "name_en": "Lascaux",
+      "sub_type": "待定（洞穴遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/mesopotamia",
+      "type": "place",
+      "title": "美索不达米亚（Mesopotamia）",
+      "name_en": "Mesopotamia",
+      "sub_type": "待定（区域）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/mohenjo-daro",
+      "type": "place",
+      "title": "摩亨佐达罗（Mohenjo-Daro）",
+      "name_en": "Mohenjo-Daro",
+      "sub_type": "待定（城市/遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/olduvai-gorge",
+      "type": "place",
+      "title": "奥杜韦峡谷（Olduvai Gorge）",
+      "name_en": "Olduvai Gorge",
+      "sub_type": "待定（遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/phoenicia",
+      "type": "place",
+      "title": "腓尼基（Phoenicia）",
+      "name_en": "Phoenicia",
+      "sub_type": "待定（区域）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/pompeii",
+      "type": "place",
+      "title": "庞贝（Pompeii）",
+      "name_en": "Pompeii",
+      "sub_type": "待定（古城遗址）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/sidon",
+      "type": "place",
+      "title": "西顿（Sidon）",
+      "name_en": "Sidon",
+      "sub_type": "待定（城市）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "places/tyre",
+      "type": "place",
+      "title": "泰尔（Tyre）",
+      "name_en": "Tyre",
+      "sub_type": "待定（城市）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/byzantine-empire",
+      "type": "political-entity",
+      "title": "拜占庭帝国（Byzantine Empire）",
+      "name_en": "Byzantine Empire",
+      "sub_type": "待定（帝国）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/lydia",
+      "type": "political-entity",
+      "title": "吕底亚王国（Lydia）",
+      "name_en": "Lydia",
+      "sub_type": "待定（王国）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/persian-empire",
+      "type": "political-entity",
+      "title": "波斯帝国（Persian Empire）",
+      "name_en": "Persian Empire",
+      "sub_type": "待定（帝国）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/qin-dynasty",
+      "type": "political-entity",
+      "title": "秦朝（Qin dynasty）",
+      "name_en": "Qin dynasty",
+      "sub_type": "待定（王朝）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/roman-empire",
+      "type": "political-entity",
+      "title": "罗马帝国（Roman Empire）",
+      "name_en": "Roman Empire",
+      "sub_type": "待定（帝国）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/sassanid-empire",
+      "type": "political-entity",
+      "title": "波斯萨珊王朝（Sassanid Empire）",
+      "name_en": "Sassanid Empire",
+      "sub_type": "待定（王朝）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/shang-dynasty",
+      "type": "political-entity",
+      "title": "商朝（Shang dynasty）",
+      "name_en": "Shang dynasty",
+      "sub_type": "待定（王朝）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "political-entities/zhou-dynasty",
+      "type": "political-entity",
+      "title": "周朝（Zhou dynasty）",
+      "name_en": "Zhou dynasty",
+      "sub_type": "待定（王朝）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/cuneiform-writing",
+      "type": "procedure",
+      "title": "楔形文字刻写（cuneiform writing）",
+      "name_en": "cuneiform writing",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/glass-blowing",
+      "type": "procedure",
+      "title": "吹制玻璃（glass blowing）",
+      "name_en": "glass blowing",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/glass-cutting",
+      "type": "procedure",
+      "title": "玻璃切削（glass cutting）",
+      "name_en": "glass cutting",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/greek-vase-painting",
+      "type": "procedure",
+      "title": "希腊陶器绘制（Greek vase painting）",
+      "name_en": "Greek vase painting",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/iron-working",
+      "type": "procedure",
+      "title": "冶铁（iron working）",
+      "name_en": "iron working",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/levallois-technique",
+      "type": "procedure",
+      "title": "勒瓦卢瓦技术（Levallois technique）",
+      "name_en": "Levallois technique",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/painted-pottery",
+      "type": "procedure",
+      "title": "彩陶制作（painted pottery）",
+      "name_en": "painted pottery production",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/papyrus-making",
+      "type": "procedure",
+      "title": "纸莎草纸制作（papyrus making）",
+      "name_en": "papyrus making",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "procedures/piece-mold-casting",
+      "type": "procedure",
+      "title": "范铸法（piece-mold casting）",
+      "name_en": "piece-mold casting",
+      "sub_type": "manufacturing",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "publications/hero-works",
+      "type": "publication",
+      "title": "希罗论著（Hero's treatises）",
+      "name_en": "Hero's treatises",
+      "sub_type": "待定（技术论著）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "publications/kaogongji",
+      "type": "publication",
+      "title": "《考工记》（Kaogongji, \"Record of Examination of Craftsmen\"）",
+      "name_en": "Kaogongji",
+      "sub_type": "待定（古代文献/技术典籍）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "publications/mechanike-syntaxis",
+      "type": "publication",
+      "title": "《力学纲要》（Mechanike Syntaxis）",
+      "name_en": "Mechanike Syntaxis",
+      "sub_type": "待定（技术论著）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "publications/republic",
+      "type": "publication",
+      "title": "《理想国》（Republic）",
+      "name_en": "Republic",
+      "sub_type": "待定（哲学论著）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/adze",
+      "type": "term",
+      "title": "扁斧（adze）",
+      "name_en": "adze",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/aeolipile",
+      "type": "term",
+      "title": "汽转球（aeolipile / 希罗引擎）",
+      "name_en": "aeolipile (Hero's engine)",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/amphora",
+      "type": "term",
+      "title": "双耳瓶（amphora）",
+      "name_en": "amphora",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/ballista",
+      "type": "term",
+      "title": "床弩炮（ballista）",
+      "name_en": "ballista",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/banausoi",
+      "type": "term",
+      "title": "banausoi（手工匠人）",
+      "name_en": "banausoi",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/bireme-trireme",
+      "type": "term",
+      "title": "腓尼基桨帆船（bireme and trireme）",
+      "name_en": "bireme and trireme",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/bow-and-arrow",
+      "type": "term",
+      "title": "弓和箭（bow and arrow）",
+      "name_en": "bow and arrow",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/bronze-inscription",
+      "type": "term",
+      "title": "金文（bronze inscription）",
+      "name_en": "bronze inscription (jinwen)",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/cave-painting",
+      "type": "term",
+      "title": "洞穴绘画与岩石艺术（cave painting and rock art）",
+      "name_en": "cave painting and rock art",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/civilization-definition",
+      "type": "term",
+      "title": "文明——本章定义（civilisation）",
+      "name_en": "civilisation",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/civilization-mumford-definition",
+      "type": "term",
+      "title": "文明——芒福德定义（civilisation, Mumford's definition）",
+      "name_en": "civilisation (Mumford's definition)",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/coin",
+      "type": "term",
+      "title": "货币／硬币（money / coin）",
+      "name_en": "money / coin",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/culture-mumford-definition",
+      "type": "term",
+      "title": "文化——芒福德定义（culture, Mumford's definition）",
+      "name_en": "culture (Mumford's definition)",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/cumaean-alphabet",
+      "type": "term",
+      "title": "库迈字母（Cumaean alphabet）",
+      "name_en": "Cumaean alphabet",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/cuneiform",
+      "type": "term",
+      "title": "楔形文字（cuneiform）",
+      "name_en": "cuneiform",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/cylinder-seal",
+      "type": "term",
+      "title": "印章／圆柱印章（seal / cylinder seal）",
+      "name_en": "seal / cylinder seal",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/design",
+      "type": "term",
+      "title": "设计（design）",
+      "name_en": "design",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/ding",
+      "type": "term",
+      "title": "鼎（ding）",
+      "name_en": "ding",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/dugout-canoe",
+      "type": "term",
+      "title": "独木舟（dugout canoe）",
+      "name_en": "dugout canoe",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/greek-alphabet",
+      "type": "term",
+      "title": "希腊字母表（Greek alphabet）",
+      "name_en": "Greek alphabet",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/gui",
+      "type": "term",
+      "title": "簋（gui）",
+      "name_en": "gui",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/hand-axe",
+      "type": "term",
+      "title": "手斧（hand axe）",
+      "name_en": "hand axe",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/hieratic-demotic",
+      "type": "term",
+      "title": "祭祀体与世俗体（hieratic and demotic）",
+      "name_en": "hieratic and demotic",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/hieroglyphs",
+      "type": "term",
+      "title": "象形文字（hieroglyphs）",
+      "name_en": "hieroglyphs",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/homo-erectus",
+      "type": "term",
+      "title": "直立人（Homo erectus）",
+      "name_en": "Homo erectus",
+      "sub_type": "待定（物种/人种 · 类型候选池）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/homo-habilis",
+      "type": "term",
+      "title": "能人（Homo habilis）",
+      "name_en": "Homo habilis",
+      "sub_type": "待定（物种/人种 · 类型候选池）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/homo-sapiens",
+      "type": "term",
+      "title": "智人（Homo sapiens）",
+      "name_en": "Homo sapiens",
+      "sub_type": "待定（物种/人种 · 类型候选池）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/klismos",
+      "type": "term",
+      "title": "克里斯莫斯椅（klismos）",
+      "name_en": "klismos",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/kylix",
+      "type": "term",
+      "title": "基里克斯（kylix）",
+      "name_en": "kylix",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/linear-a-b",
+      "type": "term",
+      "title": "克里特线形文字（Cretan Linear A / B）",
+      "name_en": "Cretan Linear A / B",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/multiregional-evolution",
+      "type": "term",
+      "title": "多地区进化理论（Multiregional evolution）",
+      "name_en": "Multiregional evolution",
+      "sub_type": "theoretical_framework",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/neanderthal",
+      "type": "term",
+      "title": "穴居人（Neanderthal）",
+      "name_en": "Neanderthal",
+      "sub_type": "待定（物种/人种 · 类型候选池）",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/oracle-bone-script",
+      "type": "term",
+      "title": "甲骨文（oracle-bone script）",
+      "name_en": "oracle-bone script",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/out-of-africa",
+      "type": "term",
+      "title": "走出非洲理论（Out of Africa）",
+      "name_en": "Out of Africa",
+      "sub_type": "theoretical_framework",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/overshot-watermill",
+      "type": "term",
+      "title": "直轮水磨（overshot water mill）",
+      "name_en": "overshot water mill",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/papyrus",
+      "type": "term",
+      "title": "纸莎草纸（papyrus）",
+      "name_en": "papyrus",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/pharaoh",
+      "type": "term",
+      "title": "法老（pharaoh）",
+      "name_en": "pharaoh",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/phoenician-alphabet",
+      "type": "term",
+      "title": "腓尼基字母（Phoenician alphabet）",
+      "name_en": "Phoenician alphabet",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/plow",
+      "type": "term",
+      "title": "犁（plow）",
+      "name_en": "plow",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/potter-wheel",
+      "type": "term",
+      "title": "陶轮（potter's wheel）",
+      "name_en": "potter's wheel",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/pottery",
+      "type": "term",
+      "title": "陶器（pottery）",
+      "name_en": "pottery",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/prehistoric",
+      "type": "term",
+      "title": "史前（prehistoric）",
+      "name_en": "prehistoric",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/prehistory",
+      "type": "term",
+      "title": "史前史（prehistory）",
+      "name_en": "prehistory",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/roman-capitals",
+      "type": "term",
+      "title": "罗马方形/简写大写字体（capitalis quadrata / rustica）",
+      "name_en": "capitalis quadrata / rustica",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/scorpio",
+      "type": "term",
+      "title": "蝎式弩（scorpio）",
+      "name_en": "scorpio",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/seal-regular-script",
+      "type": "term",
+      "title": "中国书体——大篆／小篆／楷书（Chinese scripts: dazhuan / xiaozhuan / kaishu）",
+      "name_en": "Chinese scripts (dazhuan / xiaozhuan / kaishu)",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/sella-curulis",
+      "type": "term",
+      "title": "克尔利斯椅（sella curulis）",
+      "name_en": "sella curulis",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/sickle",
+      "type": "term",
+      "title": "镰刀（sickle）",
+      "name_en": "sickle",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/stone-age-periods",
+      "type": "term",
+      "title": "旧/中/新石器时代（Palaeolithic / Mesolithic / Neolithic）",
+      "name_en": "Palaeolithic / Mesolithic / Neolithic",
+      "sub_type": "classification",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/taotie",
+      "type": "term",
+      "title": "饕餮（taotie）",
+      "name_en": "taotie",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/three-age-system",
+      "type": "term",
+      "title": "三时代体系（Three-age system）",
+      "name_en": "Three-age system",
+      "sub_type": "classification",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/tool",
+      "type": "term",
+      "title": "工具（tool）",
+      "name_en": "tool",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/tortoise-siege",
+      "type": "term",
+      "title": "龟盾攻城车（tortoise）",
+      "name_en": "tortoise (siege engine)",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/tyrian-purple",
+      "type": "term",
+      "title": "叙利亚紫（Tyrian purple）",
+      "name_en": "Tyrian purple",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/uncials",
+      "type": "term",
+      "title": "安色尔字体（uncials）",
+      "name_en": "uncials",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/wheel",
+      "type": "term",
+      "title": "轮子与轮车（wheel and wheeled vehicle）",
+      "name_en": "wheel and wheeled vehicle",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "terms/writing-system",
+      "type": "term",
+      "title": "书写系统（writing system）",
+      "name_en": "writing system",
+      "sub_type": "concept_name",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/ahiram-sarcophagus",
+      "type": "work",
+      "title": "比布鲁斯国王阿希雷姆石棺（Sarcophagus of King Ahiram of Byblos）",
+      "name_en": "Sarcophagus of King Ahiram of Byblos",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/amasis-kylix",
+      "type": "work",
+      "title": "阿玛西斯基里克斯水杯（Kylix by Amasis）",
+      "name_en": "Kylix by Amasis",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/auditorium-cave",
+      "type": "work",
+      "title": "礼堂洞穴石刻（Auditorium Cave rock engravings）",
+      "name_en": "Auditorium Cave rock engravings",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/book-of-the-dead",
+      "type": "work",
+      "title": "《死亡之书》（Book of the Dead）",
+      "name_en": "Book of the Dead",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/bronze-fangding",
+      "type": "work",
+      "title": "青铜方鼎（Bronze fangding）",
+      "name_en": "Bronze fangding",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/crosby-garrett-helmet",
+      "type": "work",
+      "title": "克罗斯比·加勒特头盔（Crosby Garrett Helmet）",
+      "name_en": "Crosby Garrett Helmet",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/gundestrup-cauldron",
+      "type": "work",
+      "title": "古讷斯楚普大锅（Gundestrup Cauldron）",
+      "name_en": "Gundestrup Cauldron",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/harvester-vase",
+      "type": "work",
+      "title": "丰收者陶罐（Harvester Vase）",
+      "name_en": "Harvester Vase",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/holmgaard-bow",
+      "type": "work",
+      "title": "候姆皋弓（Holmgaard bow）",
+      "name_en": "Holmgaard bow",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/indus-cart-model",
+      "type": "work",
+      "title": "黏土牛车模型（Clay ox-cart model）",
+      "name_en": "Clay ox-cart model",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/indus-seal",
+      "type": "work",
+      "title": "印度河流域印模（Indus Valley seal）",
+      "name_en": "Indus Valley seal",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/kamares-ware",
+      "type": "work",
+      "title": "卡马瑞斯陶罐（Kamares Ware）",
+      "name_en": "Kamares Ware",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/lydian-coin",
+      "type": "work",
+      "title": "吕底亚金币（Lydian coin）",
+      "name_en": "Lydian coin",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/oracle-bone",
+      "type": "work",
+      "title": "甲骨文（Oracle bone）",
+      "name_en": "Oracle bone",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/portland-vase",
+      "type": "work",
+      "title": "波特兰花瓶（Portland Vase）",
+      "name_en": "Portland Vase",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/spear-bearer",
+      "type": "work",
+      "title": "执矛人（Spear Bearer）",
+      "name_en": "Spear Bearer (Doryphoros)",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/sumerian-cylinder-seal",
+      "type": "work",
+      "title": "苏美尔圆柱印章（Sumerian cylinder seal）",
+      "name_en": "Sumerian cylinder seal",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/tutankhamun-folding-stool",
+      "type": "work",
+      "title": "图坦卡蒙墓出土的折叠椅（Folding stool from Tutankhamun's tomb）",
+      "name_en": "Folding stool from Tutankhamun's tomb",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/ubaid-bowl",
+      "type": "work",
+      "title": "奥贝德碗（Ubaid bowl）",
+      "name_en": "Ubaid bowl",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    },
+    {
+      "ku_id": "works/vergilius-vaticanus",
+      "type": "work",
+      "title": "维吉尔梵蒂冈抄本（Vergilius Vaticanus）",
+      "name_en": "Vergilius Vaticanus",
+      "sub_type": "design_work",
+      "evidence_status": "unverified",
+      "confidence": "low"
+    }
+  ]
+}

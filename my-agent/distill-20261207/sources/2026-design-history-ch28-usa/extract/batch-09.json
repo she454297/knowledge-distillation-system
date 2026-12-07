@@ -1,0 +1,694 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-russel-wright-dinnerware-ch28",
+   "title": "“拉塞尔·赖特”晚宴餐具",
+   "description": "1939年推出的第一套以设计师名字命名的美国产品，有机柔化弧线边缘，颜色逐渐丰富，由斯托本维尔陶器公司制造。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "晚宴餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "后来它被称为“拉塞尔·赖特”晚宴餐具（彩图43）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料（由斯托本维尔陶器公司制造）",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "这套餐具由俄亥俄州的斯托本维尔陶器公司（Steubenville Pottery）制造"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1939年推出、由斯托本维尔陶器公司制造的“美国现代风格”晚宴餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这套餐具于1939年推出，包括大量不同可以根据功能和颜色组合搭配使用的餐具"
+      },
+      {
+       "block": "S0107",
+       "quote": "这套餐具由俄亥俄州的斯托本维尔陶器公司（Steubenville Pottery）制造"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "釉面颜色从黄色、绿色到珊瑚色、灰色、蓝色和棕色逐渐添加；柔化弧线边缘赋予有机品质，一些餐盘中间有隔断区分食物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "釉面的颜色逐渐添加，从黄色、绿色到珊瑚色、灰色、蓝色和棕色"
+      },
+      {
+       "block": "S0106",
+       "quote": "赖特设计了柔化的弧线边缘造型，赋予了这些餐具以有机的品质"
+      },
+      {
+       "block": "S0106",
+       "quote": "一些餐盘中间也有了隔断以区分不同类型的食物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其确切销量",
+     "state": "not_found",
+     "scope": "确切销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "一些人相信在1959年它退出市场之前，是美国历史上最畅销的产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是第一套以设计师名字命名的美国产品，开创设计师餐具品牌。",
+   "questions": "确切销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-steubenville-pottery-ch28",
+   "title": "斯托本维尔陶器公司（Steubenville Pottery）",
+   "description": "俄亥俄州的陶器制造商，制造“拉塞尔·赖特”晚宴餐具并因此彻底拯救了濒临破产的命运。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "斯托本维尔陶器公司（Steubenville Pottery）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "这套餐具由俄亥俄州的斯托本维尔陶器公司（Steubenville Pottery）制造"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "制造“拉塞尔·赖特”晚宴餐具，被认为在1959年退出市场前是美国历史上最畅销的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "彻底拯救了这家濒临破产的公司的命运"
+      },
+      {
+       "block": "S0107",
+       "quote": "一些人相信在1959年它退出市场之前，是美国历史上最畅销的产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "俄亥俄州的斯托本维尔陶器公司（Steubenville Pottery）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示设计师品牌对制造企业命运的扭转。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-wright-american-style-ch28",
+   "title": "赖特的“美国现代风格”理念",
+   "description": "赖特拒绝欧洲设计影响，向中产阶级传递趣味良好而舒适的生活方式，强调设计表达美国价值观。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在两次大战之间时期的美国设计师中，赖特具有最典型的美国风格，向中产阶级消费者传递了一种趣味良好而又舒适的生活方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "在两次大战之间时期的美国设计师中，赖特具有最典型的美国风格，向中产阶级消费者传递了一种趣味良好而又舒适的生活方式"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "他坚决拒绝欧洲设计的影响，1938年演讲劝告纽约时尚团体“放弃美国的自卑情节，忘记欧洲的标准，看看美国的生活场景并且更加尊重它”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "他坚决拒绝欧洲设计的影响"
+      },
+      {
+       "block": "S0108",
+       "quote": "1938年在一场演讲中 他劝告纽约时尚团体“放弃美国的自卑情节，忘记欧洲的标准，看看美国的生活场景并且更加尊重它”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "赖特还推出许多家居用品，从餐桌、床罩到纺织品、玻璃器皿；将“美国现代风格”定位为“瑞典现代风格”的美国变体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "赖特还推出了许多家居用品，从餐桌、床罩到纺织品、玻璃器皿"
+      },
+      {
+       "block": "S0104",
+       "quote": "赖特和他的妻子还将它定位为“瑞典现代风格”，这种也许作为一种促销词汇的欧洲风格的美国变体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记赖特教育背景的细节",
+     "state": "not_found",
+     "scope": "教育背景细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "赖特具有最典型的美国风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它代表美国设计民族主义与中产阶级生活方式的结合。",
+   "questions": "教育背景细节需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-american-way-ch28",
+   "title": "“美国方式”项目",
+   "description": "1940年前后拉塞尔和玛丽·赖特推出，将70多名设计师、工艺师和制造商的家居用品推向市场，因管理复杂而失败。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "拉塞尔和玛丽·赖特推出了一个被称为“美国方式”的大项目"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1940年前后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "1940 年前后，拉塞尔和玛丽·赖特推出了一个被称为“美国方式”的大项目"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "将70多名设计师、工艺师和制造商的家居用品推向市场，试图推动美国过去最好的工艺和设计传统转向制造当代家居用品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "将 70 多名设计师、工艺师和制造商的家居用品推向市场"
+      },
+      {
+       "block": "S0109",
+       "quote": "它试图推动美国过去最好的工艺和设计传统转向制造当代家居用品"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "管理140多个合同和协议变得非常麻烦，因而这个项目最终以失败告终",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "但是管理 140 多个合同和协议变得非常麻烦，因而这个项目最终以失败告终"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记项目失败的具体年份",
+     "state": "not_found",
+     "scope": "失败具体年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "这个项目最终以失败告终"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示大规模设计—制造协作在美国的管理困境。",
+   "questions": "失败具体年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-fiasta-dinnerware-ch28",
+   "title": "菲斯塔餐具（Fiesta）",
+   "description": "1936年赫曼·拉夫林瓷器公司推出的大胆平民化餐具，最初5个颜色34件，可混搭，边缘有同心环，生产到1960年。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "菲斯塔餐具是一套大胆的平民化的餐具"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料（瓷器）",
+     "state": "not_found",
+     "scope": "具体材料表述未见于本章",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1936年赫曼·拉夫林瓷器公司（Homer Laughlin China Company）推出菲斯塔餐具"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1936年由赫曼·拉夫林瓷器公司推出、由弗雷德里克·亨特·瑞德设计的菲斯塔餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1936年赫曼·拉夫林瓷器公司（Homer Laughlin China Company）推出菲斯塔餐具"
+      },
+      {
+       "block": "S0110",
+       "quote": "这套餐具由拉夫林的员工、英国陶瓷家弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "最初包括5个颜色的34件不同餐具，能混合和搭配使用；每件器皿造型简单，外边缘附近有一套同心环；水壶略流线型、细长壶嘴延长为弧形把手",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "最初包括5个颜色的34件不同餐具，能混合和搭配使用"
+      },
+      {
+       "block": "S0110",
+       "quote": "每件器皿都造型简单，在外边缘附近有一套同心环"
+      },
+      {
+       "block": "S0110",
+       "quote": "其中最独特的是水壶，它略微有些流线型，细长的壶嘴延长为弧形的把手"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其确切销量",
+     "state": "not_found",
+     "scope": "确切销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "菲斯塔餐具一直生产到1960年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国平民化、可混搭现代餐具的经典。",
+   "questions": "确切销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-frederick-rhead-ch28",
+   "title": "弗雷德里克·亨特·瑞德（Frederick Hurten Rhead）",
+   "description": "英国陶瓷家，赫曼·拉夫林公司员工，设计菲斯塔餐具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederick Hurten Rhead",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "英国陶瓷家弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "菲斯塔餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "这套餐具由拉夫林的员工、英国陶瓷家弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）设计"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1942",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "弗雷德里克·亨特·瑞德（Frederick Hurten Rhead, 1880—1942）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他设计了美国最成功的平民化餐具之一。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "context",
+   "id": "person-julius-mihalik-ch28",
+   "title": "尤利乌斯·米哈立克（Julius Mihalik）",
+   "description": "威尼斯设计师，克利夫兰艺术学院设计系系主任，鼓励学生赴维也纳研究分离派艺术家作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Julius Mihalik",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "尤利乌斯·米哈立克（Julius Mihalik，1874—？）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师、设计系系主任、教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他是一位威尼斯设计师，曾担任克利夫兰艺术学院设计系系主任"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "鼓励学生前往维也纳研究迈克尔·保沃尔尼、韦利·魏斯瑟尔等维也纳分离派艺术家的作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他鼓励学生前往维也纳研究迈克尔·保 沃尔尼（Michael Powolny）、韦利·魏斯瑟尔（Vally Wiselthier）和其他一些维也纳分离派艺术家的作品"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1874—？",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "尤利乌斯·米哈立克（Julius Mihalik，1874—？）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其卒年与个人作品",
+     "state": "not_found",
+     "scope": "卒年与个人作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "尤利乌斯·米哈立克（Julius Mihalik，1874—？）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他通过教学把维也纳陶瓷传统传入美国中西部。",
+   "questions": "卒年与个人作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-viktor-schrekengost-ch28",
+   "title": "维克多·斯奇瑞肯古思特（Viktor Schrekengost）",
+   "description": "为俄亥俄州科恩陶瓷公司创作大量独特花瓶和碗的设计师，一些带爵士时代图像。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Viktor Schrekengost",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "维克多·斯奇瑞肯古思特（Viktor Schrekengost, 1906—2008）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他为俄亥俄州的科恩陶瓷公司创作了大量独特的花瓶和碗"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为科恩陶瓷公司设计花瓶和碗，一些带爵士时代图像；后为其他公司设计大批量制造的陶瓷器皿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他为俄亥俄州的科恩陶瓷公司创作了大量独特的花瓶和碗，一些带有爵士时代的图像"
+      },
+      {
+       "block": "S0111",
+       "quote": "科恩陶瓷公司关闭后，斯奇瑞肯古思特为其他公司设计大批量制造的陶瓷器皿"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其陶瓷器皿造型与吉奥·庞蒂为理查德·基诺里设计的作品相似，因两者都受“维也纳风格”影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "斯奇瑞肯古思特的陶瓷器皿的造型与吉奥·庞蒂在意大利为理查德·基诺里设计的作品有一些相似之处，这一点并不奇怪，因为两者都受到“维也纳风格”的影响"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1906—2008",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "维克多·斯奇瑞肯古思特（Viktor Schrekengost, 1906—2008）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部作品",
+     "state": "not_found",
+     "scope": "全部作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "为其他公司设计大批量制造的陶瓷器皿"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他连接维也纳风格与美国爵士时代的陶瓷设计。",
+   "questions": "全部作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-cowan-pottery-ch28",
+   "title": "科恩陶瓷公司",
+   "description": "俄亥俄州陶瓷公司，1930年进入破产管理前在陶瓷设计方面保持领先，创始人科恩是美国第一批尝试现代风格的陶瓷家。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "科恩陶瓷公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "俄亥俄州的科恩陶瓷公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "1920年聘用几位年轻设计师，给他们相当大自由设计花瓶、碗碟、水壶、人俑甚至书挡，以相对较低成本制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "1920年科恩聘用了几位年轻设计师，给了他们相当大的自由去设计花瓶、碗碟、水壶、人俑甚至书挡，而公司以相对较低的成本制造这些器皿"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "创始人雷金纳德·盖·科恩（Reginald Guy Cowan, 1884—1957），原为陶匠，美国第一批尝试现代风格的陶瓷家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "这家公司的创始人，雷金纳德·盖·科恩（Reginald Guy Cowan, 1884—1957）曾是一名陶匠，也是美国第一批尝试现代风格的陶瓷家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "科恩公司在1930年进入破产管理前在陶瓷设计方面一直保持领先地位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国现代陶瓷设计的重要孵化机构。",
+   "questions": "成立年份需另查。"
+  }
+ ]
+}

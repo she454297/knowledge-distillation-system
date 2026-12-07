@@ -1,0 +1,571 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-33",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "exhibition_body",
+   "role": "context",
+   "id": "institution-ny-worlds-fair-design-board-ch28",
+   "title": "纽约世博会设计委员会",
+   "description": "代替\"世纪进程展\"建设委员会的组织，把重点移向未来并定下\"建造明日世界\"主题，由工业设计师主导展区。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "纽约世博会设计委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0351",
+       "quote": "但设计委员会，这个代替规划“世纪进程展”的建设委员会的组织，将重点移向未来"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "沃尔特·道文·提革（成员，强烈影响场地布局并设计许多公司展厅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0351",
+       "quote": "做出这项决定的核心人物是设计委员会成员之一的工业设计师沃尔特·道文·提革"
+      },
+      {
+       "block": "S0351",
+       "quote": "他强烈影响了博览会场地的布局，并且他的事务所还设计了其中许多公司展厅"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "把重点从纪念华盛顿就任150周年移向未来，主题定为\"建造明日世界\"；由工业设计师创作大量公司展示并设计制造、销售、运输、传播和食品等主题区核心展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0351",
+       "quote": "最初，纽约世博会的组织者想要向乔治·华盛顿就任美国第一任总统150周年致敬"
+      },
+      {
+       "block": "S0351",
+       "quote": "将重点移向未来，把主题定为“建造明日世界”"
+      },
+      {
+       "block": "S0351",
+       "quote": "他们不仅创作了大量的公司展示，而且还设计了大多数主题区的核心展区"
+      },
+      {
+       "block": "S0351",
+       "quote": "这些展区包括制造、销售、运输、传播和食品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整成员名单",
+     "state": "not_found",
+     "scope": "完整成员名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0351",
+       "quote": "这个代替规划“世纪进程展”的建设委员会的组织"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志工业设计师取代建筑师主导博览会的组织转向。",
+   "questions": "完整成员名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "work-trylon-and-perisphere-ch28",
+   "title": "\"三角塔和球体\"（纽约世博会中心标志建筑）",
+   "description": "哈里森与富尤事务所设计的中心标志建筑物，三角塔聚集于700英尺高点，球体为德雷夫斯设计的\"演示厅\"。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "三角塔和球体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "纽约世博会的中心标志建筑物——“三角塔和球体”"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "一个巨大的球体成为它的补充，它是亨利·德雷夫斯设计的“演示厅”，容纳了世博会的主要主题展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约世博会场地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "纽约世博会的中心标志建筑物"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "华莱士·K.哈里森与安德烈·富尤的建筑事务所；亨利·德雷夫斯（\"演示厅\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "由华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）和安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计"
+      },
+      {
+       "block": "S0352",
+       "quote": "它是亨利·德雷夫斯设计的“演示厅”"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "三角塔是一座巨大的三边的针形建筑物，从地面向上聚集在700英尺高的一点；一个巨大的球体成为补充",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "三角塔是一座巨大的三边的针形建筑物，从地面向上聚集在700英尺高的一点，一个巨大的球体成为它的补充"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "观众通过自动扶梯进入球体，退出时经过一座桥回到三角塔，再沿叫作\"螺旋坡路\"的弧形斜坡下来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "为了观看展览，观众通过自动扶梯进入球体，退出时经过一座桥，将他们带回三角塔，再从三角塔沿着一个巨大的叫作“螺旋坡路”的弧形斜坡下来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建造造价",
+     "state": "not_found",
+     "scope": "建造造价未见于本章",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "纽约世博会的中心标志建筑物"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以纯几何体量构成世博会的视觉核心。",
+   "questions": "建造造价需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-wallace-k-harrison-ch28",
+   "title": "华莱士·K.哈里森（Wallace K. Harrison）",
+   "description": "建筑师，与安德烈·富尤的事务所设计纽约世博会中心标志建筑物\"三角塔和球体\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wallace K. Harrison",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师（事务所合伙人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "由华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）和安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与安德烈·富尤的事务所设计纽约世博会中心标志建筑物\"三角塔和球体\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "纽约世博会的中心标志建筑物——“三角塔和球体”由华莱士·K.哈里森"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1895—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是纽约世博会中心建筑的共同设计者。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-andre-fouilhoux-ch28",
+   "title": "安德烈·富尤（André Fouilhoux）",
+   "description": "建筑师，与华莱士·K.哈里森的事务所设计纽约世博会中心标志建筑物\"三角塔和球体\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "André Fouilhoux",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "安德烈·富尤（André Fouilhoux, 1879—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师（事务所合伙人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "由华莱士·K.哈里森（Wallace K. Harrison, 1895—1981）和安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与华莱士·K.哈里森的事务所设计纽约世博会中心标志建筑物\"三角塔和球体\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "纽约世博会的中心标志建筑物——“三角塔和球体”"
+      },
+      {
+       "block": "S0352",
+       "quote": "和安德烈·富尤（André Fouilhoux, 1879—1945）的建筑事务所设计"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1879—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "安德烈·富尤（André Fouilhoux, 1879—1945）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "安德烈·富尤（André Fouilhoux, 1879—1945）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是纽约世博会中心建筑的共同设计者。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-democracity-ch28",
+   "title": "\"演示厅\"（Democracity，纽约世博会）",
+   "description": "德雷夫斯设计的巨大城市立体模型，展示未来100年的城市生活，以旋转舞台、灯光、音乐与叙事营造沉浸体验。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "城市立体模型／主题展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0353",
+       "quote": "“演示厅”是一座巨大的城市立体模型，展示了未来100年的城市生活"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·德雷夫斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0352",
+       "quote": "它是亨利·德雷夫斯设计的“演示厅”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "旋转舞台、大胆的灯光、精彩的音乐和叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "将旋转舞台和大胆的灯光结合起来，还加入了精彩的音乐和叙事"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指纽约世博会\"三角塔和球体\"中德雷夫斯设计的\"演示厅\"，展示未来100年的城市生活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0353",
+       "quote": "“演示厅”是一座巨大的城市立体模型，展示了未来100年的城市生活"
+      },
+      {
+       "block": "S0352",
+       "quote": "它是亨利·德雷夫斯设计的“演示厅”，容纳了世博会的主要主题展览"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "根据舞台设计知识，把旋转舞台与大胆灯光结合，加入音乐和叙事，通过整体氛围的沉浸传达情感体验；从现在和过去的城市规划理论中吸收概念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "舞台设计的知识，将旋转舞台和大胆的灯光结合起来，还加入了精彩的音乐和叙事，通过整体氛围的沉浸，传达出一种情感体验"
+      },
+      {
+       "block": "S0356",
+       "quote": "对于这项设计，他从现在和过去的城市规划理论中吸收概念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其模型尺寸",
+     "state": "not_found",
+     "scope": "模型尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0353",
+       "quote": "“演示厅”是一座巨大的城市立体模型"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把舞台设计的沉浸手法用于城市未来叙事。",
+   "questions": "模型尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-democracity-static-order-ch28",
+   "title": "演示厅的\"静态秩序\"与现在—未来连续性",
+   "description": "米克尔指出演示厅基于静态设计、象征控制秩序；德雷夫斯避免高技术未来城而强调连续性，便于公司说服公众。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "演示厅的设计基于一种静态的设计，象征了控制秩序下的景象；德雷夫斯并没有提出建造高技术的\"巴克·罗杰斯\"城，取而代之提出一种在现在与未来之间的连续性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "正如历史学家杰夫瑞·米克尔所指出的那样，演示厅的设计基于一种静态的设计，象征了控制秩序下的景象"
+      },
+      {
+       "block": "S0356",
+       "quote": "值得称赞的是，德雷夫斯并没有提出建造一个高技术的巴克·罗杰斯（注：电影名）城，因为很可能让参观者感到不舒服"
+      },
+      {
+       "block": "S0356",
+       "quote": "取而代之的是，他提出了一种在现在与未来之间的连续性"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "从19世纪后期英国城市规划设计师埃比尼泽·霍华德提出的在密集居住区之间设置带环形绿地的辐射状城市花园等理论中吸收概念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "例如19世纪后期英国城市规划设计师埃比尼泽·霍华德（Ebenezer Howard）提出的，在密集的居住区之间，设置带有环形绿地的辐射状的城市花园"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "使博览会的公司参展者更易于说服公众相信他们准备带给城市的一切即将到来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "因而使博览会的公司参展者更易于说服公众相信他们准备带给城市的一切即将到来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记米克尔论述的完整出处",
+     "state": "not_found",
+     "scope": "完整出处未见于本章",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "正如历史学家杰夫瑞·米克尔所指出的那样"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示世博会未来想象背后的秩序与商业说服逻辑。",
+   "questions": "完整出处需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-ebenezer-howard-ch28",
+   "title": "埃比尼泽·霍华德（Ebenezer Howard）",
+   "description": "19世纪后期英国城市规划设计师，提出在密集居住区之间设置带环形绿地的辐射状城市花园。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ebenezer Howard",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "19世纪后期英国城市规划设计师埃比尼泽·霍华德（Ebenezer Howard）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国城市规划设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "19世纪后期英国城市规划设计师埃比尼泽·霍华德（Ebenezer Howard）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "提出在密集的居住区之间设置带有环形绿地的辐射状的城市花园",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "提出的，在密集的居住区之间，设置带有环形绿地的辐射状的城市花园"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与著作",
+     "state": "not_found",
+     "scope": "生卒年与著作未见于本章",
+     "evidence": [
+      {
+       "block": "S0356",
+       "quote": "19世纪后期英国城市规划设计师埃比尼泽·霍华德"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的花园城市构想是演示厅规划概念的历史来源。",
+   "questions": "生卒年与著作需另查。"
+  }
+ ]
+}

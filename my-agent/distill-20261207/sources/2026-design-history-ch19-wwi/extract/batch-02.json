@@ -1,0 +1,1818 @@
+{
+ "doc_id": "2026-design-history-ch19-wwi",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-propaganda-ch19",
+   "title": "\"宣传\"（Propaganda）",
+   "description": "源自拉丁语，原指 1622 年成立的天主教会宣传圣会（为寻求新信徒而设）；一战期间在国内被称为\"公共信息\"，协约国与同盟国都大力传播，目的是获得对战争的支持并恐吓敌人。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Propaganda",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "“宣传”（Propaganda）一词是拉丁语"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "\"宣传\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "“宣传”（Propaganda）一词是拉丁语"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念（传播与心理战）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "第一次世界大战期间，宣传，在国内被称为“公共信息”"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以传播争取支持并威慑对手的官方信息活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "其目的是获得战争的支持和恐吓敌人"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章指战时官方主导的信息与图像传播，国内别称\"公共信息\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在国内被称为“公共信息”"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "1622 年（作为教会机构名）；一战期间转指战时信息战",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这个圣会是1622年成立的一个天主教会办事处，目的是寻求新的信徒"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词在一战后的语义贬化过程",
+     "state": "inferred",
+     "basis": "语义贬化本章未论",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "“宣传”（Propaganda）一词是拉丁语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个教会机构的名称，在一战中变成了\"官方说法的技术名词\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-british-propaganda-ch19",
+   "title": "英国战时宣传部与信息部（1914—1918）",
+   "description": "在得知德国宣传计划后，英国在记者与自由政治家马斯特曼指导下建立战时宣传部，寻求国内外对战争的支持；凭借新闻业专长很快超过德国。1917 年初成立信息科，一年内升级为国家级政府信息部，由比弗布鲁克勋爵负责，另有报业大亨诺斯克利夫参与领导。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "战时宣传部；信息科；政府信息部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "英国在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下建立了一个战时宣传部"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "战争开始后；1917 年初设信息科，一年内升为信息部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在1917年初，英国政府成立了一个信息科"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国（本章未记具体驻地）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "英国在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "马斯特曼；威尔斯；柯南道尔；比弗布鲁克勋爵；诺斯克利夫勋爵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "并由加拿大报业大亨比弗布鲁克勋爵（Lord Beaverbrook, 1879—1954年）负责"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "小册子、报纸照片、战争画、电影、海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "全面负责小册子、报纸照片、战争画和电影等相关材料信息的宣传"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "信息科升级为信息部，专责对敌国宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在一年之内，该信息科升级为国家级的政府信息部"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其人员编制与预算",
+     "state": "not_found",
+     "scope": "编制与预算本章无据",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "建立了一个战时宣传部"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国人的优势不是艺术，而是新闻业——宣传部从一开始就是媒体机构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-masterman-ch19",
+   "title": "查尔斯·F.G. 马斯特曼",
+   "description": "1873—1927 年，英国新闻记者与自由政治家，受命指导英国战时宣传部；其新闻业专长使英国宣传迅速超过德国。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles F.G. Masterman, 1873—1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "新闻记者；自由政治家；宣传机构主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "英国政府（战时宣传部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "建立了一个战时宣传部"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其代表作品",
+     "state": "not_found",
+     "scope": "代表作品本章无据",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "建立了一个战时宣传部"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以新闻业专长组织宣传，使英国迅速超过德国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "凭借他们在新闻业方面的专长，英国人很快超过了德国人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作与战后经历",
+     "state": "not_found",
+     "scope": "著作与战后本章无据",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣传部由记者主管，这是理解一战宣传\"专业性\"的关键。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-cpi-ch19",
+   "title": "美国公共信息委员会（Committee on Public Information，1917）",
+   "description": "美国 1917 年宣战后立即成立的综合性宣传机构，由记者乔治·克瑞尔率领；下设约 20 个部门，覆盖报纸、杂志广告、公共演讲、漫画与电影。克瑞尔另创绘画宣传部，由查尔斯·丹·吉布森领导。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Committee on Public Information（公共信息委员会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "美国政府立即成立了一个综合性的宣传机构——公共信息委员会（Committee on Public Information）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1917 年（美国宣战后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "1917年宣战后，美国政府立即成立了一个综合性的宣传机构"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "美国（本章未记驻地）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "美国政府立即成立了一个综合性的宣传机构"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "乔治·克瑞尔（主任）；查尔斯·丹·吉布森（绘画宣传部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "报纸与杂志广告、公共演讲、漫画、电影、海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "该委员会由大约20个部门组成，覆盖所有媒体报纸和杂志上的广告、公共演讲、漫画和电影"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其预算与人员规模",
+     "state": "not_found",
+     "scope": "预算与人员本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "由大约20个部门组成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "二十个部门覆盖所有媒体——这是\"总体宣传\"的第一次制度化的样子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-creel-ch19",
+   "title": "乔治·克瑞尔",
+   "description": "1876—1953 年，美国记者，公共信息委员会主任；另创绘画宣传部，由吉布森领导，从插画家协会招募艺术家设计战时海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Creel, 1876—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "记者乔治·克瑞尔（George Creel, 1876—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "乔治·克瑞尔（George Creel, 1876—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "记者；宣传机构主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "美国公共信息委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "公共信息委员会（Committee on Public Information）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创设绘画宣传部（隶属公共信息委员会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity），由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以插画家协会为人才池，招募战时海报设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity），由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其战后著作",
+     "state": "not_found",
+     "scope": "战后著作本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "记者乔治·克瑞尔（George Creel, 1876—1953年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他做的事叫\"把插画师组织起来\"——设计的人力调度，比风格更能决定产出。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gibson-charles-ch19",
+   "title": "查尔斯·丹·吉布森",
+   "description": "美国插画家，时任插画家协会（成立于 1901 年）主席；受克瑞尔之邀领导绘画宣传部，从协会中招募大量艺术家设计战时海报；批评一些部门最初的海报过于文字化，呼吁更多形象化的海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Dana Gibson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "本章未记生卒年",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；插画家协会主席；绘画宣传部主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "当时，吉布森正担任插画家协会主席，该协会成立于1901年"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "美国公共信息委员会（绘画宣传部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity），由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其个人代表作",
+     "state": "not_found",
+     "scope": "个人代表作本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "主张形象化海报：\"形象化的海报能够生动地描绘国家的需求\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "吉布森批评一些部门最初的海报设计太过文字化，呼吁设计更多形象化的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其个人作品",
+     "state": "not_found",
+     "scope": "个人作品本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "由著名艺术家查尔斯·丹吉布森领导"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一句\"太文字化\"的批评，等于替整个美国战时海报定了风格路线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-recruiting-committee-ch19",
+   "title": "英国招募委员会（Parliamentary Recruiting Committee）",
+   "description": "英国因未实行征兵制、须依靠志愿者，故设招募委员会，以大量征兵海报作宣传；利特 1916 年\"你的国家需要你\"、凯利\"英国女性的呼吁\"、卢姆利\"爸爸，你在战争中做了什么？\"均属此列。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Parliamentary Recruiting Committee（招募委员会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "招募委员会（Parliamentary Recruiting Committee）为达到此目的，通过许多征兵海报进行宣传"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "英国并没有像其他国家一样征召军队，不得不依靠志愿者"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "征兵海报；因英国未实行征兵制，兵源依靠自愿应募",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "通过许多征兵海报进行宣传"
+      },
+      {
+       "block": "S0036",
+       "quote": "英国并没有像其他国家一样征召军队，不得不依靠志愿者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份与海报印量",
+     "state": "not_found",
+     "scope": "成立年份与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "招募委员会（Parliamentary Recruiting Committee）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "志愿兵制是英国海报特别依赖\"羞辱\"手法的制度原因。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-kitchener-poster-ch19",
+   "title": "“你的国家需要你”（利特，1916）",
+   "description": "艾尔弗雷德·利特 1916 年的征兵海报：描绘战争部长基奇纳勋爵以一根手指指向潜在新兵，配文\"你的国家需要你\"；以羞辱健全男子未参军的方式招募，是典型的招募策略。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "征兵海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾尔弗雷德·利特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1916 年（原文记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "英国招募委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "招募委员会（Parliamentary Recruiting Committee）为达到此目的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "石版或胶印海报（本章未记工艺与开本）",
+     "state": "inferred",
+     "basis": "工艺与开本本章未记",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "通过许多征兵海报进行宣传"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "标语\"你的国家需要你\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "加上一段阅读文字“你的国家需要你”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以指点的姿态与直视的目光羞辱未参军者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "用这张海报来羞辱健全的男人没有参军，是一个典型的招募策略"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与存世",
+     "state": "not_found",
+     "scope": "印数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报的委托日期与首印时间",
+     "state": "inferred",
+     "basis": "首印时间本章未记",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "1916年的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这张海报后来被美国照搬——\"指向的手指\"成了 20 世纪最有效的招募符号。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-flagg-i-want-you-ch19",
+   "title": "“我需要你加入美军”（弗拉格，1917）",
+   "description": "詹姆斯·蒙哥马利·弗拉格 1917 年的美国征兵海报：恢复山姆大叔的形象，以手指指向观者召唤其参军，明言\"我需要你加入美军\"；其概念无疑来自利特早期的英国海报。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "征兵海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "图 19.05: 詹姆斯·蒙哥马利·弗拉格，“我需要你加入美军”，海报，1917 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "詹姆斯·蒙哥马利·弗拉格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "詹姆斯·蒙哥马利·弗拉格尝试恢复山姆大叔的真实形象"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1917 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "海报，1917 年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "美国公共信息委员会（绘画宣传部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "吉布森 从这个协会里招募了许多设计战时海报的艺术家"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记工艺）",
+     "state": "inferred",
+     "basis": "工艺与开本本章未记",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "“我需要你加入美军”，海报"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "\"我需要你加入美军\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "明确地说出“我需要你加入美军”（图19.05）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以山姆大叔的权威姿态与指点动作直接召唤观者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "弗拉格的海报显示了这个厉害的人物将手指指向观者，召唤他去参军"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "图像概念承自利特早期的英国海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "他对海报的概念无疑来自于艾尔弗雷德·利特（Alfred Leete, 1882—1933年）早期的英国海报"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与现存藏地",
+     "state": "not_found",
+     "scope": "印数与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "海报，1917 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记弗拉格的其他战时作品",
+     "state": "not_found",
+     "scope": "其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "詹姆斯·蒙哥马利·弗拉格尝试恢复山姆大叔的真实形象"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一个手势跨越大西洋，说明宣传图像的传播比风格更快。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-lumley-daddy-ch19",
+   "title": "“爸爸，你在战争中做了什么？”（卢姆利）",
+   "description": "插画师萨维尔·卢姆利最知名的英国征兵海报：一位忧郁的父亲坐在扶手椅上，女儿好奇地骑在他腿上，儿子在地毯上玩玩具士兵与火炮。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "征兵海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "插画师萨维尔·卢姆利（Savile Lumley, 1876—1960年）最知名的海报是“爸爸，你在战争中做了什么？”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "萨维尔·卢姆利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "插画师萨维尔·卢姆利（Savile Lumley, 1876—1960年）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "萨维尔·卢姆利（Savile Lumley, 1876—1960年）最知名的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "英国招募委员会（本章未明记）",
+     "state": "inferred",
+     "basis": "委托方本章未明记",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "招募委员会（Parliamentary Recruiting Committee）为达到此目的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记工艺）",
+     "state": "inferred",
+     "basis": "工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "最知名的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以家庭场景与孩童发问制造羞耻感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "描绘了一个忧郁的父亲坐在扶手椅上，他的女儿好奇地骑在他的大腿上，他的儿子在地毯上玩着玩具士兵和火炮"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与存世",
+     "state": "not_found",
+     "scope": "印数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "“爸爸，你在战争中做了什么？”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该图是否在其后重印",
+     "state": "inferred",
+     "basis": "重印情况本章未记",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "最知名的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把征兵问题挪到客厅里，让\"没去\"变成一种家庭羞耻——这是最阴的一招。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-christy-navy-poster-ch19",
+   "title": "克里斯蒂\"海军女孩\"征兵海报",
+   "description": "霍华德·钱德勒·克里斯蒂的美国海军征兵海报：以海军制服中的\"克里斯蒂女孩\"引诱年轻人入伍；另一同类海报描绘穿水手服的年轻女子，告诉潜在水手\"只要她是一个男人就应加入海军\"。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "征兵海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩，引诱年轻人加入美国海军"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "霍华德·钱德勒·克里斯蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "在海军制服中描述了一个美丽的克里斯蒂女孩"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "美国海军（经公共信息委员会系统）",
+     "state": "inferred",
+     "basis": "委托方本章未明记",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "引诱年轻人加入美国海军"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记工艺）",
+     "state": "inferred",
+     "basis": "工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "在海军制服中描述了一个美丽的克里斯蒂女孩"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以女性形象作为招募诱因，与山姆大叔的权威路线并用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "不像山姆大叔一样的权威人物"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "另一版以穿水手服的年轻女子劝募",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "他描绘了一个穿着水手服的年轻女子，来告诉潜在的水手，只要她是一个男人就应加入海军"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与版本数",
+     "state": "not_found",
+     "scope": "印数与版本本章无据",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "引诱年轻人加入美国海军"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记克里斯蒂女孩的系列作品",
+     "state": "not_found",
+     "scope": "系列作品本章无据",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "美丽的克里斯蒂女孩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "权威与诱惑是同一套宣传的两个档位：一个叫你服从，一个叫你被需要。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-hate-imagery-ch19",
+   "title": "以怪诞与兽化形象制造仇恨",
+   "description": "美国海报的绘制风格简单易懂，特征为爱国图标或对敌人的怪诞描述；在最令人发指的种族刻板印象中，艺术家把德国人描绘成野兽：罗利《野人或家庭》画笨重德国士兵攻击抱婴妇女，诺顿《远离美国》画血湿的德国靴子，霍普斯《毁灭这只怪兽》画戴德军头盔的可怕猿猴怀抱晕倒的女人。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把敌人兽化是最有效的动员手段，也是最持久的宣传遗产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "在最令人发指的种族刻板印象中，美国其他海报艺术家将德国人描绘成野兽"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亨利·罗利；约翰·沃伦·诺顿；哈利·R. 霍普斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "插画 家亨利·罗利（Henry Raleigh, 1880—1944年）绘制的“野人或家庭”（Hun or Home）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "兽化形象把复杂的政治冲突压缩为\"保护/毁灭\"的二元叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "描绘了一名笨重的、不知名的德国士兵正在攻击一名抱着婴儿的年轻妇女"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《野人或家庭》；《远离美国》；《毁灭这只怪兽》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "描绘了一个可怕的猿猴戴着德军头盔怀抱着一个晕倒的女人"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"最令人发指的种族刻板印象\"直接定性",
+     "state": "inferred",
+     "basis": "定性出自本章叙述者",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "在最令人发指的种族刻板印象中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这些海报的印量与撤除时间",
+     "state": "not_found",
+     "scope": "印量与撤除本章无据",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "美国其他海报艺术家将德国人描绘成野兽"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这类图像在 1914—1918 年被证明有效，因此在 1939—1945 年被更彻底地重复。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-german-blackletter-ch19",
+   "title": "战时德国海报转向传统黑字母",
+   "description": "德国为战时海报树立了国家最高标准，多由战前推广\"适当的海报派\"的海报之友协会委托；主要设计者伯恩哈德、尔特、吉普开斯、奥本海姆、霍尔维恩在广告领域成就突出。与战前海报的重要区别是频繁采用传统德国黑字母，宣称其比世界性的罗马字母更具民族认同感、更适合战时使用。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "字体被当作民族身份的战时标记，黑字母取代罗马字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "与战前海报的一个重要区别是频繁采用传统的德国黑字母"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "卢西恩·伯恩哈德；汉斯·鲁迪·尔特；朱利叶斯·吉普开斯；路易斯·奥本海姆；路德维希·霍尔维恩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "宣传海报的主要设计师包括卢西恩·伯恩哈德、汉斯·鲁迪·尔特、朱利叶斯·给普开斯、路易斯·奥本海姆和路德维希·霍尔维恩"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "设计者多由战前推广\"适当的海报派\"的海报之友协会委托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "这些人中很多是由海报之友协会委托的，该协会在战前推广了“适当的海报派”运动"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "宣称黑字母具有强烈民族认同感，比罗马字母更适合战时",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "他们宣称具有强烈的民族认同感的德国黑字母更适合战时使用"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章指出德国整体宣传力度不如协约国有效，但海报标准最高",
+     "state": "inferred",
+     "basis": "本章并列两项判断，未解释其反差",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "尽管其整体宣传力度不如协约国的有效，但是德国为战时海报树立了国家最高标准"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体字体的字名与铸造者",
+     "state": "not_found",
+     "scope": "字体名目本章无据",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "频繁采用传统的德国黑字母"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字体选择在此不是审美问题，而是国籍声明——这条经验后来被反复使用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-holwein-ludendorf-poster-ch19",
+   "title": "卢登道夫残疾人基金海报（霍尔维恩，1918）",
+   "description": "霍尔维恩为鲁登道夫残疾人基金（原文作 Luddendorf）所作的宣传海报：画一名受伤士兵，一手持拐杖、一手持工具，他望着手中工具，想象伤愈后重返战斗；画面去除一切无关细节，以空白背景上的对称构图与图下方一行浓密的哥特字母取得平衡。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "图 19.06: 路德维希·霍尔维恩，为战争致残人员设立的卢顿多夫基金，海报，1918 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路德维希·霍尔维恩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "路德维希·霍尔维恩，为战争致残人员设立的卢顿多夫基金，海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "海报，1918 年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "鲁登道夫残疾人基金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "提升鲁登道夫残疾人基金（Luddendorf"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记工艺）",
+     "state": "inferred",
+     "basis": "工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在一个空白的背景下设置对称图"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以空白背景与对称构图突出单一人物，下置一行浓密哥特字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "霍尔维恩消除所有无关的细节，在一个空白的背景下设置对称图来平衡他在图下方放置的一行浓密的哥特字母（图19.06）"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "图下一行浓密的哥特字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "平衡他在图下方放置的一行浓密的哥特字母"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与存世",
+     "state": "not_found",
+     "scope": "印数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "海报，1918 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记基金募得款项",
+     "state": "not_found",
+     "scope": "募款额本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "提升鲁登道夫残疾人基金"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把伤残者画成\"将要归队的人\"，是为战争继续消耗身体做辩护的图像工程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bernhard-war-loan-poster-ch19",
+   "title": "伯恩哈德\"通往和平之路\"战争贷款海报",
+   "description": "伯恩哈德的一幅典型德国战时海报：包裹在护甲里的拳头砸在精心绘制的德国黑色字母文本上，配以讽刺语\"这就是通往和平的道路。敌人要这样！订阅战争贷款。\"",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "战争贷款宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "伯恩哈德的一幅具有典型特色的海报描绘了一个包裹在护甲里的拳头砸在精心绘制的德国黑色字母文本上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卢西恩·伯恩哈德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "伯恩哈德的一幅具有典型特色的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "伯恩哈德的一幅具有典型特色的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "德国战争贷款（本章未记具体机构）",
+     "state": "inferred",
+     "basis": "委托机构本章未记",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "订阅战争贷款"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记工艺）",
+     "state": "inferred",
+     "basis": "工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "包裹在护甲里的拳头"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "\"这就是通往和平的道路。敌人要这样！订阅战争贷款。\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "具有讽刺意味地说：“这就是通往和平的道路。敌人要这样！订阅战争贷款。”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以铁拳砸字的动作把\"订阅\"变成一种反击姿态",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "描绘了一个包裹在护甲里的拳头砸在精心绘制的德国黑色字母文本上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与存世",
+     "state": "not_found",
+     "scope": "印数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "伯恩哈德的一幅具有典型特色的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报的认购总额",
+     "state": "not_found",
+     "scope": "认购总额本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "订阅战争贷款"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"铁拳砸在字上\"——德国战时海报把排版本身变成了攻击对象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-erdt-u-boat-poster-ch19",
+   "title": "尔特 U 型潜艇宣传海报",
+   "description": "汉斯·鲁迪·尔特所作德国海军宣传海报：描绘一位 U 型潜艇船长的部分身影透过潜望镜凝视，画面上是一艘巨大的 U 型潜艇击沉并包围敌船的场景。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "海军宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长的部分身影透过潜望镜凝视"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·鲁迪·尔特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "德国海军宣传（本章未记机构）",
+     "state": "inferred",
+     "basis": "委托机构本章未记",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "他在一个巨大的U型潜水艇上，击沉敌船并且将敌船包围的景象"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记工艺）",
+     "state": "inferred",
+     "basis": "工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "透过潜望镜凝视"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以潜望镜的局部视域制造窥视感与临场感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "描绘了一位U型潜水艇船长的部分身影透过潜望镜凝视"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记印数与存世",
+     "state": "not_found",
+     "scope": "印数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与尔特战前商业海报的关系",
+     "state": "inferred",
+     "basis": "与战前作品关系本章未论",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "汉斯·鲁迪·尔特"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "潜望镜的圆框就是版面的裁切框——构图在此直接模仿武器。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-posters-apart-from-avantgarde-ch19",
+   "title": "战时海报与先锋运动的脱节",
+   "description": "各国战时海报多为高度说明性，未在风格上创新；法国（福兰、费夫雷）、意大利（达多维奇、莫萨恩）、匈牙利（比罗）等国艺术家各自推动本国海报宣传。图像宣传需求强大，但海报设计仍脱离立体主义与未来主义等先锋运动——这些运动本将从根本上改变海报外观与相关流行图形。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "宣传需求的高涨并未带来形式革新，海报与先锋派在同一时期并行而不相交",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "大多数海报都具有高度说明性，并没有向媒体展示风格的创新"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "朱尔斯·让·路易·福兰；亚伯·费夫雷；马尔切洛·达多维奇；阿希尔·莫萨恩；米哈利·比罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "如法国的朱尔斯·让·路易·福兰（Jules Jean-Louis Forain, 1852—1931年）和亚 伯·费夫雷（Abel Faivre, 1867—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "立体主义与未来主义正在同期改写图形语言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这些运动将从根本上改变海报的外观和其他相关的流行图形形式"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章强调\"需求强、创新弱\"的反差，属史学判断",
+     "state": "inferred",
+     "basis": "判断出自本章叙述者",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一时期对于图像宣传的需求是强大的，但海报设计仍脱离了当时的先锋运动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记战后先锋派进入广告业的过程",
+     "state": "inferred",
+     "basis": "战后转接本章未论",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "海报设计仍脱离了当时的先锋运动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条判断对整个 20 世纪都成立：宣传要即时可读，先锋派要延迟生效。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-biro-ch19",
+   "title": "米哈利·比罗",
+   "description": "1886—1948 年，匈牙利海报设计师，推动本国战时海报宣传；本章将其与法、意诸家并列为\"鲜为人知却十分卓越\"的艺术家。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mihaly Biró, 1886—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "匈牙利的米哈利·比罗（Mihaly Biró, 1886—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "米哈利·比罗（Mihaly Biró, 1886—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "都促进了自己国家的海报宣传活动"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "具体作品本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "匈牙利的米哈利·比罗（Mihaly Biró, 1886—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名，未展开其作品",
+     "state": "inferred",
+     "basis": "本章无其专段",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "匈牙利的米哈利·比罗"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "被点名的\"次要\"设计师，构成了海报史的实际主体。",
+   "questions": ""
+  }
+ ]
+}

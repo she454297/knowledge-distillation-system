@@ -1,0 +1,1159 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-47",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-graphic-design-ch28",
+   "title": "平面设计",
+   "description": "德威金斯1922年在《新印刷呼唤新设计》中最先使用这个词，提出传统方法不足以确保机械化工艺的高视觉品质。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "graphic design",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "“平面设计”这个词最初来自W.A.德威金斯"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "平面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "“平面设计”这个词最初来自W.A.德威金斯"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "印刷品设计中针对大批量普通印刷、艺术品印刷和广告印刷三个领域的设计活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "德威金斯定义了三个设计领域：大批量的普通印刷"
+      },
+      {
+       "block": "S0478",
+       "quote": "艺术品的印刷，这由“印刷艺术家”负责"
+      },
+      {
+       "block": "S0478",
+       "quote": "最后一个领域是为广告制作的印刷品"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章语境为美国20世纪20年代机械化印刷工艺条件，包括铜版雕刻、机器排版和凹版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "这些新工艺包括铜版雕刻、机器排版和凹版印刷"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "“平面设计”这个词最初来自W.A.德威金斯"
+      }
+     ]
+    },
+    {
+     "key": "coined_by",
+     "value": "W.A.德威金斯，1922年报纸短文《新印刷呼唤新设计》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "他在1922年的一篇报纸短文《新印刷呼唤新设计》中最先使用这个词语"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词在更早文献中的使用",
+     "state": "not_found",
+     "scope": "更早文献未见于本章",
+     "evidence": [
+      {
+       "block": "S0478",
+       "quote": "他在1922年的一篇报纸短文《新印刷呼唤新设计》中最先使用这个词语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它为新兴职业提供了术语与领域划分。",
+   "questions": "更早文献需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-advertising-typography-ch28",
+   "title": "《广告排版》",
+   "description": "德威金斯1928年著作，与奇肖尔德《新排版设计》同年出版，收录报纸、杂志广告到商标、信笺和包装等素材。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《广告排版》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0479",
+       "quote": "德威金斯通过著作《广告排版》试图改善这种情况"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0479",
+       "quote": "德威金斯通过著作《广告排版》试图改善这种情况"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1928年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0479",
+       "quote": "1928年，德威金斯通过著作《广告排版》试图改善这种情况"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "收录从报纸、杂志广告到商标、信笺和包装的所有种类设计素材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0479",
+       "quote": "德威金斯在书中收录了所有种类的设计素材，从报纸、杂志广告到商标、信笺和包装"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "支持广义的现代设计方法，但不赞成像奇肖尔德那样的特殊项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0479",
+       "quote": "他支持一种广义的现代设计方法，但并不赞成像奇肖尔德那样的特殊项目"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书的出版社",
+     "state": "not_found",
+     "scope": "出版社未见于本章",
+     "evidence": [
+      {
+       "block": "S0479",
+       "quote": "德威金斯通过著作《广告排版》试图改善这种情况"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以美国视角回应了欧洲新排版设计。",
+   "questions": "出版社需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-graphic-design-profession-ch28",
+   "title": "美国自由平面设计师职业的形成",
+   "description": "德威金斯本人活跃于广告和书籍设计并1929年增加排版工作；伯恩哈德建立广告和字体设计师职业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德威金斯出书时美国还没有多少自由平面设计师，大多数印刷广告由排版员设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0480",
+       "quote": "在德威金斯出书的时候，美国还没有多少自由平面设计师"
+      },
+      {
+       "block": "S0480",
+       "quote": "大多数由排版员设计印刷广告"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "卢西安·伯恩哈德根据德国经验建立广告和字体设计师职业；德威金斯1929年增加排版设计工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0480",
+       "quote": "卢西安·伯恩哈德根据他在德国创作海报、字体、商标和其他印刷品的经验，建立了广告和字体设计师的职业"
+      },
+      {
+       "block": "S0480",
+       "quote": "德威金斯本人也活跃于广告和书籍设计领域，1929年他增加了排版设计的工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记美国自由设计师的数量统计",
+     "state": "not_found",
+     "scope": "数量统计未见于本章",
+     "evidence": [
+      {
+       "block": "S0480",
+       "quote": "美国还没有多少自由平面设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它说明新职业如何从排版员和移民设计师中分化。",
+   "questions": "数量统计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-society-of-typographic-arts-ch28",
+   "title": "排版艺术协会（STA）",
+   "description": "1927年芝加哥成立，创始团队代表设计师、插画师、字体和版面设计师的兴趣；通过年度芝加哥印刷展树立平面设计形象。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "排版艺术协会（STA）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "1927年成立的“排版艺术协会”（STA）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1927年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "1927年成立的“排版艺术协会”（STA）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "约翰·埃弗里尔、罗德尼·切普、埃格博特·雅各布森、罗伯特·亨特·米德尔顿、雷·达波尔、伯特·雷、奥斯瓦尔德·库珀和希德·狄更斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "这些设计师中，早期最重要的有约翰·埃弗里尔（John Averill，生卒不详）、罗德尼·切普（Rodney Chirpe，生卒不详）"
+      },
+      {
+       "block": "S0481",
+       "quote": "埃格博特·雅各布森（Egbert Jacobson, 1890—1966）、罗伯特·亨特·米德尔顿"
+      },
+      {
+       "block": "S0481",
+       "quote": "雷·达·波尔（Ray Da boll, 1892—1982）、伯特·雷（Bert Ray，生卒不详）、奥斯瓦尔德·库珀和希德·狄更斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会的完整会员名单",
+     "state": "not_found",
+     "scope": "完整名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "想代表“设计师和插画师以及字体和版面设计师”的兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它推动芝加哥成为美国平面设计的重要中心。",
+   "questions": "完整名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-chicago-27-designers-ch28",
+   "title": "27名芝加哥设计师",
+   "description": "1934年前后成立的芝加哥平面设计组织，通过广泛发售年鉴宣传成员作品，帮助建立全国性声望。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "27名芝加哥设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "芝加哥的平面设计又受到创立“27名芝加哥设计师”组织的推动"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1934年前后创立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "1934年前后，芝加哥的平面设计又受到创立“27名芝加哥设计师”组织的推动"
+      }
+     ]
+    },
+    {
+     "key": "catalogs",
+     "value": "通过广泛在芝加哥和其他地方发售年鉴宣传成员作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "这个组织通过广泛在芝加哥和其他地方发售年鉴，宣传成员的作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该组织的完整成员名单",
+     "state": "not_found",
+     "scope": "完整名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0481",
+       "quote": "1934年前后，芝加哥的平面设计又受到创立“27名芝加哥设计师”组织的推动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以年鉴作为集体推广工具。",
+   "questions": "完整名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-charles-dawson-ch28",
+   "title": "查尔斯·道森",
+   "description": "1924年左右在芝加哥南部建立设计工作室的黑人平面设计师，为黑人商人设计广告，包括波若美容学校与马达盖斯寇护发产品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Dawson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0483",
+       "quote": "黑人艺术家查尔斯·道森（Charles Dawson, 1889—1940）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1940",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0483",
+       "quote": "查尔斯·道森（Charles Dawson, 1889—1940）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师、商业美术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0483",
+       "quote": "专注于芝加哥的平面设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为安妮·马隆的波若美容学校设计描绘历史黑美人的系列广告；为马达盖斯寇护发产品和奥弗顿卫生用品公司工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0483",
+       "quote": "道森为这所学校设计了系列广告，描绘了历史上的各位黑美人"
+      },
+      {
+       "block": "S0483",
+       "quote": "还有马达盖斯寇（Madagasco）护发产品"
+      },
+      {
+       "block": "S0483",
+       "quote": "奥弗顿卫生用品公司（Overton Hygienic Company）下的一些企业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其工作室的名称",
+     "state": "not_found",
+     "scope": "工作室名称未见于本章",
+     "evidence": [
+      {
+       "block": "S0483",
+       "quote": "1924年左右他在芝加哥南部建立了设计工作室"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他在芝加哥主流设计组织之外为黑人商业服务。",
+   "questions": "工作室名称需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-aiga-ch28",
+   "title": "美国平面艺术协会（AIGA）",
+   "description": "在纽约承担与芝加哥STA相同职责，组织书籍设计师、美术总监、出版商和印刷厂管理人员，举办\"50本书年展\"与全国商业印刷展。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "美国平面艺术协会（AIGA）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0484",
+       "quote": "美国平面艺术协会（AIGA）（见第17章）与“排版艺术协会”（STA）承担了同样的职责"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0484",
+       "quote": "美国平面艺术协会（AIGA）（见第17章）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "1940年T.M.克莱兰在\"50本书展\"发表演讲批评现代主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0484",
+       "quote": "1940年的“50本书展”上，T.M.克莱兰（T.M.Cleland）发表演讲"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会的完整活动记录",
+     "state": "not_found",
+     "scope": "完整活动记录未见于本章",
+     "evidence": [
+      {
+       "block": "S0484",
+       "quote": "1922年这个组织举办了第一届“50本书年展”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国平面设计行业的全国性组织。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-composing-room-pm-ch28",
+   "title": "\"排字房\"与《制造管理》杂志",
+   "description": "索尔康·托尔和罗伯特·莱斯利创办的排版车间赞助A-D画廊，并资助佩尔西·塞特林编辑的《制造管理》（PM），推广欧洲现代主义。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "\"排字房\"赞助A-D画廊展示移民和年轻美国平面设计师的作品，还资助《制造管理》（PM）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0485",
+       "quote": "“排字房”赞助A-D画廊展示移民和年轻的美国平面设计师的作品"
+      },
+      {
+       "block": "S0485",
+       "quote": "还资助了佩尔西·塞特林（Percy Seitlin，生卒不详）编辑的印刷杂志《制造管理》（PM）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "索尔康·托尔与罗伯特·莱斯利创办；佩尔西·塞特林编辑PM",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0485",
+       "quote": "它是由索尔康·托尔 （Sol Cantor, 1892—1965）和罗伯特·莱斯利博士（Robert Leslie, 1885—1987）创办的一家排版车间"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "PM和A-D画廊通过展示索尔特和拜耶等移民设计师作品把现代主义介绍给纽约设计圈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0485",
+       "quote": "通过展示和出版乔治·索尔特和赫伯特·拜耶等移民设计师的作品，帮助将现代主义介绍给纽约设计圈"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记PM的发行量",
+     "state": "not_found",
+     "scope": "发行量未见于本章",
+     "evidence": [
+      {
+       "block": "S0485",
+       "quote": "PM和《广告艺术》一样，是展示美国设计新秀和从欧洲移民到美国的设计师的作品的少数杂志之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它构成纽约现代主义平面设计的制度性支点。",
+   "questions": "发行量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-leon-friend-ch28",
+   "title": "莱昂·福朗德",
+   "description": "布鲁克林阿伯拉罕·林肯高中艺术系主任，通过\"艺术小组\"设计俱乐部课程向学生介绍现代平面设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Leon Friend",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0486",
+       "quote": "莱昂·福朗德（Leon Friend）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "高中艺术系主任、设计教育者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0486",
+       "quote": "阿伯拉罕·林肯高中的艺术系主任"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "通过\"艺术小组\"设计俱乐部提供特殊课程，成员为学校活动和出版社做平面设计项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0486",
+       "quote": "通过一套特殊课程，向他的学生介绍现代平面设计，这套课程由一个叫作“艺术小组”（Art Squad）的设计俱乐部提供"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "学生包括阿历克斯·斯泰维斯、吉恩·费德里克、西摩·切瓦斯特和希拉·勒文特·德·布雷特维尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0486",
+       "quote": "最初包括阿历克斯·斯泰维斯（Alex Steinweiss）和吉恩·费德里克（Gene Federico），后来还有西摩·切瓦斯特"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0486",
+       "quote": "莱昂·福朗德（Leon Friend）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把现代平面设计带入公共高中教育。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-lester-beall-ch28",
+   "title": "莱斯特·比尔",
+   "description": "通过书和杂志了解欧洲新趋势的平面设计师，1935年搬去纽约，在芝加哥为《芝加哥论坛报》设计融合摄影、拼贴和非对称布局的广告。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lester Beall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "莱斯特·比尔（Lester Beall, 1903—1969）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "莱斯特·比尔（Lester Beall, 1903—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "自由插画师、平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "比尔在芝加哥做自由插画师和平面设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为《芝加哥论坛报》设计广告；为《照相制版》设计封面与跨页；为雅培实验室《最新消息》设计封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "他在芝加哥为《芝加哥论坛报》 设计的一系列广告"
+      },
+      {
+       "block": "S0487",
+       "quote": "他为杂志《照相制版》（Photoengraving）设计的封面和跨页"
+      },
+      {
+       "block": "S0487",
+       "quote": "雅培实验室的内刊《最新消息》设计的封面上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部客户",
+     "state": "not_found",
+     "scope": "全部客户未见于本章",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "在纽约，他开始大量使用照片和照片蒙太奇"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把欧洲先锋派手法用于美国商业杂志与制药广告。",
+   "questions": "全部客户需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-paul-rand-ch28",
+   "title": "保罗·兰德",
+   "description": "1934年左右在纽约做自由设计师，为《服装艺术》《时尚先生》《趋势》设计封面；1941年任温特劳布公司美术总监。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paul Rand",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "保罗·兰德（Paul Rand, 1914—1996）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1914—1996",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0487",
+       "quote": "保罗·兰德（Paul Rand, 1914—1996）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "自由设计师、杂志美术总监、广告公司美术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0488",
+       "quote": "保罗·兰德1934年左右在纽约做自由设计师"
+      },
+      {
+       "block": "S0488",
+       "quote": "很快被升为“时尚先生-皇冠”纽约办公室的美术总监"
+      },
+      {
+       "block": "S0488",
+       "quote": "1941年，兰德成为了一家新成立的广告公司威廉·H.温特劳布有限公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为《服装艺术》设计版面；为《趋势》设计封面；1940年圣诞节封面以铁丝网交错条充当礼品包装丝带围住战俘",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0488",
+       "quote": "1936年这为他赢得了为男士时尚杂志《服装艺术》设计版面的机会"
+      },
+      {
+       "block": "S0488",
+       "quote": "兰德还为《趋势》（Direction）杂志设计了一系列封面"
+      },
+      {
+       "block": "S0488",
+       "quote": "他设计将铁丝网上交错的条充当了礼品包装的丝带，围住了战俘"
+      },
+      {
+       "block": "S0488",
+       "quote": "在1940年《趋势》圣诞节的一期封面上表现得非常明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部广告作品",
+     "state": "not_found",
+     "scope": "全部作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0488",
+       "quote": "他的广告充满了视觉智慧"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他使美国广告具有视觉智慧与幽默感。",
+   "questions": "全部作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-european-emigre-designers-ch28",
+   "title": "移居美国的欧洲现代主义设计师群",
+   "description": "二三十年代许多欧洲平面设计师移居美国，多数定居纽约，通过作品、教学与展览赢得认可，并在二战前开始影响美国平面设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20世纪二三十年代许多现代主义风格的平面设计师从欧洲来到美国，一些为寻求工作机会，另一些因政治危机，大多数定居纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0489",
+       "quote": "许多现代主义风格的平面设计师是从欧洲来到美国的"
+      },
+      {
+       "block": "S0489",
+       "quote": "一些人是来寻求新的工作机会，而另一些人则是因为越演越烈的政治危机，大多数定居纽约"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "伯恩哈德、阿加、布罗多维奇、宾德尔、卡桑德拉、凯普斯、索尔特、马特、尼奇、伯丁、拜耶、科尔、沙文斯基、萨特纳和卡吕",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0489",
+       "quote": "一些人是来寻求新的工作机会，而另一些人则是因为越演越烈的政治危机"
+      },
+      {
+       "block": "S0489",
+       "quote": "来自瑞士的赫伯特·马特（Herbert Matter）和埃里克·尼奇（Erik Nitsche）"
+      },
+      {
+       "block": "S0489",
+       "quote": "捷克人拉迪斯拉夫·萨特纳（Ladislav Sutnar）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "凯普斯在芝加哥任教，伯丁1939年在普拉特艺术学院任教，拜耶在纽约\"美国广告协会\"开设设计课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0489",
+       "quote": "凯普斯曾在芝加哥任教"
+      },
+      {
+       "block": "S0489",
+       "quote": "在纽约，威尔·伯丁1939年开始在普拉特艺术学院任教"
+      },
+      {
+       "block": "S0489",
+       "quote": "拜耶在纽约的“美国广告协会”开设了一门成功的设计课程"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记每位设计师的完整居留时间",
+     "state": "not_found",
+     "scope": "完整居留时间未见于本章",
+     "evidence": [
+      {
+       "block": "S0489",
+       "quote": "除了卡吕1953年返回法国以外，所有人二战后都留在了美国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "移民设计师的教学成为欧洲影响美国设计的主要通道。",
+   "questions": "完整居留时间需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-federal-art-project-poster-ch28",
+   "title": "联邦艺术项目海报部",
+   "description": "FAP海报部1935至1943年制作35000张海报，主工作室在纽约，1938年18个州建立工作室，由理查德·弗洛斯领导纽约工作室。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "联邦艺术项目（FAP）海报部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0491",
+       "quote": "“联邦艺术项目”(FAP)除了资助纽约的“设计实验室”和“社区艺术中心”，还通过它的海报部支持艺术家"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "1935年到1943年之间制作35000张海报；1938年18个州建立工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0491",
+       "quote": "这个部门在1935年到1943年之间制作了35000张海报"
+      },
+      {
+       "block": "S0491",
+       "quote": "但到了1938年，有18个州建立了工作室"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "理查德·弗洛斯领导纽约工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0491",
+       "quote": "理查德·弗洛斯（Richard Floethe, 1901—1988）领导了纽约工作室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记全部18个州工作室的地点",
+     "state": "not_found",
+     "scope": "工作室地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0491",
+       "quote": "有18个州建立了工作室"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国政府以设计支持艺术家与公共信息的重要项目。",
+   "questions": "工作室地点需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-fap-poster-practice-ch28",
+   "title": "联邦艺术项目海报的风格与用人",
+   "description": "FAP海报以欧洲现代主义者为榜样，考弗、卡桑德拉与宾德尔影响较大；海报部打破种族歧视藩篱，雇佣非洲裔艺术家和许多女性设计师。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "欧洲现代主义者是许多FAP设计师的主要榜样，远远超过为商业客户服务的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0492",
+       "quote": "欧洲现代主义者是许多“联邦艺术项目”（FAP）的设计师的主要榜样，远远超过那些为商业客户服务的设计师"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "对FAP海报影响较大的有E.麦克奈特·考弗、A.M.卡桑德拉和约瑟夫·宾德尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0492",
+       "quote": "对FAP海报影响较大的有E.麦克奈特·考弗、A.M.卡桑德拉和约瑟夫·宾德尔"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "海报宣告文化活动、宣传健康和安全、鼓励旅游，许多用丝印制作，色彩更多且比平版印刷成本低",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0493",
+       "quote": "海报宣告文化活动，宣传健康和安全，鼓 励旅游"
+      },
+      {
+       "block": "S0493",
+       "quote": "许多海报用丝印的方式制作出来，它能体现更多的色彩，而比平版印刷成本较低"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记FAP海报的完整目录",
+     "state": "not_found",
+     "scope": "完整目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0493",
+       "quote": "许多为这个项目工作的艺术家中还包括维拉·博克"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把现代主义海报用于公共服务并扩大创作者范围。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-government-commissioned-design-ch28",
+   "title": "政府委托职业设计师的特殊项目",
+   "description": "政府为特殊项目雇佣职业设计师：1933年科恩设计NRA蓝鹰标志，1937年比尔设计REA农村电气化招贴，莫德利在美国推广图形统计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "政府也为一些特殊项目雇佣职业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0494",
+       "quote": "政府也为一些特殊项目雇佣职业设计师"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1933年查尔斯·科恩为NRA设计蓝鹰标志；1937年莱斯特·比尔为REA设计农村电气化招贴；政府利用图形统计表达社会数据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0494",
+       "quote": "1933年，费城艾耶父子广告公司的美术总监查尔斯·科恩收到“国家复兴总署”（NRA）标志设计的委托"
+      },
+      {
+       "block": "S0494",
+       "quote": "1937年，那时候还没有电，“农村电气化管理局”（REA）委托莱斯特·比尔设计一套招贴"
+      },
+      {
+       "block": "S0494",
+       "quote": "政府也利用了“图形统计”这项技术表达社会数据"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "科恩选择蓝鹰，一爪握齿轮代表工业，一爪抓三道闪电代表能源和决心；比尔用灯泡、水龙头、洗衣机描述电力优点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0494",
+       "quote": "科恩选择了蓝色的美国鹰，一个爪握着齿轮表示工业，另一个爪抓着三道闪电代表能源和决心"
+      },
+      {
+       "block": "S0494",
+       "quote": "比尔创作了一些简单的形象描述电力的优点，灯泡、水龙头、洗衣机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记莫德利推广图形统计的全部出版物",
+     "state": "not_found",
+     "scope": "全部出版物未见于本章",
+     "evidence": [
+      {
+       "block": "S0494",
+       "quote": "被纽拉特的学生，许多此类主题书籍的作者鲁道夫·莫德利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示联邦政府如何直接利用职业设计师进行公共传播。",
+   "questions": "全部出版物需另查。"
+  }
+ ]
+}

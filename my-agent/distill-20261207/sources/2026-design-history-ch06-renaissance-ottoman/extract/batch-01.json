@@ -1,0 +1,2280 @@
+{
+ "doc_id": "2026-design-history-ch06-renaissance-ottoman",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-renaissance-ch06",
+   "title": "文艺复兴",
+   "aliases": [
+    "Renaissance"
+   ],
+   "description": "本章用以指 13 至 17 世纪欧洲文化与技术的变革期。本卡只记来源给出的年代与用法，不介入分期争议。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章只出现中文「文艺复兴」，未给西文词形"
+    },
+    {
+     "key": "term_zh",
+     "value": "文艺复兴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "欧洲的文艺复兴带来了与前中世纪时期的急剧决裂"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "据估计自 13 至 15 世纪兴起、结束于 17 世纪左右的一段欧洲文化变革期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "据估计从13至15世纪期间兴起，结束于17世纪左右"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章明确把该词的使用范围扩至欧洲西部和中部，不限于意大利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念（历史分期）",
+     "state": "inferred",
+     "basis": "该词指一个时代与思潮，不是材料、工艺或器物",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这一说法近年来受到了许多学者的质疑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不判定「文艺复兴是否与前中世纪决裂」之争，只记来源并列的两说",
+     "state": "inferred",
+     "basis": "来源先述决裂说，随即引学者质疑，未作裁定",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "他们认为，中世纪时期与文艺复兴所代表的现代性观念之间的关系并非如人们之前想象的那么遥远"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该词统摄本章的欧洲部分，并与同期的奥斯曼帝国并置比较。",
+   "questions": "「13 至 15 世纪兴起」的上下限依据，来源只说「据估计」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "context",
+   "id": "culture-humanism-ch06",
+   "title": "人文主义",
+   "aliases": [],
+   "description": "伴随文艺复兴兴起、把观察与人性探讨置于神学之前的思想取向。本卡只记来源所述其主张与后果。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "思想运动",
+     "state": "inferred",
+     "basis": "来源把它与科学技术并列叙述为欧洲发展的两个方面",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "伴随着人文主义和科学技术在欧洲的发展"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "文艺复兴期间（13—17 世纪）",
+     "state": "inferred",
+     "basis": "来源把人文主义置于文艺复兴的叙述之内，未另给年代",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "在文艺复兴时期，神学对于科学思想发展的影响逐渐减弱"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "重视对自然的观察，摆脱神学对思想的束缚，探讨人性与人在世的作为",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "他提出人类应当重视对自然的观察，而非将自己在世上的行为捆绑在对神学的理解上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记本章所用的人文主义含义，不涉及其在文学与教育上的具体流派",
+     "state": "inferred",
+     "basis": "来源只用它解释科学思想与艺术观的变化",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "神学影响力的下降也激发了教会信条压抑下人类对自身的认知"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明文艺复兴时期思想重心的转移，并称这一转移影响了后来的发明与劳动组织。",
+   "questions": "人文主义与宗教改革的关系，来源只提到挑战教会权威。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-francis-bacon-ch06",
+   "title": "弗朗西斯·培根",
+   "aliases": [
+    "Francis Bacon"
+   ],
+   "description": "英国哲学家，主张观察自然、以机械工具为人类进步的象征。本卡只记来源所述其论点。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francis Bacon",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "英国哲学家弗朗西斯·培根（Francis Bacon, 1561—1626年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "哲学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "英国哲学家弗朗西斯·培根"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《伟大的复兴》（The Great Instauration），1620 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "培根1620年著有短篇文章《伟大的复兴》（The Great Instauration）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1561—1626 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "（Francis Bacon, 1561—1626年）"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "区分「科学理论用于实践而失效」与「机械艺术不断改善」两种情形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "他在引言中区分了两种情况"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源转述的培根主张，不评价其哲学体系",
+     "state": "inferred",
+     "basis": "来源经阿诺德·佩斯的解读引入培根，未直引原文",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "阿诺德·佩斯（Anold Pacey）认为培根的著作引导人们关注机械工具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明机械工具在文艺复兴思想中获得正面地位，并由此推动对工序与劳动力的研究。",
+   "questions": "「佩斯认为」是解读还是培根本意，来源未区分。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-great-instauration-ch06",
+   "title": "《伟大的复兴》",
+   "aliases": [
+    "The Great Instauration"
+   ],
+   "description": "培根 1620 年的短篇著作，提出恢复人间乐园的愿景。本卡只记来源所述其论点。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Great Instauration",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "《伟大的复兴》（The Great Instauration）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "著作（短篇）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "培根1620年著有短篇文章《伟大的复兴》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1620 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "培根1620年著有短篇文章"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "引言区分两种情形：科学理论用于实践却失效；机械艺术不断改善并趋于完善",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "一种是机械艺术“不断地得到发展，并变得愈加完善”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该文引言的两分法，不涉及其未完成的宏大计划",
+     "state": "inferred",
+     "basis": "来源只引引言部分，未述全书结构",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "意为恢复人间乐园的愿景"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "authored_by",
+     "target": "person-francis-bacon-ch06",
+     "scope": "1620 年著",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "培根1620年著有短篇文章《伟大的复兴》（The Great Instauration）"
+      }
+     ]
+    }
+   ],
+   "significance": "来源借它说明机械艺术被视为可以自我完善的技术门类。",
+   "questions": "该文与《新工具》的关系，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-galileo-ch06",
+   "title": "伽利略·伽利莱",
+   "aliases": [
+    "Galileo Galilei"
+   ],
+   "description": "提出日心说并就机械比例问题给出数学解答的意大利学者。本卡只记来源所述其贡献。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Galileo Galilei",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "伽利略·伽利莱（Galileo Galilei, 1564—1642年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "学者（天文学、机械工程）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "他因提出地球围绕太阳公转的观点，以及其在机械工程和实践艺术上的著作而闻名于世"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章提及其机械工程与实践艺术的著作，但未给书名"
+    },
+    {
+     "key": "birth_death",
+     "value": "1564—1642 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "（Galileo Galilei, 1564—1642年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其比例理论与对机械设计书的批评，不记其天文学说",
+     "state": "inferred",
+     "basis": "来源述日心说只为交代其名声，正文落在机械比例问题上",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "伽利略解决了一个切中要害且困扰机械制造和设计人员的难题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明机械设计首次获得可计算的理论依据，摆脱了仅凭模型的试错。",
+   "questions": "他对拉梅利与荣卡两书的具体批评内容，来源未展开。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-ramelli-machines-ch06",
+   "title": "《阿戈斯蒂诺·拉梅利上校的多样人工机械》",
+   "aliases": [
+    "The Diverse and Artifactitious Machines of Captain Agostino Ramelli"
+   ],
+   "description": "拉梅利 1588 年出版的机械图集，多为现存设备描述并含想象装置。本卡只记来源所述其性质。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Diverse and Artifactitious Machines of Captain Agostino Ramelli",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "《阿戈斯蒂诺·拉梅利上校的多样人工机械》（The Diverse and Artifactitious Machines of Captain Agostino Ramelli）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "机械图集（著作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "针对1588年阿戈斯蒂诺·拉梅利（Agostino Ramelli）的"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1588 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "针对1588年阿戈斯蒂诺·拉梅利"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "对现存设备的描述，也包含仅存于想象中的设备，如永动机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些著作基本上是对现存设备的描述，但也包含了对仅存于想象中的设备描述"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书性质与年份，不逐台列举图版",
+     "state": "inferred",
+     "basis": "来源只作整体判断，未列篇目",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "如不少作者预言过的永动机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与荣卡的书并列为伽利略批评的对象。",
+   "questions": "书中图版数量，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-scale-effect-ch06",
+   "title": "比例效应（尺寸放大与承载）",
+   "aliases": [
+    "伽利略的平衡理论"
+   ],
+   "description": "构件放大时自重相对承重力增长更快，故按模型放大必然失效的原理。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "随着木梁规格增大，其自身重量相对于承重力增长更快，最终不能承载任何负荷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "随着木梁规格的增大，其自身重量相对于其承重力的增长更快，最终不能承载任何负荷"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "由伽利略对木梁作数学分析后总结为适用于任何机械与结构形式的平衡理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他将此发现总结为适用于任何机械和结构形式的平衡理论"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "伽利略",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "通过对木梁的数学分析，伽利略证明了"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "机械设计师抱怨按模型制造的装置在全尺寸制造时结果不如人意",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "这些基于模型制造的装置存在不精确的问题，而且在按照全尺寸制造产品的时候，实际结果不尽如人意"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该原理的结论与用途，不给公式与推导",
+     "state": "inferred",
+     "basis": "来源只作定性叙述，未引数学式",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "它为机械设计提供了坚实的理论基础"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "proposed_by",
+     "target": "person-galileo-ch06",
+     "scope": "17 世纪初提出",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "通过对木梁的数学分析，伽利略证明了随着木梁规格的增大"
+      }
+     ]
+    }
+   ],
+   "significance": "来源称它解决了机械设计只能停留在图纸与模型阶段的可行性评估问题。",
+   "questions": "该理论首次发表于何书，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-william-petty-ch06",
+   "title": "威廉·佩蒂",
+   "aliases": [
+    "William Petty"
+   ],
+   "description": "克伦威尔军中医生，以按技艺分工组织爱尔兰调查而成为劳动分工实践的先驱。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Petty",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "威廉·佩蒂（William Petty, 1623—1687年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "随军医生；政府数据搜集的组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "作为爱尔兰奥利弗·克伦威尔军队中的随军医生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源只提他组织的爱尔兰调查，未给书名"
+    },
+    {
+     "key": "birth_death",
+     "value": "1623—1687 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "（William Petty, 1623—1687年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其调查组织方式，不评价其经济学说",
+     "state": "inferred",
+     "basis": "来源只述他把工序拆给不同工匠的做法",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "根据人们的技术和专业分配了相应的工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明劳动分工在英国工厂系统普及前一百多年已有人实践。",
+   "questions": "该调查的成果形式，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-division-of-labour-ch06",
+   "title": "劳动分工",
+   "aliases": [
+    "工序拆分"
+   ],
+   "description": "把生产工序拆成多段、每段由专门工匠承担的组织原则。本卡只记来源所述其早期实践。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把体现在工坊中的生产工序拆分为多个分别行动，每部分由不同的工匠专门负责",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "体现在工坊中的生产工序被拆分为多个分别行动，每部分由不同的工匠专门负责"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "早于英国工厂系统广泛应用一百多年即已存在",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "劳动分工早在其广泛应用于英国工厂系统的一百多年前就已经存在了"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "威廉·佩蒂（实践者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "是这种劳动分工实践的先驱"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "调查组织的分工；威尼斯军械厂的工序分配；印刷厂的排字、校审、印刷、彩饰、装订分工",
+     "state": "inferred",
+     "basis": "来源在多处描述同类分工，未用同一术语统一",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "军械厂采用了领先的工业化手段，例如劳动力分配、采用标准件制造"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记本章所述的分工现象，不涉及亚当·斯密以后的系统理论",
+     "state": "inferred",
+     "basis": "本章未提斯密，分工只作为生产组织现象出现",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "劳动分工极大提高了可重复商品的大规模生产效率"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把分工视为工厂系统的前提，并指出它在中世纪工坊与文艺复兴项目中已经成型。",
+   "questions": "分工与行会管制如何并存，来源未作制度分析。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-cannon-ch06",
+   "title": "加农炮",
+   "aliases": [
+    "火炮"
+   ],
+   "description": "14 世纪起用于欧洲战场的火药火炮，衍生出火枪、迫击炮与炸药地雷。本卡只记来源所述品类与影响。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "火器（加农炮及同系火炮）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "14世纪早期，加农炮开始投入使用"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铜（后文述铜质大炮）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "为了制造铜质大炮和石质炮弹"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "14 世纪早期开始投入使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "14世纪早期，加农炮开始投入使用"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "火枪、迫击炮、炸药地雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "之后出现 了火枪、迫击炮和炸药地雷的应用"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指加农炮这一火器类别，不指某一门具体的炮；大土耳其射石炮另卡",
+     "state": "inferred",
+     "basis": "来源在简介中作品类叙述，奥斯曼部分另举单门巨炮",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "为了武力征服的成功，在武器设计和船舶建设上投入巨大精力"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记加农炮的出现与品类，不记其弹道学与铸造工艺细节",
+     "state": "inferred",
+     "basis": "来源在简介段只作品类与政治后果的叙述",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "新出现的军事科技深刻地影响了欧洲国家之间的权力关系"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把火药武器列为文艺复兴时期的重要科技进步，并称其改变了欧洲国家间的权力关系。",
+   "questions": "火药自中国西传的路径，来源只提「起源于中国」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "family",
+   "sub_type": "dynasty",
+   "role": "actor",
+   "id": "family-medici-ch06",
+   "title": "梅蒂奇家族",
+   "aliases": [
+    "Medici"
+   ],
+   "description": "佛罗伦萨的富商与主要艺术赞助家族。本卡只记来源所述其赞助与对印刷的态度。",
+   "fields": [
+    {
+     "key": "family_name",
+     "value": "梅蒂奇家族（Medicis）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "对于梅蒂奇家族（Medicis）这样的富商和银行家也影响颇深"
+      }
+     ]
+    },
+    {
+     "key": "lineage_basis",
+     "value": "以银行业与贸易积累财富的家族",
+     "state": "inferred",
+     "basis": "来源称其为「富商和银行家」，未给谱系",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "这样的富商和银行家"
+      }
+     ]
+    },
+    {
+     "key": "members",
+     "value": "洛伦佐·德·梅蒂奇；皮耶罗·德·梅蒂奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "为洛伦佐·德·梅蒂奇（Lorenzo di Medici）制作马上长矛比赛的三角旗"
+      }
+     ]
+    },
+    {
+     "key": "origin_place",
+     "value": "佛罗伦萨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "梅蒂奇家族是佛罗伦萨的主要艺术赞助人"
+      }
+     ]
+    },
+    {
+     "key": "firm_holdings",
+     "value": "银行业；对艺术工坊与委托项目的持续资助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "银行业、簿记学、信用体系和其他贸易手段在欧洲得以更广泛地传播发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其赞助与对印刷的冷淡，不涉及其政治统治",
+     "state": "inferred",
+     "basis": "来源只从赞助人与藏书家角度提及该家族",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "梅蒂奇家族和藏书家们忽视了印刷业在其他地区愈加强烈的重要性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明城镇富商取代土地贵族成为艺术与设计的实际资助者；同章也记其对印刷业的忽视。",
+   "questions": "家族银行业务的具体规模，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-disegno-ch06",
+   "title": "素描（disegno）",
+   "aliases": [
+    "disegno",
+    "绘画"
+   ],
+   "description": "文艺复兴艺术理论中的核心概念，指经由观察与比例获得的心智能力，非仅绘画技巧。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "disegno",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "文艺复兴时期看待艺术天赋或专业的核心在于素描（意大利语，disegno）或者绘画"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "素描；绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "核心在于素描（意大利语，disegno）或者绘画"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "通过对自然、人体和动植物的协调和比例进行观察而获得的心智力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这是一种通过对自然、人体和动植物的协调和比例进行观察而获得的心智力"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章的用法宽于绘画：汉兰达认为它涵盖从衣着选择到田间劳作的一切人类行为",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "他认为，素描表达了一种判断力品质，从衣着的选择到田间的劳作，它展现出了所有的人类行为"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念（艺术理论术语）",
+     "state": "inferred",
+     "basis": "该词指一种能力与判断力，不是材料或器物",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "素描的含义远非绘画能力所可涵盖"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记本章所引瓦萨里、阿尔贝蒂、汉兰达三人的用法，不追溯该词的古典来源",
+     "state": "inferred",
+     "basis": "来源只列三人对素描的理解，未作词源考",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "艺术理论学家们，如乔尔乔·瓦萨里（Giorgio Vasari, 1511—1574年）讨论的结果是"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明艺术家凭此获得委托资格，并成为工坊生产的设计依据。",
+   "questions": "disegno 与后世「设计」概念的衔接，来源未论。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-alberti-ch06",
+   "title": "里昂·巴蒂斯塔·阿尔贝蒂",
+   "aliases": [
+    "Leon Battista Alberti"
+   ],
+   "description": "意大利建筑理论家，主张以和谐的空间结构呈现建筑形式。本卡只记来源所述其著作与观点。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Leon Battista Alberti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "建筑理论学家里昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti, 1404—1472年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑理论家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "建筑理论学家里昂·巴蒂斯塔·阿尔贝蒂"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《论建筑艺术》（On the Art of Building），1485 年出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "阿尔贝蒂在他的著作《论建筑艺术》（On the Art of Building，其逝世后于公元1485年出版）中"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1404—1472 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "（Leon Battista Alberti, 1404—1472年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其对素描与建筑形式的看法，不涉及其建筑作品",
+     "state": "inferred",
+     "basis": "来源只引其理论著作，未列其建成作品",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "建筑师的目的是通过一种和谐的空间结构展现出建筑的形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明素描概念如何被用于解释建筑的形式生成。",
+   "questions": "该书写作年代，来源只给出版年。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-on-the-art-of-building-ch06",
+   "title": "《论建筑艺术》",
+   "aliases": [
+    "On the Art of Building"
+   ],
+   "description": "阿尔贝蒂的建筑论著，逝世后于 1485 年出版。本卡只记来源所述其主张。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "On the Art of Building",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "《论建筑艺术》（On the Art of Building"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "建筑论著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "阿尔贝蒂在他的著作《论建筑艺术》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1485 年出版（作者逝世后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "其逝世后于公元1485年出版"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "主张建筑师应通过和谐的空间结构展现建筑的形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "建筑师的目的是通过一种和谐的空间结构展现出建筑的形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书的出版年与核心主张，不述其章节结构",
+     "state": "inferred",
+     "basis": "来源只引一句主张",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "认为素描的某些方面难以被直接察觉，但却可以强烈地影响到建筑风格形式"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "authored_by",
+     "target": "person-alberti-ch06",
+     "scope": "15 世纪著，1485 年出版",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "阿尔贝蒂在他的著作《论建筑艺术》"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以它说明比例与和谐观念如何进入建筑理论。",
+   "questions": "初版地点与语种，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-verrocchio-ch06",
+   "title": "安德烈亚·韦罗基奥",
+   "aliases": [
+    "Andrea del Verrocchio"
+   ],
+   "description": "佛罗伦萨多能工坊主持人，金匠出身，兼作绘画与雕塑。本卡只记来源所述其工坊与委托。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Andrea del Verrocchio",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金匠；雕塑师；画家；工坊主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "韦罗基奥最早在一家金匠铺做学徒，之 后才开始学习绘画，并兼做雕塑师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "领主宫小教堂铜质灯台（1468）；巴托罗梅奥·克里昂雕塑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "1468年为领主宫的一个小教堂制造铜质灯台"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1435—1488 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "（Andrea del Verrocchio, 1435—1488年）"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "身边有多名助手，在雕塑与绘画中给予创作自由；达·芬奇为其学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "他身边有许多助手协助工作，他会在雕塑和绘画过程中给他们一些创作自由"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其工坊组织与代表性委托，不评价其作品风格",
+     "state": "inferred",
+     "basis": "来源以工坊与委托清单为主，未作风格分析",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "两个委托任务都没能在韦罗基奥去世前完成，不得不由其他人代为收尾"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明文艺复兴工坊的跨门类生产与师徒制，及其对铜铸工艺的掌握。",
+   "questions": "工坊的学徒人数与分工，来源只举达·芬奇一例。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-verrocchio-lamp-ch06",
+   "title": "领主宫铜质灯台",
+   "aliases": [
+    "韦罗基奥铜灯台"
+   ],
+   "description": "1468 年韦罗基奥为领主宫小教堂制作的铜灯台，纪念科莱奥尼战争结束。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "金属器（铜质灯台）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "1468年为领主宫的一个小教堂制造铜质灯台"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "制造铜质灯台"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1468 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "1468年为领主宫的一个小教堂制造铜质灯台"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "梅蒂奇家族（为领主宫小教堂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "梅蒂奇家族是佛罗伦萨的主要艺术赞助人"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "纪念科莱奥尼战争结束，作为佛罗伦萨在意大利半岛树立权威的标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "这是为了纪念“科莱奥尼战争”（Colleoni War）的结束"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "陶土制模、外层上蜡作浮雕、底部以蜡塑字，熔蜡浇铜，冷却后打磨组装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "使用陶土制作出成品模具，在外层上蜡后进行浮雕装饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这一件灯台的设计与铸造工序，不推及韦罗基奥其他铜作",
+     "state": "inferred",
+     "basis": "来源以该件为例详述失蜡法流程",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "制造灯台所运用的多种技巧包括了原创设计的图纸绘制"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指 1468 年那件领主宫小教堂灯台，不推及同类灯台",
+     "state": "inferred",
+     "basis": "来源以单件委托叙述并给出年份与委托方",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "1468年为领主宫的一个小教堂制造铜质灯台"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "designed_by",
+     "target": "person-verrocchio-ch06",
+     "scope": "1468 年设计并铸造",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "1468年为领主宫的一个小教堂制造铜质灯台"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以它为例说明设计图纸、模具、蜡型与铸造的完整工序链。",
+   "questions": "灯台的尺寸与现存状态，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-leonardo-ch06",
+   "title": "李奥纳多·达·芬奇",
+   "aliases": [
+    "Leonardo da Vinci"
+   ],
+   "description": "韦罗基奥工坊出身的画家与工程师，兼作机械设计与宫廷庆典设计。本卡只记来源所述其身份与工作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Leonardo da Vinci",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "李奥纳多·达·芬奇（1452—1519年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画师；工程师（军事、液压、机械）；庆典设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "他被列为“公爵阁下的画师与工程师”（painter and engineer of the duke）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "纺织品制造机器设计；飞行器、直升机、降落伞、潜水艇与汽车的构想图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "达·芬奇在15世纪90年代的大部分技术创新针对的是纺织品制造的机器"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1452—1519 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "（1452—1519年）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "15 岁左右入韦罗基奥工坊，学绘画、雕塑与科技机械艺术；另在波拉约洛工坊当学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他在15岁左右进入了工坊"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其职业身份与工程构想，不评价其艺术成就",
+     "state": "inferred",
+     "basis": "来源把重点放在工程师身份与未实现的构想上",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "但是，他更多时候以提建议为主，而不是设计"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "trained_under",
+     "target": "person-verrocchio-ch06",
+     "scope": "约 1467 年起习艺",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "李奥纳多·达·芬奇（1452—1519年）是韦罗基奥众多年轻学徒中的一个"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以他说明文艺复兴艺术家兼工程师的双重身份，以及构想受赞助人兴趣限制的处境。",
+   "questions": "他在米兰工坊的规模，来源只说有画师与制灯台、弹簧、拴锁的工匠。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-cassone-ch06",
+   "title": "卡索奈长箱",
+   "aliases": [
+    "cassone",
+    "木质婚礼匣子"
+   ],
+   "description": "文艺复兴家庭常见的彩绘婚礼长箱，成对出现并常由上一辈传下。本卡只记来源所述形制与装饰。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家具（婚礼长箱）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "例如卡索奈长箱（cassone）或木质婚礼匣子"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "或木质婚礼匣子"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "为新婚夫妻准备，箱体雕饰花纹并绘其纹章与叙事画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "大部分情况下，这是为新婚夫妻准备的，上面绘着他们的纹章和一幅叙事性的绘画"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "文艺复兴时期的家庭，多成对使用并世代相传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "卡索奈长箱一般成对出现，通常由上一辈流传给下一辈"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "箱上绘新婚夫妻的纹章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "上面绘着他们的纹章和一幅叙事性的绘画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡指卡索奈长箱这一家具类型，不指某一件藏品；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源按类型叙述装饰做法，未提具体实例",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "箱体上一般会由专业的工匠雕刻出大量的装饰花纹"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指卡索奈长箱这一家具类型，不指某一件藏品；来源未给尺寸与存世数量",
+     "state": "inferred",
+     "basis": "来源按类型叙述形制与装饰，未提具体实例",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "卡索奈长箱一般成对出现，通常由上一辈流传给下一辈"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明印刷带来的图案流通如何影响家具装饰，以及绘画与木作的跨工种协作。",
+   "questions": "叙事画的题材选择由谁决定，来源只说可能取古代历史或当代事件。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "place",
+   "sub_type": "site",
+   "role": "context",
+   "id": "place-murano-ch06",
+   "title": "慕拉诺",
+   "aliases": [
+    "Murano"
+   ],
+   "description": "威尼斯潟湖中的小岛，16 世纪欧洲玻璃制造的中心。本卡只记来源所述其人业规模。",
+   "fields": [
+    {
+     "key": "modern_name",
+     "value": "慕拉诺（威尼斯的一座小岛）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "慕拉诺（Murano）是现在威尼斯的一座小岛"
+      }
+     ]
+    },
+    {
+     "key": "place_type",
+     "value": "岛屿（手工业聚落）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "是现在威尼斯的一座小岛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其玻璃业地位与人口比例，不记岛上的行会制度",
+     "state": "inferred",
+     "basis": "来源只给产业集中度与产品特征",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "在慕拉诺的七千多人口中，几乎有半数人都参与到了玻璃品制作中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明单一城镇可因一门手艺形成产业集聚。",
+   "questions": "玻璃匠迁往慕拉诺的年代与原因，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-murano-glass-ch06",
+   "title": "慕拉诺玻璃器",
+   "aliases": [
+    "威尼斯玻璃"
+   ],
+   "description": "16 世纪慕拉诺玻璃匠在阿拉伯影响之外自创的轻盈多彩玻璃器。本卡只记来源所述其特征。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "玻璃器皿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "意大利在玻璃物品的设计和生产上也相当出众"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "几乎有半数人都参与到了玻璃品制作中"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "形体轻盈、色彩生动，装饰花、海马、龙等题材，以区别于阿拉伯玻璃器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "形体轻盈、色彩应用生动、装饰内容相当丰富，如花、海马、龙等"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "16 世纪形成自有式样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "慕拉诺的玻璃匠在16世纪研发出了自己的特色式样"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指慕拉诺玻璃器这一品类，不指某件藏品；来源未给器型清单",
+     "state": "inferred",
+     "basis": "来源只作风格层面的概述",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "最初，阿拉伯玻璃器皿影响力很大"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不把慕拉诺玻璃与伊斯兰玻璃混为一谈；后者另卡",
+     "state": "inferred",
+     "basis": "来源明确说慕拉诺在阿拉伯影响之后另立式样",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明欧洲玻璃业从模仿伊斯兰转向自创式样的节点。",
+   "questions": "慕拉诺的配方保密制度，来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-venetian-arsenal-ch06",
+   "title": "威尼斯军械厂",
+   "aliases": [
+    "Arsenal",
+    "New Arsenal"
+   ],
+   "description": "威尼斯海军船坞与造船综合体，以工序流水与标准件著称。本卡只记来源所述其规模与组织。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "威尼斯军械厂（Arsenal；新军械厂 New Arsenal）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "这里的军械厂（Arsenal）建成于1104年左右"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "约 1104 年；新军械厂 1320 年建成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "这里的军械厂（Arsenal）建成于1104年左右"
+      },
+      {
+       "block": "S0041",
+       "quote": "新军械厂（New Arsenal）于1320年建成"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "威尼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "威尼斯还是造船业的重要中心城市"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "16 世纪早期达 16,000 名工人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "这家军械厂达到了顶峰，雇用了16,000名工人在生产线上工作"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "高效期可一日交付一艘建成的海军船只；常有一百多艘在建桨帆船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "军械厂能够在一天之内交付一艘建成的海军船只"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "三步工序：建框架、覆板并建船舱、各部件送至建造区安装；船只沿水道移动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "它采用了新式的三步工序来提高效率：第一步是建造框架"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其生产组织与规模，不记其海军战史",
+     "state": "inferred",
+     "basis": "来源以工序与产能为主，未述具体战役",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "一些学者认为这家军械厂是欧洲工业革命之前最大的工业综合体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其移动式生产线早于福特数个世纪，并视之为工业革命前最大的工业综合体。",
+   "questions": "16,000 人是常雇还是峰值，来源未说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "assembly",
+   "role": "subject",
+   "id": "procedure-arsenal-assembly-line-ch06",
+   "title": "军械厂三段造船工序",
+   "aliases": [
+    "水道生产线"
+   ],
+   "description": "威尼斯军械厂把造船拆为三段、船只沿水道逐段移动的装配流程。本卡只记来源所述步骤。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "三段造船与水道流水作业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "它采用了新式的三步工序来提高效率"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "提高造船效率，缩短交付周期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "与之前先建造船身不同，它采用了新式的三步工序来提高效率"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "木材、军械厂自制的各类标准部件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "将军械厂制造的各类部件送到各个建造区域中进行安装"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "一建框架；二覆木板并建船舱；三将部件送至各建造区安装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "第二步是用木板覆盖船身，再建造船舱"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "大型单层甲板划桨帆船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "造船工人专门从事大型单层甲板的划桨帆船的建造"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记工序分段与物流方式，不记工时与成本数据",
+     "state": "inferred",
+     "basis": "来源只作流程描述，未给工时",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "船只顺着水道移动，在建造的各个阶段有补给源源不断地送到"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它作为流水线生产的早期实例，并强调标准件与物流配送的配合。",
+   "questions": "三段之间的节拍如何协调，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-caravel-ch06",
+   "title": "卡拉维尔轻帆船",
+   "aliases": [
+    "caravel"
+   ],
+   "description": "葡萄牙用于探索非洲海岸的轻型阔体帆船，两到三桅、三角帆。本卡只记来源所述形制。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "帆船（轻型，两到三桅，三角帆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "卡拉维尔轻帆船是一种阔体船只，配有两到三根桅杆，采用了三角形船帆"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0049–S0050 只述船型与帆装，未写木材种类"
+    },
+    {
+     "key": "design_rationale",
+     "value": "可高速航行，适合沿海探索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "它可以高速航行，葡萄牙人在探索非洲海岸时使用得非常频繁"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "15 世纪用于非洲海岸探索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "15 世纪末被克拉克大帆船取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "到了15世纪末期，卡拉维尔轻帆船被克拉克（carrack）大帆船所取代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡指卡拉维尔这一船型，不指某条船；来源未给吨位",
+     "state": "inferred",
+     "basis": "来源只述桅数与帆形，未给尺寸吨位",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "虽然腓尼基人也建造了带有桅 杆的船只，但他们还是保留了划桨的设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指卡拉维尔这一船型，不指某一条船；来源未给吨位与存世实例",
+     "state": "inferred",
+     "basis": "来源只述桅数、帆形与用途，未提具体船只",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "卡拉维尔轻帆船是一种阔体船只"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明船体设计从划桨转向风帆后，远洋探索才具备技术条件。",
+   "questions": "「航海家亨利原创发明」的依据，来源未注。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-carrack-ch06",
+   "title": "克拉克大帆船",
+   "aliases": [
+    "carrack"
+   ],
+   "description": "取代卡拉维尔的远洋大帆船，吨位更大、三到四桅。本卡只记来源所述其用途与改进。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "帆船（远洋大帆船，三到四桅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "新型船只吨位更大、操作更复杂，配备有三到四根桅杆"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0050 只述吨位、桅数与帆索，未写木材"
+    },
+    {
+     "key": "design_rationale",
+     "value": "适应印度航线与横跨大西洋的远途航行，新式帆索具帮助在大风大浪中保持稳定",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "加入了一种更先进的新式帆索具帮助船只在大风大浪中保持稳定"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "15 世纪末取代卡拉维尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "到了15世纪末期"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指克拉克这一船型，不指某条船；来源未给吨位数字",
+     "state": "inferred",
+     "basis": "来源只作「吨位更大」的定性比较",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "葡萄牙船舶设计师融合了已知船只类型的各方面设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记船型与用途，不记其武备；同章荷兰商船另卡",
+     "state": "inferred",
+     "basis": "来源把克拉克与荷兰快速平底船的用途作了对比",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明远洋航线对船体吨位与帆索的连带要求。",
+   "questions": "克拉克的典型吨位，来源只说「更大」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-vargueno-ch06",
+   "title": "雕花立橱",
+   "aliases": [
+    "vargueño"
+   ],
+   "description": "16 世纪西班牙置于木架上的橱柜，带穆迪哈尔式几何镶嵌。本卡只记来源所述形制与来源。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家具（置于木架上的橱柜）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "“雕花立橱”（vargueño）是一种放置在木架子上的橱柜"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "骨、象牙、乌木或黄杨木镶嵌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "使用精致的骨质、象牙、乌木或黄杨木制作出呈现几何图形的镶嵌物"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "16 世纪出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "出现在16世纪的“雕花立橱”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "体现穆迪哈尔人的设计风格，以几何镶嵌为特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "它体现出了穆迪哈尔人（Mudejar"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指雕花立橱这一家具类型，不指某件藏品；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源按类型叙述其结构与镶嵌",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "西班牙还是受到了阿拉伯习俗和手工艺的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记立橱本身，不记同期西班牙修士椅；后者另卡",
+     "state": "inferred",
+     "basis": "来源把立橱与修士椅分述为两类家具",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "折叠椅，即修士椅（sillón frailero）上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明西班牙家具在意大利影响之外保留了伊斯兰工艺传统。",
+   "questions": "「穆迪哈尔人」工匠的具体作坊，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-dutch-east-india-ch06",
+   "title": "荷兰东印度公司",
+   "aliases": [
+    "East India Company（荷兰）"
+   ],
+   "description": "1602 年成立、获荷兰政府授权垄断亚洲经营的股份公司。本卡只记来源所述其特权与首创。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "荷兰东印度公司（East India Company）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "1602年，荷兰东印度公司（East India Company）成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1602 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "1602年，荷兰东印度公司（East India Company）成立"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "股份公司，首家发行股票的公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "它是第一家发行股票的公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "亚洲殖民经营；总部在荷兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "由荷兰政府授权其垄断了亚洲地区的殖民经营活动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设立、股票与准国家权力，不记其在东南亚的具体据点",
+     "state": "inferred",
+     "basis": "来源只作制度层面的概述",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这也是第一家拥有发动战争、条约谈判、铸印钱币和建立殖民地等国家权力的大型公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明商业公司获得了准国家权力，并成为远洋贸易的组织形式。",
+   "questions": "「首家发行股票」的判定依据，来源未注。"
+  }
+ ],
+ "mentions": []
+}

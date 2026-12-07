@@ -1,0 +1,1461 @@
+{
+ "doc_id": "2026-design-history-ch25-central-eastern-europe",
+ "batch": "batch-14",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-austrian-werkbund-ch25",
+   "title": "奥地利制造联盟",
+   "description": "1912 年作为德国制造联盟分支协会成立，远不及母公司活跃；在维也纳举办 1912 年德国工艺大会等一系列活动后一度瘫痪，直到 20 世纪 20 年代末业务才恢复正常。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥地利制造联盟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "奥地利制造联盟是其在德国母公司的一个分支协会"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1912 年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "成立于1912年，但远不及德国公司活跃"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "德国制造联盟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "其在德国母公司的一个分支协会"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "1912 年维也纳德国工艺大会；20 年代末恢复；模型住宅区与房地产建设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "包括在维也纳举办1912年德国工艺大会"
+      },
+      {
+       "block": "S0258",
+       "quote": "奥地利制造联盟的最后行动是进行房地产建设"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记会员数、会址与出版物",
+     "state": "not_found",
+     "scope": "会员与出版本章无据",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "直到20世纪20年代末业务才恢复正常"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利把德国制造联盟模式本土化又长期低活跃的机构，最终以房地产项目收尾。",
+   "questions": "本章未说明其与维也纳工作室、应用艺术学院的组织关系。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-austrian-werkbund-quality-ch25",
+   "title": "奥地利制造联盟的质量优先立场",
+   "description": "本章指出的奥德主要差别：奥地利人不接受工业化，认为质量比数量更重要、质量可通过精细工艺达到最好而大规模生产不能；这一立场贯穿制造联盟的复兴争论与模型住宅区。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "质量比数量更重要，精细工艺优于大规模生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "奥地利不接受工业化，他们认为质量比数量更重要，质量可以通过精细的工艺达到最好，而大规模生产并不能做到这一点"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "奥地利制造联盟；约瑟夫·弗兰克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "虽然他确信应该保留一个较为强势的手工艺品作为后盾"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与德国制造联盟在艺术和工业上的品位不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "奥地利和德国之间的一个主要区别是，奥地利人与德国人在艺术和工业上的品位不同"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "弗兰克不清楚应从什么方向恢复工艺生产，但确信须保留强势手工艺作为后盾",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "但弗兰克并不清楚应该从什么方向来恢复工艺生产，虽然他确信应该保留一个较为强势的手工艺品作为后盾"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该立场的宣言文本与反对意见",
+     "state": "not_found",
+     "scope": "宣言与异议本章无据",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "从而选出了新的领导班子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利与德国、捷克功能主义路线分野的核心命题，也是「温柔的现代主义」的制度版。",
+   "questions": "本章把「品位不同」作为原因，未给经济或产业结构解释。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-werkbund-model-housing-1932-ch25",
+   "title": "1932 年奥地利制造联盟模型住宅区",
+   "description": "1930 年奥地利制造联盟决定创建、类似 1927 年斯图加特白院聚落展览的模型住宅区，1932 年在弗兰克指导下完成；邀请奥地利与国际设计师参加，包括路斯、纽特、里特费尔德、哈林与卢卡特。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "模型住宅区（展览性住宅项目）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "1930年，奥地利制造联盟决定创建一个模型住宅区"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1930 年决定创建；1932 年完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "1930年，奥地利制造联盟决定创建一个模型住宅区"
+      },
+      {
+       "block": "S0256",
+       "quote": "在弗兰克的指导下，这个项目于1932年完成"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "约瑟夫·弗兰克；奥地利制造联盟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "在弗兰克的指导下，这个项目于1932年完成"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "阿道夫·路斯；理查德·纽特；赫里特·里特费尔德；胡戈·哈林；安德·卢卡特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "其中包括来自奥地利的阿道夫·路斯（Adolf Loos, 1870—1933）和理查德·纽特（Richard Neutra, 1892—1970）、来自荷兰的赫里特·里特费尔德（Gerrit Rietveld）、来自德国的胡戈·哈林（Hugo Häring, 1882—1958）以及来自法国的安德·卢卡特（André Lurçat, 1894—1970）"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以最小空间获得最大舒适度；独栋房屋针对中产阶级而非工人，作为社会主义高密度职工住房的替代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "这个项目的挑战性在于以最小的空间来获得最大的舒适度"
+      },
+      {
+       "block": "S0257",
+       "quote": "虽然独栋房屋是针对中产阶级而非工人，但是他认为制造联盟地产可以作为替代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展址、住宅数量与造价",
+     "state": "not_found",
+     "scope": "展址与造价本章无据",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "弗兰克为那些高密度职工住房的设计做出了巨大贡献,得到了社会主义主导型直辖市的支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利制造联盟唯一被完整写出国际参展名单的项目，把「质量优先」转成最小空间的舒适度实验。",
+   "questions": "本章把 1927 斯图加特白院聚落写作德国组织的项目，与第 24 章叙述口径需并置。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-werkbund-old-new-craft-split-ch25",
+   "title": "1933 年底奥地利工艺的「老工艺」与「新工艺」分裂",
+   "description": "模型住宅区完成后，右翼民族主义团体在希特勒当选德国总理后对犹太成员如弗兰克发起抗议，许多人辞职并在霍夫曼领导的新组织重聚；到 1933 年底工艺分成两个阵营，1934 年初「新工艺」成为官方工艺。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "奥地利工艺沿政治与族群界线分裂，保守派「新工艺」取得官方地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "到1933年年底，奥地利工艺已经分成了两个阵营"
+      },
+      {
+       "block": "S0258",
+       "quote": "到1934年年初，“新工艺”已成为新的奥地利 官方工艺"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "希特勒当选德国总理后，右翼团体对犹太成员如约瑟夫·弗兰克发起抗议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "一个右翼民族主义团体在希特勒当选为德国总理后，开始对犹太成员，如约瑟夫·弗兰克发起了抗议"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "「老工艺」几乎包括所有社会主义者和犹太人；「新工艺」主要为跟随霍夫曼的保守派与罗马天主教成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "“老工艺”几乎包括所有的社会主义者和犹太人；而“新工艺”主要包括那些跟随霍夫曼的保守派和罗马天主教成员"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "新工艺副总裁为约瑟夫·霍夫曼与彼得·贝伦斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "其两位副总裁分别是著名建筑师约瑟夫·霍夫曼和彼得·贝伦斯（Peter Behrens）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两组织会员数与章程",
+     "state": "not_found",
+     "scope": "会员与章程本章无据",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "许多右翼人士都辞职了，也有许多人在约瑟夫·霍夫曼领导的一个新组织中重聚"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把设计组织分化直接归因于反犹与政治立场的最明确一段，也是奥地利部分的时间断点。",
+   "questions": "本章引号为全角，建卡引文按原文照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-austria-1934-1938-ch25",
+   "title": "1934 年奥地利独裁宪法与 1938 年纳粹入侵",
+   "description": "1934 年初除保守的祖国阵线党派外其他所有政党被废除，数月后建立独裁宪法、奥地利变成联邦政府而非共和国；1938 年纳粹入侵并把这个国家并入第三帝国。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "政体更迭与国家被吞并",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "几个月后，国家建立了一个独裁的宪法，奥地利变成了一个联邦政府，而不是一个共和国"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1934 年初废除其他政党；1938 年纳粹入侵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1934年年初，除了保守的祖国阵线党派，其他所有政党都被废除了"
+      },
+      {
+       "block": "S0259",
+       "quote": "1938年，纳粹入侵了这个国家"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "制造联盟的分裂反映社会主义者与新兴右翼的较大分裂；政党被废、独裁宪法、联邦政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "在制造联盟中的分裂反映了奥地利社会主义者和新兴右翼之间存在较大的分裂"
+      },
+      {
+       "block": "S0259",
+       "quote": "国家建立了一个独裁的宪法，奥地利变成了一个联邦政府，而不是一个共和国"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "1938 年被并入快速扩张的第三帝国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1938年，纳粹入侵了这个国家"
+      },
+      {
+       "block": "S0259",
+       "quote": "这个国家被并入了快速扩张的第三帝国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记设计机构在此后的具体处置",
+     "state": "not_found",
+     "scope": "机构处置本章无据",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1938年，纳粹入侵了这个国家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它给本章奥地利部分收束出政治终点，也解释了制造联盟、新工艺与索耐特生产线转移的时间背景。",
+   "questions": "本章未提「德奥合并」一词，只说并入第三帝国。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-julius-klinger-ch25",
+   "title": "朱利叶斯·克林格尔",
+   "description": "海报风格的强烈支持者，1897 至 1915 年在柏林当商业设计师并与卢奇安·伯恩哈德等创造海报风格；一战后回维也纳开设商业艺术工作室教现代广告艺术，反对独立风格、支持简单美学，1923 年创立维也纳集团。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "本章未给原文拼写，仅作「朱利叶斯·克林格尔」",
+     "state": "not_found",
+     "scope": "原文拼写本章无据",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "海报风格（Sachplakat）的强烈的支持者朱利叶斯·克林格尔"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商业设计师；海报风格倡导者；商业艺术教师；工作室创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "他在1897年到1915年期间在柏林当一名商业设计师"
+      },
+      {
+       "block": "S0262",
+       "quote": "在一战之后，克林格尔在维也纳开设了一家商业艺术工作室"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1918 年起推广众多公司设计产品；Tabu 香烟纸广告活动；1923 年维也纳集团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "从1918年开始，他推广了许多公司的设计产品，其范围是从小型报纸公告到大型广告牌和壁画"
+      },
+      {
+       "block": "S0264",
+       "quote": "他参与一家制作香烟纸公司Tabu的广告活动"
+      },
+      {
+       "block": "S0265",
+       "quote": "1923年，他创立了一支名为维也纳集团的设计师队伍"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "卢奇安·伯恩哈德；维利·威拉布；赫尔曼·科塞尔；罗尔夫·弗雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "他和卢奇安·伯恩哈德以及其他艺术家等创造了海报风格"
+      },
+      {
+       "block": "S0265",
+       "quote": "其成员包括维利·威拉布（Willy Willrab），后来搬到德国的赫尔曼·科塞尔（Herman Kosel, 1896—1983）和罗尔夫·弗雷（Rolf Frey）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年、训练与作品全集",
+     "state": "not_found",
+     "scope": "生平与全集本章无据",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "在那里他还教别人现代广告艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章奥地利商业艺术从柏林海报风格移植到维也纳、再制度化出团体的核心人物。",
+   "questions": "本章 S0243 也把克林格尔列为维也纳工作室工艺生产的关键人物，两处身份需并置。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-klinger-commercial-studio-ch25",
+   "title": "克林格尔维也纳商业艺术工作室",
+   "description": "一战后克林格尔在维也纳开设、并教授现代广告艺术的工作室；他在此把简单美学、平面形式与突出文字的海报风格扩展为文具、商标、广告和包装等商业委托。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克林格尔维也纳商业艺术工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "克林格尔在维也纳开设了一家商业艺术工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "一战之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "在一战之后，克林格尔在维也纳开设了一家商业艺术工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "海报；文具、商标、广告和包装；香烟纸广告；小型报纸公告到大型广告牌和壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "除了海报之外，他还设计了文具、商标、广告和包装"
+      },
+      {
+       "block": "S0264",
+       "quote": "其范围是从小型报纸公告到大型广告牌和壁画"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "朱利叶斯·克林格尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "在那里他还教别人现代广告艺术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记地址、学员数与存续时间",
+     "state": "not_found",
+     "scope": "地址与学员本章无据",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "然而，更多的学生是在应用艺术学院学习平面艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利把德国 Sachplakat 转为本土商业设计教育与接单体系的机构。",
+   "questions": "本章说更多学生在应用艺术学院学习平面艺术，未说明两机构关系。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-vienna-applied-arts-school-ch25",
+   "title": "维也纳应用艺术学院（本章所称）",
+   "description": "战后更多学生学习平面艺术的场所，教师中有维也纳分离主义重要艺术家：阿尔弗瑞德·罗拉任学校负责人、贝尔德·洛夫勒教艺术课、儒道夫·凡·拉瑞奇同时在此与美术教育和研究机构任教。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "维也纳应用艺术学院（本章未给正式全名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "然而，更多的学生是在应用艺术学院学习平面艺术"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "阿尔弗瑞德·罗拉（负责人）；贝尔德·洛夫勒（艺术课）；儒道夫·凡·拉瑞奇（刻字）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "阿尔弗瑞德·罗拉是学校负责人，而贝尔德·洛夫勒负责教艺术课"
+      },
+      {
+       "block": "S0263",
+       "quote": "他还在应用艺术学院、美术教育和研究机构（Graphische Lehr und Versuchsanstalt）同时任教"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "平面艺术教学；分离主义艺术家主导的视觉训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "在那里，有一些老师是维也纳分离主义的一些重要艺术家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记学制、系科与地址",
+     "state": "not_found",
+     "scope": "学制与地址本章无据",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "然而，更多的学生是在应用艺术学院学习平面艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利商业艺术的学院侧源头，与克林格尔工作室构成「学院 / 工作室」双轨。",
+   "questions": "本章未给该校德文原名，只作「应用艺术学院」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-rudolf-von-larisch-ch25",
+   "title": "儒道夫·凡·拉瑞奇",
+   "description": "刻字专家，海报作品强烈影响一些独立艺术家，并在应用艺术学院与美术教育和研究机构同时任教；本章记其多种刻字技巧与 1900 至 1909 年间陆续发表的字体书，是装饰风格字体的强大思想来源。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Rudolf von Larisch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "儒道夫·凡·拉瑞奇（Rudolf von Larisch,"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1856—1934",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1856—1934）是刻字的专家"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "刻字专家；教师；字体书籍作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "是刻字的专家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1900 至 1909 年间陆续发表的字体书；多种刻字技巧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "在1900年至1909年之间，这些关于字体的书陆陆续续进行了发表"
+      },
+      {
+       "block": "S0271",
+       "quote": "儒道夫·凡·拉瑞奇的多种刻字技巧就是一个很好的例子"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "应用艺术学院；美术教育和研究机构（Graphische Lehr und Versuchsanstalt）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "他还在应用艺术学院、美术教育和研究机构（Graphische Lehr und Versuchsanstalt）同时任教"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记书名与海报作品清单",
+     "state": "not_found",
+     "scope": "书名与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "尽管他是欧洲众多不起眼的艺术家之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章把「字体书写」作为独立专业能力写进设计史的唯一人物，也解释了 20 年代末装饰字体的延续。",
+   "questions": "本章 S0262 与 S0263 把其姓名与生卒年拆成两块，建卡分引。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-sachplakat-austria-ch25",
+   "title": "海报风格（Sachplakat）在奥地利",
+   "description": "本章记战前奥地利最强艺术活动在文化领域，战后「写实海报」强烈影响商业艺术；克林格尔反对独立风格、支持符合路斯想法的简单美学，偏好平面形式、强烈图像与突出文字，而非细节性传闻场景。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以平面形式、强烈图像与突出文字构成的简单美学，反对独立风格与细节性传闻场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "克林格尔反对独立风格，相反，他支持简单的美学，他相信这符合阿道夫·路斯的想法"
+      },
+      {
+       "block": "S0264",
+       "quote": "他更喜欢平面的形式，他的广告海报上有强烈的图像和突出的文字，而非细节性的传闻场景"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "朱利叶斯·克林格尔；卢奇安·伯恩哈德等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "他和卢奇安·伯恩哈德以及其他艺术家等创造了海报风格"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1897 至 1915 年克林格尔在柏林；一战后写实海报强烈影响维也纳商业艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "他在1897年到1915年期间在柏林当一名商业设计师"
+      },
+      {
+       "block": "S0261",
+       "quote": "然而，战争结束后，正是这种“写实海报”强烈影响了商业艺术在奥地利的发展，尤其是在维也纳"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "文具、商标、广告和包装；罗马字母尖衬线；Tabu 与奥莱舍香烟纸海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "除了海报之外，他还设计了文具、商标、广告和包装"
+      },
+      {
+       "block": "S0264",
+       "quote": "克林格尔擅长刻字、绘图和罗马字母尖衬线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记 Sachplakat 的宣言文本与德国原始文献",
+     "state": "not_found",
+     "scope": "宣言与文献本章无据",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "海报风格（Sachplakat）的强烈的支持者朱利叶斯·克林格尔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利商业艺术的形式纲领，把德国海报风格、路斯美学与本土幽默机智接在一起。",
+   "questions": "本章把「写实海报」与 Sachplakat 并置，未说明是否同义。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-klinger-tabu-campaign-ch25",
+   "title": "克林格尔的 Tabu 香烟纸广告活动",
+   "description": "本章称其为克林格尔最强势的广告活动之一；他自 1918 年起推广许多公司的设计产品，范围从小型报纸公告到大型广告牌和壁画，并以机智见长，如把奥莱舍变成商标图的幽默主题象征。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "香烟纸品牌广告活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "他参与一家制作香烟纸公司Tabu的广告活动"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "朱利叶斯·克林格尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "他参与一家制作香烟纸公司Tabu的广告活动，这是他最强势的广告活动之一"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记媒介与尺寸；范围从小型报纸公告到大型广告牌和壁画",
+     "state": "not_found",
+     "scope": "媒介与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "其范围是从小型报纸公告到大型广告牌和壁画"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以平面形式、强烈图像与突出文字，以及罗马字母尖衬线构成简洁识别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "克林格尔擅长刻字、绘图和罗马字母尖衬线，他的海报设计采用的大多是这种样式"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记其为 1918 年起推广的众多公司项目之一，未给单件清单",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "从1918年开始，他推广了许多公司的设计产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记投放年、客户预算与作品题名",
+     "state": "not_found",
+     "scope": "投放与题名本章无据",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "如奥莱舍（Olleschau），他是卷烟纸的另一个制造人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把 Sachplakat 原则落到具体商业 campaign 的主要例证，并展示幽默作为品牌识别手段。",
+   "questions": "本章把 Tabu 与奥莱舍并列为两个卷烟纸客户，未说明两者关系。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-vienna-group-ch25",
+   "title": "维也纳集团（1923）",
+   "description": "1923 年克林格尔创立的设计师队伍，成员包括维利·威拉布、赫尔曼·科塞尔与罗尔夫·弗雷；科塞尔与弗雷 1926 年搬德国前共同经营联合工作室，团队欣赏卓别林、法国时装插图与卡尔·克劳斯。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "维也纳集团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "1923年，他创立了一支名为维也纳集团的设计师队伍"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "1923年，他创立了一支名为维也纳集团的设计师队伍"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "朱利叶斯·克林格尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "1923年，他创立了一支名为维也纳集团的设计师队伍"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "维利·威拉布；赫尔曼·科塞尔；罗尔夫·弗雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "其成员包括维利·威拉布（Willy Willrab），后来搬到德国的赫尔曼·科塞尔（Herman Kosel, 1896—1983）和罗尔夫·弗雷（Rolf Frey）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "现代化艺术海报与广告；联合工作室；1926 年前共同经营",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "在科塞尔和弗雷在1926年搬到德国之前，他们共同经营着一个联合工作室"
+      },
+      {
+       "block": "S0265",
+       "quote": "该团队支持现代化艺术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记成员总数、展览与解散",
+     "state": "not_found",
+     "scope": "成员与展览本章无据",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "而且非常欣赏查理·卓别林（Charlie Chaplin）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利商业艺术从个人工作室走向设计师团体与国际影响的组织节点。",
+   "questions": "本章未给该集团的德文名称。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-poster-art-vienna-ch25",
+   "title": "《维也纳的海报艺术》",
+   "description": "1923 年建立维也纳集团的同年，克林格尔在芝加哥找到出版商出版团队作品的书；色彩再现有助于传播流行趋势，但似乎未吸引到美国客户，也未在美国商业艺术家中产生重大影响。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《维也纳的海报艺术》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "一本书名为《维也纳的海报艺术》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "商业海报作品集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "他在芝加哥找到了一家出版商并，出版了他们的作品"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年（与维也纳集团同年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "1923年，他创立了一支名为维也纳集团的设计师队伍"
+      },
+      {
+       "block": "S0266",
+       "quote": "同年，克林格尔建立了维也纳集团"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "维也纳集团作品；以色彩再现传播流行趋势",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "这本书的色彩再现有助于传播其流行趋势"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "美国客户与商业艺术家；本章称未产生重大影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "尽管其似乎没有在数量上吸引到美国客户，也没有在美国的商业艺术家当中产生任何重大影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版社名、页数与印数",
+     "state": "not_found",
+     "scope": "出版与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "他在芝加哥找到了一家出版商并，出版了他们的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利商业艺术主动跨大西洋输出却未获接受的唯一出版物证据。",
+   "questions": "本章以「同年」连接出书与建团，未给月份。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josef-binder-ch25",
+   "title": "约瑟夫·宾德尔",
+   "description": "克林格尔下一代中最重要的奥地利商业艺术家，战后曾在维也纳应用艺术学院短暂学习印刷与出版；1922 年开办工作室，是第一个利用喷枪生产图纸的商业艺术家，作品从不带幽默风格，1936 年离开维也纳。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josef Binder",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "约瑟夫·宾德尔（Josef Binder, 1898—1972）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1898—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "（Josef Binder, 1898—1972）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商业艺术家；海报与商标设计师；喷枪图纸开创者；工作室主持者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "宾德尔是第一个利用喷枪生产图纸的商业艺术家"
+      },
+      {
+       "block": "S0272",
+       "quote": "1922年，他开办了自己的工作室"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1922 年自有工作室；1924 年麦尔咖啡海报；《麦尔咖啡》标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "1922年，他开办了自己的工作室"
+      },
+      {
+       "block": "S0273",
+       "quote": "他令人难忘的作品之一是1924年的麦尔咖 啡海报"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "战后维也纳应用艺术学院短期学习印刷和出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "战后他曾在维也纳应用艺术学院进行了短暂的学习，他主要学习了印刷和出版"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其离维也纳后的去向与完整作品清单",
+     "state": "not_found",
+     "scope": "去向与清单本章无据",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "1936年，宾德尔离开维也纳的时候，其他艺术家开始了一种现代风格的工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章奥地利商业艺术从手绘幽默转向喷枪精密图像的关键人物，也把 Meinl 做成长期品牌识别。",
+   "questions": "本章说喷枪技术直到 20 年代主要用于修饰照片，未给其引入海报的确切年份。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-meinl-coffee-poster-ch25",
+   "title": "1924 年麦尔咖啡海报（Meinl moor）",
+   "description": "宾德尔令人难忘的作品：描绘一个棕色皮肤小男孩喝咖啡，以异国情调传达产品气质，成为公司标志并多年来多次更新（图 25.20）；本章亦记其另一张以戴遮阳帽船夫拉中国人的亚洲风情海报。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "咖啡品牌海报与公司标志形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "他令人难忘的作品之一是1924年的麦尔咖 啡海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·宾德尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "图 25.20：约瑟夫·宾德尔，《麦尔咖啡》，海报，1924 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张、印刷工艺与尺寸",
+     "state": "not_found",
+     "scope": "材质与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "图 25.20：约瑟夫·宾德尔，《麦尔咖啡》，海报，1924 年。版权信息：MAK - Austrian Museum of Applied Arts/ Contemporary Art. Photograph: © MAK."
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "他令人难忘的作品之一是1924年的麦尔咖 啡海报"
+      },
+      {
+       "block": "S0270",
+       "quote": "图 25.20：约瑟夫·宾德尔，《麦尔咖啡》，海报，1924 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以棕色皮肤小男孩喝咖啡的形象传达产品的异国情调",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "描绘了一个棕色皮肤的小男孩喝着咖啡"
+      },
+      {
+       "block": "S0273",
+       "quote": "这个形象传达了产品的异国情调，成为该公司的标志"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记该形象成为公司标志并多年来一直多次更新",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "并且多年来一直进行多次更新（图25.20）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记投放媒体、印数与后续改版者",
+     "state": "not_found",
+     "scope": "投放与改版本章无据",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "在另一个海报中，宾德尔传达的是一种亚洲风情"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利商业艺术中唯一被明确记为「成为公司标志并长期更新」的形象，也带出殖民视角问题。",
+   "questions": "本章把「棕色皮肤小男孩」作为异国情调载体，未作批判性评价。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-meinl-design-studio-ch25",
+   "title": "Meinl 内部设计工作室",
+   "description": "奥托·厄克辛尔 1926 年加入的 Meinl 公司内部设计工作室，其后对宾德尔的作品进行补充；厄克辛尔后来成为公司董事并继续监督广告直到 1957 年去世。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Meinl 内部设计工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "于1926年加入Meinl的内部设计工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章记 1926 年厄克辛尔加入，未给工作室成立年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "奥托·厄克辛尔（Otto Exinger, 1897—1957），是一名海报设计师，于1926年加入Meinl的内部设计工作室"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "奥托·厄克辛尔（后任公司董事）；约瑟夫·宾德尔（外部合作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "他后来对宾德尔的作品进行了补充"
+      },
+      {
+       "block": "S0273",
+       "quote": "厄克辛尔后来成为该公司的董事，并继续监督该公司的广告，直到1957年他去世"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "咖啡品牌海报与广告；对宾德尔标志形象的补充与延续",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "他后来对宾德尔的作品进行了补充"
+      },
+      {
+       "block": "S0273",
+       "quote": "并继续监督该公司的广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记团队规模、地址与其他产品",
+     "state": "not_found",
+     "scope": "规模与地址本章无据",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "在另一个海报中，宾德尔传达的是一种亚洲风情"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把一次性海报形象转为长期企业内部设计能力的机构，标志品牌设计在奥地利的制度化。",
+   "questions": "本章未说明该工作室与宾德尔自有工作室的委托关系。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-bund-gebrauchsgraphiker-ch25",
+   "title": "奥地利平面设计师联盟",
+   "description": "1927 年成立、1936 年宾德尔离开维也纳后许多现代风格艺术家加入的联盟，致力于把平面设计从商业艺术植根于绘画和更成熟的行业中去。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥地利平面设计师联盟（the Bund Österreichischer Gebrauchsgraphiker）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "许多人加入了奥地利平面设计师联盟（the Bund Österreichischer Gebrauchsgraphiker）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1927 年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "该联盟成 立于1927年"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "推动平面设计成为独立于绘画的成熟行业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "致力于将平面设计从一个商业艺术植根于绘画和更成熟的行业中去"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "1936 年后加入的现代风格艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "1936年，宾德尔离开维也纳的时候，其他艺术家开始了一种现代风格的工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记会员名录、会址与活动",
+     "state": "not_found",
+     "scope": "名录与活动本章无据",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "许多人加入了奥地利平面设计师联盟"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章奥地利商业艺术争取行业自治地位的组织终点，与 KAGR 形成跨国对照。",
+   "questions": "本章中文表述「从一个商业艺术植根于绘画和更成熟的行业中去」语义含混，照录。"
+  }
+ ]
+}

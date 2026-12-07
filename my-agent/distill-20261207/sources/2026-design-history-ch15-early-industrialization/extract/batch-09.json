@@ -1,0 +1,1291 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-printing-lineage-ch15",
+   "title": "中国印刷的技术谱系与传教士的引入",
+   "description": "19世纪识字人口增加与大规模印刷扩展，使城市文化向乡村蔓延；中国人在11世纪发明活字印刷，朝鲜人在1230年左右铸造第一枚金属字块；第一台使用汉语铸字的印刷机由一位英格兰新教传教士于1814年启动，但清廷直到40年代才允许传教士在中国大陆散布印刷品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "中国活字印刷早于欧洲，但汉语铸字印刷机由传教士在1814年才启动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "中国人在11世纪发明了活字印刷，朝鲜人在1230年左右铸造了第一枚金属字块"
+      },
+      {
+       "block": "S0142",
+       "quote": "而第一台使用汉语铸字的印刷机则是由一位来自英格兰的新教传教士于1814年启动的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "识字人口增加与大规模印刷扩展使城市文化向乡村蔓延",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "19世纪，识字人口的增加和大规模印刷的扩展使得城市文化能够向乡村地区蔓延"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "清廷直到40年代才开始允许传教士在中国大陆散布其印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "但是清廷直到40年代才开始允许传教士在中国大陆散布其印刷品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术谱系与准入时间，不记各传教士印刷所的出版物",
+     "state": "inferred",
+     "basis": "来源只作谱系交代",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "中国人在11世纪发明了活字印刷"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "有发明而无产业：技术史上的领先与产业史上的滞后，在此构成一条反差。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-lithography-shanghai-ch15",
+   "title": "平版传入中国与上海成为印刷中心",
+   "description": "19世纪中叶将平版印刷术引入中国的也是传教士，它立即取代木版，成为受青睐的印刷工具；早期阅读材料包括报纸与画报、商旅路线簿、小说与故事集、笑话集、年历及宗教文本；散落南方各地的印刷机逐渐汇聚到上海，上海由此成为印刷业中心。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "平版印刷由传教士引入并迅速取代木版，印刷机随之汇聚上海",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "在19世纪中叶，将平版印刷术引入中国的也是传教士，它立即取代了木版，成为大家青睐的印刷工具"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "早期读物含报纸画报、路线簿、小说故事集、笑话集、年历与宗教文本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "早期的阅读材料包括报纸和画报，商旅的路线簿、小说和故事集、笑话集、年历以及宗教文本"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "南方各地印刷机汇聚上海，上海成为印刷业中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "散落在南方各地的印刷机逐渐汇聚到了上海，而这里也成为印刷业中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术替代与产业集聚，不记各印刷所名号",
+     "state": "inferred",
+     "basis": "来源只作趋势交代",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "它立即取代了木版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-shenbao-ch15",
+   "title": "《申报》（《上海新闻》）",
+   "description": "1872年由英国梅杰兄弟（弗雷德里克与欧内斯特）与中国员工一同创立，成为中国首屈一指的报纸；1873年刊载了第一个带插图的上海报纸广告；1888年刊印一幅以前身为灶君月份牌的海报作为酬谢读者的礼物。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《申报》（《上海新闻》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "创立了《申报》（《上海新闻》）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "成为中国首屈一指的报纸"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1872年创立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "1872年，来自英国的弗雷德里克·梅杰(Frederick,生卒年不详)和欧内斯特·梅杰(Ernest Major,1841—1908年）兄弟与中国员工一同创立了《申报》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "梅杰兄弟与中国员工共同创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "兄弟与中国员工一同创立了《申报》"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "上海",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "《申报》却在1873年刊载了第一个带插图的上海报纸广告"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "1873年刊出第一个带插图的上海报纸广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "而《申报》却在1873年刊载了第一个带插图的上海报纸广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与插图广告，不记其发行量与编辑方针",
+     "state": "inferred",
+     "basis": "来源只作地位交代",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "成为中国首屈一指的报纸"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《申报》一家报纸串起了本章中国平面设计的三件事：插图广告、画报、月份牌。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-huanying-huabao-ch15",
+   "title": "《寰瀛画报》",
+   "description": "《申报》创办五年后（约1877年）发行，是中国第一份画刊，不定期发行，很可能是受《伦敦新闻画报》启示；每期含八到十张平版印刷图像，还有一些从国外期刊搜罗的珍闻。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《寰瀛画报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "即不定期发行的《寰瀛画报》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "画刊（不定期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他们发行了中国第一份画刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "《申报》创办五年后发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "五年以后，他们发行了中国第一份画刊"
+      }
+     ]
+    },
+    {
+     "key": "frequency",
+     "value": "不定期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "即不定期发行的《寰瀛画报》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "每期含八到十张平版印刷图像，以及从国外期刊搜罗的珍闻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "每一期都包含八到十张平版印刷图像，还有一些从国外期刊搜罗的珍闻"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "平版印刷图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "每一期都包含八到十张平版印刷图像"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊行与内容，不记其总期数",
+     "state": "inferred",
+     "basis": "来源只作创刊交代",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他们发行了中国第一份画刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以《伦敦新闻画报》为范本，与巴西《图画周刊》同一路径：画报是被进口的体裁。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-dianshizhai-ch15",
+   "title": "《点石斋画报》",
+   "description": "中国第一家旬刊画报，由弗雷德里克·梅杰通过其收购的点石斋推行，自1884年至1898年每月出三期；每期八幅白描，以石版平版与照相平版印在特制的毛边纸上；首席画家为吴友如，画家们描绘当前事件与日常生活场景，既工于西洋绘画也擅中国传统技法。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《点石斋画报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这是中国第一家旬刊画报"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "旬刊画报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这是中国第一家旬刊画报"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1884—1898年，每月三期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "自1884年至1898年，每月出三期"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "弗雷德里克·梅杰通过其收购的点石斋推行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "首席画家吴友如",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "首席画家是吴友如（生年不详—1893年），一位兼作商业插图的画家"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "描绘当前事件与日常生活场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "吴友如及其他《点石斋画报》画家描绘着当前事件以及日常生活的场景"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "每期八幅白描，以石版平版与照相平版印在特制毛边纸上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "每一期都有八幅白描，以石版平版和照相平版印在特制的毛边纸上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊行与图版，不整理各期篇目",
+     "state": "inferred",
+     "basis": "来源只作刊史交代",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这是中国第一家旬刊画报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "照相平版加毛边纸，说明技术已能复制手绘白描——这是画报得以周产三期前提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-wu-youru-ch15",
+   "title": "吴友如",
+   "description": "中国画家，生年不详，卒于1893年；《点石斋画报》首席画家，兼作商业插图；既工于西洋绘画，也擅中国传统绘画技法。1890年离开《点石斋画报》，创立与之竞争的《飞影阁画报》；其对现代生活场景与美女的描绘，影响了数年之后中国月份牌中的女子形象。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "吴友如",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "首席画家是吴友如（生年不详—1893年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生年不详，卒于1893年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "首席画家是吴友如（生年不详—1893年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；商业插图作者；画报创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "一位兼作商业插图的画家"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《点石斋画报》首席画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "首席画家是吴友如"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《点石斋画报》图版；《飞影阁画报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其对现代生活场景与美女的描绘影响此后月份牌中的女子形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "吴友如19世纪后期对于现代生活场景和美女的描绘一定对数年之后中国月份牌中那些身处现代场景中的妩媚女子的形象产生了影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其画报工作与影响，不记其早年师承",
+     "state": "inferred",
+     "basis": "来源只作身份交代",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "一位兼作商业插图的画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "吴友如一线串起画报与月份牌：中国商业美术的第一代作者，是画报培养出来的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-feijingge-ch15",
+   "title": "《飞影阁画报》",
+   "description": "1890年吴友如离开《点石斋画报》后创立，与前者形成竞争；他得到周幕桥的帮助，后者后来成为上海月份牌画家的佼佼者之一。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《飞影阁画报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "创立《飞影阁画报》，与前者形成竞争"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "画报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "创立《飞影阁画报》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1890年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "吴友如创办；周幕桥协助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "他得到周幕桥（1868—1922年）的帮助"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与人事，不记其刊期与内容",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "与前者形成竞争"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-zhou-muqiao-ch15",
+   "title": "周幕桥",
+   "description": "上海画家，1868—1922年；协助吴友如创办《飞影阁画报》，后来成为上海月份牌画家的佼佼者之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "周幕桥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "他得到周幕桥（1868—1922年）的帮助"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1868—1922年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "周幕桥（1868—1922年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；月份牌画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "此人后来成为上海月份牌画家的佼佼者之一"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "协助吴友如办《飞影阁画报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "他得到周幕桥（1868—1922年）的帮助"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "来源未列具体月份牌作品",
+     "state": "not_found",
+     "scope": "来源只作评价，未列作品",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "此人后来成为上海月份牌画家的佼佼者之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其与画报及月份牌的关系，不记其师承",
+     "state": "inferred",
+     "basis": "来源只作一句评价",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "此人后来成为上海月份牌画家的佼佼者之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-ad-localization-ch15",
+   "title": "中国广告需求与洋广告的本地化",
+   "description": "进入通商口岸或在此生产的消费品不断增多，制造了对广告的需求，促使艺术家设计包装、标签与广告，尽管清代尚无艺术学校可培训设计师；《南京条约》后口岸居民不愿购买洋货，于是为中国市场量身定做的洋广告应运而生。这些广告原依赖外国主题但效果不佳，各大公司费尽心力创造出面向中国公众的新广告类型，依赖本地艺术家创制的本地图像。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "洋广告因外国主题失效，转而依赖本地艺术家与本地图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "创造出一种新的面向中国公众广告类型，这种广告要依赖本地艺术家创制的本地图像"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "消费品增多制造广告需求，但清代尚无艺术学校可培训设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "尽管清代还没有设立艺术学校，无法培训设计师去完成这些设计任务"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "口岸居民不愿购买洋货，为中国市场量身定做的洋广告由此而生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "于是为中国市场量身定做的洋广告便应运而生了"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "原依赖外国主题的广告做得不成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "本来，这些广告是依赖外国主题的，但做得不成功"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记广告本地化的动因，不记各公司广告的具体内容",
+     "state": "inferred",
+     "basis": "来源只作动因交代",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "这制造了对于广告的需求"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"没有设计学校却有设计需求\"，这是本章反复出现的缺口：设计由画家、刻工与印刷商兼任。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-press-growth-ch15",
+   "title": "报刊增长与消费文化的互促",
+   "description": "图像广告的发展得到《申报》及其画报等新大众传媒的支持，同时它们也促生了一种消费文化；中国报纸最早的广告只有文字，而《申报》在1873年刊载了第一个带插图的上海报纸广告；报刊数量依靠广告不断增加，画家为其画图、作家为其作文；到1910年，中国全境流通的报刊数量已是1901年的25倍。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "广告与报刊互相供养，十年间报刊流通量增至25倍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "到了1910年，在中国全境流通的报刊数量已是1901年的25倍了"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "最早的报纸广告只有文字，《申报》1873年首刊带插图的上海报纸广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "中国报纸最早的广告只有文字"
+      },
+      {
+       "block": "S0152",
+       "quote": "而《申报》却在1873年刊载了第一个带插图的上海报纸广告"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "报刊数量依靠广告增加，画家画图、作家作文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "报刊的数量依靠广告不断增加，画家为其画图，作家为其作文"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "大众传媒促生了一种消费文化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "同时它们也促生了一种消费文化"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记报刊与广告的互促，不记各报发行量",
+     "state": "inferred",
+     "basis": "来源只作趋势交代",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "图像广告的发展得到新的大众传媒的支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-yuefenpai-ch15",
+   "title": "月份牌与灶君年画",
+   "description": "除黑白报纸广告外，月份牌也成为流行的广告媒介，尤其在两次世界大战之间；19世纪最早的招贴或许是刻本灶君月份牌，一种描绘四季景色的中国新年版画。1888年《申报》刊印一幅海报，其前身为灶君月份牌，充作酬谢读者的礼物，后来各种商业企业都开始为客户印制同样的海报；海报艺术家不再以灶君为主题，转而表现更广义的本地风光与传统文学情节。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "月份牌由灶君年画转为商业广告媒介，主题随之世俗化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "月份牌也成为一种流行的广告媒介"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪最早的招贴或许是刻本灶君月份牌，一种描绘四季景色的中国新年版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "19世纪最早的招贴或许是刻本灶君月份牌，这是一 种描绘四季景色的中国新年版画"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1888年《申报》刊印前身为灶君月份牌的海报，作为酬谢读者的礼物；此后商业企业纷纷仿印",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "1888年，《申报》刊印了一幅海报，其前身为灶君月份牌，充作酬谢读者的礼物"
+      },
+      {
+       "block": "S0153",
+       "quote": "后来各种商业企业都开始为客户印制同样的海报"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "艺术家不再以灶君为主题，转而表现本地风光与传统文学情节",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "那些海报艺术家不再以灶君为主题，并开始表现更为广义的本地风光和传统文学情节"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记月份牌的来源与主题转变，不记各厂商的月份牌作品",
+     "state": "inferred",
+     "basis": "来源只作媒介交代",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "月份牌也成为一种流行的广告媒介"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从灶君到美女与风光，月份牌完成了\"神像—年画—广告\"的三段转义，这是中国商业图像最完整的一条演化线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-hongkong-industry-ch15",
+   "title": "香港割让与早期工业构成",
+   "description": "1842年第一次鸦片战争后，香港依《南京条约》成为英国殖民地；移交时珠江三角洲是外销陶瓷设计中心，中国工匠已长于生产满足各种异域口味的瓷器，甚至复制西方陶瓷或对中国风格作商业调整以供给欧洲市场。1846年香港三分之一的中国产业注册为工厂，主要是船具厂、造船厂与制绳厂；此后数年业务扩大到银器加工、制锁与藤制家具。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "香港承接珠江三角洲的外销工艺基础，早期工业以船具、造船与制绳为主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "在1842年第一次鸦片战争之后，香港依照《南京条约》成为英国殖民地"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "移交时珠江三角洲是外销陶瓷设计中心，工匠长于应付异域口味",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "在香港移交英国时，珠江三角洲是外销陶瓷设计中心"
+      },
+      {
+       "block": "S0158",
+       "quote": "他们甚至复制西方陶瓷，或对中国风格进行商业调整，以供给欧洲市场"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1846年香港三分之一的中国产业注册为工厂，主要是船具厂、造船厂与制绳厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "1846年，香港三分之一的中国产业注册为工厂，它们主要是船具厂、造船厂以及制绳厂"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此后数年业务扩大，包揽银器加工、制锁与藤制家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "包揽了银器加工、制锁以及藤制家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记早期工业构成，不记其后的转口贸易",
+     "state": "inferred",
+     "basis": "来源只作产业交代",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "香港依照《南京条约》成为英国殖民地"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "外销瓷的\"按口味定制\"经验，是香港后来承接商业美术的隐性基础。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-hk-industry-art-1906-ch15",
+   "title": "香港第一届工业艺术展（1906）",
+   "description": "1906年由英国殖民总督马修·弥敦爵士组织，以展示殖民地生产的各种产品，成为中华厂商联合会1934年成立后所办工业产品年展的前身。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民地工业产品展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "组织了香港第一届工业艺术展，以展示殖民地生产的各种产品"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1906年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "1906年，英国殖民总督马修·弥敦（Matthew Nathan）爵士组织了香港第一届工业艺术展"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "香港",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "组织了香港第一届工业艺术展"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "英国殖民总督马修·弥敦爵士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "英国殖民总督马修·弥敦（Matthew Nathan）爵士"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "小工厂逐渐发展为大企业，港岛工程多生产消费品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "许多香港的工程都生产消费品，包括火柴、肥皂、家具和纺织品"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展示殖民地生产的各种产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "以展示殖民地生产的各种产品"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "成为中华厂商联合会1934年成立后工业产品年展的前身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "这成为中华厂商联合会在1934年成立后组织的工业产品年展的前身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其组织与后续，不记展品清单",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "以展示殖民地生产的各种产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-guan-weinong-ch15",
+   "title": "关伟农",
+   "description": "香港画家，1880年生，卒年不详；被称为\"月份牌之王\"，或许是香港商业美术领域最重要的画家。出身艺术世家，中西绘画兼修；以版画为业，制作出香港第一幅五色石版画，1911年成为香港英文报纸《南华早报》的美术指导，至1915年卸任。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "关伟农",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "被称为“月份牌之王”的关伟农（1880-卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880年生，卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "关伟农（1880-卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "出身艺术世家，中西绘画兼修",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "关伟农出身艺术世家，中西绘画兼修"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "版画家；报纸美术指导；商业美术作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "他以版画为业，制作出香港第一幅五色石版画"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "1911至1915年任《南华早报》美术指导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "在1911年又成为香港英文报纸《南华早报》的美术指导，直至1915年卸任"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "香港第一幅五色石版画；多种产品的招贴、标签、商标与包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "创作出许多产品的招贴、标签、商标以及包装"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被称为\"月份牌之王\"，或为该领域最重要的香港画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "或许是这一领域最重要的香港画家了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其商业美术与报馆职务，不记其个人画作",
+     "state": "inferred",
+     "basis": "来源只作职业交代",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "他以版画为业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "关伟农的养分来源被列为四项：传统木版构图、批量生产的旅行图版与日历、明治大正日本招贴、造就\"中国外销\"绘画的西方技法——这份清单本身就是香港商业美术的成分表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-hk-commercial-art-sources-ch15",
+   "title": "香港商业美术的四项图像来源",
+   "description": "港岛制造业繁荣鼓励了商业文化的繁荣；据来源，关伟农与其他香港艺术家受到四类影响：传统中国木版构图；批量化生产的旅行图版与日历；明治与大正时期的日本招贴；造就\"中国外销\"绘画这一类型的西方绘画技巧。他们据此为港岛工厂与小型企业创作招贴、标签、商标与包装，产品以药品居多。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "香港商业美术合成木版构图、旅行图版、日本招贴与西方外销画四源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "由于受到传统中国木版构图，批量化生产的旅行图版、日历、明治和大正时期的日本招贴以及造就了“中国外销”绘画这一类型的西方绘画技巧的影响"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "港岛制造业如火如荼，鼓励了商业文化的繁荣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "港岛的制造业如火如荼，这鼓励了商业文化的繁荣"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "为港岛工厂与小型企业创作招贴、标签、商标与包装，以药品居多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "的，以药品居多"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记影响来源，不判定各来源的比重",
+     "state": "inferred",
+     "basis": "来源只作来源列举",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "创作出许多产品的招贴、标签、商标以及包装"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "四项来源里有三项是\"批量化图像\"（旅行图版、日历、日本招贴），说明商业美术的养分主要来自印刷品而非原作。",
+   "questions": ""
+  }
+ ]
+}

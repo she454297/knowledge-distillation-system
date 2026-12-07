@@ -1,0 +1,1156 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-colonial-newspapers-australia-ch14",
+   "title": "从政府印刷所到独立报纸",
+   "description": "各殖民地建印刷所，用英国运来的印刷机、字符、纸张与油墨印发官方文件；首批报纸由官方印刷所印制，19世纪20年代起独立报纸出现，但仍依赖进口设备的印刷商。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "官方印刷所先立，独立报纸后起且仍依赖进口设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "各地的首批报纸都是由政府印刷所印刷的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "印刷所用英国运来的印刷机、字符、纸张和油墨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "用英国运来的印刷机、字符、纸张和油墨印发官方文件"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1803年《悉尼公报》与《新南威尔士广告报》为首批报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "尤其是始发于1803年的《悉尼公报》（Sydney Gazette）和《新南威尔士广告报》（New South Wales Advertiser）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "19世纪20年代起独立报纸发行，1831年《悉尼先驱报》以周报出现，1840年改日报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "但是到了19世纪20年代，独立报纸也开始发行了"
+      },
+      {
+       "block": "S0118",
+       "quote": "1831年，《悉尼先驱报》（Sydney Herald）以周报形式出现，而后在1840年又变为日报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记报业结构，不记各报内容",
+     "state": "inferred",
+     "basis": "来源只作结构说明",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这些独立报纸都要依赖从国外进口设备和用具的印刷商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-sydney-gazette-ch14",
+   "title": "《悉尼公报》",
+   "description": "1803年始发的澳大利亚首批报纸之一，由政府印刷所印制，与《新南威尔士广告报》并列。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Sydney Gazette（《悉尼公报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "始发于1803年的《悉尼公报》（Sydney Gazette）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "尤其是始发于1803年的《悉尼公报》（Sydney Gazette）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "始于1803年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "尤其是始发于1803年的《悉尼公报》（Sydney Gazette）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊，不记其内容与停刊",
+     "state": "inferred",
+     "basis": "来源只作创刊交代",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "各地的首批报纸都是由政府印刷所印刷的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-sydney-herald-ch14",
+   "title": "《悉尼先驱报》",
+   "description": "1831年以周报形式出现，1840年改为日报，是最早的独立报纸之一。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Sydney Herald（《悉尼先驱报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "《悉尼先驱报》（Sydney Herald）以周报形式出现"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "《悉尼先驱报》（Sydney Herald）以周报形式出现"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1831年创刊，1840年改日报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "1831年，《悉尼先驱报》（Sydney Herald）以周报形式出现，而后在1840年又变为日报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊期变化，不记其编辑方针",
+     "state": "inferred",
+     "basis": "来源只作刊期交代",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "而后在1840年又变为日报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-melbourne-punch-ch14",
+   "title": "《墨尔本潘趣》",
+   "description": "1855年始发的幽默杂志，几乎是伦敦同名刊物的翻版；它是澳大利亚第一份通俗画报，日后成为许多插画家的立业之所，一直出到1925年停刊。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Melbourne Punch（《墨尔本潘趣》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "首批期刊包括始发于1855年的《墨尔本潘趣》（Melbourne Punch）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "幽默杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "首批期刊包括始发于1855年的《墨尔本潘趣》（Melbourne Punch）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1855年始发，至1925年停刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "首批期刊包括始发于1855年的《墨尔本潘趣》（Melbourne Punch）"
+      },
+      {
+       "block": "S0122",
+       "quote": "一直持续到1925年《墨尔本潘趣》停刊"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊、仿效对象与停刊，不记各期讽刺对象",
+     "state": "inferred",
+     "basis": "来源只作刊物地位",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "《墨尔本潘趣》是澳大利亚第一份通俗画报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-punch-variants-ch14",
+   "title": "《潘趣》在澳大利亚的各地版本",
+   "description": "《墨尔本潘趣》之后出现悉尼、巴拉腊特、塔斯马尼亚、阿德莱德与昆士兰各版《潘趣》，形成一种可复制的幽默刊物格式。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "《潘趣》格式在澳大利亚各城市被复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "尼潘趣》（Sydney Punch）和《巴拉腊特潘趣》（Ballarat Punch, 1857）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "其他版本包括塔斯马尼亚、阿德莱德与昆士兰《潘趣》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "《塔斯马尼亚潘趣》（Tasmanian Punch, 1866）、《阿德莱德潘趣》（Adelaide Punch, 1868）以及《昆士兰潘趣》（Queensland Punch, 1878）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "这些刊物都需讽刺画，早期讽刺画家在木版上作画后交刻工处理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "这些期刊都要有讽刺画"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "《墨尔本潘趣》成为许多澳大利亚插画家的立业之所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "日后成为许多澳大利亚插画家的立业之所"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记版本扩散，不记各版的政治立场",
+     "state": "inferred",
+     "basis": "来源只作版本列举",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "不同版本的《潘趣》出现在澳大利亚其他城市"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-punch-british-values-ch14",
+   "title": "《潘趣》的英国价值观与渐现的澳洲属性",
+   "description": "最初的幽默表达英国式价值观，因受众是中产、商人阶层与富农；但澳大利亚属性开始出现，并延续到1925年《墨尔本潘趣》停刊，远晚于其他城市各版的倒闭。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "幽默初为英国式价值观，澳洲属性随后渐现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "最初的幽默表达的是英国式的价值观"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "受众为中产和商人阶层以及富农阶层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "因为受众是中产和商人阶层以及富农阶层"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "澳大利亚属性开始出现，并持续到1925年停刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "但澳大利亚属性还是开始出现了，并且一直持续到1925年《墨尔本潘趣》停刊"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记趣味的阶层基础与转变，不记具体漫画家",
+     "state": "inferred",
+     "basis": "来源只作趣味判断",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "最初的幽默表达的是英国式的价值观"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-australian-journal-ch14",
+   "title": "《澳大利亚杂志》",
+   "description": "1865至1962年出版的刊物，原含文学、科学与艺术，后逐渐强调澳大利亚作家的短篇小说；曾设定所谓\"纯艺术封面设计\"的高标准，但仅1899年持续6期。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Australian Journal（《澳大利亚杂志》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "《澳大利亚杂志》(Australian Journal, 1865—1962年)"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与艺术杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "原本包括文学、科学以及艺术"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1865年至1962年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "《澳大利亚杂志》(Australian Journal, 1865—1962年)"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊期与转向，不记各期作品",
+     "state": "inferred",
+     "basis": "来源只作刊物介绍",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "但后来逐渐开始强调澳大利亚作家的短篇小说"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-australian-journal-cover-standard-ch14",
+   "title": "《澳大利亚杂志》的封面标准",
+   "description": "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但这套做法仅在1899年持续了6期；其封面参照美国\"小杂志\"，由斯隆、布拉德利、潘菲尔德等人所创。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "该刊设定纯艺术封面的高标准，但只维持了6期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "兰伯特曾画一幅红白相间、有骑马裸体男子的封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "乔治·兰伯特（George Lambert, 1873—1930年）曾经画了一幅红白相间的封面，上面有一个骑马的裸体男子"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "该画使人想到美国同时代\"小杂志\"的封面，作者为斯隆、布拉德利与潘菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "这幅画使人想到美国同时代的“小杂志”的封面，它们的作者是约翰·斯隆（John Sloan）、威尔·布拉德利（Will Bradley），以及德华·潘菲尔德（Edward Penfield）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "封面多由男画家创作，但琳达也为《牛虻》《克拉里恩》等画过封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "封面大多是由男画家创作的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记标准与参照，不记各期封面",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "设定了一种所谓纯艺术封面设计的高标准"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-george-lambert-ch14",
+   "title": "乔治·兰伯特",
+   "description": "澳大利亚画家，曾为《澳大利亚杂志》画红白相间、有骑马裸体男子的封面；也曾为《公报》作画，后成为著名画家。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Lambert（1873—1930年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "乔治·兰伯特（George Lambert, 1873—1930年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；封面与插画作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "乔治·兰伯特（George Lambert, 1873—1930年）曾经画了一幅红白相间的封面"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《澳大利亚杂志》封面；《公报》漫画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "乔治·兰伯特（George Lambert, 1873—1930年），后来成为著名画家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊物工作，不记其油画",
+     "state": "inferred",
+     "basis": "来源只作刊物交代",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "上面有一个骑马的裸体男子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-ruby-lind-ch14",
+   "title": "鲁比·琳达·内·林赛",
+   "description": "嫁给威尔·戴森的画家与自由插画家，为《牛虻》《克拉里恩》等杂志画封面；1897年为《克拉里恩》所作封面与工艺美术运动、新艺术运动渊源明显，另作黑白插图与招贴。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ruby Lind néeLindsay（1885—1919年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "鲁比·琳达·内·林赛（Ruby Lind néeLindsay, 1885—1919年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；自由插画家；招贴设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "画家和自由插画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《克拉里恩》1897年封面；《牛虻》封面；杂志黑白插图与招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "她在1897年为《克拉里恩》画的一幅封面与工艺美术运动和新艺术运动颇有渊源"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊物封面与插图，不记其油画",
+     "state": "inferred",
+     "basis": "来源只作作品列举",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "此外，她还设计招贴"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-pictorial-press-australia-ch14",
+   "title": "澳大利亚画报的宗旨",
+   "description": "始自1853年的《墨尔本新闻画报》等画报，宗旨是描绘澳大利亚生活的图景并以木版、钢版复制呈现；编辑们坚信这与《伦敦新闻画报》有不同的追求。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "画报以描绘澳大利亚生活为宗旨，并以木版钢版复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "都有着这样的宗旨：描绘澳大利亚生活的图景，并以木版和钢版复制的艺术形式将其呈现出来"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "《墨尔本新闻画报》始自1853年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "始自1853年的《墨尔本新闻画报》和其他一些带插图的杂志"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "编辑们坚信与《伦敦新闻画报》有不同追求，即表现澳大利亚生活的方方面面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "后者的编辑们坚信他们有不同的追求——表现澳大利亚生活的方方面面"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "同类刊物众多，后越来越多地用照片取代版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这些杂志越来越多地用照片取代了版画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记宗旨与手段，不记各刊篇目",
+     "state": "inferred",
+     "basis": "来源只作宗旨说明",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "描绘澳大利亚生活的图景"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-bulletin-ch14",
+   "title": "《公报》",
+   "description": "1880年由两名新闻记者创办的悉尼周刊，是19世纪对澳大利亚受众影响最大的刊物；最初以对开报纸形式出版，改为杂志后采用并长期保留红色封面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Bulletin（《公报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1880年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这家悉尼期刊是由两名新闻记者在1880年创建的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与形制，不记其编辑阵容",
+     "state": "inferred",
+     "basis": "来源只作刊物介绍",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "他最初以对开报纸的形式出版，在变为杂志模式之后采用了一种红色封面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-bulletin-nationalism-ch14",
+   "title": "《公报》的民族主义与种族主义",
+   "description": "《公报》最初几年体现强烈民族主义：主张脱离英国、支持联邦、宣传本土工业与关税保护、颂扬内陆生活，因而获绰号\"布须曼人的圣经\"；同时反对亚洲移民并支持反犹观点。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "该刊同时是民族主义喉舌与种族主义刊物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "在最初几年中，《公报》体现出强烈的民族主义"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "它宣称要脱离英国，支持各殖民地建立联邦，宣传本土工业及其关税保护，并颂扬内陆生活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "宣称要脱离英国，支持各殖民地建立联邦，宣传本土工业及其关税保护，并颂扬内陆生活"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "它反对亚洲移民并支持反犹观点，刊头语为\"白人的澳大利亚\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "它反对亚洲移民，并支持反犹观点"
+      },
+      {
+       "block": "S0130",
+       "quote": "它的刊头语是“白 人的澳大利亚”"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "它还培植了一种民族文学，出版劳森与帕特森等人的作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "它还培植了一种民族文学，同时出版和褒扬一些作家的作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其立场与文学作用，不记其发行量",
+     "state": "inferred",
+     "basis": "来源只作立场归纳",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这本杂志由此获得了一个绰号：“布须曼人的圣经”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《公报》把\"民族文学\"与\"白澳\"写在同一份刊物上，是本章殖民现代性最矛盾的样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hop-hopkins-ch14",
+   "title": "利文斯顿·\"跳\"·霍普金斯",
+   "description": "美国漫画家，在美已功成名就；作为《公报》首席画家，专事几种内陆人的漫画形象，这些形象由无数张画塑造而成。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Livingston \"Hop\" Hopkins（1846—1927年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "包括美国的利文斯顿·“跳”·霍普金斯（Livingston “Hop” Hopkins, 1846—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "漫画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "作为《公报》的首席画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《来自曼利的小男孩》；内陆人漫画形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《来自曼利的小男孩》（Little Boy from Manly）是他的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其在《公报》的工作，不记其美国时期作品",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "霍普金斯在美国已功成名就"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-little-boy-from-manly-ch14",
+   "title": "《来自曼利的小男孩》",
+   "description": "霍普金斯的素描，是联邦建立后年轻的澳大利亚民族的象征；1905年有图版收录。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Little Boy from Manly（《来自曼利的小男孩》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《来自曼利的小男孩》（Little Boy from Manly）是他的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "政治漫画（素描）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "图 14.13: 利文斯顿·“跳”·霍普金斯，《来自曼利的小男孩》，素描，1905 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "利文斯顿·\"跳\"·霍普金斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "利文斯顿·“跳”·霍普金斯，《来自曼利的小男孩》"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1905年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "素描，1905 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "素描",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "《来自曼利的小男孩》，素描，1905 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以小男孩形象充当联邦建立后年轻民族的象征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "这张画是联邦建立后年轻的澳大利亚民族的象征"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记这一幅，不记霍普金斯其他内陆人漫画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《来自曼利的小男孩》（Little Boy from Manly）是他的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形象与象征意义，不记其发表期号",
+     "state": "inferred",
+     "basis": "来源只作象征说明",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "这张画是联邦建立后年轻的澳大利亚民族的象征"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bulletin-cartoonists-ch14",
+   "title": "《公报》培养的漫画家群",
+   "description": "《公报》培养了一批澳大利亚首屈一指的漫画家：霍普金斯、菲尔·梅、明斯、苏特、马奥尼与兰伯特等；其作品主要为文字笑话配图，故比一般漫画更有节制。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "《公报》培养了一批首屈一指的漫画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《公报》也培养了一批澳大利亚出版界首屈一指的漫画家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "初期最突出的是几个外国人，包括霍普金斯与英国人菲尔·梅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "开始一段时间，最为突出的是几个外国人"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "其他参与者含明斯、苏特、马奥尼与兰伯特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "水彩画家本杰明·爱德华·明斯（Benjamin Edward Minns, 1863—1927年）"
+      },
+      {
+       "block": "S0131",
+       "quote": "专画家庭幽默"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "其作品主要为文字笑话配图，因此比一般漫画更有节制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《公报》画家的作品主要是用来为文字笑话配图，因此它们会比一般的漫画更有节制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记画家群与作品功能，不记各人后续发展",
+     "state": "inferred",
+     "basis": "来源只作群体描述",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《公报》也培养了一批澳大利亚出版界首屈一指的漫画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

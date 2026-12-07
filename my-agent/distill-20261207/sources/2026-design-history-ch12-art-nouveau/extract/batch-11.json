@@ -1,0 +1,1145 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-bohemian-jubilee-exhibition-1891-ch12",
+   "title": "波西米亚王国周年纪念展",
+   "description": "1891年在布拉格举办、宣传捷克成就的展览。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "周年纪念展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "1891年在布拉格举办的波西米亚王国周年纪念展"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1891年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "1891年在布拉格举办的波西米亚王国周年纪念展"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "通过大量展厅宣传捷克的成就，包括新专利和发明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "这次展览通过大量展厅宣传捷克的成就，包括新专利和发明"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "展览提升了公众在经济和文化领域里的士气",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "展览提升了公众在经济和文化领域里的士气"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该次展览与直接效果，不记19世纪90年代另外两场展览",
+     "state": "inferred",
+     "basis": "来源另记学校建置",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "六年前，一所应用艺术学校就 已经在布拉格建立起来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为捷克新艺术兴起前的展览背景。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "museum",
+   "role": "context",
+   "id": "institution-topic-salon-ch12",
+   "title": "话题沙龙",
+   "description": "布拉格与出版公司和商店相联系的私人画廊，推销欧洲各类现代艺术品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "话题沙龙（Topic Salon）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "布拉格的一个与出版公司和商店相联系的私人画廊“话题沙龙”（Topic Salon）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "从1894年的晚些时候开始",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "从1894年的晚些时候开始"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "推销来自整个欧洲的各类风格趋势的现代艺术品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "开始推销来自整个欧洲的各类风格趋势的现代艺术品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述画廊活动，不记全部展览目录",
+     "state": "inferred",
+     "basis": "来源另记影响",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "“话题沙龙”展览的刺激使许多艺术家进入了商业平面艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为捷克商业平面艺术的刺激源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-manes-society-ch12",
+   "title": "马内斯协会",
+   "description": "成立于1887年、发行《自由趋势》并组织现代艺术展的捷克组织。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "马内斯协会（Manes Society）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "成立于1887年的一个组织“马内斯协会”（Manes Society）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "成立于1887年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "成立于1887年的一个组织“马内斯协会”（Manes Society）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "发行《自由趋势》；组织反对传统取向和等级制艺术的艺术展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》（Volné Směry），组织反对传统取向和等级制艺术的艺术展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述组织活动，不记全部成员作品",
+     "state": "inferred",
+     "basis": "来源另记风格命名",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "取而代之以一种被称作“现代的”（Moderna）新现代捷克风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为捷克现代风格的组织载体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-volne-smery-ch12",
+   "title": "《自由趋势》（Volné Směry）",
+   "description": "马内斯协会发行的、有着分离派精神的杂志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Volné Směry",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "被称作《自由趋势》（Volné Směry）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "有着“分离派”精神的杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》（Volné Směry）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未给刊行年",
+     "state": "not_found",
+     "scope": "来源本段只记杂志名称与精神取向",
+     "evidence": []
+    },
+    {
+     "key": "publisher",
+     "value": "马内斯协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "同时，成立于1887年的一个组织“马内斯协会”（Manes Society），开始发行一本有着“分离派”精神的杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名与发行主体，不记各期内容",
+     "state": "inferred",
+     "basis": "来源另记展览活动",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "组织反对传统取向和等级制艺术的艺术展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为捷克分离派精神的刊物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-jan-kotera-ch12",
+   "title": "扬·科特拉",
+   "description": "马内斯协会主要成员、遵循瓦格纳合理结构强调的捷克建筑师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jan Kotěra",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "扬·科特拉（Jan Kotěra, 1871—1923年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1871—1923年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "扬·科特拉（Jan Kotěra, 1871—1923年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；应用艺术学院执教",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "“马内斯协会”的一位主要成员是建筑师扬·科特拉（Jan Kotěra, 1871—1923年）"
+      },
+      {
+       "block": "S0247",
+       "quote": "返回到布拉格后，他在应用艺术学院执教并成为一位重要人物"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "皮特卡公寓、摩卡公馆、铁路职员住宅群；餐具、玻璃、家具、室内、地毯、油毡、壁纸装饰；电车车厢和客车车厢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "除重要建筑如布拉格的皮特卡公寓（Peterka Apartment Building）、贝西涅的摩卡公馆（Mácha villa in Bechyne）和洛乌尼（Louny）的铁路职员住宅群之外"
+      },
+      {
+       "block": "S0247",
+       "quote": "科特拉还做了很多种设计，包括餐具、玻璃、家具、室内、地毯、油毡、壁纸装饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑与设计门类，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作方法说明",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "他遵循着瓦格纳对合理结构的强调"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为捷克现代建筑与装饰艺术的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-artel-cooperative-ch12",
+   "title": "艺术合作社",
+   "description": "1908年在类似于维也纳工作室基础上成立、生产现代室内物品的捷克合作社。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艺术合作社（Artél Cooperative）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "于1908年成立的“艺术合作社”（Artél Cooperative）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "于1908年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "在一个类似于“维也纳工作室”的基础上于1908年成立的“艺术合作社”（Artél Cooperative）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "合作社成员生产家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述成立与产品，不记全部成员",
+     "state": "inferred",
+     "basis": "来源只作成立背景",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "这场运动的一个结果是在一个类似于“维也纳工作室”的基础上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为捷克现代风格运动的生产组织。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-stanislaw-wyspianski-ch12",
+   "title": "斯坦尼斯拉夫·沃斯皮安斯基",
+   "description": "拥护中世纪手工艺协会理想、为壁画彩绘玻璃书籍与剧院等多媒介工作的波兰艺术家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stanislaw Wyspianski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "斯坦尼斯拉夫·沃斯皮安斯基（Stanislaw Wyspianski, 1869—1907年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1869—1907年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "斯坦尼斯拉夫·沃斯皮安斯基（Stanislaw Wyspianski, 1869—1907年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "拥护中世纪手工艺协会理想、为多媒介工作的艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "沃斯皮安斯基拥护中世纪手工艺协会的理想和对于艺术的综合性的信念"
+      },
+      {
+       "block": "S0249",
+       "quote": "实际上，沃斯皮安斯基为许多媒介工作，包括剧院"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "壁画与教堂彩绘玻璃窗；《生活》花卉图案；《荷马史诗》插图；戏剧服装和舞台设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "在他返回到克拉卡夫后，他绘制壁画，为一些教堂设计彩绘玻璃窗"
+      },
+      {
+       "block": "S0249",
+       "quote": "他对书籍艺术的兴趣表现在他为文化杂志《生活》（Zycie）设计的花卉图案以及他的《荷马史诗》（Homer's Iliad）插图中"
+      },
+      {
+       "block": "S0249",
+       "quote": "他在那儿为自己的戏剧做服装和舞台设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述多媒介活动，不记全部戏剧作品",
+     "state": "inferred",
+     "basis": "来源另记主张",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "同时还鼓励批量化生产的产品能够被良好设计的观点"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为克拉卡夫新艺术的核心人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-chimera-ch12",
+   "title": "《家庭与幻想》（Zycie and Chimera）",
+   "description": "成立于1901年、宣扬“为艺术而艺术”而于1907年停刊的华沙小杂志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Zycie and Chimera",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "《家庭与幻想》（Zycie and Chimera）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "小杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "这是另一个成立于1901年，出版于华沙的小杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "成立于1901年，1907年停刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "这是另一个成立于1901年，出版于华沙的小杂志"
+      },
+      {
+       "block": "S0250",
+       "quote": "而于1907年停刊"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "华沙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "出版于华沙的小杂志"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "宣扬“为艺术而艺术”哲学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "这份宣扬“为艺术而艺术”哲学的杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与立场，不记各期目录",
+     "state": "inferred",
+     "basis": "来源另记停刊原因",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "因为被看作精英主义的，并与新出现的民族主义观点不一致"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为波兰新艺术与民族主义张力的例子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-jan-bukowski-ch12",
+   "title": "让·布考斯基",
+   "description": "把装饰艺术带入书籍设计和插图、1904年任克拉卡夫大学印刷厂负责人的波兰艺术家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jan Bukowski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "让·布考斯基(Jan Bukowski, 1873—1943年)"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1943年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "让·布考斯基(Jan Bukowski, 1873—1943年)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "把装饰艺术带入书籍设计和插图；克拉卡夫大学印刷厂负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "其他将装饰艺术带入书籍设计和插图的艺术家包括让·布考斯基(Jan Bukowski, 1873—1943年)"
+      },
+      {
+       "block": "S0250",
+       "quote": "并于1904年成为克拉卡夫大学印刷厂的负责人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "任克拉卡夫大学印刷厂负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "并于1904年成为克拉卡夫大学印刷厂的负责人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述书籍设计与职务，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "他对威廉·莫里斯的作品有着强烈的兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为波兰书籍艺术与莫里斯影响的连接。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-polish-nationalism-art-nouveau-ch12",
+   "title": "波兰民族主义与新艺术",
+   "description": "来源所述民族主义在波兰新艺术出现中的特别重要作用。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在波兰，民族主义在一种新艺术的出现中起着特别重要的作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "在波兰，民族主义在一种新艺术的出现中起着特别重要的作用"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "随着一个以华沙为基础的民族主义者的协会在19世纪90年代早期的成立，波兰身份和民族主张的问题成为从事建筑和装饰艺术的波兰人的中心问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "随着一个以华沙为基础的民族主义者的协会在19世纪90年代早期的成立，波兰身份和民族主张的问题成为从事建筑和装饰艺术的波兰人的中心问题"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "克拉卡夫成为新艺术的中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "由于斯坦尼斯拉夫·普利兹贝斯沃斯基（Stanislaw Przybyszowski, 1868—1927年）和斯坦尼斯拉夫·沃斯皮安斯基（Stanislaw Wyspianski, 1869—1907年）在那儿的出现，克拉卡夫（Cracow）成为新艺术的中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述作用，不写成完整波兰设计史",
+     "state": "inferred",
+     "basis": "来源另记刊物",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "《幻想》杂志还吸引了艺术家如斯坦尼斯拉夫·戴比克"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分波兰与西欧新艺术的社会动力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "context",
+   "id": "institution-abramtsevo-ch12",
+   "title": "阿布拉姆采沃木工工作室",
+   "description": "1876年萨瓦·马蒙托夫在莫斯科附近庄园成立的木工工作室，训练年轻农民。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "阿布拉姆采沃木工工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "成立了一个木工工作室“阿布拉姆采沃”（Czas. II 721）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1876年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "萨瓦·马蒙托夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科附近的庄园",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "在他莫斯科附近的庄园中成立了一个木工工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "以俄罗斯民间艺术的例子为基础设计的一系列新家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "她以俄罗斯民间艺术的例子为基础设计了一系列新家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述成立与产品，不记全部运营史",
+     "state": "inferred",
+     "basis": "来源另记运营评价",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "尽管它运营超过了30年，对历史上的农民设计保持了不变的忠诚"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为俄罗斯民间工艺复兴的起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-elena-polenova-ch12",
+   "title": "艾琳娜·泼勒诺娃",
+   "description": "阿布拉姆采沃工作室负责人，以俄罗斯民间艺术为基础设计新家具。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Elena Polenova",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1850—1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "阿布拉姆采沃工作室负责人；以俄罗斯民间艺术为基础设计新家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他让艺术家艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）加入进来，成为工作室的负责人"
+      },
+      {
+       "block": "S0256",
+       "quote": "她以俄罗斯民间艺术的例子为基础设计了一系列新家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "以俄罗斯民间艺术的例子为基础的一系列新家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "她以俄罗斯民间艺术的例子为基础设计了一系列新家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述家具设计，不记全部绘画作品",
+     "state": "inferred",
+     "basis": "来源另记工作室分工",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "泼勒诺娃自己进入了男性世界的家具设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为俄罗斯民间艺术转化为家具设计的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "context",
+   "id": "institution-talashkino-ch12",
+   "title": "塔拉什基诺工作室",
+   "description": "大约1898年台尼舍娃公主在斯摩棱斯克城外庄园创建、不以盈利为目的的工作室。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "塔拉什基诺（Talashkino）工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "工作室“塔拉什基诺”（Talashkino）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "大约于1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "玛利亚·台尼舍娃公主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "由玛利亚·台尼舍娃公主（Princess Maria Tenisheva, 1867—1928）大约于1898年在她斯摩棱斯克"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木工、刺绣和陶瓷工作室以及一个在莫斯科的零售店",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "塔拉什基诺中有木工、刺绣和陶瓷工作室以及一个在莫斯科的零售店"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述创建与门类，不记全部产品",
+     "state": "inferred",
+     "basis": "来源另记运营动机",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "塔拉什基诺工作室运营的目的不是为了盈利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为俄罗斯浪漫主义与道德化动机的工艺机构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-mir-iskusstva-ch12",
+   "title": "《世界艺术》（Mir Iskusstva）",
+   "description": "发行于1898年、以消除美术和应用艺术边界为抱负的俄罗斯新艺术杂志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Mir Iskusstva",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "新艺术杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "发行于1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "杂志创办人的抱负是消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、年份与抱负，不记各期目录",
+     "state": "inferred",
+     "basis": "来源另记视觉风格",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "它的视觉风格凭借的是18世纪的书籍艺术风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为俄罗斯新艺术与东西方联系的刊物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-sergei-diaghilev-ch12",
+   "title": "谢尔盖·佳吉列夫",
+   "description": "《世界艺术》创办人之一，推出并由其公司在巴黎上演芭蕾舞。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sergei Diaghilev",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1929年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "《世界艺术》创办人；推出并由其公司上演芭蕾舞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人"
+      },
+      {
+       "block": "S0259",
+       "quote": "由谢尔盖·佳吉列夫推出并由他的公司上演的芭蕾舞"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《世界艺术》；1909年在巴黎首演芭蕾舞剧《露西斯》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "《世界艺术》（Mir Iskusstva）"
+      },
+      {
+       "block": "S0259",
+       "quote": "当佳吉列夫1909年在巴黎首演芭蕾舞剧《露西斯》（Russes）时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述杂志与芭蕾活动，不记全部剧目",
+     "state": "inferred",
+     "basis": "来源另记影响",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "他将一种将很快被法国装饰家和时装设计师吸收的异域元素引入法国文化圈中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为俄罗斯异域元素进入法国文化圈的关键人物。",
+   "questions": ""
+  }
+ ]
+}

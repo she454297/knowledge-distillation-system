@@ -1,0 +1,1568 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "manufacturing",
+   "role": "context",
+   "id": "procedure-household-to-factory-ch13",
+   "title": "美国家庭生产体系向工厂生产体系的转变",
+   "description": "北方经济由自给自足的家庭生产，经雇佣外部专业工匠与送料加工，最终转为工厂承接全部商品生产、原家庭劳动者成为工厂雇员的三阶段过程。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "家庭生产体系向工厂生产体系的转变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "从家庭生产体系到工厂生产体系，北方的转变亦步亦趋。"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "以机器取代人力，扩大生产规模",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "随着美国日趋工业化，劳动力的缺乏导致了机器的广泛开发，从而在生产过程中取代了人力。"
+      },
+      {
+       "block": "S0005",
+       "quote": "而机器的增多又催生了日趋大型的工厂。"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "家庭劳动力；小麦或羊毛等原料；外部专业工匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "家庭成员会雇佣外面的专业人员来为他们工作，例如裁缝或鞋匠；他们也会把小麦或羊毛一类的原料送到工厂去加工。"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "自给自足的家庭生产；雇佣外部专业人员并送料加工；工厂承接全部商品生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "在第一个阶段，家庭是自给自足的。"
+      },
+      {
+       "block": "S0005",
+       "quote": "最后，工厂承接了全部的商品生产，而许多原本在家工作的人成为工厂的雇员。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "工厂雇员阶层；日趋大型的工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "而许多原本在家工作的人成为工厂的雇员。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记北方生产组织方式的转变，不记南方种植园经济",
+     "state": "inferred",
+     "basis": "来源另段叙南方经济",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "南方的经济基础是农业，主要为依赖奴隶劳动的大型种植园"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章解释美国设计为何长期分裂为机械与装饰两极的生产基础：机器取代人力、工厂规模扩大，直接决定了后续省工机械与批量家具两条路线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-railroad-expansion-ch13",
+   "title": "美国铁路网的扩张（1850—1890）",
+   "description": "铁路由1850年的9,000英里增至1890年的164,000多英里，使全国性货物与服务市场成为可能，并推动美国在世纪之末成为世界工厂。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "交通基础设施扩张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "最终推动国家统一的是铁路。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1850—1890年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "1850年，除尚未开发的西部外，美国境内共有9,000英里的铁路线。"
+      },
+      {
+       "block": "S0007",
+       "quote": "至1890年，164,000多英里的铁路已覆盖全境。"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "美国全境",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "至1890年，164,000多英里的铁路已覆盖全境。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "铁路线由东部向全境铺设，形成统一运输网",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "这使得形成销售货物和服务的全国性市场成为可能，这些货物和服务是由越来越高效的工厂所提供的。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "全国性市场形成；美国成为世界工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "随着内战之后南北方的统一，美国经历了一个热火朝天的技术进步和经济增长时期，并使它在世纪之末成为世界工厂。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记铁路里程与市场整合作用，不记各条铁路的修筑史",
+     "state": "inferred",
+     "basis": "来源只作整体判断",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "最终推动国家统一的是铁路。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "铁路是本章所有批量生产与全国性广告、邮购、期刊发行的物理前提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-mechanical-decorative-split-ch13",
+   "title": "美国设计中机械设计与装饰艺术的泾渭分明",
+   "description": "发明家与工匠专注于工具、机器、设备而不重审美，家具与室内设计师专注格调装饰而缺乏更宽设计理念，结果是美国在机械发明上引领世界、在审美语汇上依赖欧洲。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "机械设计与装饰艺术在设计方法上泾渭分明，各自发展而不相合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "在设计方法上，机械设计与装饰艺术泾渭分明。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪后半期美国工业化进程中的设计分工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "其结果就是，在19世纪后半期，美国在机械发明方面引领了世界潮流，而在审美语汇上却严重依赖欧洲。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "发明家不重审美；家具与室内设计师不越自身趣味",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "发明家与工匠层出不穷地创造出各种新的工具、机器、设备，却不太注重其审美。"
+      },
+      {
+       "block": "S0009",
+       "quote": "反之，家具制造商和室内装饰设计师更加在意格调与装饰，但他们也没有超越自身的趣味，看到更为宽广的设计理念。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "美国机械发明领先而审美依赖欧洲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "美国在机械发明方面引领了世界潮流，而在审美语汇上却严重依赖欧洲。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记本章提出的设计分工判断，不扩展到欧洲同类现象",
+     "state": "inferred",
+     "basis": "来源只论美国",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "在设计方法上，机械设计与装饰艺术泾渭分明。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是全章的诊断性命题：后文关于机器装饰之争、工艺美术运动的矫正、职业平面设计的形成，都是对这一分裂的回应。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-greenough-ch13",
+   "title": "霍拉肖·格里诺",
+   "description": "美国雕塑家与设计理论家，提出以简洁为美国设计美学根基，批判古典与哥特复兴，主张基于实用与功能的建筑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Horatio Greenough（1805—1852年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "（Horatio Greenough, 1805—1852 年）提出了一个早期论点，将简洁视作美国设计美学的根基。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕塑家；设计理论家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "雕塑家霍拉肖·格里诺"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《一个美国佬石匠的旅行、观察与经历》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集中，格里诺充分地表达了他的观点。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其简洁论与主要著述，不记其雕塑作品清单",
+     "state": "inferred",
+     "basis": "来源只作理论概述",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "格里诺批判古典样式与哥特样式的复兴，为一种基于实用与功能的建筑做出辩护。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "格里诺是本章唯一被明确称为美国设计美学早期论点的提出者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-simplicity-american-aesthetic-ch13",
+   "title": "简洁作为美国设计美学的根基",
+   "description": "格里诺提出的早期论点：批判古典与哥特复兴，为基于实用与功能的建筑辩护，并以造船为设计与功能完美融合的范例。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "简洁应作为美国设计美学的根基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "提出了一个早期论点，将简洁视作美国设计美学的根基。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "霍拉肖·格里诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "雕塑家霍拉肖·格里诺"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "批判古典与哥特复兴；以实用与功能为建筑依据；造船是设计与功能融合的范例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "格里诺批判古典样式与哥特样式的复兴，为一种基于实用与功能的建筑做出辩护。"
+      },
+      {
+       "block": "S0011",
+       "quote": "他将造船描述为建筑师的范例，因为船只的设计与功能完美地融合。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "写于1831年的论文及后续文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在一篇写于 1831 年的论文中，他将造船描述为建筑师的范例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记格里诺的简洁论要点，不记其自然进化隐喻的完整论述",
+     "state": "inferred",
+     "basis": "来源只作一句概括",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "格里诺面向自然，将进化适应的法则看作对设计很有用处的一则隐喻。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一论点是美国本土设计美学话语的起点，与后文震颤派的实践简洁形成理论与实践的呼应。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-yankee-stonecutter-ch13",
+   "title": "《一个美国佬石匠的旅行、观察与经历》",
+   "description": "格里诺1852年出版的文集，充分表达其设计观点；一个世纪后以《形式与功能》为名再版。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Travels, Observations, and Experience of a Yankee Stonecutter",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集中"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集中"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "霍拉肖·格里诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "格里诺充分地表达了他的观点。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1852年出版；一个世纪后再版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在出版于 1852 年"
+      }
+     ]
+    },
+    {
+     "key": "editions",
+     "value": "一个世纪后以《形式与功能》为名再版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记书名、作者与再版情况，不记各篇篇目",
+     "state": "inferred",
+     "basis": "来源只作整体说明",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "格里诺充分地表达了他的观点。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-ann-lee-ch13",
+   "title": "安·李",
+   "description": "英国妇女，震颤派创始人，1774年带一小群追随者到纽约，组织小规模自给自足的宗教团体；因无法接受曼彻斯特快速工业化的恶劣生活环境而离英。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ann Lee（安·李）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "由一位名为安·李（Ann Lee）的英国妇女创建，她在1774年带着一小群追随者来到纽约。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "宗教团体创始人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "震颤派是一个宗教群体，由一位名为安·李（Ann Lee）的英国妇女创建"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "来源未记生卒年",
+     "state": "not_found",
+     "scope": "来源只记1774年抵美，未记生卒",
+     "evidence": []
+    },
+    {
+     "key": "major_works",
+     "value": "创建震颤派及其自给自足的宗教团体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "在美国，李组织了一些小规模的自给自足的宗教团体。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建派与移居美国，不记其神学主张全貌",
+     "state": "inferred",
+     "basis": "来源只作背景说明",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "她无法接受快速工业化带来的恶劣生活环境。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "安·李把对工业城市的拒斥转化为一种社群设计实践，是本章\"简洁\"线索的宗教源头。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-shakers-ch13",
+   "title": "震颤派",
+   "description": "19世纪美国宗教群体，以简洁为设计基调，高峰期约1820—1850年；1840年已有4,000至6,000人生活在缅因州至肯塔基州的18个定居点。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "宗教群体及其生活方式运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "震颤派是一个宗教群体"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "发展高峰期1820—1850年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "尤其是在其发展高峰期（1820—1850年）"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "缅因州至肯塔基州的18个定居点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "至1840年，已有4,000至6,000名男子、妇女和孩子生活在遍及缅因州和肯塔基州的18个定居点了。"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "以简洁为设计基调；自给自足；工作即侍奉神；拒绝过度装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "简洁是19世纪震颤派设计的基调"
+      },
+      {
+       "block": "S0015",
+       "quote": "对于震颤派而言，工作是侍奉神的体现。"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "安·李；约瑟夫·米查姆；塔比瑟·巴比特；大卫·罗利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "由一位名为安·李（Ann Lee）的英国妇女创建"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "源自英国曼彻斯特的工业化体验，因拒斥工业城市环境而移居美国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "李成长在英国工业城市之一的曼彻斯特。"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "1850年左右盛极而衰，成员数量开始减少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "震颤派群体盛及于1850年左右，而后他们的成员数量就开始衰减了。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设计相关的信仰与组织特征，不记其神学教义体系",
+     "state": "inferred",
+     "basis": "来源只作设计角度叙述",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "简洁是19世纪震颤派设计的基调"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "震颤派是本章唯一被反复举为\"简洁美学贯穿全部产品\"的完整案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-shaker-design-belief-ch13",
+   "title": "震颤派的设计信念：美是使用的功能",
+   "description": "设计目的是满足生活最基本的需求；美是一种使用的功能，由此拒绝过度装饰；设计处于精神信仰的中枢并涵盖生活各个方面。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计的目的是满足生活最基本的需求，美是一种使用的功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "震颤派成员持守设计的目的是满足生活最基本的需求这一信念"
+      },
+      {
+       "block": "S0016",
+       "quote": "他们相信美是一种使用的功能并由此拒绝过度装饰。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "安·李及震颤派成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在安·李的倡导下，震颤派成员力图避免过度与奢华"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "震颤派的宗教生活与自给自足社群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "对于震颤派教徒而言，设计处于他们精神信仰的中枢，并且涵盖生活的各个方面。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "家具、日用品、工具与机械均贯彻简洁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "震颤派以简约为信条，这在他们制造的家具和日用品中显而易见。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "被后世视为美国简约美学的实践范例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他们那简洁实用的设计也本可以在展会上与柯尔特左轮手枪和麦考密克收割机等其他美国产品交相辉映。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设计信念，不记其禁欲主义等教义",
+     "state": "inferred",
+     "basis": "来源另段叙教义",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "禁欲主义，这是震颤派基本教义之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这把\"简洁\"从格里诺的理论主张落成了可验证的造物准则。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-way-marks-ch13",
+   "title": "《路标》",
+   "description": "震颤派重要人物约瑟夫·米查姆约1790年的著作，主张教会中所做工作与所制物品应诚恳精良而朴实有度。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Way-Marks",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在他的著作《路标》（Way-Marks）（1790年左右）中写道"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "教义著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在他的著作《路标》（Way-Marks）（1790年左右）中写道"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "约瑟夫·米查姆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "教徒约瑟夫·米查姆（Joseph Meacham）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1790年左右",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "（1790年左右）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "主张工作与物品应诚恳精良、朴实有度、既不张扬也不粗陋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "“我们在教会中从事的(所有)工作、制作的所有物品，都应该力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该书的成物准则，不记全书结构",
+     "state": "inferred",
+     "basis": "来源只引一句",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在他的著作《路标》（Way-Marks）（1790年左右）中写道"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "context",
+   "id": "person-joseph-meacham-ch13",
+   "title": "约瑟夫·米查姆",
+   "description": "震颤派重要人物之一，著有《路标》，为社群立下诚恳精良而朴实有度的造物准则。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Meacham（约瑟夫·米查姆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "教徒约瑟夫·米查姆（Joseph Meacham）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "震颤派教徒与社群领导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "震颤派的重要人物之一，教徒约瑟夫·米查姆"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《路标》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在他的著作《路标》（Way-Marks）（1790年左右）中写道"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其著作与准则，不记其生平",
+     "state": "inferred",
+     "basis": "来源只作身份说明",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "震颤派的重要人物之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-tabitha-babbitt-ch13",
+   "title": "塔比瑟·巴比特",
+   "description": "震颤派妇女，1810年发明第一把环形锯，创意源自其手纺车，该发明促生了刨床并彻底改变木料加工流程。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Tabitha Babbitt（1779—1853年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "震颤派工匠；发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "男人和女人被分配到不同的车间工作，他们都展现出震颤派的创造精神。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一把环形锯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记环形锯一项发明，不记其其他活动",
+     "state": "inferred",
+     "basis": "来源只记此例",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这一设计创意源自于她的手纺车。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "巴比特是本章少有的被点名的女性发明家，与后文费城妇女馆的75位女性机械师形成线索。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-circular-saw-ch13",
+   "title": "震颤派环形锯",
+   "description": "塔比瑟·巴比特1810年发明的水能驱动环形锯，锯木快于人工手锯，并促生刨床等其他机器，彻底改变木料加工流程。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "环形锯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "木工机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这种机械彻底改变了木料加工流程。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "塔比瑟·巴比特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1810年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "的妇女于1810年发明的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记具体材质",
+     "state": "not_found",
+     "scope": "来源只记其为水能驱动，未记锯身材料",
+     "evidence": []
+    },
+    {
+     "key": "production_method",
+     "value": "水能驱动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "巴比特认识到水能驱动的环形锯锯起木料来会比人操作的手锯更为迅速"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以水能驱动提高锯木速度，创意源自手纺车；该机械并促生刨床等其他机器，彻底改变木料加工流程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这一设计创意源自于她的手纺车。"
+      },
+      {
+       "block": "S0014",
+       "quote": "而她的发明也促生了其他机器，例如刨床。"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "震颤派起初不申请专利，约1837年起改变想法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "最开始，震颤派并没有为他们的发明申请专利，他们相信，有用的东西应该与他人分享，但到了1837年左右，他们改变了想法，并开始为其设计申请专利。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记巴比特1810年这一把环形锯，不记后世各类圆锯改型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述发明与影响，不记其技术图纸",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这种机械彻底改变了木料加工流程。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-shaker-built-in-furniture-ch13",
+   "title": "震颤派内置橱柜与折叠桌",
+   "description": "震颤派家具以简约为信条：物品置于多型号搁板与抽屉的内置橱柜，柜顶作斜边或圆边，工作台与缝纫台布局合理，折叠桌体现以功能为核心的设计意识。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "内置橱柜与折叠桌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "东西放在内置橱柜之中，这些橱柜有许多不同型号的搁板和抽屉。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "柜类与桌类家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "工作架、工作台以及缝纫台都展现出桌子和台面的合理布局"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记具体木材",
+     "state": "not_found",
+     "scope": "来源只记工艺特征，未记树种",
+     "evidence": []
+    },
+    {
+     "key": "design_rationale",
+     "value": "以功能为设计核心元素，形式服从收纳与使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "而折叠桌也体现出以功能为设计核心元素的意识。"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "木工精细，符合当时习俗；柜顶与抽屉作斜边或圆边",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "木工做得很精细，也符合当时的习俗。"
+      },
+      {
+       "block": "S0018",
+       "quote": "柜顶会有斜边或圆边，抽屉也是这样。"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "社群日常收纳与家务劳作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "东西放在内置橱柜之中"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记来源所述内置橱柜、工作台与折叠桌的类型特征，不指认单件藏品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "震颤派以简约为信条，这在他们制造的家具和日用品中显而易见。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记家具类型与设计意识，不记各群落的具体尺寸",
+     "state": "inferred",
+     "basis": "来源只作类型描述",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "震颤派以简约为信条"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-shaker-ladder-back-chair-ch13",
+   "title": "震颤派梯式靠背椅",
+   "description": "震颤派家具最著名的例子，由木钉支撑的圆腿、编织坐垫与微曲的支撑椅背板条组成，并有摇椅与儿童椅等变体。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "梯式靠背椅（板条靠背椅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "梯式靠背椅或板条靠背椅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木材；编织坐垫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条（图13.01）"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "木钉支撑圆腿，板条微曲作椅背",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它由一些部件组成：木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条（图13.01）"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "摇椅；缩小版儿童椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "震颤派制造了各种形态的梯式靠背椅，包括一种摇椅和缩小版的儿童椅。"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "纽约新黎巴嫩震颤派群落；大卫·罗利；奥伦·哈斯金斯；杰姆斯·卡尔沃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记梯式靠背椅的类型与构件，不指认某一具体藏品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "震颤派制造了各种形态的梯式靠背椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述形制与变体，不记各群落产量",
+     "state": "inferred",
+     "basis": "来源只作类型描述",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章唯一给出完整构件描述的震颤派家具，也是\"简洁\"信条最常被引用的物证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "place",
+   "sub_type": "town",
+   "role": "context",
+   "id": "place-new-lebanon-ch13",
+   "title": "纽约新黎巴嫩震颤派群落",
+   "description": "震颤派家具制作的中心，首要家具制作者为大卫·罗利，成员还包括奥伦·哈斯金斯与杰姆斯·卡尔沃。",
+   "fields": [
+    {
+     "key": "modern_name",
+     "value": "New Lebanon, New York（纽约州新黎巴嫩）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+      }
+     ]
+    },
+    {
+     "key": "place_type",
+     "value": "震颤派定居点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）和杰姆斯·卡尔沃（JamesCalver, 1839—1913 年）。"
+      }
+     ]
+    },
+    {
+     "key": "economic_context",
+     "value": "以家具制作为中心的社群经济",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+      }
+     ]
+    },
+    {
+     "key": "related_works",
+     "value": "震颤派梯式靠背椅等家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其家具制作中心地位与主要制作者，不记群落建筑布局",
+     "state": "inferred",
+     "basis": "来源只此一句",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "context",
+   "id": "person-david-rowley-ch13",
+   "title": "大卫·罗利",
+   "description": "新黎巴嫩震颤派群落首要家具制作者，以多产著称。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "David Rowley（1779—1855年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "是大卫·罗利（David Rowley, 1779—1855 年），他以多产而著称"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "震颤派家具制作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "那里首要的家具制作者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "新黎巴嫩群落的震颤派家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "纽约的新黎巴嫩震颤派群落是家具制作的中心，而那里首要的家具制作者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其身份与多产特征，不记具体作品清单",
+     "state": "inferred",
+     "basis": "来源只作一句评价",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "他以多产而著称"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-shaker-decline-ch13",
+   "title": "震颤派社群的衰落",
+   "description": "1850年左右盛极而衰，禁欲主义使群体无法通过新生儿再生，工业化与西部扩张降低吸引力，老成员去世、年轻成员离开，至内战结束时严重减员。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "社群衰亡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "震颤派群体盛及于1850年左右，而后他们的成员数量就开始衰减了。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1850年左右起，至内战结束",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "震颤派群体盛及于1850年左右，而后他们的成员数量就开始衰减了。"
+      },
+      {
+       "block": "S0022",
+       "quote": "至内战结束之时，震颤派严重减员。"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "禁欲主义教义；工业化；西部扩张提供新机会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "减少的原因之一是禁欲主义，这是震颤派基本教义之一。"
+      },
+      {
+       "block": "S0022",
+       "quote": "随着美国变得日益工业化，加之西部扩张提供了新的机会，震颤派的生活方式吸引的人数减少了"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "新生儿无法补充，老成员去世，年轻成员离开",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "禁欲主义使得群体无法通过新生儿实现人口再生。"
+      },
+      {
+       "block": "S0022",
+       "quote": "此外，老成员去世，许多年轻成员也离开了群体。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "社群严重减员，部分群体勉强维持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "有些群体还在继续维持着，但已是日薄西山，好景不再了。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述衰落原因与过程，不记各群落人数序列",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "震颤派群体盛及于1850年左右"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "衰落解释了为何震颤派未能成为美国设计的主流，其简洁美学只以物证形式留存。",
+   "questions": ""
+  }
+ ]
+}

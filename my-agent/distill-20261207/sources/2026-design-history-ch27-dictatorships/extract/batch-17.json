@@ -1,0 +1,555 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-17",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-krupp-ch27",
+   "title": "克虏伯（Krupp）",
+   "description": "德国最大武器公司，非法绕过一战后协约国武器限制，借口制造机械工具 designing 大炮，成为纳粹主要武器制造商。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克虏伯（Krupp）公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "但德国最大的武器公司克虏伯（Krupp）公司，非法地绕过限制"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "制造机械工具、大炮、坦克原型和其他武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "首先借口制造机械工具，开始在德国工厂设计大炮，接着开发了一些坦克原型和其他武器"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "古斯塔夫·克虏伯（Gustav Krupp，纳粹早期资助者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "古斯塔夫·克虏伯（Gustav Krupp）是纳粹早期的资助者，并且他的公司成为了纳粹的主要武器制造商"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与完整产品目录",
+     "state": "not_found",
+     "scope": "创立年份与产品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "德国最大的武器公司克虏伯（Krupp）公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现纳粹重整军备对德国工业的驱动。",
+   "questions": "产品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "office",
+   "role": "subject",
+   "id": "building-autobahn-ch27",
+   "title": "德国高速公路系统（Autobahn）",
+   "description": "被宣传为纳粹政府最重要国内成就，服务城市间移动、旅游观光与武器东运等多重目的；道路选择并不最优先考虑军事战略。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "德国高速公路系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "国家高速公路系统的创立促进了汽车和公路运输工具的设计的振兴"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "公路系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "国家高速公路系统的创立促进了汽车和公路运输工具的设计的振兴"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "本章未记具体路线清单",
+     "state": "not_found",
+     "scope": "路线清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "德国高速公路常被宣传为纳粹政府最重要的国内成就之一"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "方便德国城市之间的移动，促进人们参加大型集会和其他会议；有利于其他国家的游客乘坐汽车来德国旅游；路网便于将武器装备运到东边",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "首先，它方便了德国城市之间的移"
+      },
+      {
+       "block": "S0240",
+       "quote": "动，促进人们参加大型集会和其他会议；第二，有利于其他国家的游客乘坐汽车来德国旅游"
+      },
+      {
+       "block": "S0240",
+       "quote": "高速公路系统建立的另一重要原因是路网便于将武器装备运到东边"
+      }
+     ]
+    },
+    {
+     "key": "alterations",
+     "value": "学者指出道路的选择并不最优先考虑军事战略的需要，因此军事不应被视为高速公路系统建设的首要目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "然而，学者们指出，道路的选择并不最优先 考虑军事战略的需要，因此军事不应被视为高速公路系统建设的首要目的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其总里程与建设年份",
+     "state": "not_found",
+     "scope": "总里程与建设年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "国家高速公路系统的创立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是纳粹基础设施宣传与国家形象工程的代表。",
+   "questions": "总里程需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-autobahn-poster-zinner-ch27",
+   "title": "《「帝国」高速公路》海报",
+   "description": "罗伯特·兹纳 1936 年海报，采用学院派绘画风格，向外国游客展现连绵不断的高速公路让汽车从森林山脉驶向无限远方。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《“帝国”高速公路》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "德国《“帝国”高速公路》，海报，1936年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "罗伯特·兹纳（Robert Zinner）的海报，采用了一种学院派的绘画风格"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "罗伯特·兹纳（Robert Zinner）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "罗伯特·兹纳（Robert Zinner）的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "图 27.27：罗伯特·兹纳，德国《“帝国”高速公路》，海报，1936年。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "向外国游客展现连绵不断的高速公路可以让汽车从广袤的森林和山脉直接驶向无限的远方",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "向外国游客展现连绵不断的高速公路可以让汽车从广袤的森林和山脉直接驶向无限的远方（图27.27）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其印刷材料",
+     "state": "not_found",
+     "scope": "印刷材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "罗伯特·兹纳（Robert Zinner）的海报"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是图 27.27 所示海报",
+     "state": "inferred",
+     "basis": "图注所指即为该图版",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "图 27.27：罗伯特·兹纳，德国《“帝国”高速公路》，海报，1936年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其印数",
+     "state": "not_found",
+     "scope": "印数未见于本章",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "罗伯特·兹纳（Robert Zinner）的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是高速公路旅游宣传的视觉代表。",
+   "questions": "印数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-ferdinand-porsche-ch27",
+   "title": "费迪南·保时捷（Ferdinand Porsche）",
+   "description": "奥地利汽车工程师，一直有兴趣制造小型汽车，与希特勒签订合同基于早期设计制造三款原型车，1936 年 VW3 型通过检测。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ferdinand Porsche",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "费迪南·保时捷（Ferdinand Porsche, 1875—1951）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1951",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "费迪南·保时捷（Ferdinand Porsche, 1875—1951）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "奥地利汽车工程师费迪南·保时捷（Ferdinand Porsche, 1875—1951）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为希特勒制造三款原型车；1936年VW3型原型车通过检测；KdF轿车原型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "希特勒与保时捷签订了合同，请他基于早期的设计制造三款原型车"
+      },
+      {
+       "block": "S0241",
+       "quote": "1936年，VW3型原型车通过了严格的检测程序"
+      },
+      {
+       "block": "S0244",
+       "quote": "图 27.28: 费迪南·保时捷，KdF 轿车，原型，1938 年。© 大众 AG。"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "一直有兴趣制造小型交通工具；1939年更多原型被制造出来测试工厂生产能力并展示最终版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "一直有兴趣制造小型汽车的奥地利汽车工程师"
+      },
+      {
+       "block": "S0242",
+       "quote": "1939年，经过进一步的测试和改进，大众汽车的一些原型被制造出来，以测试工厂的生产能力并且展示最终版本的样子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整设计作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "费迪南·保时捷（Ferdinand Porsche, 1875—1951）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是德国国民车的技术设计者。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-volkswagen-ch27",
+   "title": "大众汽车（Volkswagen）",
+   "description": "希特勒支持生产的「德国人民车」，1936 年 VW3 原型通过检测，两年后建厂并建沃尔夫堡城；1939 年改称 KdF 轿车，后转产军用车。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "大众汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "大众汽车的一些原型被制造出来"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1936年VW3原型通过检测；两年后建厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "1936年，VW3型原型车通过了严格的检测程序"
+      },
+      {
+       "block": "S0241",
+       "quote": "两年后，建造了一家工厂生产这些汽车，这家工厂所在地也建成了一座城市，称作沃尔夫堡"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "VW3型原型车；KdF轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "1936年，VW3型原型车通过了严格的检测程序"
+      },
+      {
+       "block": "S0242",
+       "quote": "希特勒突然将车的名字改为KdF轿车"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "生产KdF轿车；战争需求超过廉价大众汽车生产需要后改产军用车；二战中被炸毁，德国投降后彻底重建才再次生产民用车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "大众工厂开始从生产KdF轿车改为生产军用车"
+      },
+      {
+       "block": "S0242",
+       "quote": "这家工厂在二战时期被炸毁，直到德国投降后，大众公司彻底重建时才开始再次"
+      },
+      {
+       "block": "S0245",
+       "quote": "生产民用车。"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "一场精心策划的运动邀请德国公众每星期投资5马克，最终购买大约1000马克（等值250美元）的汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "一场精心策划的运动被组织起来，邀请德国公众每星期投资5马克，最终购买一辆大约1000马克，等值于250美元的汽车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其年产量",
+     "state": "not_found",
+     "scope": "年产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "大众汽车的一些原型被制造出来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是纳粹「通过快乐的力量」运动与工业设计的结合。",
+   "questions": "年产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-wolfsburg-ch27",
+   "title": "沃尔夫堡",
+   "description": "大众汽车工厂所在地建成的新城，规划是 20 年代社会主义者德国城镇规划的纳粹版，混合霍华德英国花园城市原型；住宅采用斜屋顶。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "沃尔夫堡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "这家工厂所在地也建成了一座城市，称作沃尔夫堡"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "城市规划",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "这座城市的规划是20世纪20年代社会主义者的德国城镇规划的纳粹版"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "本章未记其地理坐标",
+     "state": "not_found",
+     "scope": "地理坐标未见于本章",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "这家工厂所在地也建成了一座城市，称作沃尔夫堡"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "是20世纪20年代社会主义者的德国城镇规划的纳粹版，又混合了埃比尼泽·霍华德的英国花园城市的原型；所有住宅采用斜屋顶而不是早期社会主义者设计的平屋顶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "这座城市的规划是20世纪20年代社会主义者的德国城镇规划的纳粹版，又混合了埃比尼泽·霍华德的英国花园城市的原型"
+      },
+      {
+       "block": "S0241",
+       "quote": "所有住宅采用了斜屋顶而不是早期社会主义者设计的平屋顶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其规划师与人口规模",
+     "state": "not_found",
+     "scope": "规划师与人口规模未见于本章",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "这家工厂所在地也建成了一座城市，称作沃尔夫堡"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现纳粹新城镇对社会主义与花园城市原型的改造。",
+   "questions": "规划师需另查。"
+  }
+ ]
+}

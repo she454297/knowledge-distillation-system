@@ -1,0 +1,663 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-21",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-abram-damski-ch27",
+   "title": "亚伯兰·达姆斯基（Abram Damski）",
+   "description": "在莫斯科高等艺术暨技术学院跟随罗德钦科学习，成为灯具设计专家，为《真理报》大楼设计吊灯，作品体现现代主义美学但令人想到西方产品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Abram Damski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "亚伯兰·达姆斯基（Abram Damski，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "灯具设计专家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "随后成为一名灯具设计专家"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "在莫斯科高等艺术暨技术学院跟随罗德钦科学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "他在莫斯科高等艺术暨技术学院跟随罗德钦科学习"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为《真理报》大楼设计的吊灯；一些吊灯与金属台灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "他为《真理报》大楼设计了吊灯，以伸展的曲线玻璃灯罩包裹灯泡"
+      },
+      {
+       "block": "S0296",
+       "quote": "他也设计了一些吊灯以及金属台灯"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "作品体现那时没有多少其他苏联产品所具备的现代主义美学，但令人想到柏林AEG台灯和包豪斯玛丽安·勃兰特的坎登台灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "虽然这些产品体现了那时没有多少其他苏联产品所具备的现代主义美学，但它们令人想到一些西方的产品，特别是柏林AEG公司制造的台灯和玛丽安·勃兰特在包豪斯设计的坎登台灯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整作品目录",
+     "state": "not_found",
+     "scope": "生卒年与作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "亚伯兰·达姆斯基（Abram Damski，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是苏联少数受过专业训练的工业设计师之一。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "office",
+   "role": "subject",
+   "id": "building-moscow-metro-ch27",
+   "title": "莫斯科地铁",
+   "description": "1935 年第一条线开通，几年后另两条开通，是五年计划主要成就；整合工程师、建筑师、艺术家、设计师创造站内装饰、车辆、售票设施与制服。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "莫斯科第一条地铁线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "1935 年，莫斯科第一条地铁线开通，几年后开通了另外两条"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "地铁系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "地铁的设计和建设是五年计划的主要成就"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "莫斯科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "莫斯科第一条地铁线开通"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "工程师、建筑师、艺术家、设计师等多团队；弗拉基米尔·斯藤博格（火车内饰）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "这个项目涉及工程师、建筑师、艺术家、设计师等多个团队"
+      },
+      {
+       "block": "S0297",
+       "quote": "这些装饰与结构主义舞台设计师和海报艺术家弗拉基米尔·斯藤博格（Vladimir Stenberg）设计的火车内饰形成了鲜明对比"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1935年第一条线开通；几年后另外两条开通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "1935 年，莫斯科第一条地铁线开通，几年后开通了另外两条"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "创造地铁的一切，从奢侈的站内装饰到现代风格的汽车、无数停车亭、售票柜台以及地铁职工的制服；每个展台由不同建筑师团队设计，主流风格是纪念式古典主义，昂贵站台室内包括大理石地板、装饰性外表面及艺术装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "他们创造了地铁的一切，从奢侈的站内装饰到现代风格的汽车、无数停车亭、售票柜台以及地铁职工的制服"
+      },
+      {
+       "block": "S0297",
+       "quote": "每个 展台由不同的建筑师团队设计，外观各不相同"
+      },
+      {
+       "block": "S0297",
+       "quote": "主流的风格是纪念式的古典主义，昂贵的站台室内包括大理石地板、装饰性的外表面以及其他艺术装置"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车站清单",
+     "state": "not_found",
+     "scope": "车站清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "莫斯科第一条地铁线开通"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是20世纪30年代苏联最有影响的设计项目。",
+   "questions": "车站清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-zis-ch27",
+   "title": "斯大林工厂（ZIS）",
+   "description": "莫斯科汽车集团旗下工厂，革命前即生产汽车，五年计划开始后由美国 A.J. 布兰特重建；生产 ZIS101 豪华轿车，后更名利卡查瓦工厂（ZIL）。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "斯大林工厂（ZIS）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "其中最著名的是斯大林工厂，它的汽车以“斯大林工程”的俄文首 字母缩写命名为 ZIS"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1916年革命前即开始生产汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "它从 1916 年革命前就开始生产汽车"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "生产GAZ系列与轻型卡车之外的ZIS系列豪华轿车；1933年用别克直列8缸发动机制造一系列小型汽车；ZIS101生产到1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "1933年这家工厂用别克直列8缸发动机制造了一系列小型汽车，但是它最著名的设计是ZIS101"
+      },
+      {
+       "block": "S0302",
+       "quote": "一直生产到1940年，一款修改了前面的新款取代了它"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "后来以工厂管理者伊娃·阿列克谢·利卡查瓦的名字更名为利卡查瓦工厂（ZIL）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "这家公司后来以一位工厂管理者伊娃·阿列克谢·利卡查瓦的名字更名为利卡查瓦工厂（ZIL）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "A. J. 布兰特（美国公司，重建工厂）；瓦伦丁·罗斯特考弗（Valentin Rostkov）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "直到第一个五年计划开始，一家美国公司 A. J. 布兰特重建了这家工厂"
+      },
+      {
+       "block": "S0302",
+       "quote": "1939年，后来成为成功的汽车设计师的瓦伦丁·罗斯特考弗（ValentinRostkov，生卒不详）创造了一款两座运动轿车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型目录",
+     "state": "not_found",
+     "scope": "车型目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "其中最著名的是斯大林工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联豪华轿车与国家形象车的生产基地。",
+   "questions": "车型目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-zis101-ch27",
+   "title": "ZIS101 豪华轿车",
+   "description": "1936 年正式下线的豪华轿车，灵感来自帕卡德设计，车身按空气动力学设计追随美国流线型风格，生产到 1940 年。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "ZIS101",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "但是它最著名的设计是ZIS101，一款灵感来自当时帕卡德（Packard）设计的豪华轿车，1936年正式下线"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "一款灵感来自当时帕卡德（Packard）设计的豪华轿车"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "本章未记具体设计师",
+     "state": "not_found",
+     "scope": "具体设计师未见于本章",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "ZIS101，一款灵感来自当时帕卡德（Packard）设计的豪华轿车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936年正式下线；生产到1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "1936年正式下线"
+      },
+      {
+       "block": "S0302",
+       "quote": "一直生产到1940年，一款修改了前面的新款取代了它"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "车身按照空气动力学设计，追随了美国的流线型风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "这款汽车车身按照空气动力学设计，追随了美国的流线型风格（图27.36）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料",
+     "state": "not_found",
+     "scope": "材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "ZIS101"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是图27.36所示1936年ZIS101",
+     "state": "inferred",
+     "basis": "图注所指即为该车",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "图 27.36: ZIS 101 汽车, 1936 年。© 俄新社。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "ZIS101"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联流线型汽车设计的代表。",
+   "questions": "产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-gaz-ch27",
+   "title": "高尔基汽车厂（GAZ）",
+   "description": "1929 年福特与苏联政府签订协议在下诺夫戈罗德创办，制造福特A型客车苏联版和轻型卡车；1930 年第一辆车下线，30 年代末年产 8 万至 9 万辆。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "高尔基汽车厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "这家以著名苏联作家高尔基命名的工厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1929年5月签订协议创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "1929年5月，福特汽车公司与苏联政府签订了一份协议，在下诺夫戈罗德市（Nizhni-Novgorod）创办一家新的汽车制造厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "下诺夫戈罗德市",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "在下诺夫戈罗德市（Nizhni-Novgorod）创办一家新的汽车制造厂"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "GAZ-A型车；GAZ-AA型轻型卡车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "在苏联按照工厂的名字命名为GAZ-A型车"
+      },
+      {
+       "block": "S0303",
+       "quote": "它生产的轻型卡车称为GAZ-AA型，直到20世纪50年代一直是这一类型的苏联顶级车型"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "20世纪30年代末一年能制造8万～9万辆汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "20世纪30年代末，这家工厂一年能制造8万～9万辆汽车"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "制造福特A型客车苏联版和一种轻型卡车；1930年第一辆车下线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "这家以著名苏联作家高尔基命名的工厂被设计为制造福特A型客车的苏联版和一种轻型卡车"
+      },
+      {
+       "block": "S0303",
+       "quote": "1930年第一辆车下线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型目录",
+     "state": "not_found",
+     "scope": "车型目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "这家以著名苏联作家高尔基命名的工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联大规模汽车工业化的代表。",
+   "questions": "车型目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-kharkov-tractor-ch27",
+   "title": "哈尔科夫拖拉机工厂",
+   "description": "20 世纪 30 年代初成为制造设计优良的苏联拖拉机的主要工厂，回应五年计划减少对外国装备依赖、为大型集体农场提供大马力拖拉机的需求。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "哈尔科夫拖拉机工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "20世纪30年代初哈尔科夫拖拉机工厂成为制造设计优良的苏联拖拉机的主要工厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "20世纪30年代初",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "20世纪30年代初哈尔科夫拖拉机工厂成为制造设计优良的苏联拖拉机的主要工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "制造设计优良的苏联拖拉机；减少对福特福格森等外国装备的依赖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "随着第一个五年计划的实施，政府想要减少对外国装备的依赖"
+      },
+      {
+       "block": "S0304",
+       "quote": "20世纪30年代初哈尔科夫拖拉机工厂成为制造设计优良的苏联拖拉机的主要工厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其年产量与完整型号",
+     "state": "not_found",
+     "scope": "年产量与型号未见于本章",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "哈尔科夫拖拉机工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联农业集体化机械化的核心工厂。",
+   "questions": "年产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-kolomna-locomotive-ch27",
+   "title": "科洛姆纳火车厂",
+   "description": "为多数俄国铁路提供机车的重要制造厂；革命后继续为主要火车制造厂，1937 年完成「红箭」流线型火车首辆样车。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "科洛姆纳（Kolomna）火车厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "科洛姆纳（Kolomna）火车厂是一家重要的火车制造厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "为包括莫斯科-喀山铁路在内的大多数俄国铁路提供火车机车；革命后继续作为主要火车制造厂；1937年完成「红箭」火车第一辆样车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "为包括莫斯科-喀山铁路在内的大多数俄国铁路提供火车机车"
+      },
+      {
+       "block": "S0305",
+       "quote": "革命后，科洛姆纳机车厂继续作为主要的火车制造厂"
+      },
+      {
+       "block": "S0310",
+       "quote": "力比将斯基进一步将这种流线型设计用在了他的“红箭”火车上，这款火车的第一辆样车1937年在科洛姆纳火车厂完成"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "L. 力比将斯基（Lebedyansky，火车设计师）；E. 诺尔台",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0310",
+       "quote": "Lebedyansky，生卒不详）在20世纪二三十年代，负责了一些重要的货运和客运火车的设计"
+      },
+      {
+       "block": "S0305",
+       "quote": "莫斯科-喀山铁路的主工程师E.诺尔台（E.Noltein，生卒不详）负责了许多火车设计的革新"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其年产量",
+     "state": "not_found",
+     "scope": "年产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "科洛姆纳（Kolomna）火车厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联流线型铁路技术的生产基地。",
+   "questions": "年产量需另查。"
+  }
+ ]
+}

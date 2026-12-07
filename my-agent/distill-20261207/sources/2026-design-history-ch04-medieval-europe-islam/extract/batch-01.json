@@ -1,0 +1,1208 @@
+{
+ "doc_id": "2026-design-history-ch04-medieval-europe-islam",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-medieval-ch04",
+   "title": "中世纪（中古时期）",
+   "aliases": [
+    "中古时期"
+   ],
+   "description": "欧洲历史分期术语，指 5 世纪罗马帝国衰落至 13 世纪文艺复兴开始之间的时段。本卡只记该词在来源中的所指与用法，不涉及具体年代争议。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章全部块（S0002–S0105）未见该词西文词形"
+    },
+    {
+     "key": "term_zh",
+     "value": "中世纪；中古时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "欧洲中世纪或中古时期处于5世纪罗马帝国衰落至13世纪文艺复兴开始的这段时间内"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "5 世纪罗马帝国衰落至 13 世纪文艺复兴开始之间的欧洲历史时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "欧洲中世纪或中古时期处于5世纪罗马帝国衰落至13世纪文艺复兴开始的这段时间内"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章用它指欧洲；同章另述的伊斯兰世界只给年代区间（750—1250 年为黄金时代），未并入该词",
+     "state": "inferred",
+     "basis": "该词在 S0007 只以欧洲为范围定义，S0093 述伊斯兰世界时改用「伊斯兰的黄金时代」",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "大约在750—1250年，期间被称作伊斯兰的黄金时代"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念",
+     "state": "inferred",
+     "basis": "按 ku-fields 的 term_type 分类，该词为时段概念而非材料、工艺或器物名",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "这一过渡时期的特征是丧失了对先辈伟大成就的传承"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不判定中世纪起止年代的学界争议，也不把「中世纪」当作风格名；哥特式另立风格卡",
+     "state": "inferred",
+     "basis": "来源只给了一个时段定义，未讨论分期争议，风格问题另在 S0047 处理",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "哥特式（Gothic）教堂高耸入云的尖塔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该词划定本章叙述的时段，并称这一时期在建筑、艺术、科技以及贸易方面有所成就。",
+   "questions": "来源给的是「5 世纪—13 世纪」，与常见的「5—15 世纪」分期不同，差异原因未在章内说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-craft-guild-ch04",
+   "title": "手工业行会",
+   "aliases": [
+    "行会"
+   ],
+   "description": "中世纪城镇中管控商品生产与手艺的行业组织，由大师、雇佣工与学徒构成等级。本卡只记来源所述的组织方式与作用，不含某一城市行会的全部档案。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "手工业行会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "城镇内手工业行会成为工业生产的中心"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "13 世纪完全建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "行会体系直到13世纪才被完全建立"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "城镇；1422 年伦敦设有 111 种职业群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "到了1422年，伦敦已经设立了111种不同的职业群体"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "大师（独立生产商，在自宅与工坊工作）、雇佣工（按日取酬）、10 到 12 岁学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "行会大师在这些机构中起着举足轻重的作用"
+      },
+      {
+       "block": "S0020",
+       "quote": "然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "严格管控商品生产与原材料，条例细到一英寸布条上的纺织线数",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "手工业行会严格管控着中世纪商品生产"
+      },
+      {
+       "block": "S0022",
+       "quote": "行会条例甚至会精确到一英寸布条上纺织线的数量"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "14 世纪晚期至 15 世纪早期转为大师工匠的专门组织，雇佣工几乎无法晋升",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "到14 世纪晚期和15世纪早期，行会开始发展成为大师工匠运作的专门组织"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡描述行会这一组织形态，不代替某一城市行会的章程；行会与庄园、修道院工坊的界限另见本章前段",
+     "state": "inferred",
+     "basis": "来源把行会与庄园、修道院并列为三种手工活动场所，未给单一城市的完整档案",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "修道院工坊中常见铁匠、锁匠及手工具制造者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源认为行会为手艺人提供了新的社会身份与更高酬金，同时其规章限制了创新空间，是中世纪经济停滞的一种解释。",
+   "questions": "行会条例对创新的限制程度，来源只给判断，未给具体被拒的发明案例。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-horse-collar-ch04",
+   "title": "马匹颈圈",
+   "aliases": [
+    "胸部颈圈马具"
+   ],
+   "description": "套在马颈上、使马能以全部力气拖拉重负的挽具。本卡描述该器物类型与其牵引效果，不是某一件出土马具。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "马具（颈圈）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "而马匹使用的是颈圈，不会像之前的挽具一样因被扼住喉咙而影响呼吸"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章 S0013–S0014 述其形制与效果，未写材料"
+    },
+    {
+     "key": "design_date",
+     "value": "8 世纪引入欧洲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "第一款胸部颈圈马具于8世纪被引入欧洲"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "避开扼喉，使马能使用全部力气拖拉；拖力增至此前公牛的三到四倍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "颈圈是马具的最终形态，它可以让马匹使用全部力气拖拉重负"
+      },
+      {
+       "block": "S0013",
+       "quote": "这一设计使得役畜的拖力增长到此前公牛拖力的三到四倍"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "挽马牵引犁具或二轮车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "公牛需要通过木质牛轭同二轮车或犁具结合在一起"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述的是「马匹颈圈」这一器物类型，不指任何一件具体实物；来源未给尺寸与存世实例",
+     "state": "inferred",
+     "basis": "来源只述形制与牵引效果，未提具体藏品",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "马匹颈圈最早起源于中国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记颈圈，不记马蹄铁与马镫；后两者在本章另段叙述",
+     "state": "inferred",
+     "basis": "来源在相邻段落分别叙述颈圈、马蹄铁与马镫，属不同器物",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "另一项改善马匹作为役畜效率的发明便是马蹄铁"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把颈圈列为提高役畜效率的关键设计，并称其起源于中国、8 世纪传入欧洲。",
+   "questions": "「拖力增至三到四倍」是实验数据还是估算，来源未交代。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-heavy-plough-ch04",
+   "title": "重轮犁",
+   "aliases": [
+    "重型轮铧犁"
+   ],
+   "description": "带铁制刀刃、需畜力牵引、可翻垦欧洲厚实土壤的犁具。本卡描述该农具类型，不指某一件实物。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "犁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "农民充分利用了新型农具，特别是重轮犁"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁制刀刃；地中海耕犁为木齿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "重型轮铧犁的铁制刀刃取代了地中海耕犁的木齿"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "开垦欧洲厚实的土壤，提高轮作次数与土地生产力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "它与地中海的轻型农具不同，能够开垦欧洲厚实的土壤"
+      },
+      {
+       "block": "S0013",
+       "quote": "设计了提高轮作次数的农业系统，这有利于提高土地的生产力"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0017–S0018 明言发明者与设计者无从知晓"
+    },
+    {
+     "key": "design_date",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章只称「中世纪」，未给具体年代"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述犁具类型，不指某一件存世农具；来源未给尺寸与图版编号",
+     "state": "inferred",
+     "basis": "来源只述形制与牵引方式，未提具体实物",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "谁设计了这些新型农用工具？它们的发明者或设计者都无从知晓"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记重轮犁本身，不含牛轭、颈圈等挽具；挽具另立马匹颈圈卡",
+     "state": "inferred",
+     "basis": "来源把犁具与挽具分述，属不同器物",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "新型犁具仍需畜力拉动，它们最初由八头公牛拖动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把铁制农具与轮作制并列为中世纪农业生产力提高的技术条件。",
+   "questions": "重轮犁在欧洲各地出现的时间差，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-eyeglasses-ch04",
+   "title": "眼镜",
+   "aliases": [],
+   "description": "以光学为基础、由镜架与镜片构成并架于鼻梁的助视器物。本卡描述这一设计类型，不是某一件存世眼镜。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "眼镜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "中世纪最重要的一项发明是眼镜，它的设计基础是光学"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "凸透镜或水晶石；金属框架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "两片凸透镜或水晶石都由金属框架包绕"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1286 年左右在意大利比萨已十分常见",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "1286年左右，眼镜在意大利比萨已十分常见"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以光学为设计基础；发明的核心在镜架而非镜片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这项发明的核心是镜架而非镜片"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "两片镜片由薄金属拱连接，置于鼻梁上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "并由一个薄薄的金属拱连接起来放置于鼻梁上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0044 明言发明者无从知晓"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述眼镜这一设计类型，不指 1352 年图像中红衣主教休所戴的那一副",
+     "state": "inferred",
+     "basis": "来源把「第一张佩戴眼镜的图像」与器物本身分开叙述",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "第一张人们佩戴眼镜的图像出现于1352年，图像表现的是普罗旺斯红衣主教休（Hugh）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不追溯透镜研磨技术，也不把「眼镜」与后来的验光制度混为一谈",
+     "state": "inferred",
+     "basis": "来源只述形制、年代与图像证据，未及验光制度",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "中世纪最重要的一项发明是眼镜"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把眼镜列为新型消费品，并称商人通过制造这类商品推动新式发明的市场化。",
+   "questions": "镜片度数、磨制工艺与售价，来源均未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-mechanical-clock-ch04",
+   "title": "机械钟",
+   "aliases": [
+    "时钟"
+   ],
+   "description": "以机械装置计量并显示时间的器物。本卡只记来源转述的年代与意义，不涉及钟表机构的技术细节。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "时钟（机械钟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "刘易斯·芒福德认为时钟是中世纪后期的重大发明"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "13 世纪晚期有机械钟表记录；1370 年巴黎制成现代时钟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "时间可量化，使非连续时段内的体力劳动可商品化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "时间的可量化，因此有利于非连续时段内体力劳动的商品化"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0011 只述年代与意义，未写材料"
+    },
+    {
+     "key": "designers",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0011 未提制作者"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述机械钟这一器物类型，不指 1370 年巴黎那一台具体时钟",
+     "state": "inferred",
+     "basis": "来源以该台时钟为年代标志，未描述其形制",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "现代时钟则于1370年在巴黎制作完成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记芒福德的转述，不核钟表擒纵机构的技术史",
+     "state": "inferred",
+     "basis": "来源全段为转述芒福德观点，未给一手技术描述",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "芒福德写道，时间的可量化，因此有利于非连续时段内体力劳动的商品化"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源借芒福德之说，把时钟的可量化时间与资本主义劳动商品化联系起来。",
+   "questions": "13 世纪晚期「记录」的实物或文献形态，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-gothic-ch04",
+   "title": "哥特式（Gothic）",
+   "aliases": [],
+   "description": "12 世纪起持续一百五十余年的教堂建筑风格，以尖塔、雕像外墙与高大内部空间为特征。本卡只记建筑风格，不含后世哥特复兴。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "哥特式（Gothic）教堂高耸入云的尖塔"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "12 世纪起，持续 150 年以上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "最早始于12世纪，持续时间超过150年"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "高耸尖塔；外墙雕刻圣徒肖像；令人惊叹的内部空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "法国：巴黎圣母院、沙特尔大教堂、鲁昂大教堂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）"
+      }
+     ]
+    },
+    {
+     "key": "key_objects",
+     "value": "上述三座大教堂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这一时期建造的大教堂包括巴黎圣母院"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "教堂建筑黄金时代亦称「教堂的十字军东征」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "有时亦称为“教堂的十字军东征”（cathedral crusade）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记 12 世纪起的教堂建筑，不含 19 世纪哥特复兴；普金、莫里斯、格罗皮乌斯只是受其启发者",
+     "state": "inferred",
+     "basis": "来源把后世建筑师的影响另段叙述（S0049–S0050），与风格本身分开",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "大教堂的建造为后世建筑师及设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其「无一不展现了真正的中世纪美学」，并把教堂视为匠人协作的典范。",
+   "questions": "哥特式与罗马式建筑的过渡关系，本章未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "assembly",
+   "role": "subject",
+   "id": "procedure-cathedral-workshop-ch04",
+   "title": "大教堂的设计与施工组织",
+   "aliases": [
+    "教堂建造的分工与放样"
+   ],
+   "description": "按技艺等级组织团队、在绘图室与石灰地面上足尺放样、再以木模板控制石作的大教堂建造流程。本卡只记组织与放样环节，不含具体某座教堂的施工记录。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "组织设计团队并按足尺图样加工石构件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "教堂的设计团队按等级高低进行组织，建筑师位于最高等级"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "使石刻部件与设计图样一致，并把多种技艺纳入同一建造过程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "随后木匠按照原绘画尺寸制作木质模板，用于石刻部件"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "绘图室方案；覆盖石灰的地板；木材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "建筑师在绘图室绘制建筑方案，屋内地板由石灰覆盖"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "建筑师绘图→在石灰地面上绘制拱顶或部件足尺图→木匠按原尺寸制模板→石匠依模板刻石",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "建筑师可在此之上绘制拱顶的某一部分或其他的建筑部件"
+      },
+      {
+       "block": "S0048",
+       "quote": "随后木匠按照原绘画尺寸制作木质模板，用于石刻部件"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "按图制成的石刻部件与建筑实体",
+     "state": "inferred",
+     "basis": "来源所述步骤止于模板与石刻，成品即建筑部件",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "用于石刻部件"
+      }
+     ]
+    },
+    {
+     "key": "division_of_labour",
+     "value": "建筑师、雕刻家、泥瓦匠与石匠、设计师与彩色玻璃匠、木匠与木工、建筑工与凿石匠、粉刷匠、搬运工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "接下来是雕刻家、泥瓦匠和石匠、设计师和彩色玻璃匠"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记组织与放样，不记某座教堂的建造年代与造价；建筑草稿多未流传，仅存于维拉尔绘画集等二手形式",
+     "state": "inferred",
+     "basis": "来源明言建筑草稿无法流传下来，另立绘画集卡",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源认为这套管理技巧对后世大型项目设计团队的管理有重要贡献，格罗皮乌斯把教堂视作匠人合作的典范。",
+   "questions": "各工种的人数、工期与报酬，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "archive",
+   "sub_type": "drawing",
+   "role": "subject",
+   "id": "archive-villard-portfolio-ch04",
+   "title": "维拉尔·德·奥内库尔绘画集",
+   "aliases": [],
+   "description": "13 世纪艺术家维拉尔·德·奥内库尔的素描与图集，含建筑图、装饰、家具与机械装置。本卡描述这部图集的内容与性质，不含其现存摹本的版本谱系。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0051 只称「绘画集」，未给原题"
+    },
+    {
+     "key": "doc_type",
+     "value": "图集（素描与图纸）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集"
+      }
+     ]
+    },
+    {
+     "key": "creators",
+     "value": "维拉尔·德·奥内库尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集"
+      }
+     ]
+    },
+    {
+     "key": "content_summary",
+     "value": "建筑平面图、立面图、装饰物、教会雕刻品、家具设计、机械装置；动物、鸟类、昆虫与人像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "13 世纪（作者约 1200—1250 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）"
+      }
+     ]
+    },
+    {
+     "key": "related_objects",
+     "value": "教堂内装置图纸（如诵读福音书时头部转向执事的机械鹰）、升降重物的机器、永动机设想",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "为安装在教堂内的装置绘制图纸"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记图集内容，不把它当作已建成建筑的施工图；来源明言建筑草稿多未流传",
+     "state": "inferred",
+     "basis": "来源称建筑草稿无法流传，图集是「其他形式」的保存",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "但其中一些以其他形式得以保存"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明中世纪已有跨建筑、机械与艺术的好奇心，并称他「并不是所处时代的典型代表」。",
+   "questions": "图集现存几种摹本、藏于何处，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-roger-bacon-ch04",
+   "title": "罗吉尔·培根（Roger Bacon）",
+   "aliases": [
+    "Roger Bacon"
+   ],
+   "description": "13 世纪英国哲学家与方济会修士，著有《论艺术和自然界的秘密以及论魔法荒诞的信》，其中预见了多种未来机器。本卡只记本章所述其人其书。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Roger Bacon",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "罗吉尔·培根（Roger Bacon，约1214—1294年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 1214—1294 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "罗吉尔·培根（Roger Bacon，约1214—1294年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "哲学家；方济会修士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "英国哲学家和方济会修士罗吉尔·培根"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《论艺术和自然界的秘密以及论魔法荒诞的信》（1250 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "1250年培根发表了他的论著《论艺术和自然界的秘密以及论魔法荒诞的信》"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "罗伯特·格罗斯泰斯特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "很多学者认为他的知识主要来自书本，而非他所提倡的「科学方法」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "很多学者认为培根是从书本中获得了大量知识，而非通过他所提倡的“科学方法”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记本章对他的叙述，不评估其预言的技术可行性；同时代维拉尔另立卡",
+     "state": "inferred",
+     "basis": "来源将他与维拉尔并列为「预见新发明」的例子，属两人两卡",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "相比之下，艺术家维拉尔·德·奥内库尔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他作为中世纪「在尚不存在的科技基础上预见新发明」的代表。",
+   "questions": "他预见的潜水设备、飞行机器是否有草图存世，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "archive",
+   "sub_type": "manuscript",
+   "role": "subject",
+   "id": "archive-book-of-kells-ch04",
+   "title": "《凯尔经》",
+   "aliases": [],
+   "description": "8 世纪可能编于苏格兰爱奥那岛修道院的福音书彩饰手抄本，后传入凯尔斯修道院。本卡只记本章所述其制作地与装饰特征。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0057 只给中文名《凯尔经》，未给原题"
+    },
+    {
+     "key": "doc_type",
+     "value": "彩饰手抄本（福音书）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "令人印象最为深刻的一本图书是《凯尔经》"
+      }
+     ]
+    },
+    {
+     "key": "creators",
+     "value": "爱奥那岛修道院修士（具体抄写员与饰稿员未具名）",
+     "state": "inferred",
+     "basis": "来源称该书在修道院编撰完成，未具名作者",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成"
+      }
+     ]
+    },
+    {
+     "key": "content_summary",
+     "value": "福音书；马太福音 Chi Rho Iota 一页以复杂大写字母为特色，大写字母与插图结合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这本福音书介绍马太福音的Chi Rho Iota那页，以复杂且精巧的大写字母为特色"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "可能为 8 世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成"
+      }
+     ]
+    },
+    {
+     "key": "place_of_origin",
+     "value": "苏格兰爱奥那岛修道院；一个世纪后传入凯尔斯修道院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "并于一个世纪后传入凯尔斯的爱尔兰修道院"
+      }
+     ]
+    },
+    {
+     "key": "holding_institution",
+     "value": "凯尔斯修道院（据传入记载）",
+     "state": "inferred",
+     "basis": "来源只述其传入凯尔斯修道院，未述今藏机构",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "传入凯尔斯的爱尔兰修道院"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记本章所述制作地与装饰，不涉及该书的分卷、摹本与今藏编号",
+     "state": "inferred",
+     "basis": "来源未给版本与藏品信息",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为中世纪早期最突出的艺术表达案例，并称凯尔特福音书的饰稿员在此达到艺术顶峰。",
+   "questions": "该书是否一人或多人完成、历时多久，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-books-of-hours-ch04",
+   "title": "《祈祷书》（Books of Hours）",
+   "aliases": [
+    "时祷书"
+   ],
+   "description": "13 世纪晚期起流行的私人祷告书，含每日诵读的经文、祷告词与圣徒日历。本卡描述这一出版物类型，不指某一部具体抄本。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Books of Hours",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "被称为《祈祷书》（Books of Hours）的私人祷告书变得越来越受欢迎"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书（祷告书）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "私人祷告书变得越来越受欢迎"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "13 世纪晚期起流行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "13世纪晚期开始，随着个人读写能力的提升和财富的增加"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "每日每时诵读的宗教文章、祷告词、圣徒日历",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "这些 祷告书包含每日每时诵读的宗教文章、祷告词以及圣徒日历"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "有读写能力且有余财的个人（私人使用）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "随着个人读写能力的提升和财富的增加"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡描述《祈祷书》这一类型，不指《贝里公爵的豪华时祷书》那一部；后者在本章另段详述",
+     "state": "inferred",
+     "basis": "来源以《贝里公爵的豪华时祷书》为实例另段详述",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源认为这类书的流行使书写编辑室出现在修道院之外。",
+   "questions": "《祈祷书》的定价与抄写批量，来源未给。"
+  }
+ ],
+ "mentions": [
+  {
+   "surface": "西多会（Cistercian order）",
+   "block": "S0010",
+   "reason": "a1 存疑：来源只说 12 世纪因采用机械装置组合而声名远播，未给具体装置与制度，暂不建卡"
+  },
+  {
+   "surface": "维京人（Vikings）",
+   "block": "S0008",
+   "reason": "a4 不符：本章只把战船形制作为族群活动背景，未把维京人作为设计角色陈述"
+  },
+  {
+   "surface": "本笃会（Benedictine order）",
+   "block": "S0010",
+   "reason": "a1 为假：只提其对劳作与冥想的兼容态度，无器物或制度陈述"
+  }
+ ]
+}

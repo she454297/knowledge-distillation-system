@@ -1,0 +1,4269 @@
+{
+ "meta": {
+  "generated": "2026-12-03 22:34",
+  "cards": 108,
+  "topics": 15,
+  "programs": 1,
+  "formal": 0,
+  "primary": 106,
+  "aux": 1,
+  "division": 4,
+  "cocite": 11,
+  "unmounted": 2,
+  "types": {
+   "culture": 17,
+   "idea": 24,
+   "institution": 1,
+   "person": 3,
+   "procedure": 10,
+   "publication": 2,
+   "term": 29,
+   "work": 22
+  },
+  "docs": {
+   "2026-design-history-ch01-prehistory": 35,
+   "2026-design-history-ch02-early-civilization": 71,
+   "2026-design-history-ch03-medieval": 2
+  },
+  "chapters": [
+   {
+    "no": 1,
+    "code": "ch01",
+    "name": "第 1 章 史前时代",
+    "doc": "2026-design-history-ch01-prehistory",
+    "cards": 35,
+    "topics": 5
+   },
+   {
+    "no": 2,
+    "code": "ch02",
+    "name": "第 2 章 早期文明",
+    "doc": "2026-design-history-ch02-early-civilization",
+    "cards": 71,
+    "topics": 9
+   },
+   {
+    "no": 3,
+    "code": "ch03",
+    "name": "第 3 章 中世纪",
+    "doc": "2026-design-history-ch03-medieval",
+    "cards": 2,
+    "topics": 1
+   }
+  ],
+  "inferred_chapters": [
+   {
+    "doc": "2026-design-history-ch03-medieval",
+    "name": "第 3 章 中世纪",
+    "why": "书目表未登记该 doc_id"
+   }
+  ],
+  "cards_without_doc": []
+ },
+ "nodes": [
+  {
+   "id": "program-root",
+   "kind": "program",
+   "label": "设计史知识体系",
+   "sub_label": "《世界设计史》第 1 卷 · 史前时代至一战",
+   "count": 108
+  },
+  {
+   "id": "topic-ch01-01",
+   "kind": "topic",
+   "label": "简介",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "range": "S0003–S0009",
+   "doc": "2026-design-history-ch01-prehistory",
+   "primary_count": 5,
+   "aux_count": 0,
+   "types": {
+    "idea": 1,
+    "term": 4
+   }
+  },
+  {
+   "id": "topic-ch01-02",
+   "kind": "topic",
+   "label": "语言的发端",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "range": "S0010–S0013",
+   "doc": "2026-design-history-ch01-prehistory",
+   "primary_count": 2,
+   "aux_count": 0,
+   "types": {
+    "idea": 1,
+    "term": 1
+   }
+  },
+  {
+   "id": "topic-ch01-03",
+   "kind": "topic",
+   "label": "石器时代的迁徙",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "range": "S0014–S0016",
+   "doc": "2026-design-history-ch01-prehistory",
+   "primary_count": 3,
+   "aux_count": 0,
+   "types": {
+    "idea": 3
+   }
+  },
+  {
+   "id": "topic-ch01-04",
+   "kind": "topic",
+   "label": "最早的工具",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "range": "S0017–S0047",
+   "doc": "2026-design-history-ch01-prehistory",
+   "primary_count": 21,
+   "aux_count": 0,
+   "types": {
+    "culture": 3,
+    "idea": 2,
+    "person": 3,
+    "procedure": 3,
+    "term": 5,
+    "work": 5
+   }
+  },
+  {
+   "id": "topic-ch01-05",
+   "kind": "topic",
+   "label": "洞穴和岩石绘画",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "range": "S0048–S0052",
+   "doc": "2026-design-history-ch01-prehistory",
+   "primary_count": 2,
+   "aux_count": 0,
+   "types": {
+    "idea": 1,
+    "term": 1
+   }
+  },
+  {
+   "id": "topic-ch02-01",
+   "kind": "topic",
+   "label": "简介",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0003–S0004",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 1,
+   "aux_count": 0,
+   "types": {
+    "idea": 1
+   }
+  },
+  {
+   "id": "topic-ch02-02",
+   "kind": "topic",
+   "label": "美索不达米亚",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0005–S0040",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 20,
+   "aux_count": 0,
+   "types": {
+    "culture": 2,
+    "idea": 3,
+    "procedure": 3,
+    "term": 6,
+    "work": 6
+   }
+  },
+  {
+   "id": "topic-ch02-03",
+   "kind": "topic",
+   "label": "腓尼基",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0041–S0054",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 6,
+   "aux_count": 0,
+   "types": {
+    "culture": 1,
+    "idea": 1,
+    "term": 1,
+    "work": 3
+   }
+  },
+  {
+   "id": "topic-ch02-04",
+   "kind": "topic",
+   "label": "埃及",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0055–S0073",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 11,
+   "aux_count": 0,
+   "types": {
+    "idea": 2,
+    "institution": 1,
+    "procedure": 2,
+    "publication": 1,
+    "term": 2,
+    "work": 3
+   }
+  },
+  {
+   "id": "topic-ch02-05",
+   "kind": "topic",
+   "label": "爱琴海文明",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0074–S0079",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 5,
+   "aux_count": 0,
+   "types": {
+    "culture": 1,
+    "term": 2,
+    "work": 2
+   }
+  },
+  {
+   "id": "topic-ch02-06",
+   "kind": "topic",
+   "label": "印度河流域文明",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0080–S0092",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 5,
+   "aux_count": 0,
+   "types": {
+    "culture": 1,
+    "idea": 1,
+    "term": 1,
+    "work": 2
+   }
+  },
+  {
+   "id": "topic-ch02-07",
+   "kind": "topic",
+   "label": "中国",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0093–S0116",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 16,
+   "aux_count": 0,
+   "types": {
+    "culture": 5,
+    "idea": 2,
+    "procedure": 2,
+    "publication": 1,
+    "term": 5,
+    "work": 1
+   }
+  },
+  {
+   "id": "topic-ch02-08",
+   "kind": "topic",
+   "label": "中国汉字",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0117–S0118",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 1,
+   "aux_count": 1,
+   "types": {
+    "term": 1
+   }
+  },
+  {
+   "id": "topic-ch02-09",
+   "kind": "topic",
+   "label": "其他早期文化",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "range": "S0119–S0127",
+   "doc": "2026-design-history-ch02-early-civilization",
+   "primary_count": 6,
+   "aux_count": 0,
+   "types": {
+    "culture": 4,
+    "idea": 2
+   }
+  },
+  {
+   "id": "topic-ch03-02",
+   "kind": "topic",
+   "label": "中世纪",
+   "chapter": "ch03",
+   "chapter_no": 3,
+   "chapter_name": "第 3 章 中世纪",
+   "range": "S0003–S0005",
+   "doc": "2026-design-history-ch03-medieval",
+   "primary_count": 2,
+   "aux_count": 0,
+   "types": {
+    "idea": 2
+   }
+  },
+  {
+   "id": "culture-acheulean-ch01",
+   "kind": "ku",
+   "label": "阿舍利文化（Acheulean）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0020",
+    "S0021",
+    "S0022",
+    "S0029"
+   ],
+   "desc": "奥杜韦工具之后的新式石器文化，与「Mode 2」相关，以心形、锥形、卵形手斧为代表，石料两端对称处理。2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档；迁入时补得一处原词：本章 S0020 已出现「阿舍利（Acheulean）」，原卡记 `term_original` 为「无值」，属漏引。卡片只记录本章给出的陈述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [
+    "Acheulean",
+    "Mode 2",
+    "阿舍利工具"
+   ],
+   "path": "cards/culture/culture-acheulean-ch01.md",
+   "section_counts": {
+    "最早的工具": 4
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-aurignacian-ch01",
+   "kind": "ku",
+   "label": "奥瑞纳文化（Aurignacian）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0031",
+    "S0034"
+   ],
+   "desc": "与「Mode 4」工具相关、分布于欧洲与西南亚的旧石器时代晚期文化，以精制岩心打制的长火石刀、骨角工具与身体装饰为代表，由这一时期迁入欧洲的智人制造。2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档：四条判据（命名、年代、分布、器物组合）本章全部给足。卡片只记录本章给出的陈述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [
+    "Aurignacian",
+    "Mode 4",
+    "奥瑞纳期"
+   ],
+   "path": "cards/culture/culture-aurignacian-ch01.md",
+   "section_counts": {
+    "最早的工具": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-dawenkou-ch02",
+   "kind": "ku",
+   "label": "大汶口文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0096"
+   ],
+   "desc": "公元前 4100 至公元前 2600 年的黄河下游新石器文化，以白黏土制三足大口陶器（来源记作「Lou」）著称，很可能用于仪式；遗址另出绿松石、玉与象牙制品。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Dawenkou"
+   ],
+   "path": "cards/culture/culture-dawenkou-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-erligang-ch02",
+   "kind": "ku",
+   "label": "二里岗文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0100"
+   ],
+   "desc": "公元前 1600 至公元前 1400 年的青铜时代文化，青铜铸造延续二里头并受其风格与技艺影响；器型比二里头更为统一、使用更广泛，大型青铜工坊与骨制品、陶器工坊均位于城墙之外。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Erligang"
+   ],
+   "path": "cards/culture/culture-erligang-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-erlitou-ch02",
+   "kind": "ku",
+   "label": "二里头文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0098",
+    "S0099",
+    "S0100"
+   ],
+   "desc": "公元前 2000 至公元前 1500 年间的早期青铜时代社会，位于华中北部黄河附近；发掘揭示带围墙的中央宫殿与有序城市结构，道路留有车轮痕迹，并发现早期漆器与青铜工坊。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "Erlitou"
+   ],
+   "path": "cards/culture/culture-erlitou-ch02.md",
+   "section_counts": {
+    "中国": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-european-bronze-age-ch02",
+   "kind": "ku",
+   "label": "欧洲青铜时代",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-09",
+   "primary_label": "其他早期文化",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0126"
+   ],
+   "desc": "以工具发展为代表的欧洲青铜时代：英国约公元前 2100 至公元前 700 年；康沃尔是西欧陶罐产地，北威尔士为铜矿开采要地；埃斯勒姆发现最大青铜器宝库；斯堪的纳维亚无铜锡资源、依靠进口，发展出丰富的装饰语汇。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "英国青铜时代",
+    "斯堪的纳维亚青铜时代"
+   ],
+   "path": "cards/culture/culture-european-bronze-age-ch02.md",
+   "section_counts": {
+    "其他早期文化": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-harappan-ch02",
+   "kind": "ku",
+   "label": "印度河流域文明（哈拉帕文化）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-06",
+   "primary_label": "印度河流域文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0081",
+    "S0082",
+    "S0083",
+    "S0085",
+    "S0087",
+    "S0088",
+    "S0092"
+   ],
+   "desc": "公元前 2700 年至公元前 1500 年繁荣于印度河流域（今巴基斯坦东部与印度东北部）的早期文明，以摩亨佐达罗、哈拉帕、昌胡达罗等城市、街道路网的规划、小型印模与尚未破译的文字为特征。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "Harappan",
+    "印度河流域文明"
+   ],
+   "path": "cards/culture/culture-harappan-ch02.md",
+   "section_counts": {
+    "印度河流域文明": 7
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-jomon-ch02",
+   "kind": "ku",
+   "label": "绳文文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-09",
+   "primary_label": "其他早期文化",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0120"
+   ],
+   "desc": "约公元前 14000 至公元前 300 年定居于今日本的绳文文化；以贮存与烹饪用的陶器著称，纹样由细绳按压黏土坯形成，陶罐保持方正外形而边缘出现不寻常表现。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "绳文人",
+    "Jomon"
+   ],
+   "path": "cards/culture/culture-jomon-ch02.md",
+   "section_counts": {
+    "其他早期文化": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-longshan-ch02",
+   "kind": "ku",
+   "label": "龙山文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0096",
+    "S0097"
+   ],
+   "desc": "公元前 3000 至公元前 1900 年的黄河流域最晚新石器文化，特征是附有夯实土墙与护城河的城市；以磨光薄壁黑陶（带优雅长柄）著称，并以饲养驯化桑蚕生产丝绸。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "Longshan"
+   ],
+   "path": "cards/culture/culture-longshan-ch02.md",
+   "section_counts": {
+    "中国": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-minoan-ch02",
+   "kind": "ku",
+   "label": "克里特文明（弥诺斯文明）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-05",
+   "primary_label": "爱琴海文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0075",
+    "S0076",
+    "S0079"
+   ],
+   "desc": "公元前 3000 年至公元前 1400 年的克里特岛文化，得名于弥诺斯王，宫殿位于克诺索斯；以石材礼器、卡马瑞斯陶罐、硬石印章与线形文字 A 著称。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "米诺斯文明",
+    "Crete",
+    "Minoan"
+   ],
+   "path": "cards/culture/culture-minoan-ch02.md",
+   "section_counts": {
+    "爱琴海文明": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-oldowan-ch01",
+   "kind": "ku",
+   "label": "奥杜韦文化（Oldowan）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0019",
+    "S0020",
+    "S0021",
+    "S0026"
+   ],
+   "desc": "以坦桑尼亚奥杜韦峡谷命名的旧石器时代早期石器文化，在东非繁盛后传播到南非，南亚、西南亚与欧洲多地亦有发现。由本章 2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档：本章给足了命名、分布与器物组合三条，年代只给一端，逐条见 `reports/type-migration-ch01.md`。卡片只记录本章给出的陈述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 11,
+   "aliases": [
+    "Oldowan",
+    "Mode 1",
+    "奥杜韦"
+   ],
+   "path": "cards/culture/culture-oldowan-ch01.md",
+   "section_counts": {
+    "最早的工具": 4
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-olmec-ch02",
+   "kind": "ku",
+   "label": "奥尔梅克文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-09",
+   "primary_label": "其他早期文化",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0121"
+   ],
+   "desc": "起源于约公元前 1400 年的中美洲文化，以玉、黑曜石与磁铁矿制成的奢侈手工艺品闻名；来源称其可能是西半球首个发明文字系统者，并可能是长历法的创造者。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Olmec"
+   ],
+   "path": "cards/culture/culture-olmec-ch02.md",
+   "section_counts": {
+    "其他早期文化": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-phoenician-ch02",
+   "kind": "ku",
+   "label": "腓尼基人（Phoenicians）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "tradition",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-03",
+   "primary_label": "腓尼基",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0042",
+    "S0045",
+    "S0054"
+   ],
+   "desc": "定居于新月沃地西部（今黎巴嫩及叙利亚、以色列部分地区）的航海贸易族群，约公元前 1550 年起活跃，文化高峰在公元前 1200 年至公元前 800 年；以造船、紫色印染、金属与象牙加工、字母文字著称。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [
+    "Phoenicians",
+    "腓尼基"
+   ],
+   "path": "cards/culture/culture-phoenician-ch02.md",
+   "section_counts": {
+    "腓尼基": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-ubaid-ch02",
+   "kind": "ku",
+   "label": "奥贝德文化（Ubaid）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0007",
+    "S0008",
+    "S0013"
+   ],
+   "desc": "美索不达米亚南部早于苏美尔的聚居文化，约公元前 5300 年至公元前 4000 年，以全年性农业、多行业手工业、贸易网络与彩陶为特征。卡片只记录来源的陈述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "奥贝德文明",
+    "Ubaid"
+   ],
+   "path": "cards/culture/culture-ubaid-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-urnfield-ch02",
+   "kind": "ku",
+   "label": "瓮棺文化（Urnfield，来源记作 Umfield）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-09",
+   "primary_label": "其他早期文化",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0127"
+   ],
+   "desc": "约公元前 1300 至公元前 750 年、从匈牙利西部延伸到法国东部的文化；其金属器具分布比陶器更广，包含战车与带轮辐或碟形轮的丧葬马车，并影响了斯堪的纳维亚的装饰倾向。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "Umfield",
+    "Urnfield",
+    "瓮棺文化"
+   ],
+   "path": "cards/culture/culture-urnfield-ch02.md",
+   "section_counts": {
+    "其他早期文化": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-uruk-ch02",
+   "kind": "ku",
+   "label": "乌鲁克文化（Uruk）",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0015",
+    "S0017",
+    "S0018"
+   ],
+   "desc": "约公元前 4000 年至公元前 3100 年的美索不达米亚南部文化，与早期苏美尔文明重叠，以阶层分明的城市、城邦体制与制陶快轮为特征。卡片只记录来源的陈述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "Uruk"
+   ],
+   "path": "cards/culture/culture-uruk-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "culture-yangshao-ch02",
+   "kind": "ku",
+   "label": "仰韶文化",
+   "type": "culture",
+   "type_zh": "文化",
+   "sub_type": "archaeological_culture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0094",
+    "S0095"
+   ],
+   "desc": "公元前 5200 至公元前 3000 年兴盛于黄河沿岸的定居农耕文化；以骨制工具与抛光石料、专业化制陶区、模制与泥条盘筑成形的彩绘陶器为特征，半坡村落为其代表遗址。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "Yangshao"
+   ],
+   "path": "cards/culture/culture-yangshao-ch02.md",
+   "section_counts": {
+    "中国": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-african-iron-origin-dispute-ch02-ch03",
+   "kind": "ku",
+   "label": "非洲冶铁起源的两种解释",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch03",
+   "chapter_no": 3,
+   "chapter_name": "第 3 章 中世纪",
+   "primary": "topic-ch03-02",
+   "primary_label": "中世纪",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0003"
+   ],
+   "desc": "本章记录的争议：学界普遍认为非洲直接从石器时代跨越到铁器时代，但冶铁技术是本土发展还是外来传入（可能经腓尼基人传至迦太基再沿海路扩散）没有一致意见；尼日尔发现公元前 1500 年的铜铁制品，而熔炉仅可追溯至公元前 800 年。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-african-iron-origin-dispute-ch02-ch03.md",
+   "section_counts": {
+    "中世纪": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-african-iron-origin-dispute-ch02",
+   "kind": "ku",
+   "label": "非洲冶铁起源的两种解释",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-09",
+   "primary_label": "其他早期文化",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0123",
+    "S0124"
+   ],
+   "desc": "本章记录的争议：学界普遍认为非洲直接从石器时代跨越到铁器时代，但冶铁技术是本土发展还是外来传入（可能经腓尼基人传至迦太基再沿海路扩散）没有一致意见；尼日尔发现公元前 1500 年的铜铁制品，而熔炉仅可追溯至公元前 800 年。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-african-iron-origin-dispute-ch02.md",
+   "section_counts": {
+    "其他早期文化": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-banpo-marks-dispute-ch02-ch03",
+   "kind": "ku",
+   "label": "半坡陶器符号是否为早期汉字",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch03",
+   "chapter_no": 3,
+   "chapter_name": "第 3 章 中世纪",
+   "primary": "topic-ch03-02",
+   "primary_label": "中世纪",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0004"
+   ],
+   "desc": "本章记录的争议：半坡等仰韶文化陶器碗边上的抽象符号曾被认为可能是早期汉字的例证，但这一说法引发强烈质疑——有学者认为是部落图腾或陶器工匠的身份标志，也可能纯属装饰；同类符号亦见于姜寨等地。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-banpo-marks-dispute-ch02-ch03.md",
+   "section_counts": {
+    "中世纪": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-banpo-marks-dispute-ch02",
+   "kind": "ku",
+   "label": "半坡陶器符号是否为早期汉字",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0095"
+   ],
+   "desc": "本章记录的争议：半坡等仰韶文化陶器碗边上的抽象符号曾被认为可能是早期汉字的例证，但这一说法引发强烈质疑——有学者认为是部落图腾或陶器工匠的身份标志，也可能纯属装饰；同类符号亦见于姜寨等地。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-banpo-marks-dispute-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-bronze-shift-to-status-ch02",
+   "kind": "ku",
+   "label": "青铜器功能从礼器转向财富与地位象征",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0101",
+    "S0103",
+    "S0107",
+    "S0108"
+   ],
+   "desc": "本章的判断：周代青铜工艺水平的新高，很大程度上是因为青铜器的功能从礼器转变为财富和地位的象征；器足、纹饰随之更复杂精巧（龙纹、动物纹、窃曲纹），抽象器足与动物形铸件并存。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-bronze-shift-to-status-ch02.md",
+   "section_counts": {
+    "中国": 4
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-city-plan-as-design-ch02",
+   "kind": "ku",
+   "label": "城市总体布局作为设计对象",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "principle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-06",
+   "primary_label": "印度河流域文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0082",
+    "S0088"
+   ],
+   "desc": "本章的判断：摩亨佐达罗的布局基于街道路网，据此确定大量公共建筑、设施、住宅建筑与一个大型市场的位置；因其先进的工程设计与城市规划，该城在巅峰时期成为南亚最发达的城市。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-city-plan-as-design-ch02.md",
+   "section_counts": {
+    "印度河流域文明": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-craft-specialist-division-ch02",
+   "kind": "ku",
+   "label": "工匠与大型工程技术专家的角色分化",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "principle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0015",
+    "S0016"
+   ],
+   "desc": "本章的判断：苏美尔社会中，生产日常用品的工匠与负责灌溉、房屋建筑与城市规划的技术专家之间出现了角色分化，工匠内部也因专职制造而成为独立的社会角色。卡片只记录这一判断与其阶层语境。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-craft-specialist-division-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-craft-status-variation-ch02",
+   "kind": "ku",
+   "label": "铁匠社会地位的两种来源",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-09",
+   "primary_label": "其他早期文化",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0124",
+    "S0125"
+   ],
+   "desc": "本章的判断：不同社会中冶铁匠与铁匠的地位不同——低地位可能与体力劳动和巫术相关，高地位则因技术由家族世代相传、且所产材料对社会有价值；部分冶铁匠被认为具有超自然能力。这一判定方式与美索不达米亚、埃及按「所生产之物」评定工匠不同。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-craft-status-variation-ch02.md",
+   "section_counts": {
+    "其他早期文化": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-egypt-state-directed-building-ch02",
+   "kind": "ku",
+   "label": "埃及的建造与工艺由国家主导",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0056",
+    "S0057",
+    "S0058"
+   ],
+   "desc": "本章的判断：埃及经济由国家控制，统治者为法老；国家扶持民用项目、工艺工坊与记录行政经济事务的官僚机构；大型建筑依赖大量奴隶，建成后又为画师、雕刻师等工匠创造机会。城市多为精英型仪礼中心，且没有苏美尔式的城邦体制。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-egypt-state-directed-building-ch02.md",
+   "section_counts": {
+    "埃及": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-furniture-status-and-afterlife-ch02",
+   "kind": "ku",
+   "label": "家具作为身份标志与来世用品",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0064",
+    "S0067",
+    "S0068",
+    "S0069",
+    "S0070"
+   ],
+   "desc": "本章的判断：埃及家具的规格与装饰承担社会地位与王权的表述——仪式性椅子的高度暗示坐者地位，皇室家具的装饰兼具叙事与象征；同时，富人相信物件在死后世界仍然有用，因此奢侈家具随葬。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-furniture-status-and-afterlife-ch02.md",
+   "section_counts": {
+    "埃及": 5
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-handaxe-symbolic-purpose-ch01",
+   "kind": "ku",
+   "label": "手斧具有象征性目的之推测",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0023"
+   ],
+   "desc": "科恩与米森提出的推测：许多手斧可能具有象征性目的，部分手斧可能是男性展示力量与技巧的展示品。卡片只记录该推测及其论据。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [],
+   "path": "cards/idea/idea-handaxe-symbolic-purpose-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-image-public-authority-ch02",
+   "kind": "ku",
+   "label": "图像作为公共权威的载体",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0026",
+    "S0028"
+   ],
+   "desc": "本章的判断：印章以全体平民都能辨识的图案证明物件的官方性，从而确保社会接纳度；在公众眼中这些图像与真实权力等同，形成视觉类比，并由后世的城镇徽章、旗帜与图标设计继承。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-image-public-authority-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-image-writing-relation-ch01",
+   "kind": "ku",
+   "label": "岩画与文字系统的关系",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": null,
+   "primary_label": null,
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0056"
+   ],
+   "desc": "本章的判断：没有理论能确定地把岩画与第一个文字系统联系起来，但二者有明显联系，且从图像到文字的过渡并非必然。卡片只记录这一判断及其论据。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-image-writing-relation-ch01.md",
+   "section_counts": {},
+   "mounted": false
+  },
+  {
+   "id": "idea-money-as-sign-system-ch02",
+   "kind": "ku",
+   "label": "货币作为价值的符号系统",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0030",
+    "S0040"
+   ],
+   "desc": "本章的判断：货币是一个经济价值的符号系统，把财富与实际货物分离开来，正如语言作为符号体系把经历与其表达分开；因此财富可以积累、货物可以在更广范围内交换。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-money-as-sign-system-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-multiregional-origin-ch01",
+   "kind": "ku",
+   "label": "人类多地独立进化说",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-03",
+   "primary_label": "石器时代的迁徙",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0015"
+   ],
+   "desc": "认为人类在世界各地由早期物种相互独立进化而来的主张，与“走出非洲”理论相对。卡片只记录本章对其主张与所受反驳的转述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 5,
+   "aliases": [],
+   "path": "cards/idea/idea-multiregional-origin-ch01.md",
+   "section_counts": {
+    "石器时代的迁徙": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-nonlinear-culture-ch01",
+   "kind": "ku",
+   "label": "文化演进非线性",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-03",
+   "primary_label": "石器时代的迁徙",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0016"
+   ],
+   "desc": "本章主张：人类实践依当地地理条件创造，不应把任何文化现象视为线性演变；各地进展快慢不同，并与交易系统和权力主张伴生。卡片只记录这一方法论主张。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-nonlinear-culture-ch01.md",
+   "section_counts": {
+    "石器时代的迁徙": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-out-of-africa-ch01",
+   "kind": "ku",
+   "label": "“走出非洲”理论（Out of Africa）",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-03",
+   "primary_label": "石器时代的迁徙",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0015"
+   ],
+   "desc": "认为现代人类起源于非洲、再迁移到其他大陆的人类起源理论。卡片只记录本章对其主张、支持度与证据的转述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/idea/idea-out-of-africa-ch01.md",
+   "section_counts": {
+    "石器时代的迁徙": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-period-achievements-ch02",
+   "kind": "ku",
+   "label": "早期文明时期的设计成就清单",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-01",
+   "primary_label": "简介",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0002",
+    "S0004"
+   ],
+   "desc": "本章对这一时期（公元前 7000—公元前 900）的总体判断：文明发展并不均衡；工匠发明了制陶与青铜、铁制器技艺，手工艺因新材料与新操作法而进步；机械与科学进展有限，主要成就是船只设计与制造、庞大城市居住区、农田水利，以及体现建筑、工程与城市规划进步的建筑物与纪念碑。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-period-achievements-ch02.md",
+   "section_counts": {
+    "简介": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-phonetic-sign-as-tool-ch01",
+   "kind": "ku",
+   "label": "音标符号作为公共交流工具",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-02",
+   "primary_label": "语言的发端",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0011"
+   ],
+   "desc": "本章主张：最早的音标符号应置入与工具制造相同的思考模式，既视为符号系统的先驱，也视为创造公共交流工具的初始尝试。卡片只记录这一主张及其语境。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-phonetic-sign-as-tool-ch01.md",
+   "section_counts": {
+    "语言的发端": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-rock-art-meaning-ch01",
+   "kind": "ku",
+   "label": "岩画意义的解释之争",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-05",
+   "primary_label": "洞穴和岩石绘画",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0051"
+   ],
+   "desc": "关于洞穴与岩石绘画意义的解释分歧：早期以狩猎魔力与宗教场所为预设，近年更倾向诠释为对狩猎者实际观察的描述。卡片只记录本章的转述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [],
+   "path": "cards/idea/idea-rock-art-meaning-ch01.md",
+   "section_counts": {
+    "洞穴和岩石绘画": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-saharan-rock-art-herding-ch01",
+   "kind": "ku",
+   "label": "撒哈拉岩画以畜牧为主题",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": null,
+   "primary_label": null,
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0055"
+   ],
+   "desc": "本章的判断：阿杰尔高原一带的岩画表现畜牧情景而非狩猎情景，因为畜牧已成为当时北非该地区的重要活动。卡片只记录这一判断与其年代。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-saharan-rock-art-herding-ch01.md",
+   "section_counts": {},
+   "mounted": false
+  },
+  {
+   "id": "idea-ship-design-as-systems-work-ch02",
+   "kind": "ku",
+   "label": "船舶设计介于工匠与建筑师之间",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "principle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-03",
+   "primary_label": "腓尼基",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0047",
+    "S0050"
+   ],
+   "desc": "本章的判断：船舶设计所处理的理念更接近建筑而非工艺品，造船者的身份介于工匠与建筑师之间；其难点在于协调零件生产、船壳建造与总装，并把设计意图传达给大量不同技能的工人。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-ship-design-as-systems-work-ch02.md",
+   "section_counts": {
+    "腓尼基": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-tool-as-body-extension-ch01",
+   "kind": "ku",
+   "label": "工具作为身体的延伸",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0018"
+   ],
+   "desc": "把工具理解为对人类身体的延伸或弥补，并据此推断最早工具起源于扩展身体机能的需要。卡片只记录本章给出的这一推断链。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-tool-as-body-extension-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "idea-toolmaking-as-design-origin-ch01",
+   "kind": "ku",
+   "label": "工具制造作为设计的发端",
+   "type": "idea",
+   "type_zh": "观念",
+   "sub_type": "theory",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-01",
+   "primary_label": "简介",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0005",
+    "S0006",
+    "S0009"
+   ],
+   "desc": "本章的核心主张：把工具制造视为设计的一种载体形式，并把智人学会制作工具认定为设计的发端。卡片只记录本章给出的论证，不含器物谱系。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/idea/idea-toolmaking-as-design-origin-ch01.md",
+   "section_counts": {
+    "简介": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "institution-royal-glass-workshop-ch02",
+   "kind": "ku",
+   "label": "埃及皇家玻璃工坊",
+   "type": "institution",
+   "type_zh": "机构",
+   "sub_type": "workshop",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0063"
+   ],
+   "desc": "雇用了专业玻璃工人、制造受严格限制的玻璃物品的皇家工坊；产品不向普通民众提供，只有包括祭司阶层在内的上层社会才能委托制造。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/institution/institution-royal-glass-workshop-ch02.md",
+   "section_counts": {
+    "埃及": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "person-daniel-wilson-ch01",
+   "kind": "ku",
+   "label": "丹尼尔·威尔逊（Daniel Wilson）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "scholar",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0036"
+   ],
+   "desc": "苏格兰考古学家，以三时代系统为依据，1851 年发表专著向英语读者介绍“史前”一词。卡片只记录来源给出的生卒、身份与这项著述。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Daniel Wilson"
+   ],
+   "path": "cards/person/person-daniel-wilson-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "person-louis-leakey-ch01",
+   "kind": "ku",
+   "label": "路易斯·利基（Louis Leakey）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "scholar",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0019"
+   ],
+   "desc": "考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化工具。卡片只记录来源所述的职业身份与这项发现。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [
+    "Louis Leakey"
+   ],
+   "path": "cards/person/person-louis-leakey-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "person-thomsen-ch01",
+   "kind": "ku",
+   "label": "克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）",
+   "type": "person",
+   "type_zh": "人物",
+   "sub_type": "scholar",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0036"
+   ],
+   "desc": "丹麦考古学家，于 19 世纪初系统总结石器、青铜、铁器三个时代，旨在为史前古器物建立分类体系。卡片只记录来源给出的生卒、身份与这项贡献。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Jurgensen Thomsen",
+    "托姆森"
+   ],
+   "path": "cards/person/person-thomsen-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-chinese-cast-iron-ch02",
+   "kind": "ku",
+   "label": "中国的冶铁与铁器铸造",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "manufacturing",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0109"
+   ],
+   "desc": "中国自西周晚期开始冶铁，直接走向铸造：与青铜一样，把铁水倒入陶范中塑形。来源称中国出现铁器的时间大约比欧洲早 2,000 年；周朝以铁制农具取代石制农具，并制造铁制武器。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/procedure/procedure-chinese-cast-iron-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-composite-tool-ch01",
+   "kind": "ku",
+   "label": "复合工具的制作",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "assembly",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0035"
+   ],
+   "desc": "把石质尖端以捆绑物固定到杆状物上，制成矛与箭等狩猎武器的装配方法。卡片只记录本章所述的构成与固定方式。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/procedure/procedure-composite-tool-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-cuneiform-tablet-ch02",
+   "kind": "ku",
+   "label": "泥板刻写与干燥",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "forming",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0020",
+    "S0024",
+    "S0025"
+   ],
+   "desc": "在莎草纸与纸张出现之前，记录员用芦苇笔在湿黏土上刻写楔形文字，再置于太阳下晒干或放入窑中烤干。卡片只记录来源所述的工序与用途。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/procedure/procedure-cuneiform-tablet-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-egyptian-core-pottery-ch02",
+   "kind": "ku",
+   "label": "木芯贴敷制陶（陶轮应用之前）",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "forming",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0062"
+   ],
+   "desc": "古王朝应用陶轮之前，埃及工匠把黏土片贴敷于木芯上，晒干后移除木芯；大多数陶器由红棕色黏土制成，壶上雕刻或绘制几何图形与人物、动物、物件的风格化图案。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/procedure/procedure-egyptian-core-pottery-ch02.md",
+   "section_counts": {
+    "埃及": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-iron-smithing-ch02",
+   "kind": "ku",
+   "label": "铁的加热锻打成形",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "manufacturing",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0039"
+   ],
+   "desc": "铁器时代出现的加工方式：先把铁加热软化，再打造出形状，冷却后材料硬度提升。来源称由此出现一种精于加工硬金属的新型工匠。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/procedure/procedure-iron-smithing-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-levallois-ch01",
+   "kind": "ku",
+   "label": "勒瓦卢瓦技术",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "forming",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0033"
+   ],
+   "desc": "一种系统处理石核、使石核通体成形的打制工序，用于制作莫斯特类型工具。卡片只记录本章所述的工序特征与产物归属。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/procedure/procedure-levallois-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-oldowan-knapping-ch01",
+   "kind": "ku",
+   "label": "奥杜韦工具的打制",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "manufacturing",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0020"
+   ],
+   "desc": "以溪流中的光滑岩心为原料、用球面石锤击打剥取薄鳞片石的石器打制方法。卡片只记录本章所述的动作与产物。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/procedure/procedure-oldowan-knapping-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-painted-pottery-two-steps-ch02",
+   "kind": "ku",
+   "label": "彩陶的制陶与上釉两道工序",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "decoration",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0007",
+    "S0008",
+    "S0012"
+   ],
+   "desc": "奥贝德时期制作彩陶的工序安排：制陶与上釉分作两道，由精于不同工序的工匠合作完成一件作品。卡片只记录来源所述的工序与分工。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/procedure/procedure-painted-pottery-two-steps-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-papyrus-making-ch02",
+   "kind": "ku",
+   "label": "纸莎草纸的制作",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "manufacturing",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0060"
+   ],
+   "desc": "把纸莎草编成薄条带，浸湿后在阳光下晒干，靠植物汁液的胶性把条带黏合成片。来源只给这三步，未给工具与尺寸。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/procedure/procedure-papyrus-making-ch02.md",
+   "section_counts": {
+    "埃及": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "procedure-piece-mold-casting-ch02",
+   "kind": "ku",
+   "label": "范铸法（陶范铸造青铜器）",
+   "type": "procedure",
+   "type_zh": "工序",
+   "sub_type": "manufacturing",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0099",
+    "S0100"
+   ],
+   "desc": "始于制模的青铜铸造法：母模阴干硬化后，将软黏土按压其上形成陶范；剥离中心陶范表皮后，把熔化的青铜倒入范腔；预先浇铸的部件（如手柄）安插进范腔，金属冷却后与主体结合。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/procedure/procedure-piece-mold-casting-ch02.md",
+   "section_counts": {
+    "中国": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "publication-book-of-the-dead-ch02",
+   "kind": "ku",
+   "label": "《死亡之书》（Book of the Dead）",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "book",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0061"
+   ],
+   "desc": "置于死者陵墓中、用来帮助死者在来世渡过难关的咒语集；来源称其为最著名的埃及卷轴，且不止一个版本，富人会委托制作属于自己的抄本。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Book of the Dead"
+   ],
+   "path": "cards/publication/publication-book-of-the-dead-ch02.md",
+   "section_counts": {
+    "埃及": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "publication-kaogongji-ch02",
+   "kind": "ku",
+   "label": "《考工记》（工匠检测记录）",
+   "type": "publication",
+   "type_zh": "出版物",
+   "sub_type": "manual",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0110"
+   ],
+   "desc": "周代文献，来源称其为中国手工业史上最早的书籍，是检验和评估工匠的指南；它描述了 6 大类的 30 种工作，并显示地方政府提供原材料与工坊空间、对生产统一调度。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "考工记"
+   ],
+   "path": "cards/publication/publication-kaogongji-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-bronze-inscription-ch02",
+   "kind": "ku",
+   "label": "金文（青铜器铭文）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0112"
+   ],
+   "desc": "雕镌在鼎等青铜器上的文字，也出现在钱币与印章上；来源以它与甲骨文相对，作为商周文字的另一种载体形式。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "金文",
+    "青铜器铭文"
+   ],
+   "path": "cards/term/term-bronze-inscription-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-chinese-script-ch02",
+   "kind": "ku",
+   "label": "汉字（语标文字系统）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-08",
+   "primary_label": "中国汉字",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0118"
+   ],
+   "desc": "作为语标文字系统发展的中文：每个字代表一个不同的东西（物体或语法要素）；到公元前 1400 年约含 2,500 至 3,000 字；秦统一文字后为小篆，最后阶段为真书／楷书，使用近 2,000 年。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "中文",
+    "汉字",
+    "小篆",
+    "楷书"
+   ],
+   "path": "cards/term/term-chinese-script-ch02.md",
+   "section_counts": {
+    "中国汉字": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-city-state-ch02",
+   "kind": "ku",
+   "label": "城邦（苏美尔）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0015"
+   ],
+   "desc": "苏美尔文明由约 12 个这样的城市单位构成，每座各有神庙，供奉城邦的保护神、祭司与国王。卡片只记录来源对该词在苏美尔语境中的用法。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/term/term-city-state-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-civilization-ch01",
+   "kind": "ku",
+   "label": "文明（civilization）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-01",
+   "primary_label": "简介",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0008"
+   ],
+   "desc": "指被看作城市居民的定居群体及其成就，第一章将其出现与石器时代的结束相联系。第二章另给一版定义：指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。两处措辞不同，本卡并置两条来源而不再拆出第二张卡（同一概念全库一张卡）。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/term/term-civilization-ch01.md",
+   "section_counts": {
+    "简介": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-coin-ch02",
+   "kind": "ku",
+   "label": "硬币（吕底亚）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "object_type",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0028",
+    "S0030",
+    "S0031"
+   ],
+   "desc": "标准重量的金属块，作为价值的象征用于交换货物与服务；来源称其外形秉承苏美尔印章，并把最早的硬币之一定位在吕底亚国王克利萨斯王统治时期。卡片只记录该词的定义与来源给出的时间地点。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "钱币",
+    "硬币"
+   ],
+   "path": "cards/term/term-coin-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-cretan-script-ch02",
+   "kind": "ku",
+   "label": "克里特线形文字（含线形文字 A、B）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-05",
+   "primary_label": "爱琴海文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0079"
+   ],
+   "desc": "爱琴海文明的文字系统：最早为象形文字，用于印章、后刻于泥板；约公元前 1700 至公元前 1550 年出现线形文字 A，其后版本线形文字 B 约公元前 1450 年出现。来源称该系统至今尚未被破译。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "Cretan script",
+    "线形文字A",
+    "线形文字B"
+   ],
+   "path": "cards/term/term-cretan-script-ch02.md",
+   "section_counts": {
+    "爱琴海文明": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-cuneiform-ch02",
+   "kind": "ku",
+   "label": "楔形文字（cuneiform）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0019",
+    "S0020",
+    "S0022"
+   ],
+   "desc": "发源于象形文字系统、每个单字形似实物的文字；随时间抽象化、字数缩减近三分之二。来源称学者认为它是最早有记载的文字。卡片只记录该词的定义与来源给出的年代。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "cuneiform",
+    "楔形文字"
+   ],
+   "path": "cards/term/term-cuneiform-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-dazhuan-ch02",
+   "kind": "ku",
+   "label": "大篆（篆文／大印章体文字）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [
+    "topic-ch02-08"
+   ],
+   "aux_labels": [
+    "中国汉字"
+   ],
+   "blocks": [
+    "S0113",
+    "S0118"
+   ],
+   "desc": "周代主要的书写文字，由曲线和直线组成，后来作为书写文字被遗弃，但长期用于中文印章的印刻文字，并成为多种书法字体的基础。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "大篆",
+    "篆文"
+   ],
+   "path": "cards/term/term-dazhuan-ch02.md",
+   "section_counts": {
+    "中国": 1,
+    "中国汉字": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-ding-ch02",
+   "kind": "ku",
+   "label": "鼎（商周青铜礼器）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "object_type",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0102",
+    "S0105"
+   ],
+   "desc": "商代流行的青铜礼器器型，有立鼎（圆腹三足，三足呈三角形分布）与方鼎（方腹四足，口部两耳）等变体；表面饰人物肖像、抽象纹饰与兽面，极可能具备礼器功能。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "鼎",
+    "方鼎",
+    "立鼎"
+   ],
+   "path": "cards/term/term-ding-ch02.md",
+   "section_counts": {
+    "中国": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-gui-ch02",
+   "kind": "ku",
+   "label": "簋（周代盛食器）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "object_type",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0107"
+   ],
+   "desc": "周代新出现的青铜器型之一：由碗与圆盘组成、各带三足的盛食器；两个簋相叠时能形成一个球体。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/term/term-gui-ch02.md",
+   "section_counts": {
+    "中国": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-hieroglyph-ch02",
+   "kind": "ku",
+   "label": "埃及象形文字（hieroglyphs）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0059",
+    "S0060"
+   ],
+   "desc": "埃及人设计的象形文字系统，希腊人称之为 hieroglyphs；最早可追溯至公元前 3100 年左右的第一王朝早期，已知最晚雕刻于公元前 394 年。来源强调它没有走向抽象表音，而是保留了大量象形体。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [
+    "hieroglyphs",
+    "象形文字",
+    "圣书体"
+   ],
+   "path": "cards/term/term-hieroglyph-ch02.md",
+   "section_counts": {
+    "埃及": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-homo-habilis-ch01",
+   "kind": "ku",
+   "label": "能人（Homo habilis）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-01",
+   "primary_label": "简介",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0004"
+   ],
+   "desc": "本章所称的第一个工具制造者，被视为人类的祖先物种。卡片只记录来源给出的学名、生存年代与工具制造者身份。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/term/term-homo-habilis-ch01.md",
+   "section_counts": {
+    "简介": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-indus-script-ch02",
+   "kind": "ku",
+   "label": "印度河流域文字",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-06",
+   "primary_label": "印度河流域文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0087"
+   ],
+   "desc": "许多印章上的标记构成的尚未破译的文字，迄今为止仅确定 400 到 600 个字符；标记主要是象形文字，但也有一些抽象字符。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "印度河文字"
+   ],
+   "path": "cards/term/term-indus-script-ch02.md",
+   "section_counts": {
+    "印度河流域文明": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-kamares-ware-ch02",
+   "kind": "ku",
+   "label": "卡马瑞斯陶罐（Kamares Ware）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "object_type",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-05",
+   "primary_label": "爱琴海文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0076"
+   ],
+   "desc": "克里特的一种新型陶瓷，因发现于同名的卡马瑞斯神圣洞穴而得名；早在公元前 2000 年，其形制样例已展现用色丰富、抽象大胆的设计形式，器形最可能取源于植物和动物。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "Kamares Ware",
+    "卡马瑞斯陶器"
+   ],
+   "path": "cards/term/term-kamares-ware-ch02.md",
+   "section_counts": {
+    "爱琴海文明": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-mousterian-ch01",
+   "kind": "ku",
+   "label": "莫斯特类型（Mousterian）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "object_type",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0033"
+   ],
+   "desc": "阿舍利石器演变而来的“Mode 3”工具类型，以勒瓦卢瓦技术制作的复杂工序为特点。卡片只记录本章给出的类型定位与关联人种。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [],
+   "path": "cards/term/term-mousterian-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-neanderthal-ch01",
+   "kind": "ku",
+   "label": "穴居人",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0033"
+   ],
+   "desc": "本章所称的现代人或智人的一个亚种群，与莫斯特类型技术相关，与智人长期共存后消失。卡片只记录来源给出的出现、形成与消失年代。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [],
+   "path": "cards/term/term-neanderthal-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-neolithic-ch01",
+   "kind": "ku",
+   "label": "新石器时代",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0041"
+   ],
+   "desc": "从狩猎采集的游牧群体转向耕作、驯养与定居社群的转换时期，本章视之为人类历史上的重大变革。卡片只记录本章给出的这一转换内容与其历史定位。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [],
+   "path": "cards/term/term-neolithic-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-oracle-bone-script-ch02",
+   "kind": "ku",
+   "label": "甲骨文",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0112",
+    "S0113"
+   ],
+   "desc": "刻在兽骨与龟甲上、用于占卜的文辞，起源于大约公元前 1200 年；占卜时先把甲骨灸热至出现裂纹，祭司据裂纹启示用青铜针刻下卜辞。来源称其与金文相对而言。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "甲骨文",
+    "卜辞"
+   ],
+   "path": "cards/term/term-oracle-bone-script-ch02.md",
+   "section_counts": {
+    "中国": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-painted-pottery-ch02",
+   "kind": "ku",
+   "label": "彩陶（奥贝德时期）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0008",
+    "S0010",
+    "S0012"
+   ],
+   "desc": "奥贝德时期工匠以制陶与上釉两道工序制作的陶器，包括分布在整个美索不达米亚地区、深度各异的碗。卡片只记录来源对其工艺与分布的陈述。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "彩陶"
+   ],
+   "path": "cards/term/term-painted-pottery-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-papyrus-ch02",
+   "kind": "ku",
+   "label": "纸莎草纸（papyrus）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "material",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0060"
+   ],
+   "desc": "以纸莎草植物编成的薄条带浸湿、晒干后，借植物胶状汁液黏合而成的柔韧书写材料，用来替代苏美尔人的泥板。来源称这种材料催生了「书」这一保存信息的新事物。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "papyrus",
+    "纸莎草纸"
+   ],
+   "path": "cards/term/term-papyrus-ch02.md",
+   "section_counts": {
+    "埃及": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-phoenician-alphabet-ch02",
+   "kind": "ku",
+   "label": "腓尼基字母（音标字母系统）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-03",
+   "primary_label": "腓尼基",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0054"
+   ],
+   "desc": "在叙利亚北闪米特字母基础上发明的、来源称为首个字母文字系统的音标字母体系；现存最早实例刻于比布鲁斯国王阿希雷姆石棺，可追溯至公元前 11 世纪。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "音标字母系统",
+    "腓尼基字母"
+   ],
+   "path": "cards/term/term-phoenician-alphabet-ch02.md",
+   "section_counts": {
+    "腓尼基": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-potter-wheel-ch02",
+   "kind": "ku",
+   "label": "陶轮",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0013"
+   ],
+   "desc": "在泥条盘筑制壶时用手或脚慢慢转动的圆形装置；来源称一些学者把它看作第一个机械装置。卡片只记录该词在奥贝德语境中的用法。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 7,
+   "aliases": [
+    "慢轮"
+   ],
+   "path": "cards/term/term-potter-wheel-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-pottery-ch01",
+   "kind": "ku",
+   "label": "陶器",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0045",
+    "S0047"
+   ],
+   "desc": "以黏土制成、主要用于做饭与贮存的器皿，本章视之为从工具制造转向“物的恒定形态”的一步。卡片只记录本章给出的年代、装饰与设计判断。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/term/term-pottery-ch01.md",
+   "section_counts": {
+    "最早的工具": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-prehistoric-ch01",
+   "kind": "ku",
+   "label": "史前（prehistoric）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-01",
+   "primary_label": "简介",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0007"
+   ],
+   "desc": "指与“原始”概念相关联的人类早期阶段，在本章被作为设计史叙述起点的时期术语使用。卡片只处理该词的含义与适用范围，不含具体分期年代。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "prehistoric",
+    "史前史（prehistory）"
+   ],
+   "path": "cards/term/term-prehistoric-ch01.md",
+   "section_counts": {
+    "简介": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-rock-art-ch01",
+   "kind": "ku",
+   "label": "岩石艺术",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-05",
+   "primary_label": "洞穴和岩石绘画",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0049",
+    "S0050"
+   ],
+   "desc": "在洞穴与岩石上描绘日常生活尤其是狩猎的叙事性图像与刻痕，本章称其可能是人类制作的首批图像。卡片只记录本章给出的类型、地点与年代争议。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/term/term-rock-art-ch01.md",
+   "section_counts": {
+    "洞穴和岩石绘画": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-seal-ch02",
+   "kind": "ku",
+   "label": "印章（苏美尔）",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "object_type",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0026",
+    "S0027",
+    "S0029"
+   ],
+   "desc": "一面刻有设计样式的黏土图章，按压在潮湿黏土表面即留下反向图案，用于签署文件、标记容器盖与贮藏室门廊。卡片只记录来源对该器物的描述与功能判断。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [
+    "印模",
+    "图章"
+   ],
+   "path": "cards/term/term-seal-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-stone-age-ch01",
+   "kind": "ku",
+   "label": "石器时代",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0036",
+    "S0037"
+   ],
+   "desc": "托姆森于 19 世纪初系统总结的三个时代之一，本章进一步将其划分为旧石器、中石器与新石器三个部分。卡片只记录本章给出的分期与年代。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/term/term-stone-age-ch01.md",
+   "section_counts": {
+    "最早的工具": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-three-period-system-ch01",
+   "kind": "ku",
+   "label": "石器、青铜、铁器三时期系统",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-01",
+   "primary_label": "简介",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0008"
+   ],
+   "desc": "以石头、青铜、铁三种原材料的使用划分三个时期的史前史分期系统，本章把它放在史前史划分争论的中心。卡片只记录本章给出的划分依据，不含该体系的形成史。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/term/term-three-period-system-ch01.md",
+   "section_counts": {
+    "简介": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "term-writing-system-ch01",
+   "kind": "ku",
+   "label": "书写系统",
+   "type": "term",
+   "type_zh": "术语",
+   "sub_type": "concept",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-02",
+   "primary_label": "语言的发端",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0012",
+    "S0013"
+   ],
+   "desc": "把意义分解为独立元素并可灵活重组、从而形成比单幅图片更广表达形式的记号系统。卡片只记录本章给出的定义与首批例证的地点年代。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/term/term-writing-system-ch01.md",
+   "section_counts": {
+    "语言的发端": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-acheulean-handaxe-ch01",
+   "kind": "ku",
+   "label": "阿舍利手斧",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0021",
+    "S0022",
+    "S0023",
+    "S0029"
+   ],
+   "desc": "阿舍利工具中以心形、锥形、卵形划分的一类石制工具，石料两端经对称处理，故又称两面器。卡片描述的是这一器物类型，不是某一件出土实物。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [
+    "手斧",
+    "两面器"
+   ],
+   "path": "cards/work/work-acheulean-handaxe-ch01.md",
+   "section_counts": {
+    "最早的工具": 4
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-ahiram-sarcophagus-ch02",
+   "kind": "ku",
+   "label": "图 2.06 阿希雷姆石棺",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "product",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-03",
+   "primary_label": "腓尼基",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0052",
+    "S0054"
+   ],
+   "desc": "比布鲁斯国王阿希雷姆的石棺，石灰岩制，刻有腓尼基铭文，年代为公元前 10 世纪（正文另称现存最早的腓尼基字母可追溯至公元前 11 世纪）。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-ahiram-sarcophagus-ch02.md",
+   "section_counts": {
+    "腓尼基": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-bireme-ch02",
+   "kind": "ku",
+   "label": "双排桨快艇（biremes）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "vehicle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-03",
+   "primary_label": "腓尼基",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0045",
+    "S0046"
+   ],
+   "desc": "取代单排桨船只的双层桨战船：每边两排桨手，配桅杆与船帆，无风时以桨推进。来源称该设计在有限空间内把桨手数增为原先二倍，从而大大提高航速。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-bireme-ch02.md",
+   "section_counts": {
+    "腓尼基": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-bronze-square-ding-ch02",
+   "kind": "ku",
+   "label": "图 2.10 商代青铜方鼎",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "metalware",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-07",
+   "primary_label": "中国",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0099",
+    "S0102",
+    "S0105"
+   ],
+   "desc": "图 2.10 所示的商代青铜方鼎，年代标为公元前 16 世纪；形制为方腹四足、口部两耳，表面有精心装饰。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-bronze-square-ding-ch02.md",
+   "section_counts": {
+    "中国": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-cylinder-seal-ch02",
+   "kind": "ku",
+   "label": "图 2.03 苏美尔圆柱印章",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "graphic",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0029",
+    "S0034"
+   ],
+   "desc": "图 2.03 所示的苏美尔圆柱印章，正文称约公元前 3400 年由神庙档案管理者以硬岩重做印模，刻印人与动物斗争的场景，模印于黏土版上产生浮雕；图注标注的年代为公元前 2350—公元前 2150 年。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [],
+   "path": "cards/work/work-cylinder-seal-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-egypt-folding-chair-ch02",
+   "kind": "ku",
+   "label": "图 2.07 埃及木质折椅",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "furniture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0067",
+    "S0068",
+    "S0072"
+   ],
+   "desc": "中王朝时期出现的木质折椅，由两个交叉相扣、带弧形支撑面的木质框架组合而成；来源称其为首个可折叠、便于携带的家具，并推测多用作军官的便椅。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-egypt-folding-chair-ch02.md",
+   "section_counts": {
+    "埃及": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-fast-wheel-ch02",
+   "kind": "ku",
+   "label": "制陶快轮",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0017",
+    "S0018"
+   ],
+   "desc": "应用变速轮原理的制陶装置：在圆形装置上紧发条储存旋转动能，再由陶艺工人释放。来源称从机械过程产生能量的方法为机器发展贡献良多，这也是它与工具的主要区别。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-fast-wheel-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-harvester-vase-ch02",
+   "kind": "ku",
+   "label": "丰收者陶罐（the Harvester Vase）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "ceramic",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-05",
+   "primary_label": "爱琴海文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0076"
+   ],
+   "desc": "约公元前 1500 年由滑石制成的蛋状容器，形似「古希腊角状杯」；罐上描绘人们庆祝季节性大事件的游行场景，来源称其表现出雕刻师精湛的技艺。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/work/work-harvester-vase-ch02.md",
+   "section_counts": {
+    "爱琴海文明": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-hetepheres-furniture-ch02",
+   "kind": "ku",
+   "label": "赫特弗瑞丝王后的一套家具",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "furniture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0065",
+    "S0066"
+   ],
+   "desc": "吉萨大金字塔附近出土、属王后赫特弗瑞丝的一套家具碎片，包括镀金扶手椅、轿椅、木制头靠、嵌入踏足板但无床头板的床，以及放梳妆用品与珠宝的储物箱。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [],
+   "path": "cards/work/work-hetepheres-furniture-ch02.md",
+   "section_counts": {
+    "埃及": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-holmgaard-bow-ch01",
+   "kind": "ku",
+   "label": "候姆皋弓（Holmgaard bow）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0035"
+   ],
+   "desc": "丹麦出土的弓，本章称其为现存最古老完好的弓，可追溯至约公元前 9,000 年。卡片描述的是这件具体实物及其设计要点。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-holmgaard-bow-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-indus-bull-cart-model-ch02",
+   "kind": "ku",
+   "label": "图 2.09 黏土牛车模型",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "vehicle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-06",
+   "primary_label": "印度河流域文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0087",
+    "S0090"
+   ],
+   "desc": "摩亨佐达罗出土的黏土牛车模型，约公元前 2400 年；来源称小型赤褐色雕像证明当地人民发明了木轮与由公牛拉动的木轮车，模型分仅有乘客座椅与另有载货空间两类，均以纵横交错的木梁制作挽具。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [],
+   "path": "cards/work/work-indus-bull-cart-model-ch02.md",
+   "section_counts": {
+    "印度河流域文明": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-indus-seal-ch02",
+   "kind": "ku",
+   "label": "图 2.08 印度河流域印模",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "graphic",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-06",
+   "primary_label": "印度河流域文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0083",
+    "S0085"
+   ],
+   "desc": "印度河流域城市的小型印模，多以块滑石或皂石雕刻，图案以动物为主，最常见的是一头类似公牛的动物站在可能是祭坛的物体前；功能尚未确定。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-indus-seal-ch02.md",
+   "section_counts": {
+    "印度河流域文明": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-lydian-gold-coin-ch02",
+   "kind": "ku",
+   "label": "图 2.04 吕底亚金币",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "metalware",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0031",
+    "S0037",
+    "S0038"
+   ],
+   "desc": "图 2.04 所示的吕底亚金币，年代为公元前 560—公元前 546 年，正文称其描绘一头牛和一头狮子面对面的情景，并推测狮子可能代表克利萨斯王本人。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-lydian-gold-coin-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-mycenaean-dagger-ch02",
+   "kind": "ku",
+   "label": "迈锡尼竖穴墓匕首（镶嵌狩猎图）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "metalware",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-05",
+   "primary_label": "爱琴海文明",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0078"
+   ],
+   "desc": "公元前 1500 年左右发现于迈锡尼竖穴墓的匕首，刃面以金、银、铜片状材料镶嵌出人与动物的复杂图案，包括猎人追踪狮群、猫科动物追逐野禽。来源称这一图像与石器时代洞穴狩猎图像显著分离。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-mycenaean-dagger-ch02.md",
+   "section_counts": {
+    "爱琴海文明": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-oldowan-chopper-melka-ch01",
+   "kind": "ku",
+   "label": "玛卡龚杜雷出土的奥杜韦砍斫器",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0026"
+   ],
+   "desc": "图 1.01 所示的奥杜韦文化砍斫器，出土于埃塞俄比亚玛卡龚杜雷。卡片只记录图注给出的器物名、文化与出土地，实物形制与年代均未载。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 6,
+   "aliases": [],
+   "path": "cards/work/work-oldowan-chopper-melka-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-plow-ch02",
+   "kind": "ku",
+   "label": "犁（美索不达米亚，动物牵引）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0014"
+   ],
+   "desc": "套在牲口上的木质框架，框架固定的竖直木桩在拉动中耕翻表层土壤；来源称它可能是第一个由动物而非人类驱动的复合工具。卡片只记录来源对结构与用途的陈述。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-plow-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-polished-stone-axe-ch01",
+   "kind": "ku",
+   "label": "磨制石斧与扁斧",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0039",
+    "S0042"
+   ],
+   "desc": "新石器时代以玄武岩、绿岩等硬石打磨抛光的斧类工具，典型扁斧为石质斧头加木柄的复合型工具。卡片描述的是这一器物类型，不是某一件出土实物。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [],
+   "path": "cards/work/work-polished-stone-axe-ch01.md",
+   "section_counts": {
+    "最早的工具": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-sickle-ch01",
+   "kind": "ku",
+   "label": "镰刀",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "tool",
+   "chapter": "ch01",
+   "chapter_no": 1,
+   "chapter_name": "第 1 章 史前时代",
+   "primary": "topic-ch01-04",
+   "primary_label": "最早的工具",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0043"
+   ],
+   "desc": "用来割草或谷物的弯刀片工具，第一批镰刀为火石锯齿刀片插入木或骨柄的复合型工具。卡片描述的是这一器物类型，不是某一件出土实物。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/work/work-sickle-ch01.md",
+   "section_counts": {
+    "最早的工具": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-trireme-ch02",
+   "kind": "ku",
+   "label": "三排桨座战船",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "vehicle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-03",
+   "primary_label": "腓尼基",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0043",
+    "S0046",
+    "S0049"
+   ],
+   "desc": "三层桨手位的战船，取代双排桨快艇。来源称它结合船帆与桨手两种推进方式作整体构思，单层甲板采用错层设计以承载最多桨手；船轻、易操纵，但补给空间小，多用于短途航行。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 11,
+   "aliases": [],
+   "path": "cards/work/work-trireme-ch02.md",
+   "section_counts": {
+    "腓尼基": 3
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-tutankhamun-throne-ch02",
+   "kind": "ku",
+   "label": "图坦卡蒙的木质王座",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "furniture",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-04",
+   "primary_label": "埃及",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0066"
+   ],
+   "desc": "图坦卡蒙陵墓出土的木质王座，饰以叙事性绘画（彩图 3），椅背为法老与王后的浮雕象；扶手为镂空眼镜蛇神形象，翼端椭圆内有「上下埃及之王」的象形文字，扶手前端饰狮头与狮腿熊爪。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 10,
+   "aliases": [],
+   "path": "cards/work/work-tutankhamun-throne-ch02.md",
+   "section_counts": {
+    "埃及": 1
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-ubaid-bowl-ch02",
+   "kind": "ku",
+   "label": "图 2.01 奥贝德碗（Tell Abr 出土）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "ceramic",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0008",
+    "S0010"
+   ],
+   "desc": "图 2.01 所示奥贝德时期的碗，出自叙利亚《Tell Abr》，年代为公元前 4500 年。卡片只记录图注与相邻正文给出的器名、出土地与年代。",
+   "evidence_status": "source_backed",
+   "confidence": "low",
+   "fields": 8,
+   "aliases": [],
+   "path": "cards/work/work-ubaid-bowl-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 2
+   },
+   "mounted": true
+  },
+  {
+   "id": "work-wheeled-vehicle-ch02",
+   "kind": "ku",
+   "label": "轮动车辆（苏美尔）",
+   "type": "work",
+   "type_zh": "作品",
+   "sub_type": "vehicle",
+   "chapter": "ch02",
+   "chapter_no": 2,
+   "chapter_name": "第 2 章 早期文明",
+   "primary": "topic-ch02-02",
+   "primary_label": "美索不达米亚",
+   "aux": [],
+   "aux_labels": [],
+   "blocks": [
+    "S0032"
+   ],
+   "desc": "公元前 3500 年出现的轮动车辆，最初轮子由木头制成、中间有供车轴穿过的孔洞，牛与马先后作为拉车牲畜；公元前 2000 年后出现更轻便的两轮推车与带辐条的轮子，并发展为军用二轮战车。",
+   "evidence_status": "partially_verified",
+   "confidence": "low",
+   "fields": 9,
+   "aliases": [],
+   "path": "cards/work/work-wheeled-vehicle-ch02.md",
+   "section_counts": {
+    "美索不达米亚": 1
+   },
+   "mounted": true
+  }
+ ],
+ "links": [
+  {
+   "source": "program-root",
+   "target": "topic-ch01-01",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch01-02",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch01-03",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch01-04",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch01-05",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-01",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-02",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-03",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-04",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-05",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-06",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-07",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-08",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch02-09",
+   "kind": "program"
+  },
+  {
+   "source": "program-root",
+   "target": "topic-ch03-02",
+   "kind": "program"
+  },
+  {
+   "source": "culture-acheulean-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-aurignacian-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-dawenkou-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-erligang-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-erlitou-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-european-bronze-age-ch02",
+   "target": "topic-ch02-09",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-harappan-ch02",
+   "target": "topic-ch02-06",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-jomon-ch02",
+   "target": "topic-ch02-09",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-longshan-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-minoan-ch02",
+   "target": "topic-ch02-05",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-oldowan-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-olmec-ch02",
+   "target": "topic-ch02-09",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-phoenician-ch02",
+   "target": "topic-ch02-03",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-ubaid-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-urnfield-ch02",
+   "target": "topic-ch02-09",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-uruk-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "culture-yangshao-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-african-iron-origin-dispute-ch02-ch03",
+   "target": "topic-ch03-02",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-african-iron-origin-dispute-ch02",
+   "target": "topic-ch02-09",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-banpo-marks-dispute-ch02-ch03",
+   "target": "topic-ch03-02",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-banpo-marks-dispute-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-bronze-shift-to-status-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-city-plan-as-design-ch02",
+   "target": "topic-ch02-06",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-craft-specialist-division-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-craft-status-variation-ch02",
+   "target": "topic-ch02-09",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-egypt-state-directed-building-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-furniture-status-and-afterlife-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-handaxe-symbolic-purpose-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-image-public-authority-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-money-as-sign-system-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-multiregional-origin-ch01",
+   "target": "topic-ch01-03",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-nonlinear-culture-ch01",
+   "target": "topic-ch01-03",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-out-of-africa-ch01",
+   "target": "topic-ch01-03",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-period-achievements-ch02",
+   "target": "topic-ch02-01",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-phonetic-sign-as-tool-ch01",
+   "target": "topic-ch01-02",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-rock-art-meaning-ch01",
+   "target": "topic-ch01-05",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-ship-design-as-systems-work-ch02",
+   "target": "topic-ch02-03",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-tool-as-body-extension-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "idea-toolmaking-as-design-origin-ch01",
+   "target": "topic-ch01-01",
+   "kind": "primary"
+  },
+  {
+   "source": "institution-royal-glass-workshop-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "person-daniel-wilson-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "person-louis-leakey-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "person-thomsen-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-chinese-cast-iron-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-composite-tool-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-cuneiform-tablet-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-egyptian-core-pottery-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-iron-smithing-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-levallois-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-oldowan-knapping-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-painted-pottery-two-steps-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-papyrus-making-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "procedure-piece-mold-casting-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "publication-book-of-the-dead-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "publication-kaogongji-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "term-bronze-inscription-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "term-chinese-script-ch02",
+   "target": "topic-ch02-08",
+   "kind": "primary"
+  },
+  {
+   "source": "term-city-state-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-civilization-ch01",
+   "target": "topic-ch01-01",
+   "kind": "primary"
+  },
+  {
+   "source": "term-coin-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-cretan-script-ch02",
+   "target": "topic-ch02-05",
+   "kind": "primary"
+  },
+  {
+   "source": "term-cuneiform-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-dazhuan-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "term-ding-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "term-gui-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "term-hieroglyph-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-homo-habilis-ch01",
+   "target": "topic-ch01-01",
+   "kind": "primary"
+  },
+  {
+   "source": "term-indus-script-ch02",
+   "target": "topic-ch02-06",
+   "kind": "primary"
+  },
+  {
+   "source": "term-kamares-ware-ch02",
+   "target": "topic-ch02-05",
+   "kind": "primary"
+  },
+  {
+   "source": "term-mousterian-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-neanderthal-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-neolithic-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-oracle-bone-script-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "term-painted-pottery-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-papyrus-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-phoenician-alphabet-ch02",
+   "target": "topic-ch02-03",
+   "kind": "primary"
+  },
+  {
+   "source": "term-potter-wheel-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-pottery-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-prehistoric-ch01",
+   "target": "topic-ch01-01",
+   "kind": "primary"
+  },
+  {
+   "source": "term-rock-art-ch01",
+   "target": "topic-ch01-05",
+   "kind": "primary"
+  },
+  {
+   "source": "term-seal-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-stone-age-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "term-three-period-system-ch01",
+   "target": "topic-ch01-01",
+   "kind": "primary"
+  },
+  {
+   "source": "term-writing-system-ch01",
+   "target": "topic-ch01-02",
+   "kind": "primary"
+  },
+  {
+   "source": "work-acheulean-handaxe-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-ahiram-sarcophagus-ch02",
+   "target": "topic-ch02-03",
+   "kind": "primary"
+  },
+  {
+   "source": "work-bireme-ch02",
+   "target": "topic-ch02-03",
+   "kind": "primary"
+  },
+  {
+   "source": "work-bronze-square-ding-ch02",
+   "target": "topic-ch02-07",
+   "kind": "primary"
+  },
+  {
+   "source": "work-cylinder-seal-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "work-egypt-folding-chair-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-fast-wheel-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "work-harvester-vase-ch02",
+   "target": "topic-ch02-05",
+   "kind": "primary"
+  },
+  {
+   "source": "work-hetepheres-furniture-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-holmgaard-bow-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-indus-bull-cart-model-ch02",
+   "target": "topic-ch02-06",
+   "kind": "primary"
+  },
+  {
+   "source": "work-indus-seal-ch02",
+   "target": "topic-ch02-06",
+   "kind": "primary"
+  },
+  {
+   "source": "work-lydian-gold-coin-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "work-mycenaean-dagger-ch02",
+   "target": "topic-ch02-05",
+   "kind": "primary"
+  },
+  {
+   "source": "work-oldowan-chopper-melka-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-plow-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "work-polished-stone-axe-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-sickle-ch01",
+   "target": "topic-ch01-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-trireme-ch02",
+   "target": "topic-ch02-03",
+   "kind": "primary"
+  },
+  {
+   "source": "work-tutankhamun-throne-ch02",
+   "target": "topic-ch02-04",
+   "kind": "primary"
+  },
+  {
+   "source": "work-ubaid-bowl-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "work-wheeled-vehicle-ch02",
+   "target": "topic-ch02-02",
+   "kind": "primary"
+  },
+  {
+   "source": "term-dazhuan-ch02",
+   "target": "topic-ch02-08",
+   "kind": "aux"
+  },
+  {
+   "source": "culture-acheulean-ch01",
+   "target": "work-acheulean-handaxe-ch01",
+   "kind": "division",
+   "note": "本卡记整体形态与扩散，器物卡记单件"
+  },
+  {
+   "source": "culture-aurignacian-ch01",
+   "target": "term-mousterian-ch01",
+   "kind": "division",
+   "note": "该卡记工序类型，本卡记有年代与分布的文化实体"
+  },
+  {
+   "source": "culture-oldowan-ch01",
+   "target": "procedure-oldowan-knapping-ch01",
+   "kind": "division",
+   "note": "本卡记对象形态与分布，工序卡记操作步骤"
+  },
+  {
+   "source": "culture-oldowan-ch01",
+   "target": "work-oldowan-chopper-melka-ch01",
+   "kind": "division",
+   "note": "本卡记整体，器物卡记单件"
+  },
+  {
+   "source": "culture-acheulean-ch01",
+   "target": "work-acheulean-handaxe-ch01",
+   "kind": "cocite",
+   "weight": 3
+  },
+  {
+   "source": "culture-acheulean-ch01",
+   "target": "culture-oldowan-ch01",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "culture-erlitou-ch02",
+   "target": "procedure-piece-mold-casting-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "culture-harappan-ch02",
+   "target": "idea-city-plan-as-design-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "culture-harappan-ch02",
+   "target": "work-indus-seal-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "culture-ubaid-ch02",
+   "target": "procedure-painted-pottery-two-steps-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "culture-uruk-ch02",
+   "target": "work-fast-wheel-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "idea-furniture-status-and-afterlife-ch02",
+   "target": "work-egypt-folding-chair-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "procedure-painted-pottery-two-steps-ch02",
+   "target": "term-painted-pottery-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "term-ding-ch02",
+   "target": "work-bronze-square-ding-ch02",
+   "kind": "cocite",
+   "weight": 2
+  },
+  {
+   "source": "term-painted-pottery-ch02",
+   "target": "work-ubaid-bowl-ch02",
+   "kind": "cocite",
+   "weight": 2
+  }
+ ],
+ "unmounted": [
+  "idea-image-writing-relation-ch01",
+  "idea-saharan-rock-art-herding-ch01"
+ ],
+ "rules": {
+  "topic": "blocks.jsonl 的 section 字段；参考文献、文献综述、著作、论文、网络资料不立主题。",
+  "primary": "卡片所引块出现最多的那一节，按块计；同票取块序在前的一节。",
+  "aux": "除主归属外仍被引用的节，各至少 1 块。",
+  "formal": "只读卡片「关系」表中登记谓词的行；108 张卡共登记 0 条，目标不是本图谱卡片 id 的按悬空边报错，不静默丢弃。",
+  "division": "卡片正文写明「与 X 分工：……」的句子，只认这一句式。",
+  "cocite": "同章两张卡共引同一块 ≥2 块；只表示证据重叠，不表示语义关系。",
+  "unmounted": "所引块全部落在不立主题的小节。"
+ }
+}

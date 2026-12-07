@@ -1,0 +1,76 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "doc_type": "book-chapter",
+ "title": "第二十一章 魏玛德国（1918—1933）",
+ "citation": "维克多·马格林. 《世界设计史》第 2 卷：一战至二战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 053–096.",
+ "citation_status": "complete",
+ "citation_note": "章页取自 registry/books.yaml（纸质目录页），与 `pipeline.py cite` 同源。",
+ "source_file": "MinerU_markdown_202612020100007_ce02a577.md",
+ "source_batch": "2026-12-04 upload F/17",
+ "raw_sha1": "ff16f81192ea",
+ "chars": 56213,
+ "blocks": 319,
+ "ingested": "2026-12-04",
+ "coverage_notes": [
+  {
+   "block": "S0008",
+   "decision": "不建卡",
+   "reason": "节标题（「制造联盟，艺术委员会和十一月学社」）。该节内容已由 institution-deutscher-werkbund-ch21、institution-arbeitsrat-ch21、institution-novembergruppe-ch21 等卡承接。"
+  },
+  {
+   "block": "S0112",
+   "decision": "不建卡",
+   "reason": "残句「1923 年在赛车领域的合作中取得了成功。」，为上一段汽车合作的结尾，缺乏可独立成卡的主语与对象。"
+  },
+  {
+   "block": "S0194",
+   "decision": "不建卡",
+   "reason": "节标题（「资本主义广告、大众传播媒体和共产主义宣传」）。该节内容已由本批 S0195–S0264 各卡承接。"
+  },
+  {
+   "block": "S0246",
+   "decision": "不建卡",
+   "reason": "过渡句（「哈特菲尔德随后也为共产党做了大量的工作。」）。其内容由 idea-kpd-visual-constraint-ch21 与 work-heartfield-five-fingers-ch21 承接。"
+  },
+  {
+   "block": "S0253",
+   "decision": "不建卡",
+   "reason": "图 21.26 图注。该图版本体已由 work-heartfield-oil-cover-ch21 建卡，图注仅重复作者、题名与载体。"
+  },
+  {
+   "block": "S0260",
+   "decision": "不建卡",
+   "reason": "图内德文标题（ADOLF-DER ÜBERMENSCH）。作为 markings 字段的证据已并入 work-heartfield-adolf-superman-ch21。"
+  },
+  {
+   "block": "S0267",
+   "decision": "不建卡",
+   "reason": "文献综述块：魏玛文化综述性著作（Willett、Buddensieg、Selle 等）。属史学史评述，不作为本章设计知识元；其存在已在各卡 research_boundary 中体现。"
+  },
+  {
+   "block": "S0268",
+   "decision": "不建卡",
+   "reason": "文献综述块：德意志制造联盟研究（Campbell）。属史学史评述，不建卡。"
+  },
+  {
+   "block": "S0269",
+   "decision": "不建卡",
+   "reason": "文献综述块：包豪斯研究（Wingler、Whitford、Neumann、Nerdinger 等）。属史学史评述，不建卡。"
+  },
+  {
+   "block": "S0270",
+   "decision": "不建卡",
+   "reason": "文献综述块：魏玛图像设计专题研究（Neumann、Aynsley、Cabarga、Heller & Fili 等）。属史学史评述，不建卡。"
+  },
+  {
+   "block": "S0271",
+   "decision": "不建卡",
+   "reason": "文献综述块：柏林达达与政治图像研究（Foster、Kuenzli、Simmons 等）。属史学史评述，不建卡。"
+  },
+  {
+   "block": "S0272",
+   "decision": "不建卡",
+   "reason": "文献综述块：字体与版式设计师研究（Carter、Burke、Cinamon、McLean 等）及哈特菲尔德研究。属史学史评述，不建卡。"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+# 边界规则 boundary-rules.yaml
+# 版本 0.1.0  日期 2026-12-03
+#
+# 前三步保证「每张卡都有出处、都能过闸」。它们共同的前提是：
+# **这张卡被建成了正确的类型**。前提一旦错了，后面所有字段与关系都会
+# 在错的基础上自洽——这比编造更难发现，因为它看起来很规范。
+#
+# 本文件只定义「什么样的组合算自相矛盾」。判定一律机械：
+#   · 声明 type=T，却填了只在 U 登记的字段            → 字段越界
+#   · 声明 type=T，关系谓词的 object 不含目标卡的类型  → 端点越界
+#   · 两张不同类的卡共用同一名称，且未消歧也未互连     → 同名跨类
+#   · 边界字段只写套话，没点到任何具体排他对象         → 边界空洞
+#   · 休眠类型出现了卡                               → 越权建类
+#
+# **本文件与审查器都不回答「它到底该是哪一类」。** 那是读过来源的人的工作。
+
+meta:
+  version: 0.1.0
+  date: "2026-12-03"
+  scope: design-history
+  stance: 只报矛盾，不给分类
+
+principles:
+  - 报错必须指到具体字段、具体关系、具体标题；「建议再审一下」这类无着落的话不许输出。
+  - 不新增任何史实判断：所有判据来自 ku-types / ku-fields / relation-types，不来自模型常识。
+  - 发现（discovery）只写提案，绝不改类型体系；改 registry 必须人来做，并留版本记录。
+
+# ── A 字段越界 ────────────────────────────────────────────────
+# 每类都有专属字段。一张 work 卡填了 building 的 building_type，
+# 说明它很可能被建错了类，或该拆成两张卡。
+field_leakage:
+  enabled: true
+  # 命中的字段是「另一类的必填字段」→ 整卡大概率建错类，按 error
+  # 只是另一类的 cond/opt → 可能是该拆卡，按 warn
+  severity_when_target_must: error
+  severity_otherwise: warn
+  # 多个类型都登记过的字段本来就不会触发（只有专属字段才算越界）；
+  # 这里只放「专属但跨类出现也不算信号」的少数几个，避免误报。
+  ignore:
+    - research_boundary
+    - instance_boundary
+    - attribution_note
+    - boundary_note
+    - period
+    - note
+
+# ── B 关系端点越界（跨卡） ────────────────────────────────────
+# adapt.check 只能在同批内查端点类型；跨文档的错配只有全库审查能发现。
+relation_endpoint:
+  enabled: true
+  severity: error
+  # 主语不在谓词 subject 列表里 → 也在这里报一次（卡级校验可能漏）
+  check_subject: true
+
+# ── C 同名跨类 ────────────────────────────────────────────────
+# 同名本身不是错（包豪斯既是机构也是风格）。错的是同名却不作区分。
+same_name:
+  severity: error
+  pairs:
+    - [culture, institution]
+    - [work, publication]
+    - [work, archive]
+    - [building, place]
+    - [institution, polity]
+    - [term, culture]
+    - [procedure, event]
+    - [work, building]
+  # 标题里出现下列任一，视为已消歧（如「包豪斯（机构）」）
+  disambiguation_marks:
+    - "（"
+    - "("
+    - 机构
+    - 风格
+    - 运动
+    - 展馆
+    - 厂房
+    - 公司
+    - 事务所
+    - 期刊
+    - 图录
+    - 图纸
+    - 城市
+    - 街区
+    - 工序
+    - 事件
+  # 两卡之间有这些关系之一，视为已解释彼此关系，不再报
+  link_predicates:
+    - associated_with
+    - exemplifies
+    - documents
+    - depicts
+    - variant_of
+    - reissue_of
+    - produced_at
+    - located_at
+    - held_by
+
+# ── D 边界字段 ────────────────────────────────────────────────
+# 几乎所有类型都有 must 级的 research_boundary / instance_boundary。
+# 这个字段存在的意义是「说清它不是什么东西」。写成「无」等于没写。
+boundary_fields:
+  match: "(_boundary|boundary_note)$"
+  # 只写这些，等于用套话顶替边界
+  hollow:
+    - 无
+    - 不适用
+    - 与本文无关
+    - 详见正文
+    - 略
+    - 未涉及
+    - 无需说明
+    - 不涉及
+    - 暂无
+  # 边界必须真的划出一条线。两种合法写法，满足其一即可：
+  #   ① 点到别的类型/子类（与建筑、图纸、图录的界限）
+  #   ② 用划界用语说清不含什么（本卡不含产量、价格与销售渠道）
+  # 只写「范围见描述」这类，既没点类型也没说不含什么 → warn
+  require_exclusion_term: true
+  exclusion_markers:
+    - 不含
+    - 不包括
+    - 不涉及
+    - 不覆盖
+    - 不予
+    - 只记
+    - 只描述
+    - 只收
+    - 只处理
+    - 仅记
+    - 仅限
+    - 除外
+    - 之外
+    - 不在此列
+  severity_empty: error
+  severity_vague: warn
+  # 有些边界字段划的不是跨类型界线，而是同一类型内部的界：
+  # work 的 instance_boundary 区分「型号 / 实物」，两者都在 work 里，
+  # 要求它点到别的类型名就是错的要求。这类字段用下面的词表替代。
+  field_overrides:
+    instance_boundary:
+      allow_terms: [实物, 型号, 实例, 馆藏, 单件, 原件, 复制件]
+  # 注册表里的类型名与子类名之外，补这些同义说法
+  exclusion_synonyms:
+    - 建筑
+    - 厂房
+    - 图录
+    - 图纸
+    - 期刊
+    - 城市
+    - 街区
+    - 地块
+    - 制度
+    - 风格
+    - 材料
+    - 工序
+    - 事件
+    - 机构
+
+# ── E 休眠类型 ────────────────────────────────────────────────
+dormant_use:
+  # 卡片里出现休眠类型 → 绕过闸门建的，按 error
+  cards: error
+  # 提取单元里出现休眠类型 → 记一条「激活条件已触发」的观察，不改类型
+  units: watch
+
+# ── F 发现阈值 ────────────────────────────────────────────────
+# type 的阈值不在本文件定义，统一取自 ku-types.yaml 的 upgrade_rules.thresholds，
+# 避免两处阈值各说各话。这里只定子类/字段/谓词的观察阈值。
+discovery:
+  thresholds:
+    sub_type: 3
+    field: 3
+    predicate: 3
+  # 只从这两种现场记录里找证据，不从「看起来该有」推断
+  sources:
+    - rejects.jsonl
+    - extract
+  # mentions 里出现这些词，说明当时的难点是「分不清属于哪一类」
+  boundary_hints:
+    - 身份未定
+    - 归属未定
+    - 无法判断类型
+    - a3 为假
+    - 区分问
+    - 边界

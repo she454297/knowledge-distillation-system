@@ -1,0 +1,2781 @@
+{
+ "doc_id": "2026-design-history-ch25-central-eastern-europe",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-skoda-works-ch25",
+   "title": "斯柯达公司（Škoda Works）",
+   "description": "最初制造武器的捷克斯洛伐克企业，收购劳林与克里门特公司后分出摩托车与汽车子公司；本章记其通过斯柯达大众与斯柯达迅捷两款车在 30 年代取得突破。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "斯柯达公司（Škoda Works）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "斯柯达公司（Škoda Works）最初制造武器"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "收购劳林与克里门特公司，分支出摩托车子公司，不久后成立汽车子公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "它收购了成立于1985年，制造自行车的劳林与克里门特公司（Laurin & Klement）"
+      },
+      {
+       "block": "S0065",
+       "quote": "斯柯达于是分支出生产摩托车的子公司，不久后又成立了生产汽车的子公司"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "斯柯达商标；希斯巴诺-苏莎（许可证生产）；斯柯达大众；斯柯达迅捷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "第一款使用斯柯达商标的汽车是豪华的希斯巴诺-苏莎（Hispano-Suiza）轿车"
+      },
+      {
+       "block": "S0065",
+       "quote": "通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "武器；摩托车；汽车；卡车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "斯柯达公司（Škoda Works）最初制造武器"
+      },
+      {
+       "block": "S0065",
+       "quote": "劳林与克里门特公司在1925年与斯柯达工厂合并之前就开始制造卡车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其资本、厂址与产量",
+     "state": "not_found",
+     "scope": "资本与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "在两次世界大战的间期，捷克斯洛伐克生产了两种重要的汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "斯柯达代表本章工业设计中「军转民 + 并购 + 许可证生产」的路径，与巴塔的福特制形成两种工业化来源。",
+   "questions": "原文「成立于1985年，制造自行车」显系 1895 之误；建卡保留原文，未擅自改写。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-laurin-klement-ch25",
+   "title": "劳林与克里门特公司（Laurin & Klement）",
+   "description": "制造自行车起家的公司，其第一款汽车沃驱尔特成功后扩大汽车生产并以自己名号售车至 20 年代；1925 年与斯柯达工厂合并。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "劳林与克里门特公司（Laurin & Klement）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "制造自行车的劳林与克里门特公司（Laurin & Klement）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "自行车；汽车；卡车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "制造自行车的劳林与克里门特公司"
+      },
+      {
+       "block": "S0065",
+       "quote": "劳林与克里门特公司在1925年与斯柯达工厂合并之前就开始制造卡车"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "沃驱尔特（Voiturette）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "由于劳林与克里门特公司于1905年推出的第一款汽车沃驱尔特（Voiturette）获得成功"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1925 年与斯柯达工厂合并",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "劳林与克里门特公司在1925年与斯柯达工厂合并之前就开始制造卡车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记创办人、厂址与合并后的品牌处置",
+     "state": "not_found",
+     "scope": "创办人与厂址本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "他们扩大了汽车生产，并以自己公司的名号生产汽车直到20世纪20年代"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章汽车工业的时间起点：先自行车、再汽车、再卡车，最后被并购进更大的军工体系。",
+   "questions": "沃驱尔特与第 13 章、第 17 章早期汽车是否构成技术传承？本章未展开。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-skoda-popular-rapid-ch25",
+   "title": "斯柯达大众与斯柯达迅捷",
+   "description": "斯柯达于 1934 年推出的两款汽车，使其在 30 年代取得突破；两款车有老爷车、敞篷车、折篷车等样式，具备后掠式车身、程式化挡风栅栏与圆形前挡泥板等设计特征。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "斯柯达大众（Škoda Popular）；斯柯达迅捷（Škoda Rapid）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "乘用汽车（两款车系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "通过于1934年推出的两款汽车斯柯达大众"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1934 年推出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "斯柯达公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "斯柯达在20世纪30年代取得了突破"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "两款车推出了包括老爷车和敞篷车、折篷车在内的不同样式"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "老爷车；敞篷车；折篷车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "两款车推出了包括老爷车和敞篷车、折篷车在内的不同样式"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "后掠式车身；程式化的挡风栅栏；圆形前挡泥板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "包括后掠式的车身，程式化的挡风栅栏和圆形的前挡泥板"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记两款车系及其样式，不含后续型号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记排量、尺寸、产量与设计师",
+     "state": "not_found",
+     "scope": "技术参数与设计师本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "斯柯达在20世纪30年代取得了突破"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两款车是本章少见的、以「设计特征」而非技术参数被描述的工业产品。",
+   "questions": "「欧洲其他地方相似车型中最好的设计特征」是本章评价还是引自研究？未具名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-tatra-ch25",
+   "title": "塔特拉（Tatra）",
+   "description": "中欧第一家汽车制造商内瑟尔斯铎·沃根博公司于 1919 年更名，名称来自塔特拉山脉；以汉斯·莱德温卡设计的管状骨架、独立悬架与后置风冷发动机流线型车著称。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "塔特拉（Tarta／Tatra）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "1919年，中欧第一家汽车制造商内瑟尔斯铎·沃根博公司（Nesselsdorfer Wagenbau-Fabriksgesellschaft）更名为塔特拉，名称来源于塔特拉山脉"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "由内瑟尔斯铎·沃根博公司更名而来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "中欧第一家汽车制造商内瑟尔斯铎·沃根博公司（Nesselsdorfer Wagenbau-Fabriksgesellschaft）更名为塔特拉"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "小型车；流线型多乘客豪华汽车；后续改进车型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "这款小型车是塔特拉公司第一款具有标志性特征的车型"
+      },
+      {
+       "block": "S0069",
+       "quote": "在特塔拉77这款多乘客的豪华汽车中"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "汉斯·莱德温卡（设计师）；保罗·杰瑞（车身设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "奥地利设计师汉斯·莱德温卡（Hans Ledwinka, 1878—1967）在为另一家汽车制造商工作后重返塔特拉"
+      },
+      {
+       "block": "S0069",
+       "quote": "塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "塔特拉 11；塔特拉 12 至 57；塔特拉 77；塔特拉 86；塔特拉 97；塔特拉 V570",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "并设计了塔特拉11（Tarta 11）"
+      },
+      {
+       "block": "S0066",
+       "quote": "在塔特拉11之后的塔特拉12到塔特拉57均具有重要的提升"
+      },
+      {
+       "block": "S0069",
+       "quote": "并且为后续的几款车型塔特拉86、塔特拉97做好了铺垫"
+      },
+      {
+       "block": "S0069",
+       "quote": "那是一张小型汽车塔特拉V570的平面图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记厂址、产量与战后沿革",
+     "state": "not_found",
+     "scope": "厂址与沿革本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "塔特拉的其他专利也被捷克斯洛伐克的占领者德国没收"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "塔特拉是本章工业设计里最完整的技术—形式创新链，也是唯一写到专利被占领者没收的企业。",
+   "questions": "它的流线型车身与第 28 章美国流线型设计谁先谁后？本章只提杰瑞的引领地位。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-hans-ledwinka-ch25",
+   "title": "汉斯·莱德温卡",
+   "description": "奥地利设计师，为另一家汽车制造商工作后重返塔特拉，设计塔特拉 11 及后续车型；本章记其塔特拉 V570 图纸曾向希特勒展示，可能成为保时捷设计的来源。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Ledwinka",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "奥地利设计师汉斯·莱德温卡（Hans Ledwinka, 1878—1967）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1878—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "（Hans Ledwinka, 1878—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计师；工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "奥地利设计师汉斯·莱德温卡（Hans Ledwinka, 1878—1967）在为另一家汽车制造商工作后重返塔特拉"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "塔特拉 11；塔特拉 12 至 57 的改进；塔特拉 77；塔特拉 V570 平面图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "并设计了塔特拉11（Tarta 11）"
+      },
+      {
+       "block": "S0069",
+       "quote": "莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破"
+      },
+      {
+       "block": "S0069",
+       "quote": "那是一张小型汽车塔特拉V570的平面图，其带有后置的空气冷却发动机"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塔特拉（重返）；此前另一家汽车制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "在为另一家汽车制造商工作后重返塔特拉"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称保时捷的设计很可能基于其曾向希特勒展示的图纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "保时捷的设计很可能基于莱德温卡曾经向希特勒展示过的图纸"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、专利清单与战后经历",
+     "state": "not_found",
+     "scope": "训练与专利本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "塔特拉的其他专利也被捷克斯洛伐克的占领者德国没收"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莱德温卡把本章汽车设计与第 27 章德国大众汽车的可能起源连成一条有争议的因果链。",
+   "questions": "「很可能基于」是本章推测；若查专利诉讼或图纸档案，可升级为 stated 或推翻。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-tatra-11-ch25",
+   "title": "塔特拉 11",
+   "description": "汉斯·莱德温卡设计的塔特拉公司第一款具标志性特征的小型车：后部具有独立悬架的管状骨架；本章称其引领了现代小型车的许多基本特征设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "塔特拉 11（Tarta 11）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "并设计了塔特拉11（Tarta 11）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "小型汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "这款小型车是塔特拉公司第一款具有标志性特征的车型"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·莱德温卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "奥地利设计师汉斯·莱德温卡（Hans Ledwinka, 1878—1967）在为另一家汽车制造商工作后重返塔特拉，并设计了塔特拉11"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "这款小型车是塔特拉公司第一款具有标志性特征的车型"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "后部具有独立悬架的管状骨架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "其中突出的特征便是其后部具有 独立悬架的管状骨架"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记塔特拉 11，不含塔特拉 12 至 57 的后续改进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "在塔特拉11之后的塔特拉12到塔特拉57均具有重要的提升"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记投产年、排量、产量与尺寸",
+     "state": "not_found",
+     "scope": "参数本章无据",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "并设计了塔特拉11（Tarta 11）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "塔特拉 11 把「管状骨架 + 独立悬架」确立为本章汽车设计的结构性起点。",
+   "questions": "它与第 17 章早期小型车的结构差异为何？本章未作技术比较。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-tatra-77-ch25",
+   "title": "塔特拉 77",
+   "description": "莱德温卡设计、1933 年推出的重大突破：第一款根据空气动力学原理设计的流线型车身汽车，装配后置空气冷却发动机；车身由匈牙利工程师保罗·杰瑞设计，散热片外露在后部作为设计的一部分。图 25.06 为其图版。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "塔特拉 77（图 25.06）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "图 25.06：塔特拉 77,1934。塔特拉档案技术博物馆。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "流线型多乘客豪华汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在特塔拉77这款多乘客的豪华汽车中"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·莱德温卡（整车）；保罗·杰瑞（车身）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破"
+      },
+      {
+       "block": "S0069",
+       "quote": "塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933 年推出（图 25.06 记为 1934 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破"
+      },
+      {
+       "block": "S0068",
+       "quote": "图 25.06：塔特拉 77,1934。塔特拉档案技术博物馆。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "采用流线型车身并装配有后置空气冷却发动机"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "按空气动力学原理设计的流线型车身；后置空气冷却发动机；散热片外露于车身后部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "这款汽车第一个根据空气动力学原理设计，采用流线型车身并装配有后置空气冷却发动机（图25.06）"
+      },
+      {
+       "block": "S0069",
+       "quote": "将散热片外露在车身后部作为设计的一部分"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "生产数量少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "虽然生产数量少，但是塔特拉77收到了极好的媒体评价"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "为后续塔特拉 86 与塔特拉 97 做好铺垫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "并且为后续的几款车型塔特拉86、塔特拉97做好了铺垫，后续两款车型有了一些改进并且被大量生产"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记塔特拉 77；图 25.06 为其图版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "图 25.06：塔特拉 77,1934。塔特拉档案技术博物馆。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、排量、最高时速与确切产量",
+     "state": "not_found",
+     "scope": "技术参数本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "虽然生产数量少，但是塔特拉77收到了极好的媒体评价"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "塔特拉 77 是本章把「功能决定形式」推到空气动力学层面的实例，也是与德国大众汽车争议的交点。",
+   "questions": "正文记 1933 推出、图注记 1934，本章两处年份不一致，已在 design_date 并存保留。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-paul-jaray-ch25",
+   "title": "保罗·杰瑞",
+   "description": "匈牙利工程师，引领流线型车身设计发展的设计师，为塔特拉 77 设计车身并把散热片外露于后部作为设计的一部分。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paul Jaray",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1974",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "（Paul Jaray, 1889—1974）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；流线型车身设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "作为引领了流线型车身设计发展的设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "塔特拉 77 车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、专利与其他车型",
+     "state": "not_found",
+     "scope": "训练与其他车型本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在特塔拉77这款多乘客的豪华汽车中，将散热片外露在车身后部作为设计的一部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "杰瑞把空气动力学从工程约束变成可见的形式语汇，是本章「形式追随功能」最纯粹的一例。",
+   "questions": "他的流线型专利是否也为德国或美国车厂采用？本章未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-tatra-97-halt-ch25",
+   "title": "塔特拉 97 停产与专利被没收",
+   "description": "德国占领捷克斯洛伐克后，流线型塔特拉 97 停止生产，因希特勒认为它与费迪南德·保时捷为大众汽车所作设计太过相似；塔特拉的其他专利也被占领者德国没收。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "战时占领导致的产品停产与专利没收",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "流线型塔特拉97在1939年德 国人占领捷克斯洛伐克之后便停止了生产"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1939 年德国人占领捷克斯洛伐克之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "流线型塔特拉97在1939年德 国人占领捷克斯洛伐克之后便停止了生产"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "希特勒认为塔特拉 97 与保时捷为大众汽车所作设计太过相似，且正准备大量生产后者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "因为希特勒（Hitler）认为它与大众汽车（Volksagen）中费迪南德·保时捷（Ferdinand Porsche）的设计太过相似，而希特拉正准备大量生产后者"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "本章未记停产令的发布机构与执行过程",
+     "state": "not_found",
+     "scope": "执行过程本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "流线型塔特拉97在1939年德 国人占领捷克斯洛伐克之后便停止了生产"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "塔特拉 97 停产；塔特拉其他专利被德国没收",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "塔特拉的其他专利也被捷克斯洛伐克的占领者德国没收"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记专利清单与战后返还情况",
+     "state": "not_found",
+     "scope": "专利清单本章无据",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "保时捷的设计很可能基于莱德温卡曾经向希特勒展示过的图纸"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章汽车设计的结尾写成政治事件：形式相似性直接导致产品消失与技术转移。",
+   "questions": "这一争议与第 27 章德国大众汽车叙事是否可对接？本章已给出「很可能基于」的线索。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-book-beautiful-ch25",
+   "title": "美丽图书运动（The Book Beautiful movement）",
+   "description": "对量产书籍设计的回应，与象征主义、艺术与工艺运动、新艺术运动一道影响 19 世纪后期捷克的装帧与海报设计；领导者之一为沃杰克·派西。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "书籍装帧与版面设计运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "美丽图书运动（The Book Beautiful movement）是对量产书籍设计的回应"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "19 世纪后期起（本章未记终止）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "19世纪后期，捷克与欧洲其他国家一起受 到了象征主义（Symbolism）、艺术与工艺运动（The Arts and Crafts movement）以及新艺术运动（Art Nouveau）等文化思潮的影响"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "捷克（与欧洲其他国家共享思潮）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "捷克与欧洲其他国家一起受 到了象征主义"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "强调装帧艺术与海报设计；以装饰性细节、自然形态与交叉树枝为基础建立装饰体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "这些文化思潮在装帧艺术和海报设计中的影响与在建筑、家具设计和日用品设计中的影响一样明显"
+      },
+      {
+       "block": "S0072",
+       "quote": "他偏爱装饰性的细节，并在其设计中广泛使用"
+      },
+      {
+       "block": "S0072",
+       "quote": "他以变化丰富的交叉树枝为基础建立了"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "沃杰克·派西（领导者之一）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "运动的领导者之一沃杰克·派西（Vojtěch Preissig, 1873—1944）"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "作为对量产书籍设计的回应",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "是对量产书籍设计的回应"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其宣言、成员名单与组织",
+     "state": "not_found",
+     "scope": "宣言与成员本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "运动的领导者之一沃杰克·派西"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章平面设计的起点放在「反对量产书籍」上，与后文功能主义的标准化构成全章的首尾张力。",
+   "questions": "与第 10 章英国美丽图书运动是否同一脉络的延伸？本章未作跨章指认。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-vojtech-preissig-ch25",
+   "title": "沃杰克·派西",
+   "description": "美丽图书运动领导者之一，对动植物形态学有兴趣的艺术家；布拉格应用艺术学院出身，自 19 世纪 90 年代起为活跃的书籍设计师与插画师，后成为字体与排版设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vojtěch Preissig",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "运动的领导者之一沃杰克·派西（Vojtěch Preissig, 1873—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "（Vojtěch Preissig, 1873—1944）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在布拉格应用艺术学院就读",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "派西曾在布拉格应用艺术学院就读"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师；插画师；字体与排版设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "并从19世纪90年代起就一直是活跃的书籍设计师和插画师"
+      },
+      {
+       "block": "S0077",
+       "quote": "作为一名字体和排版设计师，据说派西曾从油布块中剪切出字母"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "派西古字体（Preissig Antikva）；装饰性书籍设计；交叉树枝装饰体系；若干字母表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "最终捷克国家印刷局（Czech Sate Printing Office）于1925年将其剪切并发布为派西古字体（Preissig Antikva）"
+      },
+      {
+       "block": "S0077",
+       "quote": "他于1914年左右设计的几个字母表体现出他钟情于粗糙的边角"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "派西古字体成为捷克字体设计的里程碑和后来设计师的灵感源泉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "这成为捷克字体设计的里程碑和后来设计师的灵感源泉（图25.07）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任教与旅居经历",
+     "state": "not_found",
+     "scope": "任教与旅居本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "是一位对动植物形态学等自然学科有浓厚兴趣的艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "派西把自然形态学与手工剪切字母带进字体设计，是本章「装饰性」一路的源头人物。",
+   "questions": "他从油布块剪切字母的做法，与第 10 章、第 12 章的私人出版社字体实验是否同法？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-preissig-antikva-ch25",
+   "title": "派西古字体（Preissig Antikva）",
+   "description": "派西多年改进古典书用字体的成果，由捷克国家印刷局于 1925 年剪切发布；本章称其为捷克字体设计的里程碑与后来设计师的灵感源泉。图 25.07 为其图版。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "派西古字体（Preissig Antikva）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "最终捷克国家印刷局（Czech Sate Printing Office）于1925年将其剪切并发布为派西古字体（Preissig Antikva）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "书用字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "多年来，他一直从事改进古典书用字体的工作"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃杰克·派西",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "据说派西曾从油布块中剪切出字母"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925 年发布（此前设计于 1914 年左右的字母表）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "最终捷克国家印刷局（Czech Sate Printing Office）于1925年将其剪切并发布为派西古字体"
+      },
+      {
+       "block": "S0077",
+       "quote": "他于1914年左右设计的几个字母表体现出他钟情于粗糙的边角"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记铸字材料",
+     "state": "not_found",
+     "scope": "铸字材料本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "将其剪切并发布为派西古字体"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "从油布块中剪切出字母；保留粗糙边角以留住人的触感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "据说派西曾从油布块中剪切出字母"
+      },
+      {
+       "block": "S0077",
+       "quote": "体现出他钟情于粗糙的边角，以保留人的触感"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记派西古字体；图 25.07 为其图版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "图25.07：沃杰克·派西，派西古字体，1914年。纽贝里图书馆，芝加哥。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记字号系列、字重与铸字厂",
+     "state": "not_found",
+     "scope": "字号与铸字厂本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "这成为捷克字体设计的里程碑和后来设计师的灵感源泉（图25.07）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一套字体同时承载「古典改进」与「手工触感」两种取向，也解释了后文门哈特为何要刻意回避其个人风格。",
+   "questions": "正文记 1925 发布、图注记 1914，本章两处年份不一；已并存保留，待外部核对。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-preissig-ornament-ch25",
+   "title": "派西的自然形态装饰方法",
+   "description": "派西以对动植物形态学的兴趣为基础，偏爱装饰性细节，并以变化丰富的交叉树枝建立一套精巧的装饰；同时采用维也纳分离派的抽象几何装饰风格。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "装饰应以自然形态（交叉树枝）为基础，并保留人的触感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他以变化丰富的交叉树枝为基础建立了"
+      },
+      {
+       "block": "S0077",
+       "quote": "一套精巧的装饰"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃杰克·派西；格塞拉、本达、布鲁南等阿泰尔原始成员亦遵循此法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "但他同时也采用了维也纳分离派的抽象几何装饰风格，其他设计师也遵循此法"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "交叉树枝；装饰性细节；粗糙边角；人的触感；抽象几何装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他偏爱装饰性的细节，并在其设计中广泛使用"
+      },
+      {
+       "block": "S0077",
+       "quote": "体现出他钟情于粗糙的边角，以保留人的触感"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19 世纪后期象征主义、艺术与工艺运动与新艺术运动的影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "19世纪后期，捷克与欧洲其他国家一起受 到了象征主义（Symbolism）、艺术与工艺运动（The Arts and Crafts movement）以及新艺术运动（Art Nouveau）等文化思潮的影响"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "书籍装帧、海报、邮票与字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些成员既是书籍设计师和插画师，也同时设计海报、邮票和其他平面形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该方法的宣言文本与教学传播",
+     "state": "not_found",
+     "scope": "宣言与传播本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "派西的艺术灵感大部分来源于自然"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章「装饰性」一路写成一套可辨认的方法，而非笼统的风格标签。",
+   "questions": "交叉树枝装饰与第 12 章新艺术的自然纹样是否同源？本章未比较。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frantisek-kysela-ch25",
+   "title": "弗兰迪谢克·格塞拉",
+   "description": "艾泰尔原始成员、20 年代布拉格应用艺术学院教授，本章称其为 20 年代捷克斯洛伐克主要海报艺术家之一；在战争间期所有捷克商业艺术家中从事门类最广、风格最多样的设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "František Kysela",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "该团体成员包括平面设计艺术家弗兰迪谢克·格塞拉（František Kysela, 1881—1941）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1941",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "（František Kysela, 1881—1941）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计艺术家；海报艺术家；书籍设计师；插画师；壁纸、织物与地毯设计师；教授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "该团体成员包括平面设计艺术家弗兰迪谢克·格塞拉"
+      },
+      {
+       "block": "S0079",
+       "quote": "弗兰迪谢克·格塞拉是20世纪20年代捷克斯洛伐克主要的海报艺术家之一"
+      },
+      {
+       "block": "S0024",
+       "quote": "弗兰迪谢克·格塞拉曾作为壁纸、织物和地毯设计师加入布拉格艺术工作坊"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "布拉格应用艺术学院（教授，为平面设计师授课）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他们都是20世纪20年代布拉格应用艺术学院的教授。格塞拉和本达为平面设计师授课"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "艾泰尔艺术家合作团体（原始成员）；布拉格艺术工作坊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "其他设计师也遵循此法。这些人包括弗兰迪谢克·格塞拉（František Kysela）、亚诺斯拉夫·本达（Jaroslav Benda）和乌拉基斯拉夫·胡戈·布鲁南（Vratislav Hugo Brunner）等阿泰尔团体的原始成员"
+      },
+      {
+       "block": "S0024",
+       "quote": "曾作为壁纸、织物和地毯设计师加入布拉格艺术工作坊"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "多样表现风格的海报；1925 年巴黎博览会捷克展馆精致挂毯；书籍、邮票与纺织品图案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在设计中运用多样的表现风格"
+      },
+      {
+       "block": "S0024",
+       "quote": "墙上悬挂着由艺术家弗兰迪谢克·格塞拉设计的精致挂毯"
+      },
+      {
+       "block": "S0024",
+       "quote": "这种风格表达在1925年巴黎国际装饰艺术博览会的捷克展馆中达到了顶峰"
+      },
+      {
+       "block": "S0088",
+       "quote": "设计门类从海报设计跨越到纺织品图案和挂毯设计"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其在所有战争期间的捷克商业艺术家中设计门类最广泛、风格最多样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在所有战争期间的捷克商业艺术家之中，格塞拉从事的设计门类最为广泛、风格最为多样，设计门类从海报设计跨越到纺织品图案和挂毯设计，风格从高度具象性跨越到概念性与功能性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体海报作品名称与训练",
+     "state": "not_found",
+     "scope": "作品清单与训练本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他们都重视字体设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "格塞拉把本章前段的工艺团体、中段的民族风格展馆与后段的商业艺术连成一条个人线索。",
+   "questions": "他既是艾泰尔成员又是应用艺术学院教授，本章未说明这双重身份是否影响其风格转向。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jaroslav-benda-ch25",
+   "title": "亚诺斯拉夫·本达",
+   "description": "艾泰尔原始成员、布拉格应用艺术学院教授，主要从事图书设计与字体设计；本章记其 1913—1914 年海报采用干净的无衬线大写字母，设计过字体但未发表。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jaroslav Benda",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "亚诺斯拉夫·本达（Jaroslav Benda, 1882—1970）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1970",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "（Jaroslav Benda, 1882—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师；插画师；海报设计师；字体设计师；教授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些成员既是书籍设计师和插画师，也同时设计海报、邮票和其他平面形式"
+      },
+      {
+       "block": "S0079",
+       "quote": "而本达和布鲁南则主要从事图书设计工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "布拉格应用艺术学院（教授，为平面设计师授课）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "格塞拉和本达为平面设计师授课"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "图书设计；1913—1914 年间采用无衬线大写字母的海报；未发表的字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "本达在1913—1914年间设计的海报中采用干净的无衬线（san serif）大写字母"
+      },
+      {
+       "block": "S0079",
+       "quote": "布鲁南和本达设计过字体但并未发表"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "艾泰尔艺术家合作团体（原始成员）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "亚诺斯拉夫·本达（Jaroslav Benda）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体书名与字体名称",
+     "state": "not_found",
+     "scope": "作品名称本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他们都重视字体设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本达在本章是「无衬线大写字母」的早期使用者，与后文奇肖尔德、泰格的无衬线主张形成时间差。",
+   "questions": "他未发表的字体与派西古字体是否构成两条对立的字体路线？本章未并置。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-vratislav-brunner-ch25",
+   "title": "乌拉基斯拉夫·胡戈·布鲁南",
+   "description": "艾泰尔原始成员，领导布拉格应用艺术学院装饰和装饰绘图部门，1928 年成为该校校长；主要从事图书设计，尝试更具个人风格的装饰形式。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vratislav Hugo Brunner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "乌拉基斯拉夫·胡戈·布鲁南（Vratislav Hugo Brunner）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师；插画师；海报设计师；装饰绘图部门主管；校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "布鲁南领导着装饰和装饰绘图部门，并于1928年成为该学校的校长"
+      },
+      {
+       "block": "S0079",
+       "quote": "而本达和布鲁南则主要从事图书设计工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "布拉格应用艺术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他们都是20世纪20年代布拉格应用艺术学院的教授"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "图书设计；1914 年为蒙马特美国酒吧设计的海报；未发表的字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "在于1914年为布拉格前卫艺术的聚集地蒙马特美国酒吧（Montmartre American Bar）设计的海报中，布鲁纳选择了捷克立体主义的尖锐形式作为他设计的尖角字母的"
+      },
+      {
+       "block": "S0079",
+       "quote": "布鲁南和本达设计过字体但并未发表"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其尝试了更具个人风格的装饰形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "而布鲁南则尝试了更具个人风格的装饰形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒、训练与具体书名",
+     "state": "not_found",
+     "scope": "生平与书名本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他们都是20世纪20年代布拉格应用艺术学院的教授"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布鲁南把捷克立体主义的尖锐形式带进字母设计，是本章「立体主义进入平面」的明确例证。",
+   "questions": "1928 年出任校长是否意味着装饰路线在学院制度化？本章只记事实未作判断。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frantisek-bilak-ch25",
+   "title": "弗兰迪谢克·比拉克",
+   "description": "雕塑家、画家、建筑家与象征主义／新艺术运动相关的哲学思想家，视书为精神生命的象征；在自己的书中同时承担作者、设计师、插画师与装订师，追求文字与视觉统一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "František Bílak",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "弗兰迪谢克·比拉克（František Bílak, 1872—1941）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1941",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "（František Bílak, 1872—1941）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕塑家；画家；建筑家；哲学思想家；书籍作者、设计师、插画师与装订师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "对于雕塑家、画家、建筑家以及象征主义、新艺术运动相关领域的哲学思想家弗兰迪谢克·比拉克"
+      },
+      {
+       "block": "S0081",
+       "quote": "在他的书中，比拉克以作者、设计师、插画师、装订师的身份寻求一种文字与视觉统一"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1909 年《道路》（Cesta）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "在1909年出版的《道路》（Cesta）一书中，比拉克通过具有表现力的图画和哥特风格的字体"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其作品令人想起威廉·莫里斯的凯尔姆斯科特出版社的精致作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "令人想起威廉·莫里斯的凯尔姆斯科特出版社（Kelmscott Press）的精致作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、其他书名与任教",
+     "state": "not_found",
+     "scope": "训练与书目本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "对于雕塑家、画家、建筑家以及象征主义、新艺术运动相关领域的哲学思想家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "比拉克把「书是精神生命的象征」推到全书自制的极端，是本章私人出版社路线最具哲学色彩的一例。",
+   "questions": "他与第 10 章凯尔姆斯科特出版社的呼应，本章只作风格类比，未说是否有直接接触。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josef-vachal-ch25",
+   "title": "约瑟夫·瓦萨尔",
+   "description": "画家、雕塑家、木雕师、平面设计师与作家，常为自己表达艺术家苦恼的书进行插图绘制、排版、打印与装订。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josef Váchal",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "约瑟夫·瓦萨尔（Josef Váchal, 1884—1869）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1869（原文如此，显系笔误）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "（Josef Váchal, 1884—1869）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；雕塑家；木雕师；平面设计师；作家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "约瑟夫·瓦萨尔（Josef Váchal, 1884—1869）作为画家、雕塑家、木雕师、平面设计师、作家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "自制书（插图、排版、打印、装订）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "也常为自己表达作为艺术家苦恼的书进行插图绘制、排版、打印、装订"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记书名、出版年与训练",
+     "state": "not_found",
+     "scope": "书名与训练本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "也常为自己表达作为艺术家苦恼的书进行插图绘制、排版、打印、装订"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瓦萨尔与比拉克共同构成本章「艺术家自制书」的一组，把设计、写作与制作合为一人。",
+   "questions": "原文生卒 1884—1869 明显矛盾；建卡照录并标出，待外部核对。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-mucha-state-symbols-ch25",
+   "title": "慕夏为新国家设计的邮票、钞票与国家标志",
+   "description": "1918 年国家委员会邀请慕夏设计新邮票，第一套以布拉格城堡为主要元素；之后又设计钞票、国徽初始版本，并为警察制服提出建议。大量使用新艺术装饰与字体以及狮子、鹰、鸽子等国家符号。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "新国家邮票系列；钞票；国徽初始版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "邀请新艺术运动代表艺术家与捷克民族主义者艾尔冯斯·慕夏（Alphonse Mucha）设计新的邮票"
+      },
+      {
+       "block": "S0083",
+       "quote": "之后慕夏又被邀请设计钞票"
+      },
+      {
+       "block": "S0083",
+       "quote": "例如国徽的初始版本"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "邮票、钞票与国家标志设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "除了邮票和纸币，慕夏还设计 了其他国家标志"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾尔冯斯·慕夏（Alphonse Mucha）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "邀请新艺术运动代表艺术家与捷克民族主义者艾尔冯斯·慕夏（Alphonse Mucha）设计新的邮票"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1918 年受邀；部分钞票于 1919 年和 1920 年流通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "1918年，在新宪法制定前两年，引领捷克斯洛伐克走向完全独立的国家委员会（The National Committee）邀请"
+      },
+      {
+       "block": "S0083",
+       "quote": "其中的一些在1919年和1920年流通"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "国家委员会（The National Committee）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "引领捷克斯洛伐克走向完全独立的国家委员会（The National Committee）邀请"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记印制工艺",
+     "state": "not_found",
+     "scope": "印制工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "慕夏设计的第一个邮票系列以布拉格城堡（The Prague Castle）为主要元素"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以布拉格城堡作国家身份象征，并大量使用新艺术装饰、字体与狮子、鹰、鸽子等国家色彩符号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "布拉格城堡既是捷克国家身份最突出的象征，也体现了强烈的传统色彩"
+      },
+      {
+       "block": "S0083",
+       "quote": "慕夏大量使用新艺术运动中的装饰和字体，同时还运用包括狮子、鹰、鸽子在内的具有捷克国家色彩的符号"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "新国家的邮票、纸币、国徽与制服标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "他甚至还为警察制服的设计提出建议"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记慕夏为新国家所作的邮票、钞票与标志设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "除了邮票和纸币，慕夏还设计 了其他国家标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记邮票面值、印量与国徽最终定稿",
+     "state": "not_found",
+     "scope": "面值与定稿本章无据",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "例如国徽的初始版本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章「国家认同优先」命题在平面设计上最直接的落点：一位新艺术代表艺术家被请来画新国家的符号。",
+   "questions": "慕夏 1910 年归国、1918 年受邀，其新艺术语汇为何被新国家选中？本章未解释。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "series",
+   "role": "subject",
+   "id": "work-slav-epic-ch25",
+   "title": "斯拉夫史诗（Slav Epic）",
+   "description": "慕夏归国后主要作品，由 20 幅大型油画构成的组画；自 1928 年推出后收到大众不同回应，许多人此时对现代主义风格的国际性更感兴趣。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "斯拉夫史诗（Slav Epic）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "被称为斯拉夫史诗（Slav Epic）的组画"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "大型油画组画（20 幅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他归国后主要的作品是一套由20幅大型油画构成的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾尔冯斯·慕夏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "慕夏于1910年从法国回到捷克"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928 年推出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "自1928年推出后，这套组画收到了大众不同的回应"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "油画（本章未记尺寸）",
+     "state": "not_found",
+     "scope": "尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "一套由20幅大型油画构成的"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "20 幅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "一套由20幅大型油画构成的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记该组画，不含慕夏此前在巴黎的海报与装饰设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他归国后主要的作品是一套由20幅大型油画构成的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各幅题名、展出地点与收藏",
+     "state": "not_found",
+     "scope": "题名与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "并伴随着捷克的独立在那里生活直到1939年去世"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "组画的历史题材与同期读者对国际现代主义的兴趣形成落差，本章用它给「民族风格」的热度画了一条下行曲线。",
+   "questions": "它与《美丽图书运动》一路的装饰民族主义是否共享同一批受众？本章未说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josef-capek-ch25",
+   "title": "约瑟夫·恰佩克",
+   "description": "把立体主义语汇引入海报设计的捷克艺术家之一；为小型文艺刊物《六月》设计海报时用局部图像表现全部客体，并以戏剧性双色书皮为书籍设计提供新的可能。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josef Capek",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "约瑟夫·恰佩克（Josef Capek, 1887—1945）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "（Josef Capek, 1887—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；书籍插画师；封面设计师；作家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "恰佩克作为一名书籍插画师、封面设计师和作家还参与到布拉格文学艺术中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1918 年为《六月》设计的海报；一系列戏剧性双色书皮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在于1918年为小型文艺刊物《六月》（Červen）设计的海报中，恰佩克描绘了以大楼局部为背景的叫卖报童的头与手"
+      },
+      {
+       "block": "S0085",
+       "quote": "为一些出版公司设计了一系列的具有戏剧性的双色书皮，为这一体裁提供了新的可能"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "吉米·德雷曼、吉日·克、瓦萨夫·斯帕拉（同期引入立体主义语汇）；卡雷尔·恰佩克（兄弟，《罗梭的万能工人》作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "吉米·德雷曼（Jiri Dréman, 1892—1946）、吉日·克（Jiri Kroha, 1893—1974）和瓦萨夫·斯帕拉（Václav Špálá, 1893—1974）在1918至1920年间将立体主义语汇引入海报设计中"
+      },
+      {
+       "block": "S0085",
+       "quote": "他的兄弟卡雷尔·恰佩克（Karel Čapek）是话剧《罗梭的万能工人》（R.U.R）的作者"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其《六月》海报的重大意义在于运用局部图像表现全部客体的立体主义绘画与拼贴技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "这张海报的重大意义在于，恰佩克对用局部图像表现全部客体这一立体主义绘画和拼贴技术的运用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、任教与其余书名",
+     "state": "not_found",
+     "scope": "训练与书目本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "还参与到布拉格文学艺术中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "恰佩克让本章的立体主义从家具与建筑进入海报，且明确点出「局部代整体」的拼贴技术。",
+   "questions": "其兄弟 Karel Čapek 创造「Robot」一词，本章顺带记下；是否值得单列一条术语卡？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "scene",
+   "role": "subject",
+   "id": "culture-brno-poster-scene-ch25",
+   "title": "布尔诺商业海报圈",
+   "description": "战争间期捷克两个海报制作中心之一。布尔诺不如布拉格国际化，但为摩拉维亚主要工业城市且与德国联系紧密，故很多海报设计师是德国人或具德国血统；本章点名汉斯·杰克什与爱德华·米伦。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "地域性商业海报设计与制作场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "当时有两个海报制作中心：布拉格和布尔诺"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "两次世界大战间期（本章未给确切起止）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "捷克斯洛伐克在战争间期努力追随作为现代商业和文化中心的法国和德国"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "布尔诺（摩拉维亚主要工业城市）；与德国联系紧密",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "虽然布尔诺不如布拉格那样在文化上具有国际性，但它是摩拉维亚主要的工业城市，与德国联系紧密"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "设计师多为德国人或具德国血统；承接文化活动、文学杂志排版与插图；海报风格现代、色调淡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "因此，很多布尔诺海报设计师是德国人或具有德国血统，如汉斯·杰克什（Hans Jakesch, 生卒不详）和爱德华·米伦（Eduard Milén, 1891—1976）"
+      },
+      {
+       "block": "S0086",
+       "quote": "他负责排版、插图，设计具有现代风格与淡色调的海报"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "汉斯·杰克什；爱德华·米伦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "如汉斯·杰克什（Hans Jakesch, 生卒不详）和爱德华·米伦（Eduard Milén, 1891—1976）"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "文学杂志《流行报》（Lidové noviny）；为文化活动设计海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "后者为众多文化活动设计海报"
+      },
+      {
+       "block": "S0086",
+       "quote": "米伦还将大部分时间一投入到文学杂志《流行报》（Lidové noviny）中"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "立体主义海报与自然主义、分离主义方法并存并实现突破",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "但立体主义海报仍伴随着更早的自然主义和分离主义方法实现了突破，促进了对其他来自法国和德国的现代风格的引入"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记布尔诺的广告公司名录与海报产量",
+     "state": "not_found",
+     "scope": "机构名录与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "当时有两个海报制作中心：布拉格和布尔诺"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把海报按城市分中心，是本章少见的、以产业结构而非风格解释设计差异的写法。",
+   "questions": "「德国血统」与德国风格更流行之间，本章隐含一条因果但未明说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-eduard-milen-ch25",
+   "title": "爱德华·米伦",
+   "description": "布尔诺海报设计师，为众多文化活动设计海报，并把大部分时间投入文学杂志《流行报》的排版、插图与现代风格淡色调海报设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eduard Milén",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "爱德华·米伦（Eduard Milén, 1891—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1891—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "（Eduard Milén, 1891—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；杂志排版与插图师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "他负责排版、插图，设计具有现代风格与淡色调的海报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "众多文化活动海报；《流行报》排版与插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "后者为众多文化活动设计海报"
+      },
+      {
+       "block": "S0086",
+       "quote": "米伦还将大部分时间一投入到文学杂志《流行报》（Lidové noviny）中"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《流行报》（Lidové noviny）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "投入到文学杂志《流行报》（Lidové noviny）中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练与具体海报题名",
+     "state": "not_found",
+     "scope": "训练与题名本章无据",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "因此，很多布尔诺海报设计师是德国人或具有德国血统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "米伦是本章布尔诺海报圈唯一有完整生卒与工作记录的设计师。",
+   "questions": "「淡色调」是本章对布尔诺海报的唯一形式描述，是否可据图版核实？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-czech-ad-agencies-ch25",
+   "title": "捷克战争间期广告公司群",
+   "description": "本章列举承接大部分海报作品的广告公司：帕克德工作室、布拉格 UR、笛卡尔、魏格特、树根工作室、霍夫鲍尔-帕克尼、埃尔布伦与沃迪卡工作室。埃米尔·韦斯为隶属工作室的行业领先海报设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "帕克德工作室（Studio Pacold）；布拉格 UR（UR Praga）；笛卡尔（Decart）；魏格特（Weigelt）；树根工作室（Studio Rötter）；霍夫鲍尔-帕克尼（Hofbauer-Pokorny）；埃尔布伦（Heilbrun）；沃迪卡工作室（The Vodiaka Studios）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "大部分的海报作品由帕克德工作室（Studio Pacold）、布拉格UR（UR Praga）、笛卡尔（Decart）、魏格特（Weigelt）、树根工作室（Studio Rötter）、霍夫鲍尔-帕克尼（Hofbauer-Pokorny）、埃尔布伦（Heilbrun）和沃迪卡工作室（The Vodiaka Studios）等广告公司完成"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "海报设计；为男士时尚、夜总会与汽车等客户设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "大部分的海报作品由帕克德工作室"
+      },
+      {
+       "block": "S0087",
+       "quote": "他为男士时尚，阿尔罕布拉（Alhambra）、卢赛恩歌舞饭店（Lucerne Cabraret-Restaurant）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "埃米尔·韦斯（隶属于工作室的行业领先海报设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "埃米尔·韦斯（Emil Weiss，1896—1964）是一位隶属于工作室的行业领先的海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "广告公司采用国外最新技术，与独立设计师的绘画、书籍设计、插图活动形成显著不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "广告公司的海报设计同独立设计师的海报设计两者存有显著的不同，前者采用国外的最新技术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各公司成立年、所在地、规模与代表作品",
+     "state": "not_found",
+     "scope": "沿革与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "等广告公司完成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章用「广告公司 vs 独立设计师」的分工来解释技术来源差异，是少数把产业结构写进风格判断的段落。",
+   "questions": "这些公司是否也与巴塔宣传部门、美丽家装合作？本章未给客户交叉信息。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-emil-weiss-ch25",
+   "title": "埃米尔·韦斯",
+   "description": "隶属于广告工作室的行业领先海报设计师，为男士时尚、阿尔罕布拉与卢赛恩歌舞饭店等夜总会、少年沃尔特汽车设计，深受美国、德国和法国流行趋势影响。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Emil Weiss",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "埃米尔·韦斯（Emil Weiss，1896—1964）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "（Emil Weiss，1896—1964）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师（隶属广告工作室）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "是一位隶属于工作室的行业领先的海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "男士时尚海报；阿尔罕布拉与卢赛恩歌舞饭店海报；少年沃尔特汽车海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "他为男士时尚，阿尔罕布拉（Alhambra）、卢赛恩歌舞饭店（Lucerne Cabraret-Restaurant）"
+      },
+      {
+       "block": "S0088",
+       "quote": "等夜总会，少年沃尔特（Walter Junior）汽车进行设计"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其为行业领先的海报设计师，作品深受美国、德国和法国流行趋势影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "是一位隶属于工作室的行业领先的海报设计师"
+      },
+      {
+       "block": "S0088",
+       "quote": "深受美国、德国和法国流行趋势的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其所属具体工作室、训练与作品年份",
+     "state": "not_found",
+     "scope": "所属与训练本章无据",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "是一位隶属于工作室的行业领先的海报设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "韦斯把本章「国外最新技术」的判断落到具体客户与三国影响源上。",
+   "questions": "「少年沃尔特」为汽车品牌，与本章捷克汽车节是否同一产业网络？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-oldrich-menhart-ch25",
+   "title": "奥尔德里奇·门哈特",
+   "description": "1932 年为德国鲍尔铸造公司设计门哈特古体与门哈特花体的字体设计师；回避派西强烈个人风格，转从书法与更古老版面设计寻找灵感，并以变音符号方案解决捷克语排版特殊性。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Oldrich Menhart",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "奥尔德里奇·门哈特（Oldrich Menhart, 1897—1962）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—1962",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "（Oldrich Menhart, 1897—1962）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "奥尔德里奇·门哈特（Oldrich Menhart, 1897—1962）为德国鲍尔铸造公司（Bauer Foundry）设计了门哈特古体"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "门哈特古体（Menhart Antiqua）；门哈特花体（Menhart Cursive）；门哈特罗马；1936 年为蒙纳公司设计的斜体；二战后多种字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）"
+      },
+      {
+       "block": "S0090",
+       "quote": "而这也为其后续设计的门哈特罗马（Menhart Roman）字体（图25.08）、于1936年为蒙纳公司（Monotype Corporation）设计的斜体（Italic）以及他在二战后设计的许多字体做好了铺垫"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德国鲍尔铸造公司（Bauer Foundry）；蒙纳公司（Monotype Corporation）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "为德国鲍尔铸造公司（Bauer Foundry）设计了门哈特古体"
+      },
+      {
+       "block": "S0090",
+       "quote": "于1936年为蒙纳公司（Monotype Corporation）设计的斜体"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其字体成为第一个获得国际认可的捷克面孔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "成为第一个获得国际认可的捷克面孔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、任教与其他著作",
+     "state": "not_found",
+     "scope": "训练与著作本章无据",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "虽然受到帕西古字体的影响，但门哈特回避了派西具有强烈个人风格的特征"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "门哈特代表本章字体设计从「个人装饰」转向「语言功能」：用变音符号而非民俗元素定义民族性。",
+   "questions": "「第一个获得国际认可的捷克面孔」中的「面孔」是字体隐喻；本章未给评价来源。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-menhart-antiqua-ch25",
+   "title": "门哈特古体与门哈特花体",
+   "description": "门哈特 1932 年为德国鲍尔铸造公司设计的两款字体；回避派西的强烈个人风格，从书法与更古老版面设计取法，并为捷克语大量变音符号提供排版解决方案。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "门哈特古体（Menhart Antiqua）；门哈特花体（Menhart Cursive）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "书用字体（两款）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "为德国鲍尔铸造公司（Bauer Foundry）设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥尔德里奇·门哈特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "奥尔德里奇·门哈特（Oldrich Menhart, 1897—1962）为德国鲍尔铸造公司"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "直到1932年，奥尔德里奇·门哈特（Oldrich Menhart, 1897—1962）为德国鲍尔铸造公司（Bauer Foundry）设计了门哈特古体"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记铸字材料",
+     "state": "not_found",
+     "scope": "铸字材料本章无据",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "捷克现代字体进展甚微"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "回避派西的强烈个人风格，从书法与更古老版面设计寻找灵感；考虑捷克语大量变音符号的特性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "虽然受到帕西古字体的影响，但门哈特回避了派西具有强烈个人风格的特征，转而从书法和更古老的版面设计中寻找灵感来源"
+      },
+      {
+       "block": "S0090",
+       "quote": "门哈特并非通过使用捷克民俗或装饰元素，而是考虑到捷克语言中存有大量变音符号的特性来解决这个问题"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "限本章所记两款字体，不含门哈特罗马与蒙纳斜体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "而这也为其后续设计的门哈特罗马（Menhart Roman）字体（图25.08）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记字号系列、字重与字样图版编号",
+     "state": "not_found",
+     "scope": "字号系列本章无据",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章的「民族风格」争论转成技术性问题：民族性由语言排版需求而非装饰符号定义。",
+   "questions": "与派西古字体并列，是否可构成 20 年代捷克字体设计的两条路线对照？"
+  }
+ ]
+}

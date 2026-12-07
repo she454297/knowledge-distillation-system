@@ -1,0 +1,1429 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-argentina-new-art-ch15",
+   "title": "阿根廷的经济地位与新艺术的特殊影响",
+   "description": "至19世纪末阿根廷是拉美最强经济体，出口原料多于成品并持续进口成品；大量欧洲移民既刺激创业精神，也带来最新欧洲艺术潮流。整个19世纪拉美商业艺术家多汲取欧洲传统趣味，唯布宜诺斯艾利斯受新艺术运动的特殊影响。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "拉美商业艺术总体取欧洲传统趣味，布宜诺斯艾利斯则独受新艺术影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "但在阿根廷首都布宜诺斯艾利斯，却是新艺术运动产生了一种特殊的影响"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "至19世纪末阿根廷拥有拉美最强经济实力，出口原料多于成品并不断进口成品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "至19世纪末期，阿根廷拥有了拉丁美洲最强的经济实力"
+      },
+      {
+       "block": "S0073",
+       "quote": "尽管该国出口的原材料多于成品，并且还不断从国外进口成品"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "世纪末众多欧洲移民刺激了创业精神，也带来最新欧洲艺术潮流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "世纪末众多的欧洲移民刺激了创业精神，同时也给这个经济龙头带来了最新的欧洲艺术潮流"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记趣味来源与移民的关系，不记移民数量",
+     "state": "inferred",
+     "basis": "来源只作趣味判断",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "在整个19世纪，拉美商业艺术家主要汲取的是欧洲艺术中的传统趣味"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "移民既是劳动力也是趣味的载体：这条把\"风格传播\"落到人口流动上，可与第 12 章新艺术的传播路径对读。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "competition",
+   "role": "subject",
+   "id": "event-paris-cigarette-competition-ch15",
+   "title": "巴黎牌香烟招贴设计竞赛（1900年起）",
+   "description": "1900年为宣传品牌\"巴黎\"的阿根廷香烟先办全国海报设计大赛，随后由西班牙移民马格瑞特组织国际大赛，共产生500种招贴设计；一二三等奖归欧洲设计师（麦提尔科维奇、卡萨斯），第四名是阿根廷人科利瓦迪诺。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "招贴设计竞赛（先全国、后国际）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1900年起，全国赛之后续办国际赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "阿根廷（布宜诺斯艾利斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民组织了国际大赛"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "西班牙移民曼努埃尔·马格瑞特组织国际大赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民组织了国际大赛"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "先办全国赛，成功后办国际赛；国际赛共产生500种招贴设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "该比赛一共产生了500种招贴设计"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "一二三等奖归欧洲设计师，第四名为阿根廷人科利瓦迪诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一二三等奖归于欧洲设计师名下，包括意大利的莱奥波尔多·麦提尔科维奇（Leopoldo Metlicovitz）和西班牙的雷蒙德·卡萨斯（Raymond Casas）"
+      },
+      {
+       "block": "S0074",
+       "quote": "但第四名却是阿根廷人佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记竞赛的组织与结果，不评价各获奖作品",
+     "state": "inferred",
+     "basis": "来源只作赛果交代",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "该比赛一共产生了500种招贴设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "名次结构本身就是一份趣味地图：前三名归欧洲，本地画家居第四——殖民地的\"国际竞赛\"实为标准的进口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-malagrida-ch15",
+   "title": "曼努埃尔·马格瑞特（Manuel Malagrida）",
+   "description": "西班牙移民，1864—1946年；为\"巴黎\"牌阿根廷香烟组织国际招贴设计大赛，该赛产生500种设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Manuel Malagrida",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1864—1946年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "西班牙；后为阿根廷移民",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "的西班牙移民组织了国际大赛"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "香烟品牌经营者；招贴竞赛组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "组织了国际大赛"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴黎牌香烟的国际招贴设计大赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "来源未记其著述",
+     "state": "not_found",
+     "scope": "来源只记其组织竞赛，未记著述",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "的西班牙移民组织了国际大赛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其与巴黎牌香烟招贴竞赛的关系，不记其企业经营全貌",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "组织了国际大赛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-collivadino-ch15",
+   "title": "佩奥·科利瓦迪诺（Pio Collivadino）",
+   "description": "阿根廷画家，1869—1945年；在1900年巴黎牌香烟国际招贴竞赛中获第四名，拒绝写实风格的学院派绘画，其招贴表现一群中产阶级人士津津有味地吸着香烟的场面。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pio Collivadino",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "阿根廷人佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1869—1945年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；招贴设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "这是一位生在80年代的现代主义画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴黎牌香烟招贴（竞赛第四名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "科利瓦迪诺的招贴表现了一群中产阶级人士津津有味地吸着香烟的场面"
+      }
+     ]
+    },
+    {
+     "key": "awards",
+     "value": "1900年巴黎牌香烟国际招贴竞赛第四名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办"
+      },
+      {
+       "block": "S0074",
+       "quote": "但第四名却是阿根廷人佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "来源记其拒绝写实风格的学院派绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "他拒绝写实风格的学院派绘画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其招贴与竞赛名次，不记其绘画创作全貌",
+     "state": "inferred",
+     "basis": "来源只作招贴说明",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "这是一位生在80年代的现代主义画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-collivadino-poster-ch15",
+   "title": "科利瓦迪诺的巴黎牌香烟招贴",
+   "description": "画面表现一群中产阶级人士津津有味地吸着香烟，新艺术风格的字体叠加于叙事性图像之上；字体受吉玛德为巴黎地铁站所设计字体的启示，图像与文字周边是常见的曲线装饰。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "科利瓦迪诺的招贴表现了一群中产阶级人士津津有味地吸着香烟的场面"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "佩奥·科利瓦迪诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "科利瓦迪诺的招贴"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "巴黎牌（香烟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "为宣传品牌为“巴黎”的阿根廷香烟"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以叙事性图像叠加新艺术字体，字体受吉玛德巴黎地铁站字体启示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "新艺术运动风格的字体叠加于这幅叙事性图像之上"
+      },
+      {
+       "block": "S0074",
+       "quote": "这种字体是受到了赫克多·吉玛德（Hector Guimard）为巴黎地铁站设计的别致字体的启示"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "图像与文字周边以新艺术运动常见的曲线装饰图案围合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图像和文字周边的装饰图案是新艺术运动风格那种常见的曲线样式"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记印刷材料与工艺",
+     "state": "not_found",
+     "scope": "来源只记画面与字体，未记材料",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "科利瓦迪诺的招贴表现了一群中产阶级人士津津有味地吸着香烟的场面"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "中产阶级吸烟者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一群中产阶级人士津津有味地吸着香烟的场面"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条描述的是参赛招贴这一设计，不指某件存世印张",
+     "state": "inferred",
+     "basis": "来源只给设计描述",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "科利瓦迪诺的招贴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其画面构成，不判定其受哪一件法国招贴影响",
+     "state": "inferred",
+     "basis": "来源只作构成说明",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "新艺术运动风格的字体叠加于这幅叙事性图像之上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-paris-brand-imagery-ch15",
+   "title": "\"巴黎\"牌香烟的巴黎意象",
+   "description": "新艺术风格正好影射巴黎的繁华与精致，于是这种风格成为该香烟公司宣传图像的核心；各路为巴黎牌创作招贴的艺术家都使用受其启发的字体与插画。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "新艺术风格因影射巴黎的繁华而成为该品牌宣传图像的核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "动风格正好影射了巴黎的繁华与精致，于是这种风格成为这家公司宣传图像的核心"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "各路为巴黎牌创作招贴的艺术家都使用受其启发的字体和插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "而各路为巴黎牌香烟创作招贴的艺术家都使用了受其启发的字体和插画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记风格与品牌意象的对应，不记该公司的销售数据",
+     "state": "inferred",
+     "basis": "来源只作意象说明",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这种风格成为这家公司宣传图像的核心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "风格在此不是趣味问题而是命名问题：品牌叫\"巴黎\"，画面就必须是巴黎的样子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-argentina-periodicals-ch15",
+   "title": "阿根廷报刊与画报的谱系",
+   "description": "19世纪阿根廷报刊发行稳定，可上溯至1801年的《商务电讯报》；《民族报》与《新闻报》为布宜诺斯艾利斯最主要报纸，也始于这一时期；该城第一份带插图的期刊是《每周公告》，1837年又出现时尚杂志《时尚》。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "阿根廷报刊自1801年起持续发行，并在19世纪前期已出现插图期刊与时尚杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "从 1801 年的《商务电讯报》（El Telégrafo Mercantil）算起，阿根廷见证了稳定的报纸和期刊发行量"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "《民族报》与《新闻报》是布宜诺斯艾利斯最主要的报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "《民族报》（La Nación）和《新闻报》（La Prensa）是布宜诺斯艾利斯最主要报纸"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "第一份带插图的期刊为《每周公告》；1837年出现《时尚》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "该城第一份带插图的期刊是《每周公告》（El Diario de Anuncios）"
+      },
+      {
+       "block": "S0079",
+       "quote": "1837 年，又有了时尚杂志——《时尚》（La Moda）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记报刊谱系，不记各报发行量与政治立场",
+     "state": "inferred",
+     "basis": "来源只作刊史交代",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "阿根廷见证了稳定的报纸和期刊发行量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-caras-caretas-ch15",
+   "title": "《面孔和面具》（Caras y Caretas）",
+   "description": "阿根廷带插图的周刊，1898年初刊；内容含新闻、政治讽刺、文学以及科学和文化类文章，视觉成分包括绘画、照片与漫画；编辑为阿尔瓦雷茨（别名Fray Mocho），马约尔与曹为其绘制封面画、素描与政治讽刺画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Caras y Caretas（《面孔和面具》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "Caretas）的发行要晚得多，初刊于1898年"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "带插图的周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "带插图的周刊《面孔和面具》(Carasy"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1898年初刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "初刊于1898年"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "何塞·S.阿尔瓦雷茨（别名Fray Mocho）编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这本杂志的编辑是何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年），别名Fray Mocho"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "新闻、政治讽刺、文学，以及科学和文化类文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "包括新闻、政治讽刺、文学，还有科学和文化类文章"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "绘画、照片与漫画；马约尔与曹绘制封面画、素描与政治讽刺画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "杂志的视觉成分包括绘画、照片以及漫画"
+      },
+      {
+       "block": "S0081",
+       "quote": "他们为杂志画了许多封面画以及许多素描和政治讽刺画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊行与作者群，不记其发行范围",
+     "state": "inferred",
+     "basis": "来源只作创刊交代",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "初刊于1898年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-alvarez-fray-mocho-ch15",
+   "title": "何塞·S.阿尔瓦雷茨（José S. Alvarez，别名 Fray Mocho）",
+   "description": "阿根廷编辑，1858—1903年；《面孔和面具》的编辑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "José S. Alvarez（别名 Fray Mocho）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年），别名Fray Mocho"
+      }
+     ]
+    },
+    {
+     "key": "name_variants",
+     "value": "Fray Mocho（笔名/别名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "别名Fray Mocho"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1858—1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "刊物编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这本杂志的编辑是何塞·S.阿尔瓦雷茨"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《面孔和面具》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这本杂志的编辑是何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "来源未记其著述",
+     "state": "not_found",
+     "scope": "来源只记其编辑身份",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "别名Fray Mocho"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其编辑职务，不记其文学创作",
+     "state": "inferred",
+     "basis": "来源只作编辑交代",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这本杂志的编辑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-cao-ch15",
+   "title": "何塞·玛丽亚·曹（José María Cao）",
+   "description": "阿根廷画家，1862—1918年；《面孔和面具》的封面画、素描与政治讽刺画作者之一；早先做过《国家》日报的美术指导，后指导政治讽刺杂志《炸弹》，该刊刊载\"血腥漫画\"，矛头指向美国对古巴独立战争的干涉。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "José María Cao",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "何塞·玛丽亚·曹（José María Cao, 1862—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1862—1918年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "何塞·玛丽亚·曹（José María Cao, 1862—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；美术指导；刊物插图作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "曹早先做过《国家》日报的美术指导"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《面孔和面具》；《国家》日报；《炸弹》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他们为杂志画了许多封面画以及许多素描和政治讽刺画"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《面孔和面具》封面与政治讽刺画；《炸弹》的\"血腥漫画\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "它刊载了一系列“血腥漫画”，把矛头指向美国对于古巴独立战争的干涉"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其在阿根廷的报刊工作，不记其早期经历",
+     "state": "inferred",
+     "basis": "来源只作职务交代",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "后来又指导过一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以漫画介入古巴问题，说明拉美的图像公共空间是跨国的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-mayol-ch15",
+   "title": "曼努埃尔·马约尔（Manuel Mayol）",
+   "description": "阿根廷画家，1865—1929年；《面孔和面具》的封面画、素描与政治讽刺画作者之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Manuel Mayol",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "曼努埃尔·马约尔（Manuel Mayol, 1865—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1865—1929年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "曼努埃尔·马约尔（Manuel Mayol, 1865—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；刊物插图作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "杂志社职员包括著名画家曼努埃尔·马约尔（Manuel Mayol, 1865—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《面孔和面具》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他们为杂志画了许多封面画以及许多素描和政治讽刺画"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《面孔和面具》的封面画与素描",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他们为杂志画了许多封面画以及许多素描和政治讽刺画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其为该刊作画，不记其独立创作",
+     "state": "inferred",
+     "basis": "来源只作职员列举",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "杂志社职员包括著名画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-la-bomba-ch15",
+   "title": "《炸弹》（La Bomba）",
+   "description": "观点犀利的政治讽刺杂志，由曹指导；刊载一系列\"血腥漫画\"，矛头指向美国对古巴独立战争的干涉。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "La Bomba（《炸弹》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "政治讽刺杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "观点犀利的政治讽刺杂志"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "曹任指导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "后来又指导过一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "一系列\"血腥漫画\"，指向美国对古巴独立战争的干涉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "它刊载了一系列“血腥漫画”"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未记刊行年份",
+     "state": "not_found",
+     "scope": "来源只记刊名与导向，未给年份",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "后来又指导过一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其导向与漫画，不记其刊期",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "观点犀利的政治讽刺杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cuban-cigar-labels-ch15",
+   "title": "古巴雪茄商标与雪松木盒包装",
+   "description": "雪茄是古巴最成功的工业产品，其商标设计登峰造极：平版印刷商标使用11种色彩，每一种都需单独一块巴伐利亚石灰石；商标贴于雪松木盒，这种盒子成为古巴雪茄的标准包装。雪茄原按捆出售，1830年H.阿普曼的公司开始封存在雪松木盒里运往伦敦，此后继续使用该包装并把公司徽标印在盒上。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "古巴雪茄以多色平版商标加雪松木盒构成标准包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "雪茄商标设计登峰造极"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "雪茄是古巴最成功的工业产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "而雪茄是古巴最成功的工业产品"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "平版商标使用11种色彩，每种色彩需单独一块巴伐利亚石灰石",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这些平版印刷商标使用了11种色彩，而每一种都需要准备单独的一块巴伐利亚石灰石"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "商标贴于雪松木盒，该盒成为古巴雪茄的标准包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "商标被贴在雪松木盒子上，这种盒子成为古巴雪茄的标准包装"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1830年阿普曼公司改用雪松木盒运往伦敦，此后同业沿用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "但在1830年，H.阿普曼的金融公司开始将雪茄封存在雪松木盒子里运到伦敦的总监们那里"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记商标与包装的技术与流变，不记各品牌的具体图案",
+     "state": "inferred",
+     "basis": "来源只作总体评价",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "雪茄商标设计登峰造极"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一色一石意味着成本与套准的极限，古巴雪茄商标因此成为19世纪平版印刷技术的天花板。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-allones-ch15",
+   "title": "雷蒙·阿隆尼（Ramon Allones）",
+   "description": "西班牙移民，生卒年不详；在其始创于1837年的雪茄品牌上开始使用多彩的平版印刷标志，其他雪茄制造商随后如法炮制，品牌数量开始增加。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ramon Allones",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "西班牙移民雷蒙·阿隆尼（Ramon Allones，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "not_found",
+     "scope": "来源明记生卒年不详",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "雷蒙·阿隆尼（Ramon Allones，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雪茄制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "则开始在他始创于1837年的雪茄品牌上使用多彩的平版印刷标志"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "始创于1837年的雪茄品牌及其多彩平版标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "则开始在他始创于1837年的雪茄品牌上使用多彩的平版印刷标志"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其他雪茄制造商如法炮制，品牌数量开始增加",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "其他雪茄制造商也如法炮制，品牌的数量也开始增加"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其商标做法与影响，不记其品牌经营规模",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "其他雪茄制造商也如法炮制"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cigar-label-imagery-ch15",
+   "title": "雪茄商标取自西方美术史的图像",
+   "description": "画家搜尽西方美术史以取得可转化为平版商标的图像：哈尔斯、华托、提埃坡罗等都被用作来源，其画被用在精致商标中，与装饰性字体和丰裕的阿拉伯装饰图案合而为一；品牌名有历史人物（如宾虚）与莎剧角色（如罗密欧与朱丽叶）。此举不为雪茄商独有，啤酒商与成药商同样如此。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "雪茄商标把西方美术史的名画、装饰字体与阿拉伯纹样合成一体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "画家们搜尽西方美术史，只为获得一些图像，用以创作可转化为平版印刷商标的图画"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "哈尔斯、华托、提埃坡罗等都成为图像来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "弗兰斯·哈尔斯（Franz Hals）、华托（Watteau）、提埃坡罗（Tiepolo）以及其他许多画家都成为图像来源"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "品牌名取自历史人物与莎剧角色，如宾虚、罗密欧与朱丽叶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "有著名的历史人物，如宾虚（Ben Hur），还有莎士比亚戏剧中的角色，如罗密欧与朱丽叶"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "取用西方艺术经典不为雪茄商独有，啤酒商与成药商同样如此",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "从西方艺术经典中选取形象的做法不为雪茄生产商所独有"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记图像来源与合成方式，不逐一比对具体商标与原画",
+     "state": "inferred",
+     "basis": "来源只作来源类型交代",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他们的画被用在精致的商标设计中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "名画被拆成可复用的图像零件，这与巴西商标\"拼合学院派绘画\"同法，说明拉美商业图像共享一套欧洲图像库。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "packaging",
+   "role": "subject",
+   "id": "work-cigar-band-ch15",
+   "title": "雪茄条带（cigar band）",
+   "description": "包在每一支雪茄上的细纸条带，其设计衍生于雪茄盒上的商标；在木盒与商标广泛使用一段时间后由一荷兰人开始使用，作为附加的包装元素以标识品牌；早期以金叶制成，因金价过高未能持续。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "包装（单支雪茄的条带）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "每一支雪茄上都包着细小的条带"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "作为附加的包装元素，用以标识品牌；设计衍生于雪茄盒上的商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "它的设计衍生于雪茄盒上的商标"
+      },
+      {
+       "block": "S0084",
+       "quote": "它充当了一种附加的包装元素，用以标识品牌"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "在雪松木盒与商标广泛使用一段时间之后出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "在雪松木盒子和商标被广泛使用一段时间之后，一个荷兰人开始使用这种条带"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "早期用金叶，后因金价过高而停用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "早期的条带是用金叶制成的，但由于金子成本过高，这种方式没有持续下去"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "来源未记制造者，只记由一荷兰人开始使用",
+     "state": "not_found",
+     "scope": "来源只记引入者国籍，未记制造者",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "一个荷兰人开始使用这种条带"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条描述的是雪茄条带这一包装类型，不指某一件存世条带",
+     "state": "inferred",
+     "basis": "来源只作类型描述",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "每一支雪茄上都包着细小的条带"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记条带的来历与材料，不记其印制工艺",
+     "state": "inferred",
+     "basis": "来源只作功能说明",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "它充当了一种附加的包装元素，用以标识品牌"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "包装由盒及支：单支条带把品牌标识推到最小单位，这是包装层级细分的最早案例之一。",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,1362 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-patent-furniture-efficiency-ch13",
+   "title": "功效作为美国专利家具的根基",
+   "description": "专利家具的特征不在漂亮，而在能从一种形态转化为另一种形态以发挥多种功效；有些设计过分到可笑，如可变长沙发的椅子或可变钢琴的床，但收进墙壁的客用床确实解决了空间有限的问题。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "专利家具以形态转换与多功能为核心，而非以美观为核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "功效是美国专利家具繁荣的根基。"
+      },
+      {
+       "block": "S0223",
+       "quote": "这类家具的特征并不在于漂亮，而在于能够从一种形态转化为另一种形态，从而发挥多种功效。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "有些设计过分可笑，但收进墙壁的客用床实用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "有些家具的设计实在有点过分，甚至显得可笑，如可以变为长沙发的椅子或可以变为钢琴的床。"
+      },
+      {
+       "block": "S0223",
+       "quote": "但有一种家具，可以收进墙壁里的客用床却很管用，可以解决空间有限的问题。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪美国家居设计以功效为主旋律，舒适、安全、宜人并驾齐驱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "尽管功效是19世纪家居设计的主旋律，也还有其他的一些观念与之并驾齐驱，如舒适、安全以及宜人。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记功效原则与典型例证，不记各类专利家具清单",
+     "state": "inferred",
+     "basis": "来源只作原则与举例",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "功效是美国专利家具繁荣的根基。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条原则把美国家具的\"机械性\"讲清楚了：家具被当作可转换的装置来设计。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-murphy-bed-ch13",
+   "title": "收进墙壁的客用床",
+   "description": "美国专利家具中真正管用的一种，可收进墙壁以解决空间有限的问题，与那些过分可笑的变形家具形成对照。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "收进墙壁的客用床",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "但有一种家具，可以收进墙壁里的客用床却很管用"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "可折叠床具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "可以收进墙壁里的客用床"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记具体材质",
+     "state": "not_found",
+     "scope": "来源只记机构与用途，未记材料",
+     "evidence": []
+    },
+    {
+     "key": "design_rationale",
+     "value": "以收纳进墙解决居住空间有限的问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "可以解决空间有限的问题"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记\"收进墙壁的客用床\"这一类型，不指认专利与厂商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "可以收进墙壁里的客用床却很管用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记功能与评价，不记机械结构",
+     "state": "inferred",
+     "basis": "来源只作一句评价",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "可以收进墙壁里的客用床却很管用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-sholes-ch13",
+   "title": "克里斯托夫·拉森·肖尔斯",
+   "description": "美国机械工程师，1868年与另外两人合伙取得第一架批量生产打字机的专利；因打印杆卡住问题重排键盘，形成\"qwerty\"系统，后因无法生产而将专利卖给雷明顿。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Christopher Latham Sholes（1819—1890年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机械工程师；发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "批量生产打字机；qwerty 键盘",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "第一架批量生产的打字机于1868年获得专利"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其打字机与键盘，不记其报业经历",
+     "state": "inferred",
+     "basis": "来源只作发明叙述",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "第一架批量生产的打字机于1868年获得专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "肖尔斯的键盘重排是本章\"为机器限制而设计\"的典型案例：布局由卡键问题而非字母逻辑决定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-sholes-typewriter-ch13",
+   "title": "肖尔斯打字机",
+   "description": "1868年获专利的批量生产打字机，类似小型印刷机，由蘸墨雕版字符击打纸面留印；打印杆经金属线与键盘相连，需操作回车机制进纸，最初只有大写字母。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "肖尔斯打字机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "第一架批量生产的打字机于1868年获得专利"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "办公机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "这种打字机类似一种小型印刷机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克里斯托夫·拉森·肖尔斯与另两人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1868年获专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "第一架批量生产的打字机于1868年获得专利"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属打印杆；蘸墨雕版字符",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "由蘸墨的雕版字符击打纸面，留下印记。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "打印杆经金属线与键盘相连；设回车机制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "打印杆由金属线与键盘相连，在打字员敲击适当的键钮时被启动。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以击打字符替代手写，使文书可标准化复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "这种打字机类似一种小型印刷机"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "后期型号增设大小写打印杆与换档键",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "但后来的型号就有了大小写字母的打印杆，可以用换档键进行操作。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记1868年肖尔斯打字机及其改进型，不记雷明顿量产型号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "第一架批量生产的打字机于1868年获得专利"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记结构、专利与改进，不记机械参数",
+     "state": "inferred",
+     "basis": "来源只作结构描述",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "打印杆由金属线与键盘相连"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-qwerty-keyboard-ch13",
+   "title": "qwerty 键盘布局",
+   "description": "肖尔斯最初按字母表顺序排两排键钮，因打印杆常被卡住而效率不高；他依据字母对研究重排字符以减少临近键触碰，形成以第一排前六个字母命名的\"qwerty\"系统，并纳入专利图样。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "键盘布局由机械限制而非字母顺序决定",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "为补救这个问题，肖尔斯重新排列了键盘上的字符，它运用了一项对于字母对的研究，减少了临近键触碰的可能性。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "克里斯托夫·拉森·肖尔斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "肖尔斯重新排列了键盘上的字符"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "最初按字母表顺序排成两排，打印杆常被卡住",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "在最初的设计中，肖尔斯以字母表顺序将键钮排成两排，但这种排法效率不高，因为打印杆常常会被卡住。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "以第一排前六字母命名的 qwerty 系统；布局纳入专利图样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "键钮以及键盘上字符的排列后来被称为“qwerty”系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记布局成因与命名，不记后世键盘改进",
+     "state": "inferred",
+     "basis": "来源只作成因说明",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "键盘格局也成为专利图样的一个部分。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "qwerty 是本章\"技术限制沉淀为长期标准\"的最好例子：一个为旧机器妥协的布局沿用至今。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-remington-ch13",
+   "title": "E.雷明顿父子公司",
+   "description": "军火生产商，买下肖尔斯打字机专利，1878年靠\"雷明顿2号\"在销售上取得成功；因批量生产来复枪的可替换零件经验，机械与技术足以开发打字机这种全新产品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "E. Remington & Son（E.雷明顿父子公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "将专利卖给了军火生产商 E. 雷明顿父子公司（E. Remington & Son）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未记成立年",
+     "state": "not_found",
+     "scope": "来源只记其为军火生产商并买下专利，未记成立年",
+     "evidence": []
+    },
+    {
+     "key": "locations",
+     "value": "美国",
+     "state": "inferred",
+     "basis": "来源未记城市",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "将专利卖给了军火生产商 E. 雷明顿父子公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "打字机；来复枪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "但公司拥有批量生产来复枪的经验"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其购买专利与打字机生产，不记其军火产品史",
+     "state": "inferred",
+     "basis": "来源只作转型说明",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "该公司自 1878 年后在销售上开始取得成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "雷明顿的转型说明本章的一条规律：可替换零件的批量生产能力可以跨产品门类迁移。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-typewriter-office-standardization-ch13",
+   "title": "打字机与办公室文书的标准化",
+   "description": "打字机以办公机械上市，外观工业、漆成黑色；最初是女性秘书的符号，其主要价值在于使书面交流标准化，确保正规业务文献清晰可读且非个人化。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "打字机的核心贡献是文书标准化与非个人化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "它在办公室的价值在于，使书面交流标准化了，并确保了正规业务文献的清晰可读和非个人化，也许后一点更为重要。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪后期办公室专业化与行政阶层扩张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "在办公室里，功效是管理方最为关心的事情"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "外观工业、漆成黑色；最初为女性秘书使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "它有一种工业外观，被漆成黑色。"
+      },
+      {
+       "block": "S0228",
+       "quote": "最初，打字机是妇女的符号，她们作为秘书，是打字机的主要用户。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与口授留声机等一同提示办公室工作可以工业化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "如打字机和托马斯·爱迪生的口授留声机或口授机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其标准化作用与用户形象，不记办公流程细节",
+     "state": "inferred",
+     "basis": "来源只作价值判断",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "使书面交流标准化了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条判断把打字机从\"机器\"提升为\"制度\"：它改变的是文书权威的形式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-worlds-columbian-exposition-ch13",
+   "title": "1893年世界哥伦比亚博览会",
+   "description": "在芝加哥举办，标志蒸汽机时代终结与电器时代开始；彭汉领军的学院风格建筑未反映新时代，而每晚照亮夜空的电灯昭示未来；西屋电气建世界最大发电厂，产能据称达芝加哥商业区用电量两三倍。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世界博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1893年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "## · 1893 年世界哥伦比亚博览会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "它的产能据称相当于芝加哥商业区用电量的两到三倍。"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "丹尼尔·彭汉领军建筑规划；西屋电气公司承建发电厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "博览会上丹尼尔·彭汉（Daniel Burnham, 1846—1912年）领军的学院风格的建筑"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "学院风格展馆与电气照明并置，电器大楼集中展示电能应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "它的电器大楼吸引了最多的观众，标志着电能新的重要作用。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "世界最大发电厂；爱迪生光之塔；电器大楼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "西屋电气公司（Westinghouse Company）建立了世界上最大的发电厂"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "电能成为博览会最鲜明的时代标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "而每晚都将夜空照得通亮的电灯那熠熠的光芒却明白地昭示了未来。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其电气特征与组织，不记各馆展品全目",
+     "state": "inferred",
+     "basis": "来源只作总体判断",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这届博览会是本章的分期标志：从蒸汽动力转向电力，也把美国的设计话语推向\"系统\"与\"服务\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-daniel-burnham-ch13",
+   "title": "丹尼尔·彭汉",
+   "description": "美国建筑师，领军1893年哥伦比亚博览会的学院风格建筑群；该建筑并未反映电器时代，与电灯照亮的夜空形成对照。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Daniel Burnham（1846—1912年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "丹尼尔·彭汉（Daniel Burnham, 1846—1912年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；博览会规划主持者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "丹尼尔·彭汉（Daniel Burnham, 1846—1912年）领军的学院风格的建筑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "哥伦比亚博览会建筑群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "领军的学院风格的建筑并没有反映出这个新时代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其在博览会的角色，不记其城市规划生涯",
+     "state": "inferred",
+     "basis": "来源只作一句",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "领军的学院风格的建筑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-electric-age-ch13",
+   "title": "蒸汽机时代终结与电器时代开始",
+   "description": "1876年博览会的核心象征是科利斯蒸汽机，17年后的哥伦比亚博览会则以电灯与电器大楼为标志；建筑风格滞后于技术现实，电能成为昭示未来的力量。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "哥伦比亚博览会标志动力时代由蒸汽转向电力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "学院风格建筑未反映新时代，电灯却昭示未来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "领军的学院风格的建筑并没有反映出这个新时代。"
+      },
+      {
+       "block": "S0233",
+       "quote": "而每晚都将夜空照得通亮的电灯那熠熠的光芒却明白地昭示了未来。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1876年费城博览会的象征是科利斯蒸汽机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "电器大楼展出电烤盘、咖啡壶、电熨斗与卷发器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "从电烤盘和咖啡壶到电熨斗和卷发器，一切都在说明这一点。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记动力分期的判断，不记电力技术史",
+     "state": "inferred",
+     "basis": "来源只作判断",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一分期是本章的结构性判断，把前后两大博览会连成一条技术时代的转折线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-edison-tower-of-light-ch13",
+   "title": "爱迪生光之塔",
+   "description": "凤凰玻璃公司为1893年博览会建造，中轴高78英尺，饰彩色光球，闪光时可呈现不同图案，塔顶冠以巨大的刻花玻璃白炽灯。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "爱迪生光之塔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "凤凰玻璃公司建造了爱迪生光之塔"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览照明装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "它拥有78英尺高的中轴，饰以各种彩色的光球"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "托马斯·爱迪生（发明展）；凤凰玻璃公司建造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "凤凰玻璃公司建造了爱迪生光之塔"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "博览会期间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "凤凰玻璃公司建造了爱迪生光之塔"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "刻花玻璃；彩色光球",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "塔顶被冠以一只巨大的用刻花玻璃制成的白炽灯。"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "中轴高78英尺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "它拥有78英尺高的中轴"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以彩色光球的闪光图案演示电能的装饰潜力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "饰以各种彩色的光球，它们在闪光时可以呈现出各种不同的图案"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "芝加哥世界哥伦比亚博览会电器大楼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "它的电器大楼吸引了最多的观众"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记本届博览会的光之塔，不记其他照明展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "凤凰玻璃公司建造了爱迪生光之塔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形制、尺寸与展示效果，不记电气参数",
+     "state": "inferred",
+     "basis": "来源只作描述",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "它拥有78英尺高的中轴"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "光之塔把电从\"照明\"变成\"景观\"，是博览会设计语言从建筑转向媒体的征兆。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-womens-building-1893-ch13",
+   "title": "1893年哥伦比亚博览会妇女馆",
+   "description": "追随费城百年博览会设置，室内环境由坎迪斯·惠勒规划与设计；展品目录强调艺术与工艺而无法显示妇女参与技术革新的痕迹，再次说明妇女在美国经济中的边缘地位。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "展会专题展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1893年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "## · 1893 年世界哥伦比亚博览会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "芝加哥博览会也有一个妇女馆"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "坎迪斯·惠勒规划室内环境；莫德·豪·埃利奥特编展品目录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以艺术与工艺为展示重点，技术革新缺席",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "该目录上并没有妇女参与技术革新的痕迹"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "《妇女馆的艺术与工艺》展品目录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "再次确认妇女在经济中的边缘地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "对于艺术与工艺的强调再次说明妇女在美国经济中处于边缘地位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记妇女馆的策划与展陈取向，不记展品全目",
+     "state": "inferred",
+     "basis": "来源只作策展评述",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "追随费城百年博览会的脚步"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与1876年妇女馆的\"75位女性机械师\"相比，1893年妇女馆退回艺术与工艺，这一退步本身就是证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "exhibition_catalogue",
+   "role": "context",
+   "id": "publication-art-handicraft-womens-building-ch13",
+   "title": "《妇女馆的艺术与工艺》",
+   "description": "莫德·豪·埃利奥特为1893年哥伦比亚博览会妇女馆编辑的展品目录，强调艺术与工艺，未显示妇女参与技术革新的痕迹。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Art and Handicraft in the Women's Building",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "展品目录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "莫德·豪·埃利奥特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "莫德·豪·埃利奥特（Maud Howe Elliott）编辑"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1893年博览会期间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "## · 1893 年世界哥伦比亚博览会"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以艺术与工艺为展示重点，无妇女技术革新记录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "该目录上并没有妇女参与技术革新的痕迹"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记编者、性质与内容取向，不记目录篇目",
+     "state": "inferred",
+     "basis": "来源只作说明",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "编辑了名为《妇女馆的艺术与工艺》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-maud-elliott-ch13",
+   "title": "莫德·豪·埃利奥特",
+   "description": "1893年哥伦比亚博览会妇女馆展品目录《妇女馆的艺术与工艺》的编者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Maud Howe Elliott（莫德·豪·埃利奥特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "莫德·豪·埃利奥特（Maud Howe Elliott）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "编者；作家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "编辑了名为《妇女馆的艺术与工艺》"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《妇女馆的艺术与工艺》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "来源只记其编者身份，不记其生平",
+     "state": "inferred",
+     "basis": "来源只此一句",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-women-marginalized-1893-ch13",
+   "title": "妇女在19世纪末美国工业经济中的边缘地位",
+   "description": "妇女可在艺术与工艺领域生产、甚至经营工艺企业，但在国家新兴产业的核心决策中不受欢迎，且仍须操持家务；筹划妇女馆的中上层妇女维护了宗法社会秩序。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "妇女被允许在装饰工艺领域生产，却被排除在新兴产业的核心之外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "妇女可以在她们的艺术和工艺的领地进行生产，甚至还可以像惠勒那样经营一个工艺企业，但她们在国家新兴产业的圆桌上却是不受欢迎的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "仍须操持家务、相夫教子；妇女馆筹划者维护宗法秩序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "而且她们也还得操持家务，相夫教子。"
+      },
+      {
+       "block": "S0238",
+       "quote": "那些筹划和组织了怀特城妇女馆的中产和上层社会的妇女还是维护了宗法社会的社会秩序。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "移民妇女进入制衣产业并使用缝纫机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "移民妇 女需要在新兴的制衣产业中找到工作，因而她们可能会去使用缝纫机。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该届博览会的性别经济判断，不记妇女参政运动",
+     "state": "inferred",
+     "basis": "来源只作判断",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "对于艺术与工艺的强调再次说明妇女在美国经济中处于边缘地位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条判断把前面所有女性设计案例串起来：进入行业不等于进入权力结构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-colonial-display-ch13",
+   "title": "博览会中的殖民地展示与工业/非工业社会分化",
+   "description": "工业世界展品以机器、艺术、农产品为主，殖民地则以异域表演与手工物件出现；这种并置把技术与设计描绘为不必惠及殖民地的特权，构成工业化的阴暗面。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "博览会把工业社会与殖民地社会置于进化论式的对立展陈中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "本次世博会工业世界和殖民地土著社会之间也是天差地别，皂白分明的。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "前者展机器与农产品，后者展舞蹈仪式与手工雕刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "前者的展品神乎其技，包括机器、艺术、农产品 以及其他成就；后者则是富于异域风情的表演"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "达荷美村表演与\"开罗街\"商贩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "达荷美村的表演就是一个例子"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "殖民占有是工业化的阴暗面，以土著表演为殖民关系辩护",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "它一直是工业化的阴暗面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展陈中的殖民表述，不记各国殖民政策",
+     "state": "inferred",
+     "basis": "来源只作批判性判断",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "辩称为了他们的利益着想，没有必要让科学、技术甚至设计惠及他们。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条批判为本章的\"设计进步\"叙事提供了反身视角：博览会同时也是帝国秩序的展示装置。",
+   "questions": ""
+  }
+ ]
+}

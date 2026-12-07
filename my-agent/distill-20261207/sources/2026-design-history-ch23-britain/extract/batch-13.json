@@ -1,0 +1,362 @@
+{
+ "doc_id": "2026-design-history-ch23-britain",
+ "batch": "batch-13",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "interior",
+   "role": "subject",
+   "id": "building-queen-mary-interiors-ch23",
+   "title": "「玛丽女王」号公共空间室内",
+   "description": "该邮轮上的公共空间显示了室内设计的现代性：宽敞的休息室与鸡尾酒吧，以及头等舱舞厅、大堂与餐厅；餐厅设可容纳 800 人的座位，是当时一艘轮船上最大的公共空间。本章判断，其设计在很长时间内重新定义了轮船室内设计的风格。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "邮轮公共空间室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "“玛丽女王”游轮上的公共空间显示了室内设计的现代性特征"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "「玛丽女王」号邮轮（跨大西洋航线）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "“玛丽女王”游轮上的公共空间"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "丘纳德公司（设计者本章未记名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这些设计风格也体现在头等舱的舞厅、大堂和餐厅中"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "休息室、鸡尾酒吧、头等舱舞厅、大堂、餐厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "一望而去的宽敞休息室和鸡尾酒吧"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "餐厅可容纳 800 人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "后者设计了可以容纳800人的座位，这是一艘轮船上的最大的公共空间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各厅面积、层高与装饰材料清单",
+     "state": "not_found",
+     "scope": "面积与材料本章无据",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这些设计风格也体现在头等舱的舞厅、大堂和餐厅中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "邮轮的公共空间是「现代主义可以奢侈」的证明：形式现代，材料仍旧昂贵。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-orion-air-conditioning-ch23",
+   "title": "俄里翁号的技术优先与移民定位",
+   "description": "本章对俄里翁号的判断：它是世界上第一艘装有空调设备的轮船，但空调只限餐厅使用；与「玛丽女王」不同，它跑英国至澳大利亚的远程大西洋航线，主要承运赴澳移民，因此室内虽具现代风格，却没有「玛丽女王」头等舱那样的奢侈。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "技术上新（首个空调）与定位上朴素（移民运输）并存",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "俄里翁游轮是世界上第一艘装有空调设备的轮船，不过空调只限于餐厅使用"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "航线与客源决定了室内不必奢侈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "游于英国和澳大利亚之间，主要为去澳大利亚的移民承运"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与「玛丽女王」号的豪华路线形成对照",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "与丘尔德的“玛丽王后”不一样的是"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "说明同一时期邮轮室内存在「豪华」与「实用」两条线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "因此，轮船的室内设计具有现代风格，但是没有像“玛丽王后”号游轮的头等舱房间那样奢侈"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该船空调系统与载客量",
+     "state": "not_found",
+     "scope": "系统与载客量本章无据",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "不过空调只限于餐厅使用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术史与阶级史在同一条船上交汇：空调只装在头等舱的餐厅里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-sangster-ch23",
+   "title": "玛格丽特·桑斯特",
+   "description": "哈文登团队的业务代表、也是其妻子；在 W.S. 克洛福德公司负责妇女部门，以迎合客户需求，专门为妇女与儿童设计商品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sangster（本章未记名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "他的妻子桑斯特（Sangster，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告业务代表；妇女部门负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "他的妻子桑斯特（Sangster，生卒不详）负责的是妇女部门"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "面向妇女与儿童的广告与商品设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "专门为妇女和儿童设计商品"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "W.S. 克洛福德有限责任公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "有打字员宾·米尔斯（Bingy Mills）与业务代表玛格丽特·桑斯特（Margaret Sangster）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年本章未记",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "桑斯特（Sangster，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体客户",
+     "state": "not_found",
+     "scope": "教育与客户本章无据",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "以迎合客户的需求"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "广告业内的性别分工：女性负责「妇女部门」，这既是机会也是隔离。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bovril-ad-ch23",
+   "title": "保卫尔浓缩牛肉汁广告",
+   "description": "H. H. 哈里斯为浓缩保卫尔牛肉汁（Bovril）所作的广告（图 23.20，1925 年）：画面描画一位穿睡衣、笑嘻嘻的小伙子靠在果汁罐上，而罐里的果汁正从海洋里滚滚流来。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "图 23.20：H.H. 哈里斯，《“保卫尔”有利于情绪消沉》，海报，1925年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "海报，1925年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "H. H. 哈里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "H. H. 哈里斯（生卒不详）曾为浓缩保卫尔牛肉汁（Bovril）设计过作品"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "浓缩保卫尔牛肉汁（Bovril）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "曾为浓缩保卫尔牛肉汁（Bovril）设计过作品"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "海报，1925年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以诙谐的日常形象与夸张的「果汁流来」比喻产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "作品中描画了一位穿着睡衣的笑嘻嘻的小伙子靠在果汁罐上，而果汁罐里的果汁正从海洋里滚滚流来"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收图 23.20 所示一幅，不含保卫尔其他广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "《“保卫尔”有利于情绪消沉》，海报，1925年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该广告的投放媒介与尺寸",
+     "state": "not_found",
+     "scope": "媒介与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "海报，1925年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国幽默广告的典型结构：一个荒诞的视觉前提，加一句轻描淡写的文案。",
+   "questions": ""
+  }
+ ]
+}

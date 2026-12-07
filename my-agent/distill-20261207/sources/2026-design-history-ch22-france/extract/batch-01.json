@@ -1,0 +1,1805 @@
+{
+ "doc_id": "2026-design-history-ch22-france",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "dispute",
+   "role": "context",
+   "id": "event-versailles-treaty-ch22",
+   "title": "《凡尔赛条约》与对德赔款（1919）",
+   "description": "一战结束后法国试图向德国索取巨额赔款并使德国无力再侵略；英国不支持法国的严苛条款而转向殖民地资源；法国强行提出《凡尔赛条约》，既沉重打击德国，又抗议德国在履行赔款时的延迟。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "和约与赔款安排",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这使得法国强行提出《凡尔赛条约》"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "一战结束后的和会期间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "第一次世界大战结束，法国作为大国之一"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这使得法国强行提出《凡尔赛条约》"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "法国索取赔款并要求德国失去再战能力，英国另图殖民地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "第一次世界大战结束，法国作为大国之一，试图从德国索取巨额赔款补偿损失，并使德国未来无力再次侵略"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "英国转向殖民地 → 法国强推条约 → 赔款延迟引发抗议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "它不仅沉重地打击了德国，而且抗议德国在履行对法国经济赔偿时的延迟"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "德国受重创，赔款执行出现延迟与争议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "它不仅沉重地打击了德国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记赔款总额与支付时间表",
+     "state": "not_found",
+     "scope": "赔款数额与时间表本章无据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "试图从德国索取巨额赔款补偿损失"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "赔款条款写进了政治，也写进了此后二十年的设计市场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-french-luxury-doctrine-ch22",
+   "title": "以奢侈品为国策的法国路线",
+   "description": "法国政府在奢侈品制造上支持国家至上，不鼓励为国内与海外市场大批量制造较廉价的商品；相比英国更坚持“帝国经济”，法国仍相信战前全球奢侈品市场霸主的地位足以保证它在全球竞争中不落后。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把比较优势押在奢侈品而非量产上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "法国政府一直在奢侈品制造方面支持国家至上，不鼓励为国内和海外市场大批量制造不那么昂贵的产品"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以战前奢侈品霸主地位替代工业现代化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "法国政府无疑仍相信，世界大战前全球奢侈品市场霸主的地位能确保法国在全球竞争中不落后于其他工业国家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "英国比法国更坚持“帝国经济”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "虽然英国比法国更坚持一种“帝国经济”"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "赢得战后经济地位的关键本应是机器与新的管理方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "赢得战后经济最高地位的关键是一种现代经济的发展，这种经济应该基于机器和有效利用机器生产的新的管理方式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该政策的关税与补贴细节",
+     "state": "not_found",
+     "scope": "关税与补贴本章无据",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "法国政府一直在奢侈品制造方面支持国家至上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个国家的设计路线，先在财政部的抽屉里被决定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-french-industrial-lag-ch22",
+   "title": "量产滞后与对德、对美的双重警觉",
+   "description": "大批量制造的缓慢发展使法国在工业强国争夺世界经济霸主的竞赛中处于不利地位；一战让法国对德国的效率抱有小心谨慎的态度，同时他们也警觉地看到美国迅猛发展的大众社会。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "量产的迟缓直接被读作国力竞争的不利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "事实上，大批量制造的缓慢发展，使法国在工业强国争取成为世界经济霸主的竞赛中处于不利地位"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "英法两国在转向现代经济上都慢了一步",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "法国和英国在实现这一点上都慢了一步"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "对德效率的戒心与对美国大众社会的警觉同时存在",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "由于一战，法国对德国的效率抱有小心谨慎的态度，但他们也警觉地看到了美国发展迅猛的大众社会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记法德美三国的产量对比数据",
+     "state": "not_found",
+     "scope": "产量对比本章无据",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "使法国在工业强国争取成为世界经济霸主的竞赛中处于不利地位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "看得见对手的两种速度，却改不了自己的路线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-sad-ch22",
+   "title": "艺术家-装饰家协会（SAD）",
+   "description": "1901 年成立的法国装饰艺术家组织，试图在“纯艺术高于装饰艺术”的美学层级之外确认自身身份，自建年度沙龙展出家具、瓷器与玻璃器皿的最佳设计，并于 1911 年起筹备巴黎国际装饰艺术展。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Société des Artistes Décorateurs（艺术家-装饰家协会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1901年艺术家-装饰家协会（SAD）成立"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "装饰艺术家行业组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "法国装饰艺术家试图独立于这个层级关系确认自身身份"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1901 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1901年艺术家-装饰家协会（SAD）成立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "年度沙龙，展出家具、瓷器与玻璃制品设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "SAD的成员创建了自己的年度沙龙，在那里展出家具、瓷器和玻璃制品的最优秀的设计"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "雷内·吉列尔（前会长）；夏洛特·乔森特-吉列尔；毛里斯·杜弗莱纳；保罗·福洛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "由艺术家-装饰家协会前会长雷内·吉列尔（René Guillere, 1878—1931）建立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记会员人数与章程",
+     "state": "not_found",
+     "scope": "会员与章程本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "法国装饰艺术家试图独立于这个层级关系确认自身身份"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "要摆脱纯艺术的阴影，先要有自己的沙龙。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-munich-workshops-1910-ch22",
+   "title": "1910 年“慕尼黑工坊”秋季沙龙家具展",
+   "description": "1910 年“慕尼黑工坊”在秋季沙龙举办家具展，法国人视之为第一次成系列的而非单件家具的展览；这一事件促进了艺术家-装饰家协会举办国际装饰艺术展的计划。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "家具展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1910年“慕尼黑工坊”在秋季沙龙举办了家具展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1910 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1910年“慕尼黑工坊”在秋季沙龙举办了家具展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎，秋季沙龙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1910年“慕尼黑工坊”在秋季沙龙举办了家具展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "德国工坊成系列展出 → 法方感到竞争压力 → 推动自办国际展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "法国人视之为第一次成系列的而不是单件家具的展览，这一点促进了艺术家-装饰家协会的展览计划"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "促使 SAD 于 1911 年制定巴黎国际装饰艺术展计划",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "早在1911年，艺术家-装饰家协会就制定了计划，要在巴黎举办国际装饰艺术展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该展的展品清单与观众规模",
+     "state": "not_found",
+     "scope": "展品与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "法国人视之为第一次成系列的而不是单件家具的展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场德国人的家具展，催生了法国的国家展。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-expo-1925-ch22",
+   "title": "1925 年巴黎国际装饰艺术与现代工业博览会",
+   "description": "SAD 于 1911 年筹划、原定 1915 年举办的国际装饰艺术展，因一战延后至 1925 年举行；最初约定所有展品必须现代、不得复制旧风格，但最终举办时这一约定很大程度上被忽略，法国馆只展出奢侈家居设计，美国未参展，德国被拒建馆。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "1925年博览会的组委会并没有严格限定所有展品必须是现代风格的"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "最终定在1925年举办展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "要在巴黎举办国际装饰艺术展"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "艺术家-装饰家协会（SAD）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "艺术家-装饰家协会就制定了计划，要在巴黎举办国际装饰艺术展"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "立项后原定于大战期间举办，因战争延后，战后重拾并改期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "他们计划于1915年举办展览，后来因为第一次世界大战这次展览延后了"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "法国担心与德国同行竞争，欲以展览呈现本国装饰艺术与建筑全貌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "法国人担心与德国同行竞争，试图让自己的展览传达法国装饰艺术和建筑的全貌"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "现代性约定被忽略；奢侈品阵营占主导；美未参展、德被拒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "1925年博览会的法国馆已荡然无存，只展出了奢侈的家居设计"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "巴黎各百货公司设计工作室；苏联（首次参加国际展览）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这是苏联第一次参加国际展览"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参展国总数与观众人次",
+     "state": "not_found",
+     "scope": "参展国与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "最终定在1925年举办展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场以“现代”为名的博览会，最后成了奢侈品的阅兵。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-return-to-order-ch22",
+   "title": "“回归秩序”与法国特质",
+   "description": "一般法国装饰艺术家谋求把现代风格与坚守国家传统相结合，这表现为“回归秩序”运动：反对新艺术运动的精心装饰，提倡源自古典主义与理性主义的更有节制的品质，许多人认为古典主义与理性主义构成了法国特质的核心。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以古典与理性主义的节制对抗新艺术的繁饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "这场运动反对新艺术运动的精心装饰，提倡源自古典主义和理性主义的更有节制的品质"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "把现代风格与国家传统结合，而非走向德国式现代主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "一般的法国装饰艺术家还是谋求将这种风格与坚守国家传统相结合"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "法国装饰艺术家群体；批评家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "有些批评家认为需要现代风格"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "古典主义与理性主义被当作“法国特质”的核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "许多人认为古典主义和理性主义构成了法国特质的核心"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "SAD 在展览中不过多关注大批量制造的产品，也不像德国人那样推崇现代主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "因此，艺术家-装饰家协会在展览中并不过多关注大批量制造的产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该运动的理论文本与代表批评家",
+     "state": "not_found",
+     "scope": "理论文本文章无据",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "这也表现为“回归秩序”运动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把“节制”说成民族性，是最有效的美学辩护。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-art-deco-ch22",
+   "title": "装饰艺术（Art Deco）",
+   "description": "今天被称为“装饰艺术”的风格，该词直到 20 世纪 60 年代才出现；这种风格难以界定——一方面来自历史主义与新艺术运动的华丽装饰，另一方面受风格派与构成主义的极简与几何化影响，20 世纪 20 年代被广泛应用，尤其是在法国。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Art Deco",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "这次展览与一种今天被称为“装饰艺术”风格的风格相关"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "装饰艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "这次展览与一种今天被称为“装饰艺术”风格的风格相关"
+      }
+     ]
+    },
+    {
+     "key": "term_language",
+     "value": "fr",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "特别是在法国，在别的国家也有体现"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "style_name",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "这次展览与一种今天被称为“装饰艺术”风格的风格相关"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "历史主义装饰与几何极简两种来源并存的风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "这种风格难以界定，它一方面无疑来自历史主义和新艺术运动的华丽的装饰，另一方面也受到源自风格派和构成主义的极简主义和几何化的影响"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "适用于 20 世纪 20 年代尤其法国的装饰与工业产品，不含新艺术运动本身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "它在20世纪20年代被广泛应用"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "名词自 20 世纪 60 年代才出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "虽然，这个词语直到20世纪60年代才出现"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该命名的提出者与首次使用场合",
+     "state": "not_found",
+     "scope": "命名来源本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "虽然，这个词语直到20世纪60年代才出现"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先有风格，后有名字，而且名字晚了四十年。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-art-deco-sources-ch22",
+   "title": "装饰艺术的多源形式谱系",
+   "description": "装饰艺术早期形式受法国现代艺术影响（野兽派的强烈色彩、立体主义的分析性线条），也追捧非洲艺术的强烈形式与东方设计的富丽，兼取俄罗斯芭蕾服饰与前哥伦布时期玛雅或阿兹特克建筑主题；相较于历史主义只参考西方传统建筑、新艺术运动只吸收自然形式，它从全世界文化中吸取主题。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "形式的合法性来自“全球取材”，而非单一传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "因此装饰艺术风格从全世界的文化中吸取主题"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以野兽派色彩与立体主义线条为起点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "装饰艺术风格早期的形式受到法国现代艺术形式的影响，特别是野兽派强烈的色彩和立体主义的分析性的线条"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "非洲艺术；东方设计；俄罗斯芭蕾；玛雅与阿兹特克建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "它也追捧非洲艺术强烈的形式，东方设计的富丽堂皇也有所体现"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "与历史主义、新艺术运动的取材范围形成对照",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "然而，历史主义主要参考了西方传统建筑风格，新艺术运动则大量从自然界中吸收形式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "部分设计师仍把它与 18 世纪法国家具的节制造型相联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "而对一些设计师来说，它明显与18世纪法国家具有节制的造型存在联系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各来源的具体传播路径",
+     "state": "not_found",
+     "scope": "传播路径本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "装饰艺术风格从全世界的文化中吸取主题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场“国际化”的风格，取材表比它的造型更能说明时代。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-art-deco-industrial-turn-ch22",
+   "title": "装饰艺术向工业材料的转向",
+   "description": "装饰艺术最初主要表现在装饰艺术而非大批量制造的产品中，但在 20 世纪 30 年代，它逐渐认同钢铁、混凝土与玻璃等工业材料，并与建筑、家具和消费产品中一种可见的外观风格联系起来。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "同一风格名可以先后覆盖手工装饰与工业材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "最初，这种风格主要表现在装饰艺术中，而不是大批量制造的产品"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "三十年代起与钢铁、混凝土、玻璃等工业材料认同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "但在20世纪30年代，它逐渐认同了钢铁、混凝土和玻璃等工业材料"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "转向后与建筑、家具与消费产品的外观风格相联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "并且与建筑、家具和消费产品中一种可见的外观风格联系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记转向的具体年份与代表作品",
+     "state": "not_found",
+     "scope": "年份与代表作本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "但在20世纪30年代，它逐渐认同了钢铁、混凝土和玻璃等工业材料"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "风格的寿命，取决于它肯不肯换材料。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-vaudoyer-critique-ch22",
+   "title": "瓦德玛·乔治对 1925 年博览会的批评",
+   "description": "批评家瓦德玛·乔治对协会展厅与其他奢侈展品作出严厉批评，认为这些建筑师和设计师“献身于金钱的力量”，“对现代生活迫切所需缺乏理解”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "奢华展陈被指为对金钱力量的献身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "他认为这些建筑师和设计师“献身于金钱的力量”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“缺乏对现代生活的理解”为批评核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "“对现代生活迫切所需缺乏理解”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "瓦德玛·乔治（批评家）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "批评家瓦德玛·乔治对协会展厅和其他奢侈的展品做出了严厉地批评"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "批评针对的是“法国大使馆”式奢侈展陈与协会展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "批评家瓦德玛·乔治对协会展厅和其他奢侈的展品做出了严厉地批评"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该批评的发表刊物与原文",
+     "state": "not_found",
+     "scope": "发表刊物本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "瓦德玛·乔治对协会展厅和其他奢侈的展品做出了严厉地批评"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "当时就有人看穿了：这不是现代生活，这是现代财富。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-french-embassy-pavilion-ch22",
+   "title": "1925 年博览会“法国大使馆”",
+   "description": "艺术家-装饰家协会为 1925 年博览会创建的展馆，含 25 个装饰华丽的房间、沿一个庭院三边排列，全面展现协会最著名成员的作品；它实际是当时各种彼此对立风格的折中混合。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "法国大使馆（Pavillon de l'Ambassade Française）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "艺术家-装饰家协会为这次展会创建了一间“法国大使馆”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "博览会主题展馆与室内陈设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "里面包含25个装饰华丽的房间，沿一个庭院的三边排列"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艺术家-装饰家协会成员（含安德烈·格鲁特、弗朗西斯·茹尔丹、让·杜南）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些房间全面展现了协会最著名的成员的作品"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "艺术家-装饰家协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "艺术家-装饰家协会为这次展会创建了一间“法国大使馆”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "各室材料本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "里面包含25个装饰华丽的房间"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以成套房间呈现协会最著名成员的风格全貌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些房间全面展现了协会最著名的成员的作品"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "仅存于博览会现场，为临时展陈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "艺术家-装饰家协会为这次展会创建了一间“法国大使馆”"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该展馆整体，各房间另见单件作品卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "里面包含25个装饰华丽的房间，沿一个庭院的三边排列"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各房间的设计者分工与展后去向",
+     "state": "not_found",
+     "scope": "分工与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "事实上，“法国大使馆”是当时各种风格的折中的混合，其中一些彼此对立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "二十五个房间，二十五种“现代”。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-soviet-pavilion-1925-ch22",
+   "title": "1925 年博览会苏联展厅",
+   "description": "康斯坦丁·梅尔尼科夫设计、内有亚历山大·罗德钦科设计的工人俱乐部；这是苏联第一次参加国际展览，展现了与法国截然不同的社会景象，也是对博览会奢侈品主导的主要挑战。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "苏联展厅（巴黎国际装饰艺术与现代工业博览会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "对这种景象主要的挑战来自康斯坦丁·梅尔尼科夫设计的苏联展厅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "博览会国家展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "对这种景象主要的挑战来自康斯坦丁·梅尔尼科夫设计的苏联展厅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "康斯坦丁·梅尔尼科夫（建筑）；亚历山大·罗德钦科（工人俱乐部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这里有亚历山大·罗德钦科设计的工人俱乐部"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "博览会当年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "对这种景象主要的挑战来自康斯坦丁·梅尔尼科夫设计的苏联展厅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "建筑材料本章无据",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这里有亚历山大·罗德钦科设计的工人俱乐部"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以工人俱乐部呈现与法国奢侈品相反的社会图景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "它展现了苏联社会与法国截然不同的景象"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收苏联展厅整体，工人俱乐部另见第 20 章各卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这里有亚历山大·罗德钦科设计的工人俱乐部"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展厅规模与展品清单",
+     "state": "not_found",
+     "scope": "规模与展品本章无据",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这是苏联第一次参加国际展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一片博览会地面上，两个社会彼此对望。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-sue-mare-lowcost-furniture-ch22",
+   "title": "苏与米尔的低成本家具系列",
+   "description": "路易斯·苏与安德烈·米尔团队设计的喷漆灰杨木廉价家具系列，回应 1919 年沙龙对廉价家具的呼吁；“博雷尔与萨瓦里”公司大批量制造了其“法国艺术品公司”产品目录上可供订购的家具。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "法国艺术品公司（Compagnie des Arts Français）低成本家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "他们设计了喷漆灰杨木制作的廉价的家具系列"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "他们设计了喷漆灰杨木制作的廉价的家具系列"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯·苏；安德烈·米尔（团队）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "其中就有路易斯·苏（Louis Süe, 1875—1968）的团队和安德烈·米尔（André Mare, 1885—1932）的团队"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "喷漆灰杨木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "他们设计了喷漆灰杨木制作的廉价的家具系列"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "“博雷尔与萨瓦里”公司（原战时物资供应商的航空公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "“博雷尔与萨瓦里”公司是一家曾经是战时物资供应商的航空公司"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "按产品目录大批量制造、可供订购",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "他们大批量制造了苏和米尔新成立的“法国艺术品公司”产品目录上可供订购的家具"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "回应 1919 年沙龙对廉价家具的呼吁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "1919 年沙龙以展出廉价家具为特色"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该低成本系列，不含二人后来的昂贵家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "建筑师苏和画家米尔在创作了他们的低成本家具系列后，转向昂贵家具设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的件数、价格与产量",
+     "state": "not_found",
+     "scope": "件数与价格本章无据",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "他们大批量制造了苏和米尔新成立的“法国艺术品公司”产品目录上可供订购的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家战时的航空物资供应商，转产做了法国最早的现代廉价家具。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-french-art-company-ch22",
+   "title": "法国艺术品公司（Compagnie des Arts Français）",
+   "description": "苏与米尔成立的装饰艺术公司，成员学习萨穆尔·宾的新艺术运动工作室与保罗·波切利的马丁工作室，设计制作家具、纺织品与其他小物品，并承接店面与私人室内装饰。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Compagnie des Arts Français（法国艺术品公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "苏和米尔新成立的“法国艺术品公司”"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营装饰艺术公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "苏和米尔新成立的“法国艺术品公司”"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "路易斯·苏；安德烈·米尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "苏和米尔新成立的“法国艺术品公司”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家具、纺织品、小物品、店面与室内装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他们同时也设计店面和为个人客户做室内装饰设计"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "毛里斯·布泰·德·蒙韦尔；古斯塔夫-路易斯·乔米斯；保罗·维拉；毛里斯·马力诺；安德烈·马蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "公司成员包括画家和插画家毛里斯·布泰·德·蒙韦尔（Maurice Boutet de Monvel, 1851—1913）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份与结业时间",
+     "state": "not_found",
+     "scope": "成立与结业本章无据",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "苏和米尔新成立的“法国艺术品公司”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "工作室制的公司，把“装饰”组织成了一门生意。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-sad-salon-1919-ch22",
+   "title": "1919 年 SAD 沙龙与廉价家具",
+   "description": "SAD 成员在沙龙中展示的展品面向奢侈品市场，但 1914 年第一次沙龙之后，1919 年沙龙以展出廉价家具为特色；只有少数设计师回应这一挑战，其中一些人确实与准备为和平时期生产家具的工厂开展了合作。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "年度设计沙龙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "1919 年沙龙以展出廉价家具为特色"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1919 年（首次沙龙为 1914 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "但 1914 年举办第一次沙龙后，1919 年沙龙以展出廉价家具为特色"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "SAD 的成员在沙龙中展示的展品是面向奢侈品市场的"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "艺术家-装饰家协会（SAD）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "SAD 的成员在沙龙中展示的展品是面向奢侈品市场的"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "首次沙龙以奢侈为主 → 后一届转向廉价家具 → 少数设计师与工厂合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "只有少数设计师回应了这次挑战，但他们中一些人确实与某些积极准备为和平时期生产家具的工厂开展了合作"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "苏与米尔等少数团队做出低成本系列并投入量产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "其中就有路易斯·苏（Louis Süe, 1875—1968）的团队和安德烈·米尔（André Mare, 1885—1932）的团队"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该届沙龙参展人数与成交情况",
+     "state": "not_found",
+     "scope": "参展与成交本章无据",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "只有少数设计师回应了这次挑战"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次沙龙的方向调整，换来一条真正的生产线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-department-store-studios-ch22",
+   "title": "百货公司附设工作室的体制",
+   "description": "与私人工作室相似的是隶属大型巴黎百货公司的工作室：它们在知名装饰艺术家与 SAD 活跃分子领导下，为中产阶级提供室内设计服务与限量版家具；这些工作室定期按功能主题在 SDA 沙龙办展，并在 1925 年博览会各自设计建造展厅。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "百货公司把“好设计”变成了中产阶级可购买的服务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "这些工作室在知名装饰艺术家和艺术家-装饰家协会活跃分子的领导下，为中产阶级提供室内设计服务和限量版家具"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以功能主题的成套房间在沙龙展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "这些百货公司工作室定期在SDA沙龙办展览，通常按照功能主题，展示一系列装饰过的房间"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "雷内·吉列尔与夏洛特·乔森特-吉列尔（普里马韦拉）；杜弗莱纳（拉·迈特瑞斯）；福洛（波莫纳）；科尔曼与玛泰特（斯塔迪）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "限量版而非大批量，仍属奢侈品体系的延伸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "为中产阶级提供室内设计服务和限量版家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各工作室的产量与定价",
+     "state": "not_found",
+     "scope": "产量与定价本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "为中产阶级提供室内设计服务和限量版家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把样板间搬进百货公司，现代室内设计就有了零售渠道。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "actor",
+   "id": "institution-primavera-ch22",
+   "title": "“普里马韦拉”（Primavera）工作室",
+   "description": "“巴黎春天”百货公司的应用艺术工作室，由 SAD 前会长雷内·吉列尔建立，他任命妻子夏洛特·乔森特-吉列尔担任美术总监；她早期学习绘画，为“巴黎春天”设计餐厅与卧室用品系列。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Primavera（普里马韦拉）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "“巴黎春天”百货公司的应用艺术工作室“普里马韦拉”（Primavera）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "百货公司附设应用艺术工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "“巴黎春天”百货公司的应用艺术工作室“普里马韦拉”（Primavera）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "雷内·吉列尔（建立者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "由艺术家-装饰家协会前会长雷内·吉列尔（René Guillere, 1878—1931）建立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "餐厅与卧室用品系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "为“巴黎春天”设计餐厅和卧室用品系列"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "夏洛特·乔森特-吉列尔（美术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他任命自己的妻子夏洛特·乔森特-吉列尔（Charlotte Chaucet-Guillere, 1878—1964）担任美术总监"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份与产品目录",
+     "state": "not_found",
+     "scope": "成立与目录本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "“巴黎春天”百货公司的应用艺术工作室“普里马韦拉”（Primavera）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家百货公司，养出了自己的设计总监与产品线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "actor",
+   "id": "institution-la-maitrise-ch22",
+   "title": "“拉·迈特瑞斯”与“波莫纳”工作室",
+   "description": "拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise）由毛里斯·杜弗莱纳领导；乐蓬马歇百货公司的工作室“波莫纳”（Pomone）由保罗·福洛负责。二人均曾在迈耶-格雷夫的“拉麦森现代”体系内工作，都是多才多艺但并无独特风格的设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "La Maîtrise（拉·迈特瑞斯）；Pomone（波莫纳）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "百货公司附设工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "毛里斯·杜弗莱纳；保罗·福洛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "而保罗·福洛（Paul Follot, 1877—1941）负责乐蓬马歇百货公司的工作室“波莫纳”（Pomone）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "室内设计与限量版家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "为中产阶级提供室内设计服务和限量版家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两室的产品目录与营业规模",
+     "state": "not_found",
+     "scope": "目录与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他们两位都是多才多艺的设计师，尽管两者都没有独特的风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两位“没有独特风格”的设计师，正适合做百货公司的产品线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-dufrene-ch22",
+   "title": "毛里斯·杜弗莱纳",
+   "description": "拉斐德百货商店工作室“拉·迈特瑞斯”的领导者；19 世纪 90 年代曾管理朱利叶斯·迈耶-格雷夫的“拉麦森现代”工作室；多才多艺但缺乏独特风格。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Maurice Dufrene",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1955",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "拉斐德百货商店“拉·迈特瑞斯”工作室；迈耶-格雷夫“拉麦森现代”工作室（19 世纪 90 年代）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "杜弗莱纳曾在19世纪90年代管理过朱利叶斯·迈耶-格雷夫的“拉麦森现代”（La Maison Moderne）工作室"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "装饰设计师；工作室主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他们两位都是多才多艺的设计师，尽管两者都没有独特的风格"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "拉·迈特瑞斯工作室的室内与家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与个人作品目录",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他们两位都是多才多艺的设计师，尽管两者都没有独特的风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从迈耶-格雷夫到拉斐德，同一条零售设计线走了三十年。",
+   "questions": ""
+  }
+ ]
+}

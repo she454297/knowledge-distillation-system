@@ -1,0 +1,788 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-13",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-art-education-failure-ch14",
+   "title": "新西兰设计教育未回应工业目标",
+   "description": "有人希望大型博览会能促进工业经济，但19世纪新西兰的美术与设计教育几乎未为此做出贡献；纯艺术与装饰艺术方面直到1870年奥塔哥艺术学校建立才有起色。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美术与设计教育几乎未对工业化目标做出贡献",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "没有为这一目标做出什么贡献"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "有人希望大型展览会可以促进工业经济的生成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "有人希望大型展览会可以促进工业经济的生成"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "纯艺术与装饰艺术方面几乎没有教育活动，直到1870年奥塔哥艺术学校建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在纯艺术和装饰艺术方面，几乎没有过什么教育活动，直到1870年奥塔哥艺术学校的建立，情况才有所改变"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此前建立的学校太过模仿英国范例，未能实现目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "以前建立的学校都太过模仿英国范例，它们没有能够实现这一目标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记教育与工业目标的落差，不记各校课程细节",
+     "state": "inferred",
+     "basis": "来源只作总体判断",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "没有为这一目标做出什么贡献"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-otago-art-school-ch14",
+   "title": "奥塔哥艺术学校",
+   "description": "1870年建立，是新西兰纯艺术与装饰艺术教育的转折点；绘画教师赫顿对其建立起了很大作用。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥塔哥艺术学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "直到1870年奥塔哥艺术学校的建立，情况才有所改变"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1870年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "直到1870年奥塔哥艺术学校的建立"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "奥塔哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "直到1870年奥塔哥艺术学校的建立"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "戴维·肯·赫顿（绘画教师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一位对1870年奥塔哥艺术学校的建立起了很大作用的绘画教师"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "纯艺术与装饰艺术教育",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在纯艺术和装饰艺术方面，几乎没有过什么教育活动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建立与关键人物，不记课程结构",
+     "state": "inferred",
+     "basis": "来源只作建校交代",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "直到1870年奥塔哥艺术学校的建立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-royal-commission-1879-ch14",
+   "title": "1879年皇家教育委员会的判断",
+   "description": "1879年一个皇家教育委员会宣称，艺术设计学校对于制造业发展有很高的实用价值——这一判断为正面临工业落后的新西兰教育改革提供了依据。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "艺术设计学校对制造业发展有很高的实用价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1879年，一个皇家教育委员会宣称，艺术设计学校对于制造业的发展有很高的实用价值"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此前学校太过模仿英国范例，未能实现该目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "以前建立的学校都太过模仿英国范例"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "委员会由此把设计教育与制造业竞争力直接挂钩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "艺术设计学校对于制造业的发展有很高的实用价值"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该判断，不记委员会的其他建议",
+     "state": "inferred",
+     "basis": "来源只作判断转述",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "一个皇家教育委员会宣称"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-design-schools-three-failures-ch14",
+   "title": "新西兰设计学校失效的三重原因",
+   "description": "其一，学校强调木刻、金工、染织、陶绘等装饰艺术，未进入工业系统；其二，学生多为中产阶级妇女，而社会偏见反对女性参与工业生产；其三，教的是工艺而非产业应用技术。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "装饰艺术不入工业、学生结构与工艺取向三方面共同导致失效",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "首先，它们都强调某种装饰艺术，如木刻、金工、染织以及陶绘等，而这些都并没有进入工业的系统"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "大批装饰艺术学生是中产阶级妇女，不大可能成为新工业艺术家群体的骨干",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "其次，大批的装饰艺术的学生都是中产阶级妇女"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "家庭与行业本身都散播反对女性参与工业生产的偏见",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "社会上广泛散播着某种偏见，反对女性参与工业生产，而持有这种偏见的，正是她们的家庭和行业本身"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "学校教授工艺而非产业应用技术，学生作品虽显工艺圆熟却脱离经济竞争力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "再次，这些学校教授的是工艺而不是更为切中要害的产业应用技术"
+      },
+      {
+       "block": "S0167",
+       "quote": "但却使他们脱离了与经济竞争力或经济发展相关的主题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记三项原因，不记各校的具体课程表",
+     "state": "inferred",
+     "basis": "来源只作原因归纳",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "这些学校教授的是工艺而不是更为切中要害的产业应用技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这三条与第 13 章美国\"女性装饰艺术就业结构\"几乎逐条对应，可作跨章比较。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-south-kensington-model-nz-ch14",
+   "title": "南肯辛顿模式被引入新西兰",
+   "description": "新西兰这些学校最初几任校长都曾在英国受教育，把南肯辛顿模式引入本地；该强调绘画的模式由亨利·科尔等人发展，始于19世纪30年代的设计学校。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "首任校长们把南肯辛顿的绘画模式移植到新西兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "该模式由亨利·科尔等人发展，始于19世纪30年代的设计学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这一强调绘画的模式是由亨利·科尔和其他一些人发展起来的，始于19世纪30年代的设计学校"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "赫顿、布莱尔、佩顿、赖利四人分掌奥塔哥、坎特伯雷、埃兰与惠灵顿各校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这些位校长包括：戴维·肯·赫顿（David Con Hutton, 1843—1910年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记模式的来源与移植，不记各校成效",
+     "state": "inferred",
+     "basis": "来源只作制度移植说明",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "并将南肯辛顿模式引入新西兰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-david-con-hutton-ch14",
+   "title": "戴维·肯·赫顿",
+   "description": "绘画教师，对1870年奥塔哥艺术学校的建立起了很大作用，是新西兰第一批把南肯辛顿模式带入本地的人之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "David Con Hutton（1843—1910年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "戴维·肯·赫顿（David Con Hutton, 1843—1910年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "绘画教师；艺术学校创办推动者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一位对1870年奥塔哥艺术学校的建立起了很大作用的绘画教师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "参与建立奥塔哥艺术学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一位对1870年奥塔哥艺术学校的建立起了很大作用的绘画教师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建校作用，不记其教学细节",
+     "state": "inferred",
+     "basis": "来源只作任职交代",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一位对1870年奥塔哥艺术学校的建立起了很大作用的绘画教师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-david-blair-ch14",
+   "title": "大卫·布莱尔",
+   "description": "1882年建立的克莱斯特彻奇坎特伯雷艺术学院第一任校长，十年后又创建旺阿努伊的一所类似院校。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "David Blair（1850—1925年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "大卫·布莱尔（David Blair, 1850—1925年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术学院校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "建于1882年的克莱斯特彻奇坎特伯雷艺术学院的第一任校长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "坎特伯雷艺术学院；旺阿努伊同类院校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "以及十年后位于旺阿努伊的一所类似院校的创建者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其校长职务，不记其教学主张",
+     "state": "inferred",
+     "basis": "来源只作任职交代",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "建于1882年的克莱斯特彻奇坎特伯雷艺术学院的第一任校长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-edward-payton-ch14",
+   "title": "爱德华·威廉·佩顿",
+   "description": "1889年帮助建立奥克兰埃兰艺术与设计学院，是新西兰南肯辛顿模式的主要引入者之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edward William Payton（1859—1944年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "爱德华·威廉·佩顿（Edward William Payton, 1859—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "此人在1889年帮助建立了奥克兰埃兰艺术与设计学院"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "奥克兰埃兰艺术与设计学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "此人在1889年帮助建立了奥克兰埃兰艺术与设计学院"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建院，不记其课程",
+     "state": "inferred",
+     "basis": "来源只作建院交代",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "此人在1889年帮助建立了奥克兰埃兰艺术与设计学院"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-arthur-riley-ch14",
+   "title": "亚瑟·杜赫斯特·赖利",
+   "description": "伦敦皇家艺术学院早期毕业生，1885年自澳大利亚迁新西兰，次年任惠灵顿技术学校校长（后更名惠灵顿设计学校）；推崇莫里斯观念，也支持南肯辛顿教学模式。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Arthur Dewhurst Riley（1860—1929 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "亚瑟·杜赫斯特·赖利（Arthur Dewhurst Riley, 1860—1929 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育者；技术学校校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "在第二年成为惠灵顿技术学校的校长"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "伦敦皇家艺术学院早期毕业生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一位伦敦皇家艺术学院的早期毕业生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "惠灵顿设计学校；1898年设计教育报告；1900年法案的推动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "1898年，新西兰政府发表了一篇由赖利筹划的报告，主题是未来的设计教育"
+      },
+      {
+       "block": "S0169",
+       "quote": "他的观念促进了1900年手工和技术教育法案的创立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其教育主张与报告，不记其后的商业活动",
+     "state": "inferred",
+     "basis": "来源只作主张交代",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "赖利极其推崇威廉·莫里斯的观念，同时也支持南肯辛顿教学模式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "赖利身上叠着两条互斥的路线：莫里斯的手工艺理想与南肯辛顿的绘画教学，他的报告试图把两者折中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-riley-report-1898-ch14",
+   "title": "赖利的设计教育报告",
+   "description": "1898年新西兰政府发表的报告，由赖利筹划；依据对英格兰与苏格兰主要设计教育中心的察访，提出一项博采众长、适用于现代生活各方面的教学计划，并建议设技术学院与农学院。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "关于未来设计教育的报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "1898年，新西兰政府发表了一篇由赖利筹划的报告，主题是未来的设计教育"
+      },
+      {
+       "block": "S0169",
+       "quote": "他的观念促进了1900年手工和技术教育法案的创立"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "政府报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "1898年，新西兰政府发表了一篇由赖利筹划的报告"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "1898年，新西兰政府发表了一篇由赖利筹划的报告"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "新西兰政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "新西兰政府发表了一篇由赖利筹划的报告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记报告依据与主张，不记其条文",
+     "state": "inferred",
+     "basis": "来源只作报告说明",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "该报告提出了一项博采众长的教学计划，适用于现代生活的各个方面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-manual-technical-education-act-1900-ch14",
+   "title": "1900年手工和技术教育法案",
+   "description": "赖利的教育观念促成的立法：把更多资源划拨给职业教育，并拓展各技术学校的学科范围；法案通过三年后赖利辞职转入企业界。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "教育立法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "他的观念促进了1900年手工和技术教育法案的创立"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "他的观念促进了1900年手工和技术教育法案的创立"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "划拨更多资源给职业教育，拓展技术学校学科范围",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "这项法案将更多的资源划拨给职业教育，并拓展了各技术学校的学科范围"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记立法内容与后果，不记其实施细则",
+     "state": "inferred",
+     "basis": "来源只作立法说明",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "这项法案将更多的资源划拨给职业教育"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,1296 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bayer-graphic-workshop-ch21",
+   "title": "绘画作坊改为现代设计工作室",
+   "description": "拜耳把绘画作坊改造为以海报、广告与宣传资料为对象的现代设计工作室，负责包豪斯全部图像设计，包括文具、手册与日程表。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "图形设计应从绘画作坊中独立为专门工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "赫伯特·拜耳将绘画作坊改变为以海报、广告和宣传资料为对象的现代设计工作室"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "包豪斯的全部图像设计集中于一处",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他负责整个包豪斯所有的图像设计工作，其中包括文具、手册和日程表"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "赫伯特·拜耳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "赫伯特·拜耳将绘画作坊改变为"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "德绍时期工作室重组，拜耳由绘画转向广告与印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "赫伯特·拜耳（Herbert Bayer, 1900—1985）将绘画工作室的工作重心转变为广告、展示设计和印刷"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "海报；广告；宣传资料；文具；手册；日程表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "其中包括文具、手册和日程表"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "使包豪斯获得统一的对外视觉形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他负责整个包豪斯所有的图像设计工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该工作室的编制与产出清单",
+     "state": "not_found",
+     "scope": "编制本章无据",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他负责整个包豪斯所有的图像设计工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把画画的地方改成排版的地方。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-bayer-page-layout-ch21",
+   "title": "拜耳的简洁页面形式",
+   "description": "拜耳设计的页面形式简洁：在空白处使用无衬线字体，其原则来自莫霍利 1923 年包豪斯目录中阐述的新版式，以及奇肖尔德 1925 年在《印刷信息》特刊上调整过的“新版式”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "页面以留白与无衬线字体构成，不依赖装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "拜耳设计的页面形式简洁，他在空白处使用的无衬线字体"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "原则来自莫霍利与奇肖尔德两条“新版式”来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "源自莫霍利·纳吉在1923年的包豪斯目录中做过阐述的新版式的原则"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "赫伯特·拜耳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "拜耳设计的页面形式简洁"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "奇肖尔德在《印刷信息》1925 年 10 月特刊上调整过“新版式”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "由扬·奇肖尔德在德国专业杂志《印刷信息》（Typographische Mitteilungen）1925年10月特刊上调整过的“新版式”"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "留白不是空缺，而是让文字获得秩序的空间",
+     "state": "inferred",
+     "basis": "由“在空白处使用无衬线字体”推出留白的功能",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他在空白处使用的无衬线字体"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "包豪斯文具、手册、日程表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "其中包括文具、手册和日程表"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体版心尺寸与字级",
+     "state": "not_found",
+     "scope": "版心与字级本章无据",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "拜耳设计的页面形式简洁"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "留白加无衬线，就是这套页面的全部语法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-tschichold-1925-ch21",
+   "title": "奇肖尔德调整的“新版式”",
+   "description": "奇肖尔德在德国专业杂志《印刷信息》1925 年 10 月特刊上调整过的“新版式”，成为拜耳页面设计的直接来源之一；它把包豪斯的实验转写为可流通的排版规范。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "“新版式”经专业刊物调整后成为可流通的排版规范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "由扬·奇肖尔德在德国专业杂志《印刷信息》（Typographische Mitteilungen）1925年10月特刊上调整过的“新版式”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以杂志特刊形式发布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "德国专业杂志《印刷信息》（Typographische Mitteilungen）1925年10月特刊"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "扬·奇肖尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "由扬·奇肖尔德"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1925 年 10 月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "1925年10月特刊上调整过的“新版式”"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "莫霍利 1923 年已在包豪斯目录中阐述新版式原则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "源自莫霍利·纳吉在1923年的包豪斯目录中做过阐述的新版式的原则"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "被拜耳直接采纳为页面设计依据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "拜耳设计的页面形式简洁"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该特刊的具体篇目与编辑",
+     "state": "not_found",
+     "scope": "篇目本章无据",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "1925年10月特刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "实验变成特刊，特刊变成规范。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-porstmann-ch21",
+   "title": "沃尔特·博斯曼（Dr. Walter Portsmann）",
+   "description": "工程师，1920 年出版专著《演讲与写作》（Sprach und Schrift），主张大写字母是低效率的；拜耳据此采用“区分大小写”或全小写来支持提高文字交流效率。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Portsmann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "尔特·博斯曼博士(Dr. Walter Portsmann)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；字体理论作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "拜耳还采纳了工程师沃"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《演讲与写作》（Sprach und Schrift），1920 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "他在1920年出版的专著《演讲与写作》（Sprach und Schrift）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《演讲与写作》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "他在1920年出版的专著《演讲与写作》（Sprach und Schrift）中认为大写字母是无效率的"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "中译名“博斯曼”与原文拼写 Portsmann 不对应，疑为译名与拼写各自沿袭不同来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "尔特·博斯曼博士(Dr. Walter Portsmann)"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与任职机构",
+     "state": "not_found",
+     "scope": "生平本章无据",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "尔特·博斯曼博士(Dr. Walter Portsmann)"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个工程师论证“大写字母是浪费”，然后字体史转了个弯。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-lowercase-efficiency-ch21",
+   "title": "小写字母的效率论",
+   "description": "博斯曼认为大写字母是低效率的，拜耳据此采用“区分大小写”或完全使用小写字母，以支持提高文字交流效率的见解；莫霍利 1923 年已作同样倡导。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "取消大写可提高文字交流的效率",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "中认为大写字母是无效率的"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“区分大小写”或全小写取代传统大小写混排",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "拜耳随后开始使用“区分大小写”或完全使用小写字母"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃尔特·博斯曼（提出）；赫伯特·拜耳（实践）；莫霍利·纳吉（倡导）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "这也是莫霍利·纳吉在1923年的包豪斯目录中所倡导的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "效率成为字体设计的评判标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "来支持沃尔特关于提高文字交流效率的见解"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "多一套字形即多一套学习与排检成本",
+     "state": "inferred",
+     "basis": "由“无效率”与“提高交流效率”推出，本章未展开论证",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "大写字母是无效率的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "拜耳的通用字母表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "拜耳对效率的兴趣奠定了他以纯粹的小写字母设计“通用”（universal）字母表的基础"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记可读性实验数据",
+     "state": "not_found",
+     "scope": "实验数据本章无据",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "中认为大写字母是无效率的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "效率成了判据，大写字母就变成了负担。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-bayer-universal-ch21",
+   "title": "拜耳“通用”（universal）字母表",
+   "description": "1925 年设计的纯小写字母表；拜耳排斥传统罗马字母，以圆环、弧线等少数基本元素组合字母；在部分字母间建立关联的同时，也把另一些字母排除在系统之外。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "universal（通用字母表）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "图21.19：赫伯特·拜耳，通用字母表，1925年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字母表（字体设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "以纯粹的小写字母设计“通用”（universal）字母表"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赫伯特·拜耳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "图21.19：赫伯特·拜耳"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "通用字母表，1925年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以圆环与弧线等基本元素组合字母，排斥传统罗马字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "拜耳在设计时十分排斥传统的罗马字母，并常使用几种基本元素来组合画面，尤其是圆环和弧线"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记铸字材料与制作方式",
+     "state": "not_found",
+     "scope": "材料与工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "“通用”（universal）字母表"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "纯小写，几何基本形组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "以纯粹的小写字母设计"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "本章未记其字重与字号版本",
+     "state": "not_found",
+     "scope": "版本本章无据",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "“通用”（universal）字母表"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指这一套字母表设计，非某一件印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "“通用”（universal）字母表"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该字母表是否被铸成铅字并投入使用",
+     "state": "not_found",
+     "scope": "铸字与使用本章无据",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "拜耳设计字母表并非为了创造出一种绝对的模板"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一套字母表，用圆环和弧线就能拼出来——代价是有些字母拼不进去。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-universal-alphabet-limits-ch21",
+   "title": "通用字母表的系统性缺陷",
+   "description": "拜耳以简单造型在部分字母之间建立关联，却把其他字母置于系统之外，因此这个字母表并未能完美延续传统版式设计的优良传统；本章对它作了明确批评。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "几何化简在建立关联的同时会排除部分字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "当这一设计风格通过简单的造型在部分字母之间创建了关联后，却也将其他的字母置于这个系统之外"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以少数基本元素统一全部字形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "常使用几种基本元素来组合画面"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "赫伯特·拜耳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "拜耳在设计时十分排斥传统的罗马字母"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "系统的完整性以牺牲个别字母的可辨性为代价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "因此，这个字母表并未能完美地延续传统版式设计中的优良传统"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "未能延续传统版式设计的优良传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "这个字母表并未能完美地延续传统版式设计中的优良传统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体哪些字母被排除",
+     "state": "not_found",
+     "scope": "具体字母本章无据",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "将其他的字母置于这个系统之外"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "系统越统一，例外越明显。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-albers-combination-writing-ch21",
+   "title": "亚伯斯“作文体”（combination writing）",
+   "description": "约瑟夫·亚伯斯以 10 种造型模块为设计基础创造的字体；本章评为有趣的设计实践，但排字工若须用模块元素拼字母而非使用成型字母排线形版式，则毫无实际应用价值。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "combination writing（作文体）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "约瑟夫·亚伯斯创造了他的“作文体”（combination writing）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "模块化字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这种字体以10种造型 模块为设计基础"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·亚伯斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "约瑟夫·亚伯斯创造了他的“作文体”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以有限模块组合出全部字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "以10种造型 模块为设计基础"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记铸字材料与制作方式",
+     "state": "not_found",
+     "scope": "材料与工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "以10种造型 模块为设计基础"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "模块拼接成字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "如果排字工不得不使用模块元素创建字母"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指这一套字体设计，非某件印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这种字体以10种造型 模块为设计基础"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该字体是否投产或被使用",
+     "state": "not_found",
+     "scope": "投产情况本章无据",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这显然就成了毫无实际应用价值的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "十个模块能拼出所有字母，但排字工不会这么干。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-modular-type-impractical-ch21",
+   "title": "模块字体的应用缺陷",
+   "description": "亚伯斯的“作文体”是“有趣的设计实践”，但若排字工必须用模块元素现场拼字母、而不能用成型字母排线形版式，这种设计就毫无实际应用价值。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计实验的价值取决于它能否进入既有的排字工序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这显然就成了毫无实际应用价值的设计"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“有趣的设计实践”与“毫无实际应用价值”并置评价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "它虽然是一个有趣的设计实践"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "约瑟夫·亚伯斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "约瑟夫·亚伯斯创造了他的“作文体”（combination writing）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "工序成本决定字体的可用性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "如果排字工不得不使用模块元素创建字母，而非使用已成型的字母来排列线形版式时"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "模块拼字使排版效率倒退",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "这显然就成了毫无实际应用价值的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该字体在实际排印中的试用记录",
+     "state": "not_found",
+     "scope": "试用记录本章无据",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "毫无实际应用价值的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "不是不好看，是不好用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-bauhaus-books-ch21",
+   "title": "包豪斯丛书（Bauhausbücher）",
+   "description": "格罗皮乌斯迁德绍前要求莫霍利合作编辑的系列丛书，全面介绍包豪斯并总结现代艺术与建筑主流风格；原计划 50 本，1925 至 1929 年间实出 14 本，含克利《写生教学》、康定斯基《点线面》、马列维奇《抽象世界》、莫霍利《绘画摄影》。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Bauhausbücher（包豪斯丛书）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "系列丛书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "这套丛书将全面地介绍包豪斯"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "沃尔特·格罗皮乌斯；拉兹洛·莫霍利·纳吉（合作编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1925—1929",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "第一套丛书完成于1925年至1929年间"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "克利《写生教学》；康定斯基《点线面》；马列维奇《抽象世界》；莫霍利《绘画摄影》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "其中包括保罗·克利的《写生教学》（Pedagogical Sketchbook）"
+      },
+      {
+       "block": "S0148",
+       "quote": "瓦西里·康定斯基的《点线面》（Point and Line to Plane）"
+      },
+      {
+       "block": "S0148",
+       "quote": "卡西米尔·马列维奇（Kazimir Malevich）的《抽象世界》（The Non-Objective World）"
+      },
+      {
+       "block": "S0148",
+       "quote": "莫霍利·纳吉的《绘画摄影》（Painting Photography Film）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "莫霍利以“新版式”设计封面，含摄影与无相机摄影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "他使用粗重的几何元素组成了封面图形，并在其中的一些设计中使用了摄影或无相机摄影技术"
+      }
+     ]
+    },
+    {
+     "key": "editions",
+     "value": "原计划 50 本，实出 14 本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "在最初的计划中，本丛书共有50本，不过最后只有14本得以出版"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "既介绍包豪斯理念，也总结现代艺术与建筑的主流风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "其中既包括包豪斯教师们的思想与理念，也对现代艺术和建筑的主流风格做出总结"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各册印数与定价",
+     "state": "not_found",
+     "scope": "印数与定价本章无据",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "最后只有14本得以出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "计划五十本，出了十四本——这套书本身就是一个未完成的宣言。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-lucia-moholy-ch21",
+   "title": "路西娅·莫霍利（Lucia Moholy）",
+   "description": "莫霍利·纳吉的第一任妻子；丛书中的许多照片由她拍摄，在莫霍利任教期内始终是积极的包豪斯事件记录者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lucia Moholy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "其中许多照片都由莫霍利的第一任妻子路西娅（Lucia）拍摄"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影师；包豪斯记录者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "在莫霍利的任教期内，她始终是一位积极的包豪斯事件记录者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "包豪斯丛书中的摄影；学校生活与设计项目的记录照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "通过有关设计项目和学校生活的照片，以及丰富的介绍性文章"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "拉兹洛·莫霍利·纳吉（第一任丈夫）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "莫霍利的第一任妻子路西娅（Lucia）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与摄影训练背景",
+     "state": "not_found",
+     "scope": "生平本章无据",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "路西娅（Lucia）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "丛书的照片大多出自她手，署名却常常只写编者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-gropius-resignation-1928-ch21",
+   "title": "格罗皮乌斯 1928 年辞职",
+   "description": "1928 年年初格罗皮乌斯决定辞职：一部分原因是要获得更多时间从事建筑实践，更重要的是他已耗费过多精力保护学校免受无端指责；他在包豪斯最强盛时离开。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "校长辞职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1928年年初，格罗皮乌斯决定辞职"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1928 年年初",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "1928年年初，格罗皮乌斯决定辞职"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德绍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "因此，他在包豪斯最为强盛的时候离开了"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "沃尔特·格罗皮乌斯；拜耳、莫霍利·纳吉、布劳耶（同期辞职）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "拜耳、莫霍利·纳吉和布劳耶也在同一时期决定辞职"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "欲投入建筑实践；且已耗费过多精力应对无端指责",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "但更为重要的原因是他已经耗费了过多的精力来保护学校不受众多无端指责的伤害"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "在教员团队优秀、学校正强化与工业生产联系之际离开",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "此时，学校有着优秀的教员团队，并且正在沿着预设的道路强化其与工业生产之间的联系"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "拜耳、莫霍利、布劳耶同期离职，留下难以填补的鸿沟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "他们的离开给学校留下了一条难以填补的鸿沟"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记继任安排的具体谈判过程",
+     "state": "not_found",
+     "scope": "继任过程本章无据",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "格罗皮乌斯决定辞职"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "学校最好的时候，他走了——因为保护学校耗尽了他。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bauhaus-brain-drain-1928-ch21",
+   "title": "1928 年的骨干流失",
+   "description": "格罗皮乌斯辞职同期，拜耳、莫霍利·纳吉与布劳耶也决定辞职；三人的离开给学校留下一条难以填补的鸿沟，德绍包豪斯的产品风格由此失去主要推动者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "核心教员与设计师的集体离职造成结构性断层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "他们的离开给学校留下了一条难以填补的鸿沟"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "三位推动产品风格的关键人物同时离开",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "拜耳、莫霍利·纳吉和布劳耶也在同一时期决定辞职"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "赫伯特·拜耳；拉兹洛·莫霍利·纳吉；马塞尔·布劳耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "拜耳、莫霍利·纳吉和布劳耶也在同一时期决定辞职"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此时学校正沿预设道路强化与工业生产的联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "正在沿着预设的道路强化其与工业生产之间的联系"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "产品线依赖个人，个人一走产品线即断",
+     "state": "inferred",
+     "basis": "由“难以填补的鸿沟”推出，本章未展开分析",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "难以填补的鸿沟"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记三人离职后的去向",
+     "state": "not_found",
+     "scope": "去向本章无据",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "拜耳、莫霍利·纳吉和布劳耶也在同一时期决定辞职"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "产品风格是靠人撑的，人走了风格就断了。",
+   "questions": ""
+  }
+ ]
+}

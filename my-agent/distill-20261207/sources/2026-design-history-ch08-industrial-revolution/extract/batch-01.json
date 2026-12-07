@@ -1,0 +1,1974 @@
+{
+ "doc_id": "2026-design-history-ch08-industrial-revolution",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-industrial-revolution-ch08",
+   "title": "工业革命",
+   "description": "1760年至约1830年发源于英国的生产体系变革。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "生产体系变革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "工业革命对于大规模生产体系的建成发挥了重要作用"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1760年至大约1830年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "工业革命发源于英国，从1760年延续至大约1830年。"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "新能源、可工业化应用的发明以及工厂生产系统共同作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "在新能源、可工业化应用的发明以及工厂生产系统的共同作用下，工业革命发源于英国"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "达比在高炉中用焦炭炼铁、煤炭生产与瓦特蒸汽机发明为关键事件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "亚布拉罕·达比（Abraham Darby）首次在高炉中使用焦炭提炼铁矿石、煤炭生产以及詹姆斯·瓦特（James Watt）的蒸汽机发明是其间的关键事件。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "建成大规模生产体系并最终传向世界各地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "而这种生产体系最终传向了世界各地。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的起因、时段与关键事件，不记全部社会后果",
+     "state": "inferred",
+     "basis": "来源只作词源说明",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "“工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-toynbee-ch08",
+   "title": "阿诺尔德·汤因比",
+   "description": "“工业革命”一词广泛应用的来源历史学家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Arnold Toynbee",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "历史学家阿诺尔德·汤因比（Arnold Toynbee）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "历史学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "“工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "来源只记其为“工业革命”一词广泛应用的来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "“工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记词源，不记其全部著作",
+     "state": "inferred",
+     "basis": "来源只提此事",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "“工业革命”一词的广泛应用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-darby-ch08",
+   "title": "亚布拉罕·达比",
+   "description": "首次在高炉中使用焦炭提炼铁矿石的英国铁匠。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Abraham Darby",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "亚布拉罕·达比（Abraham Darby）首次在高炉中使用焦炭提炼铁矿石"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "铁匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "英国铁匠达比（1678—1717年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "首次在高炉中使用焦炭提炼铁矿石",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "亚布拉罕·达比（Abraham Darby）首次在高炉中使用焦炭提炼铁矿石"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1678—1717年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "英国铁匠达比（1678—1717年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记焦炭炼铁，不记其全部产业",
+     "state": "inferred",
+     "basis": "来源只提此事",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1709年，什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-newcomen-ch08",
+   "title": "托马斯·纽克曼",
+   "description": "发明原始抽水机的铁匠和五金商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Thomas Newcomen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "托马斯·纽克曼（Thomas Newcomen, 1663—1729年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "铁匠；五金商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "作为一名铁匠和五金商，托马斯·纽克曼（Thomas Newcomen, 1663—1729年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "发明一种原始的抽水机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "发明了一种原始的抽水机"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1663—1729年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "（Thomas Newcomen, 1663—1729年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其抽水机与身份，不记其全部业务",
+     "state": "inferred",
+     "basis": "来源只作改良衔接",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-watt-ch08",
+   "title": "詹姆斯·瓦特",
+   "description": "改良纽克曼抽水机并与博尔顿合作推向市场的工程师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James Watt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "詹姆斯·瓦特（1736—1819年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "蒸汽机改良者",
+     "state": "inferred",
+     "basis": "来源述其改良",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "改良纽克曼抽水机；与马修·博尔顿合作推向市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器，并在与企业家马修·博尔顿（Mathew Boulton, 1728—1809年）合作下成功将其推向市场。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1736—1819年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "（1736—1819年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记蒸汽机改良与推广，不记其全部发明",
+     "state": "inferred",
+     "basis": "来源只作合作补述",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "他和詹姆斯·瓦特在1775年成为合作伙伴，并于1782年将所有的精力和资源投入到蒸汽机的改良和销售中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-boulton-ch08",
+   "title": "马修·博尔顿",
+   "description": "伯明翰金属制品企业家，与瓦特合作推广蒸汽机。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mathew Boulton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "马修·博尔顿（Mathew Boulton, 1728—1809年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "并在与企业家马修·博尔顿（Mathew Boulton, 1728—1809年）合作下成功将其推向市场。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与瓦特合作推广蒸汽机；在伯明翰生产镀金镀银产品；1766年与福瑟吉尔的工厂结合水车机械与劳动分工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "并在与企业家马修·博尔顿（Mathew Boulton, 1728—1809年）合作下成功将其推向市场。"
+      },
+      {
+       "block": "S0040",
+       "quote": "马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司"
+      },
+      {
+       "block": "S0041",
+       "quote": "1766年，他与福瑟吉尔所办的工厂将水车驱动的省力机械与劳动分工结合起来，后者组织起600多名工人协同作业并明晰各自的分工。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1728—1809年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "（Mathew Boulton, 1728—1809年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其生产组织与合作，不记其全部产品线",
+     "state": "inferred",
+     "basis": "来源只举工艺",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "公司尤其擅长在铜等廉价金属外镀银的工艺。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-spinning-jenny-ch08",
+   "title": "珍妮纺纱机",
+   "description": "哈格里夫斯1764年发明、无需机械动力的纺纱机。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "纺纱机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1764年发明的珍妮纺纱机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "詹姆斯·哈格里夫斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）1764年发明的珍妮纺纱机"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1764年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1764年发明的珍妮纺纱机"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "不需要机械动力就能够让一个工人完成之前数个工人的工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "其意义不仅在于在转轮上添加几根纺锤，更在于它不需要机械动力就能够让一个工人完成之前数个工人的工作（图8.01）。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指珍妮纺纱机这一机型，不指某台实物",
+     "state": "inferred",
+     "basis": "来源作机型叙述",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1764年发明的珍妮纺纱机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记发明者、年份与意义，不记机械构造",
+     "state": "inferred",
+     "basis": "来源只作简述",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "其意义不仅在于在转轮上添加几根纺锤"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源该段未写材质"
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-hargreaves-ch08",
+   "title": "詹姆斯·哈格里夫斯",
+   "description": "1764年发明珍妮纺纱机的发明家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James Hargreave",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "inferred",
+     "basis": "来源列为发明家",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "数个新发明引发了生产力的一次巨大飞跃。首先是詹姆斯·哈格里夫斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1764年发明珍妮纺纱机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1764年发明的珍妮纺纱机"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1720—1778年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "（James Hargreave, 1720—1778年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其珍妮纺纱机，不记其其他发明",
+     "state": "inferred",
+     "basis": "来源只提此机",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "其意义不仅在于在转轮上添加几根纺锤"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-arkwright-ch08",
+   "title": "理查德·阿克莱特",
+   "description": "发明水力纺纱机并经营纺织工厂的企业家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Arkwright",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "理查德·阿克莱特（Richard Arkwright, 1732—1792年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家；纺织工厂经营者",
+     "state": "inferred",
+     "basis": "来源述其经营",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "通过经营数个纺织工厂来供应各种纺织制品，他在纺织行业占据了龙头地位。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "发明依靠水力驱动的水力纺纱机；经营数个纺织工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "发明的依靠水力驱动的水力纺纱机更为高效。"
+      },
+      {
+       "block": "S0009",
+       "quote": "通过经营数个纺织工厂来供应各种纺织制品，他在纺织行业占据了龙头地位。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1732—1792年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "（Richard Arkwright, 1732—1792年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其推广与经营，来源推测其未必是发明人",
+     "state": "inferred",
+     "basis": "来源标明推测",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "据推测，阿克莱特很可能不是纺织机械的发明人，但从应用推广上来说他是最成功的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-water-frame-ch08",
+   "title": "水力纺纱机",
+   "description": "阿克莱特发明的依靠水力驱动的纺纱机。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "纺纱机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "发明的依靠水力驱动的水力纺纱机更为高效。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "理查德·阿克莱特（来源推测其未必是发明人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "理查德·阿克莱特（Richard Arkwright, 1732—1792年）发明的依靠水力驱动的水力纺纱机更为高效。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "水力驱动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "依靠水力驱动的水力纺纱机更为高效。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指水力纺纱机这一机型，不指某台实物",
+     "state": "inferred",
+     "basis": "来源作机型叙述",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "水力纺纱机更为高效。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记动力与效率，不记机械构造",
+     "state": "inferred",
+     "basis": "来源标明推测",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "据推测，阿克莱特很可能不是纺织机械的发明人"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源该段未写材质"
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-blake-ch08",
+   "title": "威廉·布莱克",
+   "description": "对蒸汽动力与工厂持怀疑态度的诗人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Blake",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "诗人威廉·布莱克（William Blake）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "诗人威廉·布莱克（William Blake）对于新式蒸汽动力和应用该技术的工厂持怀疑态度"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《新耶路撒冷》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他在《新耶路撒冷》（The New Jerusalem）中写道"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其对蒸汽与工厂的态度，不记其全部诗作",
+     "state": "inferred",
+     "basis": "来源只引此句",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他在《新耶路撒冷》（The New Jerusalem）中写道，“黑暗的磨坊”正在改变“英国绿色怡人的国土”。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-factory-system-ch08",
+   "title": "工厂体系的劳动分工",
+   "description": "工厂扩张细化工作范围并降低工人技能要求。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工厂扩张不断将工人的工作范围进一步细化，促进人力和机械动力结合；机器替代人力使工人技能要求降低，工厂主产量要求更高",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "工厂扩张的规模，其不断地将工人的工作范围进一步细化，并促进了人力和机械动力的结合。"
+      },
+      {
+       "block": "S0010",
+       "quote": "这导致工厂对于工人技能要求的降低，因此工作岗位也越发减少；机器为工厂提升了生产效率，工厂主对于产量的要求则变得更高。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述分工与技能变化，不记各国劳动法",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "虽然最初劳动法的缺位导致儿童不是被送入学校接受教育，而是作为童工被送进工厂工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-adam-smith-ch08",
+   "title": "亚当·斯密",
+   "description": "1776年著《国富论》称自由市场为资本主义核心的政治经济学家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adam Smith",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "亚当·斯密（Adam Smith）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "政治经济学家",
+     "state": "inferred",
+     "basis": "来源述其著作性质",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《国富论》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经济体系的核心。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其自由市场主张与基础设施观点，不记全部经济学说",
+     "state": "inferred",
+     "basis": "来源只述此书",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "斯密为雄心勃勃的企业化创新背书正名，肯定建设银行、工厂、运河和铁路等基础设施来促进生产和产品分配的必要性。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-wealth-of-nations-ch08",
+   "title": "《国富论》",
+   "description": "亚当·斯密1776年的政治经济学著作。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Wealth of Nations",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "《国富论》（The Wealth of Nations）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "政治经济学著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "其开创性的政治经济学著作《国富论》（The Wealth of Nations）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1776年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "称赞自由市场是资本主义新经济体系的核心，肯定建设银行工厂运河铁路等基础设施",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "称赞自由市场是资本主义这一新经济体系的核心。"
+      },
+      {
+       "block": "S0011",
+       "quote": "斯密为雄心勃勃的企业化创新背书正名，肯定建设银行、工厂、运河和铁路等基础设施来促进生产和产品分配的必要性。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述主张，不记全书章节",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "保持这样一个体系的稳定运行需要教育的进步和农业的重大改革"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "scene",
+   "role": "subject",
+   "id": "culture-consumer-market-ch08",
+   "title": "英国消费者市场",
+   "description": "由崛起中组成的消费者市场，品位跟风贵族皇室。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "场景",
+     "state": "inferred",
+     "basis": "来源以市场叙述",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "各种商品供应能力的极大提高与消费者市场的崛起相伴相生"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "工业化大生产的起始阶段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "在工业化大生产的起始阶段，我们可以确定至少有五种类型"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "由能负担新衣物、家具或装饰物件的人群组成；新消费者群体由崛起的中产阶级组成，品位跟风贵族和皇室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "而消费者市场由能够负担得起新衣物、家具或装饰物件的人群组成。"
+      },
+      {
+       "block": "S0012",
+       "quote": "新消费者群体由崛起的中产阶级组成，其品位基本跟风于贵族和皇室。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记市场构成与品位取向，不记消费统计",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "工厂系统并没有立即取代从中世纪 以来由行会孵育的手工艺生产系统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-five-designer-types-ch08",
+   "title": "工业化初始的五种设计类型",
+   "description": "发明家、工程师、技工、建筑师和艺术家。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业化大生产起始阶段至少有发明家、训练有素的工程师、技工、建筑师和艺术家五种类型；设计由具备不同技能的许多设计师共同完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "这并不是一项单个设计师的工作，而是具备不同技能的许多设计师共同完成各类设计工作。"
+      },
+      {
+       "block": "S0012",
+       "quote": "在工业化大生产的起始阶段，我们可以确定至少有五种类型：发明家、训练有素的工程师、技工、建筑师和艺术家。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所列类型，不记各类型的详细分工",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "工厂系统并没有立即取代从中世纪 以来由行会孵育的手工艺生产系统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-trevithick-ch08",
+   "title": "理查德·特里维西克",
+   "description": "独立发明家，建造世界第一台铁路蒸汽机车头。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Trevithick",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "理查德·特里维西克（Richard Trevithick, 1771—1833年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "独立的发明家是生产创新的关键人物，如理查德·特里维西克"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1803年建造世界第一台铁路蒸汽机车头；1808年设计“谁能抓住我号”引擎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "1803年，他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头"
+      },
+      {
+       "block": "S0014",
+       "quote": "1808 年，特里维西克设计了一种改进型引擎，即曾在伦敦展示的“谁能抓住我号”（the Catch-Me-Who-Can）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1771—1833年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "（Richard Trevithick, 1771—1833年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其机车与引擎，不记其全部发明",
+     "state": "inferred",
+     "basis": "来源只作转折",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "但他之后放弃了蒸汽引擎的研究，原因是当时原始的铸铁轨道需要改进才能支撑其重量。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-trevithick-locomotive-ch08",
+   "title": "特里维西克蒸汽机车",
+   "description": "1803年在潘尼达伦铁矿场建造的世界第一台铁路蒸汽机车头。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "铁路蒸汽机车头",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "1803年，他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "理查德·特里维西克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1803年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "1803年，他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "在气缸中释放高压蒸汽，建成更小更轻且不损失动能的新式引擎；第二年装载10吨钢铁和70名乘客，沿轨道行进十英里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "在气缸中释放高压蒸汽的方式让他建成了一种更小、更轻且不损失动能的新式引擎。"
+      },
+      {
+       "block": "S0013",
+       "quote": "并于第二年装载了10吨钢铁和70名乘客，沿着轨道行进了十英里（图8.02）。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指1803年这台机车，不推及其他机车",
+     "state": "inferred",
+     "basis": "来源指单台",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "1803年，他在南威尔士的潘尼达伦铁矿场（Penydaren Ironworks）建造了世界上第一台铁路蒸汽机车头"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记动力原理与试车，不记机车全形",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "他更注重机车的技术性能而非其外观。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源该段未写材质"
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-stephenson-ch08",
+   "title": "乔治·史蒂芬孙",
+   "description": "缺乏正规训练却推动铁路发展的机械师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Stephenson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "乔治·史蒂芬孙（George Stephenson, 1781—1848年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机械师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "史蒂芬孙作为首席机械师获准制造了几台实验性的机车。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1823年成立史蒂芬孙与合伙人公司；1825年建成世界第一条货运客运铁路；1829年推出火箭号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1823年，在皮斯的资金支持下，他们成立了专门的“史蒂芬孙与合伙人公司”（Stephenson and Company）制造蒸汽机车。"
+      },
+      {
+       "block": "S0018",
+       "quote": "1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路。"
+      },
+      {
+       "block": "S0018",
+       "quote": "1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket），并以每小时36英里的速度赢得了这条线路的竞争。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1781—1848年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "（George Stephenson, 1781—1848年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其铁路与机车贡献，不记其全部工程",
+     "state": "inferred",
+     "basis": "来源只作补述",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他忙于铁路建设、桥梁设计和铁路车辆生产问题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-rocket-ch08",
+   "title": "火箭号",
+   "description": "史蒂芬孙与儿子1829年推出的新式机车。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "铁路机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "乔治·史蒂芬孙与罗伯特·史蒂芬孙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1829年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以每小时36英里的速度赢得线路竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "并以每小时36英里的速度赢得了这条线路的竞争。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指火箭号这台机车，不推及其他机车",
+     "state": "inferred",
+     "basis": "来源指单台",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "新式机车“火箭号”（Rocket）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计者、年份与速度，不记机械构造",
+     "state": "inferred",
+     "basis": "来源未述构造",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "并以每小时36英里的速度赢得了这条线路的竞争。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源该段未写材质"
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "place",
+   "sub_type": "site",
+   "role": "subject",
+   "id": "place-stockton-darlington-railway-ch08",
+   "title": "斯托克顿－达灵顿铁路",
+   "description": "1825年世界第一条货运和客运铁路。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "modern_name",
+     "value": "斯托克顿－达灵顿铁路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路。"
+      }
+     ]
+    },
+    {
+     "key": "place_type",
+     "value": "铁路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "斯托克顿－达灵顿铁路"
+      }
+     ]
+    },
+    {
+     "key": "historical_names",
+     "value": "斯托克顿（Stockton）和达灵顿（Darlington）之间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "爱德华多·皮斯（Edward Pease, 1767—1858年）在斯托克顿（Stockton）和达灵顿（Darlington）之间修建马车铁路的提议引起了他的关注"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其地位与年份，不记线路全程",
+     "state": "inferred",
+     "basis": "来源只作地位陈述",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-society-of-arts-ch08",
+   "title": "英国艺术协会",
+   "description": "1754年由威廉·希普利组织成立、以奖励孵化新发明的机构。本卡只记来源所述。以奖励新点子的方式孵化新发明。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "英国艺术协会（the Society of Arts）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "威廉·希普利（William Shipley, 1715—1803年）组织成立了英国艺术协会（the Society of Arts）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1754年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "早在1754年，威廉·希普利（William Shipley, 1715—1803年）组织成立了英国艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "威廉·希普利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "威廉·希普利（William Shipley, 1715—1803年）组织成立了英国艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其成立与奖励机制，不记历届获奖名单",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "成立的六个委员会分别提名农业、制造业和贸易等不同领域的获奖者。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-shipley-ch08",
+   "title": "威廉·希普利",
+   "description": "组织成立英国艺术协会并办绘画学校的人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Shipley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "威廉·希普利（William Shipley, 1715—1803年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "协会组织者；绘画学校创办者",
+     "state": "inferred",
+     "basis": "来源述其办学",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "希普利还成立了一个绘画学校"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "组织成立英国艺术协会；成立绘画学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "威廉·希普利（William Shipley, 1715—1803年）组织成立了英国艺术协会（the Society of Arts）"
+      },
+      {
+       "block": "S0021",
+       "quote": "希普利还成立了一个绘画学校，他认为学校对于生意和艺术都大有裨益。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1715—1803年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "（William Shipley, 1715—1803年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其协会与学校，不记其其他活动",
+     "state": "inferred",
+     "basis": "来源只作补充",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "在学校里，他希望培育家具贸易方面的年轻人才"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-london-mechanics-ch08",
+   "title": "伦敦机械学院",
+   "description": "1823年末成立、向工人阶层推广机械艺术的机构。本卡只记来源所述。向工人阶层推广机械艺术。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伦敦机械学院（London Mechanics Institute）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "伦敦机械学院（London Mechanics Institute）成立，致力于向工人阶层推广机械艺术"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1823年末",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "1823年末，伦敦机械学院（London Mechanics Institute）成立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其成立与宗旨，不记各分校",
+     "state": "inferred",
+     "basis": "来源只给总数",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "到了1841年，英国成立了七百多家类似的机构。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-brunel-ch08",
+   "title": "伊桑巴德·金德姆·布鲁内尔",
+   "description": "英国铁路领军工程师，引入宽轨铁道并设计多艘蒸汽船。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Isambard Kingdom Brunel",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1833年引入宽轨铁道；设计大西方号、大不列颠号、大东方号；设计克里夫顿吊桥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "1833年，他作为英国大西部铁路线（the Great Britain Western Railway）项目首席工程师引入了宽轨铁道，与史蒂芬孙的窄轨铁道直接展开竞争。"
+      },
+      {
+       "block": "S0024",
+       "quote": "该艘木质桨座船由橡木制成"
+      },
+      {
+       "block": "S0025",
+       "quote": "布鲁内尔设计的克里夫顿吊桥（Clifton Suspension Bridge）是一个特例，其塔楼的灵感来源于埃及纪念性建筑。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1806—1859年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "（Isambard Kingdom Brunel, 1806—1859年）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "在父亲马克·伊桑巴德·布鲁内尔指导下接受大部分工程训练，曾在法国短暂进修",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "小伊桑巴德尽管在法国曾短暂进修过，但他是在父亲的指导下接受了大部分工程训练。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其铁路、船舶与桥梁设计，不记全部工程",
+     "state": "inferred",
+     "basis": "来源只作列举",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "他在意大利建成两条铁路线，并在澳大利亚维多利亚州铁路线项目和印度东孟加拉邦铁路线项目中任职顾问。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-great-western-ch08",
+   "title": "大西方号",
+   "description": "布鲁内尔1837年设计建成的木质桨座蒸汽船。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "蒸汽船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "这家公司的第一艘船是1837年布鲁内尔设计建成的“大西方号”（the Great Western，图8.03）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "橡木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "该艘木质桨座船由橡木制成"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊桑巴德·金德姆·布鲁内尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "1837年布鲁内尔设计建成的“大西方号”（the Great Western，图8.03）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1837年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "1837年布鲁内尔设计建成的“大西方号”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "处女航消耗四分之三燃料，接下来8年间横跨大西洋67次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "其处女航消耗了四分之三的燃料，并在接下来的8年间横跨大西洋达67次之多。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指大西方号这艘船，不推及布鲁内尔其他船",
+     "state": "inferred",
+     "basis": "来源指单艘",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "这家公司的第一艘船是1837年布鲁内尔设计建成的“大西方号”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记材料、年份与航行记录，不记船体全形",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "实际上，他设计的三艘船都分别是当时世界上最大的船只。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

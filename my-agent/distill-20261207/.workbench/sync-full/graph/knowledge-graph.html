@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识图谱 · 研究主题</title>
+<style>
+  :root{
+    --bg:#f7f9fc; --panel:#ffffff; --ink:#22384c; --muted:#6b7c8f; --line:#e2e9f1;
+    --navy:#17334f; --topic:#2f5d8c; --primary:#a9bdd3; --aux:#b9c9d9;
+    --division:#c98a3c; --cocite:#d3dbe4; --formal:#3a4a5a;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font);overflow:hidden}
+  .app{height:100%;display:flex;flex-direction:column}
+
+  header{height:58px;flex:0 0 58px;display:flex;align-items:center;justify-content:space-between;
+    padding:0 20px;background:#fff;border-bottom:1px solid var(--line)}
+  header h1{font-size:16px;margin:0;letter-spacing:.5px;font-weight:600}
+  .stats{font-size:11.5px;color:var(--muted);margin-top:4px;letter-spacing:.2px}
+  .stamp{font-size:11px;color:#9aabbb;font-variant-numeric:tabular-nums}
+
+  .toolbar{height:50px;flex:0 0 50px;display:flex;align-items:center;gap:14px;padding:0 20px;
+    background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;overflow-y:hidden}
+  .search{position:relative;flex:0 0 250px}
+  .search svg{position:absolute;left:9px;top:7px;opacity:.45}
+  .search input{width:100%;height:30px;border:1px solid #d6e0ea;border-radius:5px;background:#fbfcfe;
+    padding:0 8px 0 28px;font-size:12px;font-family:var(--font);color:var(--ink);outline:none}
+  .search input:focus{border-color:#8fb0cf;background:#fff}
+  .chk{display:flex;align-items:center;gap:5px;font-size:12px;color:#40566b;white-space:nowrap;cursor:pointer;user-select:none}
+  .chk input{width:13px;height:13px;accent-color:#2f5d8c;margin:0;cursor:pointer}
+  .sep{width:1px;height:16px;background:var(--line)}
+  .btn{height:28px;border:1px solid #d6e0ea;background:#fff;border-radius:5px;font-size:12px;
+    color:#40566b;padding:0 11px;cursor:pointer;font-family:var(--font);white-space:nowrap}
+  .btn:hover{border-color:#8fb0cf;color:#2f5d8c}
+  .seg{display:flex;border:1px solid #d6e0ea;border-radius:5px;overflow:hidden;flex:0 0 auto}
+  .seg button{height:28px;border:0;background:#fff;font-size:12px;color:#5b7086;padding:0 10px;
+    cursor:pointer;font-family:var(--font);white-space:nowrap;border-right:1px solid #e6edf4}
+  .seg button:last-child{border-right:0}
+  .seg button.on{background:#2f5d8c;color:#fff}
+  .seg button:not(.on):hover{background:#f4f8fc;color:#2f5d8c}
+  .hint{font-size:11px;color:#9aabbb;margin-left:auto;white-space:nowrap}
+  .hit{font-size:11px;color:#2f5d8c;background:#eef4fa;border:1px solid #dae6f1;border-radius:10px;
+    padding:2px 8px;display:none}
+
+  main{flex:1;display:flex;min-height:0}
+  .canvas-wrap{position:relative;flex:1;min-width:0;overflow:hidden;background:
+    radial-gradient(circle at 50% 40%,#fdfefe 0%,#f5f8fc 70%,#eef3f9 100%)}
+  canvas{display:block;width:100%;height:100%;cursor:grab}
+  canvas.dragging{cursor:grabbing}
+
+  .legend{position:absolute;left:14px;bottom:78px;background:rgba(255,255,255,.94);border:1px solid var(--line);
+    border-radius:7px;padding:9px 11px;font-size:11px;color:#4b5f72;box-shadow:0 2px 10px rgba(30,60,90,.05)}
+  .legend div{display:flex;align-items:center;gap:7px;height:17px}
+  .legend i{display:inline-block;width:26px;height:0;border-top-width:1.5px;border-top-style:solid}
+  .legend .muted{color:#9aabbb;margin-top:3px;font-size:10.5px}
+
+  .zoombox{position:absolute;right:14px;bottom:78px;display:flex;flex-direction:column;gap:6px}
+  .zoombox button{width:30px;height:30px;border:1px solid var(--line);background:rgba(255,255,255,.95);
+    border-radius:6px;color:#40566b;font-size:15px;cursor:pointer;line-height:1}
+  .zoombox button:hover{border-color:#8fb0cf;color:#2f5d8c}
+
+  .tip{position:absolute;pointer-events:none;background:rgba(23,51,79,.94);color:#fff;font-size:11px;
+    line-height:1.5;padding:5px 8px;border-radius:5px;max-width:260px;opacity:0;transition:opacity .12s;z-index:3}
+  .tip.on{opacity:1}
+  .tip i{font-style:normal;color:#a9c6de;font-size:10px;margin-left:6px}
+  .unm{position:absolute;left:0;right:0;bottom:0;height:64px;background:rgba(255,255,255,.95);
+    border-top:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:0 16px;overflow-x:auto}
+  .unm .ttl{font-size:11px;color:#7d8fa2;white-space:nowrap;flex:0 0 auto}
+  .unm .chip{display:flex;align-items:center;gap:6px;font-size:11px;color:#40566b;white-space:nowrap;
+    background:#f4f7fb;border:1px solid #e4ebf3;border-radius:12px;padding:3px 9px;cursor:pointer}
+  .unm .chip:hover{border-color:#b6cde1;background:#eef4fa}
+  .unm .dot{width:6px;height:6px;border-radius:50%}
+  .unm .empty{font-size:11px;color:#9aabbb}
+
+  aside{flex:0 0 336px;background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;padding:18px 18px 40px}
+  aside h2{font-size:13px;margin:0 0 10px;font-weight:600;letter-spacing:.3px}
+  aside .lead{font-size:12px;line-height:1.75;color:#5a6d80;margin:0 0 14px}
+  .rule{font-size:11.5px;line-height:1.7;color:#6b7c8f;border-left:2px solid #dfe8f1;padding-left:9px;margin:0 0 12px}
+  .rule b{color:#3d5470;font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 12px}
+  .chip2{font-size:10.5px;padding:2px 7px;border-radius:10px;background:#eef4fa;color:#3d6285;border:1px solid #dbe7f2}
+  .kv{width:100%;border-collapse:collapse;font-size:11.5px;margin:4px 0 14px}
+  .kv td{padding:4px 0;vertical-align:top;border-bottom:1px solid #f0f4f8;line-height:1.6}
+  .kv td:first-child{color:#8c9cad;width:76px;white-space:nowrap}
+  .kv td:last-child{color:#3b4f63}
+  .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10.5px;color:#5a7590;word-break:break-all}
+  .sect{margin:16px 0 6px;font-size:11px;color:#8c9cad;letter-spacing:.6px}
+  .desc{font-size:12px;line-height:1.8;color:#465a6e;background:#f8fafd;border:1px solid #eef3f8;
+    border-radius:6px;padding:10px 11px;margin:8px 0 4px}
+  .lnk{display:flex;gap:7px;align-items:flex-start;font-size:11.5px;line-height:1.6;color:#465a6e;
+    padding:5px 0;border-bottom:1px dashed #edf2f7;cursor:pointer}
+  .lnk:hover{color:#1f4e79}
+  .lnk .tag{flex:0 0 auto;font-size:9.5px;padding:1px 5px;border-radius:8px;background:#f0f5fa;
+    color:#6d87a0;border:1px solid #e3ebf3;margin-top:1px}
+  .lnk .txt{min-width:0}
+  .bars{margin:6px 0 12px}
+  .bar{display:flex;align-items:center;gap:7px;font-size:11px;color:#5a6d80;height:19px}
+  .bar .n{width:34px;text-align:right;color:#9aabbb;font-variant-numeric:tabular-nums}
+  .bar .k{width:38px}
+  .bar .track{flex:1;height:6px;background:#f0f5fa;border-radius:3px;overflow:hidden}
+  .bar .fill{height:100%;border-radius:3px}
+  .note{font-size:10.5px;line-height:1.7;color:#9aabbb;margin-top:14px;border-top:1px solid #f0f4f8;padding-top:10px}
+  .pill{display:inline-block;font-size:10px;padding:1px 7px;border-radius:9px;background:#e8f1f9;color:#2f5d8c;border:1px solid #cfe0ef;margin-left:8px;vertical-align:1px}
+  .backlink{font-size:11px;color:#2f5d8c;cursor:pointer;margin-bottom:10px;display:inline-block}
+  .backlink:hover{text-decoration:underline}
+  ::-webkit-scrollbar{width:8px;height:8px}
+  ::-webkit-scrollbar-thumb{background:#dbe4ed;border-radius:4px}
+
+  @media (max-width:900px){
+    aside{position:absolute;right:0;top:0;bottom:0;width:82%;flex:none;box-shadow:-6px 0 24px rgba(20,50,80,.12);z-index:5}
+    .legend{display:none}
+    .hint{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <h1>知识图谱 · 研究主题</h1>
+      <div class="stats" id="stats">载入中…</div>
+    </div>
+    <div class="stamp" id="stamp"></div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search">
+      <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.6" stroke="#5b7f9e" stroke-width="1.4"/><path d="M10.6 10.6L14 14" stroke="#5b7f9e" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <input id="q" placeholder="搜索卡片标题、别名、类型或 id">
+    </div>
+    <label class="chk"><input type="checkbox" data-layer="formal" checked><span>正式关系</span></label>
+    <label class="chk"><input type="checkbox" data-layer="primary" checked><span>主归属</span></label>
+    <label class="chk"><input type="checkbox" data-layer="aux" checked><span>辅助归属</span></label>
+    <label class="chk"><input type="checkbox" data-layer="program" checked><span>主题纲领</span></label>
+    <span class="sep"></span>
+    <label class="chk"><input type="checkbox" data-layer="division" checked><span>派生·分工</span></label>
+    <label class="chk"><input type="checkbox" data-layer="cocite" checked><span>派生·共引</span></label>
+    <span class="hit" id="hit"></span>
+    <span class="sep"></span>
+    <div class="seg" id="layoutseg">
+      <button data-layout="force" class="on">力导向</button>
+      <button data-layout="group">分组网格</button>
+    </div>
+    <button class="btn" id="reset">重置视图</button>
+    <div class="hint">拖动平移，滚轮缩放，拖节点可钉住；点击查看详情</div>
+  </div>
+
+  <main>
+    <div class="canvas-wrap" id="wrap">
+      <canvas id="cv"></canvas>
+      <div class="tip" id="tip"></div>
+      <div class="legend">
+        <div><i style="border-top-color:#3a4a5a"></i>正式关系（<span id="lg-formal">0</span>）</div>
+        <div><i style="border-top-color:#a9bdd3"></i>主归属</div>
+        <div><i style="border-top-color:#b9c9d9;border-top-style:dashed"></i>辅助归属</div>
+        <div><i style="border-top-color:#2f5d8c"></i>主题纲领</div>
+        <div><i style="border-top-color:#c98a3c;border-top-style:dashed"></i>派生·分工</div>
+        <div><i style="border-top-color:#d3dbe4;border-top-style:dotted;border-top-width:2px"></i>派生·共引</div>
+        <div class="muted">虚线层为派生，不计入正式关系</div>
+        <div class="muted" id="lg-layout">力导向：位置只表邻近，不表章节</div>
+        <div class="muted">卡片标题在放大到 70% 以上才显示</div>
+      </div>
+      <div class="zoombox">
+        <button id="zin" title="放大">+</button>
+        <button id="zout" title="缩小">−</button>
+        <button id="zfit" title="适应窗口">⤢</button>
+      </div>
+      <div class="unm" id="unm"></div>
+    </div>
+    <aside id="panel"></aside>
+  </main>
+</div>
+
+<script>const DATA = {"meta":{"generated":"2026-12-03 22:34","cards":108,"topics":15,"programs":1,"formal":0,"primary":106,"aux":1,"division":4,"cocite":11,"unmounted":2,"types":{"culture":17,"idea":24,"institution":1,"person":3,"procedure":10,"publication":2,"term":29,"work":22},"docs":{"2026-design-history-ch01-prehistory":35,"2026-design-history-ch02-early-civilization":71,"2026-design-history-ch03-medieval":2},"chapters":[{"no":1,"code":"ch01","name":"第 1 章 史前时代","doc":"2026-design-history-ch01-prehistory","cards":35,"topics":5},{"no":2,"code":"ch02","name":"第 2 章 早期文明","doc":"2026-design-history-ch02-early-civilization","cards":71,"topics":9},{"no":3,"code":"ch03","name":"第 3 章 中世纪","doc":"2026-design-history-ch03-medieval","cards":2,"topics":1}],"inferred_chapters":[{"doc":"2026-design-history-ch03-medieval","name":"第 3 章 中世纪","why":"书目表未登记该 doc_id"}],"cards_without_doc":[]},"nodes":[{"id":"program-root","kind":"program","label":"设计史知识体系","sub_label":"《世界设计史》第 1 卷 · 史前时代至一战","count":108},{"id":"topic-ch01-01","kind":"topic","label":"简介","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","range":"S0003–S0009","doc":"2026-design-history-ch01-prehistory","primary_count":5,"aux_count":0,"types":{"idea":1,"term":4}},{"id":"topic-ch01-02","kind":"topic","label":"语言的发端","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","range":"S0010–S0013","doc":"2026-design-history-ch01-prehistory","primary_count":2,"aux_count":0,"types":{"idea":1,"term":1}},{"id":"topic-ch01-03","kind":"topic","label":"石器时代的迁徙","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","range":"S0014–S0016","doc":"2026-design-history-ch01-prehistory","primary_count":3,"aux_count":0,"types":{"idea":3}},{"id":"topic-ch01-04","kind":"topic","label":"最早的工具","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","range":"S0017–S0047","doc":"2026-design-history-ch01-prehistory","primary_count":21,"aux_count":0,"types":{"culture":3,"idea":2,"person":3,"procedure":3,"term":5,"work":5}},{"id":"topic-ch01-05","kind":"topic","label":"洞穴和岩石绘画","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","range":"S0048–S0052","doc":"2026-design-history-ch01-prehistory","primary_count":2,"aux_count":0,"types":{"idea":1,"term":1}},{"id":"topic-ch02-01","kind":"topic","label":"简介","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0003–S0004","doc":"2026-design-history-ch02-early-civilization","primary_count":1,"aux_count":0,"types":{"idea":1}},{"id":"topic-ch02-02","kind":"topic","label":"美索不达米亚","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0005–S0040","doc":"2026-design-history-ch02-early-civilization","primary_count":20,"aux_count":0,"types":{"culture":2,"idea":3,"procedure":3,"term":6,"work":6}},{"id":"topic-ch02-03","kind":"topic","label":"腓尼基","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0041–S0054","doc":"2026-design-history-ch02-early-civilization","primary_count":6,"aux_count":0,"types":{"culture":1,"idea":1,"term":1,"work":3}},{"id":"topic-ch02-04","kind":"topic","label":"埃及","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0055–S0073","doc":"2026-design-history-ch02-early-civilization","primary_count":11,"aux_count":0,"types":{"idea":2,"institution":1,"procedure":2,"publication":1,"term":2,"work":3}},{"id":"topic-ch02-05","kind":"topic","label":"爱琴海文明","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0074–S0079","doc":"2026-design-history-ch02-early-civilization","primary_count":5,"aux_count":0,"types":{"culture":1,"term":2,"work":2}},{"id":"topic-ch02-06","kind":"topic","label":"印度河流域文明","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0080–S0092","doc":"2026-design-history-ch02-early-civilization","primary_count":5,"aux_count":0,"types":{"culture":1,"idea":1,"term":1,"work":2}},{"id":"topic-ch02-07","kind":"topic","label":"中国","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0093–S0116","doc":"2026-design-history-ch02-early-civilization","primary_count":16,"aux_count":0,"types":{"culture":5,"idea":2,"procedure":2,"publication":1,"term":5,"work":1}},{"id":"topic-ch02-08","kind":"topic","label":"中国汉字","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0117–S0118","doc":"2026-design-history-ch02-early-civilization","primary_count":1,"aux_count":1,"types":{"term":1}},{"id":"topic-ch02-09","kind":"topic","label":"其他早期文化","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","range":"S0119–S0127","doc":"2026-design-history-ch02-early-civilization","primary_count":6,"aux_count":0,"types":{"culture":4,"idea":2}},{"id":"topic-ch03-02","kind":"topic","label":"中世纪","chapter":"ch03","chapter_no":3,"chapter_name":"第 3 章 中世纪","range":"S0003–S0005","doc":"2026-design-history-ch03-medieval","primary_count":2,"aux_count":0,"types":{"idea":2}},{"id":"culture-acheulean-ch01","kind":"ku","label":"阿舍利文化（Acheulean）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0020","S0021","S0022","S0029"],"desc":"奥杜韦工具之后的新式石器文化，与「Mode 2」相关，以心形、锥形、卵形手斧为代表，石料两端对称处理。2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档；迁入时补得一处原词：本章 S0020 已出现「阿舍利（Acheulean）」，原卡记 `term_original` 为「无值」，属漏引。卡片只记录本章给出的陈述。","evidence_status":"source_backed","confidence":"low","fields":10,"aliases":["Acheulean","Mode 2","阿舍利工具"],"path":"cards/culture/culture-acheulean-ch01.md","section_counts":{"最早的工具":4},"mounted":true},{"id":"culture-aurignacian-ch01","kind":"ku","label":"奥瑞纳文化（Aurignacian）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0031","S0034"],"desc":"与「Mode 4」工具相关、分布于欧洲与西南亚的旧石器时代晚期文化，以精制岩心打制的长火石刀、骨角工具与身体装饰为代表，由这一时期迁入欧洲的智人制造。2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档：四条判据（命名、年代、分布、器物组合）本章全部给足。卡片只记录本章给出的陈述。","evidence_status":"source_backed","confidence":"low","fields":10,"aliases":["Aurignacian","Mode 4","奥瑞纳期"],"path":"cards/culture/culture-aurignacian-ch01.md","section_counts":{"最早的工具":2},"mounted":true},{"id":"culture-dawenkou-ch02","kind":"ku","label":"大汶口文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0096"],"desc":"公元前 4100 至公元前 2600 年的黄河下游新石器文化，以白黏土制三足大口陶器（来源记作「Lou」）著称，很可能用于仪式；遗址另出绿松石、玉与象牙制品。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["Dawenkou"],"path":"cards/culture/culture-dawenkou-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"culture-erligang-ch02","kind":"ku","label":"二里岗文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0100"],"desc":"公元前 1600 至公元前 1400 年的青铜时代文化，青铜铸造延续二里头并受其风格与技艺影响；器型比二里头更为统一、使用更广泛，大型青铜工坊与骨制品、陶器工坊均位于城墙之外。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["Erligang"],"path":"cards/culture/culture-erligang-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"culture-erlitou-ch02","kind":"ku","label":"二里头文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0098","S0099","S0100"],"desc":"公元前 2000 至公元前 1500 年间的早期青铜时代社会，位于华中北部黄河附近；发掘揭示带围墙的中央宫殿与有序城市结构，道路留有车轮痕迹，并发现早期漆器与青铜工坊。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":["Erlitou"],"path":"cards/culture/culture-erlitou-ch02.md","section_counts":{"中国":3},"mounted":true},{"id":"culture-european-bronze-age-ch02","kind":"ku","label":"欧洲青铜时代","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-09","primary_label":"其他早期文化","aux":[],"aux_labels":[],"blocks":["S0126"],"desc":"以工具发展为代表的欧洲青铜时代：英国约公元前 2100 至公元前 700 年；康沃尔是西欧陶罐产地，北威尔士为铜矿开采要地；埃斯勒姆发现最大青铜器宝库；斯堪的纳维亚无铜锡资源、依靠进口，发展出丰富的装饰语汇。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["英国青铜时代","斯堪的纳维亚青铜时代"],"path":"cards/culture/culture-european-bronze-age-ch02.md","section_counts":{"其他早期文化":1},"mounted":true},{"id":"culture-harappan-ch02","kind":"ku","label":"印度河流域文明（哈拉帕文化）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-06","primary_label":"印度河流域文明","aux":[],"aux_labels":[],"blocks":["S0081","S0082","S0083","S0085","S0087","S0088","S0092"],"desc":"公元前 2700 年至公元前 1500 年繁荣于印度河流域（今巴基斯坦东部与印度东北部）的早期文明，以摩亨佐达罗、哈拉帕、昌胡达罗等城市、街道路网的规划、小型印模与尚未破译的文字为特征。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":["Harappan","印度河流域文明"],"path":"cards/culture/culture-harappan-ch02.md","section_counts":{"印度河流域文明":7},"mounted":true},{"id":"culture-jomon-ch02","kind":"ku","label":"绳文文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-09","primary_label":"其他早期文化","aux":[],"aux_labels":[],"blocks":["S0120"],"desc":"约公元前 14000 至公元前 300 年定居于今日本的绳文文化；以贮存与烹饪用的陶器著称，纹样由细绳按压黏土坯形成，陶罐保持方正外形而边缘出现不寻常表现。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["绳文人","Jomon"],"path":"cards/culture/culture-jomon-ch02.md","section_counts":{"其他早期文化":1},"mounted":true},{"id":"culture-longshan-ch02","kind":"ku","label":"龙山文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0096","S0097"],"desc":"公元前 3000 至公元前 1900 年的黄河流域最晚新石器文化，特征是附有夯实土墙与护城河的城市；以磨光薄壁黑陶（带优雅长柄）著称，并以饲养驯化桑蚕生产丝绸。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["Longshan"],"path":"cards/culture/culture-longshan-ch02.md","section_counts":{"中国":2},"mounted":true},{"id":"culture-minoan-ch02","kind":"ku","label":"克里特文明（弥诺斯文明）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-05","primary_label":"爱琴海文明","aux":[],"aux_labels":[],"blocks":["S0075","S0076","S0079"],"desc":"公元前 3000 年至公元前 1400 年的克里特岛文化，得名于弥诺斯王，宫殿位于克诺索斯；以石材礼器、卡马瑞斯陶罐、硬石印章与线形文字 A 著称。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":["米诺斯文明","Crete","Minoan"],"path":"cards/culture/culture-minoan-ch02.md","section_counts":{"爱琴海文明":3},"mounted":true},{"id":"culture-oldowan-ch01","kind":"ku","label":"奥杜韦文化（Oldowan）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0019","S0020","S0021","S0026"],"desc":"以坦桑尼亚奥杜韦峡谷命名的旧石器时代早期石器文化，在东非繁盛后传播到南非，南亚、西南亚与欧洲多地亦有发现。由本章 2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档：本章给足了命名、分布与器物组合三条，年代只给一端，逐条见 `reports/type-migration-ch01.md`。卡片只记录本章给出的陈述。","evidence_status":"source_backed","confidence":"low","fields":11,"aliases":["Oldowan","Mode 1","奥杜韦"],"path":"cards/culture/culture-oldowan-ch01.md","section_counts":{"最早的工具":4},"mounted":true},{"id":"culture-olmec-ch02","kind":"ku","label":"奥尔梅克文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-09","primary_label":"其他早期文化","aux":[],"aux_labels":[],"blocks":["S0121"],"desc":"起源于约公元前 1400 年的中美洲文化，以玉、黑曜石与磁铁矿制成的奢侈手工艺品闻名；来源称其可能是西半球首个发明文字系统者，并可能是长历法的创造者。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["Olmec"],"path":"cards/culture/culture-olmec-ch02.md","section_counts":{"其他早期文化":1},"mounted":true},{"id":"culture-phoenician-ch02","kind":"ku","label":"腓尼基人（Phoenicians）","type":"culture","type_zh":"文化","sub_type":"tradition","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-03","primary_label":"腓尼基","aux":[],"aux_labels":[],"blocks":["S0042","S0045","S0054"],"desc":"定居于新月沃地西部（今黎巴嫩及叙利亚、以色列部分地区）的航海贸易族群，约公元前 1550 年起活跃，文化高峰在公元前 1200 年至公元前 800 年；以造船、紫色印染、金属与象牙加工、字母文字著称。","evidence_status":"source_backed","confidence":"low","fields":10,"aliases":["Phoenicians","腓尼基"],"path":"cards/culture/culture-phoenician-ch02.md","section_counts":{"腓尼基":3},"mounted":true},{"id":"culture-ubaid-ch02","kind":"ku","label":"奥贝德文化（Ubaid）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0007","S0008","S0013"],"desc":"美索不达米亚南部早于苏美尔的聚居文化，约公元前 5300 年至公元前 4000 年，以全年性农业、多行业手工业、贸易网络与彩陶为特征。卡片只记录来源的陈述。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["奥贝德文明","Ubaid"],"path":"cards/culture/culture-ubaid-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"culture-urnfield-ch02","kind":"ku","label":"瓮棺文化（Urnfield，来源记作 Umfield）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-09","primary_label":"其他早期文化","aux":[],"aux_labels":[],"blocks":["S0127"],"desc":"约公元前 1300 至公元前 750 年、从匈牙利西部延伸到法国东部的文化；其金属器具分布比陶器更广，包含战车与带轮辐或碟形轮的丧葬马车，并影响了斯堪的纳维亚的装饰倾向。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["Umfield","Urnfield","瓮棺文化"],"path":"cards/culture/culture-urnfield-ch02.md","section_counts":{"其他早期文化":1},"mounted":true},{"id":"culture-uruk-ch02","kind":"ku","label":"乌鲁克文化（Uruk）","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0015","S0017","S0018"],"desc":"约公元前 4000 年至公元前 3100 年的美索不达米亚南部文化，与早期苏美尔文明重叠，以阶层分明的城市、城邦体制与制陶快轮为特征。卡片只记录来源的陈述。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["Uruk"],"path":"cards/culture/culture-uruk-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"culture-yangshao-ch02","kind":"ku","label":"仰韶文化","type":"culture","type_zh":"文化","sub_type":"archaeological_culture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0094","S0095"],"desc":"公元前 5200 至公元前 3000 年兴盛于黄河沿岸的定居农耕文化；以骨制工具与抛光石料、专业化制陶区、模制与泥条盘筑成形的彩绘陶器为特征，半坡村落为其代表遗址。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":["Yangshao"],"path":"cards/culture/culture-yangshao-ch02.md","section_counts":{"中国":2},"mounted":true},{"id":"idea-african-iron-origin-dispute-ch02-ch03","kind":"ku","label":"非洲冶铁起源的两种解释","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch03","chapter_no":3,"chapter_name":"第 3 章 中世纪","primary":"topic-ch03-02","primary_label":"中世纪","aux":[],"aux_labels":[],"blocks":["S0003"],"desc":"本章记录的争议：学界普遍认为非洲直接从石器时代跨越到铁器时代，但冶铁技术是本土发展还是外来传入（可能经腓尼基人传至迦太基再沿海路扩散）没有一致意见；尼日尔发现公元前 1500 年的铜铁制品，而熔炉仅可追溯至公元前 800 年。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-african-iron-origin-dispute-ch02-ch03.md","section_counts":{"中世纪":1},"mounted":true},{"id":"idea-african-iron-origin-dispute-ch02","kind":"ku","label":"非洲冶铁起源的两种解释","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-09","primary_label":"其他早期文化","aux":[],"aux_labels":[],"blocks":["S0123","S0124"],"desc":"本章记录的争议：学界普遍认为非洲直接从石器时代跨越到铁器时代，但冶铁技术是本土发展还是外来传入（可能经腓尼基人传至迦太基再沿海路扩散）没有一致意见；尼日尔发现公元前 1500 年的铜铁制品，而熔炉仅可追溯至公元前 800 年。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-african-iron-origin-dispute-ch02.md","section_counts":{"其他早期文化":2},"mounted":true},{"id":"idea-banpo-marks-dispute-ch02-ch03","kind":"ku","label":"半坡陶器符号是否为早期汉字","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch03","chapter_no":3,"chapter_name":"第 3 章 中世纪","primary":"topic-ch03-02","primary_label":"中世纪","aux":[],"aux_labels":[],"blocks":["S0004"],"desc":"本章记录的争议：半坡等仰韶文化陶器碗边上的抽象符号曾被认为可能是早期汉字的例证，但这一说法引发强烈质疑——有学者认为是部落图腾或陶器工匠的身份标志，也可能纯属装饰；同类符号亦见于姜寨等地。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-banpo-marks-dispute-ch02-ch03.md","section_counts":{"中世纪":1},"mounted":true},{"id":"idea-banpo-marks-dispute-ch02","kind":"ku","label":"半坡陶器符号是否为早期汉字","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0095"],"desc":"本章记录的争议：半坡等仰韶文化陶器碗边上的抽象符号曾被认为可能是早期汉字的例证，但这一说法引发强烈质疑——有学者认为是部落图腾或陶器工匠的身份标志，也可能纯属装饰；同类符号亦见于姜寨等地。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-banpo-marks-dispute-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"idea-bronze-shift-to-status-ch02","kind":"ku","label":"青铜器功能从礼器转向财富与地位象征","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0101","S0103","S0107","S0108"],"desc":"本章的判断：周代青铜工艺水平的新高，很大程度上是因为青铜器的功能从礼器转变为财富和地位的象征；器足、纹饰随之更复杂精巧（龙纹、动物纹、窃曲纹），抽象器足与动物形铸件并存。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-bronze-shift-to-status-ch02.md","section_counts":{"中国":4},"mounted":true},{"id":"idea-city-plan-as-design-ch02","kind":"ku","label":"城市总体布局作为设计对象","type":"idea","type_zh":"观念","sub_type":"principle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-06","primary_label":"印度河流域文明","aux":[],"aux_labels":[],"blocks":["S0082","S0088"],"desc":"本章的判断：摩亨佐达罗的布局基于街道路网，据此确定大量公共建筑、设施、住宅建筑与一个大型市场的位置；因其先进的工程设计与城市规划，该城在巅峰时期成为南亚最发达的城市。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-city-plan-as-design-ch02.md","section_counts":{"印度河流域文明":2},"mounted":true},{"id":"idea-craft-specialist-division-ch02","kind":"ku","label":"工匠与大型工程技术专家的角色分化","type":"idea","type_zh":"观念","sub_type":"principle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0015","S0016"],"desc":"本章的判断：苏美尔社会中，生产日常用品的工匠与负责灌溉、房屋建筑与城市规划的技术专家之间出现了角色分化，工匠内部也因专职制造而成为独立的社会角色。卡片只记录这一判断与其阶层语境。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-craft-specialist-division-ch02.md","section_counts":{"美索不达米亚":2},"mounted":true},{"id":"idea-craft-status-variation-ch02","kind":"ku","label":"铁匠社会地位的两种来源","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-09","primary_label":"其他早期文化","aux":[],"aux_labels":[],"blocks":["S0124","S0125"],"desc":"本章的判断：不同社会中冶铁匠与铁匠的地位不同——低地位可能与体力劳动和巫术相关，高地位则因技术由家族世代相传、且所产材料对社会有价值；部分冶铁匠被认为具有超自然能力。这一判定方式与美索不达米亚、埃及按「所生产之物」评定工匠不同。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-craft-status-variation-ch02.md","section_counts":{"其他早期文化":2},"mounted":true},{"id":"idea-egypt-state-directed-building-ch02","kind":"ku","label":"埃及的建造与工艺由国家主导","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0056","S0057","S0058"],"desc":"本章的判断：埃及经济由国家控制，统治者为法老；国家扶持民用项目、工艺工坊与记录行政经济事务的官僚机构；大型建筑依赖大量奴隶，建成后又为画师、雕刻师等工匠创造机会。城市多为精英型仪礼中心，且没有苏美尔式的城邦体制。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-egypt-state-directed-building-ch02.md","section_counts":{"埃及":3},"mounted":true},{"id":"idea-furniture-status-and-afterlife-ch02","kind":"ku","label":"家具作为身份标志与来世用品","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0064","S0067","S0068","S0069","S0070"],"desc":"本章的判断：埃及家具的规格与装饰承担社会地位与王权的表述——仪式性椅子的高度暗示坐者地位，皇室家具的装饰兼具叙事与象征；同时，富人相信物件在死后世界仍然有用，因此奢侈家具随葬。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-furniture-status-and-afterlife-ch02.md","section_counts":{"埃及":5},"mounted":true},{"id":"idea-handaxe-symbolic-purpose-ch01","kind":"ku","label":"手斧具有象征性目的之推测","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0023"],"desc":"科恩与米森提出的推测：许多手斧可能具有象征性目的，部分手斧可能是男性展示力量与技巧的展示品。卡片只记录该推测及其论据。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":[],"path":"cards/idea/idea-handaxe-symbolic-purpose-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"idea-image-public-authority-ch02","kind":"ku","label":"图像作为公共权威的载体","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0026","S0028"],"desc":"本章的判断：印章以全体平民都能辨识的图案证明物件的官方性，从而确保社会接纳度；在公众眼中这些图像与真实权力等同，形成视觉类比，并由后世的城镇徽章、旗帜与图标设计继承。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-image-public-authority-ch02.md","section_counts":{"美索不达米亚":2},"mounted":true},{"id":"idea-image-writing-relation-ch01","kind":"ku","label":"岩画与文字系统的关系","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":null,"primary_label":null,"aux":[],"aux_labels":[],"blocks":["S0056"],"desc":"本章的判断：没有理论能确定地把岩画与第一个文字系统联系起来，但二者有明显联系，且从图像到文字的过渡并非必然。卡片只记录这一判断及其论据。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-image-writing-relation-ch01.md","section_counts":{},"mounted":false},{"id":"idea-money-as-sign-system-ch02","kind":"ku","label":"货币作为价值的符号系统","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0030","S0040"],"desc":"本章的判断：货币是一个经济价值的符号系统，把财富与实际货物分离开来，正如语言作为符号体系把经历与其表达分开；因此财富可以积累、货物可以在更广范围内交换。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-money-as-sign-system-ch02.md","section_counts":{"美索不达米亚":2},"mounted":true},{"id":"idea-multiregional-origin-ch01","kind":"ku","label":"人类多地独立进化说","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-03","primary_label":"石器时代的迁徙","aux":[],"aux_labels":[],"blocks":["S0015"],"desc":"认为人类在世界各地由早期物种相互独立进化而来的主张，与“走出非洲”理论相对。卡片只记录本章对其主张与所受反驳的转述。","evidence_status":"source_backed","confidence":"low","fields":5,"aliases":[],"path":"cards/idea/idea-multiregional-origin-ch01.md","section_counts":{"石器时代的迁徙":1},"mounted":true},{"id":"idea-nonlinear-culture-ch01","kind":"ku","label":"文化演进非线性","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-03","primary_label":"石器时代的迁徙","aux":[],"aux_labels":[],"blocks":["S0016"],"desc":"本章主张：人类实践依当地地理条件创造，不应把任何文化现象视为线性演变；各地进展快慢不同，并与交易系统和权力主张伴生。卡片只记录这一方法论主张。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-nonlinear-culture-ch01.md","section_counts":{"石器时代的迁徙":1},"mounted":true},{"id":"idea-out-of-africa-ch01","kind":"ku","label":"“走出非洲”理论（Out of Africa）","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-03","primary_label":"石器时代的迁徙","aux":[],"aux_labels":[],"blocks":["S0015"],"desc":"认为现代人类起源于非洲、再迁移到其他大陆的人类起源理论。卡片只记录本章对其主张、支持度与证据的转述。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":[],"path":"cards/idea/idea-out-of-africa-ch01.md","section_counts":{"石器时代的迁徙":1},"mounted":true},{"id":"idea-period-achievements-ch02","kind":"ku","label":"早期文明时期的设计成就清单","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-01","primary_label":"简介","aux":[],"aux_labels":[],"blocks":["S0002","S0004"],"desc":"本章对这一时期（公元前 7000—公元前 900）的总体判断：文明发展并不均衡；工匠发明了制陶与青铜、铁制器技艺，手工艺因新材料与新操作法而进步；机械与科学进展有限，主要成就是船只设计与制造、庞大城市居住区、农田水利，以及体现建筑、工程与城市规划进步的建筑物与纪念碑。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-period-achievements-ch02.md","section_counts":{"简介":1},"mounted":true},{"id":"idea-phonetic-sign-as-tool-ch01","kind":"ku","label":"音标符号作为公共交流工具","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-02","primary_label":"语言的发端","aux":[],"aux_labels":[],"blocks":["S0011"],"desc":"本章主张：最早的音标符号应置入与工具制造相同的思考模式，既视为符号系统的先驱，也视为创造公共交流工具的初始尝试。卡片只记录这一主张及其语境。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-phonetic-sign-as-tool-ch01.md","section_counts":{"语言的发端":1},"mounted":true},{"id":"idea-rock-art-meaning-ch01","kind":"ku","label":"岩画意义的解释之争","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-05","primary_label":"洞穴和岩石绘画","aux":[],"aux_labels":[],"blocks":["S0051"],"desc":"关于洞穴与岩石绘画意义的解释分歧：早期以狩猎魔力与宗教场所为预设，近年更倾向诠释为对狩猎者实际观察的描述。卡片只记录本章的转述。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":[],"path":"cards/idea/idea-rock-art-meaning-ch01.md","section_counts":{"洞穴和岩石绘画":1},"mounted":true},{"id":"idea-saharan-rock-art-herding-ch01","kind":"ku","label":"撒哈拉岩画以畜牧为主题","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":null,"primary_label":null,"aux":[],"aux_labels":[],"blocks":["S0055"],"desc":"本章的判断：阿杰尔高原一带的岩画表现畜牧情景而非狩猎情景，因为畜牧已成为当时北非该地区的重要活动。卡片只记录这一判断与其年代。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-saharan-rock-art-herding-ch01.md","section_counts":{},"mounted":false},{"id":"idea-ship-design-as-systems-work-ch02","kind":"ku","label":"船舶设计介于工匠与建筑师之间","type":"idea","type_zh":"观念","sub_type":"principle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-03","primary_label":"腓尼基","aux":[],"aux_labels":[],"blocks":["S0047","S0050"],"desc":"本章的判断：船舶设计所处理的理念更接近建筑而非工艺品，造船者的身份介于工匠与建筑师之间；其难点在于协调零件生产、船壳建造与总装，并把设计意图传达给大量不同技能的工人。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-ship-design-as-systems-work-ch02.md","section_counts":{"腓尼基":2},"mounted":true},{"id":"idea-tool-as-body-extension-ch01","kind":"ku","label":"工具作为身体的延伸","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0018"],"desc":"把工具理解为对人类身体的延伸或弥补，并据此推断最早工具起源于扩展身体机能的需要。卡片只记录本章给出的这一推断链。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-tool-as-body-extension-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"idea-toolmaking-as-design-origin-ch01","kind":"ku","label":"工具制造作为设计的发端","type":"idea","type_zh":"观念","sub_type":"theory","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-01","primary_label":"简介","aux":[],"aux_labels":[],"blocks":["S0005","S0006","S0009"],"desc":"本章的核心主张：把工具制造视为设计的一种载体形式，并把智人学会制作工具认定为设计的发端。卡片只记录本章给出的论证，不含器物谱系。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/idea/idea-toolmaking-as-design-origin-ch01.md","section_counts":{"简介":3},"mounted":true},{"id":"institution-royal-glass-workshop-ch02","kind":"ku","label":"埃及皇家玻璃工坊","type":"institution","type_zh":"机构","sub_type":"workshop","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0063"],"desc":"雇用了专业玻璃工人、制造受严格限制的玻璃物品的皇家工坊；产品不向普通民众提供，只有包括祭司阶层在内的上层社会才能委托制造。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":[],"path":"cards/institution/institution-royal-glass-workshop-ch02.md","section_counts":{"埃及":1},"mounted":true},{"id":"person-daniel-wilson-ch01","kind":"ku","label":"丹尼尔·威尔逊（Daniel Wilson）","type":"person","type_zh":"人物","sub_type":"scholar","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0036"],"desc":"苏格兰考古学家，以三时代系统为依据，1851 年发表专著向英语读者介绍“史前”一词。卡片只记录来源给出的生卒、身份与这项著述。","evidence_status":"partially_verified","confidence":"low","fields":7,"aliases":["Daniel Wilson"],"path":"cards/person/person-daniel-wilson-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"person-louis-leakey-ch01","kind":"ku","label":"路易斯·利基（Louis Leakey）","type":"person","type_zh":"人物","sub_type":"scholar","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0019"],"desc":"考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化工具。卡片只记录来源所述的职业身份与这项发现。","evidence_status":"partially_verified","confidence":"low","fields":6,"aliases":["Louis Leakey"],"path":"cards/person/person-louis-leakey-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"person-thomsen-ch01","kind":"ku","label":"克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）","type":"person","type_zh":"人物","sub_type":"scholar","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0036"],"desc":"丹麦考古学家，于 19 世纪初系统总结石器、青铜、铁器三个时代，旨在为史前古器物建立分类体系。卡片只记录来源给出的生卒、身份与这项贡献。","evidence_status":"partially_verified","confidence":"low","fields":7,"aliases":["Jurgensen Thomsen","托姆森"],"path":"cards/person/person-thomsen-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"procedure-chinese-cast-iron-ch02","kind":"ku","label":"中国的冶铁与铁器铸造","type":"procedure","type_zh":"工序","sub_type":"manufacturing","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0109"],"desc":"中国自西周晚期开始冶铁，直接走向铸造：与青铜一样，把铁水倒入陶范中塑形。来源称中国出现铁器的时间大约比欧洲早 2,000 年；周朝以铁制农具取代石制农具，并制造铁制武器。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/procedure/procedure-chinese-cast-iron-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"procedure-composite-tool-ch01","kind":"ku","label":"复合工具的制作","type":"procedure","type_zh":"工序","sub_type":"assembly","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0035"],"desc":"把石质尖端以捆绑物固定到杆状物上，制成矛与箭等狩猎武器的装配方法。卡片只记录本章所述的构成与固定方式。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/procedure/procedure-composite-tool-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"procedure-cuneiform-tablet-ch02","kind":"ku","label":"泥板刻写与干燥","type":"procedure","type_zh":"工序","sub_type":"forming","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0020","S0024","S0025"],"desc":"在莎草纸与纸张出现之前，记录员用芦苇笔在湿黏土上刻写楔形文字，再置于太阳下晒干或放入窑中烤干。卡片只记录来源所述的工序与用途。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/procedure/procedure-cuneiform-tablet-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"procedure-egyptian-core-pottery-ch02","kind":"ku","label":"木芯贴敷制陶（陶轮应用之前）","type":"procedure","type_zh":"工序","sub_type":"forming","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0062"],"desc":"古王朝应用陶轮之前，埃及工匠把黏土片贴敷于木芯上，晒干后移除木芯；大多数陶器由红棕色黏土制成，壶上雕刻或绘制几何图形与人物、动物、物件的风格化图案。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/procedure/procedure-egyptian-core-pottery-ch02.md","section_counts":{"埃及":1},"mounted":true},{"id":"procedure-iron-smithing-ch02","kind":"ku","label":"铁的加热锻打成形","type":"procedure","type_zh":"工序","sub_type":"manufacturing","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0039"],"desc":"铁器时代出现的加工方式：先把铁加热软化，再打造出形状，冷却后材料硬度提升。来源称由此出现一种精于加工硬金属的新型工匠。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/procedure/procedure-iron-smithing-ch02.md","section_counts":{"美索不达米亚":1},"mounted":true},{"id":"procedure-levallois-ch01","kind":"ku","label":"勒瓦卢瓦技术","type":"procedure","type_zh":"工序","sub_type":"forming","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0033"],"desc":"一种系统处理石核、使石核通体成形的打制工序，用于制作莫斯特类型工具。卡片只记录本章所述的工序特征与产物归属。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":[],"path":"cards/procedure/procedure-levallois-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"procedure-oldowan-knapping-ch01","kind":"ku","label":"奥杜韦工具的打制","type":"procedure","type_zh":"工序","sub_type":"manufacturing","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0020"],"desc":"以溪流中的光滑岩心为原料、用球面石锤击打剥取薄鳞片石的石器打制方法。卡片只记录本章所述的动作与产物。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/procedure/procedure-oldowan-knapping-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"procedure-painted-pottery-two-steps-ch02","kind":"ku","label":"彩陶的制陶与上釉两道工序","type":"procedure","type_zh":"工序","sub_type":"decoration","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0007","S0008","S0012"],"desc":"奥贝德时期制作彩陶的工序安排：制陶与上釉分作两道，由精于不同工序的工匠合作完成一件作品。卡片只记录来源所述的工序与分工。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/procedure/procedure-painted-pottery-two-steps-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"procedure-papyrus-making-ch02","kind":"ku","label":"纸莎草纸的制作","type":"procedure","type_zh":"工序","sub_type":"manufacturing","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0060"],"desc":"把纸莎草编成薄条带，浸湿后在阳光下晒干，靠植物汁液的胶性把条带黏合成片。来源只给这三步，未给工具与尺寸。","evidence_status":"partially_verified","confidence":"low","fields":6,"aliases":[],"path":"cards/procedure/procedure-papyrus-making-ch02.md","section_counts":{"埃及":1},"mounted":true},{"id":"procedure-piece-mold-casting-ch02","kind":"ku","label":"范铸法（陶范铸造青铜器）","type":"procedure","type_zh":"工序","sub_type":"manufacturing","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0099","S0100"],"desc":"始于制模的青铜铸造法：母模阴干硬化后，将软黏土按压其上形成陶范；剥离中心陶范表皮后，把熔化的青铜倒入范腔；预先浇铸的部件（如手柄）安插进范腔，金属冷却后与主体结合。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/procedure/procedure-piece-mold-casting-ch02.md","section_counts":{"中国":2},"mounted":true},{"id":"publication-book-of-the-dead-ch02","kind":"ku","label":"《死亡之书》（Book of the Dead）","type":"publication","type_zh":"出版物","sub_type":"book","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0061"],"desc":"置于死者陵墓中、用来帮助死者在来世渡过难关的咒语集；来源称其为最著名的埃及卷轴，且不止一个版本，富人会委托制作属于自己的抄本。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["Book of the Dead"],"path":"cards/publication/publication-book-of-the-dead-ch02.md","section_counts":{"埃及":1},"mounted":true},{"id":"publication-kaogongji-ch02","kind":"ku","label":"《考工记》（工匠检测记录）","type":"publication","type_zh":"出版物","sub_type":"manual","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0110"],"desc":"周代文献，来源称其为中国手工业史上最早的书籍，是检验和评估工匠的指南；它描述了 6 大类的 30 种工作，并显示地方政府提供原材料与工坊空间、对生产统一调度。","evidence_status":"partially_verified","confidence":"low","fields":7,"aliases":["考工记"],"path":"cards/publication/publication-kaogongji-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"term-bronze-inscription-ch02","kind":"ku","label":"金文（青铜器铭文）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0112"],"desc":"雕镌在鼎等青铜器上的文字，也出现在钱币与印章上；来源以它与甲骨文相对，作为商周文字的另一种载体形式。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["金文","青铜器铭文"],"path":"cards/term/term-bronze-inscription-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"term-chinese-script-ch02","kind":"ku","label":"汉字（语标文字系统）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-08","primary_label":"中国汉字","aux":[],"aux_labels":[],"blocks":["S0118"],"desc":"作为语标文字系统发展的中文：每个字代表一个不同的东西（物体或语法要素）；到公元前 1400 年约含 2,500 至 3,000 字；秦统一文字后为小篆，最后阶段为真书／楷书，使用近 2,000 年。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":["中文","汉字","小篆","楷书"],"path":"cards/term/term-chinese-script-ch02.md","section_counts":{"中国汉字":1},"mounted":true},{"id":"term-city-state-ch02","kind":"ku","label":"城邦（苏美尔）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0015"],"desc":"苏美尔文明由约 12 个这样的城市单位构成，每座各有神庙，供奉城邦的保护神、祭司与国王。卡片只记录来源对该词在苏美尔语境中的用法。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/term/term-city-state-ch02.md","section_counts":{"美索不达米亚":1},"mounted":true},{"id":"term-civilization-ch01","kind":"ku","label":"文明（civilization）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-01","primary_label":"简介","aux":[],"aux_labels":[],"blocks":["S0008"],"desc":"指被看作城市居民的定居群体及其成就，第一章将其出现与石器时代的结束相联系。第二章另给一版定义：指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工。两处措辞不同，本卡并置两条来源而不再拆出第二张卡（同一概念全库一张卡）。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":[],"path":"cards/term/term-civilization-ch01.md","section_counts":{"简介":1},"mounted":true},{"id":"term-coin-ch02","kind":"ku","label":"硬币（吕底亚）","type":"term","type_zh":"术语","sub_type":"object_type","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0028","S0030","S0031"],"desc":"标准重量的金属块，作为价值的象征用于交换货物与服务；来源称其外形秉承苏美尔印章，并把最早的硬币之一定位在吕底亚国王克利萨斯王统治时期。卡片只记录该词的定义与来源给出的时间地点。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["钱币","硬币"],"path":"cards/term/term-coin-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"term-cretan-script-ch02","kind":"ku","label":"克里特线形文字（含线形文字 A、B）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-05","primary_label":"爱琴海文明","aux":[],"aux_labels":[],"blocks":["S0079"],"desc":"爱琴海文明的文字系统：最早为象形文字，用于印章、后刻于泥板；约公元前 1700 至公元前 1550 年出现线形文字 A，其后版本线形文字 B 约公元前 1450 年出现。来源称该系统至今尚未被破译。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":["Cretan script","线形文字A","线形文字B"],"path":"cards/term/term-cretan-script-ch02.md","section_counts":{"爱琴海文明":1},"mounted":true},{"id":"term-cuneiform-ch02","kind":"ku","label":"楔形文字（cuneiform）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0019","S0020","S0022"],"desc":"发源于象形文字系统、每个单字形似实物的文字；随时间抽象化、字数缩减近三分之二。来源称学者认为它是最早有记载的文字。卡片只记录该词的定义与来源给出的年代。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":["cuneiform","楔形文字"],"path":"cards/term/term-cuneiform-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"term-dazhuan-ch02","kind":"ku","label":"大篆（篆文／大印章体文字）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":["topic-ch02-08"],"aux_labels":["中国汉字"],"blocks":["S0113","S0118"],"desc":"周代主要的书写文字，由曲线和直线组成，后来作为书写文字被遗弃，但长期用于中文印章的印刻文字，并成为多种书法字体的基础。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["大篆","篆文"],"path":"cards/term/term-dazhuan-ch02.md","section_counts":{"中国":1,"中国汉字":1},"mounted":true},{"id":"term-ding-ch02","kind":"ku","label":"鼎（商周青铜礼器）","type":"term","type_zh":"术语","sub_type":"object_type","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0102","S0105"],"desc":"商代流行的青铜礼器器型，有立鼎（圆腹三足，三足呈三角形分布）与方鼎（方腹四足，口部两耳）等变体；表面饰人物肖像、抽象纹饰与兽面，极可能具备礼器功能。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["鼎","方鼎","立鼎"],"path":"cards/term/term-ding-ch02.md","section_counts":{"中国":2},"mounted":true},{"id":"term-gui-ch02","kind":"ku","label":"簋（周代盛食器）","type":"term","type_zh":"术语","sub_type":"object_type","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0107"],"desc":"周代新出现的青铜器型之一：由碗与圆盘组成、各带三足的盛食器；两个簋相叠时能形成一个球体。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/term/term-gui-ch02.md","section_counts":{"中国":1},"mounted":true},{"id":"term-hieroglyph-ch02","kind":"ku","label":"埃及象形文字（hieroglyphs）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0059","S0060"],"desc":"埃及人设计的象形文字系统，希腊人称之为 hieroglyphs；最早可追溯至公元前 3100 年左右的第一王朝早期，已知最晚雕刻于公元前 394 年。来源强调它没有走向抽象表音，而是保留了大量象形体。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":["hieroglyphs","象形文字","圣书体"],"path":"cards/term/term-hieroglyph-ch02.md","section_counts":{"埃及":2},"mounted":true},{"id":"term-homo-habilis-ch01","kind":"ku","label":"能人（Homo habilis）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-01","primary_label":"简介","aux":[],"aux_labels":[],"blocks":["S0004"],"desc":"本章所称的第一个工具制造者，被视为人类的祖先物种。卡片只记录来源给出的学名、生存年代与工具制造者身份。","evidence_status":"partially_verified","confidence":"low","fields":6,"aliases":[],"path":"cards/term/term-homo-habilis-ch01.md","section_counts":{"简介":1},"mounted":true},{"id":"term-indus-script-ch02","kind":"ku","label":"印度河流域文字","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-06","primary_label":"印度河流域文明","aux":[],"aux_labels":[],"blocks":["S0087"],"desc":"许多印章上的标记构成的尚未破译的文字，迄今为止仅确定 400 到 600 个字符；标记主要是象形文字，但也有一些抽象字符。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["印度河文字"],"path":"cards/term/term-indus-script-ch02.md","section_counts":{"印度河流域文明":1},"mounted":true},{"id":"term-kamares-ware-ch02","kind":"ku","label":"卡马瑞斯陶罐（Kamares Ware）","type":"term","type_zh":"术语","sub_type":"object_type","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-05","primary_label":"爱琴海文明","aux":[],"aux_labels":[],"blocks":["S0076"],"desc":"克里特的一种新型陶瓷，因发现于同名的卡马瑞斯神圣洞穴而得名；早在公元前 2000 年，其形制样例已展现用色丰富、抽象大胆的设计形式，器形最可能取源于植物和动物。","evidence_status":"partially_verified","confidence":"low","fields":7,"aliases":["Kamares Ware","卡马瑞斯陶器"],"path":"cards/term/term-kamares-ware-ch02.md","section_counts":{"爱琴海文明":1},"mounted":true},{"id":"term-mousterian-ch01","kind":"ku","label":"莫斯特类型（Mousterian）","type":"term","type_zh":"术语","sub_type":"object_type","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0033"],"desc":"阿舍利石器演变而来的“Mode 3”工具类型，以勒瓦卢瓦技术制作的复杂工序为特点。卡片只记录本章给出的类型定位与关联人种。","evidence_status":"partially_verified","confidence":"low","fields":7,"aliases":[],"path":"cards/term/term-mousterian-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"term-neanderthal-ch01","kind":"ku","label":"穴居人","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0033"],"desc":"本章所称的现代人或智人的一个亚种群，与莫斯特类型技术相关，与智人长期共存后消失。卡片只记录来源给出的出现、形成与消失年代。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":[],"path":"cards/term/term-neanderthal-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"term-neolithic-ch01","kind":"ku","label":"新石器时代","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0041"],"desc":"从狩猎采集的游牧群体转向耕作、驯养与定居社群的转换时期，本章视之为人类历史上的重大变革。卡片只记录本章给出的这一转换内容与其历史定位。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":[],"path":"cards/term/term-neolithic-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"term-oracle-bone-script-ch02","kind":"ku","label":"甲骨文","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0112","S0113"],"desc":"刻在兽骨与龟甲上、用于占卜的文辞，起源于大约公元前 1200 年；占卜时先把甲骨灸热至出现裂纹，祭司据裂纹启示用青铜针刻下卜辞。来源称其与金文相对而言。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["甲骨文","卜辞"],"path":"cards/term/term-oracle-bone-script-ch02.md","section_counts":{"中国":2},"mounted":true},{"id":"term-painted-pottery-ch02","kind":"ku","label":"彩陶（奥贝德时期）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0008","S0010","S0012"],"desc":"奥贝德时期工匠以制陶与上釉两道工序制作的陶器，包括分布在整个美索不达米亚地区、深度各异的碗。卡片只记录来源对其工艺与分布的陈述。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["彩陶"],"path":"cards/term/term-painted-pottery-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"term-papyrus-ch02","kind":"ku","label":"纸莎草纸（papyrus）","type":"term","type_zh":"术语","sub_type":"material","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0060"],"desc":"以纸莎草植物编成的薄条带浸湿、晒干后，借植物胶状汁液黏合而成的柔韧书写材料，用来替代苏美尔人的泥板。来源称这种材料催生了「书」这一保存信息的新事物。","evidence_status":"partially_verified","confidence":"low","fields":7,"aliases":["papyrus","纸莎草纸"],"path":"cards/term/term-papyrus-ch02.md","section_counts":{"埃及":1},"mounted":true},{"id":"term-phoenician-alphabet-ch02","kind":"ku","label":"腓尼基字母（音标字母系统）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-03","primary_label":"腓尼基","aux":[],"aux_labels":[],"blocks":["S0054"],"desc":"在叙利亚北闪米特字母基础上发明的、来源称为首个字母文字系统的音标字母体系；现存最早实例刻于比布鲁斯国王阿希雷姆石棺，可追溯至公元前 11 世纪。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["音标字母系统","腓尼基字母"],"path":"cards/term/term-phoenician-alphabet-ch02.md","section_counts":{"腓尼基":1},"mounted":true},{"id":"term-potter-wheel-ch02","kind":"ku","label":"陶轮","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0013"],"desc":"在泥条盘筑制壶时用手或脚慢慢转动的圆形装置；来源称一些学者把它看作第一个机械装置。卡片只记录该词在奥贝德语境中的用法。","evidence_status":"source_backed","confidence":"low","fields":7,"aliases":["慢轮"],"path":"cards/term/term-potter-wheel-ch02.md","section_counts":{"美索不达米亚":1},"mounted":true},{"id":"term-pottery-ch01","kind":"ku","label":"陶器","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0045","S0047"],"desc":"以黏土制成、主要用于做饭与贮存的器皿，本章视之为从工具制造转向“物的恒定形态”的一步。卡片只记录本章给出的年代、装饰与设计判断。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/term/term-pottery-ch01.md","section_counts":{"最早的工具":2},"mounted":true},{"id":"term-prehistoric-ch01","kind":"ku","label":"史前（prehistoric）","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-01","primary_label":"简介","aux":[],"aux_labels":[],"blocks":["S0007"],"desc":"指与“原始”概念相关联的人类早期阶段，在本章被作为设计史叙述起点的时期术语使用。卡片只处理该词的含义与适用范围，不含具体分期年代。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":["prehistoric","史前史（prehistory）"],"path":"cards/term/term-prehistoric-ch01.md","section_counts":{"简介":1},"mounted":true},{"id":"term-rock-art-ch01","kind":"ku","label":"岩石艺术","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-05","primary_label":"洞穴和岩石绘画","aux":[],"aux_labels":[],"blocks":["S0049","S0050"],"desc":"在洞穴与岩石上描绘日常生活尤其是狩猎的叙事性图像与刻痕，本章称其可能是人类制作的首批图像。卡片只记录本章给出的类型、地点与年代争议。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/term/term-rock-art-ch01.md","section_counts":{"洞穴和岩石绘画":2},"mounted":true},{"id":"term-seal-ch02","kind":"ku","label":"印章（苏美尔）","type":"term","type_zh":"术语","sub_type":"object_type","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0026","S0027","S0029"],"desc":"一面刻有设计样式的黏土图章，按压在潮湿黏土表面即留下反向图案，用于签署文件、标记容器盖与贮藏室门廊。卡片只记录来源对该器物的描述与功能判断。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":["印模","图章"],"path":"cards/term/term-seal-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"term-stone-age-ch01","kind":"ku","label":"石器时代","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0036","S0037"],"desc":"托姆森于 19 世纪初系统总结的三个时代之一，本章进一步将其划分为旧石器、中石器与新石器三个部分。卡片只记录本章给出的分期与年代。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":[],"path":"cards/term/term-stone-age-ch01.md","section_counts":{"最早的工具":2},"mounted":true},{"id":"term-three-period-system-ch01","kind":"ku","label":"石器、青铜、铁器三时期系统","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-01","primary_label":"简介","aux":[],"aux_labels":[],"blocks":["S0008"],"desc":"以石头、青铜、铁三种原材料的使用划分三个时期的史前史分期系统，本章把它放在史前史划分争论的中心。卡片只记录本章给出的划分依据，不含该体系的形成史。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/term/term-three-period-system-ch01.md","section_counts":{"简介":1},"mounted":true},{"id":"term-writing-system-ch01","kind":"ku","label":"书写系统","type":"term","type_zh":"术语","sub_type":"concept","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-02","primary_label":"语言的发端","aux":[],"aux_labels":[],"blocks":["S0012","S0013"],"desc":"把意义分解为独立元素并可灵活重组、从而形成比单幅图片更广表达形式的记号系统。卡片只记录本章给出的定义与首批例证的地点年代。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":[],"path":"cards/term/term-writing-system-ch01.md","section_counts":{"语言的发端":2},"mounted":true},{"id":"work-acheulean-handaxe-ch01","kind":"ku","label":"阿舍利手斧","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0021","S0022","S0023","S0029"],"desc":"阿舍利工具中以心形、锥形、卵形划分的一类石制工具，石料两端经对称处理，故又称两面器。卡片描述的是这一器物类型，不是某一件出土实物。","evidence_status":"partially_verified","confidence":"low","fields":10,"aliases":["手斧","两面器"],"path":"cards/work/work-acheulean-handaxe-ch01.md","section_counts":{"最早的工具":4},"mounted":true},{"id":"work-ahiram-sarcophagus-ch02","kind":"ku","label":"图 2.06 阿希雷姆石棺","type":"work","type_zh":"作品","sub_type":"product","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-03","primary_label":"腓尼基","aux":[],"aux_labels":[],"blocks":["S0052","S0054"],"desc":"比布鲁斯国王阿希雷姆的石棺，石灰岩制，刻有腓尼基铭文，年代为公元前 10 世纪（正文另称现存最早的腓尼基字母可追溯至公元前 11 世纪）。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-ahiram-sarcophagus-ch02.md","section_counts":{"腓尼基":2},"mounted":true},{"id":"work-bireme-ch02","kind":"ku","label":"双排桨快艇（biremes）","type":"work","type_zh":"作品","sub_type":"vehicle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-03","primary_label":"腓尼基","aux":[],"aux_labels":[],"blocks":["S0045","S0046"],"desc":"取代单排桨船只的双层桨战船：每边两排桨手，配桅杆与船帆，无风时以桨推进。来源称该设计在有限空间内把桨手数增为原先二倍，从而大大提高航速。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-bireme-ch02.md","section_counts":{"腓尼基":2},"mounted":true},{"id":"work-bronze-square-ding-ch02","kind":"ku","label":"图 2.10 商代青铜方鼎","type":"work","type_zh":"作品","sub_type":"metalware","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-07","primary_label":"中国","aux":[],"aux_labels":[],"blocks":["S0099","S0102","S0105"],"desc":"图 2.10 所示的商代青铜方鼎，年代标为公元前 16 世纪；形制为方腹四足、口部两耳，表面有精心装饰。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-bronze-square-ding-ch02.md","section_counts":{"中国":3},"mounted":true},{"id":"work-cylinder-seal-ch02","kind":"ku","label":"图 2.03 苏美尔圆柱印章","type":"work","type_zh":"作品","sub_type":"graphic","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0029","S0034"],"desc":"图 2.03 所示的苏美尔圆柱印章，正文称约公元前 3400 年由神庙档案管理者以硬岩重做印模，刻印人与动物斗争的场景，模印于黏土版上产生浮雕；图注标注的年代为公元前 2350—公元前 2150 年。","evidence_status":"partially_verified","confidence":"low","fields":10,"aliases":[],"path":"cards/work/work-cylinder-seal-ch02.md","section_counts":{"美索不达米亚":2},"mounted":true},{"id":"work-egypt-folding-chair-ch02","kind":"ku","label":"图 2.07 埃及木质折椅","type":"work","type_zh":"作品","sub_type":"furniture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0067","S0068","S0072"],"desc":"中王朝时期出现的木质折椅，由两个交叉相扣、带弧形支撑面的木质框架组合而成；来源称其为首个可折叠、便于携带的家具，并推测多用作军官的便椅。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-egypt-folding-chair-ch02.md","section_counts":{"埃及":3},"mounted":true},{"id":"work-fast-wheel-ch02","kind":"ku","label":"制陶快轮","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0017","S0018"],"desc":"应用变速轮原理的制陶装置：在圆形装置上紧发条储存旋转动能，再由陶艺工人释放。来源称从机械过程产生能量的方法为机器发展贡献良多，这也是它与工具的主要区别。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-fast-wheel-ch02.md","section_counts":{"美索不达米亚":2},"mounted":true},{"id":"work-harvester-vase-ch02","kind":"ku","label":"丰收者陶罐（the Harvester Vase）","type":"work","type_zh":"作品","sub_type":"ceramic","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-05","primary_label":"爱琴海文明","aux":[],"aux_labels":[],"blocks":["S0076"],"desc":"约公元前 1500 年由滑石制成的蛋状容器，形似「古希腊角状杯」；罐上描绘人们庆祝季节性大事件的游行场景，来源称其表现出雕刻师精湛的技艺。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/work/work-harvester-vase-ch02.md","section_counts":{"爱琴海文明":1},"mounted":true},{"id":"work-hetepheres-furniture-ch02","kind":"ku","label":"赫特弗瑞丝王后的一套家具","type":"work","type_zh":"作品","sub_type":"furniture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0065","S0066"],"desc":"吉萨大金字塔附近出土、属王后赫特弗瑞丝的一套家具碎片，包括镀金扶手椅、轿椅、木制头靠、嵌入踏足板但无床头板的床，以及放梳妆用品与珠宝的储物箱。","evidence_status":"partially_verified","confidence":"low","fields":10,"aliases":[],"path":"cards/work/work-hetepheres-furniture-ch02.md","section_counts":{"埃及":2},"mounted":true},{"id":"work-holmgaard-bow-ch01","kind":"ku","label":"候姆皋弓（Holmgaard bow）","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0035"],"desc":"丹麦出土的弓，本章称其为现存最古老完好的弓，可追溯至约公元前 9,000 年。卡片描述的是这件具体实物及其设计要点。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-holmgaard-bow-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"work-indus-bull-cart-model-ch02","kind":"ku","label":"图 2.09 黏土牛车模型","type":"work","type_zh":"作品","sub_type":"vehicle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-06","primary_label":"印度河流域文明","aux":[],"aux_labels":[],"blocks":["S0087","S0090"],"desc":"摩亨佐达罗出土的黏土牛车模型，约公元前 2400 年；来源称小型赤褐色雕像证明当地人民发明了木轮与由公牛拉动的木轮车，模型分仅有乘客座椅与另有载货空间两类，均以纵横交错的木梁制作挽具。","evidence_status":"partially_verified","confidence":"low","fields":10,"aliases":[],"path":"cards/work/work-indus-bull-cart-model-ch02.md","section_counts":{"印度河流域文明":2},"mounted":true},{"id":"work-indus-seal-ch02","kind":"ku","label":"图 2.08 印度河流域印模","type":"work","type_zh":"作品","sub_type":"graphic","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-06","primary_label":"印度河流域文明","aux":[],"aux_labels":[],"blocks":["S0083","S0085"],"desc":"印度河流域城市的小型印模，多以块滑石或皂石雕刻，图案以动物为主，最常见的是一头类似公牛的动物站在可能是祭坛的物体前；功能尚未确定。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-indus-seal-ch02.md","section_counts":{"印度河流域文明":2},"mounted":true},{"id":"work-lydian-gold-coin-ch02","kind":"ku","label":"图 2.04 吕底亚金币","type":"work","type_zh":"作品","sub_type":"metalware","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0031","S0037","S0038"],"desc":"图 2.04 所示的吕底亚金币，年代为公元前 560—公元前 546 年，正文称其描绘一头牛和一头狮子面对面的情景，并推测狮子可能代表克利萨斯王本人。","evidence_status":"source_backed","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-lydian-gold-coin-ch02.md","section_counts":{"美索不达米亚":3},"mounted":true},{"id":"work-mycenaean-dagger-ch02","kind":"ku","label":"迈锡尼竖穴墓匕首（镶嵌狩猎图）","type":"work","type_zh":"作品","sub_type":"metalware","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-05","primary_label":"爱琴海文明","aux":[],"aux_labels":[],"blocks":["S0078"],"desc":"公元前 1500 年左右发现于迈锡尼竖穴墓的匕首，刃面以金、银、铜片状材料镶嵌出人与动物的复杂图案，包括猎人追踪狮群、猫科动物追逐野禽。来源称这一图像与石器时代洞穴狩猎图像显著分离。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-mycenaean-dagger-ch02.md","section_counts":{"爱琴海文明":1},"mounted":true},{"id":"work-oldowan-chopper-melka-ch01","kind":"ku","label":"玛卡龚杜雷出土的奥杜韦砍斫器","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0026"],"desc":"图 1.01 所示的奥杜韦文化砍斫器，出土于埃塞俄比亚玛卡龚杜雷。卡片只记录图注给出的器物名、文化与出土地，实物形制与年代均未载。","evidence_status":"source_backed","confidence":"low","fields":6,"aliases":[],"path":"cards/work/work-oldowan-chopper-melka-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"work-plow-ch02","kind":"ku","label":"犁（美索不达米亚，动物牵引）","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0014"],"desc":"套在牲口上的木质框架，框架固定的竖直木桩在拉动中耕翻表层土壤；来源称它可能是第一个由动物而非人类驱动的复合工具。卡片只记录来源对结构与用途的陈述。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-plow-ch02.md","section_counts":{"美索不达米亚":1},"mounted":true},{"id":"work-polished-stone-axe-ch01","kind":"ku","label":"磨制石斧与扁斧","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0039","S0042"],"desc":"新石器时代以玄武岩、绿岩等硬石打磨抛光的斧类工具，典型扁斧为石质斧头加木柄的复合型工具。卡片描述的是这一器物类型，不是某一件出土实物。","evidence_status":"partially_verified","confidence":"low","fields":10,"aliases":[],"path":"cards/work/work-polished-stone-axe-ch01.md","section_counts":{"最早的工具":2},"mounted":true},{"id":"work-sickle-ch01","kind":"ku","label":"镰刀","type":"work","type_zh":"作品","sub_type":"tool","chapter":"ch01","chapter_no":1,"chapter_name":"第 1 章 史前时代","primary":"topic-ch01-04","primary_label":"最早的工具","aux":[],"aux_labels":[],"blocks":["S0043"],"desc":"用来割草或谷物的弯刀片工具，第一批镰刀为火石锯齿刀片插入木或骨柄的复合型工具。卡片描述的是这一器物类型，不是某一件出土实物。","evidence_status":"partially_verified","confidence":"low","fields":8,"aliases":[],"path":"cards/work/work-sickle-ch01.md","section_counts":{"最早的工具":1},"mounted":true},{"id":"work-trireme-ch02","kind":"ku","label":"三排桨座战船","type":"work","type_zh":"作品","sub_type":"vehicle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-03","primary_label":"腓尼基","aux":[],"aux_labels":[],"blocks":["S0043","S0046","S0049"],"desc":"三层桨手位的战船，取代双排桨快艇。来源称它结合船帆与桨手两种推进方式作整体构思，单层甲板采用错层设计以承载最多桨手；船轻、易操纵，但补给空间小，多用于短途航行。","evidence_status":"source_backed","confidence":"low","fields":11,"aliases":[],"path":"cards/work/work-trireme-ch02.md","section_counts":{"腓尼基":3},"mounted":true},{"id":"work-tutankhamun-throne-ch02","kind":"ku","label":"图坦卡蒙的木质王座","type":"work","type_zh":"作品","sub_type":"furniture","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-04","primary_label":"埃及","aux":[],"aux_labels":[],"blocks":["S0066"],"desc":"图坦卡蒙陵墓出土的木质王座，饰以叙事性绘画（彩图 3），椅背为法老与王后的浮雕象；扶手为镂空眼镜蛇神形象，翼端椭圆内有「上下埃及之王」的象形文字，扶手前端饰狮头与狮腿熊爪。","evidence_status":"partially_verified","confidence":"low","fields":10,"aliases":[],"path":"cards/work/work-tutankhamun-throne-ch02.md","section_counts":{"埃及":1},"mounted":true},{"id":"work-ubaid-bowl-ch02","kind":"ku","label":"图 2.01 奥贝德碗（Tell Abr 出土）","type":"work","type_zh":"作品","sub_type":"ceramic","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0008","S0010"],"desc":"图 2.01 所示奥贝德时期的碗，出自叙利亚《Tell Abr》，年代为公元前 4500 年。卡片只记录图注与相邻正文给出的器名、出土地与年代。","evidence_status":"source_backed","confidence":"low","fields":8,"aliases":[],"path":"cards/work/work-ubaid-bowl-ch02.md","section_counts":{"美索不达米亚":2},"mounted":true},{"id":"work-wheeled-vehicle-ch02","kind":"ku","label":"轮动车辆（苏美尔）","type":"work","type_zh":"作品","sub_type":"vehicle","chapter":"ch02","chapter_no":2,"chapter_name":"第 2 章 早期文明","primary":"topic-ch02-02","primary_label":"美索不达米亚","aux":[],"aux_labels":[],"blocks":["S0032"],"desc":"公元前 3500 年出现的轮动车辆，最初轮子由木头制成、中间有供车轴穿过的孔洞，牛与马先后作为拉车牲畜；公元前 2000 年后出现更轻便的两轮推车与带辐条的轮子，并发展为军用二轮战车。","evidence_status":"partially_verified","confidence":"low","fields":9,"aliases":[],"path":"cards/work/work-wheeled-vehicle-ch02.md","section_counts":{"美索不达米亚":1},"mounted":true}],"links":[{"source":"program-root","target":"topic-ch01-01","kind":"program"},{"source":"program-root","target":"topic-ch01-02","kind":"program"},{"source":"program-root","target":"topic-ch01-03","kind":"program"},{"source":"program-root","target":"topic-ch01-04","kind":"program"},{"source":"program-root","target":"topic-ch01-05","kind":"program"},{"source":"program-root","target":"topic-ch02-01","kind":"program"},{"source":"program-root","target":"topic-ch02-02","kind":"program"},{"source":"program-root","target":"topic-ch02-03","kind":"program"},{"source":"program-root","target":"topic-ch02-04","kind":"program"},{"source":"program-root","target":"topic-ch02-05","kind":"program"},{"source":"program-root","target":"topic-ch02-06","kind":"program"},{"source":"program-root","target":"topic-ch02-07","kind":"program"},{"source":"program-root","target":"topic-ch02-08","kind":"program"},{"source":"program-root","target":"topic-ch02-09","kind":"program"},{"source":"program-root","target":"topic-ch03-02","kind":"program"},{"source":"culture-acheulean-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"culture-aurignacian-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"culture-dawenkou-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"culture-erligang-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"culture-erlitou-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"culture-european-bronze-age-ch02","target":"topic-ch02-09","kind":"primary"},{"source":"culture-harappan-ch02","target":"topic-ch02-06","kind":"primary"},{"source":"culture-jomon-ch02","target":"topic-ch02-09","kind":"primary"},{"source":"culture-longshan-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"culture-minoan-ch02","target":"topic-ch02-05","kind":"primary"},{"source":"culture-oldowan-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"culture-olmec-ch02","target":"topic-ch02-09","kind":"primary"},{"source":"culture-phoenician-ch02","target":"topic-ch02-03","kind":"primary"},{"source":"culture-ubaid-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"culture-urnfield-ch02","target":"topic-ch02-09","kind":"primary"},{"source":"culture-uruk-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"culture-yangshao-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"idea-african-iron-origin-dispute-ch02-ch03","target":"topic-ch03-02","kind":"primary"},{"source":"idea-african-iron-origin-dispute-ch02","target":"topic-ch02-09","kind":"primary"},{"source":"idea-banpo-marks-dispute-ch02-ch03","target":"topic-ch03-02","kind":"primary"},{"source":"idea-banpo-marks-dispute-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"idea-bronze-shift-to-status-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"idea-city-plan-as-design-ch02","target":"topic-ch02-06","kind":"primary"},{"source":"idea-craft-specialist-division-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"idea-craft-status-variation-ch02","target":"topic-ch02-09","kind":"primary"},{"source":"idea-egypt-state-directed-building-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"idea-furniture-status-and-afterlife-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"idea-handaxe-symbolic-purpose-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"idea-image-public-authority-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"idea-money-as-sign-system-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"idea-multiregional-origin-ch01","target":"topic-ch01-03","kind":"primary"},{"source":"idea-nonlinear-culture-ch01","target":"topic-ch01-03","kind":"primary"},{"source":"idea-out-of-africa-ch01","target":"topic-ch01-03","kind":"primary"},{"source":"idea-period-achievements-ch02","target":"topic-ch02-01","kind":"primary"},{"source":"idea-phonetic-sign-as-tool-ch01","target":"topic-ch01-02","kind":"primary"},{"source":"idea-rock-art-meaning-ch01","target":"topic-ch01-05","kind":"primary"},{"source":"idea-ship-design-as-systems-work-ch02","target":"topic-ch02-03","kind":"primary"},{"source":"idea-tool-as-body-extension-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"idea-toolmaking-as-design-origin-ch01","target":"topic-ch01-01","kind":"primary"},{"source":"institution-royal-glass-workshop-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"person-daniel-wilson-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"person-louis-leakey-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"person-thomsen-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"procedure-chinese-cast-iron-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"procedure-composite-tool-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"procedure-cuneiform-tablet-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"procedure-egyptian-core-pottery-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"procedure-iron-smithing-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"procedure-levallois-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"procedure-oldowan-knapping-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"procedure-painted-pottery-two-steps-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"procedure-papyrus-making-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"procedure-piece-mold-casting-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"publication-book-of-the-dead-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"publication-kaogongji-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"term-bronze-inscription-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"term-chinese-script-ch02","target":"topic-ch02-08","kind":"primary"},{"source":"term-city-state-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-civilization-ch01","target":"topic-ch01-01","kind":"primary"},{"source":"term-coin-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-cretan-script-ch02","target":"topic-ch02-05","kind":"primary"},{"source":"term-cuneiform-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-dazhuan-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"term-ding-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"term-gui-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"term-hieroglyph-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"term-homo-habilis-ch01","target":"topic-ch01-01","kind":"primary"},{"source":"term-indus-script-ch02","target":"topic-ch02-06","kind":"primary"},{"source":"term-kamares-ware-ch02","target":"topic-ch02-05","kind":"primary"},{"source":"term-mousterian-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"term-neanderthal-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"term-neolithic-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"term-oracle-bone-script-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"term-painted-pottery-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-papyrus-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"term-phoenician-alphabet-ch02","target":"topic-ch02-03","kind":"primary"},{"source":"term-potter-wheel-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-pottery-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"term-prehistoric-ch01","target":"topic-ch01-01","kind":"primary"},{"source":"term-rock-art-ch01","target":"topic-ch01-05","kind":"primary"},{"source":"term-seal-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-stone-age-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"term-three-period-system-ch01","target":"topic-ch01-01","kind":"primary"},{"source":"term-writing-system-ch01","target":"topic-ch01-02","kind":"primary"},{"source":"work-acheulean-handaxe-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"work-ahiram-sarcophagus-ch02","target":"topic-ch02-03","kind":"primary"},{"source":"work-bireme-ch02","target":"topic-ch02-03","kind":"primary"},{"source":"work-bronze-square-ding-ch02","target":"topic-ch02-07","kind":"primary"},{"source":"work-cylinder-seal-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"work-egypt-folding-chair-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"work-fast-wheel-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"work-harvester-vase-ch02","target":"topic-ch02-05","kind":"primary"},{"source":"work-hetepheres-furniture-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"work-holmgaard-bow-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"work-indus-bull-cart-model-ch02","target":"topic-ch02-06","kind":"primary"},{"source":"work-indus-seal-ch02","target":"topic-ch02-06","kind":"primary"},{"source":"work-lydian-gold-coin-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"work-mycenaean-dagger-ch02","target":"topic-ch02-05","kind":"primary"},{"source":"work-oldowan-chopper-melka-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"work-plow-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"work-polished-stone-axe-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"work-sickle-ch01","target":"topic-ch01-04","kind":"primary"},{"source":"work-trireme-ch02","target":"topic-ch02-03","kind":"primary"},{"source":"work-tutankhamun-throne-ch02","target":"topic-ch02-04","kind":"primary"},{"source":"work-ubaid-bowl-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"work-wheeled-vehicle-ch02","target":"topic-ch02-02","kind":"primary"},{"source":"term-dazhuan-ch02","target":"topic-ch02-08","kind":"aux"},{"source":"culture-acheulean-ch01","target":"work-acheulean-handaxe-ch01","kind":"division","note":"本卡记整体形态与扩散，器物卡记单件"},{"source":"culture-aurignacian-ch01","target":"term-mousterian-ch01","kind":"division","note":"该卡记工序类型，本卡记有年代与分布的文化实体"},{"source":"culture-oldowan-ch01","target":"procedure-oldowan-knapping-ch01","kind":"division","note":"本卡记对象形态与分布，工序卡记操作步骤"},{"source":"culture-oldowan-ch01","target":"work-oldowan-chopper-melka-ch01","kind":"division","note":"本卡记整体，器物卡记单件"},{"source":"culture-acheulean-ch01","target":"work-acheulean-handaxe-ch01","kind":"cocite","weight":3},{"source":"culture-acheulean-ch01","target":"culture-oldowan-ch01","kind":"cocite","weight":2},{"source":"culture-erlitou-ch02","target":"procedure-piece-mold-casting-ch02","kind":"cocite","weight":2},{"source":"culture-harappan-ch02","target":"idea-city-plan-as-design-ch02","kind":"cocite","weight":2},{"source":"culture-harappan-ch02","target":"work-indus-seal-ch02","kind":"cocite","weight":2},{"source":"culture-ubaid-ch02","target":"procedure-painted-pottery-two-steps-ch02","kind":"cocite","weight":2},{"source":"culture-uruk-ch02","target":"work-fast-wheel-ch02","kind":"cocite","weight":2},{"source":"idea-furniture-status-and-afterlife-ch02","target":"work-egypt-folding-chair-ch02","kind":"cocite","weight":2},{"source":"procedure-painted-pottery-two-steps-ch02","target":"term-painted-pottery-ch02","kind":"cocite","weight":2},{"source":"term-ding-ch02","target":"work-bronze-square-ding-ch02","kind":"cocite","weight":2},{"source":"term-painted-pottery-ch02","target":"work-ubaid-bowl-ch02","kind":"cocite","weight":2}],"unmounted":["idea-image-writing-relation-ch01","idea-saharan-rock-art-herding-ch01"],"rules":{"topic":"blocks.jsonl 的 section 字段；参考文献、文献综述、著作、论文、网络资料不立主题。","primary":"卡片所引块出现最多的那一节，按块计；同票取块序在前的一节。","aux":"除主归属外仍被引用的节，各至少 1 块。","formal":"只读卡片「关系」表中登记谓词的行；108 张卡共登记 0 条，目标不是本图谱卡片 id 的按悬空边报错，不静默丢弃。","division":"卡片正文写明「与 X 分工：……」的句子，只认这一句式。","cocite":"同章两张卡共引同一块 ≥2 块；只表示证据重叠，不表示语义关系。","unmounted":"所引块全部落在不立主题的小节。"}};</script>
+<script>
+(function(){
+  "use strict";
+  const NODES = DATA.nodes, LINKS = DATA.links, META = DATA.meta, RULES = DATA.rules;
+  const TYPE_ZH = {term:"术语",idea:"观念",culture:"文化",work:"作品",procedure:"工序",person:"人物",
+                   publication:"出版物",institution:"机构",event:"事件",place:"地点",building:"建筑",archive:"档案"};
+  const TYPE_COLOR = {term:"#3f7f9c",idea:"#7c63a8",culture:"#b07a3c",work:"#b9585b",
+                      procedure:"#4b8a6b",person:"#a06a8a",publication:"#5a7590",institution:"#6b7b8c"};
+  const byId = {};
+  NODES.forEach(n=>{ byId[n.id]=n; n.r = n.kind==="ku"?5.2:(n.kind==="topic"?0:0); });
+
+  const kus = NODES.filter(n=>n.kind==="ku");
+  const FF = ()=>getComputedStyle(document.body).fontFamily;
+  let layout = "force";
+
+  // 标签盒：力导向的碰撞按实际字宽算，字才不会叠在一起
+  function measureLabels(){
+    NODES.forEach(n=>{
+      if(n.kind==="ku"){
+        ctx.font='11px '+FF();
+        const w = ctx.measureText(n.label).width;
+        n._lw = Math.min(98, Math.ceil(w)+8);
+        n._lh = w>84 ? 26 : 16;
+      } else if(n.kind==="topic"){
+        ctx.font='600 13px '+FF();
+        n._lw = Math.min(236, Math.ceil(ctx.measureText(n.label).width)+26);
+        n._lh = 32;
+      } else {
+        n._lw = 208; n._lh = 46;
+      }
+    });
+  }
+
+  // ── 布局 A：分组网格（纲领在上，两章各一行主题，卡片按主题分列） ──
+  const COL_W = 98, ROW_H = 64, HEAD = 86, MAX_COLS = 12;
+  const rows = [];
+  function computeGrid(){
+    rows.length = 0;
+    // 章节顺序取 meta.chapters（来自 registry/books.yaml），前端不猜也不写死
+    const seen = new Set(NODES.filter(n=>n.kind==="topic").map(t=>t.chapter));
+    const order = META.chapters.map(c=>c.code).filter(c=>seen.has(c));
+    seen.forEach(c=>{ if(!order.includes(c)) order.push(c); });   // 未声明的不丢，排最后
+    const byRow = {};
+    order.forEach(c=>byRow[c]=[]);
+    NODES.filter(n=>n.kind==="topic").forEach(t=>{ (byRow[t.chapter]||(byRow[t.chapter]=[])).push(t); });
+    order.forEach(ch=>{
+      const list = byRow[ch];
+      if(!list.length) return;
+      const total = list.reduce((s,t)=>s+t.primary_count,0);
+      const leafRows = Math.max(2, Math.min(8, Math.ceil(total/MAX_COLS)));
+      const items = list.map(t=>{
+        const cols = Math.max(1, Math.min(10, Math.ceil(t.primary_count/leafRows)));
+        return {t, cols, w: cols*COL_W + 26};
+      });
+      rows.push({ch, chapter_name:list[0].chapter_name, items,
+                 width:items.reduce((s,i)=>s+i.w,0), height:HEAD + leafRows*ROW_H + 10});
+    });
+    let yTop = 112;
+    rows.forEach(r=>{
+      r.y = yTop;
+      let x = -r.width/2;
+      r.items.forEach(it=>{
+        it.t.x = x + it.w/2;
+        it.t.y = r.y;
+        it.t._gw = it.w - 12;
+        x += it.w;
+      });
+      yTop += r.height + 70;
+    });
+    rows.forEach(r=>{
+      r.items.forEach(it=>{
+        const members = NODES.filter(n=>n.kind==="ku" && n.primary===it.t.id);
+        members.sort((a,b)=> (a.blocks[0]||"").localeCompare(b.blocks[0]||"") || a.id.localeCompare(b.id));
+        members.forEach((n,i)=>{
+          const c = i % it.cols, rr = Math.floor(i/it.cols);
+          n.x = it.t.x + (c-(it.cols-1)/2)*COL_W;
+          n.y = it.t.y + HEAD + rr*ROW_H;
+        });
+        it.t._cols = it.cols;
+        it.t._memberCount = members.length;
+      });
+    });
+    const unm = NODES.filter(n=>n.kind==="ku" && !n.mounted);
+    const lastBottom = rows.length ? rows[rows.length-1].y + rows[rows.length-1].height : 300;
+    unm.forEach((n,i)=>{
+      n.x = (i-(unm.length-1)/2)*COL_W;
+      n.y = lastBottom + 40;
+    });
+    const program = NODES.find(n=>n.kind==="program");
+    program.x = 0; program.y = -84;
+  }
+
+  // ── 布局 B：力导向（弹簧 + 平方反比斥力 + 标签碰撞 + 降温） ──
+  // 弹簧长度按边的语义分档：纲领→主题最长，主归属最短；斥力按节点体量分档。
+  // 位置只表达连接强弱，不表达章节顺序——章节由颜色与右侧详情交代。
+  const L_LEN = {program:200, primary:74, aux:116, division:92, cocite:132, formal:96};
+  const L_K   = {program:0.018, primary:0.090, aux:0.030, division:0.070, cocite:0.012, formal:0.06};
+  const CHARGE = {ku:5400, topic:46000, program:160000};
+  const GRAV = 0.0072;
+  let alpha = 1;
+  const pinned = {};
+
+  function refreshBox(n){
+    if(n.kind==="ku"){ n._bx=n.x; n._by=n.y+8+n._lh/2; n._bw=n._lw; n._bh=n._lh; }
+    else if(n.kind==="topic"){ n._bx=n.x; n._by=n.y+8; n._bw=n._lw||120; n._bh=50; }  // 含下方「N 张 · 第 x 章」
+    else { n._bx=n.x; n._by=n.y; n._bw=208; n._bh=46; }
+  }
+
+  function physics(){
+    const N = NODES.length;
+    const dxs = new Float64Array(N), dys = new Float64Array(N);
+    NODES.forEach(refreshBox);
+    const ix = {};
+    for(let i=0;i<N;i++) ix[NODES[i].id] = i;
+
+    // 弹簧
+    for(let li=0; li<LINKS.length; li++){
+      const l = LINKS[li], i = ix[l.source], j = ix[l.target];
+      if(i===undefined || j===undefined) continue;
+      const A = NODES[i], B = NODES[j];
+      let dx = B.x-A.x, dy = B.y-A.y;
+      let d = Math.sqrt(dx*dx+dy*dy) || 0.001;
+      const L = L_LEN[l.kind]||110, k = L_K[l.kind]||0.02;
+      const f = (d-L)*k/d;
+      dxs[i]+=dx*f; dys[i]+=dy*f; dxs[j]-=dx*f; dys[j]-=dy*f;
+    }
+
+    // 斥力 + 标签碰撞
+    for(let i=0;i<N;i++){
+      const A = NODES[i], ca = CHARGE[A.kind]||7000;
+      for(let j=i+1;j<N;j++){
+        const B = NODES[j];
+        let dx = A.x-B.x, dy = A.y-B.y;
+        let d2 = dx*dx+dy*dy;
+        if(d2 < 0.01){
+          dx = ((hash(A.id)%9)-4)*0.7+0.3;
+          dy = ((hash(B.id)%9)-4)*0.7+0.3;
+          d2 = dx*dx+dy*dy;
+        }
+        if(d2 < 313600){                                  // 560 外截断，省算力
+          const d = Math.sqrt(d2);
+          const f = (ca + (CHARGE[B.kind]||7000)) * 0.5 / d2;
+          dxs[i]+=dx/d*f; dys[i]+=dy/d*f;
+          dxs[j]-=dx/d*f; dys[j]-=dy/d*f;
+        }
+        const ox = (A._bw+B._bw)/2 + 10 - Math.abs(A._bx-B._bx);
+        const oy = (A._bh+B._bh)/2 + 9  - Math.abs(A._by-B._by);
+        if(ox>0 && oy>0){
+          // 碰撞是硬约束：直接落位，不参与降温，否则最后仍会留几个压字
+          const pa = !!pinned[A.id], pb = !!pinned[B.id];
+          if(!(pa&&pb)){
+            const ka = pa?0:(pb?1:0.5), kb = pb?0:(pa?1:0.5);
+            if(ox<oy){
+              const t=(A._bx>=B._bx?1:-1)*ox*0.55;
+              A.x+=t*ka; B.x-=t*kb; A._bx+=t*ka; B._bx-=t*kb;
+            } else {
+              const t=(A._by>=B._by?1:-1)*oy*0.55;
+              A.y+=t*ka; B.y-=t*kb; A._by+=t*ka; B._by-=t*kb;
+            }
+          }
+        }
+      }
+    }
+
+    // 向心 + 降温积分
+    const T = 1.4 + 32*alpha;
+    for(let i=0;i<N;i++){
+      const n = NODES[i];
+      if(pinned[n.id]){ n.x = pinned[n.id][0]; n.y = pinned[n.id][1]; continue; }
+      const g = n.kind==="program" ? GRAV*0.12 : (n.kind==="topic" ? GRAV*2.4 : GRAV*(n.mounted?1:0.0));
+      let mx = dxs[i] - n.x*g, my = dys[i] - n.y*g;
+      if(n.kind==="ku" && n.mounted===false){
+        // 未挂载的卡没有弹簧约束，只给一个到中心的半径约束：停在主题环外，不飞走
+        const d = Math.hypot(n.x,n.y)||1, target = 392, kk = 0.034;
+        mx += -(n.x/d)*(d-target)*kk;
+        my += -(n.y/d)*(d-target)*kk;
+      }
+      const m = Math.sqrt(mx*mx+my*my);
+      if(m > T){ mx = mx/m*T; my = my/m*T; }
+      n.x += mx; n.y += my;
+    }
+    alpha *= 0.9865;
+    if(alpha < 0.02) alpha = 0.02;
+  }
+
+  // 收尾：只做碰撞，把力平衡后残留的几处压字解干净
+  function deoverlap(rounds){
+    for(let it=0; it<rounds; it++){
+      NODES.forEach(refreshBox);
+      let moved = 0;
+      for(let i=0;i<NODES.length;i++){
+        const A=NODES[i], pa=!!pinned[A.id];
+        for(let j=i+1;j<NODES.length;j++){
+          const B=NODES[j], pb=!!pinned[B.id];
+          if(pa&&pb) continue;
+          const ox=(A._bw+B._bw)/2+10-Math.abs(A._bx-B._bx);
+          const oy=(A._bh+B._bh)/2+9 -Math.abs(A._by-B._by);
+          if(ox<=0||oy<=0) continue;
+          const ka=pa?0:(pb?1:0.5), kb=pb?0:(pa?1:0.5);
+          if(ox<oy){
+            const t=(A._bx>=B._bx?1:-1)*ox*0.55;
+            A.x+=t*ka; B.x-=t*kb; A._bx+=t*ka; B._bx-=t*kb;
+          } else {
+            const t=(A._by>=B._by?1:-1)*oy*0.55;
+            A.y+=t*ka; B.y-=t*kb; A._by+=t*ka; B._by-=t*kb;
+          }
+          moved++;
+        }
+      }
+      if(!moved) break;
+    }
+  }
+
+  let simRaf = 0;
+  function settle(steps){ for(let i=0;i<steps;i++) physics(); deoverlap(30); }
+  function runSim(steps, done){
+    cancelAnimationFrame(simRaf);
+    let left = steps;
+    (function tick(){
+      const n = Math.min(8, left);
+      for(let i=0;i<n;i++) physics();
+      left -= n;
+      draw();
+      if(left>0){ simRaf = requestAnimationFrame(tick); }
+      else { deoverlap(12); draw(); if(done) done(); }
+    })();
+  }
+  function tweenTo(to, done){
+    const from = NODES.map(n=>[n.x,n.y]);
+    const t0 = performance.now(), dur = 520;
+    // 说明：from 必须在调用方改坐标之前取。setLayout 已保证先备份再 compute。
+    cancelAnimationFrame(simRaf);
+    (function step(now){
+      const p = Math.min(1,(now-t0)/dur);
+      const e = p<0.5 ? 2*p*p : 1-Math.pow(-2*p+2,2)/2;
+      NODES.forEach((n,i)=>{ n.x = from[i][0]+(to[i][0]-from[i][0])*e; n.y = from[i][1]+(to[i][1]-from[i][1])*e; });
+      draw();
+      if(p<1) simRaf = requestAnimationFrame(step); else if(done) done();
+    })(t0);
+  }
+
+  function setLayout(mode, animate){
+    layout = mode;
+    document.querySelectorAll("[data-layout]").forEach(b=>b.classList.toggle("on", b.getAttribute("data-layout")===mode));
+    for(const k in pinned) delete pinned[k];
+    if(mode==="group"){
+      const from = NODES.map(n=>[n.x,n.y]);          // 先备份当前位置
+      computeGrid();                                  // 再把目标写进 n.x/n.y
+      const to = NODES.map(n=>[n.x,n.y]);
+      if(animate){
+        NODES.forEach((n,i)=>{ n.x=from[i][0]; n.y=from[i][1]; });  // 回到备份
+        tweenTo(to, ()=>fit(true));                   // tweenTo 里取到的 from 就是备份
+      } else fit(true);
+    } else {
+      alpha = 0.95;
+      if(animate) runSim(520, ()=>fit(true));
+      else { settle(420); fit(false); }
+    }
+  }
+
+  // ── 相机 ──
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  const wrap = document.getElementById("wrap");
+  let cam = {x:0, y:0, k:0.6}, W=0, H=0, dpr=1;
+  function resize(){
+    dpr = window.devicePixelRatio || 1;
+    W = wrap.clientWidth; H = wrap.clientHeight;
+    cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr);
+    cv.style.width = W+"px"; cv.style.height = H+"px";
+  }
+  function apply(){ ctx.setTransform(dpr*cam.k,0,0,dpr*cam.k, dpr*(W/2 - cam.x*cam.k), dpr*(H/2 - cam.y*cam.k)); }
+  function toScreen(x,y){ return [ (x-cam.x)*cam.k + W/2, (y-cam.y)*cam.k + H/2 ]; }
+  function toWorld(sx,sy){ return [ (sx-W/2)/cam.k + cam.x, (sy-H/2)/cam.k + cam.y ]; }
+
+  function bounds(){
+    let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+    NODES.forEach(n=>{
+      const w = n.kind==="program" ? 208 : (n.kind==="topic" ? (n._lw||120) : n._lw);
+      const top = n.kind==="ku" ? n.y-14 : n.y-(n._lh||32)/2-16;
+      const bot = n.kind==="ku" ? n.y+(n._lh||16)+14 : n.y+(n._lh||32)/2+20;
+      x0=Math.min(x0,n.x-w/2-6); x1=Math.max(x1,n.x+w/2+6);
+      y0=Math.min(y0,top); y1=Math.max(y1,bot);
+    });
+    return {x0,y0,x1,y1};
+  }
+  function fit(animate){
+    const b = bounds();
+    const padX = 40, padTop = 30, padBottom = 92;
+    const k = Math.min((W-padX*2)/(b.x1-b.x0), (H-padTop-padBottom)/(b.y1-b.y0), 1.12);
+    const target = {k:Math.max(k,0.18), x:(b.x0+b.x1)/2, y:(b.y0+b.y1)/2 - 8};
+    if(animate) animateTo(target); else { cam = target; draw(); }
+  }
+
+  let anim = null;
+  function animateTo(t){
+    const from = {...cam}, t0 = performance.now(), dur = 460;
+    cancelAnimationFrame(anim);
+    (function step(now){
+      const p = Math.min(1,(now-t0)/dur), e = 1-Math.pow(1-p,3);
+      cam.k = from.k + (t.k-from.k)*e;
+      cam.x = from.x + (t.x-from.x)*e;
+      cam.y = from.y + (t.y-from.y)*e;
+      draw();
+      if(p<1) anim = requestAnimationFrame(step);
+    })(t0);
+  }
+  function fitNodes(list){
+    let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+    list.forEach(n=>{
+      const w = n.kind==="program" ? 208 : (n._lw||120);
+      x0=Math.min(x0,n.x-w/2); x1=Math.max(x1,n.x+w/2);
+      y0=Math.min(y0,n.y-14); y1=Math.max(y1,n.y+(n._lh||16)+14);
+    });
+    const padX=64, padY=64;
+    const k = Math.max(0.34, Math.min(1.4, Math.min((W-padX*2)/Math.max(1,x1-x0), (H-padY*2)/Math.max(1,y1-y0))));
+    animateTo({k, x:(x0+x1)/2, y:(y0+y1)/2});
+  }
+  function focusNode(n, k){
+    const kk = k || Math.max(cam.k, 0.85);
+    animateTo({x:n.x, y:n.y + (n.kind==="topic"?60:0), k:kk});
+  }
+
+  // ── 交互状态 ──
+  const layers = {formal:true, primary:true, aux:true, program:true, division:true, cocite:true};
+  let selected = null, hovered = null, query = "", matches = null;
+  const neigh = {};
+  LINKS.forEach(l=>{
+    (neigh[l.source] = neigh[l.source] || new Set()).add(l.target);
+    (neigh[l.target] = neigh[l.target] || new Set()).add(l.source);
+  });
+
+  function visible(l){ return layers[l.kind] !== false; }
+  function nodeDim(n){
+    // 搜索优先：命中一律亮着，其余压暗——否则选中一张卡会把别的命中一起拖暗
+    if(query && matches) return matches.has(n.id) ? 1 : 0.22;
+    if(selected){
+      if(n.id===selected) return 1;
+      const near = neigh[selected];
+      return (near && near.has(n.id)) ? 0.95 : 0.26;
+    }
+    return 1;
+  }
+
+  function draw(){
+    apply();
+    ctx.clearRect(0,0,1e9,1e9);
+    // 底纹
+    ctx.save();
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,W,H);
+    ctx.restore();
+
+    // 章节带（仅分组网格；力导向下坐标只表达邻近，不表达章节）
+    ctx.save();
+    if(layout==="group") rows.forEach(r=>{
+      let x0=1e9,x1=-1e9;
+      r.items.forEach(it=>{ x0=Math.min(x0,it.t.x-it.t._w/2-90); x1=Math.max(x1,it.t.x+it.t._w/2+90); });
+      const y0=r.y-54, y1=r.y+r.height-24; 
+      ctx.fillStyle="rgba(47,93,140,0.045)";
+      ctx.strokeStyle="rgba(47,93,140,0.18)";
+      ctx.setLineDash([5,6]); ctx.lineWidth=1/cam.k;
+      roundRect(x0,y0,x1-x0,y1-y0,10); ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle="rgba(47,93,140,0.62)";
+      ctx.font='500 11px '+getComputedStyle(document.body).fontFamily;
+      ctx.textAlign="left"; ctx.textBaseline="alphabetic";
+      ctx.fillText(r.chapter_name, x0+10, y0-8);
+    });
+    ctx.restore();
+
+    // 边
+    LINKS.forEach(l=>{
+      if(!visible(l)) return;
+      const a=byId[l.source], b=byId[l.target];
+      if(!a||!b) return;
+      const dim = selected ? (l.source===selected||l.target===selected?1:0.12) : (query?0.35:1);
+      let color, width, dash=[];
+      if(l.kind==="program"){ color="#8fa9c2"; width=1.1; }
+      else if(l.kind==="primary"){ color="#a9bdd3"; width=1; }
+      else if(l.kind==="aux"){ color="#b9c9d9"; width=1; dash=[3,3]; }
+      else if(l.kind==="division"){ color="#c98a3c"; width=1.4; dash=[5,3]; }
+      else if(l.kind==="cocite"){ color="#d3dbe4"; width=0.9; dash=[1,3]; }
+      else { color="#3a4a5a"; width=1.5; }
+      ctx.save();
+      ctx.globalAlpha = dim * (l.kind==="cocite"?0.8:0.9);
+      ctx.strokeStyle=color; ctx.lineWidth=width/cam.k; ctx.setLineDash(dash.map(d=>d/cam.k));
+      ctx.beginPath();
+      ctx.moveTo(a.x,a.y);
+      const mx=(a.x+b.x)/2, my=(a.y+b.y)/2;
+      const dx=b.x-a.x, dy=b.y-a.y;
+      const h = (hash(l.source+l.target)%2?1:-1) * (l.kind==="cocite"?14:9);
+      const len=Math.hypot(dx,dy)||1;
+      ctx.quadraticCurveTo(mx - dy/len*h, my + dx/len*h, b.x, b.y);
+      ctx.stroke();
+      ctx.restore();
+    });
+
+    // 节点
+    const showLeafLabel = cam.k >= 0.70;
+    NODES.forEach(n=>{
+      const dim = nodeDim(n);
+      ctx.save();
+      ctx.globalAlpha = dim;
+      if(n.kind==="program"){
+        const w=208,h=46;
+        ctx.fillStyle="#17334f"; roundRect(n.x-w/2,n.y-h/2,w,h,9); ctx.fill();
+        if(selected===n.id){ ctx.strokeStyle="rgba(47,93,140,.85)"; ctx.lineWidth=2/cam.k; ctx.stroke(); }
+        ctx.fillStyle="#fff"; ctx.font='600 15px '+getComputedStyle(document.body).fontFamily;
+        ctx.textAlign="center"; ctx.textBaseline="middle";
+        ctx.fillText(n.label,n.x,n.y-6);
+        ctx.fillStyle="#a6bccf"; ctx.font='9.5px '+getComputedStyle(document.body).fontFamily;
+        ctx.fillText(clip(n.sub_label, 190, ctx), n.x, n.y+13);
+      } else if(n.kind==="topic"){
+        const w=Math.max(96, layout==="group" ? (n._gw||120) : (n._lw||120)), h=32;
+        if(selected===n.id){
+          ctx.save(); ctx.shadowColor="rgba(47,93,140,.45)"; ctx.shadowBlur=16;
+          ctx.fillStyle="#2f5d8c"; roundRect(n.x-w/2,n.y-h/2,w,h,7); ctx.fill(); ctx.restore();
+        } else {
+          ctx.fillStyle="#2f5d8c"; roundRect(n.x-w/2,n.y-h/2,w,h,7); ctx.fill();
+        }
+        ctx.strokeStyle="rgba(255,255,255,.92)"; ctx.lineWidth=2/cam.k; ctx.stroke();
+        if(selected===n.id || hovered===n.id){ ctx.strokeStyle="rgba(23,51,79,.6)"; ctx.lineWidth=1.6/cam.k; ctx.stroke(); }
+        ctx.fillStyle="#fff"; ctx.font='600 13px '+getComputedStyle(document.body).fontFamily;
+        ctx.textAlign="center"; ctx.textBaseline="middle";
+        ctx.fillText(clip(n.label, w-14, ctx), n.x, n.y);
+        ctx.fillStyle="rgba(47,93,140,.72)"; ctx.font='10px '+getComputedStyle(document.body).fontFamily;
+        ctx.fillText(n.primary_count+" 张 · "+(n.chapter_no?("第 "+n.chapter_no+" 章"):n.chapter_name), n.x, n.y+h/2+12);
+      } else {
+        const c = TYPE_COLOR[n.type] || "#6b7b8c";
+        if(selected===n.id || hovered===n.id){
+          ctx.beginPath(); ctx.arc(n.x,n.y,9,0,7); ctx.fillStyle=c; ctx.globalAlpha=dim*0.18; ctx.fill(); ctx.globalAlpha=dim;
+        }
+        if(query && matches && matches.has(n.id) && selected!==n.id){
+          ctx.beginPath(); ctx.arc(n.x,n.y,n.r+4.2,0,7);
+          ctx.lineWidth=1.6/cam.k; ctx.strokeStyle="rgba(47,93,140,.55)"; ctx.stroke();
+        }
+        ctx.beginPath(); ctx.arc(n.x,n.y,n.r,0,7); ctx.fillStyle=c; ctx.fill();
+        ctx.lineWidth=1.1/cam.k; ctx.strokeStyle="rgba(255,255,255,.85)"; ctx.stroke();
+        if(n.mounted===false){
+          ctx.beginPath(); ctx.arc(n.x,n.y,n.r+3.2,0,7);
+          ctx.setLineDash([2.2/cam.k,2.2/cam.k]); ctx.lineWidth=1/cam.k;
+          ctx.strokeStyle="rgba(120,140,160,.75)"; ctx.stroke(); ctx.setLineDash([]);
+        }
+        if(showLeafLabel || selected===n.id || hovered===n.id || (query&&matches&&matches.has(n.id))){
+          ctx.fillStyle = (selected===n.id)?"#17334f":"#4b6075";
+          ctx.font=(selected===n.id?'600 ':'')+'11px '+getComputedStyle(document.body).fontFamily;
+          ctx.textAlign="center"; ctx.textBaseline="top";
+          const lines = wrapText(n.label, 92, ctx, 2);
+          lines.forEach((ln,i)=>ctx.fillText(ln, n.x, n.y+8+i*12));
+        }
+      }
+      ctx.restore();
+    });
+  }
+
+  function roundRect(x,y,w,h,r){
+    ctx.beginPath();
+    ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r);
+    ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath();
+  }
+  function hash(s){ let h=0; for(let i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))|0; } return Math.abs(h); }
+  function clip(s,w,ctx){ if(ctx.measureText(s).width<=w) return s; let t=s; while(t.length>1 && ctx.measureText(t+"…").width>w) t=t.slice(0,-1); return t+"…"; }
+  function wrapText(s,maxW,ctx,maxLines){
+    const TAIL="）)》】、，。；：!?！？,.;:";
+    const out=[]; let line="";
+    for(let i=0;i<s.length;i++){
+      let ch=s[i];
+      if(line && ctx.measureText(line+ch).width>maxW){
+        if(TAIL.includes(ch)){
+          // 收尾标点：连同前面的英文词整体下移到下一行，避免「）」「。」孤行
+          const m = line.match(/[A-Za-z][A-Za-z\-]*$/);
+          if(m && m[0].length>1){
+            line = line.slice(0, line.length-m[0].length);
+            ch = m[0]+ch;
+          } else {
+            line += ch; out.push(line); line="";          // 纯中文：标点粘本行再断
+            if(out.length===maxLines-1){ line=s.slice(i+1); break; }
+            continue;
+          }
+        } else if(/[A-Za-z\-]/.test(ch)){
+          const m = line.match(/[A-Za-z\-]+$/);           // 英文词不劈开
+          if(m && m[0].length>1){ line=line.slice(0,line.length-m[0].length); ch=m[0]+ch; }
+        }
+        if(!line){ line=ch; continue; }                    // 整行就是一个长词，硬放
+        out.push(line);
+        line = (ch===" ") ? "" : ch;
+        if(out.length===maxLines-1){ line += s.slice(i+1); break; }
+      } else line+=ch;
+    }
+    if(line) out.push(line);
+    if(out.length>maxLines) out.length=maxLines;
+    if(out.length) out[out.length-1]=clip(out[out.length-1],maxW,ctx);
+    return out;
+  }
+
+  // ── 命中 ──
+  function hit(sx,sy){
+    let best=null, bd=1e9;
+    NODES.forEach(n=>{
+      const p = toScreen(n.x,n.y);
+      const tw = layout==="group" ? (n._gw||120) : (n._lw||120);
+      let r = n.kind==="ku" ? Math.max(9, 7*cam.k) : (n.kind==="program"?58:Math.max(20,tw*cam.k/2));
+      let d;
+      if(n.kind==="ku") d = Math.hypot(p[0]-sx,p[1]-sy);
+      else {
+        const h = n.kind==="program"?24:18;
+        d = (Math.abs(p[0]-sx)<r && Math.abs(p[1]-sy)<h*cam.k+8) ? Math.hypot(p[0]-sx,p[1]-sy) : 1e9;
+      }
+      if(d<r && d<bd){ bd=d; best=n; }
+    });
+    return best;
+  }
+
+  const tip = document.getElementById("tip");
+  function showTip(n, sx, sy){
+    if(!n){ tip.classList.remove("on"); return; }
+    const extra = n.kind==="ku" ? `<i>${TYPE_ZH[n.type]||n.type}</i>` : (n.kind==="topic" ? `<i>${n.primary_count} 张 · ${n.range}</i>` : "");
+    tip.innerHTML = esc(n.label) + extra;
+    tip.style.left = Math.min(sx+14, W-220)+"px";
+    tip.style.top = (sy+16)+"px";
+    tip.classList.add("on");
+  }
+
+  // ── 面板 ──
+  const panel = document.getElementById("panel");
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+  function showDefault(){
+    const t = META.types, total = META.cards;
+    const bars = Object.keys(t).sort((a,b)=>t[b]-t[a]).map(k=>{
+      const pct = Math.round(t[k]/total*100);
+      return `<div class="bar"><span class="k">${TYPE_ZH[k]||k}</span><span class="n">${t[k]}</span>
+        <span class="track"><span class="fill" style="width:${pct}%;background:${TYPE_COLOR[k]||'#8aa'}"></span></span></div>`;
+    }).join("");
+    panel.innerHTML = `
+      <h2>选择一个节点</h2>
+      <p class="lead">${layout==="force"
+        ? `力导向布局：纲领居中，${META.topics} 个主题环绕，卡片被弹簧拉向它取证的小节；距离只表示连接强弱，不表示章节先后。可拖节点钉住、滚轮缩放。`
+        : `分组网格：纲领在上，${META.chapters.length} 章各自成带，卡片按研究主题分列。`}虚线层是派生关系，与正式关系分开计。</p>
+      <div class="sect">本图口径</div>
+      <p class="rule"><b>主题</b>＝原书小节：${RULES.topic}</p>
+      <p class="rule"><b>主归属</b>＝${RULES.primary}</p>
+      <p class="rule"><b>辅助归属</b>＝${RULES.aux}</p>
+      <p class="rule"><b>正式关系</b>＝${RULES.formal}</p>
+      <p class="rule"><b>派生·分工</b>＝${RULES.division}</p>
+      <p class="rule"><b>派生·共引</b>＝${RULES.cocite}</p>
+      <div class="sect">章节（${META.chapters.length}）</div>
+      <table class="kv">
+        ${META.chapters.map(c=>`<tr><td>第 ${c.no} 章</td><td>${esc(c.name.replace(/^第 \d+ 章\s*/,""))} · ${c.cards} 张 / ${c.topics} 题</td></tr>`).join("")}
+      </table>
+      <div class="sect">知识元类型（${total}）</div>
+      <div class="bars">${bars}</div>
+      <div class="sect">本图不能证明</div>
+      <p class="rule">归属按证据落点算，不等于编者认定的主题归属；共引只说明两块证据重叠，不说明两张卡有语义关系；${META.formal===0?"正式关系为 0 是因为卡片关系表未填，不是因为没有关系。":"正式关系只统计卡片关系表里写明的行。"}</p>
+      <div class="note">数据：${esc(META.generated)} 由 tools/graph.py 从 cards/ 与 blocks.jsonl 生成，未引入卡外知识。</div>`;
+  }
+
+  function showNode(n){
+    if(n.kind==="program"){
+      panel.innerHTML = `
+        <h2>${esc(n.label)}</h2>
+        <p class="lead">${esc(n.sub_label)}。本卷已蒸馏 ${META.cards} 个知识元，分属 ${META.topics} 个研究主题；${META.unmounted} 个知识元所引证据落在书目或综述小节，未挂主题。</p>
+        <table class="kv">
+          <tr><td>知识元</td><td>${META.cards}</td></tr>
+          <tr><td>研究主题</td><td>${META.topics}</td></tr>
+          <tr><td>主归属</td><td>${META.primary} 条</td></tr>
+          <tr><td>辅助归属</td><td>${META.aux} 条</td></tr>
+          <tr><td>正式关系</td><td>${META.formal} 条</td></tr>
+          <tr><td>派生·分工</td><td>${META.division} 条</td></tr>
+          <tr><td>派生·共引</td><td>${META.cocite} 条</td></tr>
+          <tr><td>未挂载</td><td>${META.unmounted}</td></tr>
+        </table>
+        <div class="sect">章节</div>
+        <table class="kv">
+          ${META.chapters.map(c=>`<tr><td>第 ${c.no} 章</td><td>${esc(c.name.replace(/^第 \d+ 章\s*/,""))} · ${c.cards} 张 / ${c.topics} 题</td></tr>`).join("")}
+        </table>
+        <p class="note">正式关系只认 relation-types.yaml 登记的谓词，且只从卡片「关系」表读；${META.formal===0?`这 ${META.cards} 张卡该表全空，故不计一条。`:`本卷已登记 ${META.formal} 条。`}</p>`;
+      return;
+    }
+    if(n.kind==="topic"){
+      const members = NODES.filter(m=>m.kind==="ku" && m.primary===n.id)
+        .sort((a,b)=>(a.blocks[0]||"").localeCompare(b.blocks[0]||""));
+      const aux = NODES.filter(m=>m.kind==="ku" && (m.aux||[]).includes(n.id));
+      const types = {};
+      members.forEach(m=>types[m.type]=(types[m.type]||0)+1);
+      const bars = Object.keys(types).sort((a,b)=>types[b]-types[a]).map(k=>{
+        const pct = Math.round(types[k]/members.length*100);
+        return `<div class="bar"><span class="k">${TYPE_ZH[k]||k}</span><span class="n">${types[k]}</span>
+          <span class="track"><span class="fill" style="width:${pct}%;background:${TYPE_COLOR[k]}"></span></span></div>`;
+      }).join("");
+      panel.innerHTML = `
+        <div class="backlink" id="back">← 返回总览</div>
+        <h2>${esc(n.label)}${n.chapter_no?`<span class="pill">第 ${n.chapter_no} 章</span>`:""}</h2>
+        <table class="kv">
+          <tr><td>所属</td><td>${esc(n.chapter_name)}</td></tr>
+          <tr><td>证据块</td><td>${esc(n.range)}</td></tr>
+          <tr><td>主归属</td><td>${members.length} 张</td></tr>
+          <tr><td>辅助归属</td><td>${aux.length} 张</td></tr>
+        </table>
+        <div class="sect">类型构成</div><div class="bars">${bars}</div>
+        <div class="sect">挂在此主题下的知识元</div>
+        ${members.map(m=>`<div class="lnk" data-go="${esc(m.id)}"><span class="tag">${TYPE_ZH[m.type]||m.type}</span><span class="txt">${esc(m.label)}</span></div>`).join("")}
+        ${aux.length?`<div class="sect">辅助归属</div>`+aux.map(m=>`<div class="lnk" data-go="${esc(m.id)}"><span class="tag">辅</span><span class="txt">${esc(m.label)}</span></div>`).join(""):""}
+        <p class="note">主题取自原书小节标题，卡片归属按所引块落点计，不是编者重新划类。</p>`;
+      document.getElementById("back").onclick = ()=>{ selected=null; draw(); showDefault(); fit(true); };
+      return;
+    }
+    // 卡片
+    const outs = LINKS.filter(l=>l.kind!=="primary" && l.kind!=="aux" && l.kind!=="program" && (l.source===n.id||l.target===n.id));
+    const divs = outs.filter(l=>l.kind==="division");
+    const coc = outs.filter(l=>l.kind==="cocite").sort((a,b)=>b.weight-a.weight);
+    const formal = LINKS.filter(l=>l.kind==="formal" && (l.source===n.id||l.target===n.id));
+    const secs = Object.keys(n.section_counts||{}).sort((a,b)=>n.section_counts[b]-n.section_counts[a]);
+    panel.innerHTML = `
+      <div class="backlink" id="back">← 返回总览</div>
+      <h2>${esc(n.label)}</h2>
+      <div class="chips">
+        <span class="chip2" style="border-color:${TYPE_COLOR[n.type]}55;color:${TYPE_COLOR[n.type]}">${esc(n.type_zh)}${n.sub_type?" · "+esc(n.sub_type):""}</span>
+        <span class="chip2">${esc(n.chapter_name)}</span>
+        <span class="chip2">${esc(n.evidence_status||"—")}</span>
+      </div>
+      <div class="mono">${esc(n.id)}</div>
+      <p class="desc">${esc(n.desc||"（卡内无描述段）")}</p>
+      <table class="kv">
+        <tr><td>置信度</td><td>${esc(n.confidence||"—")}</td></tr>
+        <tr><td>字段数</td><td>${n.fields||0}</td></tr>
+        <tr><td>引用块</td><td>${(n.blocks||[]).join("、")||"—"}</td></tr>
+        <tr><td>卡文件</td><td class="mono">${esc(n.path)}</td></tr>
+        ${n.aliases&&n.aliases.length?`<tr><td>别名</td><td>${n.aliases.map(esc).join("、")}</td></tr>`:""}
+      </table>
+      <div class="sect">归属（按证据落点）</div>
+      <table class="kv">
+        <tr><td>主归属</td><td>${n.primary?`<span class="lnk" style="display:inline;padding:0;border:0" data-go="${esc(n.primary)}">${esc(n.primary_label)}</span>`:"—（未挂载）"}</td></tr>
+        ${(n.aux_labels||[]).length?`<tr><td>辅助归属</td><td>${n.aux_labels.map(esc).join("、")}</td></tr>`:""}
+        <tr><td>块分布</td><td>${secs.map(s=>esc(s)+" "+n.section_counts[s]).join("；")||"—"}</td></tr>
+      </table>
+      <div class="sect">正式关系（卡片关系表）</div>
+      ${formal.length?formal.map(f=>`<div class="lnk" data-go="${esc(f.target)}"><span class="tag">${esc(f.predicate)}</span><span class="txt">${esc(f.target)}</span></div>`).join(""):`<p class="rule">本卡关系表为空，未计正式关系。</p>`}
+      ${divs.length?`<div class="sect">派生·分工（卡内明示）</div>`+divs.map(l=>{
+        const o = l.source===n.id?l.target:l.source;
+        return `<div class="lnk" data-go="${esc(o)}"><span class="tag">分工</span><span class="txt">${esc((byId[o]||{}).label||o)}<br><span style="color:#8c9cad">${esc(l.note||"")}</span></span></div>`;
+      }).join(""):""}
+      ${coc.length?`<div class="sect">派生·共引（同章共引 ≥2 块）</div>`+coc.map(l=>{
+        const o = l.source===n.id?l.target:l.source;
+        return `<div class="lnk" data-go="${esc(o)}"><span class="tag">共 ${l.weight} 块</span><span class="txt">${esc((byId[o]||{}).label||o)}</span></div>`;
+      }).join(""):""}
+      <p class="note">共引只表示两张卡引了同一块证据，不表示二者有语义关系；正式关系须由卡片关系表登记谓词。</p>`;
+    document.getElementById("back").onclick = ()=>{ selected=null; draw(); showDefault(); fit(true); };
+  }
+
+  panel.addEventListener("click", e=>{
+    const el = e.target.closest("[data-go]");
+    if(!el) return;
+    const n = byId[el.getAttribute("data-go")];
+    if(!n) return;
+    selected = n.id; showNode(n); draw();
+    if(n.kind!=="ku") focusNode(n, 0.8); else focusNode(n, Math.max(cam.k,0.95));
+  });
+
+  // ── 事件 ──
+  let drag=null;
+  cv.addEventListener("mousedown", e=>{
+    const r = cv.getBoundingClientRect(), sx=e.clientX-r.left, sy=e.clientY-r.top;
+    const n = hit(sx,sy);
+    if(n){ drag={mode:"node", n, sx, sy, nx:n.x, ny:n.y}; }
+    else { drag={mode:"pan", sx, sy, cx:cam.x, cy:cam.y}; cv.classList.add("dragging"); }
+  });
+  window.addEventListener("mousemove", e=>{
+    const r = cv.getBoundingClientRect(), sx=e.clientX-r.left, sy=e.clientY-r.top;
+    if(drag){
+      if(drag.mode==="pan"){
+        cam.x = drag.cx - (sx-drag.sx)/cam.k;
+        cam.y = drag.cy - (sy-drag.sy)/cam.k;
+      } else {
+        drag.n.x = drag.nx + (sx-drag.sx)/cam.k;
+        drag.n.y = drag.ny + (sy-drag.sy)/cam.k;
+        if(layout==="force") pinned[drag.n.id] = [drag.n.x, drag.n.y];
+      }
+      showTip(null);
+      draw();
+      return;
+    }
+    const n = hit(sx,sy);
+    if((n&&n.id)!==(hovered||null)){
+      const changed = (n?n.id:null)!==hovered;
+      hovered = n?n.id:null;
+      cv.style.cursor = n?"pointer":"grab";
+      showTip(n, sx, sy);
+      if(changed) draw();
+    }
+  });
+  window.addEventListener("mouseup", ()=>{
+    const moved = drag && drag.mode==="node" && layout==="force";
+    drag=null; cv.classList.remove("dragging");
+    if(moved){ alpha = Math.max(alpha, 0.55); runSim(90); }
+  });
+  cv.addEventListener("wheel", e=>{
+    e.preventDefault();
+    const r = cv.getBoundingClientRect(), sx=e.clientX-r.left, sy=e.clientY-r.top;
+    const [wx,wy] = toWorld(sx,sy);
+    const k2 = Math.min(2.4, Math.max(0.16, cam.k * Math.exp(-e.deltaY*0.0014)));
+    cam.k = k2; cam.x = wx - (sx-W/2)/k2; cam.y = wy - (sy-H/2)/k2;
+    draw();
+  }, {passive:false});
+
+  cv.addEventListener("click", e=>{
+    const r = cv.getBoundingClientRect(), sx=e.clientX-r.left, sy=e.clientY-r.top;
+    const n = hit(sx,sy);
+    if(n){
+      selected = n.id; showNode(n); showTip(null); draw();
+      if(n.kind==="topic") focusNode(n, Math.max(cam.k, 0.95));
+      if(n.kind==="program") fit(true);
+    } else if(selected){ selected=null; showDefault(); draw(); }
+  });
+
+  document.querySelectorAll("[data-layer]").forEach(cb=>{
+    cb.addEventListener("change", ()=>{ layers[cb.getAttribute("data-layer")] = cb.checked; draw(); });
+  });
+  document.getElementById("reset").onclick = ()=>{
+    Object.keys(layers).forEach(k=>layers[k]=true);
+    document.querySelectorAll("[data-layer]").forEach(cb=>cb.checked=true);
+    selected=null; hovered=null; query=""; matches=null;
+    document.getElementById("q").value="";
+    document.getElementById("hit").style.display="none";
+    showDefault();
+    for(const k in pinned) delete pinned[k];
+    if(layout==="force"){ alpha = 0.9; runSim(460, ()=>fit(true)); } else fit(true);
+  };
+  document.querySelectorAll("[data-layout]").forEach(b=>{
+    b.addEventListener("click", ()=>{
+      const m = b.getAttribute("data-layout");
+      if(m===layout) return;
+      selected=null; hovered=null;
+      setLayout(m, true);
+      showDefault();
+    });
+  });
+  document.getElementById("zin").onclick = ()=>animateTo({...cam, k:Math.min(2.4,cam.k*1.25)});
+  document.getElementById("zout").onclick = ()=>animateTo({...cam, k:Math.max(0.16,cam.k/1.25)});
+  document.getElementById("zfit").onclick = ()=>fit(true);
+
+  const q = document.getElementById("q"), hitEl = document.getElementById("hit");
+  q.addEventListener("input", ()=>{
+    query = q.value.trim().toLowerCase();
+    if(!query){ matches=null; hitEl.style.display="none"; draw(); return; }
+    matches = new Set(NODES.filter(n=>{
+      const hay = [n.label,n.id,n.type_zh,n.type,n.sub_type,(n.aliases||[]).join(" ")].join(" ").toLowerCase();
+      return hay.includes(query);
+    }).map(n=>n.id));
+    hitEl.textContent = "命中 "+matches.size+" 个节点";
+    hitEl.style.display = matches.size?"inline-block":"none";
+    draw();
+  });
+  q.addEventListener("keydown", e=>{
+    if(e.key==="Enter" && matches && matches.size){
+      const hits = NODES.filter(n=>matches.has(n.id));
+      if(hits.length===1){
+        selected=hits[0].id; showNode(hits[0]); focusNode(hits[0], Math.max(cam.k,0.95));
+      } else {
+        selected=null; showDefault(); fitNodes(hits);
+      }
+      draw();
+    }
+    if(e.key==="Escape"){ q.value=""; query=""; matches=null; hitEl.style.display="none"; draw(); }
+  });
+
+  // 未挂载条
+  const unm = document.getElementById("unm");
+  const list = NODES.filter(n=>n.kind==="ku" && !n.mounted);
+  unm.innerHTML = `<span class="ttl">未挂载的知识元（${list.length}）</span>` +
+    (list.length ? list.map(n=>`<span class="chip" data-go="${esc(n.id)}"><span class="dot" style="background:${TYPE_COLOR[n.type]||"#8aa"}"></span>${esc(n.label)}</span>`).join("")
+                  : `<span class="empty">全部知识元均已挂到主题</span>`);
+  unm.addEventListener("click", e=>{
+    const el = e.target.closest("[data-go]");
+    if(!el) return;
+    const n = byId[el.getAttribute("data-go")];
+    selected=n.id; showNode(n); focusNode(n,1.0); draw();
+  });
+
+  // 头部
+  const s = META;
+  document.getElementById("stats").textContent =
+    `${s.cards} 个知识元 · ${s.topics} 个研究主题 · ${s.programs} 个纲领 · ${s.formal} 条正式关系 · `+
+    `${s.primary} 个主归属 · ${s.aux} 个辅助归属 · 派生 ${s.division} 分工 / ${s.cocite} 共引`;
+  document.getElementById("stamp").textContent = "生成于 " + s.generated;
+  document.getElementById("lg-formal").textContent = s.formal;
+
+  window.addEventListener("resize", ()=>{ resize(); fit(false); });
+  window.__G = {NODES, LINKS, rows, cam:c=>cam, kus, setLayout, physics, wrapText, clip,
+                layout:()=>layout, alpha:()=>alpha, pinned, settle, fit};
+  resize(); measureLabels(); computeGrid();
+  alpha = 1; settle(460); showDefault(); fit(false); draw();
+})();
+</script>
+</body>
+</html>

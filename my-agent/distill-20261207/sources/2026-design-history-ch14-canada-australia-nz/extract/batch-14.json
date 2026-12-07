@@ -1,0 +1,960 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-14",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-early-printing-ch14",
+   "title": "新西兰早期印刷与报刊的起步",
+   "description": "早期印刷商大量为皈依基督教的毛利人印圣经与赞美诗；1840年《怀唐伊条约》签订后报纸开始面世，最早为1841年的《新西兰先驱报》与《奥克兰公报》。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "印刷业先服务传教，条约签订后报纸才面世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1840年《怀唐伊条约》签订后一些报纸开始面世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在1840年《怀唐伊条约》（Treaty of Waitangi）签订后，一些报纸开始面世了"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "最早几家为《新西兰先驱报》与《奥克兰公报》，1841年首出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "最早的几家包括《新西兰先驱报》（The New Zealand Herald）和《奥克兰公报》（Auckland Gazette），它们首次出版于1841年"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "两年后《南十字星报》在奥克兰发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "两年之后，《南十字星报》（The Southern Cross）开始在奥克兰发行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记印刷与报刊的先后，不记各报内容",
+     "state": "inferred",
+     "basis": "来源只作行业起步说明",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-nz-herald-ch14",
+   "title": "《新西兰先驱报》",
+   "description": "1841年首次出版的新西兰最早报纸之一，1876年与《南十字星日报》合并。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The New Zealand Herald（《新西兰先驱报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "最早的几家包括《新西兰先驱报》（The New Zealand Herald）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "最早的几家包括《新西兰先驱报》（The New Zealand Herald）和《奥克兰公报》（Auckland Gazette），它们首次出版于1841年"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1841年首出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "它们首次出版于1841年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊与合并，不记其编辑方针",
+     "state": "inferred",
+     "basis": "来源只作刊史交代",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "1876年，《南十字星日报》与《新西兰先驱报》合并"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-press-polarity-ch14",
+   "title": "《南十字星报》与《新西兰人报》的对立",
+   "description": "《南十字星报》支持商业利益，与竞争对手《新西兰人报》的自由思想势同水火；后者始于1845年，支持普通定居者与毛利人。1862年《南十字星报》成为奥克兰第一份日报。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "两报分别代表商业利益与自由思想，立场对立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "它对于商业利益的支持与竞争对手"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "《新西兰人报》始于1845年，支持普通定居者与毛利人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "后者始于1845年，支持普通定居者和毛利人"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "《南十字星报》1862年成为奥克兰第一份日报，并更名《南十字星日报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "1862年，《南十字星报》成为奥克兰第一份日报，并更名为《南十字星日报》（The Daily Southern Cross）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1876年《南十字星日报》与《新西兰先驱报》合并",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "1876年，《南十字星日报》与《新西兰先驱报》合并"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两报立场与合并，不记其发行量",
+     "state": "inferred",
+     "basis": "来源只作立场交代",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "Zealander）的自由思想势同水火"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-maori-language-press-ch14",
+   "title": "毛利语报刊的四十年",
+   "description": "第一份毛利语报纸是政府刊物《新西兰信报》，1842年创刊，其后又有约40家毛利语报纸；毛利人拥有并经营其中一些，但多数非常短命。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "毛利语报刊自1842年起涌现约40家，多数短命",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "第一份毛利语报纸是政府刊物，名为《新西兰信报》（Te Karereo Niu Tireni），它创刊于1842年"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "后来又有了其他40家毛利语报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "后来又有了其他40家毛利语报纸"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "毛利人拥有并经营其中一些",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "毛利人拥有和经营着其中一些，尽管它们大多数都非常短命"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "《军舰鸟报》是第一家从毛利人视角写文章的刊物，始于1859年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "《军舰鸟报》（Te Hokioi）是第一家从毛利人的视角写文章的刊物"
+      },
+      {
+       "block": "S0172",
+       "quote": "它始于1859年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记报刊数量与视角，不记各报的编者",
+     "state": "inferred",
+     "basis": "来源只作数量与性质说明",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "后来又有了其他40家毛利语报纸"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与澳大利亚\"原住民被排除在印刷业外\"对照：新西兰至少出现了毛利人自办的报纸，这是殖民地之间的实质差别。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-te-hokioi-ch14",
+   "title": "《军舰鸟报》",
+   "description": "第一家从毛利人视角写文章的刊物，始于1859年；当时两位年轻毛利酋长从波兰带回印刷机。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Te Hokioi（《军舰鸟报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "《军舰鸟报》（Te Hokioi）是第一家从毛利人的视角写文章的刊物"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "毛利语报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "《军舰鸟报》（Te Hokioi）是第一家从毛利人的视角写文章的刊物"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "始于1859年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "它始于1859年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与设备来源，不记其内容",
+     "state": "inferred",
+     "basis": "来源只作创办交代",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "当时，两位年轻的毛利酋长从波兰带回了印刷机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-nz-graphic-ch14",
+   "title": "《新西兰图景和妇女杂志》",
+   "description": "新西兰最早的带插图刊物，1890年面世，持续到1908年；主要由印刷商排版与排字，雇有画家与摄影师，刊头含手写字体、画家调色盘与米诺娃侧面像。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The New Zealand Graphic and Ladies' Journal（《新西兰图景和妇女杂志》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "插图杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1890年至1908年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "于1890年面世，一直持续到1908年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊与刊头，不记各期内容",
+     "state": "inferred",
+     "basis": "来源只作刊物介绍",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "这份报纸主要是由印刷商排版的，排字也是他们做的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-robert-harding-ch14",
+   "title": "罗伯特·库普兰·哈丁",
+   "description": "新西兰19世纪后期最杰出的排版专家，也是获国际承认的字体批评家；印刷商与装订商之子，1880年起出版《哈丁新西兰年鉴》，1887年创办《排字工》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Robert Coupland Harding（1849—1916年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "罗伯特·库普兰·哈丁（Robert Coupland Harding, 1849—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "排版专家；字体批评家；印刷商；刊物主编",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "事实上他也是一个获得国际承认的字体批评家"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "印刷商和装订商的孩子，年轻时即与欧美印刷与铸字业精英建立联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "作为印刷商和装订商的孩子，他在年轻时就与欧洲和北美的印刷业和铸字业精英们建立了联系"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《哈丁新西兰年鉴》；《排字工》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "1880年，他开始出版《哈丁新西兰年鉴》（Harding's New Zealand Almanac）"
+      },
+      {
+       "block": "S0175",
+       "quote": "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "为《排字工》撰写大部分文字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "他撰写了大部分文字，并将其与自己在字体、版式和装饰运用方面的高雅品位结合在一起"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其出版与批评，不记其晚年记者生涯",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "而哈丁做了惠灵顿的《晚邮报》（Evening Post）的记者和编辑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "哈丁是本章唯一进入国际字体批评场域的殖民地人物，其《排字工》还催生了印刷商协会。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "annual",
+   "role": "subject",
+   "id": "publication-harding-almanac-ch14",
+   "title": "《哈丁新西兰年鉴》",
+   "description": "哈丁1880年开始出版的年鉴，示范印刷的艺术，展示其成功的边框设计，包括费城约翰逊铸字厂1879年生产的\"书籍边框\"；因版式与印刷出色而在国内外获高度评价。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Harding's New Zealand Almanac（《哈丁新西兰年鉴》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "1880年，他开始出版《哈丁新西兰年鉴》（Harding's New Zealand Almanac）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "年鉴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "他开始出版《哈丁新西兰年鉴》（Harding's New Zealand Almanac）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1880年起出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "1880年，他开始出版《哈丁新西兰年鉴》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其版式特点与反响，不记各年内容",
+     "state": "inferred",
+     "basis": "来源只作版式评价",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "《哈丁新西兰年鉴》在版式和印刷上出类拔萃"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-typo-harding-ch14",
+   "title": "《排字工：月报和文学评论》",
+   "description": "哈丁1887年创办的印刷业刊物，副题标明致力于\"文字排印艺术的进步\"与印刷、出版、书业、文具诸业之利益；大部分文字由哈丁自撰，1897年初因财政原因停业。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Typo: A Monthly Newspaper and Literary Review（《排字工：月报和文学评论》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "印刷业期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "这就是《排字工：月报和文学评论》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1887年创刊，1897年初停业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版"
+      },
+      {
+       "block": "S0180",
+       "quote": "由于财政方面的原因，《排字工》在1897年年初停业"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "哈丁自印自刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "PRINTED AND PUBLISHED BY B. COUPLAND HARDING."
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊期与停业，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作刊物说明",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "他撰写了大部分文字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-harding-standardization-ch14",
+   "title": "为新西兰争取标准化铸字与造纸衡量系统",
+   "description": "哈丁是第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人；作为国际新字体批评家，其评论极有影响，以致芝加哥《内陆印刷商》在铸字商要求下停止刊载。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "哈丁率先推动新西兰建立标准化铸字与造纸衡量系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "他是第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "他的字体评论影响力极大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "作为一位国际新字体批评家，他的评论是非常有影响力的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "芝加哥《内陆印刷商》在铸字商一再要求下停止发表这些评论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "以至于芝加哥《内陆印刷商》（Inland Printer）在铸字商们的一再要求下停止发表这些评论"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记标准化主张与批评影响，不记具体标准条文",
+     "state": "inferred",
+     "basis": "来源只作主张说明",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "他是第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "在殖民地做\"标准\"是件逆流的事：本地印刷商要靠外来铸字与纸张，标准化等于向供应方要说法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-advertising-trademarks-ch14",
+   "title": "广告支撑的新西兰报刊与商标来源",
+   "description": "报纸与期刊的兴办靠各类广告支撑，投放最多的是啤酒公司、食品与成药生产商、烟草公司及肥皂洗涤剂制造商；产品多以商标识别，商标文化来源不一。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "报刊由广告支撑，产品靠商标识别，商标来源多元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "报纸和期刊的兴办得到各类广告的支持"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "投放最多的是啤酒公司、食品和成药生产商、烟草公司及肥皂与洗涤剂制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "其中数量最多的是啤酒公司、食品和成药生产商、烟草公司，以及肥皂和洗涤剂一类家用产品的制造商"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "商标文化来源不一，有些涉及英国与殖民地主题，有些衍生于不断增强的地方身份意识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "而这些商标的文化来源各不相同，有些涉及英国和殖民地主题，有些又衍生于不断增强的地方身份意识"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "本土形象取鸟兽与植物，含鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉与羊齿植物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "包括鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉以及羊齿植物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记广告结构与图像来源，不记各企业商标",
+     "state": "inferred",
+     "basis": "来源只作结构说明",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "许多产品都以商标识别"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-trademark-maori-imagery-ch14",
+   "title": "商标中的毛利形象与毛利语命名",
+   "description": "毛利人形象及衍生于毛利语的产品名与广告语是重要的文化来源：卡派制靴厂取自\"kapai\"（意为\"好\"），火山牌肥皂用羊齿植物与文身毛利人形象；与澳大利亚的夸张描绘不同，新西兰的毛利人多被较写实地描绘。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "毛利语与毛利形象成为商标与广告语的重要来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "另外一个重要的文化来源是毛利人的形象以及衍生于毛利语的产品名称和广告语"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "卡派制靴厂之名取自毛利语\"kapai\"，意为\"好\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "例如，卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "旺阿努伊火山牌肥皂在商标上用羊齿植物与一个文身的毛利人形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "而旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与澳大利亚的夸张描绘不同，新西兰的毛利人多被较写实地描绘，面孔常带浓重文身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "而在新西兰，毛利人通常被描绘得比较写实，面孔往往还带有浓重的文身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记命名与图像的挪用方式，不记各商标的注册",
+     "state": "inferred",
+     "basis": "来源只作图像分析",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "被用作商标的毛利人的提基神像则多数画得很夸张"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条与澳大利亚\"原住民形象营销\"形成对照：同样是挪用，新澳两地在\"写实/夸张\"上刚好相反。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-whitcombe-tombs-ch14",
+   "title": "惠特科姆和图穆兹公司",
+   "description": "1882年由一家书商与一家印刷商合伙在克莱斯特彻奇成立，是新西兰运营时间最长的出版商；主营教育出版，以习字簿和课本著称。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "惠特科姆和图穆兹公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "在克莱斯特彻奇成立了惠特科姆和图穆兹公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1882年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "1882年，一家书商和一家印刷商合伙，在克莱斯特彻奇成立了惠特科姆和图穆兹公司"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "一家书商与一家印刷商合伙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "1882年，一家书商和一家印刷商合伙"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "克莱斯特彻奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "在克莱斯特彻奇成立了惠特科姆和图穆兹公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "教育出版；习字簿；课本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "这家公司主要是做教育出版，以其习字簿和课本著称"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其成立与出版方向，不记其书目",
+     "state": "inferred",
+     "basis": "来源只作地位说明",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "这是新西兰运营时间最长的出版商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

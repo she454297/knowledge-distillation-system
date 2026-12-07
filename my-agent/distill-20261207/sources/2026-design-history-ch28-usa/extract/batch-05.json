@@ -1,0 +1,968 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-bruno-paul-ch28",
+   "title": "布鲁诺·保罗（Bruno Paul）",
+   "description": "德意志制造联盟创始成员之一，柏林应用艺术博物馆馆长，多位美国移民设计师的老师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bruno Paul",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "布鲁诺·保罗（Bruno Paul）过去的学生"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "应用艺术家、应用艺术博物馆馆长、教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "保罗是1907年德意志制造联盟成立时的创始成员中少数几位应用艺术家之一"
+      },
+      {
+       "block": "S0049",
+       "quote": "后来1903年被任命为柏林应用艺术博物馆馆长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "作为德意志制造联盟创始成员；培养克姆·韦伯、冯·内森、比恩荷纳-华纳、穆勒-芒克等学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "保罗是1907年德意志制造联盟成立时的创始成员中少数几位应用艺术家之一"
+      },
+      {
+       "block": "S0049",
+       "quote": "克姆·韦伯（Kem Weber, 1889—1963）得到保罗的推荐"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "最初在慕尼黑的新艺术运动中非常活跃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "他最初在慕尼黑的新艺术运动中非常活跃"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "布鲁诺·保罗（Bruno Paul）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是连接德意志制造联盟与美国现代设计的师承枢纽。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-kem-weber-ch28",
+   "title": "克姆·韦伯（Kem Weber）",
+   "description": "保罗的学生，移居旧金山后成为巴克兄弟公司美术总监，自称工业设计师，设计“航线”座椅。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Kem Weber",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "克姆·韦伯（Kem Weber, 1889—1963）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、美术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "1927年，韦伯开设了自己的工作室，称自己为一名工业设计师"
+      },
+      {
+       "block": "S0049",
+       "quote": "同年成为了美术总监，负责商店的室内设计和包装设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“航线”座椅；为巴克兄弟公司设计室内与包装；为波特·布兰查德银器公司设计锡器和银器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "韦伯最著名的设计之一是1934年到1935年设计的“航线”座椅"
+      },
+      {
+       "block": "S0050",
+       "quote": "还为波特·布兰查德银器公司（Porter Blanchard Silver Company）设计锡器和银器"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1914年到达旧金山指导“巴拿马—太平洋国际博览会”德国展区建设，因战争爆发无法返回欧洲；是20世纪20年代南加利福尼亚少数现代主义者之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "1914年韦伯到达那里指导建设，由于战争爆发无法返回欧洲"
+      },
+      {
+       "block": "S0050",
+       "quote": "他是20世纪20年代南加利福尼亚的少数几位现代主义者之一"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "克姆·韦伯（Kem Weber, 1889—1963）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部作品",
+     "state": "not_found",
+     "scope": "全部作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "韦伯为许多制造商设计家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是美国西海岸现代主义设计文化的奠基者之一。",
+   "questions": "全部作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-airline-chair-ch28",
+   "title": "“航线”座椅",
+   "description": "韦伯1934—1935年设计的座椅，具后掠外观与悬臂座位，因运输成本低的设计而著名。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "韦伯最著名的设计之一是1934年到1935年设计的“航线”座椅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料",
+     "state": "not_found",
+     "scope": "材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "这款座椅具有后掠的外观"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指韦伯1934—1935年设计的“航线”座椅；迪斯尼工作室为其放映剧院订购了300张，但未找到大众市场生产商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "韦伯最著名的设计之一是1934年到1935年设计的“航线”座椅"
+      },
+      {
+       "block": "S0051",
+       "quote": "虽然迪斯尼工作室为他们的放映剧院订购了300张，但韦伯却没能找到一家公司愿意为大众市场生产这些座椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其现存实例",
+     "state": "not_found",
+     "scope": "现存实例未见于本章",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "但韦伯却没能找到一家公司愿意为大众市场生产这些座椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现流线型美学与运输经济性的结合。",
+   "questions": "现存实例需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-walter-von-nessen-ch28",
+   "title": "瓦尔特·冯·内森（Walter Von Nessen）",
+   "description": "保罗的学生，1925年移居纽约并创立内森工作室，以现代灯具设计著称。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Von Nessen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "瓦尔特·冯·内森（Walter Von Nessen, 1889—1943）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "灯具与金属家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "两年后成立了设计并制作建筑照明和金属家具的内森工作室"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "20世纪30年代早期设计的一款带摆臂的铜灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他最著名的设计之一是20世纪30年代早期设计的一款带摆臂的铜灯"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "采用镀铬、纺铝、电木和玻璃纤维等新材料；与妻子格瑞塔建立密切合作关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "冯·内森采用了一些新材料，如镀铬、纺铝、电木和玻璃纤维"
+      },
+      {
+       "block": "S0052",
+       "quote": "冯·内森与来到美国之前在瑞典担任设计师时遇到的妻子格瑞塔（Greta, 1900—1978）建立了密切的合作关系"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1943",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "瓦尔特·冯·内森（Walter Von Nessen, 1889—1943）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其灯具的完整目录",
+     "state": "not_found",
+     "scope": "灯具完整目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "作为现代灯具设计师他鲜有对手"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他为美国现代灯具确立了新标准。",
+   "questions": "灯具完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-frederic-buehner-warner-ch28",
+   "title": "弗雷德里克·比恩荷纳-华纳（Frederic Buehner-Warner）",
+   "description": "保罗的学生，1929年移居美国，擅长铝质家居产品设计并注册商标比尼鲁姆。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederic Buehner-Warner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "弗雷德里克·比恩荷纳-华纳（Frederic Buehner-Warner, 1908—1971）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家居产品设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他擅长铝质家居产品设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "铝质家居产品，注册商标比尼鲁姆（Buenilum）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他擅长铝质家居产品设计，并为这些产品注册了商标比尼鲁姆（Buenilum）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—1971",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "弗雷德里克·比恩荷纳-华纳（Frederic Buehner-Warner, 1908—1971）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多产品",
+     "state": "not_found",
+     "scope": "更多产品未见于本章",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "并为这些产品注册了商标比尼鲁姆（Buenilum）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现铝材在美国家居产品中的应用。",
+   "questions": "更多产品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-peter-muller-munk-ch28",
+   "title": "彼特·穆勒-芒克（Peter Müller-Munk）",
+   "description": "保罗的学生，银匠出身，设计“诺曼底”水壶，后转向工业设计并在卡耐基理工学院任教。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Peter Müller-Munk",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "彼特·穆勒-芒克（Peter Müller-Munk, 1904—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "银匠、工业设计师、教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "1926年来到美国的银匠彼特·穆勒-芒克（Peter Müller-Munk, 1904—1967）也是保罗的学生"
+      },
+      {
+       "block": "S0056",
+       "quote": "他也曾在美国最早的工业设计专业之一的匹兹堡的卡耐基理工学院任教"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“诺曼底”水壶；家用电器、照相机和商用机器设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他以一款造型酷似法国远洋轮船“诺曼底”号的轮廓的斜角镀铬黄铜水瓶广为人知"
+      },
+      {
+       "block": "S0056",
+       "quote": "穆勒-芒克从手工艺为主的制作转向工业设计，设计家用电器、照相机和商用机器"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在蒂凡尼公司做了一年设计师后开办自己的工作室，钻研传统银器制作技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "穆勒-芒克在蒂凡尼公司做了一年设计师后，开办了自己的工作室，钻研传统银器制作技术"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "彼特·穆勒-芒克（Peter Müller-Munk, 1904—1967）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部工业设计作品",
+     "state": "not_found",
+     "scope": "全部工业设计作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "设计家用电器、照相机和商用机器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表银匠向工业设计师转型的路径。",
+   "questions": "全部工业设计作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-normandie-pitcher-ch28",
+   "title": "“诺曼底”水壶",
+   "description": "穆勒-芒克设计的斜角镀铬黄铜水瓶，造型酷似法国远洋轮船“诺曼底”号轮廓。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "水瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "一款造型酷似法国远洋轮船“诺曼底”号的轮廓的斜角镀铬黄铜水瓶"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "镀铬黄铜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "一款造型酷似法国远洋轮船“诺曼底”号的轮廓的斜角镀铬黄铜水瓶"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指穆勒-芒克设计、1935年由里维尔铜和黄铜有限公司生产制造的水瓶（图28.02）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "图 28.02：彼特·穆勒-芒克，“诺曼底”水壶，1935 年"
+      },
+      {
+       "block": "S0056",
+       "quote": "这款水瓶1935年由里维尔铜和黄铜有限公司（Revere Copper and Brass Co.）生产制造"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生产数量",
+     "state": "not_found",
+     "scope": "生产数量未见于本章",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "这款水瓶1935年由里维尔铜和黄铜有限公司（Revere Copper and Brass Co.）生产制造"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是流线型美学转化为家用金属器皿的代表。",
+   "questions": "生产数量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-erik-magnussen-ch28",
+   "title": "埃里克·马格努森（Erik Magnussen）",
+   "description": "丹麦自学成才的银匠，1925年移居纽约，以受立体主义影响的现代主义银器著称。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Erik Magnussen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "埃里克·马格努森（Erik Magnussen, 1884—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "银匠、美术总监、珠宝设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "丹麦的一位自学成才的银匠"
+      },
+      {
+       "block": "S0057",
+       "quote": "在戈勒姆银器公司（Gorham Silver Company）短暂担任美术总监"
+      },
+      {
+       "block": "S0057",
+       "quote": "二战后作为一名珠宝设计师闻名于世"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“曼哈顿的光影”抛光银质多面方形咖啡具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "他的一款抛光银质多面方形咖啡具，他称之为“曼哈顿的光影”"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以现代主义风格设计产品，受立体主义强烈影响，被一些美国批评家归为“曲折的现代主义”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "他以现代主义 风格设计产品"
+      },
+      {
+       "block": "S0057",
+       "quote": "受立体主义的强烈影响，这使一些美国批评家将其归为一种“曲折的现代主义”"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "埃里克·马格努森（Erik Magnussen, 1884—1960）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其战后珠宝作品",
+     "state": "not_found",
+     "scope": "战后珠宝作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "二战后作为一名珠宝设计师闻名于世"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他显示欧洲手工艺传统与美国现代主义批评的互动。",
+   "questions": "战后珠宝作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-skyscraper-style-ch28",
+   "title": "“摩天大楼”式美国现代风格",
+   "description": "以摩天大楼为符号的家具与装饰品主题，是欧洲灵感下的美国现代风格代表之一。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "style",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "家具设计和装饰品的符号式的“摩天大楼”的设计是欧洲灵感下的美国现代风格的代表之一"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "20世纪20年代至30年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "路易斯·瑞斯（Louis Rice）1928年的“摩天大楼”茶具"
+      },
+      {
+       "block": "S0058",
+       "quote": "诺曼·贝尔·盖迪斯1937年设计的“摩天大楼”鸡尾酒具"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "被批评家称为“现代主义设计”，以摩天大楼轮廓作为家具与装饰品的符号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "批评家称之为“现代主义设计”"
+      },
+      {
+       "block": "S0058",
+       "quote": "这个主题表现在路易斯·瑞斯（Louis Rice）1928年的“摩天大楼”茶具"
+      }
+     ]
+    },
+    {
+     "key": "key_objects",
+     "value": "路易斯·瑞斯1928年茶具、阿贝尔·芬迪1927年沙发、约瑟夫·西奈尔1929年票务机、诺曼·贝尔·盖迪斯1937年鸡尾酒具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "路易斯·瑞斯（Louis Rice）1928年的“摩天大楼”茶具"
+      },
+      {
+       "block": "S0058",
+       "quote": "阿贝尔·芬迪（Abel Faidy）1927年的靠背为摩天大楼形式的沙发"
+      },
+      {
+       "block": "S0058",
+       "quote": "约瑟夫·西奈尔（Joseph Sinel）1929年为国际票务机公司设计的票务机"
+      },
+      {
+       "block": "S0058",
+       "quote": "诺曼·贝尔·盖迪斯1937年设计的“摩天大楼”鸡尾酒具上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未列出全部摩天大楼主题产品",
+     "state": "not_found",
+     "scope": "全部主题产品未见于本章",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这个主题表现在"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示现代主义符号如何被商业产品设计挪用。",
+   "questions": "全部主题产品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-donald-deskey-ch28",
+   "title": "唐纳德·戴斯凯（Donald Deskey）",
+   "description": "美国本土现代主义设计师，参观巴黎博览会后转向设计，与沃尔曼创办工作室，后主持无线城音乐厅室内设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Donald Deskey",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "唐纳德·戴斯凯（Donald Deskey, 1894—1989）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "除了移民设计师，还有一些美国设计师也投身现代主义"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "戴斯凯-沃尔曼工作室；无线城音乐厅室内设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "1927年，戴斯凯与菲利普·沃尔曼（生卒不详）合作创办了戴斯凯-沃尔曼工作室完成这些委托设计"
+      },
+      {
+       "block": "S0068",
+       "quote": "纽约的“无线城音乐厅”，它的室内由唐纳德·戴斯凯规划设计"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "参观巴黎博览会后对设计很感兴趣，并且可能最感兴趣的是德绍包豪斯；1926年在纽约开设事务所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "唐纳德·戴斯凯（Donald Deskey, 1894—1989）参观了巴黎博览会后对设计很感兴趣，并且可能最感兴趣的是德绍包豪斯"
+      },
+      {
+       "block": "S0059",
+       "quote": "1926年他在纽约开设事务所后"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1989",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "唐纳德·戴斯凯（Donald Deskey, 1894—1989）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部作品",
+     "state": "not_found",
+     "scope": "全部作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "收到了纺织品、织物、地毯以及墙纸等方面的设计委托"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是美国本土设计师投身现代主义的重要代表。",
+   "questions": "全部作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gilbert-rohde-ch28",
+   "title": "吉尔伯特·罗德（Gilbert Rohde）",
+   "description": "橱柜制造商之子，受巴黎装饰艺术博览会影响，将现代设计带入赫尔曼·米勒公司。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gilbert Rohde",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "吉尔伯特·罗德（Gilbert Rohde, 1894—1944）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师、设计总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "罗德开始设计家具"
+      },
+      {
+       "block": "S0060",
+       "quote": "1933年他被这家公司聘为设计总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为海伍德-韦克菲尔德公司设计的弯木座椅；将现代设计带入赫尔曼·米勒公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "罗德在美国早期的大批量制造的现代家具之一是为这家公司设计的一张弯木座椅"
+      },
+      {
+       "block": "S0060",
+       "quote": "然而罗德最著名的是他将现代设计带到赫尔曼·米勒公司"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "使用镀铬、胶木以及其他一些现代材料；弯木座椅在不到10年内销售了25万张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "罗德使用镀铬、胶木以及其他一些现代材料"
+      },
+      {
+       "block": "S0060",
+       "quote": "这张座椅在不到10年内销售了25万张"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "吉尔伯特·罗德（Gilbert Rohde, 1894—1944）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部家具目录",
+     "state": "not_found",
+     "scope": "全部家具目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他已经在为私人客户和零售商店设计家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他通过大企业把现代家具推向大众市场。",
+   "questions": "全部家具目录需另查。"
+  }
+ ]
+}

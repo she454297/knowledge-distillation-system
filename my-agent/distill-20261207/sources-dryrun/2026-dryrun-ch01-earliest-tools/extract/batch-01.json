@@ -1,0 +1,147 @@
+{
+  "doc_id": "2026-dryrun-ch01-earliest-tools",
+  "batch": "batch-01",
+  "units": [
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "subject",
+      "id": "culture-oldowan-dryrun",
+      "title": "奥杜韦文化（Oldowan）",
+      "aliases": ["Mode 1", "奥杜韦工具"],
+      "description": "以坦桑尼亚奥杜韦峡谷命名、用石锤击打岩心剥离鳞片石的一组石器工业，本书又以技术标号 Mode 1 称之。本卡只覆盖其原料、打制方式、命名与分布，不涉及遗址地层与人群族属。",
+      "fields": [
+        {"key": "culture_type", "value": "考古学文化", "state": "stated",
+         "evidence": [{"block": "S0003", "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan）"}]},
+        {"key": "period_range", "value": "（无值）", "state": "not_found",
+         "evidence": [], "scope": "本批全部块 S0001–S0018：只给出发现时间（20 世纪 30 年代）与相对先后（早于阿舍利），未给该类工具的使用起止年代"},
+        {"key": "defining_traits", "value": "以溪流或河流中找到的光滑岩心（鹅卵石或圆石）为原料；用球面的石锤击打岩心，去除断裂处的薄鳞片石；鳞片石锋利边缘用于切割，岩心用于砍砸", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石。工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石。鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西"}]},
+        {"key": "research_boundary", "value": "本卡只描述奥杜韦工具的原料、打制方式、命名与分布；不含遗址地层、年代测定、创造者的人群族属，也不含阿舍利及其后各技术阶段的工具", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具"}]},
+        {"key": "geographic_scope", "value": "东非（坦桑尼亚奥杜韦峡谷）繁盛后传至南非；南亚、西南亚与欧洲多地亦有发现", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "奥杜韦文化在东非繁盛起来之后传播到了南非。在南亚、西南亚地区和欧洲多地也发现了这种工具。"}]},
+        {"key": "naming_history", "value": "得名于坦桑尼亚的奥杜韦峡谷；另以“Mode 1”称之，与阿舍利石器“Mode 2”及其后各文化“Modes”相区分", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"}]}
+      ],
+      "relations": [
+        {"predicate": "associated_with", "target_title": "路易斯·利基（Louis Leakey）", "scope": "20 世纪 30 年代发现第一批此类工具",
+         "evidence": [{"block": "S0003", "quote": "在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"}]}
+      ],
+      "significance": "本书用它把“最早可辨识的工具”落实到一组有名字、有产地、有原料与打制方式的器物上，作为设计发端的实物起点。",
+      "questions": "该类工具的使用起止年代、奥杜韦峡谷以外的绝对年代序列，本批未载。"
+    },
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "person",
+      "sub_type": "scholar",
+      "role": "subject",
+      "id": "person-louis-leakey-dryrun",
+      "title": "路易斯·利基（Louis Leakey）",
+      "aliases": [],
+      "description": "考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦类型石器。本卡只覆盖这一发现行为及其署名，不涉及其后其他遗址的工作。",
+      "fields": [
+        {"key": "name_original", "value": "Louis Leakey", "state": "stated",
+         "evidence": [{"block": "S0003", "quote": "考古学家路易斯·利基（Louis Leakey）"}]},
+        {"key": "professional_roles", "value": "考古学家", "state": "stated",
+         "evidence": [{"block": "S0003", "quote": "在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"}]},
+        {"key": "major_works", "value": "发现坦桑尼亚奥杜韦峡谷第一批奥杜韦类型石器（20 世纪 30 年代）", "state": "stated",
+         "evidence": [{"block": "S0003", "quote": "考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"}]},
+        {"key": "research_boundary", "value": "本卡只记录其在奥杜韦工具发现中的角色；不含其后续发掘、其他遗址工作、机构任职与学术争议", "state": "stated",
+         "evidence": [{"block": "S0003", "quote": "考古学家路易斯·利基（Louis Leakey）"}]}
+      ],
+      "relations": [],
+      "significance": "来源把奥杜韦工具的最初发现归到此人名下，是这批器物唯一具名的发现者。",
+      "questions": "生卒、任职机构、发现的具体年份与地点细节，本批未载。"
+    },
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "subject",
+      "id": "culture-acheulean-dryrun",
+      "title": "阿舍利文化（Acheulean）",
+      "aliases": ["阿舍利工具", "Mode 2"],
+      "description": "以法国亚眠圣阿舍利命名、石料两端对称处理的一组石器工业，本书以技术标号 Mode 2 称之。本卡只覆盖其形制、材料、命名与分布，不涉及遗址与人群命名。",
+      "fields": [
+        {"key": "culture_type", "value": "考古学文化", "state": "stated",
+         "evidence": [{"block": "S0005", "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具"}]},
+        {"key": "period_range", "value": "170 万年前起扩散", "state": "stated",
+         "evidence": [{"block": "S0005", "quote": "该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方"}]},
+        {"key": "defining_traits", "value": "石料两端经过对称处理（故称两面器）；手斧按心形、锥形、卵形划分；除手斧外还有切肉刀、刮刀和再加工的鳞片刀；材料除鹅卵石、圆石外也用火石、石英等天然岩石", "state": "stated",
+         "evidence": [{"block": "S0006", "quote": "阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征。除了不同形状的手斧，阿舍利工具中还包括切肉刀、刮刀和再加工的鳞片刀。"}]},
+        {"key": "research_boundary", "value": "本卡只描述阿舍利工具的形制、材料与命名；不含具体遗址、绝对年代测定与创造者的人群归属，也不含莫斯特及其后各技术阶段", "state": "stated",
+         "evidence": [{"block": "S0005", "quote": "阿舍利工具像它之前的工具一样，都是由智人之前的原始人创造的"}]},
+        {"key": "naming_history", "value": "得名于法国亚眠一个叫圣阿舍利的郊区，19 世纪人们在那里发现工具样品", "state": "stated",
+         "evidence": [{"block": "S0005", "quote": "但是它的名字起源于法国亚眠一个叫圣阿舍利的郊区，19世纪人们在那里发现了这些工具的样品"}]},
+        {"key": "geographic_scope", "value": "发展于非洲，后传播到整个非洲与亚洲及欧洲的大多数地方", "state": "stated",
+         "evidence": [{"block": "S0005", "quote": "开始传播到整个非洲和亚洲及欧洲的大多数地方"}]}
+      ],
+      "relations": [],
+      "significance": "本书以它为奥杜韦之后的下一技术阶段，并借两面器这一特征把“对称加工”确立为工具制造的一次跃迁。",
+      "questions": "扩散的终止年代、手斧三型各自的分布差异，本批未载。"
+    },
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-mode-designation-dryrun",
+      "title": "Mode 标号（石器技术分期）",
+      "aliases": ["Mode 1", "Mode 2"],
+      "description": "以“Mode”加序号标记石器技术阶段的命名法，Mode 1 指奥杜韦工具、Mode 2 指阿舍利石器。本卡只界定这套标号的用法，不替各阶段定年代与归属。",
+      "fields": [
+        {"key": "term_original", "value": "Mode 1 / Mode 2 / Mode 3 / Mode 4 / Mode 5", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"}]},
+        {"key": "term_zh", "value": "Mode 标号", "state": "inferred", "basis": "原文只写英文 Mode 加序号，未给中文译名；本条按原文写法记为 Mode 标号，不自拟译名",
+         "evidence": [{"block": "S0004", "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”"}]},
+        {"key": "definition", "value": "以“Mode”加序号标记石器工具技术阶段的命名法：Mode 1 对应奥杜韦工具，Mode 2 对应阿舍利石器，后续各文化工具依次编号", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"}]},
+        {"key": "scope_note", "value": "适用于本书对石器技术的分期称呼；与文化名并用而不互相替代——奥杜韦、阿舍利为文化名，Mode 为技术标号", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"}]},
+        {"key": "term_type", "value": "概念", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”"}]},
+        {"key": "research_boundary", "value": "本卡只界定 Mode 标号的用法与序列关系；不含各 Mode 的年代、分布与文化归属，也不含具体器物的形制分类", "state": "stated",
+         "evidence": [{"block": "S0004", "quote": "以及奥杜韦文化后续其他文化“Modes”相区分"}]}
+      ],
+      "relations": [],
+      "significance": "本书用它把有地方名与发现史的文化名，与只有序列的技术阶段名对应起来，使跨地区的工具可以直接按技术层级比较。",
+      "questions": "Mode 3–5 的界定在后续批次（S0017–S0019）才出现，本批只覆盖 Mode 1 与 Mode 2 的对应关系。"
+    },
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "term",
+      "sub_type": "object_type",
+      "role": "subject",
+      "id": "term-biface-dryrun",
+      "title": "两面器（biface）",
+      "aliases": [],
+      "description": "石料两端经过对称处理制成的工具，阿舍利工具以此特征得名。本卡只界定这一名称所指的加工特征，不收单件手斧的形制分类。",
+      "fields": [
+        {"key": "term_original", "value": "（无值）", "state": "not_found",
+         "evidence": [], "scope": "本批全部块 S0001–S0018：正文只写中文“两面器”，未给英文原词"},
+        {"key": "term_zh", "value": "两面器", "state": "stated",
+         "evidence": [{"block": "S0006", "quote": "因此人们用两面器这个名称来描绘其特征"}]},
+        {"key": "definition", "value": "石料两端经过对称处理而制成的工具；阿舍利工具因这一加工程序与奥杜韦工具相区别", "state": "stated",
+         "evidence": [{"block": "S0006", "quote": "阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征。"}]},
+        {"key": "scope_note", "value": "用于描述石料两端对称加工的器物；与按形状划分的心形斧、锥形斧、卵形斧不是同一层级——后者是两面器之下的形制分类", "state": "stated",
+         "evidence": [{"block": "S0005", "quote": "与“Mode 2”工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧"}]},
+        {"key": "term_type", "value": "器物类型名", "state": "stated",
+         "evidence": [{"block": "S0006", "quote": "因此人们用两面器这个名称来描绘其特征"}]},
+        {"key": "research_boundary", "value": "本卡只界定“两面器”所指的加工特征；不含具体器物的尺寸、藏地、年代，也不含手斧三型的形制细分", "state": "stated",
+         "evidence": [{"block": "S0006", "quote": "除了在材料和所用锤子形制与奥杜韦工具不同之外，阿舍利工具在石头的两端经过了对称处理"}]}
+      ],
+      "relations": [],
+      "significance": "来源用它把“对称加工”从一个形容词变成一个可命名的器物类别，是阿舍利工具区别于先前工具的关键词。",
+      "questions": "英文原词与最早用例，本批未载。"
+    }
+  ],
+  "mentions": [
+    {"surface": "马雷克·科恩（Marek Kohn）", "block": "S0007", "reason": "a2 为假：其主张已作为手斧象征性目的之推测单独成卡，本段对其本人无超出“持此说”的陈述，不另建人物卡"},
+    {"surface": "史蒂芬·米森（Steven Mithen）", "block": "S0007", "reason": "a2 为假：同上，与科恩共同持说，本批只记入该推测卡，不建人物卡"},
+    {"surface": "玛卡龚杜雷（Melka Kunrure）", "block": "S0010", "reason": "a1 为假：仅作为图 1.01 器物的出土地出现在图注，来源未对其作任何实质陈述"},
+    {"surface": "圣阿舍利", "block": "S0005", "reason": "a2 为假：仅是文化命名的来源地名，无独立关系端点，命名一事已记入阿舍利文化的 naming_history"},
+    {"surface": "图 1.01 / 图 1.02 / 图 1.03", "block": "S0010", "reason": "载体信息：图注与版权行不作文字证据，对应实物是否另建卡见各 work 卡"}
+  ]
+}

@@ -1,0 +1,2556 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-15",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-ernst-keller-ch24",
+   "title": "恩斯特·凯勒",
+   "description": "1891—1968。瑞士应用艺术学校体系中最有影响的教师之一，近 50 年职业生涯中培养了大批瑞士杰出平面设计师。瑞士工业同盟成员，1918 年起任教于苏黎世应用艺术学校。不主张特定形式或新技术，而以「先分析问题与简报、再构想合理答案」的教学模式著称；擅纹章与官方文件设计，视邮票设计为使命，海报以手势图像与刻字为典型特征。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ernst Keller",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "恩斯特·凯勒（Ernst Keller, 1891—1968）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1891—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "恩斯特·凯勒（Ernst Keller, 1891—1968）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "苏黎世应用艺术学校（1918 年起执教）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "于1918年开始在苏黎世应用艺术学校执教"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "教师；平面设计师；纹章与官方文件设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "恩斯特·凯勒（Ernst Keller, 1891—1968）是一位有创造性的教师"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "开发「分析问题—构想解答」的教学模式，要求学生先准备简报分析",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "他开发了一种教学模式，要求学生们提前准备好分析某个问题或简报，并且构想出一个合理的解答"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《理性的建筑施工》海报（1931）；邮票；封套与目录封面；建筑标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "图 24.25：恩斯特·凯勒，《理性的建筑施工》（Rational Building Construction），海报，1931 年。"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "瑞士工业同盟（成员）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "他是瑞士工业同盟的一员"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章评其为「有创造性的教师」，学生遍布瑞士平面设计界",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "在其将近50年的职业生涯中培养了许多瑞士杰出的平面设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "恩斯特·凯勒（Ernst Keller, 1891—1968）是一位有创造性的教师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "凯勒的重要性不在风格而在方法：他把「简报分析」变成课程，这解释了瑞士平面设计后来为何以解决问题见长。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-keller-teaching-method-ch24",
+   "title": "凯勒的「先分析后解答」教学模式",
+   "description": "凯勒在苏黎世应用艺术学校开发的教学方法：不指定形式或新技术，要求学生先分析问题或简报，再构想合理的解答。本章以它对比工业广告、摄影与具象艺术的拥护者——后者支持特定形式，凯勒不支持。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计教学应训练「分析问题与简报、再构想合理答案」的能力，而非传授特定形式或新技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "他开发了一种教学模式，要求学生们提前准备好分析某个问题或简报，并且构想出一个合理的解答"
+      },
+      {
+       "block": "S0281",
+       "quote": "凯勒不像其他工业广告、摄影以及具象艺术 的拥护者一样支持特定的形式或新技术"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "他开发了一种教学模式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "瑞士印刷业强大，苏黎世与巴塞尔的应用艺术学校特别强调平面艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "苏黎世和巴塞尔这样的瑞士应用艺术学校都特别强调平面艺术"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "凯勒的学生在二三十年代成为知名平面设计师，多人回校任教",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "20 世纪二三十年代，凯勒的许多学生成为著名的平面设计师"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记同时代对该方法的批评",
+     "state": "not_found",
+     "scope": "批评意见本章无据",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "他开发了一种教学模式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该模式的课程纲要与实施细节",
+     "state": "not_found",
+     "scope": "课程纲要本章无据",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "要求学生们提前准备好分析某个问题或简报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "在一个以「风格」为标签的年代，凯勒给的是流程：这条路线让瑞士设计后来可以跨风格输出。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-keller-rational-building-poster-ch24",
+   "title": "《理性的建筑施工》海报",
+   "description": "恩斯特·凯勒 1931 年所作海报。本章举其为凯勒海报风格的例证：风格迥异、以尽可能严谨的方式设计，手势图像与刻字是典型特征。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《理性的建筑施工》（Rational Building Construction）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "图 24.25：恩斯特·凯勒，《理性的建筑施工》（Rational Building Construction），海报，1931 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "他的海报风格迥异，并以尽可能严谨的方式设计，其中手势图像和刻字是典型特征（图24.25）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "图 24.25：恩斯特·凯勒"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "海报，1931 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "海报，1931 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以手势图像与刻字构成画面，追求尽可能严谨的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "其中手势图像和刻字是典型特征"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.25（海报，1931 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "图 24.25：恩斯特·凯勒，《理性的建筑施工》（Rational Building Construction），海报，1931 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该海报，不含凯勒邮票、封套与标识作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "他的海报风格迥异"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记委托方、尺寸与印量",
+     "state": "not_found",
+     "scope": "委托方与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "海报，1931 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章对凯勒海报的判断是「风格迥异但极其严谨」——一致性来自方法而非图式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-walter-kach-ch24",
+   "title": "沃尔特·卡奇",
+   "description": "1901—1970。凯勒的学生，二三十年代成名的瑞士平面设计师之一，后回苏黎世应用艺术学校任教。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Kach",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "沃尔特·卡奇（Walter Kach, 1901—1970）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1970",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "沃尔特·卡奇（Walter Kach, 1901—1970）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "恩斯特·凯勒（苏黎世应用艺术学校）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "20 世纪二三十年代，凯勒的许多学生成为著名的平面设计师，其中有：沃尔特·卡奇（Walter Kach, 1901—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "苏黎世应用艺术学校（任教）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "沃尔特·卡奇（Walter Kach, 1901—1970）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名，未记作品与任教年限",
+     "state": "not_found",
+     "scope": "作品与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "卡奇属「学生回校任教」这一闭环的一环，本章用它说明瑞士模式的自我再生产。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hermann-eidenbenz-ch24",
+   "title": "赫尔曼·艾迪本",
+   "description": "1902—1993。凯勒的学生，二三十年代成名的瑞士平面设计师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hermann Eidenbenz",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1993",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "凯勒的许多学生成为著名的平面设计师，其中有：沃尔特·卡奇（Walter Kach, 1901—1970）、赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名，未记执业地与作品",
+     "state": "not_found",
+     "scope": "执业地与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "艾迪本在本章只作为凯勒门下的名字出现，属「列出即证据」的低信息条目。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gerard-miedinger-ch24",
+   "title": "杰拉尔·麦丁格",
+   "description": "1912—1995。凯勒的学生，二三十年代成名的瑞士平面设计师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gerard Miedinger",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1912—1995",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名，未记执业地与作品",
+     "state": "not_found",
+     "scope": "执业地与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "麦丁格与同批学生共同构成本章「凯勒门下」的名单。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-alfred-willimann-ch24",
+   "title": "阿尔佛雷德·威廉姆",
+   "description": "1900—1957。凯勒的学生，后回苏黎世应用艺术学校任教，为凯勒门下「学生—教师」闭环的一员。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alfred Willimann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "阿尔佛雷德·威廉姆（Alfred Willimann, 1900—1957）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1957",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "阿尔佛雷德·威廉姆（Alfred Willimann, 1900—1957）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "阿尔佛雷德·威廉姆（Alfred Willimann, 1900—1957）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "苏黎世应用艺术学校（任教）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "阿尔佛雷德·威廉姆（Alfred Willimann, 1900—1957）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名与任教事实",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "威廉姆的「回校任教」是本章判断瑞士模式可持续的关键证据之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-heiri-steiner-ch24",
+   "title": "亨利·斯坦纳",
+   "description": "1906—1983。凯勒的学生，后回苏黎世应用艺术学校任教。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Heiri Steiner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "亨利·斯坦纳（Heiri Steiner, 1906—1983）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1906—1983",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "亨利·斯坦纳（Heiri Steiner, 1906—1983）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "亨利·斯坦纳（Heiri Steiner, 1906—1983）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "苏黎世应用艺术学校（任教）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "亨利·斯坦纳（Heiri Steiner, 1906—1983）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名与任教事实",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "斯坦纳与卡奇、威廉姆三人同批回校，构成瑞士设计教育的代际接力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-walter-herdeg-ch24",
+   "title": "沃尔特·哈代格",
+   "description": "1908—1995。凯勒的学生，瑞士平面设计联合会官方杂志《Graphis》的创办者。该刊以刊载各国平面设计新趋势的插图文章，在第二次世界大战后成为世界闻名的杂志。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Herdeg",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "沃尔特·哈代格（Walter Herdeg, 1908—1995）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—1995",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "沃尔特·哈代格（Walter Herdeg, 1908—1995）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "恩斯特·凯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "沃尔特·哈代格（Walter Herdeg, 1908—1995）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "编辑；出版者；平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《Graphis》杂志（创办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "战后成为世界闻名杂志，仅次于德国《Das Plakat》与《Gebrauchsgrafik》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "Graphis 通过出版各国关于平面设计新趋势的插图文章在第二次世界大战后成为世界闻名的杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育细节与《Graphis》的创刊年",
+     "state": "not_found",
+     "scope": "创刊年本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "哈代格把瑞士平面设计变成「可出口的刊物」，这是本章瑞士影响力外溢的第二种渠道（第一种是留学包豪斯）。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-graphis-ch24",
+   "title": "《Graphis》",
+   "description": "瑞士平面设计联合会的官方杂志，由哈代格创办。以出版各国关于平面设计新趋势的插图文章为特色，第二次世界大战后成为世界闻名杂志，本章记其地位仅次于德国《Das Plakat》与《Gebrauchsgrafik》。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Graphis",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "平面设计专业杂志（协会机关刊）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "瑞士平面设计联合会的官方杂志 Graphis"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记创刊年与终刊年",
+     "state": "not_found",
+     "scope": "创刊与终刊本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "瑞士平面设计联合会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "瑞士平面设计联合会的官方杂志 Graphis"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "各国平面设计新趋势的插图文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "Graphis 通过出版各国关于平面设计新趋势的插图文章在第二次世界大战后成为世界闻名的杂志"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "国际平面设计界（战后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "在第二次世界大战后成为世界闻名的杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记刊期、发行量与编辑成员",
+     "state": "not_found",
+     "scope": "刊期与发行本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "在第二次世界大战后成为世界闻名的杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《Graphis》的定位是「各国趋势的插图汇编」，这使瑞士在战后从学习者转为汇总者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-hans-finsler-ch24",
+   "title": "汉斯·芬斯勒",
+   "description": "1891—1972。摄影师，1932 年从德国来到苏黎世，在苏黎世应用艺术学校执教三十余年，开设该校第一门摄影课。新摄影的支持者，作品以对物体及材料的精细特写为特征；另经营商业工作室，为瑞士重要制造商（尤家具与纺织）拍摄产品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Finsler",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "摄影师汉斯·芬斯勒（Hans Finsler, 1891—1972）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1891—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "汉斯·芬斯勒（Hans Finsler, 1891—1972）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "苏黎世应用艺术学校（执教三十余年）；自营商业摄影工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "他于1932年从德国来到苏黎世，并在此执教长达30多年"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影师；摄影教师；商业摄影工作室经营者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "摄影师汉斯·芬斯勒（Hans Finsler, 1891—1972）"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "开设苏黎世应用艺术学校第一门摄影课",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "芬斯勒开设了第一门摄影课，许多后来的平面设计师和摄影师都跟他学习过"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "物体与材料的精细特写；为家具与纺织制造商拍摄产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "为许多瑞士重要制造商拍摄产品，尤其是家具和纺织领域的制造商"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "作为「新摄影」支持者，其特写风格影响后学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "作为新摄影的支持者，他的作品特征是对物体及材料的精细特写"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在德国的执业机构与作品集",
+     "state": "not_found",
+     "scope": "在德经历本章无据",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "他于1932年从德国来到苏黎世"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "芬斯勒把「摄影课」带进瑞士的设计教育，工业广告所需的客观照片由此有了教学来源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-ballmer-neues-bauen-poster-ch24",
+   "title": "《新建筑》（Neues Bauen）海报",
+   "description": "西奥·巴尔莫 1928 年为德国工业同盟巡展（Wanderausstellung des Deutschen Werkbundes）所作海报（图 24.26）。本章把它作为巴尔莫 20 年代后期「大尺幅手绘字体」创作方式的例证——这既是他的主要创作形式，也是其海报设计的主要特征。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《新建筑》（Neues Bauen）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "图24.26：西奥·巴尔莫，《新建筑》（NeuesBauen），海报，1928年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "巡回展览宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "WANDER\nAUSSTELLUNG\nDES DEUTSCHEN\nWERKBUNDES"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "西奥·巴尔莫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "图24.26：西奥·巴尔莫"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "德国工业同盟（Deutscher Werkbund）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "WANDER\nAUSSTELLUNG\nDES DEUTSCHEN\nWERKBUNDES"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "海报，1928年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本；手绘字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "20世纪20年代后期，大尺幅手绘字体是他的主要创作形式，也是其海报设计的主要特征（图24.26）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以大尺幅手绘字体作为画面主体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "大尺幅手绘字体是他的主要创作形式，也是其海报设计的主要特征"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.26（《新建筑》，1928 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "图24.26：西奥·巴尔莫，《新建筑》（NeuesBauen），海报，1928年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展海报，不含巴尔莫为瑞士共产党所作系列海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "当他开始为瑞士共产党创作系列海报时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸、印量与巡展站点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "8. JANUAR BIS\n1. FEBRUAR 1928"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张德语展讯海报，却是瑞士设计师所作——巴尔莫的位置正好在「瑞士—德国」之间。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-typeface-akzidenz-grotesk-ch24",
+   "title": "Akzidenz Grotesk 字体",
+   "description": "瑞士设计师在二三十年代主要依赖的国外字体之一（另一为 Futura）。诺伊堡最钟爱此字体，苏尔寿兄弟广告活动的文本即用它。本章以此说明瑞士虽有强大的印刷业，却在字体设计上依赖外国铸造厂。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Akzidenz Grotesk",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "设计师们更依赖“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "无衬线拉丁字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "设计师们更依赖“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "国外铸造厂出品，被瑞士设计师大量采用于工业广告文本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "他们使用了诺伊堡最爱的Akzidenz Grotesk字体"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记字号与字重）",
+     "state": "not_found",
+     "scope": "字号与字重本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "设计师们更依赖“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "由国外字体铸造厂生产发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述该字体在瑞士的使用，不含其原始设计与铸造史",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者、铸造厂与发行年；详见第 21 章",
+     "state": "not_found",
+     "scope": "设计者与发行年本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "设计师们更依赖“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瑞士平面设计的字体基础是「进口」的，这一事实与本章「印刷业强大」的判断构成有趣的反差。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-typeface-futura-ch24",
+   "title": "Futura 字体",
+   "description": "二三十年代瑞士设计师主要依赖的国外字体之一。本章把它与 Akzidenz Grotesk 并列，作为「瑞士未把重点放在字体设计上」的证据。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Futura",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "设计师们更依赖“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "几何无衬线拉丁字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "作为进口字体被瑞士设计师普遍采用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "而非国内的现代字体设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记字号与字重）",
+     "state": "not_found",
+     "scope": "字号与字重本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "由国外字体铸造厂生产发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "创作于国外铸造厂的字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记其在瑞士的使用地位，不含字体本身的来源史",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Akzidenz Grotesk”或“Futura”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者与发行年；详见第 21 章",
+     "state": "not_found",
+     "scope": "设计者与发行年本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "设计师们更依赖“Akzidenz Grotesk”或“Futura”这些创作于国外铸造厂的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "Futura 与 Akzidenz Grotesk 一同构成瑞士版式的「字体底子」，而两者都不是瑞士的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-imre-reiner-ch24",
+   "title": "伊姆雷·莱内尔",
+   "description": "匈牙利人，20 世纪二三十年代少数为瑞士创造新字体的设计师之一，1931 年从德国来到瑞士。书法与字体设计娴熟，独立为瑞士构成主义运动工作，并在主要应用艺术学校传授方法。字体主要由斯图加特鲍尔铸造厂与伦敦蒙纳公司制作。作品包括 Corvinus（1929—1934）、Gotica（1933）、Matura（1939）、Symphonie（1938）等；因个性独特，相对文本而言更适用于标题与题目。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Imre Reiner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "匈牙利的伊姆雷·莱内尔（Imre Reiner，见第21章）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "匈牙利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "匈牙利的伊姆雷·莱内尔（Imre Reiner，见第21章）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "斯图加特鲍尔（Bauer）铸造厂；伦敦蒙纳（Monotype）公司（字体制作方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师；书法家；教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他在书法艺术及字体设计方面非常熟练"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Corvinus（1929—1934）；Gotica；Symphonie；Matura",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Corvinus”字体设计于1929年到1934年间"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "在主要应用艺术学校传授书法与字体方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "并在主要的应用艺术学校传授有关方法"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "本章称其「不拘一格」，字体彼此极其不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "莱内尔是一位不拘一格的设计师，他的字体设计极其不同"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与赴瑞原因；另见第 21 章",
+     "state": "not_found",
+     "scope": "生卒年本章无据，另见第 21 章",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他在1931年从德国来到瑞士"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莱内尔是本章唯一在「瑞士字体设计贫弱」的判断下被点名的例外，其匈牙利—德国背景正好说明例外从何而来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-typeface-corvinus-ch24",
+   "title": "Corvinus 字体",
+   "description": "莱内尔 1929 至 1934 年间设计的字体，由粗细不同的字母组成，配很细的衬线与很短的上行、下行字符；各版本沿袭 19 世纪现代字体先例的奇特比例。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Corvinus",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Corvinus”字体设计于1929年到1934年间"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "衬线拉丁字体（多字重）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "由粗细不同的字母组成，加上很细的衬线和很短的上行字符及下行字符"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊姆雷·莱内尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Corvinus”字体设计于1929年到1934年间，由粗细不同的字母组成"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1929—1934 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Corvinus”字体设计于1929年到1934年间"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "斯图加特鲍尔（Bauer）铸造厂／伦敦蒙纳（Monotype）公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记字号系列）",
+     "state": "not_found",
+     "scope": "字号系列本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "由粗细不同的字母组成"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "沿用 19 世纪现代字体的奇特比例，以极短的上行与下行字符压缩行距",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "各种版本都沿袭了19世纪现代字体先例的奇特比例"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Corvinus 字体家族，不含莱内尔其他字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Corvinus”字体设计于1929年到1934年间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其字重数量、字号与授权条款",
+     "state": "not_found",
+     "scope": "字重与授权本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "由粗细不同的字母组成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "Corvinus 的「奇特比例」是对 19 世纪先例的自觉引用，说明莱内尔的现代性走的是历史折返路线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-typeface-gotica-ch24",
+   "title": "Gotica 字体",
+   "description": "莱内尔 1933 年设计的字体，为传统黑色字母（哥特体）与现代转角设计的奇异混合。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Gotica",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Gotica”字体（1933），一种传统黑色字母和现代转角设计的奇异混合"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "哥特体与现代转角混合的拉丁字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种传统黑色字母和现代转角设计的奇异混合"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊姆雷·莱内尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Gotica”字体（1933）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Gotica”字体（1933）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "斯图加特鲍尔铸造厂／伦敦蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记字号）",
+     "state": "not_found",
+     "scope": "字号本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Gotica”字体（1933）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把传统哥特字母与现代转角处理并置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种传统黑色字母和现代转角设计的奇异混合"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Gotica 一款",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Gotica”字体（1933）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其字重与用途",
+     "state": "not_found",
+     "scope": "字重与用途本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种传统黑色字母和现代转角设计的奇异混合"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "哥特体在 1933 年的德国是政治符号，莱内尔却把它做成现代混合体——本章只记形式，未及其政治语境。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-typeface-matura-ch24",
+   "title": "Matura 字体",
+   "description": "莱内尔 1939 年设计的字体，由粗线条与略圆形字母组成的「生硬设计」。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Matura",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Matura”（1939），一种由粗线条及略圆形字母组成的生硬设计"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "粗线条圆形拉丁字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种由粗线条及略圆形字母组成的生硬设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊姆雷·莱内尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Matura”（1939）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1939 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Matura”（1939）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "斯图加特鲍尔铸造厂／伦敦蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记字号）",
+     "state": "not_found",
+     "scope": "字号本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Matura”（1939）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以粗线条与略圆字形构成「生硬」的性格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种由粗线条及略圆形字母组成的生硬设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Matura 一款",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Matura”（1939）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其字重与用途",
+     "state": "not_found",
+     "scope": "字重与用途本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种由粗线条及略圆形字母组成的生硬设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「生硬」在本章是描述词而非贬义：它标记的是与流畅书写传统的决裂。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-typeface-symphonie-ch24",
+   "title": "Symphonie 字体",
+   "description": "莱内尔 1938 年设计的字体，本章称其为「一种优美的字体」。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Symphonie",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Symphonie”（1938），一种优美的字体"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "拉丁字体（本章未记类别）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Symphonie”（1938），一种优美的字体"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊姆雷·莱内尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Symphonie”（1938）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1938 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Symphonie”（1938）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "斯图加特鲍尔铸造厂／伦敦蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记字号）",
+     "state": "not_found",
+     "scope": "字号本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Symphonie”（1938）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "本章仅评「优美」，未述具体设计手法",
+     "state": "not_found",
+     "scope": "设计手法本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种优美的字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Symphonie 一款",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "“Symphonie”（1938）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其字重、字形特征与用途",
+     "state": "not_found",
+     "scope": "字形与用途本章无据",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "一种优美的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章对 Symphonie 只留下一句「优美」，是本章里信息量最低却最能说明作者判断的一句。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-dora-hauth-ch24",
+   "title": "多拉·豪特",
+   "description": "1874—1957。画家，20 世纪 20 年代的海报展现社会图景，如酗酒之风与妇女投票权问题。本章将其列为二三十年代少数活跃的女性平面设计师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dora Hauth",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "多拉·豪特（Dora Hauth, 1874—1957）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1874—1957",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "多拉·豪特（Dora Hauth, 1874—1957）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "多拉·豪特（Dora Hauth, 1874—1957）是一位画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "保护年轻人与弱者／妇女投票权海报（1920）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "图 24.27：多拉·豪特，《为保护年轻人和弱者，给女性权利投票》（To Protect the Young and the Weak, Yes to Women's Right to Vote），海报，1920 年。"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其海报「展现了某些社会图景」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "她20世纪20年代的海报展现了某些社会图景，如酗酒之风和妇女的投票权问题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "多拉·豪特（Dora Hauth, 1874—1957）是一位画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "豪特以社会议题（酗酒、妇女投票权）进入设计史，本章把她放在「少数活跃女性」的框架下陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-hauth-suffrage-poster-ch24",
+   "title": "《为保护年轻人和弱者，给女性权利投票》海报",
+   "description": "多拉·豪特 1920 年所作海报（图 24.27），以德文标语「Zum Schutz der Jugend u der Schwachen」与「FRAUENWAHLRECHT JA」并置，把保护弱者与妇女投票权连为同一诉求。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《为保护年轻人和弱者，给女性权利投票》（To Protect the Young and the Weak, Yes to Women's Right to Vote）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "图 24.27：多拉·豪特，《为保护年轻人和弱者，给女性权利投票》（To Protect the Young and the Weak, Yes to Women's Right to Vote），海报，1920 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "政治宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "多拉·豪特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "图 24.27：多拉·豪特"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1920 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以两句标语并置，把「保护弱者」与「妇女投票权」构成同一诉求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "Zum SCHUTZ der JUGEND u der SCHWACHEN"
+      },
+      {
+       "block": "S0293",
+       "quote": "FRAUENWAHLRECHT JA"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "妇女投票权宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "如酗酒之风和妇女的投票权问题"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.27",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "图 24.27：多拉·豪特"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该投票权海报，不含豪特其他社会题材海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记委托团体、印量与张贴场合",
+     "state": "not_found",
+     "scope": "委托与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "海报，1920 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两句标语的并置是这张海报的全部论证结构：把妇女权利包装为对弱者的保护。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frida-allenbach-meier-ch24",
+   "title": "弗里达·阿伦巴赫·梅尔",
+   "description": "1907—2002。在伯尔尼工作，为巴塞尔与苏黎世两大中心之外少数采用新设计取向的设计师之一。其瑞士邮局外部标识竞赛方案以小写无衬线字体为特点，赢得竞争。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frida Allenbach-Meier",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "弗里达·阿伦巴赫·梅尔（Frida Allenbach-Meier, 1907—2002）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—2002",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "弗里达·阿伦巴赫·梅尔（Frida Allenbach-Meier, 1907—2002）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "本章记其在伯尔尼工作（未记出生地）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "在伯尔尼工作的弗里达·阿伦巴赫·梅尔（Frida Allenbach-Meier, 1907—2002）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "是巴塞尔和苏黎世这两个中心地区之外少数几个采用新设计取向的设计师之一"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "瑞士邮局外部标识方案（1993 年赢得竞争）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "1993年，她用一个大胆的设想赢得了瑞士邮局外部标识的竞争"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其为两大中心之外少见的现代取向实践者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "是巴塞尔和苏黎世这两个中心地区之外少数几个采用新设计取向的设计师之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与方案实施情况",
+     "state": "not_found",
+     "scope": "教育与实施本章无据",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "小写的无衬线字体是该方案的特点"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「中心之外」是本章的一个地理判断：现代取向在瑞士并非只发生在苏黎世与巴塞尔。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-helene-haasbauer-wallrath-ch24",
+   "title": "海琳·哈斯鲍尔-瓦拉斯",
+   "description": "1885—1968。海报艺术家，曾在巴塞尔应用艺术学校短暂授课，采用现代风格创作。最著名作品是为 1930 年苏黎世应用艺术博物馆「实用厨房」展览所作海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Helene Haasbauer-Wallrath",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "海琳·哈斯鲍尔-瓦拉斯（Helene Haasbauer-Wallrath, 1885—1968）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "海琳·哈斯鲍尔-瓦拉斯（Helene Haasbauer-Wallrath, 1885—1968）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "巴塞尔应用艺术学校（短期授课）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "曾在巴塞尔应用艺术学校短暂授课"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家；短期授课教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "海琳·哈斯鲍尔-瓦拉斯（Helene Haasbauer-Wallrath, 1885—1968）是一 位海报艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「实用厨房」展览海报（1930）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "她最著名的作品是为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其采用现代风格创作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "也采用现代风格创作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "曾在巴塞尔应用艺术学校短暂授课"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「短暂授课」与「最著名的作品是一件展览海报」——本章给她的记录极简，却很具体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-practical-kitchen-poster-ch24",
+   "title": "「实用厨房」展览海报",
+   "description": "海琳·哈斯鲍尔-瓦拉斯为 1930 年苏黎世应用艺术博物馆「实用厨房」（The Practical Kitchen）展览所作海报，是其最著名的作品，属现代风格取向。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "「实用厨房」（The Practical Kitchen）展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "“实用厨房”（The Practical Kitchen）展览创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "海琳·哈斯鲍尔-瓦拉斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "她最著名的作品是为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "苏黎世应用艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "展览创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "本章仅记其属现代风格，未述画面手法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "也采用现代风格创作"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展海报，不含哈斯鲍尔-瓦拉斯其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "她最著名的作品是为1930年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸、印量与图像内容",
+     "state": "not_found",
+     "scope": "尺寸与图像本章无据",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "“实用厨房”（The Practical Kitchen）展览创作的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「实用厨房」是本章唯一以家务为主题的展览海报，与同期荷兰的「荷兰式厨房」构成跨章呼应。",
+   "questions": ""
+  }
+ ]
+}

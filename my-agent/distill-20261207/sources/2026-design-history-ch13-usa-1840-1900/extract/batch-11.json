@@ -1,0 +1,1389 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-chromo-civilization-ch13",
+   "title": "戈德金的\"多彩文明\"批评",
+   "description": "戈德金1874年造\"多彩文明\"一词描述美国文化的没落，词源为彩色平版印刷；他认为印刷图像尤其美术图像的批量生产标示着社会堕落。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "批量彩色印刷图像的流行被视为文化堕落的标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civilization）这个词，描述美国文化的没落。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "劳伦斯·戈德金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "印刷图像尤其美术图像的生产标示社会堕落",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "对于戈德金来说，印刷图像的生产，尤其是美术图像的生产，在标示着社会的堕落。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "彩色平版印刷使批量彩色图像成为可能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "这是一种批量生产的彩色印刷，因平版印刷术而成为可能。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章视其为误判：图像散播恰是19世纪后半期美国社会的重大转变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "戈德金对文字和图像的散播提出异议，但这却标志着19世纪后半期美国社会一项重大转变。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该词与批评立场，不记戈德金其他社论",
+     "state": "inferred",
+     "basis": "来源只作一句引述",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "在1874年的一篇文章里"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "戈德金的批评是本章\"图像民主化\"叙事的反面声音，用来衬托印刷技术带来的结构性变化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "context",
+   "id": "person-godkin-ch13",
+   "title": "劳伦斯·戈德金",
+   "description": "《民族报》编辑，1874年撰文创造\"多彩文明\"一词批评美国文化的没落与批量印刷图像的流行。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lawrence Godkin（劳伦斯·戈德金）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "杂志编辑；文化批评者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "《民族报》（The Nation）编辑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1874年论\"多彩文明\"的文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "在1874年的一篇文章里"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其该篇评论，不记其政治著作",
+     "state": "inferred",
+     "basis": "来源只此一句",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-literacy-white-collar-ch13",
+   "title": "识字率、白领阶层与大众文化的形成",
+   "description": "制造业发展伴随公共教育扩张与城市增长，受教育人口增加促生新的白领阶层；生产由家庭与小厂移向大企业，需要识字文员与行政雇员，城市生活的复杂性使识字成为必需。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "大众文化以识字人口、白领阶层与城市生活为前提",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "制造业新的发展伴随着公共教育的扩张和城市的增长。"
+      },
+      {
+       "block": "S0243",
+       "quote": "受教育人口在增加，促生了新的白领阶层的形成。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "大企业需要识字的文员与有管理能力的雇员；城市环境复杂使识字成为必需",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "这就要有一个有文化的文员和职员的阶层"
+      },
+      {
+       "block": "S0243",
+       "quote": "有文化对于城市居民而言是必不可少的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "信息吸取成为日常生活的组成部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "吸取信息已逐渐成为其日常生活的一部分"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "新的传播手段对大众文化的产生至关重要",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "而新的传播手段对于大众文化的产生至关重要。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记识字与阶层条件，不记教育统计",
+     "state": "inferred",
+     "basis": "来源只作条件说明",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "受教育人口在增加"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条把印刷技术与读者结构连起来，解释了为何美国的图像产业在19世纪后半期爆发。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-mergenthaler-ch13",
+   "title": "渥特玛·马金撒勒",
+   "description": "整行铸排机发明者，1866年完成发明，将铜制铸模与快干金属合金贴合以生产金属字符，并采用打字机键盘操作排字。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ottmar Mergenthaler（1854—1899年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机械发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "整行铸排机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "在1866年发明了整行铸排机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其整行铸排机，不记其公司经营",
+     "state": "inferred",
+     "basis": "来源只作发明叙述",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "以机器排字取代了手工排字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "整行铸排机是本章\"排字工序提速\"的第一台关键机器，直接支撑了日报与杂志的扩张。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-linotype-ch13",
+   "title": "整行铸排机",
+   "description": "1866年发明的机器排字设备，以铜制铸模与熔化快干金属合金贴合生产金属字符，采用打字机键盘激活铸模，把字符分布于文章各行，使印刷工序大幅提速。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "整行铸排机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "在1866年发明了整行铸排机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "排字机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "以机器排字取代了手工排字"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "渥特玛·马金撒勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1866年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "在1866年发明了整行铸排机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铜制铸模；快干金属合金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "马金撒勒将铜制铸模与熔化了的快干金属合金贴合在一起"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "打字机式键盘激活铸模，一次排一行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "整行铸排机的操作员一次排一行字"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以机器排字取代手工排字，大幅提速",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "从而使得印刷工序大幅提速"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记整行铸排机这一机型，不记各代改进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "在1866年发明了整行铸排机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记原理与效果，不记机械参数",
+     "state": "inferred",
+     "basis": "来源只作原理描述",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "马金撒勒将铜制铸模与熔化了的快干金属合金贴合在一起"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-lanston-ch13",
+   "title": "托尔伯·蓝斯顿",
+   "description": "英国人，1885年获自动铸字机专利；该机可像打字机一样排出单个字符版面，键盘更大，可用四种字体。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Tolbert Lanston（1844—1913年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机械发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "自动铸字机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "于1885获得此项发明的专利"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其自动铸字机专利，不记其生平",
+     "state": "inferred",
+     "basis": "来源只此一句",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "于1885获得此项发明的专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-monotype-ch13",
+   "title": "自动铸字机",
+   "description": "1885年获专利的排字设备，可像打字机一样排出单个字符版面，键盘更大可用四种字体；比整行铸排机用途更多但速度更慢，更适于含数学方程式与化学公式的复杂版面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "自动铸字机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "而效率更高的自动铸字机可以像打字机一样做出单个字符的版面"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "排字机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "而效率更高的自动铸字机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "托尔伯·蓝斯顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885年获专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "于1885获得此项发明的专利"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "可以像打字机一样做出单个字符的版面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以更大键盘支持四种字体，适应复杂版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "这种机器有更大的键盘，使得操作员可以用四种字体，而不仅仅是一种。"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "与整行铸排机分工：用途更广但速度更慢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "尽管自动铸字机比整行铸排机的用途更多，它的速度却更慢"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记自动铸字机这一机型，不记其各代改进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "而效率更高的自动铸字机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记功能、专利与适用版面，不记机械参数",
+     "state": "inferred",
+     "basis": "来源只作功能比较",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "它更适于复杂的版面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-three-reproduction-methods-ch13",
+   "title": "木版、钢版与石版三种复制方法的分工",
+   "description": "木版印刷用于报纸、期刊与书籍；钢版印刷用于印钞与股票等官方文件；石版印刷用于大众印刷品、商业名片、招贴以及书籍杂志封面与插图；此格局直到网版照片印刷出现才改变。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "三种复制方法按用途分工，直到网版印刷出现才改变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "大众性图像复制的主要方法一直是木版印刷、钢版印刷以及石版印刷这三种，直到发明了批量化的照片印刷的网版情况才有所改变。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "木版用于报刊书籍；钢版用于官方文件；石版用于大众印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "木版印刷主要用于报纸、期刊和书籍；钢版印刷主要用于印钞和股票之类的官方文件；而石版印刷主要用于大众性印刷品、商业名片、招贴以及专门用途的书籍和杂志的封面和插图。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪美国印刷业的技术格局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "大众性图像复制的主要方法一直是木版印刷、钢版印刷以及石版印刷这三种"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记三种方法的分工，不记各自工艺细节",
+     "state": "inferred",
+     "basis": "来源只作分工说明",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "木版印刷主要用于报纸、期刊和书籍"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条分工表是理解本章印刷部分的地图：不同媒介选择不同复制技术，决定了各自的视觉语言。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-alexander-anderson-ch13",
+   "title": "亚历山大·安德森",
+   "description": "美国木版印刷的第一个推广者，1804年为印制美国版比尤伊克《四足动物通史》复制200多张木版并制作100多种补白花饰，一生为木版印刷领域翘楚。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alexander Anderson（1775—1870年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "亚历山大·安德森（Alexander Anderson, 1775—1870年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "木版雕刻师；插图师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "其在美国的第一个推广者是亚历山大·安德森"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "美国版《四足动物通史》木版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "为在1804年印制美国版的比尤伊克（Bewick）《四足动物通史》（General History of Quadrupeds）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其木版推广与代表作，不记作品全目",
+     "state": "inferred",
+     "basis": "来源只作成就概述",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "安德森一生都是木版印刷领域的翘楚"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "安德森把英国木刻传统移植到美国，是本章美国图像产业的技术起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "context",
+   "id": "procedure-wood-engraving-us-ch13",
+   "title": "美国木刻业的扩张与邮购目录插图",
+   "description": "安德森的学生把木刻技术传到各城市；1870年美国约有400名专业木刻师，多服务于大发行量杂志与产品目录；蒙哥马利-沃德1875年首次将木刻插图纳入目录，80年代目录已近4,000种产品。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "木刻插图的分工化生产与邮购目录应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "安德森的几名学生将木刻技术传播到各个城市。"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "为杂志与邮购目录提供大批量插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "其中许多都在做发行量很大的杂志。"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "艺术家的线描；凸木板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "线描转版；雕刻；印刷；用于目录与杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "其他的在做产品目录中的插图"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "1870年美国约400名专业木刻师；近4,000种产品的目录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "到了1870年，美国大约有400名专业木刻师"
+      },
+      {
+       "block": "S0248",
+       "quote": "到了80年代，该目录已经有将近4,000种产品了。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记木刻业规模与目录应用，不记各厂产量",
+     "state": "inferred",
+     "basis": "来源只作规模说明",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "到了1870年，美国大约有400名专业木刻师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "邮购目录把木刻插图变成销售工具，是本章\"图像为商业服务\"的第一条完整链条。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-currier-ives-ch13",
+   "title": "柯里尔和艾伍兹公司",
+   "description": "美国早期平版印刷名厂，1834年柯里尔在纽约创业，1857年与艾伍兹合伙；主要生产黑白版画再由妇女手工染色，出版7,000多幅平版印刷品，成为19世纪美国社会生活的百科全书。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Currier and Ives（柯里尔和艾伍兹公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "早期平版印刷公司中的佼佼者是柯里尔和艾伍兹公司（Currier and Ives）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1834年创业；1857年合伙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "纳撒尼尔·柯里尔（Nathaniel Currier, 1813—1888年）于1834年在纽约创业，而后在1857年与詹姆斯·艾伍兹（James Ives, 1824—1895年）合伙。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "于1834年在纽约创业"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "纳撒尼尔·柯里尔；詹姆斯·艾伍兹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "而后在1857年与詹姆斯·艾伍兹（James Ives, 1824—1895年）合伙"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "黑白版画与手工染色版画；名画复制、风俗画、新闻传单、城景与交通图册",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "这些图像林林总总，包括一些名画的复制，富于乡情的风俗画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办、产品与市场地位，不记全部图目",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "柯里尔和艾伍兹出版了7,000多幅平版印刷品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "柯里尔和艾伍兹证明廉价图像可以取代客厅墙上的原作，是本章\"图像民主化\"的商业证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fanny-palmer-ch13",
+   "title": "凡尼·帕尔莫",
+   "description": "英国女性石版画原画作者，为柯里尔和艾伍兹画过200多幅石版画原画，题材涵盖城景、狩猎场面与火车等。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fanny Palmer（1812—1876年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "凡尼·帕尔莫（Fanny Palmer, 1812—1876年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "石版画原画作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "帕尔莫是一位英国女性，她画过200多幅石版画的原画。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "柯里尔和艾伍兹的城景、狩猎与火车石版画原画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "她所画过的场景涵盖了柯里尔和艾伍兹所出版的各类版 画，如城景、狩猎场面、火车等（图13.18）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其为柯里尔和艾伍兹所作的画稿，不记其生平",
+     "state": "inferred",
+     "basis": "来源只作身份与数量",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "帕尔莫是一位英国女性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "帕尔莫是本章印刷业中少数被点名的女性原画作者，与手工染色女工共同构成图像产业的女性劳动层。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-chromolithography-ch13",
+   "title": "平版套色印刷术",
+   "description": "1837年后出现的彩色平版工序，一幅彩色印刷品至少需三块石板或锌板，多者十余块甚至三四十块以获得色彩渐变；锌板与1846年轮转印刷机使规模化生产在经济上可行。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "多版套印的彩色平版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "有了彩色印刷，即一种称作平版套色印刷术的工序。"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "以多版套印获得色彩渐变，接近所复制的绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "才能获得色彩渐变，以接近其所复制的绘画作品"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "石板或锌板；分色图样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "一幅彩色平版印刷品至少需要三块不同的石板或锌板"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "分版；逐版套印；获得渐变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "有的甚至超过十块，还有些时候要用三十或四十块"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "彩色平版印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "使得彩色平版印刷品的规模化生产在经济上成为可能"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记工序原理与版数，不记油墨配方",
+     "state": "inferred",
+     "basis": "来源只作技术说明",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "在技术上，一幅彩色平版印刷品至少需要三块不同的石板或锌板"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "套色石版是本章彩色图像产业的技术核心，其成本结构决定了海报与卡片的价格带。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-louis-prang-ch13",
+   "title": "路易斯·普朗",
+   "description": "德国移民，1860年在波士顿创建L.普朗公司，出版美术复制品并专长内战场景与地图；生产印有花卉、动物、儿童与鸟类的\"小纸片\"，并开发节日卡片序列使之在美国流行。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis Prang（1824—1909年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "路易斯·普朗（Louis Prang, 1824—1909年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷企业家；平版印刷商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang and Company）。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"小纸片\"；节日卡片序列；内战场景与地图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "他还生产小型成套卡片，上面印有精炼的花卉、动物、儿童和鸟类图样。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其企业与产品线，不记其艺术教育赞助",
+     "state": "inferred",
+     "basis": "来源只作商业评述",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "普朗满脑子都是商业意识"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "普朗把印刷品做成可收集、可送礼的节庆商品，是本章\"设计驱动消费\"的早期样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-prang-cards-ch13",
+   "title": "普朗\"小纸片\"",
+   "description": "印有精炼花卉、动物、儿童与鸟类图样的小型成套卡片，被大众搜集，成为19世纪大众文化的主要工艺品之一；普朗并开发圣诞、复活节、情人节、生日与新年等节日卡片序列。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "\"小纸片\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "它们被称作“小纸片”，大家都搜集它们"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "彩色印刷卡片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "他还生产小型成套卡片"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "L.普朗公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang and Company）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "彩色平版印刷纸卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "上面印有精炼的花卉、动物、儿童和鸟类图样"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以成套收集与节庆主题驱动重复购买",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "他开发了一个重大节日的卡片生产序列"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "圣诞节、复活节、情人节、生日与新年卡片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "如圣诞节、复活节、情人节、生日和新年等"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记普朗\"小纸片\"与节日卡片这一产品线，不记单张图样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "它们被称作“小纸片”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记产品形态与市场效果，不记印量",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "以至于成为19世纪大众文化的主要工艺品之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-grafton-brown-ch13",
+   "title": "格拉夫顿·泰勒·布朗",
+   "description": "非裔美国平版印刷商，父母为宾夕法尼亚获自由的奴隶；1867年在西海岸建立G.T.布朗公司，为基克尔工作的第一位黑人职业画家，作品含商业单据、股票、标签、乐谱与采矿地图。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Grafton Tyler Brown（1841—1918年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "格拉夫顿·泰勒·布朗（Grafton Tyler Brown, 1841—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平版印刷商；画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "在1867年建立了自己的平版印刷公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《圣马特奥县历史图册》；商业单据与地图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他最为雄心勃勃的项目是《圣马特奥县历史图册》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其公司与主要业务，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作身份与业务",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他是一位黑人，父母是宾夕法尼亚获得自由的奴隶。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布朗是本章印刷业中唯一被点名的非裔企业主，与刻版业\"鲜有黑人画家参与\"的判断形成对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-halftone-ch13",
+   "title": "网版印刷工序",
+   "description": "以照相凸版术与照相浮雕技术把图样转制为金属印版；1878年艾夫斯开发第一个实用网版工序，1880年《纽约每日画报》印出第一张黑白照片，以大小不同的点营造色调。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "以网点分解图像的照片凸版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "一系列发明使得照片的凸版印刷成为可能"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "把连续调照片转为可印刷的网点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "这张照片将图像分解成为大大小小的点，以营造色调"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "照相凸版；金属印刷版；蚀刻玻璃屏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "这促进了图样向金属印刷版的复转"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "照相制版；网屏分解；金属版印刷；蚀刻玻璃屏改进品质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "接着，蚀刻玻璃屏的引入又改进了网版印刷的品质。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "1878年首个实用网版工序；1880年首张网版黑白照片；1881年首张全彩图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "1878年，弗里德里克·艾夫斯（Frederic Ives, 1856—1937年）开发出第一个实用性网版工序"
+      },
+      {
+       "block": "S0262",
+       "quote": "而《纽约每日画报》（New York Daily Graphic）又于1880年用网版印刷出第一张黑白照片"
+      },
+      {
+       "block": "S0262",
+       "quote": "第一张出自照相软片的全彩图像是在1881年印出的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记网版工序的形成与首例，不记胶印发展",
+     "state": "inferred",
+     "basis": "来源只作工序叙述",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "一系列发明使得照片的凸版印刷成为可能"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "网版工序终结了木刻师与平版技师的职业，是本章\"技术替代手艺\"的最彻底案例。",
+   "questions": ""
+  }
+ ]
+}

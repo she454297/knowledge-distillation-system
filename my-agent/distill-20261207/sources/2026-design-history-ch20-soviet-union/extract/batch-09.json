@@ -1,0 +1,2498 @@
+{
+ "doc_id": "2026-design-history-ch20-soviet-union",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-russian-publishing-base-ch20",
+   "title": "俄国出版业的既有基础与革命后的继承",
+   "description": "虽俄国文盲众多，但它在第一次世界大战初期是位居德国之后书籍年出版量第二大的国家。十月革命后不久，尽管战争引起的经济问题导致纸张极度短缺与印刷机备用配件不足，接管政权的布尔什维克仍从这套完善的印刷与配置体系中获益良多。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "革命继承的是一套成熟的印刷体系，而非从零建设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "接管政权的布尔什维克还是从这完善的印刷和配置体系中获益良多"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "战前书籍年出版量位居世界第二，构成后续宣传与出版的产能基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "但是它在第一次世界大战初期是位居德国之后的书籍年出版量第二大的国家"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "布尔什维克政权（继承方）；既有印刷与出版机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "接管政权的布尔什维克"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "第一次世界大战初期至十月革命后不久",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "在第一次世界大战初期"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "书籍出版量；印刷体系；纸张短缺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "纸张极度短缺和印刷机备用配件不足"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "文盲众多但出版产能高，二者并存",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "虽然俄国有大量的文盲"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "产能基础使内战后的宣传与出版得以迅速铺开",
+     "state": "inferred",
+     "basis": "由\"获益良多\"推知",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "还是从这完善的印刷和配置体系中获益良多"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "戈斯达特出版社的国营出版体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "1919年，政府建立了国营出版社——戈斯达特出版社"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "纸张与配件短缺构成实际约束",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "导致了纸张极度短缺和印刷机备用配件不足"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体印数与印刷厂数量",
+     "state": "not_found",
+     "scope": "印数与厂数本章无据",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "是位居德国之后的书籍年出版量第二大的国家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "文盲最多的国家之一，同时是出书第二多的国家——这两件事并不矛盾。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-gosizdat-ch20",
+   "title": "戈斯达特出版社（Gosizdat）",
+   "description": "1919年政府建立的国营出版社，最终接管了大部分此前由私人公司控制的出版业务。它成立了负责宣传、技术与教育的部门，重版很多文学经典，并着手培养新生代作家。20世纪20年代它对小说家限制很少，因此大量文学流派与创作手法繁荣；全国识字率也惊人增长，1920至1940年间识字成年人总数达到五千万。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "戈斯达特出版社（Gosizdat）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "政府建立了国营出版社——戈斯达特出版社"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "1919年，政府建立了国营出版社——戈斯达特出版社"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "国营",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "政府建立了国营出版社"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "文学经典重版；宣传、技术与教育类出版物；教科书与宣传册",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "戈斯达特出版社成立了负责宣传、技术和教育的部门"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "苏联（本章未记社址）",
+     "state": "not_found",
+     "scope": "社址本章无据",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "国营出版社——戈斯达特出版社"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "接管大部分原由私人公司控制的出版业务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "它最终接管了大部分之前由私人公司控制的出版业务"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "本章未记社长（其经理曾发现小型德国打印机可打俄式字体）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "戈斯达特出版社的经理发现用一种小型德国打印机能够打出一系列俄式字体"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "本章未记其后改组（另有州立出版社德特吉茨的儿童出版部设立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "这本杂志促成了1925年州立出版社——德特吉茨（Detgiz）儿童出版部的设立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其年出书量与编辑编制",
+     "state": "not_found",
+     "scope": "出书量与编制本章无据",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "它最终接管了大部分之前由私人公司控制的出版业务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它一边重印经典，一边培养新作家——1920年代苏联文学的繁荣是它放出来的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-literacy-growth-ch20",
+   "title": "1920—1940 年识字成年人达五千万",
+   "description": "戈斯达特出版社在20世纪20年代对小说家施加的限制很少，使这一时期大量文学流派与创作手法繁荣发展；同时全国识字率发生惊人增长，1920至1940年间识字的成年人总数达到五千万。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "出版宽松与识字率激增在同一时期发生，互为条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "全国的识字率也发生了惊人的增长"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "1920—1940 年间识字成年人总数达五千万",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "在1920年至1940年间识字的成年人总数达到了五千万"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "戈斯达特出版社与教育机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "戈斯达特出版社对小说家们施加的限制很少"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1920—1940 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "在1920年至1940年间"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "识字率；文学流派；创作手法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "从而使得这一时期大量文学流派和创作手法繁荣发展"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此前文盲大量存在，出版与教育的扩张同步进行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "虽然俄国有大量的文盲"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "读者数量的扩张支撑了文学形式的多样化",
+     "state": "inferred",
+     "basis": "由两事并置推知互为条件，原文未作因果断言",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "使得这一时期大量文学流派和创作手法繁荣发展"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "扫盲运动；书籍与杂志的大量印行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "全国的识字率也发生了惊人的增长"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "为此后先锋派书籍设计提供了实际读者群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "识字的成年人总数达到了五千万"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给识字率的具体百分比与年度曲线",
+     "state": "not_found",
+     "scope": "百分比与曲线本章无据",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "识字的成年人总数达到了五千万"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "五千万新读者——这就是1920年代苏联设计师真正的市场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-russian-typography-gap-ch20",
+   "title": "俄语排版的空白与\"封面当海报\"的补偿",
+   "description": "沙俄时期书籍产量虽大，但俄语排版尚未取得什么成果。俄国人错过了曾显著影响欧美设计风格的工艺美术运动，因此布尔什维克沿用了一批毫无吸引力的平庸字体。戈斯达特出版社只能把出版书籍的亮点放在封面上，让封面作为迷你海报告诉读者书中的内容。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "排版传统缺失，使封面被迫承担全部视觉传达功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "戈斯达特出版社只能把出版书籍的亮点放在封面上"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "让封面作为迷你海报，告诉读者书中的内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "让封面作为迷你海报告诉读者书中的内容"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "戈斯达特出版社；沿用旧字体的布尔什维克出版体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "布尔什维克人沿用了一批毫无吸引力的平庸字体"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "沙俄时期至革命后初期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "虽然沙俄时期书籍的产量很大，但俄语排版尚未取得什么成果"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "排版；工艺美术运动；平庸字体；迷你海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "俄语排版尚未取得什么成果"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "俄国错过了工艺美术运动，字体与版式未经历现代化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "俄国人错过了曾经显著影响过欧美设计风格的工艺美术（Arts and Crafts）运动"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "排版缺位使设计力量集中到封面这一平面上",
+     "state": "inferred",
+     "basis": "由\"只能\"的措辞推知",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "只能把出版书籍的亮点放在封面上"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "封面作为内容提要的图解；此后罗德琴科等人的封面实验",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "罗德琴科将书籍期刊的封面定义成以宣传书中内容 为目的的海报"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "封面中心主义成为苏联书籍设计的特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "罗德琴科的设计风格重视出版物的封面"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"毫无吸引力\"\"平庸\"直陈其字体状况",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "毫无吸引力的平庸字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体字体名称与铸造情况",
+     "state": "not_found",
+     "scope": "字体名称本章无据",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "沿用了一批毫无吸引力的平庸字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "排版一片空白，于是封面承担了全部——这就是苏联书籍设计为什么从封面开始。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cover-as-poster-ch20",
+   "title": "封面即海报：罗德琴科的出版设计观",
+   "description": "尽管戈斯达特大部分出版物（尤其教科书与宣传册）画面保守，先锋派仍创作出强烈挑战书籍杂志传统面貌的设计。在纺织品、剧院场景与电影海报中，构成主义美学占据中心地位；罗德琴科尤其把书籍期刊封面定义成以宣传书中内容为目的的海报，他或许是第一个考虑出版物主题间视觉连续性的苏联设计师。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "封面不是包装，而是以宣传书中内容为目的的海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "罗德琴科将书籍期刊的封面定义成以宣传书中内容 为目的的海报"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "把封面当作可独立传播的宣传画来处理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "将书籍期刊的封面定义成以宣传书中内容 为目的的海报"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亚历山大·罗德琴科；其他构成主义书籍设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "先锋派们还是创作出了强烈挑战以往书籍杂志传统面貌的设计"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "其出版设计系列展开之时（本章未记具体年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "特别是罗德琴科将书籍期刊的封面定义成"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "封面；海报；视觉连续性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "他或许是第一个考虑出版物从一个主题到另一个主题视觉连续性的苏联设计师"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国营出版大部分画面保守，先锋派只能从封面等处突破",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "大部分出版物特别是很多教科书和宣传册子在画面上都比较保守"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "视觉连续性使同一出版社的不同出版物形成可识别的系列",
+     "state": "inferred",
+     "basis": "由\"视觉连续性\"的表述推知",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "考虑出版物从一个主题到另一个主题视觉连续性"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《电影》（Kino-fot）封面；《左派艺术》（Lef）封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志《电影》（Kino-fot）中"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "封面中心主义延续到《新左派艺术》时期的摄影封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章用\"或许是第一个\"限定其首创性",
+     "state": "disputed",
+     "conflict": "\"或许是第一个\"为推测性判断，本章未给出比对依据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "他或许是第一个考虑出版物从一个主题到另一个主题视觉连续性的苏联设计师"
+      },
+      {
+       "block": "S0151",
+       "quote": "特别是罗德琴科将书籍期刊的封面定义成以宣传书中内容 为目的的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其封面设计的完整书目",
+     "state": "not_found",
+     "scope": "完整书目本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "罗德琴科将书籍期刊的封面定义成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"封面是海报\"——一句话把书变成了可张贴的物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-kino-fot-ch20",
+   "title": "《电影》（Kino-fot）",
+   "description": "构成主义电影杂志，由罗德琴科设计。其封面用加粗字体强调标题，并把放大的版号数作为重要的设计元素。该刊前任编辑阿列克谢·甘后来为《当代建筑》沿用相似手法。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Kino-fot",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志《电影》（Kino-fot）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "journal（电影杂志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "罗德琴科（封面设计）；阿列克谢·甘（前任编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "《电影》的前任编辑阿列克谢·甘（Alexei Gan）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起止年",
+     "state": "not_found",
+     "scope": "起止年本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志《电影》（Kino-fot）"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记出版地）",
+     "state": "not_found",
+     "scope": "出版地本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志《电影》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "电影相关文章；封面以粗体标题与放大版号数为设计元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "他设计了一种用加粗字体强调标题的封面，并且还把放大的版号数作为重要的设计元素"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面以字体为主体，非图片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "用加粗字体强调标题的封面"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "构成主义立场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与印量",
+     "state": "not_found",
+     "scope": "期数与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "构成主义电影杂志《电影》（Kino-fot）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把期号放大成图形——这是把杂志的序列性直接做进封面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-lef-ch20",
+   "title": "《左派艺术》（Lef）",
+   "description": "马雅可夫斯基任主编的文化杂志，1923年由罗德琴科担任艺术总监。在实行新经济政策时期的所有文学与艺术流派中，该刊极力坚持把前卫激进的观点在文学与日常物品的设计中付诸实践。1925年停办，马雅可夫斯基改任《新左派艺术》（Novyi Lef）编辑。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Lef；后为 Novyi Lef",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "文化杂志《左派艺术》（Lef）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "journal（文化与艺术杂志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "文化杂志《左派艺术》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "马雅可夫斯基（主编）；罗德琴科（艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "1923年，他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》（Lef）的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年起；1925 年停办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "1925年《左派艺术》停办"
+      },
+      {
+       "block": "S0151",
+       "quote": "1923年，他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》（Lef）的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记出版地）",
+     "state": "not_found",
+     "scope": "出版地本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "文化杂志《左派艺术》（Lef）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "文学与日常物品设计的前卫主张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "坚持前卫激进观点在日常物品设计中的实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "《左派艺术》极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "文学与艺术界读者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "期的所有文学和艺术流派中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与印量",
+     "state": "not_found",
+     "scope": "期数与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "文化杂志《左派艺术》（Lef）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份把\"日常物品设计\"写进文学纲领的杂志——这只有苏联才有。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-rodchenko-lef-cover-ch20",
+   "title": "罗德琴科的《左派艺术》封面手法",
+   "description": "罗德琴科用扩大的方形字母作为《左派艺术》封面图案；色彩选用对比鲜明的组合——黑色与红色、黑色与橙色、红色与蓝色。杂志封面看起来更像小海报，此举是为了用更活跃的媒介设计方式扩大杂志的视觉冲击（图20.15）。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以扩大方形字母与强对比双色，把杂志封面做成小海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "黑白红橙蓝之间的强对比双色组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "他选用了对比鲜明的颜色——黑色和红色、黑色和橙色、红色和蓝色"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "罗德琴科用扩大的方形字母"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1923 年起的《左派艺术》各期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "1923年，他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》（Lef）的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "方形字母；对比色；小海报；视觉冲击",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "杂志的封面看起来更像小海报"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "刊物坚持前卫立场，封面须与之匹配",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "《左派艺术》极力坚持将前卫激进的观点"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "扩大字母使封面在报摊上可远距离识别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "此举是为了使用更活跃的媒介设计方式扩大杂志的视觉冲击"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《左派艺术》各期封面；后被《当代建筑》沿用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》（CA: Contemporary Architecture）设计了封面"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "形成可复制的\"字体封面\"范式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "《电影》的前任编辑阿列克谢·甘（Alexei Gan）在1927年采用了相似的手法"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各期封面的具体排字方案",
+     "state": "not_found",
+     "scope": "排字方案本章无据",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "放大的方字母＋红黑两色——这套公式后来被无数封面抄了半个世纪。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-ca-ch20",
+   "title": "《当代建筑》（CA: Contemporary Architecture）",
+   "description": "构成主义建筑杂志，1927年由《电影》前任编辑阿列克谢·甘采用与罗德琴科《左派艺术》封面相似的手法设计封面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "CA: Contemporary Architecture",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "构成主义建筑杂志《当代建筑》（CA: Contemporary Architecture）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "journal（建筑杂志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "构成主义建筑杂志"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "阿列克谢·甘（封面设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "《电影》的前任编辑阿列克谢·甘（Alexei Gan）在1927年采用了相似的手法"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1927 年（封面设计之年；起止年本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "在1927年采用了相似的手法为构成主义建筑杂志"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记出版地）",
+     "state": "not_found",
+     "scope": "出版地本章无据",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "构成主义建筑杂志《当代建筑》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "本章未记具体栏目",
+     "state": "not_found",
+     "scope": "栏目本章无据",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "构成主义建筑杂志"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "构成主义建筑立场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "构成主义建筑杂志"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面沿用罗德琴科的字体型封面手法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "采用了相似的手法"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与编者",
+     "state": "not_found",
+     "scope": "期数与编者本章无据",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "构成主义建筑杂志《当代建筑》（CA: Contemporary Architecture）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一套封面公式，用在文化杂志上也用在建筑杂志上——它成了一种语法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-mayakovsky-trilogy-covers-ch20",
+   "title": "罗德琴科《马雅可夫斯基微笑／大笑／嘲讽》封面",
+   "description": "罗德琴科为马雅可夫斯基三本诗集《马雅可夫斯基微笑》（Mayakovsky Smiles）、《马雅可夫斯基大笑》（Mayakovsky Laughs）、《马雅可夫斯基嘲讽》（Mayakovsky Jeers）设计的封面：标题中的字母单独成行，交替使用绿色和红色。这是其为自家书封面选取的\"小海报\"风格的一部分。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Mayakovsky Smiles；Mayakovsky Laughs；Mayakovsky Jeers",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "《马雅科夫斯基微笑》（Mayakovsky Smiles）、《马雅科夫斯基大笑》（Mayakovsky Laughs）、《马雅科夫斯基嘲讽》（Mayakovsky Jeers）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（书籍封面）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "三本诗集设计的封面上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "在罗德琴科给"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "罗德琴科还为自己书的封面选取了类似的小海报风格"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "马雅可夫斯基的诗集（本章未记出版者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "这些书中一部分是马雅科夫斯基的诗集"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印刷方式",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "标题中的字母单独成行"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "标题字母单独成行、绿红交替，使文字本身成为封面图形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "标题中的字母单独成行，交替使用绿色和红色"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "诗集封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "三本诗集设计的封面上"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "三本诗集共用同一手法，构成系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "标题中的字母单独成行，交替使用绿色和红色"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "三本诗集设计的封面上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章合并记三册，未逐一给图版",
+     "state": "inferred",
+     "basis": "原文合并叙述三册",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "三本诗集设计的封面上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记三册的出版年与印量",
+     "state": "not_found",
+     "scope": "出版年与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "三本诗集设计的封面上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三个书名、三种情绪，同一套排字法——这是把\"系列\"做成了设计方法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-flight-aviation-verse-ch20",
+   "title": "罗德琴科《飞翔：航空节》封面设计",
+   "description": "罗德琴科为阿瑟夫编辑的《飞翔：航空节》（Flight: Aviation Verse）所作设计：黑色飞机的平面图与有力量感的排版构图完美结合。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Flight: Aviation Verse",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他为阿瑟夫编辑的《飞翔：航空节》（Flight: Aviation Verse）所做的设计中"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（书籍封面）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "所做的设计中"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他为阿瑟夫编辑的《飞翔：航空节》"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他为阿瑟夫编辑的《飞翔：航空节》（Flight: Aviation Verse）所做的设计中"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "尼古拉·阿瑟夫（编辑的诗集）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "为阿瑟夫编辑的《飞翔：航空节》"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "黑色飞机的平面图与有力量感的排版构图完美结合"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以黑色飞机平面图与强势排版构图结合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "黑色飞机的平面图与有力量感的排版构图完美结合"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "诗集封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "《飞翔：航空节》（Flight: Aviation Verse）"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "所做的设计中"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章无图版，仅文字描述",
+     "state": "inferred",
+     "basis": "原文未配图",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "《飞翔：航空节》（Flight: Aviation Verse）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书的出版年与印量",
+     "state": "not_found",
+     "scope": "出版年与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "《飞翔：航空节》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一架黑色飞机的平面图——航空时代的第一张\"设计图封面\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-pro-eto-ch20",
+   "title": "《关于它》（Pro Eto），1923 年",
+   "description": "马雅可夫斯基诗作，1923年由罗德琴科设计封面（图20.16、20.17），讲述诗人与其爱人莉莉·布里克之间的紧张关系。这是首批使用摄影封面的书籍之一；书中还用了八张蒙太奇照片，由罗德琴科从杂志上剪下的照片碎片，与马雅可夫斯基及其诗集中女主人公原型莉莉·布里克的照片组成。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Pro Eto",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图20.16和图20.17）设计封面"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "book（诗集）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "诗作《关于它》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "马雅可夫斯基（诗）；罗德琴科（封面与蒙太奇照片）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "罗德琴科为马雅科夫斯基的诗作《关于它》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "1923年，罗德琴科为马雅科夫斯基的诗作《关于它》"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记出版地）",
+     "state": "not_found",
+     "scope": "出版地本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "《关于它》（Pro Eto，图20.16和图20.17）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "诗人与其爱人莉莉·布里克之间的紧张关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "这部作品讲述了诗人和他的爱人莉莉·布里克（Lili Brik）之间的紧张关系"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "八张蒙太奇照片：杂志剪下的照片碎片＋马雅可夫斯基与莉莉·布里克的照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "书中还用了八张蒙太奇照片"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "诗歌读者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "诗作《关于它》"
+      }
+     ]
+    },
+    {
+     "key": "editions",
+     "value": "本章未记再版",
+     "state": "not_found",
+     "scope": "再版本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "这是首批使用摄影封面的书籍之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书印量与版式细节",
+     "state": "not_found",
+     "scope": "印数与版式本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "这是首批使用摄影封面的书籍之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一批用照片做封面的书——封面从图形时代进入了摄影时代。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-photomontage-to-photography-ch20",
+   "title": "蒙太奇照片把罗德琴科引向摄影",
+   "description": "蒙太奇照片的使用激发了罗德琴科的摄影兴趣，这促成他后来在书籍杂志封面上更多地使用照片，并最终成为一名杰出的摄影师。1925年《左派艺术》停办，马雅可夫斯基任《新左派艺术》（Novyi Lef）编辑；作为该刊艺术总监，罗德琴科在1927至1928年间用自己的摄影作品设计了一系列封面。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计中的照片使用最终改变了设计师本人的媒介身份",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "片的使用激发了罗德琴科的摄影兴趣"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "从剪贴照片到自拍照片，再到以摄影作品设计封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "这促成了他后来在书籍杂志封面上更多地使用照片"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "最终成为一名杰出的摄影师"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "《关于它》之后至 1927—1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "蒙太奇照片；摄影；封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "片的使用激发了罗德琴科的摄影兴趣"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "《左派艺术》1925 年停办，改出《新左派艺术》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "1925年《左派艺术》停办，马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "剪贴他人照片不能满足需要，遂转为自行拍摄",
+     "state": "inferred",
+     "basis": "由\"激发兴趣\"到\"用自己的摄影作品\"的递进推知",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "用自己的摄影作品设计了一系列封面"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《新左派艺术》1927—1928 年的系列封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "作为《新左派艺术》的艺术总监，罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "摄影此后成为其主业之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "并且最终成为一名杰出的摄影师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其摄影作品的系统清单",
+     "state": "not_found",
+     "scope": "摄影作品清单本章无据",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "最终成为一名杰出的摄影师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从剪别人的照片，到自己拿起相机——设计把他推成了摄影家。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-novyi-lef-ch20",
+   "title": "《新左派艺术》（Novyi Lef）",
+   "description": "1925年《左派艺术》停办后马雅可夫斯基任编辑的刊物。罗德琴科任艺术总监，在1927至1928年间用自己的摄影作品设计了一系列封面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Novyi Lef",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "journal（文学艺术杂志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "《新左派艺术》（Novyi Lef）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "马雅可夫斯基（编辑）；罗德琴科（艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "作为《新左派艺术》的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1925 年起（承《左派艺术》停办）；本章未记停刊年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "1925年《左派艺术》停办"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记出版地）",
+     "state": "not_found",
+     "scope": "出版地本章无据",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "《新左派艺术》（Novyi Lef）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "本章未记具体栏目",
+     "state": "not_found",
+     "scope": "栏目本章无据",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面使用罗德琴科自己的摄影作品（1927—1928）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与停刊时间",
+     "state": "not_found",
+     "scope": "期数与停刊本章无据",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "前一份刊停了，后一份接着办——阵地换了名字，人没换。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-klutsis-ch20",
+   "title": "古斯塔夫·克鲁特西斯（Gustav Klutsis, 1895—1944）",
+   "description": "曾在 Vkhutemas 求学并任教的设计师，早期职业生涯中广泛使用蒙太奇照片，自称在苏联发明了蒙太奇照片。其大部分努力用于宣传活动，常与森金合作；两人也曾与罗德琴科在关于列宁的专题杂志《年轻警卫》特刊上合作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustav Klutsis",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "古斯塔夫·克鲁特西斯（Gustav Klutsis, 1895—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1895—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "Gustav Klutsis, 1895—1944"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；教师；蒙太奇照片作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "曾经在莫斯科高等艺术暨技术学院求学和任教"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "Vkhutemas 求学；后在该校任教",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "曾经在莫斯科高等艺术暨技术学院求学和任教"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科高等艺术暨技术学院（任教）；宣传出版机构（本章未记名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "曾经在莫斯科高等艺术暨技术学院求学和任教"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《年轻警卫》（Molodaya Gwardya）列宁特刊（与森金、罗德琴科合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "两人也曾与罗德琴科在一个关于列宁的专题杂志《年轻警卫》（Molodaya Gwardya）的特刊上进行过合作"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "塞奇·森金（常合作）；罗德琴科（列宁特刊）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "并经常与塞奇·森金（Sergei"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "自称在苏联发明了蒙太奇照片（本章如实记录其自称，未作判定）",
+     "state": "disputed",
+     "conflict": "其\"在苏联发明蒙太奇照片\"为自称，本章未给出比对或旁证",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "克鲁特西斯自称在苏联发明了蒙太奇照片"
+      },
+      {
+       "block": "S0162",
+       "quote": "在他早期的职业生涯中也广泛使用蒙太奇照片"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其大部分努力用于宣传活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他大部分的努力都用在宣传活动上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体海报作品清单",
+     "state": "not_found",
+     "scope": "作品清单本章无据",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "古斯塔夫·克鲁特西斯（Gustav Klutsis, 1895—1944）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"自称发明了蒙太奇照片\"——本章原样记录了这句自我评价。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-senkin-ch20",
+   "title": "塞奇·森金（Sergei Senkin, 1894—1963）",
+   "description": "Vkhutemas 学生，常与克鲁特西斯合作，两人亦与罗德琴科在关于列宁的《年轻警卫》特刊上合作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sergei Senkin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "并经常与塞奇·森金（Sergei"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "Senkin, 1894—1963"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师（蒙太奇照片，与克鲁特西斯合作）",
+     "state": "inferred",
+     "basis": "原文仅记其与克鲁特西斯常合作，未明言职务",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "并经常与塞奇·森金（Sergei"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "莫斯科高等艺术暨技术学院学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "后者也曾是莫斯科高等艺术暨技术学院的学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《年轻警卫》列宁特刊（合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "两人也曾与罗德琴科在一个关于列宁的专题杂志《年轻警卫》（Molodaya Gwardya）的特刊上进行过合作"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "古斯塔夫·克鲁特西斯（常合作）；罗德琴科（特刊合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "并经常与塞奇·森金"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其独立作品与任教情况",
+     "state": "not_found",
+     "scope": "独立作品本章无据",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "后者也曾是莫斯科高等艺术暨技术学院的学生"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的名字几乎总和克鲁特西斯一起出现——合作者常被历史合并。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-dlia-golosa-ch20",
+   "title": "《对于声音》（Dlia Golosa），1923 年",
+   "description": "利西茨基在柏林期间为马雅可夫斯基诗集《对于声音》所作的设计：为每首诗歌设计单独的标签与图形标记。戈斯达特出版社的经理发现一种小型德国打印机能够打出一系列俄式字体，使利西茨基得以实现特殊印制效果——包括在每首诗中使用双页布局，并把排版元素构成的图形置于诗句前（图20.18）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Dlia Golosa",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "他为马雅科夫斯基的诗集——《对于声音》（Dlia Golosa）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "book（诗集）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "马雅科夫斯基的诗集"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "马雅可夫斯基（诗）；利西茨基（设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "他为马雅科夫斯基的诗集——《对于声音》（Dlia Golosa）中的每首诗歌都设计了一个单独的标签 和图形标记"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年（本章以\"1923 年他曾写道\"标示同时期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1923年他曾写道：“作品中的想法应该通过字母传达出来。”"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "柏林（利西茨基在柏林生活期间设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在柏林生活期间，他为马雅科夫斯基的诗集"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "每首诗配单独标签与图形标记；双页布局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "这些效果包括在每首诗中使用双页布局并把排版元素构成的图形置于诗句前（图20.18）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "由排版元素构成的图形，置于诗句之前",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "把排版元素构成的图形置于诗句前"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "诗歌读者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "马雅科夫斯基的诗集"
+      }
+     ]
+    },
+    {
+     "key": "editions",
+     "value": "本章未记版本与印量",
+     "state": "not_found",
+     "scope": "版本与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "戈斯达特出版社的经理发现用一种小型德国打印机能够打出一系列俄式字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书出版年与总页数",
+     "state": "not_found",
+     "scope": "出版年与页数本章无据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "《对于声音》（Dlia Golosa）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "用一台德国小打印机打俄文字体——技术上的一次绕道，成就了一本书。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-lissitzky-reading-experience-ch20",
+   "title": "利西茨基的\"读者整体阅读\"设计观",
+   "description": "与罗德琴科重视封面与照片插图不同，利西茨基更关心读者整体的阅读体验，风格上也更接近马列维奇而不是构成主义。他设想一种全新的排版方式来表达作品内容，1923年写道：\"作品中的想法应该通过字母传达出来。\"在《对于声音》中，他为每首诗设计单独标签与图形标记，并以双页布局、图形前置的方式组织阅读。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计对象是整本书的阅读过程，而非封面这一个面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "埃尔·利西茨基更关心读者整体的阅读体验"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "\"作品中的想法应该通过字母传达出来\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1923年他曾写道：“作品中的想法应该通过字母传达出来。”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·利西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "他设想了一种全新的排版方式来表达作品中的内容"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1923 年（其自述）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1923年他曾写道"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "阅读体验；字母；排版；双页布局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "作品中的想法应该通过字母传达出来"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "罗德琴科的路线以封面与照片为中心，二人取向不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "罗德琴科的设计风格重视出版物的封面"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "意义由字母（字体与排布）承担，而非由插图说明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "作品中的想法应该通过字母传达出来"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《对于声音》每首诗单独标签、图形标记、双页布局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "为马雅科夫斯基的诗集——《对于声音》（Dlia Golosa）中的每首诗歌都设计了一个单独的标签 和图形标记"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "其风格取向被本章判为更近马列维奇而非构成主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在风格上也更接近马列维奇而不是构成主义"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记时人对该书设计的评价",
+     "state": "not_found",
+     "scope": "时人评价本章无据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "他设想了一种全新的排版方式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其阅读理论的其他文本",
+     "state": "not_found",
+     "scope": "其他文本本章无据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "作品中的想法应该通过字母传达出来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"想法应通过字母传达\"——这是把排版当作语义工具，而不是装饰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-kirsanov-right-of-word-ch20",
+   "title": "特林格特《基尔萨诺夫拥有\"话语权\"》封面设计",
+   "description": "特林格特为诗人基尔萨诺夫诗集《基尔萨诺夫拥有\"话语权\"》（Kirsanov Has the \"Right of Word\"）所作的封面设计，充分显示其在排版设计方面的才能：混合使用大量不同的字体，并与包括对诗人本人的诙谐刻画在内的各种元素结合。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Kirsanov Has the \"Right of Word\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "《基尔萨诺夫拥有“话语权”》（Kirsanov Has the \"Right of Word\")"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（书籍封面）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "的封面设计中充分显示了出来"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "所罗门·特林格特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "特林格特在排版设计方面的才能"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "特林格特在排版设计方面的才能"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "塞门·基尔萨诺夫（诗集）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在他为塞门·基尔萨诺夫（Semen Kirsanov）的诗集"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "混合使用大量不同的字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "混合大量不同字体，并与诙谐的诗人形象等元素结合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在这个设计中他混合使用大量不同的字体，将它们与包括对诗人本人的诙谐刻画在内的各种元素结合在了一起"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "诗集封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "的封面设计中"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "的封面设计中充分显示了出来"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章无图版，仅文字描述",
+     "state": "inferred",
+     "basis": "原文未配图",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "《基尔萨诺夫拥有“话语权”》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书出版年与印量",
+     "state": "not_found",
+     "scope": "出版年与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "《基尔萨诺夫拥有“话语权”》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本诗集的封面用了大量不同字体——\"话语权\"这个书名因此成了设计说明。",
+   "questions": ""
+  }
+ ]
+}

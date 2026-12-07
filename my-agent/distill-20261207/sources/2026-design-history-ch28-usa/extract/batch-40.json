@@ -1,0 +1,536 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-40",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-earl-custom-body-mass-market-ch28",
+   "title": "厄尔把定制车身方式引入大众市场",
+   "description": "通用汽车设立造型部门前，汽车多由工程师设计或由车身制造商定制；厄尔把定制车身的方式引入面向大众市场的汽车设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "厄尔将定制车身的方式引入面向大众市场的汽车设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "厄尔将定制车身的方式引入面向大众市场的汽车设计。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "通用汽车创办新的造型部门之前，汽车或者主要由工程师设计，或者由豪华车制造商将底盘运给顾客选择的车身制造商制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "通用汽车创办新的造型部门之前，汽车或者主要由工程师设计，或者一些豪华车制造商将底 盘运给顾客选择的车身制造商制造。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "他在工程师称艺术和色彩部为\"美容院\"的情况下维护了自己的设计师团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "能在称呼艺术和色彩部为“美容院”的工程师面前，维护自己的设计师团队"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记造型部门成立的年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "通用汽车创办新的造型部门之前"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它说明美式汽车造型如何从定制走向批量生产。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-chrysler-product-line-ch28",
+   "title": "克莱斯勒的全价格段产品线",
+   "description": "克莱斯勒以帝王挑战凯迪拉克、以普利茅斯竞争雪佛兰，并收购道奇、创办迪索托，形成与通用各价格段竞争的产品线。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克莱斯勒公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "克莱斯勒公司创办之后不久就开始了扩张"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "1926年推出豪华轿车\"克莱斯勒帝王\"挑战凯迪拉克；两年后推出\"普利茅斯\"竞争雪佛兰；收购道奇并创办迪索托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "1926年，它推出了一款豪华轿车“克莱斯勒帝王”试图挑战通用公司的凯迪拉克"
+      },
+      {
+       "block": "S0245",
+       "quote": "两年后，克莱斯勒推出了“普利茅斯”（Plymouth）车，与通用公司较便 宜的雪佛兰汽车竞争"
+      },
+      {
+       "block": "S0245",
+       "quote": "克莱斯勒收购了道奇汽车公司，并且创办了另外一家汽车公司迪索托（DeSoto）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各车型的销量",
+     "state": "not_found",
+     "scope": "销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "至此，克莱斯勒具有了和通用汽车的各个价格段车型竞争的产品线"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示美国汽车公司按价格带组织产品线的竞争策略。",
+   "questions": "销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-union-pacific-m10001-ch28",
+   "title": "联合太平洋铁路 M-10001 \"波特兰市\"列车",
+   "description": "1935年投入使用的流线型列车，保留上一代大部分外观特征，首次包含全餐车与分包厢卧铺车厢。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "流线型火车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "1935年这款“波特兰市”列车投入使用"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "本章未记具体设计者",
+     "state": "not_found",
+     "scope": "设计者未见于本章",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "委托设计M-10000之后，联合太平洋铁路又为一辆更长的火车订购了其他的流线型设计"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "第一辆包含一节全餐车和三节分为包厢和卧室的卧铺车厢的流线型火车，还带有餐车和邮局包裹车厢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "它是第一辆包含一节全餐车和三节分为包厢和卧室的卧铺车厢的流线型火车，还带有餐车和邮局包裹车厢"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "\"洛杉矶市\"列车有覆盖偏振片玻璃的圆形舷窗；\"多佛市\"列车卧铺休息观景车厢在最远一端装有玻璃封闭的大阳台",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "“洛杉矶市”列车有一节休息—观景车厢，装有覆盖偏振片玻璃的圆形舷窗"
+      },
+      {
+       "block": "S0269",
+       "quote": "“多佛市”列车的卧铺休息观景车厢在最远的一端装有玻璃封闭的大阳台"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该列车的制造厂商",
+     "state": "not_found",
+     "scope": "制造商未见于本章",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "这辆新火车叫作M-10001"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "1935年这款“波特兰市”列车投入使用"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "型号与实物边界未见于本章",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "1935年这款“波特兰市”列车投入使用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现铁路公司以统一公共关系和车厢创新使列车整体现代化。",
+   "questions": "制造商需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-tat-transcontinental-failure-ch28",
+   "title": "TAT 东西海岸联合航线的失败",
+   "description": "洲际空运公司组织第一条美国东西海岸航线，1929年推出航空与铁路联合路线，但线路不成功且财团不到一年后解散。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "洲际空运公司（TAT）组织了第一条美国东西海岸航线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0298",
+       "quote": "组织了第一条美国东西海岸航线"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1929年推出航空和铁路联合路线，让乘客在火车与飞机间转换几次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0298",
+       "quote": "1929年，TAT推出了一条航空和铁路联合路线，让乘客从火车到飞机转换几次"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "这条线路被证明并不成功，财团不到一年后解散",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0298",
+       "quote": "但这条线路被证明并不成功，并且这个财团不到一年后解散"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记失败的具体商业原因",
+     "state": "not_found",
+     "scope": "失败原因未见于本章",
+     "evidence": [
+      {
+       "block": "S0298",
+       "quote": "但这条线路被证明并不成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它说明早期航空与铁路联运的组织尝试及其局限。",
+   "questions": "失败原因需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-twa-formation-ch28",
+   "title": "TWA 的形成与道格拉斯 DC-1",
+   "description": "TAT 合并西部航空快运组建 T&WA（简称 TWA）；因波音产能被联合航空占用，TWA 转向道格拉斯，后者于1933年末为其开发首架商用飞机 DC-1。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "洲际和西部航空（T&WA），简称TWA",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "TAT合并了“西部航空快运”，组建了“洲际和西部航空”（T&WA），简称TWA"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "向包括以前只为军队设计飞机的道格拉斯在内的制造商购机；1933年末道格拉斯开发DC-1",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "TWA转向其他制造商，包括以前只为军队设计飞机的道格拉斯飞机公司"
+      },
+      {
+       "block": "S0299",
+       "quote": "1933年年末，道格拉斯公司为TWA开发了DC-1，这是它的第一架商用飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记TWA的机队规模",
+     "state": "not_found",
+     "scope": "机队规模未见于本章",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "这家新航空公司和20世纪30年代最著名的飞机制造商波音公司接洽购买新飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它说明航空公司需求如何推动制造商进入民用客机市场。",
+   "questions": "机队规模需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-boeing-247-ch28",
+   "title": "波音247客机",
+   "description": "波音同年推出的更先进飞机，被认为是第一架现代乘用飞机，具有全悬臂机翼、可伸缩起落架、自动驾驶仪与除冰铲。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "乘用飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "它被认为是第一架现代乘用飞机"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "空气动力学的子弹头鼻子和低驾驶舱领先DC-3好几年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "但它的空气动力学的子弹头鼻子和低驾驶舱领先了DC-3好几年"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "全悬臂式机翼、可伸缩起落架、自动驾驶仪以及机翼和机尾的除冰铲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "包括一个全悬臂式的机翼、可伸缩的起落架、自动驾驶仪以及机翼和机尾的除冰铲"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机的生产总数",
+     "state": "not_found",
+     "scope": "生产总数未见于本章",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "同一年，波音公司推出了一种更先进的飞机“波音247”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "它被认为是第一架现代乘用飞机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "型号与实物边界未见于本章",
+     "evidence": [
+      {
+       "block": "S0302",
+       "quote": "它被认为是第一架现代乘用飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把多项技术创新集中在一种商用客机上。",
+   "questions": "生产总数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-boeing-307-ch28",
+   "title": "波音307客机",
+   "description": "1938年波音为与DC-3竞争推出的四引擎客机，外部采用圆润流线型造型，室内采用舒适座椅与分离隔间。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "四引擎客机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "1938年波音公司推出了四引擎307客机"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "机身外部采用DC-3圆润的流线型造型，室内设计舒适座椅和分离隔间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "307客机的机身外部采用了DC-3圆润的流线型造型，而室内设计了舒适的座椅和采用了弗朗西斯·怀特·盖迪斯曾在“中国快艇”中率先使用的分离隔间"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "只生产了10架，只有泛美航空和TWA使用其开展乘用飞行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "但只生 产了10架"
+      },
+      {
+       "block": "S0305",
+       "quote": "只有泛美航空和TWA使用307开展乘用飞行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记休斯定制机号的后续",
+     "state": "not_found",
+     "scope": "后续未见于本章",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "还有一架是美国亿万富翁霍华德·休斯（Howard Hughes）购买了TWA之后定制的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "1938年波音公司推出了四引擎307客机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "型号与实物边界未见于本章",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "1938年波音公司推出了四引擎307客机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把流线型外形与客舱分隔结合到跨大陆飞行中。",
+   "questions": "休斯定制机号需另查。"
+  }
+ ]
+}

@@ -1,0 +1,2480 @@
+{
+ "doc_id": "2026-design-history-ch10-arts-and-crafts",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mackmurdo-ch10",
+   "title": "阿瑟·赫吉特·马克穆多",
+   "description": "世纪行会创办人，追随拉斯金并追求简洁风格。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Arthur Heygate Mackmurdo",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo, 1851—1942 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1851—1942 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo, 1851—1942 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "世纪行会创办人；设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "怀着将普通物品的生产提升至艺术领域的目的在 1882 年成立了“世纪行会”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "世纪行会；《雷恩市教堂》扉页；“克罗莫的鸟”印花棉布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "成立了“世纪行会”（Century Guild）"
+      },
+      {
+       "block": "S0065",
+       "quote": "他1883年设计的《雷恩市教堂》（Wren's City Churches）"
+      },
+      {
+       "block": "S0070",
+       "quote": "“克罗莫的鸟”（Cromer Bird）印花棉布设计"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "在牛津主要听拉斯金讲座，就读于其所在绘画学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "马克穆多进入牛津后主要是听他的讲座，并就读于他所在的绘画学院。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设计身份与代表作为，不记其社会改革著作",
+     "state": "inferred",
+     "basis": "来源只作兴趣说明",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "马克穆多对于社会哲学的兴趣比对现实政治中日常事务的兴趣要更多"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称拉斯金比莫里斯对他影响更大。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-century-guild-ch10",
+   "title": "世纪行会",
+   "description": "1882年由马克穆多与希文·伊米奇成立，1888年解散。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "世纪行会（Century Guild）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "“世纪行会”（Century Guild）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1882年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在 1882 年成立了“世纪行会”（Century Guild）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "阿瑟·赫吉特·马克穆多；希文·伊米奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "马克穆多和希文·伊米奇（Selwyn Image, 1849—1930 年）"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1888年解散，不是因为财务困难，而是成员发展出其他兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "仅仅六年之后，1888年世纪行会就解散了，不是因为财务困难，而是因为其成员发展出其他兴趣，决定走他们各自的路。"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "铁和黄铜的门扣、合页、板材、烛台，以及其他金工制品；壁纸；纺织品；家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "尤其是铁和黄铜的门扣、合页、板材、烛台，以及其他金工制品，和壁纸设计、纺织品和其他商业公司生产的家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立、解散与产品类别，不记每件作品",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "世纪行会的许多工作是以马克穆多的设计为基础。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与莫里斯公司对照，尤重其简洁风格。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-fors-clavigera-ch10",
+   "title": "《福斯·克拉维基亚》",
+   "description": "拉斯金月刊，马克穆多热切追随，其中提出一些社会理论。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《福斯·克拉维基亚》[Fors Clavigera]",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "《福斯·克拉维基亚》[Fors Clavigera"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他热切地追随着拉斯金的月刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1871年开始发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在该杂志 1871 年开始发行的前一年"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在该杂志中，拉斯金提出了他曾在《给未来者言》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与马克穆多的追随，不记译注全文",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "一些奇怪社会理论"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出该刊承载拉斯金在《给未来者言》中首次明确提出的社会理论。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-guild-of-st-george-ch10",
+   "title": "圣乔治公会",
+   "description": "拉斯金1871年成立，意图以中世纪理想生活为基础建立艺术家和技工社区。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "圣乔治公会（Guild of St. George）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "圣乔治公会（Guild of St. George）的成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1871年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "他在1871年成立该公会的目的是"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "拉斯金宣布了圣乔治公会（Guild of St. George）的成立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立目的与来源所述结果，不记公会章程",
+     "state": "inferred",
+     "basis": "来源只作结果",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "公会并没有什么成果。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称除了小村舍博物馆与少量工人住所外并无成果。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-mackmurdo-craft-status-ch10",
+   "title": "恢复装饰工艺的应有地位",
+   "description": "马克穆多提议在绘画和雕塑之外恢复建筑、装饰等工艺的地位。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在绘画和雕塑之外恢复建筑、装饰、玻璃彩绘、陶器、木刻和金属工艺的应有地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "马克穆多提议：“在绘画和雕塑之外恢复建筑、装饰、玻璃彩绘、陶器、木刻和金属工艺的应有地位。”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马克穆多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "遵循着莫里斯对“次要艺术”（The Lesser Arts）的呼吁"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该提议在来源中的表述，不记其实施结果",
+     "state": "inferred",
+     "basis": "来源只作目的",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "以消除美术与装饰艺术的分离"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与莫里斯“次要艺术”的呼吁相连。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-century-guild-outsourcing-ch10",
+   "title": "世纪行会的设计外包",
+   "description": "世纪行会相当一部分设计工作由已成立的制造商生产。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "世纪行会相当一部分设计工作由已成立的制造商生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "世纪行会相当一部分设计工作由已成立的制造商生产"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "壁纸是杰弗里公司，纺织品是辛普森－古德里公司，家具是柯林斯－洛克公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "比如壁纸是杰弗里公司（Jeffrey and Co.），纺织品是辛普森－古德里公司（Simpson & Godlee），家具是柯林斯－洛克公司（Collins & Lock）。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "莫里斯试图有选择地使用机器，而马克穆多则不太关心是否由他本人亲自做",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "莫里斯试图有选择地使用机器，而马克穆多则不太关心是否由他本人亲自做。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记外包方式，不记各厂商合同条款",
+     "state": "inferred",
+     "basis": "来源只作风格对照",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "马克穆多则追求一种简洁的风格。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以三家厂商说明其生产组织与莫里斯的差异。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-wrens-city-churches-title-ch10",
+   "title": "《雷恩市教堂》扉页",
+   "description": "马克穆多1883年设计，以其弯曲线条被一些学者视为新艺术早期例子。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "书籍扉页",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "图 10.05：阿瑟·赫吉特·马克穆多，《雷恩市教堂》扉页，1883 年。"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Wren's City Churches",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "《雷恩市教堂》（Wren's City Churches）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿瑟·赫吉特·马克穆多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "马克穆多卓越的绘图技巧在他1883年设计的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1883 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "《雷恩市教堂》扉页，1883 年。"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "扉页上弯曲的线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "马克穆多扉页上弯曲的线是新艺术的早期例子"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅扉页设计，不推及全书装帧",
+     "state": "inferred",
+     "basis": "来源指扉页",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "一书的扉页上彰显无遗"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、设计者与被来源讨论的线条，不判定新艺术归属",
+     "state": "stated",
+     "basis": "来源明确存疑",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "但是这个看法仅仅只是建立在形式类比之上的，并不受历史环境所支持。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源反对仅凭形式类比把它定为新艺术，更建议联系日本印刷品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-mackmurdo-japanese-line-ch10",
+   "title": "马克穆多线条的日本关联",
+   "description": "来源认为把扉页线条与日本印刷品飘逸线条相联系比新艺术归属更有意义。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "将该扉页与马克穆多可能已经知道的日本印刷品中飘逸的线条相联系更有意义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "因此，将该扉页与马克穆多可能已经知道的日本印刷品中飘逸的线条相联系更有意义。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "很多学者赞成历史学家尼古拉斯·佩夫斯纳的论断：马克穆多扉页上弯曲的线是新艺术的早期例子，但是这个看法仅仅只是建立在形式类比之上的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "很多学者赞成历史学家尼古拉斯·佩夫斯纳（Nikolaus Pevsner）的论断：马克穆多扉页上弯曲的线是新艺术的早期例子，但是这个看法仅仅只是建立在形式类比之上的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所作的解释倾向，不断定影响事实",
+     "state": "inferred",
+     "basis": "来源用“可能”限定",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "可能已经知道"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源保留了“可能已经知道”的限定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "textile",
+   "role": "context",
+   "id": "work-cromer-bird-ch10",
+   "title": "“克罗莫的鸟”印花棉布",
+   "description": "马克穆多设计，在清淡花卉背景上印有花卉和鸟的花纹。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "印花棉布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "“克罗莫的鸟”（Cromer Bird）印花棉布设计"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Cromer Bird",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "“克罗莫的鸟”（Cromer Bird）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿瑟·赫吉特·马克穆多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "马克穆多在其1883年的雕花椅的花型剪影上重复了他在《雷恩市教堂》中所用的旋转线条"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "在清淡的花卉背景上印有花卉和鸟的花纹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "在清淡的花卉背景上印有花卉和鸟的花纹。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该图案设计，不推及马克穆多其他织物",
+     "state": "inferred",
+     "basis": "来源指单款",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "印花棉布设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记纹样，不记印制厂商",
+     "state": "inferred",
+     "basis": "来源另述通用外包",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "纺织品是辛普森－古德里公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它与雕花椅并列说明旋转线条的重复使用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-century-guild-dissolution-ch10",
+   "title": "世纪行会解散",
+   "description": "1888年世纪行会解散，原因是成员兴趣转移而非财务困难。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世纪行会解散",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1888年世纪行会就解散了"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1888年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "仅仅六年之后，1888年世纪行会就解散了"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "其成员发展出其他兴趣，决定走他们各自的路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "不是因为财务困难，而是因为其成员发展出其他兴趣，决定走他们各自的路。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "仅仅六年之后，1888年世纪行会就解散了",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "仅仅六年之后，1888年世纪行会就解散了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述解散时间与原因，不记成员后续去向",
+     "state": "stated",
+     "basis": "来源明确排除财务原因",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "不是因为财务困难"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源明确把解散归于成员兴趣转移。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-london-international-exhibition-1862-ch10",
+   "title": "1862年伦敦国际博览会",
+   "description": "科尔策划、为1851年水晶宫展览后续，设有展示阿礼国收藏的日本庭院。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "伦敦国际博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "“伦敦国际博览会”（London's International Exhibition）"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1862年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "第一次正式在英格兰露面是在1862年的“伦敦国际博览会”"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "亨利·科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "该展览由亨利·科尔策划"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "为1851年水晶宫展览的后续；展览的一个特色是日本庭院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "为1851年水晶宫展览的后续。展览的一个特色是日本庭院"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "英国首任驻日公使阿礼国爵士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "里面展示的是英国首任驻日公使阿礼国爵士（Sir Rutherford Alcock）收藏的手工艺品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展览策划、年份与日本庭院，不记全部展品",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "暗含着日本美学的马克穆多作品第一次正式在英格兰露面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该展览作为日本美学在英国正式露面的场合。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-japanese-aesthetics-art-movement-ch10",
+   "title": "日本美学与艺术运动",
+   "description": "来源所述日本美学使艺术运动设计师厌恶笨重维多利亚家具与杂乱面貌。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "日本美学使艺术运动中的设计师们厌恶笨重的维多利亚风格家具和在典型中产阶级休息室中所展现出来的杂乱面貌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "日本美学使艺术运动中的设计师们厌恶笨重的维多利亚风格家具和在典型中产阶级休息室中所展现出来的杂乱面貌"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "艺术运动或唯美主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "这一风格在19世纪60至70年代很流行"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "一般而言，日本手工艺品对艺术与手工艺设计师们几乎没有什么影响，但要将马克穆多和深受其影响的查尔斯·安尼斯雷·沃塞除外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "一般而言，日本手工艺品对艺术与手工艺设计师们几乎没有什么影响，但这要将马克穆多和深受其影响的查尔斯·安尼斯雷·沃塞"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述影响范围，不记全部日本主义作品",
+     "state": "inferred",
+     "basis": "来源只作例外说明",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "尽管这一状况在戈德温（E.W.Godwin）设计的家具上尤为明显。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把影响明确限定在马克穆多与沃塞等人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-voysey-ch10",
+   "title": "查尔斯·安尼斯雷·沃塞",
+   "description": "深受马克穆多影响的英国设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Annesley Voysey",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "查尔斯·安尼斯雷·沃塞（Charles Annesley Voysey, 1857—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1857—1941年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "查尔斯·安尼斯雷·沃塞（Charles Annesley Voysey, 1857—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "深受其影响的查尔斯·安尼斯雷·沃塞"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "来源只记其受马克穆多影响，未列具体作品",
+     "state": "not_found",
+     "scope": "来源本段只作影响陈述",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该影响关系，不记其作品",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "深受其影响的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他列为日本美学影响的少数例外之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-art-movement-market-ch10",
+   "title": "艺术运动与中产消费市场",
+   "description": "来源所述批量化艺术产品市场与中产阶级身份确立的关系。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这些设计师的成功表明了新兴的批量化生产的艺术性产品市场和崛起的中产阶级消费群体想要通过对有品位的家具及家用装饰品的选择来确立其身份这两者间的密切关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "这些设计师的成功表明了新兴的批量化生产的艺术性产品市场和崛起的中产阶级消费群体想要通过对有品位的家具及家用装饰品的选择来确立其身份这两者间的密切关系。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "艺术运动设计师们主要是为家具、壁纸、陶瓷和金属制品制造商工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "艺术运动设计师们主要是为家具、壁纸、陶瓷和金属制品制造商工作。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "他们的顾客是想寻求一种更为轻松和更现代家庭陈设风格的英国中产阶级人士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他们产品的顾客是想寻求一种更为轻松和更现代家庭陈设风格的英国中产阶级人士。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的市场关系，不记销售数据",
+     "state": "inferred",
+     "basis": "来源只作生产形态说明",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "为个人客户委托和批量化产品的设计。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把设计成功与中产阶级身份消费相连。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-godwin-ch10",
+   "title": "爱德华·威廉·戈德温",
+   "description": "最欣赏日本美学的艺术运动设计师，关注空间的抽象运用。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "E. W. Godwin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "戈德温（E. W. Godwin, 1833—1886年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1833—1886年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "戈德温（E. W. Godwin, 1833—1886年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术运动设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "艺术运动设计师并没有接受拉斯金和莫里斯的道德价值和社会理想"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1867年自助餐桌；为惠斯勒设计的“白屋”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "戈德温1867年的自助餐桌"
+      },
+      {
+       "block": "S0080",
+       "quote": "戈德温1878年给他设计了一处被称为“白屋”（White House）的住所"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其日本美学取向与两件作品，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "戈德温（E. W. Godwin, 1833—1886年）是最为欣赏日本美学的人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调他关注抽象空间与比例而非表面的日本图像。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-godwin-sideboard-ch10",
+   "title": "戈德温1867年自助餐桌",
+   "description": "乌木餐柜，以实与虚的平衡体现日本美学情感，后由威廉·瓦特批量生产。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自助餐桌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "戈德温1867年的自助餐桌最早是设计出来给他自己用的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "爱德华·威廉·戈德温",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "戈德温1867年的自助餐桌"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1867年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "红木（乌木）餐柜，1867年。"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "威廉·瓦特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "后来由英国家具制造商威廉·瓦特（William Watt）投入批量化生产"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "乌木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "红木（乌木）餐柜，1867年。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "桌面的上面是直线型框架，托着两个被装饰着蓝、白色瓷片的托架所分开的长方形柜子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "桌面的上面是直线型框架，托着两个被装饰着蓝、白色瓷片的托架所分开的长方形柜子。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该餐桌设计，不推及瓦特生产的其他家具",
+     "state": "inferred",
+     "basis": "来源指单件设计",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "这件家具典型体现了他对日本美学情感的运用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、材料、结构与生产者，不记尺寸",
+     "state": "inferred",
+     "basis": "来源只作风格评价",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "实与虚的平衡赋予了餐桌以一种轻灵"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它作为盎格鲁－日本客厅系列家具的风格特征。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-godwin-void-solid-ch10",
+   "title": "戈德温的虚实平衡",
+   "description": "来源所述戈德温以实与虚的平衡赋予餐桌轻灵，体现日本美学情感。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "实与虚的平衡赋予了餐桌以一种轻灵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "实与虚的平衡赋予了餐桌以一种轻灵"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "戈德温",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "塑造出了戈德温为瓦特所设计的盎格鲁－日本（Anglo-Japanese）客厅系列家具的风格特征。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "他对比较抽象地运用的空间和比例更感兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "他对比较抽象地运用的空间和比例更感兴趣。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该原则在来源中的表述，不推及全部日本美学",
+     "state": "inferred",
+     "basis": "来源只作对照",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "相对于别致的表象而言，如樱花、身着和服的女人，或者宁静的园林"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把抽象空间与比例置于表象之上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-whistler-ch10",
+   "title": "麦克尼尔·惠斯勒",
+   "description": "美国侨民、画家，以“为艺术而艺术”信念吸引公众注意。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "McNeill Whistler",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "麦克尼尔·惠斯勒（McNeill Whistler, 1834—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1834—1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "麦克尼尔·惠斯勒（McNeill Whistler, 1834—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "作为一名画家，他相信艺术的视觉快感"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《玫瑰色和银白色的组合：瓷国公主》；《蓝与金的协奏曲：老巴特西桥》；孔雀屋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "《玫瑰色和银白色的组合：瓷国公主》（Rose and Silver: The Princess from the Land of Porcelain, 1864年）"
+      },
+      {
+       "block": "S0080",
+       "quote": "《蓝与金的协奏曲：老巴特西桥》（Harmony in Blue and Gold: Old Battersea Bridge, 1872年）"
+      },
+      {
+       "block": "S0081",
+       "quote": "这间餐厅又被称作“孔雀屋”（The Peacock Room）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其艺术主张与代表作品，不记生平细节",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "惠斯勒引人注目的个性和为艺术而艺术的信念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其个性把公众注意带向艺术运动。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "interior",
+   "role": "subject",
+   "id": "building-peacock-room-ch10",
+   "title": "孔雀屋",
+   "description": "惠斯勒为利兰设计的餐厅，以统一色彩设计服从于一种氛围。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "餐厅室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这间餐厅又被称作“孔雀屋”（The Peacock Room）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "来源未给所在城市",
+     "state": "not_found",
+     "scope": "来源本段只记委托方为利物浦商人",
+     "evidence": []
+    },
+    {
+     "key": "original_name",
+     "value": "The Peacock Room",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“孔雀屋”（The Peacock Room）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "麦克尼尔·惠斯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "惠斯勒将他对氛围的兴趣用于他为一位富有的利物浦商人弗里德里克·利兰（Frederick Leyland）所设计的餐厅之中。"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "弗里德里克·利兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "为一位富有的利物浦商人弗里德里克·利兰（Frederick Leyland）所设计的餐厅"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "把墙涂成了蓝色，在木制品上装饰金色的图案，在表面上用金色和银色画了两只孔雀",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "但惠斯勒把墙涂成了蓝色，在木制品上装饰金色的图案，在表面上用金色和银色画了两只孔雀（彩图32）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记委托、色彩处理与评价，不记争论详情",
+     "state": "inferred",
+     "basis": "来源只作争议提及",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "因为利兰对惠斯勒设计的不满所引发的争论而声名狼藉。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其为19世纪70年代室内设计美学的主要范例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-whistler-art-for-art-ch10",
+   "title": "惠斯勒的为艺术而艺术",
+   "description": "惠斯勒相信艺术的视觉快感及传达氛围而非具体意义或道德宣言。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他相信艺术的视觉快感以及它传达一种氛围而非具体的意义或者道德宣言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "作为一名画家，他相信艺术的视觉快感以及它传达一种氛围而非具体的意义或者道德宣言。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "惠斯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "惠斯勒引人注目的个性和为艺术而艺术的信念"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "这些绘画是罗塞蒂和其他拉斐尔前派成员在他们绘画中所描绘的中世纪传说的解药",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这些绘画是罗塞蒂和其他拉斐尔前派成员在他们绘画中所描绘的中世纪传说的解药。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该信念在来源中的表述，不记其全部画作",
+     "state": "inferred",
+     "basis": "来源只作举例",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这些绘画是罗塞蒂和其他拉斐尔前派成员在他们绘画中所描绘的中世纪传说的解药。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一信念与拉斐尔前派中世纪传说相对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-talbert-ch10",
+   "title": "布鲁斯·塔伯特",
+   "description": "为杰弗里公司设计纺织品与壁纸、并著书讨论家具哥特形式的艺术家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bruce Talbert",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "布鲁斯·塔伯特（Bruce Talbert, 1838—1881年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1838—1881年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "布鲁斯·塔伯特（Bruce Talbert, 1838—1881年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术运动设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "其他的艺术运动设计师包括布鲁斯·塔伯特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《应用于家具、金属加工和家庭装饰的哥特形式》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "该书名为《应用于家具、金属加工和家庭装饰的哥特形式》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其产品设计领域与著作，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作作品概述",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "塔波特给杰弗里公司所设计的纺织品和壁纸上有经常是来源于日本的大画幅花、水果和装饰清淡的地面上的树叶。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其著作提升了他作为家具设计师的声望。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-gothic-forms-ch10",
+   "title": "《应用于家具、金属加工和家庭装饰的哥特形式》",
+   "description": "塔伯特1868年著作，含单件设计与整体室内陈设建议。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《应用于家具、金属加工和家庭装饰的哥特形式》（Gothic Forms Applied to Furniture, Metal Work and Decoration for Domestic Purposes）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "《应用于家具、金属加工和家庭装饰的哥特形式》（Gothic Forms Applied to Furniture, Metal Work and Decoration for Domestic Purposes）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "因为他1868年的一本书而得到提升"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1868年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "因为他1868年的一本书而得到提升"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "布鲁斯·塔伯特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "塔伯特作为一名家具设计师的声望因为他1868年的一本书而得到提升，该书名为《应用于家具、金属加工和家庭装饰的哥特形式》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "里面既有单个物件的设计，也有对整个室内陈设的建议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "里面既有单个物件的设计，也有对整个室内陈设的建议。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年与内容范围，不记各图版",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "塔伯特作为一名家具设计师的声望"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该书说明设计师通过出版提升声望。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-lewis-day-ch10",
+   "title": "路易斯·戴依",
+   "description": "为多家生产商设计多门类装饰品并出版教材的设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lewis F. Day",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "路易斯·戴依（Lewis. F. Day, 1845—1910年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1845—1910年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "路易斯·戴依（Lewis. F. Day, 1845—1910年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "作为一名设计师，戴依（Lewis F. Day）成功地招揽到了业务"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《图案解析》；《装饰策划》；《装饰 中的自然》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这包括《图案解析》（The Anatomy of Pattern, 1887年）、《装饰策划》（The Planning of Ornament, 1890年）和《装饰 中的自然》（Nature in Ornament, 1892 年）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其跨门类设计与教材，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作门类列举",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "他为不同的生产商进行壁纸、彩绘玻璃、刺绣、地毯、瓷砖、陶器和书籍封面方面的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他与塔波特、德莱赛并列为多产设计师。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-hints-household-taste-ch10",
+   "title": "《家居品位指导》",
+   "description": "伊斯特列克1867年著作，19世纪70至80年代最具影响力的中产家庭布置手册。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《家居品位指导》（Hints on Household Taste, 1867年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "《家居品位指导》（Hints on Household Taste, 1867年）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "参考手册",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "最具影响力的参考手册"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1867年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "《家居品位指导》（Hints on Household Taste, 1867年）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "查尔斯·伊斯特列克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "查尔斯·伊斯特列克（Charles Eastlake, 1836—1906年）所写的"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "该书最重要的是拉斯金价值观中的对材料的诚实和设计的简洁性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "该书最重要的是拉斯金价值观中的对材料的诚实和设计的简洁性。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "大量由伊斯特列克亲手绘制的插图提升了不同时期家具、地毯、壁纸和瓷砖的感染力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "大量由伊斯特列克亲手绘制的插图提升了不同时期家具、地毯、壁纸和瓷砖的感染力。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年、立场与插图，不记全书条目",
+     "state": "inferred",
+     "basis": "来源只作举例",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "作为范例，他提供了一幅传统温莎椅的制图。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其不能明确等同于艺术运动，但影响巨大。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "context",
+   "id": "person-oscar-wilde-ch10",
+   "title": "奥斯卡·王尔德",
+   "description": "诗人、剧作家及散文家，最大程度提升艺术运动的美学重要性。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Oscar Wilde",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "奥斯卡·王尔德（Oscar Wilde）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人、剧作家及散文家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "诗人、剧作家及散文家奥斯卡·王尔德"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1882年“家庭装饰”演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在1882年于美国发表的“家庭装饰”（House Decoration）演讲中"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "在牛津期间在拉斯金指导下学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "尽管在牛津期间他在拉斯金的指导下学习"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其对艺术运动的作用，不记其文学全部作品",
+     "state": "inferred",
+     "basis": "来源只作立场说明",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "他还是惠斯勒的崇拜者，并成为惠斯勒的“为艺术而艺术”哲学的热心代言人。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他作为惠斯勒哲学的代言人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-edmund-evans-ch10",
+   "title": "艾德蒙·伊文斯",
+   "description": "彩色印刷商，与克兰合作生产玩具书。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edmund Evans",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "艾德蒙·伊文斯（Edmund Evans）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "彩色印刷商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "由彩色印刷商艾德蒙·伊文斯（Edmund Evans）生产"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与瓦尔特·克兰合作的玩具书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "瓦尔特·克兰（Walter Crane, 1845—1915年）为之绘制插图的玩具书。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其印刷角色与克兰合作，不记全部出版物",
+     "state": "inferred",
+     "basis": "来源另述技术优势",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "艾德蒙·伊文斯在彩色印刷上所开创的技术优势"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他所开创的彩色印刷技术优势说明儿童书籍插图的变化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-walter-crane-ch10",
+   "title": "瓦尔特·克兰",
+   "description": "为伊文斯绘制玩具书插图的艺术家，曾在林顿处做学徒。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Crane",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "瓦尔特·克兰（Walter Crane, 1845—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1845—1915年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "瓦尔特·克兰（Walter Crane, 1845—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "为之绘制插图的玩具书"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "还是孩童时就在著名木刻家威廉·吉姆斯·林顿那里做学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "还是孩童时，克兰就在著名木刻家威廉·吉姆斯·林顿（W. J. Linton）那里做学徒。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《仙船》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "《仙船》（The Fairy Ship, 1869年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其学徒、玩具书与日本版画关系，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "克兰为伊文斯设计并绘制了大量玩具书"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以《仙船》说明其与日本版画的密切关系。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-fairy-ship-ch10",
+   "title": "《仙船》",
+   "description": "克兰1869年玩具书，以强烈不对称构图和大胆用色显示与日本版画关系。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "玩具书插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "《仙船》（The Fairy Ship, 1869年）"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "The Fairy Ship",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "《仙船》（The Fairy Ship, 1869年）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "瓦尔特·克兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "克兰为伊文斯设计并绘制了大量玩具书"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1869年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "《仙船》（The Fairy Ship, 1869年）"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "以强烈的不对称构图和大胆的用色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "《仙船》（The Fairy Ship, 1869年）以强烈的不对称构图和大胆的用色显示出其与日本版画的密切关系（彩图33）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该书插图设计，不推及克兰其他玩具书",
+     "state": "inferred",
+     "basis": "来源指其中一种",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "大量玩具书，包括各种启蒙书、童话故事以及他自己所写的故事。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份与构图用色，不记全书文本",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "尤其是男子服装上绘有鸟和动物的风俗画"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源特别提到与国芳《吉原的麻雀》的关系。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-kate-greenaway-ch10",
+   "title": "凯特·格林纳威",
+   "description": "儿童书籍插图师，其日本影响较微妙。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Kate Greenaway",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "凯特·格林纳威（Kate Greenaway, 1846—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1846—1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "凯特·格林纳威（Kate Greenaway, 1846—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "儿童书籍插图师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在其他儿童书籍插图师那里也同样明显，如凯特·格林纳威"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《凯特·格林纳威的生日书》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "《凯特·格林纳威的生日书》（Kate Greenaway's Birthday Book）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其插图身份与来源所述日本影响，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "从 她组织人物形象的方式、给其所描绘的小女孩们设计的长礼服以及樱花盛开的插图中依然可以看得出来。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把她与凯迪克并列为受伊文斯技术优势影响的插图师。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-beardsley-ch10",
+   "title": "奥博利·比亚兹莱",
+   "description": "英国插图家，为书籍、文学期刊及明信片作画，是19世纪70年代新色情的典型。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Aubrey Beardsley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "奥博利·比亚兹莱（Aubrey Beardsley, 1872—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "奥博利·比亚兹莱（Aubrey Beardsley, 1872—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国插图家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "另一位英国插图家奥博利·比亚兹莱"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《亚瑟王之死》插图；《莎乐美》插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "为托马斯·马洛礼爵士（Sir Tomas Malory）的中世纪传说《亚瑟王之死》（Le Morte d'Arthur）所绘制的插图"
+      },
+      {
+       "block": "S0091",
+       "quote": "奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》（Salome）中与人合作，他负责绘制插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其插图身份与两件委托，不记其全部插图",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "日本印刷品中修长的女性形象同样刺激了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把日本印刷品中修长女性形象视为其风格刺激。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-salome-illustrations-ch10",
+   "title": "《莎乐美》插图",
+   "description": "比亚兹莱为王尔德剧作绘制的插图，反映其对日本版画与惠斯勒艺术的关注。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "书籍插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "他负责绘制插图"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥博利·比亚兹莱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "第二年，比亚兹莱在一个更为成功的项目"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Salome",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》（Salome）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1894 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "奥斯卡·王尔德，《莎乐美》，1894 年。"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "“莎乐美与施洗者约翰的头颅”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "“莎乐美与施洗者约翰的头颅”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "他的纤弱女性形象反映出他对日 本版画的兴趣以及他对惠斯勒艺术的密切关注",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "相对于之前的作品，他的纤弱女性形象反映出他对日 本版画的兴趣以及他对惠斯勒艺术的密切关注。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该剧插图，不推及比亚兹莱其他插图",
+     "state": "inferred",
+     "basis": "来源指单剧",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "他负责绘制插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、题材与风格来源，不记全部插图",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "在与扉页相配的插图中，他还作了一次情色展示"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源称该项目比亚兹莱此前作品更为成功。",
+   "questions": ""
+  }
+ ]
+}

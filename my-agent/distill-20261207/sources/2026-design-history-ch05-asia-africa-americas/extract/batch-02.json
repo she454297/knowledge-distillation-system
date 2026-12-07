@@ -1,0 +1,383 @@
+{
+ "doc_id": "2026-design-history-ch05-asia-africa-americas",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-kiln-system-ch05",
+   "title": "宋代瓷窑的地域分工",
+   "description": "宋代装饰艺术繁荣，各地建大型窑炉并各具彩绘特征：龙泉窑专攻青瓷，定窑以纯净白瓷闻名，越窑、建窑、耀州窑产青瓷，钧窑出乳浊与窑变釉，磁州窑擅黑白花，青白窑在白瓷上加色釉。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "各地窑炉生产具有不同彩绘特征的陶瓷，形成地域分工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在不同的地方都建造有大型陶瓷窑炉，每个窑炉都生产具有不同彩绘特征的陶瓷制品。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "龙泉窑专门生产青瓷，定窑以纯净白瓷闻名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "龙泉窑专门生产青瓷，而定窑则以生产纯净的白瓷闻名。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "钧窑乳浊与窑变釉、磁州窑黑白花、青白窑加色釉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "生产有乳浊釉和窑变釉瓷的钧窑；"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在不同的地方都建造有大型陶瓷窑炉，每个窑炉都生产具有不同彩绘特征的陶瓷制品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以窑系分工说明宋代陶瓷已是区域专业化生产体系。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-ding-ware-dish-ch05",
+   "title": "定窑牙白釉刻花瓷盘",
+   "description": "定窑代表器物，牙白釉，浅刻莲花与缠枝纹；定窑瓷被视为最薄的宋瓷，属宋代五种经典陶瓷之一。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "白釉刻花瓷盘",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "定窑的代表是有浅刻莲花和缠枝纹的牙白釉瓷盘。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "牙白釉瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "定窑的代表是有浅刻莲花和缠枝纹的牙白釉瓷盘。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以浅刻莲花与缠枝纹装饰，追求纯净白瓷效果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "龙泉窑专门生产青瓷，而定窑则以生产纯净的白瓷闻名。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指定窑此类刻花牙白釉盘，不含定窑其他器形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "定窑的陶瓷被认为是最薄的宋瓷，是宋代五种经典陶瓷之一。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其釉色、纹饰与窑口归属，不涉具体传世件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "定窑的代表是有浅刻莲花和缠枝纹的牙白釉瓷盘。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "体现宋瓷以釉色与刻划纹饰取胜的审美取向。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-ding-stacked-saggar-ch05",
+   "title": "定窑阶梯式筒形窑具",
+   "description": "定窑的一项重要发明是使用呈阶梯式叠置的筒形窑具，以此增加单次烧制的数量，是宋代窑业提高产能的装烧技术。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以阶梯式叠置筒形窑具提高单次烧制数量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "定窑的一个重要的发明是使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "装烧方式直接提升窑炉产能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "定窑的一个重要的发明是使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "定窑的一个重要的发明是使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "装烧器具的改良是陶瓷批量化的隐性技术条件。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-song-pillow-ch05",
+   "title": "宋代瓷枕",
+   "description": "宋代常见陶瓷枕具，常绘不寻常图案，造型有树叶或动物形状，因时人认为枕头能传递所表现物象的特殊品质。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "陶瓷枕具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "瓷枕在这段时期也比较常见（图5.03）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "这些枕头上经常绘有不寻常的图案，其造型还有树叶或动物形状，原因在于人们认为枕头能给人传递所表现物象的特殊品质。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "造型取树叶或动物形，因相信枕头可传递所绘物象的品质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "这些枕头上经常绘有不寻常的图案，其造型还有树叶或动物形状，原因在于人们认为枕头能给人传递所表现物象的特殊品质。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指宋代瓷枕这一器类，不含具体某一窑口单件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "这些枕头上经常绘有不寻常的图案，其造型还有树叶或动物形状，原因在于人们认为枕头能给人传递所表现物象的特殊品质。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述器形与观念关联，不涉窑口谱系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "这些枕头上经常绘有不寻常的图案，其造型还有树叶或动物形状，原因在于人们认为枕头能给人传递所表现物象的特殊品质。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "器物的造型选择直接承载当时的功能性观念。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-farm-tools-ch05",
+   "title": "宋代农具的改良",
+   "description": "宋代农业技术进步显著：改良唐代曲辕犁，铁犁专为开垦荒地设计并附短厚刀片以切断芦苇根茎；\"秧马\"便利种植，木制翻水车用于提水灌溉。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "改良曲辕犁，并为开荒设计带短厚刀片的铁犁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "虽然大多数发明用在军事领域，但农业方面也有巨大进步，如改良了唐朝的曲辕犁。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "秧马便利种植，木制翻水车提水灌溉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "另一个被称作“秧马”的工具方便了种植活动，而木制翻水车则被用来提水灌溉农田。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "虽然大多数发明用在军事领域，但农业方面也有巨大进步，如改良了唐朝的曲辕犁。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "说明宋代技术投入不止军工，农业工具同为改良重点。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-steel-output-ch05",
+   "title": "宋代的钢铁大量生产",
+   "description": "宋代钢铁产量之大使部分历史学家视作早期工业革命，但未像欧洲成熟工业革命那样激发经济转型与帝国扩张；钢铁用于犁刀、锤子、针、船钉、悬索桥链条等内外贸所需物品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "宋代钢铁产量被部分学者视为早期工业革命，但未引发经济转型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在此期间，中国生产了大量的钢铁，这让一些历史学家将其视作早期工业革命，而它并没有像欧洲成熟的工业革命一样激发经济发展和帝国的野心。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "钢铁用于锤子、针、船钉、悬索桥链条等大批量物品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "除了犁刀，中国还将钢铁用于大规模生产多种物品，包括锤子、针、船钉、悬索桥的链条和其他日益增长的国内和对外贸易中所需要的物品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在此期间，中国生产了大量的钢铁，这让一些历史学家将其视作早期工业革命，而它并没有像欧洲成熟的工业革命一样激发经济发展和帝国的野心。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"有产量无转型\"是本章对技术领先与经济后果之间落差的明确判断。",
+   "questions": "",
+   "batch": "batch-02"
+  }
+ ]
+}

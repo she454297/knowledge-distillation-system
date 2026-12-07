@@ -1,0 +1,1664 @@
+{
+ "doc_id": "2026-design-history-ch10-arts-and-crafts",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-carlyle-ch10",
+   "title": "托马斯·卡莱尔",
+   "description": "英国历史学者、散文家，其对工业化的批评强烈影响了拉斯金。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Tomas Carlyle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "托马斯·卡莱尔（Tomas Carlyle）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1795—1881年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "卡莱尔（1795—1881年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国历史学者、散文家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "英国历史学者、散文家托马斯·卡莱尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《时代的标志》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "在他的《时代的标志》（Signs of the Times）一文中哀叹现 代生活中道德和精神内容的缺失"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其工业化批评与对拉斯金的影响，不记其全部著作",
+     "state": "inferred",
+     "basis": "来源只作影响陈述",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "关于工业化的批评强烈影响了后来成为艺术与手工艺运动设计师的约翰·拉斯金"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他放在设计改革前几年的思想背景中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-mechanical-age-ch10",
+   "title": "机械时代",
+   "description": "卡莱尔用以命名当下时代、区分于更早时代的词。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Mechanical Age",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "“机械时代”（Mechanical Age）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "机械时代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "将当下这一刻命名为“机械时代”（Mechanical Age）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "卡莱尔对当下时代的命名，以区分于之前那个他认为更加富有英雄主义、虔诚、崇高及道德的时代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "将当下这一刻命名为“机械时代”（Mechanical Age），以区分于之前的那个他认为更加富有英雄主义、虔诚、崇高及道德的时代。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "卡莱尔赋予“机械”一词的含义远比机器的控制要多得多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "卡莱尔赋予“机械”一词的含义远比机器的控制要多得多。"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "inferred",
+     "basis": "依来源所述用法",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "将当下这一刻命名为“机械时代”（Mechanical Age）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该词在来源中的命名与含义，不推及后世用法",
+     "state": "inferred",
+     "basis": "来源只作含义说明",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "他关心工业化是如何最大程度地改变生活方式。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调该词指向生活方式改变而不只是机器控制。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-carlyle-industrial-criticism-ch10",
+   "title": "卡莱尔的工业化批评",
+   "description": "卡莱尔对现代生活道德与精神内容缺失的批评。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "哀叹现 代生活中道德和精神内容的缺失，将当下这一刻命名为“机械时代”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "在他的《时代的标志》（Signs of the Times）一文中哀叹现 代生活中道德和精神内容的缺失"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "卡莱尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "卡莱尔（1795—1881年）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "“借助于我们在机械中的技术”，他认为，“这已经发生了，在对外部事物的管理中，我们优于其他任何时代；而同时，在纯粹道德本性的任何层面，在精神和个性的真正尊严中，我们或许又劣于大多数文明时代。”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "“借助于我们在机械中的技术”，他认为，“这已经发生了，在对外部事物的管理中，我们优于其他任何时代；而同时，在纯粹道德本性的任何层面，在精神和个性的真正尊严中，我们或许又劣于大多数文明时代。”"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1829年，在第一次议会改革（Parliamentary Acts）于英国开始设计改革的前几年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "1829年，在第一次议会改革（Parliamentary Acts）于英国开始设计改革的前几年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该批评的要点与时代语境，不记卡莱尔全部社会思想",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "他的同胞们全神贯注于发展精确科学，以解释和管理社会生活，却将所有的灵感从他们的生存中挤压出去。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为拉斯金后来批评工业化的思想来源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-ruskin-ch10",
+   "title": "约翰·拉斯金",
+   "description": "艺术批评家，后转向建筑与设计并进入政治经济学，其准则指导了艺术与手工艺实践。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Ruskin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "约翰·拉斯金（John Ruskin, 1819—1900年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1819—1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "约翰·拉斯金（John Ruskin, 1819—1900年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术批评家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "拉斯金开始是一位艺术批评家，在转向建筑和设计之前"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《建筑的七盏灯》；《威尼斯之石》；《给未来者言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "在他的《建筑的七盏灯》（The Seven Lamps of Architecture, 1849年）一书中"
+      },
+      {
+       "block": "S0006",
+       "quote": "1853年，他出版了《威尼斯之石》（The Stones of Venice）"
+      },
+      {
+       "block": "S0014",
+       "quote": "两年后，这些文章以《给未来者言》（Unto This Last）为名出版"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其身份、主要著述与艺术教育角色，不记全部著作",
+     "state": "inferred",
+     "basis": "来源只作总体评价",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "拉斯金是一个复杂的人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其批评科尔机械的教育体系最成功。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-seven-lamps-ch10",
+   "title": "《建筑的七盏灯》",
+   "description": "拉斯金1849年著作，提出后来指导艺术与手工艺实践的准则。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《建筑的七盏灯》（The Seven Lamps of Architecture）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "《建筑的七盏灯》（The Seven Lamps of Architecture, 1849年）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "在他的《建筑的七盏灯》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1849年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "《建筑的七盏灯》（The Seven Lamps of Architecture, 1849年）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "拉斯金提出了许多后来成为指导艺术与手工艺实践的标志性准则"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "手工艺的道德、材料的诚实，以及置身其中的设计的简洁性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "手工艺的道德、材料的诚实，以及置身其中的设计的简洁性。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年与来源列出的准则，不记七盏灯全部内容",
+     "state": "inferred",
+     "basis": "来源只列三项",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "许多后来成为指导艺术与手工艺实践的标志性准则"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把三项准则视为艺术与手工艺实践的指导。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-stones-of-venice-ch10",
+   "title": "《威尼斯之石》",
+   "description": "拉斯金1853年著作，延续普金关于哥特艺术的论断但支持较适度的威尼斯哥特式。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《威尼斯之石》（The Stones of Venice）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "《威尼斯之石》（The Stones of Venice）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1853年，他出版了《威尼斯之石》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1853年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "1853年，他出版了《威尼斯之石》（The Stones of Venice）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "他出版了《威尼斯之石》"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "延续了普金几年前关于哥特艺术的论断，但是拉斯金支持较为适度的威尼斯哥特式，而不是启迪了普金大多数设计的大教堂的新哥特式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "此书延续了普金（A. W. N. Pugin）几年前关于哥特艺术的论断。但是拉斯金支持较为适度的威尼斯哥特式，而不是启迪了普金大多数设计的大教堂的新哥特式。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年与立场，不记全书章节",
+     "state": "inferred",
+     "basis": "来源只作立场说明",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "拉斯金并不是普金那样的虔诚信徒"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调拉斯金对宣扬宗教风格并无兴趣。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-ruskin-gothic-labour-ch10",
+   "title": "拉斯金的哥特劳动观",
+   "description": "拉斯金越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼的关系。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "“哥特的天性”（The Nature of Gothic）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "在他的著名章节“哥特的天性”（The Nature of Gothic）中"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "拉斯金并不是普金那样的虔诚信徒"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该章节的取向，不记其全部文本",
+     "state": "inferred",
+     "basis": "来源只作立场说明",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "他对宣扬一种宗教风格并无兴趣。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以此说明拉斯金与普金的分歧。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-ruskin-perfection-criticism-ch10",
+   "title": "拉斯金对完美外观的批评",
+   "description": "拉斯金批评过于完美的建筑和室内，认为粗糙结果可能更好。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "拉斯金批评那些看起来过于完美的建筑和室内，他认为这样的完美抑制了人类精神中的不确定性，这种不确定性如果呈现为一种较粗糙的结果可能更好",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "拉斯金批评那些看起来过于完美的建筑和室内，他认为这样的完美抑制了人类精神中的不确定性，这种不确定性如果呈现为一种较粗糙的结果可能更好。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "在认同克莱尔对于机械批评的基础上"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "“机器取代技工是一种真正的堕落”，他写道，“它远远超过了同时代的其他任何罪恶，正将这个国家各地的大众带入到徒劳、没有条理、破坏性的斗争中，而对于斗争所争取的自由，他们对自己都无法解释其本质。”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "“机器取代技工是一种真正的堕落”，他写道，“它远远超过了同时代的其他任何罪恶，正将这个国家各地的大众带入到徒劳、没有条理、破坏性的斗争中，而对于斗争所争取的自由，他们对自己都无法解释其本质。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该批评及其引文，不记其全部美学主张",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "他同样关注自身工作过程中快乐的衰减以及对于财富的质疑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把对完美外观的批评与对机器取代技工的批评并列。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-ruskin-division-of-labour-ch10",
+   "title": "拉斯金对劳动分工的批评",
+   "description": "拉斯金在“哥特艺术的本质”中认为劳动分工侵害人类自尊。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "与密尔（Mill）相反，拉斯金在“哥特艺术的本质”（The Nature of Gothic）中认为，劳动分工侵害了人类的自尊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "与密尔（Mill）相反，拉斯金在“哥特艺术的本质”（The Nature of Gothic）中认为，劳动分工侵害了人类的自尊。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "拉斯金间接地批评了亚当·史密斯（Adam Smith）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "“人被划分为细小的部分——被打碎为生活的片段和碎屑；以至于一个人身上所剩余的所有才智碎片已经不足以制作一个扣针或一个钉子，而只能在制作一个扣针针尖或者一个钉子头中耗尽自身。”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "“人被划分为细小的部分——被打碎为生活的片段和碎屑；以至于一个人身上所剩余的所有才智碎片已经不足以制作一个扣针或一个钉子，而只能在制作一个扣针针尖或者一个钉子头中耗尽自身。”"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "亚当在《国富论》（The Wealth of Nations, 1776年）中以一家扣针厂中的劳动分工为例揭示了工厂系统的优点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "亚当在《国富论》（The Wealth of Nations, 1776年）中以一家扣针厂中的劳动分工为例揭示了工厂系统的优点。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记对劳动分工的批评，不记斯密理论全文",
+     "state": "inferred",
+     "basis": "来源只作对照",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "就像克莱尔一样，拉斯金认识到了英国在生产各种物品中所具有的力量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以斯密扣针厂为例说明拉斯金批评的对象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-ruskin-three-rules-ch10",
+   "title": "拉斯金的造物规则",
+   "description": "来源所记“哥特艺术的本质”中三条规则，正文只逐字给出第一条。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "“哥特艺术的本质”中最为人再三引用的段落是拉斯金对创造富有价值的产品和提高劳动力所描述的三条规则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "“哥特艺术的本质”中最为人再三引用的段落是拉斯金对创造富有价值的产品和提高劳动力所描述的三条规则："
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "永远不要鼓励制作没有任何必要性的任何物品，这类物品没有什么创造性值得分享",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "1. 永远不要鼓励制作没有任何必要性的任何物品，这类物品没有什么创造性值得分享。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源逐字给出的第一条规则，另两条来源未列，不补造",
+     "state": "inferred",
+     "basis": "来源只列一条",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "1. 永远不要鼓励制作没有任何必要性的任何物品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把三条规则作为该章节最常被引用的段落。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-pre-raphaelite-ch10",
+   "title": "拉斐尔前派兄弟会",
+   "description": "拉斯金1851至1854年间支持的画家群体，反对皇家学院生硬绘画。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "拉斐尔前派兄弟会（Pre-Raphaelite Brotherhood）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "自称为“拉斐尔前派兄弟会”（Pre-Raphaelite Brotherhood）的画家"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未给成立年份，只记受拉斯金支持期间",
+     "state": "not_found",
+     "scope": "来源本段未记成立年",
+     "evidence": []
+    },
+    {
+     "key": "key_persons",
+     "value": "但丁·迦百利·罗塞蒂；福特·马多克斯·布朗；爱德华·伯恩·琼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）、福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）"
+      },
+      {
+       "block": "S0011",
+       "quote": "爱德华·伯恩·琼斯（Edward Burne-Jones, 1833—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记拉斯金与该群体的关系及其成员，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作取向说明",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "因为他们受到了15世纪和16世纪意大利艺术的启发。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他们反对皇家学院的生硬绘画。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-rossetti-ch10",
+   "title": "但丁·迦百利·罗塞蒂",
+   "description": "拉斐尔前派画家，后来与莫里斯和伯恩·琼斯联系。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dante Gabriel Rosetti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1828—1882年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "拉斐尔前派画家",
+     "state": "inferred",
+     "basis": "依来源所述群体身份",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "自称为“拉斐尔前派兄弟会”（Pre-Raphaelite Brotherhood）的画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "后来与设计师威廉·莫里斯和朋友伯恩·琼斯进行联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "后来积极地与设计师威廉·莫里斯和他的朋友爱德华·伯恩·琼斯（Edward Burne-Jones, 1833—1898年）进行联系。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其与莫里斯圈的联系，不记其全部绘画",
+     "state": "inferred",
+     "basis": "来源另段述公司构想",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "罗塞蒂和他的朋友们已经讨论过成立一家公司生产装饰品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他作为拉斐尔前派与莫里斯之间的连接点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-maddox-brown-ch10",
+   "title": "福特·马多克斯·布朗",
+   "description": "拉斐尔前派画家，后来在伦敦工人学院授课。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ford Maddox Brown",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1821—1893年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "拉斐尔前派画家",
+     "state": "inferred",
+     "basis": "依来源所述群体身份",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）、福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）后来积极地与设计师威廉·莫里斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在伦敦工人学院授课",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "拉斯金说服了罗塞蒂和马多克斯·布朗到学院里授课"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述的授课与群体身份，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源另段述家具设计",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "拉斐尔前派艺术家福特·马多克斯·布朗（1821—1893年）或许已经设计过的一个圆形藤编椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明拉斯金在工人学院的教学网络。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-burne-jones-ch10",
+   "title": "爱德华·伯恩·琼斯",
+   "description": "很有天赋的画家，与莫里斯合作项目中采用拉斐尔前派中世纪主题。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edward Burne-Jones",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "爱德华·伯恩·琼斯（Edward Burne-Jones, 1833—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1833—1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "爱德华·伯恩·琼斯（Edward Burne-Jones, 1833—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "非常有天赋的画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "琼斯是一个非常有天赋的画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在自己的绘画以及与莫里斯合作的很多项目中采用“拉斐尔前派”的中世纪主题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "他在自己的绘画以及与莫里斯合作的很多项目中都采用“拉斐尔前派”的中世纪主题。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其绘画取向与莫里斯合作，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另段记亲属",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "爱德华的妻子乔治亚娜·伯恩-琼斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他列为拉斐尔前派与莫里斯合作的关键人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-working-mens-college-ch10",
+   "title": "伦敦工人学院",
+   "description": "1854年由基督教社会主义者莫里斯创立、拉斯金教授制图与设计的学院。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伦敦工人学院（Working Men's College）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "“伦敦工人学院”（Working Men's College）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1854年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "1854年，拉斯金在伦敦东区的“伦敦工人学院”（Working Men's College）里开始实施他想要做一名教师的人生理想。这个学院在那一年刚刚由“基督教社会主义运动”（Christian Socialist movement）中的杰出人物弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）创立。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伦敦东区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "1854年，拉斯金在伦敦东区的“伦敦工人学院”"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗里德里克·丹尼森·莫里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "由“基督教社会主义运动”（Christian Socialist movement）中的杰出人物弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）创立"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "拉斯金；罗塞蒂；马多克斯·布朗；爱德华·伯恩·琼斯；马克穆多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "拉斯金在这里教授制图与设计"
+      },
+      {
+       "block": "S0012",
+       "quote": "拉斯金说服了罗塞蒂和马多克斯·布朗到学院里授课，爱德华·伯恩·琼斯也加入了他们。"
+      },
+      {
+       "block": "S0012",
+       "quote": "学院的另一位行政人员阿瑟·赫吉特·马克穆多"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创立年、地点、课程与教师，不记全部校史",
+     "state": "inferred",
+     "basis": "来源只作课程概述",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "这需要通过包括制图、历史、科学和艺术方面的一系列课程来实现。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与科尔监督的设计院校作为两种教学思路对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "context",
+   "id": "person-fd-maurice-ch10",
+   "title": "弗里德里克·丹尼森·莫里斯",
+   "description": "基督教社会主义运动杰出人物，1854年创立伦敦工人学院。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "F. D. Maurice",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1805—1872年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "基督教社会主义运动中的杰出人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "“基督教社会主义运动”（Christian Socialist movement）中的杰出人物"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创立伦敦工人学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "由“基督教社会主义运动”（Christian Socialist movement）中的杰出人物弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）创立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其创立工人学院一事，不记其全部神学与社会主张",
+     "state": "inferred",
+     "basis": "来源只作创立陈述",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "这个学院在那一年刚刚由"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他放在基督教社会主义运动的语境中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-ruskin-education-broad-culture-ch10",
+   "title": "拉斯金的宽广文化教育观",
+   "description": "拉斯金认为设计技术只是培养好设计师的宽广文化结构中的一部分。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他认为设计技术只是能够培养出一名好设计师的远为宽广的文化结构中的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "他认为设计技术只是能够培养出一名好设计师的远为宽广的文化结构中的一部分。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "在他的宣言中，拉斯金与科尔的最大不同之处在于"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "相对于受亨利·科尔监督、遍布英格兰、多少有些呆板的设计院校，工人学院的教学是另一种思路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "相对于受亨利·科尔监督、遍布英格兰、多少有些呆板的设计院校，工人学院的教学是另一种思路。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "在19世纪50年代，受拉斯金著作的影响，关于英国设计教育的讨论被激发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "在19世纪50年代，受拉斯金著作的影响，关于英国设计教育的讨论被激发"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该教育观及其与科尔的对照，不记工人学院全部课程",
+     "state": "inferred",
+     "basis": "来源只作影响陈述",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "很多人开始阅读拉斯金的作品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一差别视为拉斯金与科尔的最大不同。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-cornhill-ch10",
+   "title": "《康希尔》杂志",
+   "description": "拉斯金1860年发表政治经济学文章的新杂志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《康希尔》（Cornhill）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "发表于新的《康希尔》（Cornhill）杂志上的一系列政治经济学方面的文章"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "新的《康希尔》（Cornhill）杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1860年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "到1860年时，拉斯金被邀请向不同层次的听众宣讲他关于设计道德的观点。这一年，他将自己对于道德的关注压缩为发表于新的《康希尔》（Cornhill）杂志上的一系列政治经济学方面的文章。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "拉斯金关于政治经济学的一系列文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "一系列政治经济学方面的文章"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名与拉斯金文章，不记该刊全部目录",
+     "state": "inferred",
+     "basis": "来源只作读者反应",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "三期之后，杂志读者们被激怒了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该刊作为拉斯金政治经济学文章的发表场所。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-unto-this-last-ch10",
+   "title": "《给未来者言》",
+   "description": "拉斯金1862年将《康希尔》文章结集出版的著作，后来被甘地称作“我生命的转折点”。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《给未来者言》（Unto This Last）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "《给未来者言》（Unto This Last）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些文章以《给未来者言》（Unto This Last）为名出版"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1860年之后两年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "到1860年时"
+      },
+      {
+       "block": "S0014",
+       "quote": "两年后，这些文章以《给未来者言》（Unto This Last）为名出版"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些文章以《给未来者言》（Unto This Last）为名出版"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "在发表于《康希尔》的文章中，拉斯金严厉斥责富人剥削那些为他们工作的人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "在发表于《康希尔》的文章中，拉斯金严厉斥责富人剥削那些为他们工作的人。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记结集年与来源所述评价，不记全书章节",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作“我生命的转折点”。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把甘地的评价作为该书后世影响的证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-ruskin-standard-wage-ch10",
+   "title": "拉斯金的标准工资主张",
+   "description": "拉斯金呼吁正义感而非剥削关系，提出为所有劳动者制定标准工资的激进建议。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他呼吁一种正义感而非雇佣者与被雇佣者之间的剥削关系，提出了一个要求为所有劳动者制定标准工资的激进建议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "他呼吁一种正义感而非雇佣者与被雇佣者之间的剥削关系，提出了一个要求为所有劳动者制定标准工资的激进建议。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "拉斯金严厉斥责富人剥削那些为他们工作的人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该主张在来源中的表述，不记其经济学论证",
+     "state": "inferred",
+     "basis": "来源只作批评",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他在政治经济学领域的鲁莽表现也暴露出其在经济学训练上的缺失"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源也指出其经济学训练缺失。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "dispute",
+   "role": "context",
+   "id": "event-cornhill-withdrawal-ch10",
+   "title": "《康希尔》文章撤稿",
+   "description": "拉斯金的文章激怒读者后第四篇被撤稿。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "杂志文章被撤稿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "第四篇文章被撤稿"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1860年发表第三期之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "到1860年时"
+      },
+      {
+       "block": "S0014",
+       "quote": "三期之后，杂志读者们被激怒了，第四篇文章被撤稿"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "三期之后，杂志读者们被激怒了，第四篇文章被撤稿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "三期之后，杂志读者们被激怒了，第四篇文章被撤稿"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "拉斯金严厉斥责富人剥削那些为他们工作的人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "拉斯金严厉斥责富人剥削那些为他们工作的人。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "这些文章后来在拉斯金以书的形式出版后才为人所知",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些文章后来在拉斯金以书的形式出版后才为人所知。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记撤稿事件，不记读者来信内容",
+     "state": "inferred",
+     "basis": "来源只作反应陈述",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "杂志读者们被激怒了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以撤稿说明拉斯金政治经济学文章的接受阻力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-ruskin-influence-on-designers-ch10",
+   "title": "拉斯金对设计师政治参与的影响",
+   "description": "来源所述拉斯金为莫里斯和马克穆多树立的榜样。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他还是为他人树立起榜样，如威廉·莫里斯和阿瑟·赫吉特·马克穆多，他们逐渐相信政治参与对于设计实践不可或缺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他还是为他人树立起榜样，如威廉·莫里斯和阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo），他们逐渐相信政治参与对于设计实践不可或缺。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉斯金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他还是为他人树立起榜样"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "他最成功的地方就是对亨利·科尔机械的艺术与设计教育体系的批评，以及他对建筑 师和设计师道德价值的支持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他最成功的地方就是对亨利·科尔机械的艺术与设计教育体系的批评，以及他对建筑 师和设计师道德价值的支持。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的影响与批评，不记两位设计师的全部政治活动",
+     "state": "inferred",
+     "basis": "来源只作批评",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他在政治经济学领域的鲁莽表现也暴露出其在经济学训练上的缺失"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把政治参与视为拉斯金传给后来设计师的关键观念。",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+# 知识元字段契约 ku-fields.yaml
+# 版本 0.1.0  日期 2026-12-03
+#
+# 三层分工（沿用现有系统已验证的做法）：
+#   元数据 = 我是谁、我属于哪类、我凭什么存在
+#   内容   = 关于对象本身的知识，逐字段带「值状态 + 证据」
+#   关系   = 与其它知识元的正式连接，单独一层，不塞进内容
+#
+# req 取值：
+#   must = 该类必备。没有值时也必须显式写 not_found / not_applicable / pending 及理由，不许留空。
+#   cond = 条件字段。来源有则填；不适用时写 not_applicable + reason。
+#   opt  = 可选。不填不报错。
+# card 取值：single 单值｜multi 多值逐条｜object 结构化子字段
+#
+# 特别注意：本文件只定义字段与填写规则，不含任何史实。所有示例都是占位符。
+
+meta:
+  version: 0.1.0
+  date: "2026-12-03"
+
+# ── 公共元数据：所有类型共用 ──────────────────────────────────
+public:
+  required:
+    - {key: id, zh: 标识, card: single, def: "稳定 slug，全库唯一，建卡后不改；文件名为 <id>.md"}
+    - {key: title, zh: 标题, card: single, def: "中文名（原文名/英文名）；同名对象须加消歧限定"}
+    - {key: type, zh: 类型, card: single, def: "15 类之一，须与所在目录一致"}
+    - {key: sub_type, zh: 子类, card: single, def: "该类型的受控子类；未登记的值非法"}
+    - {key: role, zh: 角色, card: single, def: "subject/actor/context/source_document 之一；其余角色不得建卡"}
+    - {key: sources, zh: 来源, card: object, def: "每条含 doc_id、citation、location；网页另记 accessed_date"}
+    - {key: evidence_status, zh: 证据状态, card: single, def: "由字段值状态派生，不手填更好看的等级"}
+    - {key: confidence, zh: 把握, card: single, def: "low/medium/high；须与已核字段比例相称，不得因字数多而升高"}
+    - {key: created, zh: 建卡日期, card: single, def: "YYYY-MM-DD，重写内容不得重置"}
+    - {key: updated, zh: 实质修订日, card: single, def: "YYYY-MM-DD；只改错别字不算实质修订"}
+  optional:
+    - {key: aliases, zh: 别名, card: multi, def: "有据的异名与译名；相邻概念不得合并为别名"}
+    - {key: tags, zh: 标签, card: multi, def: "检索用；标签共现不构成关系"}
+    - {key: period, zh: 时期, card: single, def: "对象主要适用的历史时期，粒度须与证据相称"}
+    - {key: version, zh: 版本, card: single, def: "卡片版本号，从 1 起"}
+    - {key: last_verified, zh: 最近核对, card: single, def: "仅在实际核对后填写，并说明核对范围"}
+    - {key: process_ref, zh: 过程引用, card: single, def: "指向 sources/ 下的摄入或裁决记录，不复制过程正文进卡"}
+
+  sources_subfields:
+    - {key: doc_id, zh: 来源标识, def: "与 sources/ 下目录名一致；外部网页用 web-YYYY-keyword"}
+    - {key: citation, zh: 书目, def: "Chicago 17 简化式；缺项不补造"}
+    - {key: location, zh: 定位, def: "章节 + 印刷页/行段；网页写小节 + 访问日期"}
+    - {key: original_quote, zh: 原书引文, def: "原书直接出处必填逐字摘录；外部网页按需"}
+    - {key: accessed_date, zh: 访问日期, def: "外部网页必填"}
+
+# ── 正文骨架：六节，顺序固定 ──────────────────────────────────
+sections:
+  - {key: description, zh: 描述, rule: "两句话内说清对象是谁/是什么、范围与必要限定；不得只写来源范围声明"}
+  - {key: content, zh: 核心内容, rule: "字段表，四列：字段｜值｜值状态｜证据。每个值都要有状态"}
+  - {key: external, zh: 外部补足, rule: "本批次来源之外补充的知识，须另注来源；没有就写无，不写空话"}
+  - {key: significance, zh: 历史意义, rule: "在具体条件下起了什么作用；区分来源评价与研究分析"}
+  - {key: questions, zh: 比较与研究问题, rule: "可比之处、可追问的联系、尚未证实的解释"}
+  - {key: verification, zh: 验证状态, rule: "本次核对了什么、范围到哪、还有什么未解决"}
+
+# ── 各类型字段组 ──────────────────────────────────────────
+types:
+
+  person:
+    groups:
+      - name: 名称与身份
+        fields:
+          - {key: name_original, zh: 原名, card: single, req: must, def: "原语言全名及书写系统；与 title 指向同一人"}
+          - {key: name_variants, zh: 异名与拼写变体, card: multi, req: cond, def: "有据的转写、缩写、笔名；不合并他人"}
+          - {key: gender, zh: 性别, card: single, req: opt, def: "仅在有据或研究必要时填写"}
+          - {key: birth_death, zh: 生卒, card: single, req: cond, def: "保留已知的一端与历法精度，不把只有年份补成 1 月 1 日"}
+          - {key: birthplace, zh: 出生地, card: single, req: cond, def: "历史行政归属与现代地名分列"}
+          - {key: deathplace, zh: 去世地, card: single, req: cond, def: "同上"}
+      - name: 训练与执业
+        fields:
+          - {key: training, zh: 训练, card: multi, req: cond, def: "学徒、工场历练、学校、自学；逐条给时间与场所，不硬套现代学位"}
+          - {key: teachers, zh: 师承, card: multi, req: cond, def: "具体师从关系；影响与正式授业分开"}
+          - {key: employers, zh: 任职与受雇, card: multi, req: cond, def: "机构 + 职位 + 起止；同一段经历只维护一次"}
+          - {key: partnerships, zh: 合伙与事务所, card: multi, req: cond, def: "合伙关系、共同署名、事务所作坊的成员身份"}
+          - {key: professional_roles, zh: 执业身份, card: multi, req: must, def: "设计师/工匠/工程师/厂主等，逐条给证据；身份不是标签堆叠"}
+          - {key: licences_registration, zh: 执业注册/资格, card: multi, req: opt, def: "有注册制度时填写"}
+      - name: 成果与影响
+        fields:
+          - {key: major_works, zh: 代表作品, card: multi, req: must, def: "链接已有 work 卡或给可识别名称；标明本卡覆盖范围，不称全集"}
+          - {key: patents, zh: 专利, card: multi, req: opt, def: "专利号 + 授予年 + 标的；链接 archive(patent)"}
+          - {key: writings, zh: 著述, card: multi, req: opt, def: "著作、文章、讲稿；刊行者链 publication"}
+          - {key: teaching, zh: 教学, card: multi, req: cond, def: "任教机构、课程、时段"}
+          - {key: awards, zh: 获奖, card: multi, req: opt, def: "奖项 + 授予机构 + 年份；不明确者不补造"}
+          - {key: reception, zh: 后世评价, card: multi, req: cond, def: "具名评价与时间；区分当时评价与后世追认"}
+      - name: 边界
+        fields:
+          - {key: attribution_note, zh: 署名与归属, card: single, req: cond, def: "厂内设计、集体署名、存疑归属如何处置"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "明确不属于此人的贡献，防止把后世应用回记"}
+
+  family:
+    groups:
+      - name: 基本
+        fields:
+          - {key: family_name, zh: 族名, card: single, req: must, def: "含原文与译名；不因同姓推定同族"}
+          - {key: lineage_basis, zh: 成员资格依据, card: single, req: must, def: "血缘/婚姻/收养/收徒，说明据何判断"}
+          - {key: origin_place, zh: 起源地, card: single, req: cond, def: "链接 place"}
+          - {key: active_period, zh: 活动期, card: single, req: cond, def: "最早有据活动到终止；不确定处留白并标状态"}
+      - name: 成员与联结
+        fields:
+          - {key: members, zh: 成员, card: multi, req: must, def: "人物 + 支系 + 活动期 + 归属依据"}
+          - {key: marriages, zh: 联姻, card: multi, req: cond, def: "时间 + 双方 + 关联家族；联姻不合并家族"}
+          - {key: transmission, zh: 承继, card: multi, req: cond, def: "技艺、字号、财产如何传给下一代"}
+      - name: 经营与作品
+        fields:
+          - {key: firm_holdings, zh: 关联企业, card: multi, req: cond, def: "链接 institution，并说明所有/经营/受雇的区别"}
+          - {key: notable_works, zh: 相关作品, card: multi, req: cond, def: "以家族为单位的产出；个人作品归 person"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "不预设完整族谱与世代连续"}
+
+  institution:
+    groups:
+      - name: 身份
+        fields:
+          - {key: official_name, zh: 正式名称, card: single, req: must, def: "含原语言；简称另列，不由中文简称造新机构"}
+          - {key: ownership_form, zh: 所有形式, card: single, req: cond, def: "家族所有/合伙/股份/国有/合作社；不据此推定治理方式"}
+          - {key: founded, zh: 成立, card: single, req: cond, def: "年份或区间 + 依据性质（注册/开业/首份目录）"}
+          - {key: dissolved, zh: 终止, card: single, req: cond, def: "停产、合并、清算分别写明；不确定不写终点"}
+          - {key: founders, zh: 创办者, card: multi, req: cond, def: "人物/家族 + 角色"}
+          - {key: parent_org, zh: 隶属, card: single, req: cond, def: "上级机构或集团；与受托生产区分"}
+      - name: 场所与规模
+        fields:
+          - {key: locations, zh: 厂址与迁址, card: multi, req: cond, def: "链接 place/building + 起止 + 该址承担的功能"}
+          - {key: production_capacity, zh: 产能, card: multi, req: opt, def: "产量、班次、设备数；须给年份与口径"}
+          - {key: workforce, zh: 人员规模, card: multi, req: opt, def: "人数与构成；给年份，不把峰值当常态"}
+          - {key: production_lines, zh: 生产门类, card: multi, req: cond, def: "产品线与工序范围，链接 work 与 procedure"}
+      - name: 品牌与流通
+        fields:
+          - {key: brands, zh: 品牌与商标, card: multi, req: cond, def: "品牌名、商标、注册年；品牌不是机构本身"}
+          - {key: catalogs, zh: 目录与样本, card: multi, req: cond, def: "链接 publication(trade_catalog)"}
+          - {key: distribution, zh: 销售与分销, card: multi, req: cond, def: "自营/代理/百货/出口；给年份"}
+      - name: 沿革与收藏
+        fields:
+          - {key: key_persons, zh: 关键人物, card: multi, req: cond, def: "职位 + 起止，不把受雇写成成员资格"}
+          - {key: succession, zh: 承继与更名, card: multi, req: cond, def: "改名、合并、国有化；法人更替才拆卡"}
+          - {key: holdings, zh: 藏品与档案, card: multi, req: opt, def: "机构自藏或受托保管；与生产活动分开"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与同名建筑、同名品牌、同名风格的界限"}
+
+  polity:
+    groups:
+      - name: 基本
+        fields:
+          - {key: official_name, zh: 正式名称, card: single, req: must, def: "含时期限定，政权更替不共用一个名称"}
+          - {key: jurisdiction, zh: 管辖范围, card: single, req: must, def: "领土与权限；链接 place"}
+          - {key: active_period, zh: 存续期, card: single, req: must, def: "起止与依据"}
+          - {key: relevant_functions, zh: 与本研究相关的职能, card: multi, req: cond, def: "立法、关税、专利、标准、采购等，仅列有据者"}
+          - {key: agencies, zh: 下属机构, card: multi, req: opt, def: "链接 institution"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与不行使统治权的官署分开"}
+
+  civilization:
+    groups:
+      - name: 基本
+        fields:
+          - {key: name, zh: 名称, card: single, req: must, def: "含命名来源与使用者"}
+          - {key: period, zh: 时期, card: single, req: must, def: "起止与精度"}
+          - {key: geographic_scope, zh: 地理范围, card: single, req: must, def: "链接 place"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与跨国风格运动、单一国家的界限"}
+
+  culture:
+    groups:
+      - name: 形态
+        fields:
+          - {key: culture_type, zh: 形态类别, card: single, req: must, def: "运动/风格/复兴/传统/场景，与 sub_type 一致"}
+          - {key: period_range, zh: 有据使用区间, card: single, req: must, def: "最早与最晚的有据使用，不写成机构存续期"}
+          - {key: geographic_scope, zh: 扩散范围, card: multi, req: cond, def: "链接 place；分核心区与传播区"}
+          - {key: defining_traits, zh: 界定特征, card: multi, req: must, def: "形态、材料、工艺、语汇上的可观察特征，逐条给证据"}
+      - name: 载体与主体
+        fields:
+          - {key: key_participants, zh: 关键人物与机构, card: multi, req: cond, def: "链接 person/institution，并说明其在形态中的角色"}
+          - {key: key_objects, zh: 代表作品, card: multi, req: cond, def: "链接 work/building；只列有据者，不称全集"}
+          - {key: formations, zh: 组织与刊物, card: multi, req: cond, def: "学校、协会、期刊；这些本身另有卡，此处只作承载"}
+          - {key: spread_channels, zh: 传播渠道, card: multi, req: cond, def: "展览、刊物、教学、出口、殖民网络等"}
+      - name: 关系与争议
+        fields:
+          - {key: naming_history, zh: 命名史, card: multi, req: cond, def: "自称、他称、后设命名分开；后设名不得冒充当时用语"}
+          - {key: relation_to_prior, zh: 与先前形态的关系, card: multi, req: cond, def: "继承、反拨、并存；不预设线性演进"}
+          - {key: transformation, zh: 转变与终止, card: multi, req: cond, def: "式微、分化、被吸收；不强行给终止年"}
+          - {key: contested_boundaries, zh: 边界争议, card: multi, req: cond, def: "哪些对象算不算在内，谁说的"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与同名机构、同名术语的界限"}
+
+  place:
+    groups:
+      - name: 空间身份
+        fields:
+          - {key: modern_name, zh: 今名, card: single, req: must, def: "现行地名与范围"}
+          - {key: historical_names, zh: 历史名称, card: multi, req: cond, def: "名称 + 适用期 + 范围；不互相覆盖"}
+          - {key: place_type, zh: 地理性质, card: single, req: must, def: "城市/区域/国家/街区/场地"}
+          - {key: coordinates, zh: 坐标, card: single, req: opt, def: "区域与线路不强给单点"}
+          - {key: spatial_scope, zh: 空间范围, card: single, req: cond, def: "本卡采用的范围与定义来源"}
+      - name: 归属与沿革
+        fields:
+          - {key: administrative_context, zh: 行政归属, card: multi, req: cond, def: "按时期记录；不把今属直接套到历史年份"}
+          - {key: spatial_history, zh: 空间沿革, card: multi, req: cond, def: "建置、扩界、功能变化"}
+          - {key: economic_context, zh: 产业与交通条件, card: multi, req: cond, def: "与设计生产相关的区位条件，如原料、水路、铁路"}
+      - name: 关联
+        fields:
+          - {key: related_works, zh: 相关作品与建筑, card: multi, req: opt, def: "链接 work/building；同地不自动成强关系"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与建筑、行政区划制度的界限"}
+
+  building:
+    groups:
+      - name: 营建
+        fields:
+          - {key: original_name, zh: 原名, card: single, req: cond, def: "含原语言"}
+          - {key: building_type, zh: 建筑类型, card: single, req: must, def: "厂房/校舍/展馆/店铺等，与 sub_type 一致"}
+          - {key: location, zh: 位置, card: single, req: must, def: "链接 place；地址写 location_note"}
+          - {key: design_period, zh: 设计时间, card: single, req: cond, def: "方案、定稿、开工、竣工分列，不合并为一个年份"}
+          - {key: designers, zh: 设计者, card: multi, req: cond, def: "建筑师/工程师/厂内设计，逐条给角色"}
+          - {key: builders, zh: 建造者, card: multi, req: cond, def: "营造厂、施工方、结构承包商"}
+          - {key: clients, zh: 委托方, card: multi, req: cond, def: "业主/出资方；与使用者分开"}
+      - name: 结构与材料
+        fields:
+          - {key: structure_system, zh: 结构体系, card: single, req: cond, def: "框架、拱、桁架等；给来源依据"}
+          - {key: materials, zh: 主要材料, card: multi, req: cond, def: "链接 term(material)；分主体与装饰"}
+          - {key: dimensions, zh: 尺度, card: multi, req: opt, def: "测量对象 + 数值 + 单位"}
+          - {key: spatial_program, zh: 空间构成, card: multi, req: cond, def: "功能分区与流线；展馆另记展陈"}
+      - name: 变迁
+        fields:
+          - {key: alterations, zh: 改建与损毁, card: multi, req: cond, def: "时间 + 部位 + 性质"}
+          - {key: current_state, zh: 现存状态, card: single, req: cond, def: "存/毁/改；给观察或来源日期"}
+          - {key: heritage_status, zh: 保护身份, card: multi, req: opt, def: "列入名录的时间与级别"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与可移动作品、固定装修、城市地块的界限"}
+
+  work:
+    groups:
+      - name: 身份与设计
+        fields:
+          - {key: title_original, zh: 原名, card: single, req: cond, def: "型号名、商品名、方案名；命名性质（原题/后拟/描述）须标明"}
+          - {key: object_type, zh: 器物类型, card: single, req: must, def: "椅、壶、海报、字体等，与 sub_type 一致"}
+          - {key: designers, zh: 设计者, card: multi, req: cond, def: "人物/机构 + 角色 + 部位；厂内集体设计写机构"}
+          - {key: design_date, zh: 设计时间, card: single, req: cond, def: "设计、定稿、投产分列；概数标 inferred"}
+          - {key: client, zh: 委托方, card: multi, req: cond, def: "委托、资助、指定；与购买者区分"}
+          - {key: design_rationale, zh: 设计意图, card: single, req: cond, def: "来源所述目标与约束；与研究者分析分开"}
+      - name: 生产与材料
+        fields:
+          - {key: manufacturers, zh: 制造者, card: multi, req: cond, def: "链接 institution；授权生产另记"}
+          - {key: materials, zh: 材料, card: multi, req: must, def: "链接 term(material)；主材与辅材分列"}
+          - {key: procedures, zh: 工艺, card: multi, req: cond, def: "链接 procedure；不确定的工序不反推"}
+          - {key: structure_joint, zh: 结构与连接, card: single, req: cond, def: "榫、焊、铆、螺钉等；给可观察依据"}
+          - {key: dimensions, zh: 尺寸, card: multi, req: cond, def: "测量对象 + 数值 + 单位；系列不给单一尺寸"}
+          - {key: mass, zh: 重量, card: single, req: opt, def: "适用于可核对的实物"}
+          - {key: production_method, zh: 生产方式, card: single, req: cond, def: "手作单件/批量/系列化部件；与产量一致"}
+          - {key: quantity, zh: 产量, card: multi, req: opt, def: "数量 + 年份/区间 + 口径（累计/年产量/批次）"}
+          - {key: model_number, zh: 型号与货号, card: multi, req: cond, def: "厂方编号、目录号；与实物馆藏号分开"}
+      - name: 流通与使用
+        fields:
+          - {key: price, zh: 价格, card: multi, req: opt, def: "金额 + 币种 + 年份 + 性质（目录价/实售价/批发价）"}
+          - {key: distribution, zh: 销售渠道, card: multi, req: opt, def: "自营、代理、百货、出口"}
+          - {key: intended_use, zh: 用途与场景, card: single, req: cond, def: "来源所述的预期使用；与实测使用分开"}
+          - {key: target_user, zh: 目标用户, card: single, req: cond, def: "来源明说的市场定位，不由价格反推"}
+          - {key: markings, zh: 印记与铭牌, card: multi, req: cond, def: "商标、钢印、标签；真伪判断的重要依据"}
+      - name: 版本与实物
+        fields:
+          - {key: variants, zh: 变体与再版, card: multi, req: cond, def: "改款、再版、授权版；用关系表达，不各建同义卡"}
+          - {key: counterfeit_note, zh: 仿制, card: multi, req: opt, def: "未授权仿制的有据记载；不把疑似写成确定"}
+          - {key: instances, zh: 存世实例, card: multi, req: cond, def: "馆藏号 + 收藏机构 + 状态 + 证据；实物与型号分开"}
+          - {key: patents, zh: 专利, card: multi, req: opt, def: "链接 archive(patent)"}
+          - {key: exhibition_history, zh: 展出史, card: multi, req: opt, def: "链接 event(exhibition)，给年份与展名"}
+          - {key: condition, zh: 保存状况, card: single, req: opt, def: "针对具体实物，不针对型号"}
+      - name: 边界
+        fields:
+          - {key: instance_boundary, zh: 型号与实物边界, card: single, req: must, def: "本卡描述的是设计对象还是具体实物，必须说清"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与建筑、图纸、图录的界限"}
+
+  publication:
+    groups:
+      - name: 书目身份
+        fields:
+          - {key: title_original, zh: 原题, card: single, req: must, def: "刊名/书名，含副题与变体"}
+          - {key: publication_type, zh: 出版类型, card: single, req: must, def: "与 sub_type 一致"}
+          - {key: authors_editors, zh: 责任者, card: multi, req: cond, def: "作者、编者、主编，责任范围分开"}
+          - {key: publisher, zh: 出版者, card: multi, req: cond, def: "链接 institution；与印刷者、发行者分开"}
+          - {key: place, zh: 出版地, card: single, req: cond, def: "绑定具体版本"}
+          - {key: year_range, zh: 刊行年份, card: single, req: must, def: "起止 + 期数/卷数；不把馆藏覆盖期当刊行期"}
+          - {key: frequency, zh: 刊期, card: single, req: opt, def: "周刊/月刊/不定期"}
+          - {key: identifiers, zh: 标识号, card: multi, req: opt, def: "ISSN/ISBN/OCLC；历史原版无号不补造"}
+      - name: 内容
+        fields:
+          - {key: contents, zh: 内容构成, card: multi, req: cond, def: "栏目、章节、图版范围；有实质介绍"}
+          - {key: illustrations, zh: 图像, card: multi, req: cond, def: "图版数量、技法、是否彩色；给页码范围"}
+          - {key: editorial_stance, zh: 立场与导向, card: single, req: opt, def: "来源所述编辑方针；与研究者判断分开"}
+          - {key: audience, zh: 读者对象, card: single, req: cond, def: "来源明说的对象，不凭发行量反推"}
+      - name: 流通与版本
+        fields:
+          - {key: distribution, zh: 发行, card: multi, req: cond, def: "定价、赠阅、代理、出口"}
+          - {key: editions, zh: 版次与重印, card: multi, req: cond, def: "版次 + 年份 + 差异"}
+          - {key: holdings, zh: 馆藏, card: multi, req: opt, def: "馆藏机构 + 索书号 + 残缺情况"}
+          - {key: digital_access, zh: 数字获取, card: multi, req: opt, def: "链接 + 访问日期 + 覆盖范围"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与单篇文章、未刊样本、出版机构的界限"}
+
+  archive:
+    groups:
+      - name: 文献身份
+        fields:
+          - {key: title_original, zh: 原题, card: single, req: must, def: "原件题名；无题名时用描述性暂题并标明性质"}
+          - {key: doc_type, zh: 文献类型, card: single, req: must, def: "与 sub_type 一致"}
+          - {key: creators, zh: 制作者, card: multi, req: must, def: "作者、绘图者、签发者、抄写者分别列"}
+          - {key: date_range, zh: 成文时间, card: single, req: cond, def: "成文、签署、寄发分列；精度如实"}
+          - {key: place_of_origin, zh: 成文地, card: single, req: cond, def: "链接 place"}
+          - {key: language, zh: 语言, card: single, req: cond, def: "原件语言"}
+      - name: 载体与内容
+        fields:
+          - {key: physical_form, zh: 载体形态, card: single, req: cond, def: "纸、描图纸、蓝晒、照片；尺寸与页数"}
+          - {key: extent, zh: 数量, card: single, req: opt, def: "页/张/件 + 单位"}
+          - {key: content_summary, zh: 内容摘要, card: single, req: must, def: "这份文献实际写了什么，不写空泛介绍"}
+          - {key: related_objects, zh: 涉及对象, card: multi, req: cond, def: "链接 work/building/institution；区分记载对象与被记载关系"}
+      - name: 保管与获取
+        fields:
+          - {key: holding_institution, zh: 保管机构, card: single, req: cond, def: "链接 institution"}
+          - {key: collection_ref, zh: 档号, card: single, req: cond, def: "全宗/系列/卷/件号或索书号"}
+          - {key: provenance, zh: 来源与流传, card: multi, req: opt, def: "移交、购藏、捐赠；不推测"}
+          - {key: access_note, zh: 阅读条件, card: single, req: cond, def: "实际读到的是原件、影像还是刊本；转引须声明"}
+          - {key: published_in, zh: 刊录, card: multi, req: opt, def: "链接 publication；全文/节录/转述性质"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与已刊图录、二次文献的界限"}
+
+  term:
+    groups:
+      - name: 词形与定义
+        fields:
+          - {key: term_original, zh: 原词, card: single, req: must, def: "原语言词形，不以文件名代替考证"}
+          - {key: term_language, zh: 原语, card: single, req: cond, def: "语言代码"}
+          - {key: term_zh, zh: 中文词, card: single, req: must, def: "首选译名；过宽译名会抹掉技术区别"}
+          - {key: translations, zh: 译名变体, card: multi, req: opt, def: "有据的异译"}
+          - {key: avoid_translations, zh: 应避免的译法, card: multi, req: opt, def: "常见误译及原因"}
+          - {key: definition, zh: 定义, card: single, req: must, def: "必要特征；不能只用一个实例代替概念"}
+          - {key: scope_note, zh: 适用范围, card: single, req: must, def: "适用、排除与边界情况"}
+          - {key: term_type, zh: 术语类别, card: single, req: must, def: "材料名/工艺名/器物类型名/风格名/职务名/概念"}
+      - name: 沿革与关系
+        fields:
+          - {key: first_attested, zh: 最早有据用例, card: single, req: cond, def: "不给确定发明年；最早已见≠发明"}
+          - {key: coined_by, zh: 提出者, card: multi, req: opt, def: "有据者才填"}
+          - {key: broader_terms, zh: 上位概念, card: multi, req: cond, def: "分类依据"}
+          - {key: narrower_terms, zh: 下位概念, card: multi, req: cond, def: "分析性细分与正式建档术语分开"}
+          - {key: distinctions, zh: 辨析, card: multi, req: cond, def: "与易混概念的差别与可否替换"}
+      - name: 材料专属（term_type=material 时）
+        fields:
+          - {key: material_properties, zh: 材料属性, card: multi, req: cond, def: "强度、耐热、透明度、可加工性；给来源或测试条件"}
+          - {key: availability, zh: 供应与可得性, card: multi, req: cond, def: "产地、供应量、进口依赖；给年份"}
+          - {key: cost_note, zh: 成本特征, card: single, req: opt, def: "相对成本或价格区间；不精确到无据数字"}
+          - {key: processing_limits, zh: 加工限制, card: multi, req: cond, def: "成型、连接、收缩、老化等问题"}
+      - name: 边界
+        fields:
+          - {key: usage_examples, zh: 用例, card: multi, req: cond, def: "链接具体对象；实例特征不全部升为定义"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与风格实体、观念、器物实例的界限"}
+
+  idea:
+    groups:
+      - name: 主张
+        fields:
+          - {key: idea_statement, zh: 主张陈述, card: single, req: must, def: "用一句可检验的话概括，不加褒贬"}
+          - {key: original_formulation, zh: 原始表述, card: single, req: cond, def: "提出者的原话或原书表述，附定位"}
+          - {key: proponents, zh: 主张者, card: multi, req: cond, def: "人物/机构 + 角色；区分提出、传播、挪用"}
+          - {key: first_stated, zh: 首次表述, card: single, req: cond, def: "时间 + 场合；不确定标状态"}
+          - {key: key_terms, zh: 关键术语, card: multi, req: cond, def: "链接 term；概念不能自造"}
+      - name: 语境与论证
+        fields:
+          - {key: context, zh: 语境, card: single, req: cond, def: "针对什么状况提出的；与后世复述分开"}
+          - {key: arguments, zh: 论证, card: multi, req: cond, def: "支撑理由，逐条"}
+          - {key: applications, zh: 应用, card: multi, req: cond, def: "链接 work/institution/procedure；应用不等于主张者本人所为"}
+          - {key: critiques, zh: 批评, card: multi, req: cond, def: "具名批评与时间；不把批评写成定论"}
+          - {key: influence, zh: 影响, card: multi, req: cond, def: "后续引用与转化，区分直接影响与相似"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与单词术语、口号、运动的界限"}
+
+  event:
+    groups:
+      - name: 基本
+        fields:
+          - {key: event_type, zh: 事件类型, card: single, req: must, def: "与 sub_type 一致"}
+          - {key: date_range, zh: 起止, card: single, req: must, def: "开始、结束、阶段；不随意延长终点"}
+          - {key: location, zh: 地点, card: multi, req: cond, def: "链接 place/building"}
+          - {key: organizers, zh: 组织者, card: multi, req: cond, def: "机构/人物 + 角色"}
+          - {key: participants, zh: 参与者, card: multi, req: cond, def: "人物/机构/作品 + 具体角色与阶段"}
+      - name: 过程
+        fields:
+          - {key: cause, zh: 起因, card: single, req: cond, def: "来源所述背景；解释不等于因果识别"}
+          - {key: process, zh: 经过, card: multi, req: must, def: "按阶段或时间展开；计划/举办/取消分开写"}
+          - {key: outputs, zh: 产出, card: multi, req: cond, def: "作品、奖项、决议、目录等"}
+          - {key: result, zh: 结果, card: single, req: cond, def: "即时结果；与后续影响分开"}
+          - {key: later_impact, zh: 后续影响, card: multi, req: cond, def: "须标明判断主体（谁认为有影响）"}
+      - name: 边界
+        fields:
+          - {key: documented_in, zh: 记载于, card: multi, req: cond, def: "链接 archive/publication"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与惯例、机构史的界限"}
+
+  procedure:
+    groups:
+      - name: 目的与条件
+        fields:
+          - {key: action_name, zh: 动作名称, card: single, req: must, def: "做什么、对什么做"}
+          - {key: purpose, zh: 目的, card: single, req: must, def: "该工序要达成的效果"}
+          - {key: period_developed, zh: 发展期, card: single, req: cond, def: "出现、成熟、普及分开判断"}
+          - {key: developed_by, zh: 发展者, card: multi, req: opt, def: "证据充分才认定唯一发明者"}
+          - {key: inputs, zh: 输入, card: multi, req: must, def: "材料、半成品、能源、信息"}
+          - {key: tools, zh: 工具与设备, card: multi, req: cond, def: "工具、机器、模具；给年代或型号"}
+      - name: 步骤与参数
+        fields:
+          - {key: steps, zh: 步骤, card: multi, req: must, def: "有序动作 + 结果；不为凑格式编造序列"}
+          - {key: parameters, zh: 关键参数, card: multi, req: cond, def: "温度、压力、时间、含水率；无据不给数字"}
+          - {key: division_of_labour, zh: 分工, card: multi, req: cond, def: "谁做哪一步；与角色区分"}
+          - {key: mechanization, zh: 机械化程度, card: single, req: cond, def: "手工/半机械/机械化；给年份与厂别"}
+          - {key: outputs, zh: 产出, card: multi, req: must, def: "成品、次品、副产物"}
+          - {key: defects, zh: 缺陷与品控, card: multi, req: opt, def: "常见缺陷、检验方式"}
+          - {key: constraints, zh: 限制, card: multi, req: cond, def: "条件、局限、地区差异；不编造统一数值"}
+      - name: 谱系
+        fields:
+          - {key: predecessor, zh: 前身工艺, card: multi, req: opt, def: "有据的继承关系；否则只作邻近比较"}
+          - {key: successor, zh: 后续工艺, card: multi, req: opt, def: "替代与被替代的时间与范围"}
+          - {key: example_works, zh: 应用实例, card: multi, req: cond, def: "链接 work；实例不升为通则"}
+          - {key: research_boundary, zh: 对象边界, card: single, req: must, def: "与单次实施、材料本身的界限"}

@@ -1,0 +1,2154 @@
+{
+ "doc_id": "2026-design-history-ch06-renaissance-ottoman",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-caxton-ch06",
+   "title": "威廉·卡克斯顿",
+   "aliases": [
+    "William Caxton"
+   ],
+   "description": "在布鲁日与威斯敏斯特印书的英国商人，印行首本英文书籍。本卡只记来源所述其出版活动。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Caxton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "英国人威廉·卡克斯顿（William Caxton，约1422—1491年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商人；印刷匠；出版人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "卡克斯顿最初是一名爱好文学的商人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《特洛伊历史回溯》英译本；《坎特伯雷故事集》《亚瑟之死》等近一百本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他出版的近一百本图书包括英国中世纪文学中最优秀的作品"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 1422—1491 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "（William Caxton，约1422—1491年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其出版书目与设厂地点，不评价其译本质量",
+     "state": "inferred",
+     "basis": "来源侧重书目与「印刷匠兼出版人」模式",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他创造了一种在“印刷匠与出版人”双重身份下"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明印书对统一英国地方方言的作用，并开创印刷与出版合一的经营模式。",
+   "questions": "他在布鲁日学印刷的具体师承，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-plantin-ch06",
+   "title": "克里斯托弗·普拉丁",
+   "aliases": [
+    "Christophe Plantin"
+   ],
+   "description": "安特卫普印刷出版人，以多语种《圣经》著称。本卡只记来源所述其工程与用工。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Christophe Plantin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "克里斯托弗·普拉丁（Christophe Plutin, 1520—1589年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "装订商；图书销售商；印刷出版人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "法国装订商、图书销售商克里斯托弗·普拉丁"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "八卷多语种《圣经》（1573 年完成）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "历经五年并在1573年完成的八卷多语种《圣经》"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1520—1589 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "（Christophe Plutin, 1520—1589年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其多语种印本与用工，不记其企业账目",
+     "state": "inferred",
+     "basis": "来源以书目与雇用排版师为主",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "普拉丁购买了很多法国字模，并雇用了本国的排版师和字模雕刻师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明学者型印刷匠如何以高标准技术实现宏大的出版计划。",
+   "questions": "八卷本的具体语种配置，来源只说希伯来、拉丁与荷兰版本另出。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "family",
+   "sub_type": "family_firm",
+   "role": "actor",
+   "id": "family-elzevir-ch06",
+   "title": "艾尔塞维尔家族",
+   "aliases": [
+    "House of Elzevir"
+   ],
+   "description": "莱顿的印刷出版家族，以易读版式与科学书籍著称。本卡只记来源所述其经营。",
+   "fields": [
+    {
+     "key": "family_name",
+     "value": "艾尔塞维尔家族（House of Elzevir）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手"
+      }
+     ]
+    },
+    {
+     "key": "lineage_basis",
+     "value": "由路易斯·艾尔塞维尔创立、世代经营的书业家族",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立于莱顿市"
+      }
+     ]
+    },
+    {
+     "key": "members",
+     "value": "路易斯·艾尔塞维尔；荷兰字体设计师克里斯托弗·万·迪克（受雇）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "企业中有一位荷兰字体设计师克里斯托弗·万·迪克（Christopher van Dyck, 1601—1672年）"
+      }
+     ]
+    },
+    {
+     "key": "origin_place",
+     "value": "莱顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "成立于莱顿市并在1583年出版了第一本图书"
+      }
+     ]
+    },
+    {
+     "key": "notable_works",
+     "value": "伽利略受宗教压迫时期的作品；科学书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "它曾在伽利略受到宗教压迫的时期为他出版作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其出版取向与字体贡献，不记其家族谱系全貌",
+     "state": "inferred",
+     "basis": "来源只给创始人、一处年份与一名受雇设计师",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "其排版风格更偏向于易读性，而不是设计的美观"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明荷兰出版以易读性取胜，并通过字体设计确立欧洲市场地位。",
+   "questions": "家族经营的延续代数，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-garton-ch06",
+   "title": "亚伯拉罕·嘉顿",
+   "aliases": [
+    "Abraham Garton"
+   ],
+   "description": "在意大利印制第一本标注日期的希伯来语书籍的犹太印刷匠。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Abraham Garton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "亚伯拉罕·嘉顿（Abraham Garton，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "希伯来语印刷匠",
+     "state": "inferred",
+     "basis": "来源称他印刷了第一本标注日期的希伯来语书籍",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "他在1475年印刷了第一本标注日期的希伯来语书籍"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一本标注日期的希伯来语书籍：拉什拉比（Rashi）对摩西五经的评论（1475）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "他在1475年印刷了第一本标注日期的希伯来语书籍"
+      },
+      {
+       "block": "S0237",
+       "quote": "它是中世纪的拉什（Rashi）拉比对于摩西五经（Torah"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "（Abraham Garton，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其印本与字体选择，不记其迁徙细节",
+     "state": "inferred",
+     "basis": "来源只说「据说移居」，未给行踪",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "据说移居到了意大利的卡拉布里亚雷吉（Reggio di Calabria）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明希伯来文印刷在意大利的起点，以及经文与评注分用两种字体的版式惯例。",
+   "questions": "「第一本标注日期」之前的无日期印本，来源只说西班牙与罗马已有。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-bomberg-ch06",
+   "title": "丹尼尔·鲍姆博格",
+   "aliases": [
+    "Daniel Bomberg"
+   ],
+   "description": "在威尼斯印行《犹太法典》等 230 余种书籍的天主教商人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Daniel Bomberg",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "丹尼尔·鲍姆博格（Daniel Bomberg，出生年不详—1549年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷出版人（天主教商人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "来自安特卫普的天主教商人丹尼尔·鲍姆博格"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "九卷希伯来语与阿拉姆语《犹太法典》；共 230 余种书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "出版了超过230种书籍，其中包括九卷希伯来语和阿拉姆语印制的《犹太法典》（Talmud）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "出生年不详—1549 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "（Daniel Bomberg，出生年不详—1549年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其印本规模与字体沿用，不评价其宗教立场",
+     "state": "inferred",
+     "basis": "来源只述其出版物与版式影响",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "他沿用了松奇诺的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明希伯来文印刷最终由基督教商人主导，且其方形字体版式影响久远。",
+   "questions": "他与犹太拉比校勘者的合作关系，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-diwani-ch06",
+   "title": "迪瓦尼体",
+   "aliases": [
+    "Diwani",
+    "Riq'a Diwani",
+    "Jeli Diwani"
+   ],
+   "description": "奥斯曼宫廷公文用的草体字，因在迪瓦尼机构中使用得名。本卡只记来源所述其源流与用途。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体（奥斯曼公文草体）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "奥斯曼帝国的手稿被称为“迪瓦尼”（Diwani）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_applicable",
+     "reason": "字体为书写样式，不涉材料",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "这是15世纪晚期到17世纪早期发展起来的一种草体字"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "胡萨姆·卢米（发明）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "由胡萨姆·卢米（Husam Rumi，生卒年不详）发明"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "15 世纪晚期至 17 世纪早期发展，苏莱曼时期流行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "并在苏莱曼大帝统治时期流行开来"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "用于公文命令与决议；因难伪造而受官方青睐，不用于抄《古兰经》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "由于不好伪造，人们还是将它用于官方公文中"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "Riq'a Diwani（笔画横平竖直、少装饰）；Jeli Diwani（装饰性强、字在图形中交错书写）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "“Riq'a Diwani”是一种风格"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指迪瓦尼体这一字体类别，不指某一份具体文书",
+     "state": "inferred",
+     "basis": "来源按字体特征与用途叙述，未举具体文书",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "他们在所有的公文命令和决议中都使用这种字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其源流、变体与用途，不涉及其笔画技法",
+     "state": "inferred",
+     "basis": "来源只作风格与用途描述",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "因为其困难的书写方式，它在《古兰经》的复制工作中不受待见"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明书法的可读性与防伪性在公文场景中压过了美观。",
+   "questions": "「迪瓦尼」作为机构名与字体名的先后，来源未辨。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-tughra-ch06",
+   "title": "图格拉",
+   "aliases": [
+    "Tughra",
+    "皇家印章"
+   ],
+   "description": "奥斯曼苏丹的书法式御印，由皇室抄写员为每份公文新制。本卡只记来源所述其形制与用途。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "印章式书法标记（御印）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "图格拉（Tughra）等同于玉玺图章或皇家印章"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "墨与纸（施于公文）；亦见于硬币与建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "在硬币、建筑和官 方公文中都出现过图格拉"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "皇室抄写员 tughrakesh（为每份公文另制新样）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "仅为皇家服务的皇室抄写员被称为“tughrakesh”，他们为每个公文文件设计一种新的图格拉"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "发源于苏莱曼统治时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "它发源于苏莱曼统治时期"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "标志苏丹或受封官员的权威；后以花形涡卷环绕苏丹之名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "经过一个世纪，花型和涡卷线状图案就将苏丹的名字环绕起来了"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "苏莱曼的图格拉以花体阿拉伯文自称「永恒的胜利者」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "苏莱曼自己的图格拉用花体阿拉伯文字宣称自己为“永恒的胜利者”"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指图格拉这一御印形制，不指某一份具体文书上的那一枚",
+     "state": "inferred",
+     "basis": "来源按形制与制度叙述，图 6.17 另示苏莱曼的一枚",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "图 6.17: 苏莱曼大帝的图格拉"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其形制演变与用途，不解读其文字内容",
+     "state": "inferred",
+     "basis": "来源只引「永恒的胜利者」一语",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他们宁愿装饰而非简化文字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明奥斯曼把书法直接用作权威凭证，并允许逐件重制。",
+   "questions": "tughrakesh 的人数与考核，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-sah-kulu-ch06",
+   "title": "沙阿·库鲁",
+   "aliases": [
+    "Sah Kulu"
+   ],
+   "description": "巴格达出身的画家，创「saz」装饰风格并任奥斯曼首席画师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sah Kulu",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "巴格达一位名叫沙阿·库鲁（Sah Kulu，生卒年不详）的"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；首席画师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "1520年左右，他进入了画室，1545年成为首席画师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「saz」装饰风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "埃辛·阿提（Esin Atil）描述了一种被称为“saz”的16世纪早期精美的装饰风格"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "（Sah Kulu，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其风格与任职，不评价其作品归属",
+     "state": "inferred",
+     "basis": "来源只述风格来源与任职时间",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "“saz”风格来自一类绘画作品，受中国和亚洲内陆的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明奥斯曼装饰母题如何从画室流向瓷砖与织物。",
+   "questions": "「saz」一词的含义，来源未解释。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-saz-style-ch06",
+   "title": "saz 风格",
+   "aliases": [
+    "saz"
+   ],
+   "description": "16 世纪奥斯曼装饰风格，以神话鸟兽被大花长叶植物缠绕为主题。本卡只记来源所述其特征。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "装饰风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "一种被称为“saz”的16世纪早期精美的装饰风格"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "16 世纪早期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "16世纪早期精美的装饰风格"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "神话鸟兽被大花朵长叶植物包裹，绘画表现力逼真；源受中国与亚洲内陆绘画影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "其装饰表现的是神话鸟兽被一种大花朵长叶子的植物所包裹的内容"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该风格的题材与来源，不涉及其在各类器物上的具体变体",
+     "state": "inferred",
+     "basis": "来源只说它出现在瓷砖等物上，未分类列举",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "“saz”风格还是出现在了伊兹尼克瓷砖上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明奥斯曼装饰母题在画室、瓷砖与织物之间的横向移植。",
+   "questions": "该风格与波斯细密画的具体关系，来源只说「受中国和亚洲内陆的影响」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "place",
+   "sub_type": "town",
+   "role": "context",
+   "id": "place-iznik-ch06",
+   "title": "伊兹尼克",
+   "aliases": [
+    "Iznik"
+   ],
+   "description": "安纳托利亚小镇，16 世纪因陶瓷与瓷砖闻名。本卡只记来源所述其兴衰。",
+   "fields": [
+    {
+     "key": "modern_name",
+     "value": "伊兹尼克（安纳托利亚小镇）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "一座位于安纳托利亚的小镇伊兹尼克（Iznik）"
+      }
+     ]
+    },
+    {
+     "key": "place_type",
+     "value": "小镇（陶瓷产地）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "因其陶瓷和搪瓷产品而闻名于世"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其陶瓷业的兴起与衰落，不记其城市史",
+     "state": "inferred",
+     "basis": "来源只围绕瓷砖生产叙述",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "由于对瓷砖的需求下降，伊兹尼克的陶瓷生产开始萎缩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明皇家需求既能扶起一处产业，也能因迁走工坊而使其不可逆地衰落。",
+   "questions": "七百位工匠的迁入时间，来源只说受塞利姆一世派遣。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-iznik-tile-ch06",
+   "title": "伊兹尼克瓷砖",
+   "aliases": [
+    "Iznik tiles"
+   ],
+   "description": "16 世纪伊兹尼克产彩绘瓷砖，用于奥斯曼宫殿与清真寺。本卡只记来源所述其色彩与图案。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "建筑陶瓷（彩绘瓷砖）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "伊兹尼克瓷砖在1609至1616年建成的宏伟的伊斯坦布尔苏丹艾哈迈德（Ahmed）清真寺中尤为显眼"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "釉下彩陶（釉料与颜料）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "这种风格使用了几种华美亮丽的颜色"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以松绿、绿、珊瑚红与硬蓝施色，图案含几何花纹与宫廷风格花朵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "从开始的松绿色到后来的绿色，再到珊瑚红和硬蓝色"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "16 世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "到了16世纪，一座位于安纳托利亚的小镇伊兹尼克（Iznik）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指伊兹尼克瓷砖这一品类，不指某座建筑上的某一面墙",
+     "state": "inferred",
+     "basis": "来源按品类叙述色彩与图案，举清真寺为例",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "随着陶工们为奥斯曼帝国宫殿、清真寺和其他大型建筑大量生产瓷砖"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记瓷砖本身，不记伊兹尼克镇的其他陶瓷器型",
+     "state": "inferred",
+     "basis": "来源把瓷砖与器皿并述，但以瓷砖的皇家用量为主",
+     "evidence": [
+      {
+       "block": "S0260",
+       "quote": "图 6.14：伊兹尼克瓷碗，土耳其，16 世纪"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明皇家建筑需求把地方陶业推上规模生产，也使其随需求转移而衰。",
+   "questions": "瓷砖的尺寸与拼装方式，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-brazier-ch06",
+   "title": "苏雷曼尼亚火盆",
+   "aliases": [
+    "火盆"
+   ],
+   "description": "奥斯曼以铜或黄铜制成的小型火炉，以伊斯坦布尔苏雷曼尼亚区产品著称。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "金属器（可移动火炉）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "它是由铜、黄铜或其他金属材质制成的小型火炉"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铜或黄铜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "由铜、黄铜或其他金属材质制成"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "燃烧煤炭为房屋加热或做饭；土耳其人把阿拉伯人的用具改进为重要取暖工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "虽然火盆是由阿拉伯人最早使用的，但是土耳其人将其改进成了一种重要的加热工具"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "最常见为四足、钟形盖的圆身低火盆，另有六角或八角盆身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "最常见的产品是有四只脚、钟形盖子的圆身低火盆"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指苏雷曼尼亚火盆这一器物类型，不指某件藏品；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源按型制与产地叙述，未提具体器物",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "它们被称为“苏雷曼尼亚火盆”，且造型多种多样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记火盆，不记同区的其他金属制品",
+     "state": "inferred",
+     "basis": "来源同时提到该区生产其他金属制品，但以火盆为主",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "那里生产出了高质量的金属制品和火盆"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明取暖这一日常需求如何形成有产地声誉的金属器品类。",
+   "questions": "钟形盖的排烟设计，来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-yatagan-ch06",
+   "title": "亚塔安弯刀",
+   "aliases": [
+    "Yatagan"
+   ],
+   "description": "奥斯曼轻弧刃弯刀，柄用骨或象牙，刃上常题字装饰。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "冷兵器（轻弧刃弯刀）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "亚塔安弯刀具有一种轻弧线刀刃，其刀柄由骨骼或象牙制造"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢（刃）；骨或象牙（柄）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "其刀柄由骨骼或象牙制造"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "经典外形形成于巴耶济德与苏莱曼一世时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "这种刀剑的经典外形在巴耶济德和苏莱 曼一世统治时期形成"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "刃上题字装饰或施以时代代表图案，与 saz 风格的变迁类似",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "工匠们通常在刀刃上题字装饰，或者使用具有时代代表性的图案"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指亚塔安弯刀这一兵器类型，不指苏莱曼宫廷那一柄",
+     "state": "inferred",
+     "basis": "来源先述类型，图 6.15 另示一柄宫廷藏品",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "图 6.15：亚塔安湾刀（Yatagan），出自苏莱曼大帝宫廷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记形制与装饰，不记其锻造工艺",
+     "state": "inferred",
+     "basis": "来源只述外形演变与刃面装饰",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "并且变得更短、更直"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明兵器外形与装饰母题随统治时期同步变化。",
+   "questions": "刃上题字的内容，来源未举例。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-great-bombard-ch06",
+   "title": "大土耳其射石炮",
+   "aliases": [
+    "Great Turkish Bombard"
+   ],
+   "description": "1453 年用于攻破君士坦丁堡城墙的巨炮，长 27 英尺、可发 1,000 磅石弹。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "火器（巨型加农炮／射石炮）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "其中最大的是“大土耳其射石炮”（Great Turkish Bombard）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铜（铸炮）；石（炮弹）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "为了制造铜质大炮和石质炮弹"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "长 27 英尺（约 8.23 米）；可发射 1,000 磅（约 454 公斤）石弹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "这是一门长达27英尺（长约8.23米）的加农炮，可以发射1,000磅重（约454公斤）的石质炮弹"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1453 年铸造，同年用于围攻君士坦丁堡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "1453年）铸造了这门大炮"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "匈牙利加农炮工匠奥班",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "一位匈牙利加农炮工匠奥班（Orban，出生年不详一"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指这一门巨炮，不推及奥斯曼其他火炮",
+     "state": "inferred",
+     "basis": "来源以尺寸与战例单指该门",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "奥班制造的这门炮和其他较小的大炮帮助穆罕默德攻破了君士但丁堡的城墙"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记尺寸、铸者与战果，不记其现存残件",
+     "state": "inferred",
+     "basis": "来源只述铸造与攻城，未提存世",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "并最终埋葬了拜占庭帝国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明铸炮能力直接决定攻城成败，并记奥班先被康斯坦丁拒用的转折。",
+   "questions": "该炮的射程与射速，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "actor",
+   "id": "institution-tophane-ch06",
+   "title": "托普哈内铸造厂",
+   "aliases": [
+    "Tophane"
+   ],
+   "description": "伊斯坦布尔的皇家加农炮铸造厂，1562 年造 1,012 支火枪。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "托普哈内铸造厂（Tophane）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "其中最著名的是伊斯坦布尔的托普哈内（Tophane）铸造厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "穆罕默德二世时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "穆罕默德建造了很多加农炮铸造厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伊斯坦布尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "伊斯坦布尔的托普哈内（Tophane）铸造厂"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "制造各种尺寸的大炮；1562 年制造 1,012 支火枪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "它制造了各种尺寸的大炮，并于1562年制造了1,012支火枪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其产品与年份，不记其厂址规模与工匠数",
+     "state": "inferred",
+     "basis": "来源只给产品种类与一项年产量",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "为了制造铜质大炮和石质炮弹，穆罕默德建造了很多加农炮铸造厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明奥斯曼把铸炮能力集中为皇家工场，以支撑持续的攻城战。",
+   "questions": "1,012 支火枪是该年全部产量还是某一批，来源未说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-mediterranean-galley-ch06",
+   "title": "地中海轻帆船",
+   "aliases": [
+    "kayik",
+    "金角湾划桨船"
+   ],
+   "description": "伊斯坦布尔常见的划桨小船，兼作渡船与皇家游船。本卡只记来源所述其规格差异。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "船（划桨轻帆船）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "地中海轻帆船是一种在伊斯坦布尔最常见的船 只"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0273 只述桨数与载客量，未写船材"
+    },
+    {
+     "key": "design_rationale",
+     "value": "穿越金角湾与博斯普鲁斯海峡载客；海况差时抬首尾缓冲海浪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "在海况较差的情况下，这些船可以抬起船首船尾用来缓冲海浪"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "小型一双桨载数人；大型三至四双桨载 50—60 人；皇家用十六双桨，船尾有楼阁、船首镀金饰鹰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "大型的船只配备了三双或四双桨，可以装载50到60名乘客"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指这类划桨轻帆船，不指某一条船；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源按桨数与载客量分级叙述",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "小型的地中海轻帆船配备了一双桨，只能载几名乘客"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记民用渡船与皇家船，不记海军桨帆战舰；后者另段",
+     "state": "inferred",
+     "basis": "来源把民船与海军船只分述",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "除了为公众和私人提供交通船只，还有多达25种不同类型的海军船只"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明同一船型可按桨数与装饰分出民用与皇家两个层级。",
+   "questions": "「轻帆船」是否备帆，来源只说划桨。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-muteferrika-ch06",
+   "title": "易卜拉欣·穆特菲卡",
+   "aliases": [
+    "Ibrahim Muteferrika"
+   ],
+   "description": "在伊斯坦布尔设立首家伊斯兰印刷出版社的皈依者与官员。本卡只记来源所述其出版。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ibrahim Muteferrika",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷出版人；外交官；经济学家；天文学家；史学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "他还兼具经济学家、天文学家、地理学家、史学家、神学家和社会学家的身份"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1729 年设立伊斯坦布尔出版社；至 1743 年出版 17 种图书，含世界地图集与《国家的秩序》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "第一份印刷品于1729年由易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）设立于伊斯坦布尔的出版社出版"
+      },
+      {
+       "block": "S0291",
+       "quote": "到1743年，他已经出版了17种图书"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1674—1745 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "（Ibrahim Muteferrika, 1674—1745年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其出版社与出版物，不评价其改革主张",
+     "state": "inferred",
+     "basis": "来源以书目与请愿书内容为主",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "他在书中敦促苏丹和皇室借鉴欧洲的组织方式和方法改革奥斯曼军队"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明伊斯兰印刷起步晚、且被限定在非宗教内容之内。",
+   "questions": "17 种书的完整书目，来源只举数种。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-alphabetum-arabicum-ch06",
+   "title": "《阿拉伯语字母表》",
+   "aliases": [
+    "Alphabetum Arabicum"
+   ],
+   "description": "1592 年梅蒂奇出版社发行的阿拉伯字模使用说明。本卡只记来源所述其背景与去向。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Alphabetum Arabicum",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "图 6.19: 《阿拉伯语字母表》，1591 年"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "字模样本／使用说明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "份阿拉伯字模的使用说明《阿拉伯语字母表》（Alphabetum Arabicum"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1592 年发行（图注记为 1591 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "1592年，梅蒂奇出版社发行了一"
+      },
+      {
+       "block": "S0299",
+       "quote": "图 6.19: 《阿拉伯语字母表》，1591 年。"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "罗马梅蒂奇出版社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "受罗马教廷资助，梅蒂奇出版社在罗马也进行了阿拉伯文字体的设计和出版"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "阿拉伯字模的字母表与使用说明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "份阿拉伯字模的使用说明"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该说明书的出版与字模去向，不评价其字体质量",
+     "state": "inferred",
+     "basis": "来源只述出版与字模散佚",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "到了1594年，在出版社成立十年之后被出售，大部分库存无从查找"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "部分字模与铸模存于梵蒂冈传信善会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "其中一些字模和铸模保存在梵蒂冈的传信善会（Propaganda Fide）公共办公室"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明阿拉伯活字在欧洲的早期尝试及其成果的散佚。",
+   "questions": "书名年份 1591 与发行年 1592 的差异，来源未辨。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-mehmed-ii-ch06",
+   "title": "穆罕默德二世",
+   "aliases": [
+    "Mehmed II"
+   ],
+   "description": "1453 年攻占君士坦丁堡的奥斯曼苏丹，推行减税与引匠政策。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mehmed II",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "指挥围攻君士坦丁堡的穆罕默德二世（Mehmed II）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "苏丹（君主）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "成了穆斯林世界最强大的君主"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1453 年占领君士坦丁堡、改名伊斯坦布尔并定都；1465 年建成托普卡皮宫殿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "奥斯曼军队于1453年占领君士坦丁堡，将其改名为伊斯坦布尔并定都于此"
+      },
+      {
+       "block": "S0251",
+       "quote": "值得一提的仅有1465年建成的托普卡皮宫殿（Topkapi Palace）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1453—1481 年在位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "穆罕默德二世（1453—1481年）统治之后的一个世纪中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其攻城、迁都与产业招徕政策，不记其全部战役",
+     "state": "inferred",
+     "basis": "来源集中于君士坦丁堡与伊斯坦布尔的建设",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明军事征服与宫廷营建如何同时消耗国力，且缺少科博特式的产业组织者。",
+   "questions": "他引进意大利工匠的规模，来源只说「作为传统延续多年」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-topkapi-ch06",
+   "title": "托普卡皮宫殿",
+   "aliases": [
+    "Topkapi Palace"
+   ],
+   "description": "1465 年建成的奥斯曼宫廷，近似一座小型城池。本卡只记来源所述其规模与供应方式。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "宫殿（宫廷建筑群）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "这是一座宏伟的建筑，类似于一座小型城池"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伊斯坦布尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "值得一提的仅有1465年建成的托普卡皮宫殿（Topkapi Palace）"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1465 年建成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "值得一提的仅有1465年建成的托普卡皮宫殿（Topkapi Palace）"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "无数房屋、庭院与花园构成的院落群；鼎盛时近四千人居住",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "里面有无数的房屋、庭院和花园"
+      },
+      {
+       "block": "S0251",
+       "quote": "在鼎盛时期，有接近四千人居住于此"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0251 只述院落与居住人数，未写建材"
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其营建与供应方式，不记其平面布局",
+     "state": "inferred",
+     "basis": "来源只说有无数房屋、庭院与花园",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "里面有无数的房屋、庭院和花园"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它对比凡尔赛宫：同是皇家营建，但奥斯曼靠进口瓷器与法国工匠，未形成本国工场体系。",
+   "questions": "征用的工匠人数，来源只说「大量」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "subject",
+   "id": "person-suleiman-ch06",
+   "title": "苏莱曼大帝",
+   "aliases": [
+    "Suleiman",
+    "苏莱曼一世"
+   ],
+   "description": "1520—1566 年在位的奥斯曼苏丹，赞助艺人团体并扩张海军船坞。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Suleiman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "苏丹；诗人；金匠；艺术赞助者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "苏莱曼是一位艺术赞助者，还是一名诗人和金匠"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "扶植才艺人协会（Ehl-i-Hiref）；把海军船坞扩至二百座",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "苏莱曼一世将穆罕默德的海军军备从数座船坞扩展到了二百座"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1520—1566 年在位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "（Suleiman, 1520—1566年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其赞助与军工扩张，不记其立法与征战全过程",
+     "state": "inferred",
+     "basis": "来源集中在艺人团体与船坞两项",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "苏莱曼大帝会视察他们的工作，对杰出的成就授予奖项"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明宫廷赞助把各地工匠集中为有编制的团体，形成跨文化的装饰语汇。",
+   "questions": "才艺人协会的工资等级，来源只提按季度领取。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-ehl-i-hiref-ch06",
+   "title": "才艺人协会",
+   "aliases": [
+    "Ehl-i-Hiref"
+   ],
+   "description": "苏莱曼宫廷中的皇家艺人与工匠团体，独立于行会而直属苏丹。本卡只记来源所述其规模。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "才艺人协会（Ehl-i-Hiref）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）在宫廷中繁盛起来"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "苏莱曼统治时期繁盛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "在他的资助下"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伊斯坦布尔宫廷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "这些团体与工匠行会相互独立，但两者都对苏莱曼直接负责"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "1526 年前后 40 个团体、600 余名成员；17 世纪达 2,000 人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "1526年左右的记录显示有40个团体，包含了600多位成员，到了17世纪，人数达到了2,000人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其编制与工种，不记其与行会的具体权限划分",
+     "state": "inferred",
+     "basis": "来源只说两者独立且都向苏丹负责",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "在度过学徒期后，帝国最有天赋的艺人和工匠可以在各自的领域里从学徒进阶到大师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明宫廷用编制化的工匠团体绕开行会，直接为君主生产。",
+   "questions": "团体的升迁考核标准，来源只说学徒可进阶至大师。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-nakkas-osman-ch06",
+   "title": "那卡斯·奥斯曼",
+   "aliases": [
+    "Nakkas Osman"
+   ],
+   "description": "16 世纪晚期奥斯曼首席微型画画师，以细节著称。本卡只记来源所述其作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nakkas Osman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "那卡斯·奥斯曼（Nakkas Osman，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "微型画画师；首席画师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "在任首席微型画画师期间发展出了一种经典风格的绘画形式"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "波斯手稿土耳其语译本的插画；先知穆罕默德传记史诗插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "他完成的最早的书籍插画是一份波斯手稿的土耳其语译本"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "（Nakkas Osman，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "以对细节的关注闻名，对继任宫廷画师影响重大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "奥斯曼的绘画以对细节的关注而闻名，其作品对继任的宫廷画师产生了重要影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其插画与风格影响，不逐一著录其手稿",
+     "state": "inferred",
+     "basis": "来源只举两例作品类别",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "1560—1570年间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明奥斯曼宫廷画室在 16 世纪晚期形成了可传承的绘画程式。",
+   "questions": "「经典风格」的具体特征，来源只说注重细节。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-orban-ch06",
+   "title": "奥班",
+   "aliases": [
+    "Orban",
+    "Urban"
+   ],
+   "description": "铸造大土耳其射石炮的匈牙利加农炮工匠。本卡只记来源所述其经历与作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Orban",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "一位匈牙利加农炮工匠奥班（Orban，出生年不详一"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "加农炮工匠（铸炮师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "一位匈牙利加农炮工匠奥班"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "大土耳其射石炮（1453 年铸造）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "1453年）铸造了这门大炮"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "出生年不详—1453 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "（Orban，出生年不详一"
+      },
+      {
+       "block": "S0272",
+       "quote": "1453年）铸造了这门大炮"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其铸炮与效力对象，不评价其技术原创性",
+     "state": "inferred",
+     "basis": "来源只述其先后效忠与铸炮结果",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "他效忠于穆罕默德二世"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他先被康斯坦丁拒用、后助穆罕默德破城的对照，说明技术人才的去向可改变战局。",
+   "questions": "他此前在何处学艺，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-murassa-ch06",
+   "title": "murassa（宝石镶嵌）",
+   "aliases": [
+    "murassa"
+   ],
+   "description": "奥斯曼以宝石镶嵌宝剑、书籍与器表的装饰技法。本卡只记来源所述其范围。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "murassa",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "一种叫作“murassa”（珍贵宝石装饰）的物件代表了这种风格"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "珍贵宝石装饰；宝石镶嵌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "（珍贵宝石装饰）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以镶嵌技术把宝石嵌入宝剑、匕首、书籍以及陶器与水晶表面的装饰做法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "工匠运用镶嵌技术将价值连城的宝石嵌在宝剑、匕首、书籍以及陶器和水晶的表面上"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章用它指 16 世纪中期奥斯曼金工形成的自有风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "到了16世纪中期，奥斯曼帝国的金工们形成了自己的风格"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "技艺名（装饰工艺）",
+     "state": "inferred",
+     "basis": "该词指一种镶嵌工艺及其制品，不是材料或器物类型",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "工匠运用镶嵌技术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该工艺的范围与出现时段，不记具体工序与工具",
+     "state": "inferred",
+     "basis": "来源只述镶嵌对象与风格归属",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "击败马木路克所得的战利品与之类似"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明战利品与工匠流动如何促成奥斯曼金工自成一格。",
+   "questions": "murassa 与波斯同类工艺的关系，来源未辨。"
+  }
+ ],
+ "mentions": []
+}

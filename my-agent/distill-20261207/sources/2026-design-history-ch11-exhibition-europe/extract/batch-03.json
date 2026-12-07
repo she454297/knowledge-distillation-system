@@ -1,0 +1,1444 @@
+{
+ "doc_id": "2026-design-history-ch11-exhibition-europe",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-zollverein-ch11",
+   "title": "德意志关税同盟",
+   "description": "1834年由德意志联邦多数州因经济合作组成的关税同盟，成员共同参加水晶宫展览。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "德意志关税同盟（Deutscher Zollverein or Customs Union）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "德意志关税同盟（Deutscher Zollverein or Customs Union）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1834年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "经济合作；共同参加水晶宫展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他们一起在水晶宫进行了展览"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记关税同盟的经济合作与展览角色，不记全部条约史",
+     "state": "inferred",
+     "basis": "来源只作展品说明",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "除了一些加农炮和来自皇家工厂的瓷器外，他们没有什么可以展出。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明德国统一前的经济合作基础。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-kunstgewerbe-ch11",
+   "title": "实用艺术（Kunstgewerbe）",
+   "description": "19世纪60年代德国讨论如何在世界市场竞争时广泛使用的术语。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Kunstgewerbe",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "“实用艺术”（Kunstgewerbe）这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "实用艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "“实用艺术”（Kunstgewerbe）这个术语"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "德国关于如何在世界市场有效竞争的讨论中被广泛使用的术语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "“实用艺术”（Kunstgewerbe）这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本卡只记来源所述德国语境与竞争讨论，不推及其他语言传统",
+     "state": "inferred",
+     "basis": "来源只作语境限定",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "在德国关于如何在世界市场进行有效竞争的讨论中"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念",
+     "state": "inferred",
+     "basis": "来源以术语叙述",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "“实用艺术”（Kunstgewerbe）这个术语"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记词义与使用语境，不写完整概念史",
+     "state": "inferred",
+     "basis": "来源另作背景",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "英国 仍然是主要典范"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它置于德国学习英国设计制度的语境中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-german-adoption-british-model-ch11",
+   "title": "德国对英国设计制度的吸收",
+   "description": "来源所述1886年德国研究报告注意英国设计学院、博物馆、竞赛等制度，并视为适合德国国情的举措。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英国仍然是主要典范，1886年的一份关于英国发展的研究注意到了国家艺术学校等制度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "英国 仍然是主要典范，1886年的一份关于英国发展的研究注意到了国家艺术学校——设计学院的建立"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "设计学院；南肯辛顿博物馆；边远地区的艺术学校和博物馆；设计奖项与设计竞赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "南肯辛顿博物馆的成立，边远地区的艺术学校和博物馆所具有的创造力，设计奖项和设计竞赛的设立。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "所有这些举措看起来都很具实用性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "对于德国当时的状况而言，所有这些举措看起来都很具实用性。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记研究所列制度与评价，不写成德国已全部采用",
+     "state": "inferred",
+     "basis": "来源另记本土展览",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "博览会中历史板块的目的是为了收集极大量数的德国过去的物品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以此说明英国范例对德国应用艺术改革的影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-german-art-industry-1876-ch11",
+   "title": "1876年德国艺术与工业博览会",
+   "description": "巴伐利亚应用艺术协会为改善德国应用艺术状况组织的博览会，以历史板块评估民族风格基础。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "在1876年组织了“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellung）"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1876年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "在1876年组织了“德国艺术与工业博览会”"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德国",
+     "state": "inferred",
+     "basis": "来源以德国博览会为语境",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "巴伐利亚应用艺术协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）在1876年组织了"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "历史板块收集极大量德国过去的物品，以评估其与民族风格创造的相关性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "博览会中历史板块的目的是为了收集极大量数的德国过去的物品，以评估它们与一种民族风格的创造之间的相关性。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "一些观察者依据森佩尔理论认为文艺复兴提供良好基础；另一些人认为德国仍无成功引入世界市场的方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "一些观察者依据戈特弗里德·森佩尔（Gottfried Semper）的理论断定：这次博览会提出了一个强有力的观点，即文艺复兴对这一意图提供了良好的基础。"
+      },
+      {
+       "block": "S0056",
+       "quote": "其他人感觉到，这届博览会再一次证明了德国仍然有成功地将其产品引入世界市场的方法。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记博览会目的与评价，不记全部展品",
+     "state": "inferred",
+     "basis": "来源另作比较",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "德国板块在同一年的费城百年纪念博览会上的糟糕表现加强了这个观点。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明德国对民族风格与世界市场竞争的双重关注。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "lecture_series",
+   "role": "context",
+   "id": "event-applied-art-conference-1876-ch11",
+   "title": "1876年应用艺术大会",
+   "description": "与德国艺术与工业博览会配合的大会，主张在工业区设艺术学校、办夜校并在主要城市建立应用艺术协会。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "配套大会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1876年",
+     "state": "inferred",
+     "basis": "来源以1876年博览会配套叙述",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "认为艺术学校应设在所有工业区；提倡为手工艺人开设类似英国技工协会的夜校；应用艺术协会应在德国所有主要城市创建",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "艺术学校应该设立在所有的工业区里。"
+      },
+      {
+       "block": "S0057",
+       "quote": "与会者提倡为手工艺人开设类似于“英国技工协会”（Mechanics’ Institutes in Britain）的夜校，应 用艺术协会应该在德国所有主要城市中创建"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "到1886年德国应用艺术协会拥有41个成员协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "到1886年时该倡议实现了，“德国应用艺术协会”（Deutsche Kunstgewerbeverein）拥有41个成员协会。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记大会主张与后续组织结果，不记全部议程",
+     "state": "inferred",
+     "basis": "来源只作目的说明",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "以此激励艺术家、工匠及其赞助人。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以大会主张说明德国应用艺术组织化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "museum",
+   "role": "subject",
+   "id": "institution-german-applied-art-museums-ch11",
+   "title": "德国应用艺术博物馆群",
+   "description": "统一前后在柏林、慕尼黑、莱比锡、科隆等主要城市建立的应用艺术博物馆，仿南肯辛顿博物馆先例。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "德国应用艺术博物馆",
+     "state": "inferred",
+     "basis": "来源用类别名称",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "柏林；慕尼黑；莱比锡；科隆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "包括柏林、慕尼黑、莱比锡和科隆。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "从统一之前的19世纪60年代开始建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "从统一之前的19世纪60年代开始，博物馆开始在所有主要城市中建立起来"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "19世纪理论家所相信的对于现代设计有范例价值的各种历史文物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他们召集了许多19世纪的理论家，包括森宝（Semper），所相信的对于现代设计有着范例价值的各种历史文物。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记博物馆群的形成与藏品取向，不逐馆建卡",
+     "state": "inferred",
+     "basis": "来源另记杂志影响",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以博物馆群说明德国对英国范例的制度性吸收。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-julius-lessing-ch11",
+   "title": "尤利乌斯·莱辛",
+   "description": "柏林应用艺术博物馆负责人，反对历史经典对现代设计的作用，主张关注现代工业生产流程。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Julius Lessing",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "尤利乌斯·莱辛（Julius Lessing, 1843—1908年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1843—1908年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "尤利乌斯·莱辛（Julius Lessing, 1843—1908年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "柏林应用艺术博物馆负责人；艺术史学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "关于应用艺术现代生产流程取向的主张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设计思想，不记博物馆全部藏品史",
+     "state": "inferred",
+     "basis": "来源只作地位说明",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "在德国应用艺术的全国讨论中起着重要作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源引施瓦茨所述，把他与奥地利埃特尔伯格的历史主义立场对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-german-applied-art-journals-ch11",
+   "title": "《应用艺术文丛》与《艺术与工业》",
+   "description": "扩大德国应用艺术博物馆影响的刊物，编辑多数出身博物馆工作人员。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《应用艺术文丛》（Kunstgewerbeblatt）；《艺术与工业》（Kunst und Gewerbe）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "如《应用艺术文丛》（Kunstgewerbeblatt）和《艺术与工业》（Kunst und Gewerbe）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "期刊",
+     "state": "inferred",
+     "basis": "来源以杂志叙述",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "编辑大部分出身于博物馆工作人员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "其编辑大部分出身于博物馆工作人员。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未给创刊年",
+     "state": "not_found",
+     "scope": "来源本段未记创刊年",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名与编辑背景，不记全部期号",
+     "state": "inferred",
+     "basis": "来源另记学校讨论",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "类似关于产品形式的讨论还来自于与许多博物馆有联系的应用艺术学校。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以期刊说明博物馆影响的扩散。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-siemens-halske-ch11",
+   "title": "西门子－哈尔斯克公司",
+   "description": "1847年成立的德国电机企业，以发电机、电话机、电气铁路和有轨电车等创新著称。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "西门子－哈尔斯克公司（Siemens & Halske）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "西门子-哈尔斯 克（Siemens & Halske）公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1847年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "西门子－哈尔斯克公司成立于1847年"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "维纳·西门子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "电机；发电机；电报电缆铺设船；电话机；电气铁路；有轨电车；电力路灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "1866年，工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）发明了发电机"
+      },
+      {
+       "block": "S0061",
+       "quote": "1874年，该公司设计了铺设跨大西洋电报电缆的船舶。"
+      },
+      {
+       "block": "S0065",
+       "quote": "到 1878 年，西门子·哈尔斯克已经可以生产差分弧光灯，在接下来的一年，他们在柏林交易会推出了第一条电气铁路。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记公司创新时间线，不记全部财务史",
+     "state": "inferred",
+     "basis": "来源只作产量说明",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "作为批量化生产的早期拥护者，他们能够每天生产多达200部电话机。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其与克虏伯在电力设备和武器装备领域建立世界性领导权。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-werner-siemens-ch11",
+   "title": "维纳·西门子",
+   "description": "西门子－哈尔斯克创办人之一，1866年发明发电机，开启廉价电力时代。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Werner Siemens",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "维纳·西门子（Werner Siemens, 1816—1892年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1816—1892年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "维纳·西门子（Werner Siemens, 1816—1892年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；公司创办人之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "工程师及创办人之一"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "发电机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "1866年，工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）发明了发电机，这开启了廉价电力的时代。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其发明与创办角色，不记全部个人经历",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "这开启了廉价电力的时代"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把廉价电力时代与其发明直接关联。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-tram-1881-ch11",
+   "title": "1881年有轨电车",
+   "description": "西门子－哈尔斯克1881年建造的第一辆有轨电车，随后在城市电力交通设计中起巨大作用。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "交通工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1881 年，公司建造了第一辆有轨电车"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "有轨电车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1881 年，公司建造了第一辆有轨电车"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "西门子－哈尔斯克公司",
+     "state": "inferred",
+     "basis": "来源以公司为设计主体",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1881 年，公司建造了第一辆有轨电车"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "随后在城市电力交通设计方面起到了巨大作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "随后在城市电力交通设计方面起到了巨大作用"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该公司首辆有轨电车，不推及后续车型",
+     "state": "inferred",
+     "basis": "来源以第一辆为对象",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1881 年，公司建造了第一辆有轨电车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记建造年份与交通影响，不记线路细节",
+     "state": "inferred",
+     "basis": "来源另记灯具",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "他们在灯具领域同样重要，1883 年在柏林安装了第一批电力路灯。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为公司电气交通设计的起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-krupp-ch11",
+   "title": "克虏伯公司",
+   "description": "1812年起于钢铁厂的德国企业，19世纪末成为世界最大武器装备制造商之一，以钢制加农炮与铁路产品著称。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克虏伯公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "克虏伯公司始于1812年的一家钢铁厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1812年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "克虏伯公司始于1812年的一家钢铁厂"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗里德里克·克虏伯；阿尔弗雷德·克虏伯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "在弗里德里克·克虏伯（Friedrich Krupp）去世之后，他的儿子阿尔弗雷德继续着公司的钢铁生意"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "钢制餐具；钢弹簧；机器零件；加农炮；无缝钢火车车轮；钢轴和曲轴；铁路；大炮；攻城加农炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "1843年在维也纳附近开设了一家工厂以生产桌上使用的钢制餐具，开设于埃 森（Essen）的工厂生产钢弹簧和机器零件。"
+      },
+      {
+       "block": "S0067",
+       "quote": "他最成功的产品是无缝钢火车车轮"
+      },
+      {
+       "block": "S0068",
+       "quote": "阿尔弗雷德开始设计能够长距离投射1,000磅炮弹的大型攻城加农炮。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记公司产品谱系与军备角色，不记全部财务史",
+     "state": "inferred",
+     "basis": "来源另记展品",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "在1867年的巴黎世界博览会上，克虏伯展示了一种能发射1,000磅重炮弹的50吨级加农炮。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称普法战争后几乎全世界国家都在寻找克虏伯武器。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "context",
+   "id": "person-alfred-krupp-ch11",
+   "title": "阿尔弗雷德·克虏伯",
+   "description": "继承父亲钢铁生意并扩大武器装备生产，主张维持大型研发部门以保持普鲁士武器设计霸权。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alfred Krupp",
+     "state": "inferred",
+     "basis": "来源未给原文拼写",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "他的儿子阿尔弗雷德继续着公司的钢铁生意"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "钢铁与武器制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "他的儿子阿尔弗雷德继续着公司的钢铁生意"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "无缝钢火车车轮；加农炮；攻城加农炮；高仰角反汽艇炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "他最成功的产品是无缝钢火车车轮"
+      },
+      {
+       "block": "S0068",
+       "quote": "阿尔弗雷德开始设计能够长距离投射1,000磅炮弹的大型攻城加农炮。"
+      },
+      {
+       "block": "S0068",
+       "quote": "他还开始了关于高仰角反汽艇炮，这成为高射炮的先驱。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其产品与研发主张，不记私人生活",
+     "state": "inferred",
+     "basis": "来源只作研发说明",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "克虏伯认为他需要保持一个大型的研究和开发部门，以此保持普鲁士在武器设计上的霸权。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以研发部门说明其武器设计霸权。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "context",
+   "id": "work-seamless-steel-wheel-ch11",
+   "title": "无缝钢火车车轮",
+   "description": "克虏伯最成功的产品，比当时现有钢车轮更结实，弥补外部铁轮与内沿焊接不足。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "铁路产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "他最成功的产品是无缝钢火车车轮"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "无缝钢火车车轮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "他最成功的产品是无缝钢火车车轮"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克虏伯公司",
+     "state": "inferred",
+     "basis": "来源以公司为生产主体",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "克虏伯公司还进入了为蒸汽船生产钢轴和曲轴的领域"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "比当时现有的钢车轮更结实，弥补外部铁轮与内沿焊接时的不足",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "它比当时现有的钢车轮更结实，弥补了外部铁轮与内沿焊接时的不足。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "无缝钢火车车轮"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该产品类型，不逐一记录实物",
+     "state": "inferred",
+     "basis": "来源以产品类型叙述",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "他最成功的产品是无缝钢火车车轮"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记性能优势，不记全部生产批量",
+     "state": "inferred",
+     "basis": "来源另作市场说明",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "到1850年，该公司的产品成为世界上的铁路和蒸汽船公司的抢手货。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它视为克虏伯进入欧洲工业家前列的关键产品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-norddeutscher-lloyd-ch11",
+   "title": "北部德国劳埃德公司",
+   "description": "德国跨大西洋船舶公司，向伏尔甘船厂预订德国第一艘大型远洋客轮威廉大王号。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "北部德国劳埃德公司（North German Lloyd）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "北部德国劳埃德公司（North German Lloyd）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "远洋客运",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "德国两个主要的跨大西洋船舶公司汉堡－美国公司（Hamburg-Amerika Line）和北部德国劳埃德公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "约翰·波佩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "波佩是北部德国劳埃德远洋公司1881年至1907年间远洋客轮的首席室内设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该公司与远洋客轮的关系，不记全部航线史",
+     "state": "inferred",
+     "basis": "来源只作订船说明",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "但稳定增长的移民交通和威廉的热情促使北德国劳埃德公司向什切青（Stettin）的伏尔甘船厂（Vulcan Shipyards）预订了德国的第一艘大型远洋客轮。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与汉堡－美国公司并列为德国主要跨大西洋船舶公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-kaiser-wilhelm-der-grosse-ch11",
+   "title": "威廉大王号",
+   "description": "1897年下水的德国第一艘大型远洋客轮，有四个大烟囱并由约翰·波佩设计室内。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "远洋客轮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "德国的第一艘大型远洋客轮"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "威廉大王号（Kaiser Wilhelm der Grosse）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "被命名为威廉大王号（Kaiser Wilhelm der Grosse）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·波佩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "四个大烟囱比之前任何船舶都多；一等餐厅置于客船中心并由巨大天窗采光",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "威廉大王号引人注目的设计特色之一是四 个大烟囱，比之前任何船舶都多"
+      },
+      {
+       "block": "S0072",
+       "quote": "波佩的一个创新是将一等餐厅放置在客船的中心，它的高度大约有两到三层甲板高，借助巨大的天窗采光。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该船设计与室内，不推及同公司其他客轮",
+     "state": "inferred",
+     "basis": "来源以单船为对象",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "当该船在1897年下水时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计特色与室内，不记全部航行史",
+     "state": "inferred",
+     "basis": "来源只作规模说明",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "是当时世界上最大最长的船舶"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为德国与英国争夺远洋客轮霸权的标志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-johann-poppe-ch11",
+   "title": "约翰·波佩",
+   "description": "北部德国劳埃德远洋公司首席室内设计师，以“不莱梅的巴洛克”风格设计客轮室内。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Johann Poppe",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "约翰·波佩（Johann Poppe, 1837—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1837—1915年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "约翰·波佩（Johann Poppe, 1837—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；远洋客轮室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "波佩是北部德国劳埃德远洋公司1881年至1907年间远洋客轮的首席室内设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1890年西北德国贸易与工艺博览会场馆；威廉大王号室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "他还为1890年的西北德国贸易与工艺博览会（Nordwestdeutsche Gewerbe und Industrieausstellung）设计了场馆建筑"
+      },
+      {
+       "block": "S0071",
+       "quote": "由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其客轮室内与博览会建筑，不记全部公共建筑",
+     "state": "inferred",
+     "basis": "来源只作风格说明",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他是公司第一位非海军的卓越建筑师。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-bremen-baroque-ch11",
+   "title": "不莱梅的巴洛克",
+   "description": "来源所述波佩的客轮室内风格，以巨大台柱、镀金栏杆和大型雕塑的丰富装饰为特征。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque）"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "以充满了丰富装饰的巨大台柱、镀金栏杆和大型雕塑的室内设计为特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "以充满了丰富装饰的巨大台柱、镀金栏杆和大型雕塑的室内设计为特征。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1900年后富有乘客变少，且部分受“青年风格”影响，其室内被看作浮夸并过于华丽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "但这些人自1900年后开始变少。"
+      },
+      {
+       "block": "S0072",
+       "quote": "另外，由于部分地受到“青年风格”（Jugend stil）的影响，波佩的室内设计被看作是浮夸并过于华丽了。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述风格与评价，不写成通用设计理论",
+     "state": "inferred",
+     "basis": "来源只作时间限定",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "尽管他的室内设计最初受到了远洋客船上的富有乘客的欢迎"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该风格说明远洋客轮室内设计的审美转向。",
+   "questions": ""
+  }
+ ]
+}

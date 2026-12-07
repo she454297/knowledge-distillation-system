@@ -1,0 +1,1079 @@
+{
+ "doc_id": "2026-design-history-ch26-scandinavia",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-iittala-ch26",
+   "title": "伊塔拉玻璃厂（Iittala）",
+   "description": "芬兰三大玻璃工厂中最古老的，建于 1881 年；1917 年被卡尔胡拉收购，此后专门生产吹制玻璃。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伊塔拉玻璃厂（Iittala）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "最古老的建于1881年的伊塔拉玻璃厂（Iittala）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "建于 1881 年，为芬兰三大玻璃工厂中最古老者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂（Iittala）"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "卡尔胡拉工厂于 1917 年收购了伊塔拉，新公司以卡尔胡拉-伊塔拉的名义销售其玻璃器皿，直到 1959 年；收购后伊塔拉专门生产吹制玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "卡尔胡拉工厂于1917年收购了伊塔拉，新公司以卡尔胡拉-伊塔拉的名义销售其玻璃器皿，直到1959年"
+      },
+      {
+       "block": "S0102",
+       "quote": "而伊塔拉则专门生产 吹制玻璃"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其地点",
+     "state": "not_found",
+     "scope": "地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "最古老的建于1881年的伊塔拉玻璃厂（Iittala）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰玻璃艺术传统的母厂。",
+   "questions": "本章原文「专门生产 吹制玻璃」含空格，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-karhula-ch26",
+   "title": "卡尔胡拉玻璃厂（Karhula）",
+   "description": "成立于 1889 年；1917 年收购伊塔拉后以卡尔胡拉-伊塔拉名义销售玻璃器皿至 1959 年；集中瓶子和压制玻璃；办设计竞赛、聘洪格尔。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "卡尔胡拉玻璃厂（Karhula）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "成立于1889年的卡尔胡拉玻璃厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "成立于 1889 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "成立于1889年的卡尔胡拉玻璃厂"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1917 年收购伊塔拉，新公司以卡尔胡拉-伊塔拉的名义销售玻璃器皿直到 1959 年；收购后把精力集中在瓶子和压制玻璃上面；最初模仿别人的设计销售瓶子和家用玻璃制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "卡尔胡拉工厂于1917年收购了伊塔拉，新公司以卡尔胡拉-伊塔拉的名义销售其玻璃器皿，直到1959年"
+      },
+      {
+       "block": "S0102",
+       "quote": "自从收购了伊塔拉后，卡尔胡拉便把精力集中在瓶子和压制玻璃上面"
+      },
+      {
+       "block": "S0102",
+       "quote": "最开始卡尔胡拉厂模仿别人的设计销售瓶子和家用玻璃制品"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "瓶子和压制玻璃；玻璃器皿（合并后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "卡尔胡拉便把精力集中在瓶子和压制玻璃上面"
+      },
+      {
+       "block": "S0102",
+       "quote": "新公司以卡尔胡拉-伊塔拉的名义销售其玻璃器皿"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "格伦·洪格尔（Goran Hongell, 1902—1973）：1932 年被聘为兼职艺术顾问",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家，于1932年被卡尔胡拉公司聘用为兼职艺术顾问"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其地点",
+     "state": "not_found",
+     "scope": "地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "成立于1889年的卡尔胡拉玻璃厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰玻璃设计竞赛机制的主要发起厂。",
+   "questions": "本章未给地点。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-riihimaki-ch26",
+   "title": "德利玛基厂（Riihimäki）",
+   "description": "建立于 1910 年，三家公司中规模最大、可能最多样化；从 1927 年起为塔伊托·奥伊公司制造照明玻璃以及容器和家用玻璃。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "德利玛基厂（Riihimäki）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "建立于1910年的德利玛基厂（Riihimäki）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "建立于 1910 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "建立于1910年的德利玛基厂（Riihimäki）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "照明玻璃以及用作容器和家用的玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "从1927年起为塔伊托·奥伊公司（Taito Oy）制造照明玻璃以及用作容器和家用的玻璃"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "塔伊托·奥伊公司（Taito Oy）为其委托方",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "德利玛基是三家公司中规模最大，也可能是最多样化的公司，从1927年起为塔伊托·奥伊公司（Taito Oy）制造照明玻璃以及用作容器和家用的玻璃"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其地点",
+     "state": "not_found",
+     "scope": "地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "建立于1910年的德利玛基厂（Riihimäki）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰规模最大的玻璃厂。",
+   "questions": "本章未给地点。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-design-competitions-finnish-glass-ch26",
+   "title": "芬兰玻璃业的设计竞赛机制",
+   "description": "与雇佣设计师相反，三家企业在 20 世纪 20 年代晚期同时开始组织设计竞赛以发掘新的产品设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "与雇佣设计师相反，三家企业在 20 世纪 20 年代晚期同时开始组织设计竞赛以发掘新的产品设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "与雇佣设计师相反，三家企业在20世纪20年代晚期同时开始组织设计竞赛以发掘新的产品设计"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1932 年卡尔胡拉比赛（功能主义对芬兰玻璃业的第一个影响）；1933 年德利玛基赞助奖项；1936 年阿尔瓦·阿尔托赢得卡尔胡拉-伊塔拉竞赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "于1932年被卡尔胡拉公司聘用为兼职艺术顾问"
+      },
+      {
+       "block": "S0104",
+       "quote": "在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛"
+      },
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      },
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各竞赛奖金数额",
+     "state": "not_found",
+     "scope": "奖金数额未见于本章",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "组织设计竞赛以发掘新的产品设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章芬兰玻璃新品涌现的制度引擎。",
+   "questions": "本章未给奖金数额。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-goran-hongell-ch26",
+   "title": "格伦·洪格尔（Goran Hongell）",
+   "description": "工业艺术中心学校训练的装饰艺术家（1902—1973），1932 年被卡尔胡拉聘为兼职艺术顾问，多年为卡尔胡拉及伊塔拉执行设计任务；1938 年推出压制玻璃丝绸（Silko）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Goran Hongell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "装饰艺术家；卡尔胡拉兼职艺术顾问",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家，于1932年被卡尔胡拉公司聘用为兼职艺术顾问"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "卡尔胡拉公司（1932 年起兼职艺术顾问）；伊塔拉公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "于1932年被卡尔胡拉公司聘用为兼职艺术顾问"
+      },
+      {
+       "block": "S0103",
+       "quote": "洪格尔仍旧为公司及伊塔拉公司执行了多年的设计任务"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "多年为卡尔胡拉及伊塔拉执行设计任务；卡尔胡拉-伊塔拉公司 1938 年推出其压制玻璃丝绸（Silko）系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "洪格尔仍旧为公司及伊塔拉公司执行了多年的设计任务"
+      },
+      {
+       "block": "S0105",
+       "quote": "然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko），包括一系列的玻璃杯、瓶樽、盘子和碗"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练起止年份",
+     "state": "not_found",
+     "scope": "训练年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是芬兰玻璃业「驻厂设计师」的早期样本。",
+   "questions": "本章原文「压制 玻璃丝绸」含空格，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-silko-glassware-ch26",
+   "title": "压制玻璃丝绸（Silko）",
+   "description": "洪格尔设计、卡尔胡拉-伊塔拉 1938 年推出的压制玻璃系列：玻璃杯、瓶樽、盘子和碗；是波纹状器皿成功的结果。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "压制玻璃丝绸（Silko）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko），包括一系列的玻璃杯、瓶樽、盘子和碗"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "压制玻璃器皿（玻璃杯、瓶樽、盘子和碗）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "包括一系列的玻璃杯、瓶樽、盘子和碗"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "格伦·洪格尔（Goran Hongell, 1902—1973）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "卡尔胡拉-伊塔拉公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko）"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "压制玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃（压制工艺）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1938 年推出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "这一成果肯定是由 4 年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其价格",
+     "state": "not_found",
+     "scope": "价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "包括一系列的玻璃杯、瓶樽、盘子和碗"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰压制玻璃批量化的代表系列。",
+   "questions": "本章原文「压制 玻璃丝绸」含空格，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "competition",
+   "role": "subject",
+   "id": "event-karhula-competition-1932-ch26",
+   "title": "卡尔胡拉玻璃竞赛（1932）",
+   "description": "洪格尔加入卡尔胡拉同一年举办的比赛，成为功能主义对芬兰玻璃行业的第一个影响；设压制玻璃类别（当时唯一可批量生产的类别）。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "设计竞赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "玻璃厂举办了另一场比赛"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "洪格尔加入卡尔胡拉的同一年（1932 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛"
+      },
+      {
+       "block": "S0103",
+       "quote": "于1932年被卡尔胡拉公司聘用为兼职艺术顾问"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "卡尔胡拉玻璃厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "比赛有一个压制玻璃的类别，这是唯一在那个时代可以批量生产的类别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "比赛有一个压制玻璃的类别，这是唯一在那个时代可以批量生产的类别"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "该类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得，其入围作品由喝水杯、瓶樽、小碗、糖罐和奶油浅盘构成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得，其入围的作品由一个喝水杯、瓶樽、小碗、糖罐和奶油浅盘构成"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "恰恰成为功能主义对芬兰玻璃行业的第一个影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "这恰恰成为功能主义对芬兰玻璃行业的第一个影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其他奖项与参赛者",
+     "state": "not_found",
+     "scope": "其他奖项未见于本章",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "玻璃厂举办了另一场比赛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是功能主义进入芬兰玻璃业的入口事件。",
+   "questions": "本章未记其他奖项。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-aino-aalto-ch26",
+   "title": "艾诺·阿尔托（Aino Aalto）",
+   "description": "设计师（1894—1949），阿尔瓦之妻；1932 年以波纹状容器获卡尔胡拉竞赛压制玻璃类别奖项；1933 年与阿尔瓦同获德利玛基赞助奖项。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Aino Aalto",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1949",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；阿尔瓦·阿尔托之妻与合作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得"
+      },
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "波纹状容器（Bölgeblick）系列；1933 年与阿尔瓦共同设计的德利玛基花朵系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "被称作“波纹状容器”（Bölgeblick）的玻璃容器表面由阶状螺纹构成（图26.12）"
+      },
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      },
+      {
+       "block": "S0105",
+       "quote": "他们设计的被人熟知的德利玛基花朵系列，由许多大小各异带喇叭口的玻璃杯、碗和盘子组成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历（理工学院学习见阿尔托夫妇卡）",
+     "state": "not_found",
+     "scope": "训练经历见后文",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是芬兰功能主义玻璃设计的开路者。",
+   "questions": "本章未单独记其训练经历。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-bolgeblick-ch26",
+   "title": "波纹状容器（Bölgeblick）",
+   "description": "艾诺·阿尔托获卡尔胡拉竞赛奖项的入围作品：喝水杯、瓶樽、小碗、糖罐和奶油浅盘；表面由阶状螺纹构成，造型简单耐用（图26.12）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "波纹状容器（Bölgeblick）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "被称作“波纹状容器”（Bölgeblick）的玻璃容器表面由阶状螺纹构成（图26.12）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "玻璃容器（喝水杯、瓶樽、小碗、糖罐和奶油浅盘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "其入围的作品由一个喝水杯、瓶樽、小碗、糖罐和奶油浅盘构成"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾诺·阿尔托（Aino Aalto, 1894—1949）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃（压制玻璃类别）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "比赛有一个压制玻璃的类别，这是唯一在那个时代可以批量生产的类别"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "获 1932 年卡尔胡拉竞赛奖项",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "于1932年被卡尔胡拉公司聘用为兼职艺术顾问"
+      },
+      {
+       "block": "S0104",
+       "quote": "在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "表面由阶状螺纹构成；造型简单且耐用，展现了「为所有人设计良品」的特征，与北欧功能主义相呼应",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "被称作“波纹状容器”（Bölgeblick）的玻璃容器表面由阶状螺纹构成（图26.12）"
+      },
+      {
+       "block": "S0104",
+       "quote": "这种玻璃器皿造型简单且耐用，展现了与“为所有人设计良品”的特征，这与北欧功能主义向呼应"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "其成功促成 4 年后洪格尔压制玻璃丝绸（Silko）的推出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其投产年份与价格",
+     "state": "not_found",
+     "scope": "投产与价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "被称作“波纹状容器”（Bölgeblick）的玻璃容器表面由阶状螺纹构成（图26.12）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰玻璃功能主义的奠基系列。",
+   "questions": "本章原文「向呼应」疑为「相呼应」之误，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-riihimaki-flowers-series-ch26",
+   "title": "德利玛基花朵系列",
+   "description": "艾诺与阿尔瓦 1933 年获德利玛基赞助奖项的设计：大小各异带喇叭口的玻璃杯、碗和盘子，可堆叠；最小号过于极端，直到 1953 年才投产。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "德利玛基花朵系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "他们设计的被人熟知的德利玛基花朵系列，由许多大小各异带喇叭口的玻璃杯、碗和盘子组成，以便能够堆叠起来"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "玻璃杯、碗和盘子（器皿系列）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "由许多大小各异带喇叭口的玻璃杯、碗和盘子组成"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾诺与她的丈夫阿尔瓦·阿尔托（1898—1976）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "德利玛基（赞助方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933 年获奖；直到 1953 年才投入生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      },
+      {
+       "block": "S0105",
+       "quote": "所以这套器皿直到1953年才投入生产"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "许多大小各异带喇叭口的玻璃杯、碗和盘子，以便能够堆叠起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "他们设计的被人熟知的德利玛基花朵系列，由许多大小各异带喇叭口的玻璃杯、碗和盘子组成，以便能够堆叠起来"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "由许多大小各异带喇叭口的玻璃杯、碗和盘子组成"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "由于最小号的器皿过于极端，这套器皿直到 1953 年才投入生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "在当时由于最小号的器皿过于极端，所以这套器皿直到1953年才投入生产"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其价格",
+     "state": "not_found",
+     "scope": "价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "由许多大小各异带喇叭口的玻璃杯、碗和盘子组成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是阿尔托夫妇玻璃合作的过渡成果。",
+   "questions": "本章未给价格。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-savoy-vase-ch26",
+   "title": "「萨沃伊」花瓶（Savoy）",
+   "description": "阿尔瓦 1936 年赢得卡尔胡拉-伊塔拉竞赛的花瓶：波形轮廓灵感源于芬兰海岸线，非对称形式生产复杂；因用于赫尔辛基萨沃伊饭店每张餐桌而得名。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "「萨沃伊」（Savoy）花瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "故得名“萨沃伊”（Savoy）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "玻璃花瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔瓦·阿尔托（1898—1976）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项"
+      },
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "卡尔胡拉-伊塔拉（竞赛主办方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936 年获奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "花瓶波形轮廓灵感来源于芬兰的海岸线形状；非对称形式并不常见，故生产起来较复杂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "花瓶波形轮廓灵感来源于芬兰的海岸线形状"
+      },
+      {
+       "block": "S0106",
+       "quote": "非对称形式并不常见，故生产起来较复杂"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "因被放在昂贵的赫尔辛基饭店的每张餐桌上，故得名「萨沃伊」；阿尔瓦和艾诺根据这一名称又设计了家具和装置物件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "因为这种花瓶被放在了昂贵的赫尔辛基饭店的每张餐桌上，故得名“萨沃伊”（Savoy），阿尔瓦和艾诺·阿尔托根据这一名称又设计了家具和装置物件"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其价格",
+     "state": "not_found",
+     "scope": "价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰玻璃有机形式的国际符号。",
+   "questions": "本章未给价格。"
+  }
+ ]
+}

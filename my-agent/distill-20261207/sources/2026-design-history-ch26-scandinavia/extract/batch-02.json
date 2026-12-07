@@ -1,0 +1,1284 @@
+{
+ "doc_id": "2026-design-history-ch26-scandinavia",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-orrefors-ch26",
+   "title": "奥列佛玻璃厂（Orrefors）",
+   "description": "本章记其相对古斯塔夫斯贝里面向工人阶级的陶瓷设计，把重点放在为流动客户而进行的玻璃器皿设计上；1916 年聘西蒙·戈特、1917 年聘爱德华·哈尔德，20 年代后期又引进雕塑家维克·林德斯特兰。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥列佛玻璃厂（Orrefors）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "特别是玻璃制造商奥列佛（Orrefors）和古斯塔夫斯贝里（Gustavsberg）陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未给其成立年",
+     "state": "not_found",
+     "scope": "成立年本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "进而将重点放在为流动客户而进行的玻璃器皿设计上"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "为流动客户设计玻璃器皿；「圣杯」（Graal）类型玻璃；深浮雕新古典风格物品；绘画加工在热熔玻璃层内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "进而将重点放在为流动客户而进行的玻璃器皿设计上"
+      },
+      {
+       "block": "S0012",
+       "quote": "戈特形成了一种被称作“圣杯”（Graal）类型的方法"
+      },
+      {
+       "block": "S0012",
+       "quote": "戈特喜欢新古典风格的物品，大部分制作成深浮雕的形式"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "西蒙·戈特；爱德华·哈尔德；维克·林德斯特兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1917年聘请了爱德华·哈尔德（Edward Hald, 1883—1980）"
+      },
+      {
+       "block": "S0012",
+       "quote": "在20世纪20年代后期，奥列佛工厂引进了第三位艺术家，雕塑家维克·林德斯特兰"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "「圣杯」（Graal）玻璃类型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "戈特形成了一种被称作“圣杯”（Graal）类型的方法"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其厂址、产量与出口额",
+     "state": "not_found",
+     "scope": "厂址与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "相对于古斯塔夫斯贝里陶瓷厂把重点放在针对工人阶级而进行的陶瓷设计上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典与古斯塔夫斯贝里「大众廉价」路线并行的「高端艺术玻璃」路线。",
+   "questions": "本章以「流动客户」表述其市场定位，措辞含混，建卡照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-simon-gate-ch26",
+   "title": "西蒙·戈特",
+   "description": "1916 年受聘于奥列佛玻璃厂的画家，形成「圣杯」（Graal）玻璃方法；本章记其喜欢新古典风格物品、多制成深浮雕形式，1925 年巴黎博览会获金牌的奥列佛玻璃器具即出自其与哈尔德之手。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Simon Gate",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "（Simon Gate, 1883—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；玻璃器皿设计师；「圣杯」方法创立者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "两位都是画家"
+      },
+      {
+       "block": "S0012",
+       "quote": "戈特形成了一种被称作“圣杯”（Graal）类型的方法"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "奥列佛玻璃厂（1916 年受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「圣杯」（Graal）类型玻璃；新古典风格深浮雕物品；奥列佛玻璃杯（1925，图 26.01）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "戈特形成了一种被称作“圣杯”（Graal）类型的方法"
+      },
+      {
+       "block": "S0012",
+       "quote": "戈特喜欢新古典风格的物品，大部分制作成深浮雕的形式"
+      },
+      {
+       "block": "S0014",
+       "quote": "图 26.01：西蒙·戈特，奥列佛玻璃杯，1925 年。"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其与哈尔德设计的玻璃器具在 1925 年巴黎博览会获得一枚金牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "奥列佛工厂由戈特和哈尔德设计的玻璃器具大受欢迎，在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、生卒地与完整作品清单",
+     "state": "not_found",
+     "scope": "生平与清单本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "并且两位对玻璃均没有任何以往的设计经验"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章瑞典艺术玻璃技术的奠基者，把绘画与热熔玻璃工艺结合。",
+   "questions": "本章明确说两位画家此前均无玻璃设计经验。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-edward-hald-ch26",
+   "title": "爱德华·哈尔德",
+   "description": "1917 年受聘于奥列佛玻璃厂的画家，曾在巴黎跟亨利·马蒂斯学习；本章记其做与戈特同类型的玻璃工作、共同创新把绘画加工在热熔玻璃层内，并描绘手持火炬的男性与女性形象。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edward Hald",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "在1917年聘请了爱德华·哈尔德（Edward Hald, 1883—1980）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1980",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "（Edward Hald, 1883—1980）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；玻璃器皿设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "两位都是画家"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在巴黎跟亨利·马蒂斯学习过",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "哈尔德曾在巴黎跟亨利·马蒂斯学习过"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "奥列佛玻璃厂（1917 年受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "在1917年聘请了爱德华·哈尔德（Edward Hald, 1883—1980）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与戈特同类型的玻璃工作；手持火炬的男性与女性形象；绘画加工在热熔玻璃层内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "哈尔德也是在做同类型的工作，并且两人都创新了绘画，然后把绘画加工在热熔玻璃层里面"
+      },
+      {
+       "block": "S0012",
+       "quote": "哈尔德描绘出手持火炬的男性和女性形象（图26.01）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其与戈特设计的玻璃器具在 1925 年巴黎博览会获得一枚金牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "奥列佛工厂由戈特和哈尔德设计的玻璃器具大受欢迎，在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒地与完整作品清单",
+     "state": "not_found",
+     "scope": "生平与清单本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "并且两位对玻璃均没有任何以往的设计经验"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与戈特构成本章奥列佛玻璃厂的双人设计核心，并把马蒂斯的训练背景带入玻璃装饰。",
+   "questions": "本章未给其独立署名作品的图版编号。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "context",
+   "id": "idea-graal-glass-method-ch26",
+   "title": "「圣杯」（Graal）玻璃方法",
+   "description": "本章记戈特在奥列佛工厂手工艺人帮助下形成的方法：从有光洁表面的彩色玻璃上切割形状，加热玻璃，再覆盖一层清澈透明的水晶；哈尔德做同类型工作，两人并创新把绘画加工在热熔玻璃层里面。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以彩色玻璃切割、加热、覆透明水晶与夹层绘画构成装饰玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "戈特形成了一种被称作“圣杯”（Graal）类型的方法，包括从有着一个光洁表面的彩色玻璃上切割形状，然后加热玻璃，并覆盖一层清澈透明的水晶"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "西蒙·戈特；爱德华·哈尔德；奥列佛工厂手工艺人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "通过奥列佛工厂的手工艺人的帮助，戈特形成了一种被称作“圣杯”（Graal）类型的方法"
+      },
+      {
+       "block": "S0012",
+       "quote": "哈尔德也是在做同类型的工作"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "两人都创新了绘画，然后把绘画加工在热熔玻璃层里面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "并且两人都创新了绘画，然后把绘画加工在热熔玻璃层里面"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "本章记戈特偏好新古典风格深浮雕物品，哈尔德描绘手持火炬的男女形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "戈特喜欢新古典风格的物品，大部分制作成深浮雕的形式，哈尔德描绘出手持火炬的男性和女性形象（图26.01）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给该工艺的温度、工序参数与专利",
+     "state": "not_found",
+     "scope": "工艺参数本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "然后加热玻璃，并覆盖一层清澈透明的水晶"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典艺术玻璃唯一被命名并描述工序的方法，也是 1925 年金牌的技术基础。",
+   "questions": "本章称其为「类型的方法」，未给英文 Graal 之外的术语定义。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-vicke-lindstrand-ch26",
+   "title": "维克·林德斯特兰",
+   "description": "奥列佛玻璃厂 20 世纪 20 年代后期引进的第三位艺术家、雕塑家；本章记其把更多重点放在器皿的形状和玻璃材料的反射特性上，也继续着切割技艺。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vicke Lindstrand",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "（Vicke Lindstrand, 1904—1983）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1983",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "（Vicke Lindstrand, 1904—1983）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕塑家；玻璃器皿设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "雕塑家维克·林德斯特兰"
+      },
+      {
+       "block": "S0017",
+       "quote": "他把更多的重点放在器皿的形状和玻璃材料的反射特性上"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "奥列佛玻璃厂（20 世纪 20 年代后期引进）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "在20世纪20年代后期，奥列佛工厂引进了第三位艺术家，雕塑家维克·林德斯特兰"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未逐一列名其玻璃作品",
+     "state": "not_found",
+     "scope": "作品清单本章无据",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "他把更多的重点放在器皿的形状和玻璃材料的反射特性上"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "本章记其既重形状与反射特性，也如戈特和哈尔德最初那样继续切割技艺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "也如戈特和哈尔德最开始做的那样同样继续着切割技艺"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、生卒地与作品清单",
+     "state": "not_found",
+     "scope": "生平与清单本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "在20世纪20年代后期，奥列佛工厂引进了第三位艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表本章奥列佛玻璃厂从装饰绘画向器形与材料光学特性的转向。",
+   "questions": "本章姓名跨 S0012/S0017 两块断行，建卡合并引用。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-sweden-paris-1925-pavilion-ch26",
+   "title": "1925 年巴黎国际艺术和装饰博览会瑞典馆",
+   "description": "奥列佛玻璃器具在该博览会获金牌；本章记瑞典政府希望强调出口导向的家具与装饰艺术、展馆风格与瑞典传统契合，故展馆设计成新古典主义式，陈设玛姆斯登的传统椅子与阿斯普朗德的昂贵成套家具。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际装饰艺术博览会国家展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "瑞典政府；本章记格雷戈尔·鲍尔森为瑞士馆负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "瑞典政府尤其希望强调出口导向的家具与装饰艺术"
+      },
+      {
+       "block": "S0018",
+       "quote": "虽然格雷戈尔·鲍尔森作为瑞士馆的负责人"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "卡尔·玛姆斯登；冈纳·阿斯普朗德；奥列佛玻璃厂的戈特与哈尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "其间的陈设是卡尔·玛姆斯登（1888—1972）设计的传统椅子，以及由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "政府要求展馆风格与传统契合，展馆被设计成新古典主义式；「家庭展览」陈设仍保持民粹主义倾向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "因此希望瑞典展馆风格与瑞典传统更为契合"
+      },
+      {
+       "block": "S0018",
+       "quote": "由此，瑞典展馆被设计成新古典主义式风格，来展现出国家最丰厚的设计底蕴"
+      },
+      {
+       "block": "S0018",
+       "quote": "但这并没有影响到“家庭展览”中陈设的民粹主义倾向"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "奥列佛玻璃器具获一枚金牌；赛纳椅等家具体现民族浪漫主义而非法国装饰设计或德国钢制家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      },
+      {
+       "block": "S0018",
+       "quote": "看起来更像是民族浪漫主义运动而不是先前的法国装饰设计或德国的钢制家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展馆设计者、面积与奖项清单",
+     "state": "not_found",
+     "scope": "设计者与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "由此，瑞典展馆被设计成新古典主义式风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章瑞典「为大众的民粹主义」与「国家出口形象的传统主义」两条路线的张力集中呈现。",
+   "questions": "本章把负责人写作「瑞士馆」，疑为「瑞典馆」之误，建卡照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-asplund-senna-chair-ch26",
+   "title": "赛纳椅（Senna，1925）",
+   "description": "冈纳·阿斯普朗德为 1925 年巴黎博览会瑞典馆设计的成套家具中的典型，由红木、皮革、象牙制成（图 26.02）；本章记其更像民族浪漫主义运动而非法国装饰设计或德国钢制家具。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "椅子（成套家具中的典型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "赛纳椅（Senna）是其中的典型"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "冈纳·阿斯普朗德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "图 26.02：冈纳·阿斯普朗德，赛纳椅，1925 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "赛纳椅，1925 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "红木、皮革、象牙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "其由红木、皮革、象牙制成（图26.02）"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1925 年巴黎国际艺术和装饰博览会瑞典馆陈设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      },
+      {
+       "block": "S0018",
+       "quote": "其间的陈设是卡尔·玛姆斯登（1888—1972）设计的传统椅子，以及由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "本章称其看起来更像民族浪漫主义运动而不是先前的法国装饰设计或德国的钢制家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "看起来更像是民族浪漫主义运动而不是先前的法国装饰设计或德国的钢制家具"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅记此一件典型，未给数量、变体与后续生产",
+     "state": "not_found",
+     "scope": "数量与生产本章无据",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "赛纳椅（Senna）是其中的典型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸、造价与收藏",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "图 26.02：冈纳·阿斯普朗德，赛纳椅，1925 年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典 1925 年国家形象策略在家具上的具体落点，与后来的功能主义形成反差。",
+   "questions": "图注把赛纳椅归给阿斯普朗德，正文称其为「昂贵的成套家具」中的典型。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-uno-ahren-ch26",
+   "title": "乌诺·阿伦",
+   "description": "瑞典最早现代建筑师之一，跟从阿斯普朗德，在 1930 年斯德哥尔摩展览会中扮演主要角色；1930—1931 年为福特汽车公司设计瑞典式厂房，1934 年与社会学家贡纳尔·默达尔合作社会公共住宅设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Uno Åhrén",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "乌诺·阿伦（Uno Åhrén, 1897—199）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—199（本章原文生卒年残缺）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "（Uno Åhrén, 1897—199）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "现代建筑师；功能主义者；厂房与住宅设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "乌诺·阿伦是一名瑞典的最早的现代建筑师之一"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "跟从阿斯普朗德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "跟从阿斯普朗德，在1930年的斯德哥尔摩展览会中扮演主要角色"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1930 年斯德哥尔摩展览会；1930—1931 年福特汽车公司瑞典式厂房；1934 年社会公共住宅设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "在1930年的斯德哥尔摩展览会中扮演主要角色"
+      },
+      {
+       "block": "S0019",
+       "quote": "他之后在1930—1931年间为福特汽车公司设计了一个瑞典式厂房"
+      },
+      {
+       "block": "S0019",
+       "quote": "他还在一个1934年社会公共住宅设计中与瑞典社会学家和社会改革者贡纳尔·默达尔进行合作"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "本章记其同样模仿勒·柯布西耶设计的新精神亭子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "但是事实上他如乌诺·阿伦（Uno Åhrén, 1897—199）同样模仿了勒·柯布西耶设计的新精神亭子"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "贡纳尔·默达尔（社会公共住宅）；阿斯普朗德（师承）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "与瑞典社会学家和社会改革者贡纳尔·默达尔进行合作"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称该项目使其后来在瑞典社会民主化计划中成为有影响力的人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "这一项目使其后来在瑞典社会民主化计划中成为有影响力的人物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒地、完整作品清单与著作",
+     "state": "not_found",
+     "scope": "生平与著述本章无据",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "乌诺·阿伦是一名瑞典的最早的现代建筑师之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他连起本章瑞典功能主义建筑、工业厂房与社会民主住宅三条线。",
+   "questions": "本章生卒年写作「1897—199」，末段显系残缺，建卡照录并标注。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-volvo-ov4-ch26",
+   "title": "沃尔沃 ÖV4（1927）",
+   "description": "肖像画家埃尔默·马斯·奥尔与刚起步的沃尔沃合作、为制造更适合北欧气候而非美国进口的汽车而设计；他做了十种原型体，其中一款 1927 年开始出售（图 26.03），随后沃尔沃转向以美国汽车为模范的更安全的路线。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "马斯·奥尔为ÖV4设计了十种原型体"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃尔默·马斯·奥尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "图 26.03：埃尔默·马斯·奥尔，沃尔沃 ÖV4，1927 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1927 年开始出售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "其中一款沃尔沃在1927年开始出售（图26.03）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "沃尔沃（刚起步的瑞典汽车制造商）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "刚刚起步的瑞典汽车制造商沃尔沃之间形成"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其车身材料与工艺",
+     "state": "not_found",
+     "scope": "材料与工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "马斯·奥尔为ÖV4设计了十种原型体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "目的是制造一款更适合北欧的气候而不是美国进口的汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "其目的是制造一款更适合北欧的气候而不是美国进口的汽车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记十种原型体中一款于 1927 年出售，随后沃尔沃转变设计功能、改以美国汽车为模范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "马斯·奥尔为ÖV4设计了十种原型体，其中一款沃尔沃在1927年开始出售（图26.03）"
+      },
+      {
+       "block": "S0020",
+       "quote": "然而，出于一些原因，沃尔沃随后转变设计功能，工程师开始使用美国汽车作为模范，走更安全的路线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量、售价与技术参数",
+     "state": "not_found",
+     "scope": "产量与技术本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "图 26.03：埃尔默·马斯·奥尔，沃尔沃 ÖV4，1927 年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典「艺术家进入工业企业」在汽车领域最不寻常的一次尝试，且以回归美国范式告终。",
+   "questions": "本章把合作动机归于气候适应性，未给车型工程细节。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-helmer-mas-olle-ch26",
+   "title": "埃尔默·马斯·奥尔",
+   "description": "肖像画家，本章记其与刚起步的沃尔沃形成不平常的合作关系，为 ÖV4 设计十种原型体，目的在制造更适合北欧气候的汽车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Helmer Mas Olle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "肖像画家埃尔默·马斯·奥尔（Helmer Mas Olle, 1884—1969）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "（Helmer Mas Olle, 1884—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "肖像画家；汽车原型设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "肖像画家埃尔默·马斯·奥尔（Helmer Mas Olle, 1884—1969）"
+      },
+      {
+       "block": "S0020",
+       "quote": "马斯·奥尔为ÖV4设计了十种原型体"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "沃尔沃 ÖV4 的十种原型体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "马斯·奥尔为ÖV4设计了十种原型体"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "沃尔沃汽车公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "和刚刚起步的瑞典汽车制造商沃尔沃之间形成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、生卒地与绘画作品",
+     "state": "not_found",
+     "scope": "生平与画作本章无据",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "肖像画家埃尔默·马斯·奥尔（Helmer Mas Olle, 1884—1969）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章瑞典艺术家—工业合作中最出人意料的一例（画家设计汽车原型）。",
+   "questions": "本章未说明这十种原型体中未投产者的去向。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jean-heiberg-ch26",
+   "title": "让·海尔伯格",
+   "description": "挪威艺术家兼画家，本章记为听筒电话创造成功设计并被瑞典爱立信电话公司采纳；20 多年后与挪威工程师约翰·克利斯蒂安·布赫克利斯在挪威爱立信子公司共同设计现代雕塑手摇电话。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jean Heiberg",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "另一位挪威的艺术家兼画家，让·海尔伯格（1884—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "让·海尔伯格（1884—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；画家；电话机设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "另一位挪威的艺术家兼画家"
+      },
+      {
+       "block": "S0024",
+       "quote": "为听筒电话创造了一个成功的设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "爱立信采纳的听筒电话设计；与布赫克利斯共同设计的 DHB 1001 电话",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "为听筒电话创造了一个成功的设计，此设计被瑞典的爱立信电话公司所采纳"
+      },
+      {
+       "block": "S0029",
+       "quote": "图 26.04：简·海博格和约翰·克利斯蒂安·布赫克利斯，爱立信 DHB 1001 电话，1932 年。"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "约翰·克利斯蒂安·布赫克利斯；爱立信电话公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "海博格（Heiberg）与挪威工程师约翰·克利斯蒂安·布赫克利斯"
+      },
+      {
+       "block": "S0031",
+       "quote": "一起在挪威爱立信的子公司工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、生卒地与绘画作品",
+     "state": "not_found",
+     "scope": "生平与画作本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "另一位挪威的艺术家兼画家，让·海尔伯格（1884—1976）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他连起本章挪威现代主义与瑞典爱立信工业设计，是跨国合作的关键人物。",
+   "questions": "本章 S0024 作「让·海尔伯格」、S0029 图注作「简·海博格」，译名不一，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-ericsson-dhb1001-ch26",
+   "title": "爱立信 DHB 1001 电话（1932）",
+   "description": "让·海尔伯格与约翰·克利斯蒂安·布赫克利斯在挪威爱立信子公司共同设计的现代雕塑手摇电话，1932 年投产；采用胶木外壳代替金属，由带拨号机制的弯曲底座与圆形手提话筒构成，后成为瑞典电话公司标准模型。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "手摇电话机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "他们共同设计了一个现代雕塑手摇电话，并于1932年开始投产"
+      }
+     ]
+    },
+    {
+     "key": "model_number",
+     "value": "DHB 1001",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "DHB 1001正如它的名字一样"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "让·海尔伯格；约翰·克利斯蒂安·布赫克利斯（Johan Christian Bjerknes, 1889—1983）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "图 26.04：简·海博格和约翰·克利斯蒂安·布赫克利斯，爱立信 DHB 1001 电话，1932 年。"
+      },
+      {
+       "block": "S0031",
+       "quote": "Bjerknes, 1889—1983）一起在挪威爱立信的子公司工作"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932 年投产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "并于1932年开始投产"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "瑞典爱立信电话公司（挪威子公司参与设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "基于海博格和布赫克利斯的设计，爱立信手机成为瑞典电话公司的标准模型手机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "胶木外壳代替现有的金属材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "它采用胶木外壳代替现有的金属材料"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "由一个弯曲的底座构成，底座中具备拨号机制，上面放置了一个圆形的手提话筒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "由一个弯曲的底座构成，底座中具备拨号机制，上面放置了一个圆形的手提话筒（图26.04）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记其成为瑞典电话公司标准模型，英国邮政局在大不列颠对其稍微改造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "爱立信手机成为瑞典电话公司的标准模型手机，与此同时，英国邮政局在大不列颠对这种手机进行了稍微地改造"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量、售价与尺寸",
+     "state": "not_found",
+     "scope": "产量与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "图 26.04：简·海博格和约翰·克利斯蒂安·布赫克利斯，爱立信 DHB 1001 电话，1932 年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章北欧工业设计国际输出最成功的单品，承接爱立信 1908 年型号 88 的电话传统。",
+   "questions": "本章把「手机」用作 telephone handset 的译名，与当代移动电话不同，建卡照录。"
+  }
+ ]
+}

@@ -1,0 +1,1016 @@
+{
+  "doc_id": "2026-design-history-ch01-prehistory",
+  "batch": "batch-04",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "object_type",
+      "role": "subject",
+      "id": "term-mousterian-ch01",
+      "title": "莫斯特类型（Mousterian）",
+      "description": "阿舍利石器演变而来的“Mode 3”工具类型，以勒瓦卢瓦技术制作的复杂工序为特点。卡片只记录本章给出的类型定位与关联人种。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "Mousterian",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "莫斯特类型",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "“Mode 3”工具类型，由阿舍利石器演变而来，其特点是由勒瓦卢瓦技术这一复杂工序制作而成。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "该类型技术与穴居人有关；本章把它与奥杜韦（Mode 1）、阿舍利（Mode 2）并列为石器时代工具制造技术之一。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "这种技术与穴居人有关"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "object_type",
+          "state": "inferred",
+          "basis": "该词指一类石器工业／器物类型（「Mode 3」类型），是器物类型名而非一般概念",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "亦即莫斯特（Mousterian）类型"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与阿舍利石器的关系是演变而来，而非并列；其识别特征是勒瓦卢瓦技术这一复杂工序。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "由阿舍利石器演变而来"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的类型定位、工序特征与关联人种；莫斯特工业的分期、地理分布与石器组合细节不在本卡范围内。**为什么不与同章的奥杜韦、阿舍利、奥瑞纳一起迁入 `culture.archaeological_culture`**：`registry/ku-types.yaml` 要求命名（依首次发现地）、年代区间、分布范围、器物组合四条同时成立，本章对莫斯特只给「Mode 3」类型定位与勒瓦卢瓦工序，命名来源、年代区间、分布范围三条均无，故按 `term(object_type)` 建档；判据逐条比对见 `reports/type-migration-ch01.md`。",
+          "state": "inferred",
+          "basis": "本批块 S0033 只给类型定位与工序名称",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "奥杜韦和阿舍利工具都是在石器时代制造的"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把工具技术从奥杜韦、阿舍利推进到以预制石核为特征的一步。",
+      "questions": "来源未说明莫斯特类型的年代区间，也未给其地理分布范围，更未交代「莫斯特」一名从何而来（本章全文只在 S0033 出现一次）。这三项一旦由后续章节补出，应按与奥杜韦、阿舍利、奥瑞纳相同的四条判据重判类型，而不是因为「同属 Mode 序列」就默认归 culture。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "forming",
+      "role": "subject",
+      "id": "procedure-levallois-ch01",
+      "title": "勒瓦卢瓦技术",
+      "description": "一种系统处理石核、使石核通体成形的打制工序，用于制作莫斯特类型工具。卡片只记录本章所述的工序特征与产物归属。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "对鳞片石石芯作通体处理，使其像龟甲一样成形",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "以复杂而系统的方法预制石核，用于制作莫斯特（Mode 3）类型工具。",
+          "state": "inferred",
+          "basis": "来源称莫斯特类型的特点即由该技术制作而成，故该工序的目的为产出此类工具",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "鳞片石石芯",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "它能将鳞片石石芯像龟甲一样通体磨光"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "以系统的方法对石芯通体处理，使其像龟甲一样成形",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "该技术是一种系统的方法"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "莫斯特（Mode 3）类型工具",
+          "state": "inferred",
+          "basis": "来源把该技术列为莫斯特类型的特点，产物即该类工具",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "亦即莫斯特（Mousterian）类型"
+            }
+          ]
+        },
+        {
+          "key": "mechanization",
+          "value": "手工",
+          "state": "inferred",
+          "basis": "来源所述为对石核的直接加工，未涉及任何机械装置",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "该技术是一种系统的方法"
+            }
+          ]
+        },
+        {
+          "key": "example_works",
+          "value": "莫斯特类型（Mode 3）工具",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章对该工序的一句话描述；打击顺序、石核预制步骤与剥片参数不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0033 仅一句概括，未给分步工序",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "这种技术与穴居人有关"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此技术作为莫斯特类型与更早石器工业的分界特征。",
+      "questions": "来源未说明该技术的操作步骤与石核的具体形态指标。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-neanderthal-ch01",
+      "title": "穴居人",
+      "description": "本章所称的现代人或智人的一个亚种群，与莫斯特类型技术相关，与智人长期共存后消失。卡片只记录来源给出的出现、形成与消失年代。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0031–S0040；来源只给中文“穴居人”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "穴居人",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "这种技术与穴居人有关"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "现代人或智人的一个亚种群，最初出现于 600,000 年到 350,000 年前，考古学家认为他们在之后的 220,000 年才完全形成。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "在 100,000 多年间与智人共存；智人与穴居人一直共存到约 30,000 年前，之后穴居人消失。其技术与莫斯特类型有关。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "在100,000多年间，穴居人与智人共存"
+            },
+            {
+              "block": "S0033",
+              "quote": "智人与穴居人一直共存到约30,000年前，之后穴居人消失"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词指一个人种亚种群，不是材料、工艺或器物类型名",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "穴居人是现代人或智人的一个亚种群"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与智人并列为不同亚种群：二者长期共存，穴居人较晚消失。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "智人与穴居人一直共存到约30,000年前"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录来源给出的分类位置与三段年代；穴居人的体质特征、石器组合与基因研究不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0033 只给分类位置与年代",
+          "evidence": [
+            {
+              "block": "S0033",
+              "quote": "但考古学家认为他们在之后的220,000年才完全形成"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把莫斯特类型技术与一个人种群绑定，并给出其与智人共存的时间跨度。",
+      "questions": "来源未给该亚种群的学名与化石产地。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "subject",
+      "id": "culture-aurignacian-ch01",
+      "title": "奥瑞纳文化（Aurignacian）",
+      "description": "与「Mode 4」工具相关、分布于欧洲与西南亚的旧石器时代晚期文化，以精制岩心打制的长火石刀、骨角工具与身体装饰为代表，由这一时期迁入欧洲的智人制造。2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档：四条判据（命名、年代、分布、器物组合）本章全部给足。卡片只记录本章给出的陈述。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以命名遗址、年代区间、分布范围与器物组合界定。",
+          "state": "inferred",
+          "basis": "本章四条判据齐全，未给族属或政体",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "47,000 至 41,000 年前。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "欧洲与西南亚。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "47,000到41,000年前欧洲和西南亚"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "代表器物为用精制岩心（而非粗糙鳞片石）打造的长火石刀；另有骨或鹿角制成的工具；伴随项链、手镯与象牙珠等身体装饰；又称「Mode 4」。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀"
+            },
+            {
+              "block": "S0034",
+              "quote": "由处理过的骨头或鹿角制成的工 具（图1.03）"
+            },
+            {
+              "block": "S0034",
+              "quote": "智人还制造了项链、手镯和象牙珠"
+            }
+          ]
+        },
+        {
+          "key": "key_participants",
+          "value": "智人：在那段时期迁徙到欧洲并制造了这些工具。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "在那段时期迁徙到欧洲的智人制造了这些工具"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "奥瑞纳 Mode 4 工具（图 1.03，图注标公元前 37,000 至公元前 28,000 年间）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0031",
+              "quote": "图1.03：奥瑞纳Mode4工具，公元前37,000至公元前28,000年间"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "名「奥瑞纳文化（Aurignacian）」，源于其最早发现于法国南部的村庄奥瑞纳克；来源另用「奥瑞纳期」指同一对象。名称由后来研究者给出，未记当时用语。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克"
+            }
+          ]
+        },
+        {
+          "key": "transformation",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "所引 S0031、S0034 未给奥瑞纳文化的终止年代与去向；本卡不据后文推断"
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "图 1.03 图注把所示 Mode 4 工具标为公元前 37,000 至公元前 28,000 年，与正文所给文化区间 47,000 至 41,000 年前不重合；来源未说明二者关系，可能是「文化区间」与「单件器物年代」之别，本卡据原文并置，不擅自调合。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0031",
+              "quote": "图1.03：奥瑞纳Mode4工具，公元前37,000至公元前28,000年间"
+            },
+            {
+              "block": "S0034",
+              "quote": "47,000到41,000年前"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "只记命名来源、年代区间、分布与器物组合；不记分期、遗址序列与装饰品类型学。来源由此推出的「自我意识」论断不写入本卡——那是研究者解释，不是文化形态。与 `term-mousterian-ch01`（Mode 3）分工：该卡记工序类型，本卡记有年代与分布的文化实体。",
+          "state": "inferred",
+          "basis": "所引两块只给命名、年代、分布与器类",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "奥瑞纳时期工具所表现的自我意识水平暗示了智人和早期物种及亚种群的不同之处"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以它作为智人迁入欧洲后的工具与装饰生产标志，并把身体装饰的出现归入这一时期。",
+      "questions": "来源未说明奥瑞纳文化与莫斯特类型之间是否有直接继承关系；也未解释图注年代与正文文化区间为何不重合。",
+      "aliases": [
+        "Aurignacian",
+        "Mode 4",
+        "奥瑞纳期"
+      ],
+      "anchor_quote": "欧洲和西南亚的奥瑞纳（Aurignacian）文化有关"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-stone-age-ch01",
+      "title": "石器时代",
+      "description": "托姆森于 19 世纪初系统总结的三个时代之一，本章进一步将其划分为旧石器、中石器与新石器三个部分。卡片只记录本章给出的分期与年代。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0031–S0040；来源只给中文“石器时代”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "石器时代",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "托姆森于 19 世纪初系统总结的三个时代之一，另两个时代是青铜时代和铁器时代。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "另 两个时代是青铜时代和铁器时代"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "石器时代比其后两个时代持续的时间长很多，学者将其划分为旧石器、中石器与新石器三个部分，旧石器又分早、中、晚三期；旧石器时代从 200 万年前延伸到公元前 10000 年，中石器时代为公元前 10000 年到公元前 7000 年，新石器时代为公元前 7000 年到公元前 2300 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代"
+            },
+            {
+              "block": "S0037",
+              "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词指一个时代范畴，不是材料名或器物类型名",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "石器时代是丹麦考古学家"
+            }
+          ]
+        },
+        {
+          "key": "broader_terms",
+          "value": "三时代体系",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "于19世纪初系统总结的三个时代之一"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "各地区的分期并不同步：这些时期在世界各地延续了数千年，各地社会与科技特点不同，一些地方落后于其他地区几千年才开始使用金属制造工具。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "可以说各个地区并不是在同一时间脱离石器时代"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的三时代归属与石器时代内部分期年代；各地区具体考古学文化的分期与年代序列不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0036、S0037 只给体系归属与总体年代",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "然而，应该注意到这些时期在世界各个地方 延续了数千年的时间"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把史前史组织成可按材料划分的三段，并提醒各地区的不同步。",
+      "questions": "来源给的三期年代与各地区实际序列的偏差如何处置，本章未展开。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "person",
+      "sub_type": "scholar",
+      "role": "actor",
+      "id": "person-thomsen-ch01",
+      "title": "克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）",
+      "aliases": [
+        "Jurgensen Thomsen",
+        "托姆森"
+      ],
+      "description": "丹麦考古学家，于 19 世纪初系统总结石器、青铜、铁器三个时代，旨在为史前古器物建立分类体系。卡片只记录来源给出的生卒、身份与这项贡献。",
+      "fields": [
+        {
+          "key": "name_original",
+          "value": "Jurgensen Thomsen",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）"
+            }
+          ]
+        },
+        {
+          "key": "name_variants",
+          "value": "托姆森；克里斯蒂安斯泰恩森·托姆森",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系"
+            }
+          ]
+        },
+        {
+          "key": "birth_death",
+          "value": "1788—1865 年",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "Jurgensen Thomsen, 1788—1865年"
+            }
+          ]
+        },
+        {
+          "key": "professional_roles",
+          "value": "丹麦考古学家",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "石器时代是丹麦考古学家"
+            }
+          ]
+        },
+        {
+          "key": "major_works",
+          "value": "于 19 世纪初系统总结石器、青铜、铁器三个时代，并建立按外观、材料等因素将相似史前古器物联系起来的分类体系；本卡以此一项为限，不称全集。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "这种体系让他能够基于外观、材料和其他因素将相似的史前古器物联系起来"
+            }
+          ]
+        },
+        {
+          "key": "employers",
+          "value": "丹麦国家博物馆（其古器排列方式被威尔逊模仿）",
+          "state": "inferred",
+          "basis": "来源称威尔逊在丹麦国家博物馆模仿托姆森的古器排列方式，据此推知其排列工作在该馆",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "在丹麦国家博物馆模仿了托姆森的古器排列方式"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录来源给出的生卒、职业身份与三时代体系的总结；其任职职务、著作版本与该体系在丹麦的具体应用不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0036 一段之内只给生卒、身份与体系贡献",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把他的分类体系作为史前史得以按材料分期的前提。",
+      "questions": "原文英文名作 Jurgensen Thomsen，卡片照录未改；来源未说明该体系最初发表于哪部著作。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "person",
+      "sub_type": "scholar",
+      "role": "actor",
+      "id": "person-daniel-wilson-ch01",
+      "title": "丹尼尔·威尔逊（Daniel Wilson）",
+      "aliases": [
+        "Daniel Wilson"
+      ],
+      "description": "苏格兰考古学家，以三时代系统为依据，1851 年发表专著向英语读者介绍“史前”一词。卡片只记录来源给出的生卒、身份与这项著述。",
+      "fields": [
+        {
+          "key": "name_original",
+          "value": "Daniel Wilson",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)"
+            }
+          ]
+        },
+        {
+          "key": "name_variants",
+          "value": "丹尼尔·威尔逊",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)"
+            }
+          ]
+        },
+        {
+          "key": "birth_death",
+          "value": "1816—1892 年",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "Daniel Wilson, 1816—1892年"
+            }
+          ]
+        },
+        {
+          "key": "professional_roles",
+          "value": "考古学家（苏格兰）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)"
+            }
+          ]
+        },
+        {
+          "key": "major_works",
+          "value": "1851 年发表专著，向以母语为英语的大众介绍“史前”一词；此前以三时代系统为依据，在丹麦国家博物馆模仿托姆森的古器排列方式。本卡以此两项为限。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词"
+            }
+          ]
+        },
+        {
+          "key": "writings",
+          "value": "1851 年发表的专著（来源未给书名）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "并于1851年发表了一本专著"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录来源给出的生卒、身份与 1851 年专著；该书书名、出版地与他在英语学界的具体影响不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0036 只给年份与作用，未给书名与出版项",
+          "evidence": [
+            {
+              "block": "S0036",
+              "quote": "并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以他的专著标记“史前”一词进入英语公共语用的节点。",
+      "questions": "来源未给该专著的书名与出版地；若要链接 publication 卡，需后续来源补书名。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-holmgaard-bow-ch01",
+      "title": "候姆皋弓（Holmgaard bow）",
+      "description": "丹麦出土的弓，本章称其为现存最古老完好的弓，可追溯至约公元前 9,000 年。卡片描述的是这件具体实物及其设计要点。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "Holmgaard bow",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow）"
+            }
+          ]
+        },
+        {
+          "key": "object_type",
+          "value": "弓（狩猎武器）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow）"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "约公元前 9,000 年",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "它可以追溯到大约公元前9,000年"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "木材（基础木条由大木块削制）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "基础的木条必须由大木块削制，之后塑形以便赋予它拉伸的强度"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "木条须削制后塑形以赋予拉伸强度，木材必须有弹性以便拉弓时弯曲；制作人或设计人须熟悉射箭过程中各部分如何结合。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "这就意味着制作人或设计人需要熟悉射箭过程中各个部分是如何结合在一起的"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "射箭：与箭结合使用，拉弦后放箭。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "早期的狩猎将箭和弓——附上有弹力的弯曲木条做弦——结合在一起使用"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "丹麦出土；本章称其为现存最古老完好的弓。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow）"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡描述的是丹麦出土的候姆皋弓这一件具体实物，不是弓的一般类型；其年代为来源给出的约值，未做独立测年核对。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的年代、材料与设计要点；该弓的尺寸、弦材、出土环境与收藏机构不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0035 只给年代、材料与设计要点",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "这种弓是比削切或雕刻而成的石器更为复杂的东西"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明复合抛射武器的设计需要预先把握各部分的配合，并把这一设计延续到当代制弓。",
+      "questions": "来源未给该弓的长度与弦的材质；“今天人们仍然遵循这种设计”一句未给具体承袭证据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "assembly",
+      "role": "subject",
+      "id": "procedure-composite-tool-ch01",
+      "title": "复合工具的制作",
+      "description": "把石质尖端以捆绑物固定到杆状物上，制成矛与箭等狩猎武器的装配方法。卡片只记录本章所述的构成与固定方式。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "将小块石质尖端以捆绑物固定于杆状物体，制成复合工具",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "这些小石块被树脂、动物的筋或皮条制成的捆绑物固定在木条、骨头等其他杆状物体上"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "制作矛等狩猎武器的尖端，之后也用作箭头。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "用于矛等狩猎武器的尖端，之后也被用作箭头"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "小块石头制成的细石器；树脂、动物的筋或皮条制成的捆绑物；木条、骨头等杆状物体",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "它由小块石头制成"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "以树脂、动物筋或皮条制成的捆绑物，把小石块固定在杆状物体上；箭另设凹槽，弦插在凹槽里。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "箭有凹槽，弦就插在凹槽里"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "矛；箭（复合式工具）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "矛和箭头被认为是复合式工具，因为它们是由两种不同材料结合在一起组成的"
+            }
+          ]
+        },
+        {
+          "key": "mechanization",
+          "value": "手工",
+          "state": "inferred",
+          "basis": "来源所述为手工捆绑固定，未涉及任何机械装置",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "这些小石块被树脂、动物的筋或皮条制成的捆绑物固定"
+            }
+          ]
+        },
+        {
+          "key": "example_works",
+          "value": "矛；箭；候姆皋弓与箭的组合使用",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "早期的狩猎将箭和弓——附上有弹力的弯曲木条做弦——结合在一起使用"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章所述复合工具的构成与固定方式；各类复合工具的年代序列、捆绑材料配比与力学性能不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0035 只给构成与固定方式",
+          "evidence": [
+            {
+              "block": "S0035",
+              "quote": "因为它们是由两种不同材料结合在一起组成的"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以复合工具说明两种材料结合的设计思路，并把弓箭列为最早的复合抛射武器候选。",
+      "questions": "来源称“一些学者认为”弓箭是第一种复合抛射武器，未给该说法的出处。"
+    }
+  ],
+  "mentions": [
+    {
+      "surface": "智人",
+      "block": "S0033",
+      "reason": "本批只作为与穴居人对照的物种名出现，其年代与迁徙在后续块展开，留待对应批次建卡"
+    },
+    {
+      "surface": "奥瑞纳克",
+      "block": "S0034",
+      "reason": "仅作为文化命名来源的村庄出现，无独立地理信息"
+    },
+    {
+      "surface": "丹麦国家博物馆",
+      "block": "S0036",
+      "reason": "仅作为威尔逊模仿排列方式的场所出现，无馆史与藏品信息"
+    },
+    {
+      "surface": "绿岩",
+      "block": "S0039",
+      "reason": "本批仅在图注中出现为斧的材质，材料属性在后续块，留待对应批次"
+    }
+  ]
+}

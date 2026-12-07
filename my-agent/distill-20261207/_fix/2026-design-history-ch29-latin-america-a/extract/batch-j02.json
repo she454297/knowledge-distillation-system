@@ -1,0 +1,189 @@
+{
+ "doc_id": "2026-design-history-ch29-latin-america-a",
+ "batch": "batch-j02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-brazil-builds-1943-ch29",
+   "title": "MoMA“巴西建筑”展（Brazil Builds）",
+   "description": "1943年现代艺术博物馆举办，全面展示瓦加斯时期的新建筑并与大量既有建筑对照；展览属罗斯福“睦邻政策”的一部分，该政策还促成迪士尼访问拉美，其成果之一即巴西鹦鹉泽·卡里奥卡——灵感来自巴西漫画家卡洛斯赠迪士尼的一张画；1942年该角色与歌手卡门·米兰达同现于《致候吾友》。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "建筑展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "其中尤为重要的是现代艺术博物馆（MOMA）于1943年举办的巴西建筑展（Brazil Builds exhibition）。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1943年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "其中尤为重要的是现代艺术博物馆（MOMA）于1943年举办的巴西建筑展（Brazil Builds exhibition）。"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约现代艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "其中尤为重要的是现代艺术博物馆（MOMA）于1943年举办的巴西建筑展（Brazil Builds exhibition）。"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "罗斯福“睦邻政策”的文化外交",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "这次展览是富兰克林·罗斯福（Franklin Roosevelt）总统的“睦邻政策”（Good Neighbor Policy）的一部分，这个政策还促成了华特·迪士尼（Walt Disney）对拉丁美洲的访问，并探讨可能的项目合作。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "全面展示瓦加斯时期新建筑，并与大量既有巴西建筑形成对照",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "展览全面展示了瓦加斯时期建成的各类新建筑，并与大量的巴西的既往建筑形成了鲜明的对比。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "促成迪士尼访拉美与动画角色泽·卡里奥卡，该角色后与卡门·米兰达同现于《致候吾友》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "成果之一便是迪士尼的动画角色巴西鹦鹉泽·卡里奥卡（Zé Carioca）的诞生，其灵感来自巴西漫画家卡洛斯（J. Carlos）送给迪士尼的一张画。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "其中尤为重要的是现代艺术博物馆（MOMA）于1943年举办的巴西建筑展（Brazil Builds exhibition）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "建筑展与动画角色同属一个文化外交项目。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "archive",
+   "sub_type": "technical_report",
+   "role": "subject",
+   "id": "archive-latam-design-bibliography-ch29",
+   "title": "拉美设计研究文献（本章参考文章）",
+   "description": "本章说明拉美产品与平面设计文献多以西、葡语写成，并以《剑桥拉美史》提供社会政治背景；工业化研究如休斯特《拉丁美洲的工业化》、迪恩《圣保罗的工业化，1880—1945》、苏兹甘《巴西产业》与莫斯克《墨西哥的工业革命》含产品发展材料，桑托斯《巴西的现代家具》是少见专注单一产品门类的研究；此外作者还从西、葡、英语网站取材。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《剑桥拉美史》《拉丁美洲的工业化》等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "《剑桥拉美史》（The Cambridge History of Latin America）的诸卷提供了社会、经济和政治背景。"
+      }
+     ]
+    },
+    {
+     "key": "doc_type",
+     "value": "史学著作与专题研究",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "一些关于工业发展的书，如劳埃德·休斯特（Lloyd Hughlett）的《拉丁美洲的工业化》（Industrialization of Latin America）、沃伦·迪恩的《圣保罗的工业化，1880—1945》（The Industrialization of São Paulo, 1880—1945）、威尔逊·苏兹甘（Wilson Suzigan）的《巴西产业：起源与发展》（Indústria Brasileira: Origeme e Desenvolvimento）和桑福德·莫斯克（Sanford Mosk）的《墨西哥的工业革命》（Industrial Revolution in Mexico）也包含一些关于产品发展的材料。"
+      }
+     ]
+    },
+    {
+     "key": "creators",
+     "value": "休斯特、迪恩、苏兹甘、莫斯克、桑托斯等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "玛丽亚·塞西莉亚·洛斯查富奥·多斯·桑托斯（Maria Cecilia Loschavio dos Santos）的《巴西的现代家具》（Móvel Moderno no Brasil）是少见的专注于某一特定的拉丁美洲产品或家具设计的研究。"
+      }
+     ]
+    },
+    {
+     "key": "content_summary",
+     "value": "工业化背景、国别产业史与家具设计的专门研究；设计史本身尚缺系统著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "玛丽亚·塞西莉亚·洛斯查富奥·多斯·桑托斯（Maria Cecilia Loschavio dos Santos）的《巴西的现代家具》（Móvel Moderno no Brasil）是少见的专注于某一特定的拉丁美洲产品或家具设计的研究。"
+      }
+     ]
+    },
+    {
+     "key": "access_note",
+     "value": "另取自西、葡、英语网站",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "除了上述资料和其他书籍，我还从不少西班牙语、葡萄牙语和英语网站上找到了许多宝贵信息。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "《剑桥拉美史》（The Cambridge History of Latin America）的诸卷提供了社会、经济和政治背景。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "文献结构的缺口，正是本卷“以报刊与作品反推设计史”的原因。",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,2137 @@
+{
+ "doc_id": "2026-design-history-ch17-modern-design-1900-1917",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-french-road-signage-ch17",
+   "title": "法国道路系统与道路标识对汽车推广的作用",
+   "description": "法国优秀的道路系统最初促进自行车业与旅游业，官方法定要求地方政府以高标准维护道路，极大促进了汽车推广；道路标识系统源于 1890 年左右的自行车运动，后由法国旅游俱乐部发起大规模标识项目。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法国优秀的道路系统在最初时期促进了自行车制造业和旅游业，官方法定要求地方政府以高标准维护道路设施，这一做法极大地促进了汽车的推广",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "法国最伟大的力量之一就是优秀的道路系统，正是这种道路系统在最初时期促进了自行车制造业和旅游业的发展"
+      },
+      {
+       "block": "S0027",
+       "quote": "这一做法极大地促进了汽车的推广"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "早期的道路标识系统得益于 1890 年左右的自行车运动；数年后法国旅游俱乐部发起浩大的道路标识项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "早期的道路标识系统得益于1890年左右的自行车运动"
+      },
+      {
+       "block": "S0027",
+       "quote": "数年后，法国旅游俱乐部发起了浩大的道路标识项目"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "标识不仅提醒路面状况，也标注酒店、邮局、景点与危险情况；法国通用汽车协会出台由 15 项简化标识组成的首个警示系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "同时也标注着酒店、邮局、 景点以及危险情况的提示"
+      },
+      {
+       "block": "S0027",
+       "quote": "出台了由15项简化标识组成的首个警示系统以提醒驾驶者路面状况"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "首个警示系统包括斜坡、陡坡、曲线路段和急弯；不久后出现第一个里程标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "这些标识包括斜坡、陡坡、曲线路段和急弯"
+      },
+      {
+       "block": "S0027",
+       "quote": "不久后，第一个里程标识也出现了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记标识的具体图形、尺寸与设置规范",
+     "state": "inferred",
+     "basis": "标识图形与规范文本本章无据",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "由15项简化标识组成的首个警示系统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "道路标识是最早的\"公共信息设计\"：它由汽车俱乐部而非国家标准化，再由使用者反向塑造驾驶行为。",
+   "questions": "\"自行车运动—旅游俱乐部—汽车协会\"这条线索说明标识系统先在休闲出行中成形，后被汽车继承。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "manual",
+   "role": "subject",
+   "id": "publication-michelin-guide-ch17",
+   "title": "米其林指南（1900）",
+   "description": "米其林公司为刺激自驾游于 1900 年发行的一系列关于城市与住宿的指南。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "米其林指南（本章未记法文原题）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "米其林公司还在1900年发行了一系列关于城市和住宿的指南"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "指南（手册类）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "发行了一系列关于城市和住宿的指南"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1900 年发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "米其林公司还在1900年发行了一系列关于城市和住宿的指南"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "米其林公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "米其林公司还在1900年发行"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "城市与住宿信息，服务于自驾出行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "关于城市和住宿的指南"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "自驾游者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "为了刺激自驾游"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记册数、开本与发行量",
+     "state": "inferred",
+     "basis": "册数与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "关于城市和住宿的指南"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "轮胎公司出版旅行指南，是\"产品—路网—信息\"三者互为支撑的早期案例。",
+   "questions": "指南与同年的道路标识项目同期出现，二者是否互为配套？本章未明言。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-fiat-ch17",
+   "title": "菲亚特（Fabbrica Italiani Automobili Torino）",
+   "description": "1899 年由乔瓦尼·阿涅利在都灵创立，是第一个引起国际关注的意大利汽车公司；初期采用发动机前置等欧洲最先进技术，自制定制车，并研发航海与航空用引擎。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Fabbrica Italiani Automobili Torino（菲亚特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "菲亚特（Fabbrica Italiani Automobili Torino）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1899 年，都灵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "它1899年建立于都灵"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "乔瓦尼·阿涅利（Giovanni Agneli）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "创始人是乔瓦尼·阿涅利（Giovanni Agneli, 1866—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "都灵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "它1899年建立于都灵"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "汽车；定制车；航海与航空用引擎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "此外还试图研发除了工业车辆以外的一系列其他的工业产品，比如航海航空所使用的引擎"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "初期采用欧洲最先进技术，如发动机前置，并自制独特定制车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "最初这家公司采用了欧洲最先进的技术，例如把发动机前置"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记建厂资本、产量与厂区规模",
+     "state": "inferred",
+     "basis": "资本与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "它1899年建立于都灵"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "菲亚特把\"最先进技术\"作为起点，说明后发工业国可以直接采用成熟布局，不必重走试错路径。",
+   "questions": "\"都灵与米兰都有小型机械车间、火车设备制造者与车身制造者\"这一条件，是意大利汽车业兴起的技术土壤。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-agnelli-giovanni-ch17",
+   "title": "乔瓦尼·阿涅利",
+   "description": "1866—1945 年的意大利企业家，1899 年在都灵创立菲亚特，是首个引起国际关注的意大利汽车公司的创办人。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giovanni Agneli（乔瓦尼·阿涅利）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "乔瓦尼·阿涅利（Giovanni Agneli, 1866—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1945 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "乔瓦尼·阿涅利（Giovanni Agneli, 1866—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家、汽车公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "创始人是乔瓦尼·阿涅利（Giovanni Agneli, 1866—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1899 年创办菲亚特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "它1899年建立于都灵，创始人是乔瓦尼·阿涅利"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其军事背景与后期扩张",
+     "state": "inferred",
+     "basis": "生平与后期经营本章未记",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "创始人是乔瓦尼·阿涅利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把汽车当作多产品工业集团的一支，而非单一车型生意。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-lancia-vincenzo-ch17",
+   "title": "文森佐·兰西亚",
+   "description": "1881—1937 年的意大利汽车制造者，曾在菲亚特工作，后在都灵创办自己的工厂，创立兰吉雅汽车公司。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vincenzo Lancia（文森佐·兰西亚）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "文森佐·兰西亚（Vincenzo Lancia, 1881—1937年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1937 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "文森佐·兰西亚（Vincenzo Lancia, 1881—1937年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车工程师与制造者、公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "后者是由文森佐·兰西亚（Vincenzo Lancia, 1881—1937年）所创立"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "先在菲亚特工作，后在都灵自办工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "兰西亚曾在菲亚特公司工作，后来在都灵创办了自己的工厂"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创立兰吉雅汽车公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "早期意大利其他的汽车制造商包括阿尔法·罗密欧汽车公司和兰吉雅汽车公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其车型与公司组织",
+     "state": "inferred",
+     "basis": "车型与公司结构本章无据",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "兰西亚曾在菲亚特公司工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "菲亚特出人才、人才另立厂，意大利汽车业的分裂式成长在此可见。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-bugatti-ettore-ch17",
+   "title": "埃托雷·布加蒂",
+   "description": "意大利出身的汽车设计者，曾入米兰艺术学院求学、在自行车企业实习并在德法汽车公司工作，1909 年创办自己的公司，1911 年造出具有革命性意义的赛车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ettore Bugatti（埃托雷·布加蒂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "埃托雷·布加蒂，布加蒂 13 型赛车，1911 年。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计者、公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "1909年，埃托雷创办了自己的公司"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "入米兰艺术学院求学；在自行车制造企业实习；在德国与法国的汽车公司工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他还是选择到米兰艺术学院求学"
+      },
+      {
+       "block": "S0032",
+       "quote": "年轻时的他曾在自行车制造企业实习"
+      },
+      {
+       "block": "S0032",
+       "quote": "后来在德国和法国的汽车公司工作的过程中慢慢精炼了自己的汽车设计理念"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1911 年的革命性赛车（布加蒂 13 型）；多种系列的豪华轿车与旅行车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并于1911年制造了一辆具有革命性意义的赛车（图17.03）"
+      },
+      {
+       "block": "S0032",
+       "quote": "他还曾设计多种不同系列的机动车，从豪华轿车到旅行车"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "1909 年自办公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "1909年，埃托雷创办了自己的公司"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "部分车型未被市场接受；公司还生产机械工具与火车车辆等工业产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "有些并没有被市场所接受"
+      },
+      {
+       "block": "S0032",
+       "quote": "他的公司同样还生产机械工具，火车用的全部车辆，以及其他的工业产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其训练与创业，未记其家族背景细节与公司资本",
+     "state": "inferred",
+     "basis": "家族背景与资本本章未记",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他还是选择到米兰艺术学院求学"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"机械天赋却去艺术学院\"这一细节解释了布加蒂车型的形式品质：技术出身，审美受训练。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-bugatti-type13-ch17",
+   "title": "布加蒂 13 型赛车（1911）",
+   "description": "埃托雷·布加蒂 1911 年制造的赛车，原文称其\"具有革命性意义\"；本章图 17.03 即此车的图版。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "赛车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "布加蒂 13 型赛车，1911 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃托雷·布加蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "埃托雷·布加蒂，布加蒂 13 型赛车，1911 年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1911 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并于1911年制造了一辆具有革命性意义的赛车（图17.03）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属车身与机械部件（本章未记具体材料）",
+     "state": "inferred",
+     "basis": "据赛车类别与同期工艺推定，本章未记材料",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并于1911年制造了一辆具有革命性意义的赛车"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "机械制造，配自制发动机与底盘",
+     "state": "inferred",
+     "basis": "本章只称其\"革命性\"，未记具体技术方案",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并于1911年制造了一辆具有革命性意义的赛车"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "赛车竞技",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "制造了一辆具有革命性意义的赛车"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "原文以\"革命性意义\"评价，未展开具体设计特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并于1911年制造了一辆具有革命性意义的赛车"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章图 17.03 为其图版，版权 Heritage Image Partnership Ltd/Alamy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "图 17.03：埃托雷·布加蒂，布加蒂 13 型赛车，1911 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记车身尺寸、发动机参数与存世车辆",
+     "state": "not_found",
+     "scope": "尺寸、参数与存世情况本章无据",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "布加蒂 13 型赛车，1911 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未解释\"革命性\"所指，仅给评价与图版",
+     "state": "inferred",
+     "basis": "技术特征本章未记，评价无展开",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "具有革命性意义的赛车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张图版加一句\"革命性\"，构成本章对具体车型最常见的处理方式：以图代述。",
+   "questions": "\"13 型\"的命名依据本章未说明，是否与气缸数或序号有关，存疑待核。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-rolls-royce-silver-ghost-ch17",
+   "title": "劳斯莱斯\"银魂\"（Silver Ghost，1907）",
+   "description": "亨利·罗伊斯 1907 年制造的奢华型轿车；罗伊斯未扩大生产线，而是持续为小部分市场制造同一产品，一直持续到 1925 年。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "奢华型轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在1907年制造了一台奢华型轿车，劳斯莱斯“银魂”（Silver Ghost）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·罗伊斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "亨利·罗伊斯（Henry Royce, 1863—1933年）在1907年制造了一台奢华型轿车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1907 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "图 17.04：劳斯莱斯，银魂，1907 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属车身与机械部件（本章未记具体材料）",
+     "state": "inferred",
+     "basis": "据轿车类别与同期工艺推定，本章未记材料",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "制造了一台奢华型轿车"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "单一系列的小批量制造，不扩产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "但罗伊斯没有扩大生产线而是持续为小部分市场制造同一产品"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "小部分高端市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "持续为小部分市场制造同一产品"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "同一产品持续生产至 1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "一直持续到1925年"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章图 17.04 为其图版，版权 Motoring Picture Library/Alamy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "图 17.04：劳斯莱斯，银魂，1907 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记车身尺寸、产量与存世车辆",
+     "state": "not_found",
+     "scope": "尺寸、产量与存世情况本章无据",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "劳斯莱斯“银魂”（Silver Ghost）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记年份、定位与生产策略，未记技术参数与车身制作者",
+     "state": "inferred",
+     "basis": "技术参数本章无据",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "持续为小部分市场制造同一产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一车型生产十八年，是英国\"品质优先于规模\"路线的极端样本，也是后文\"适用性\"一节的对照面。",
+   "questions": "不扩产是技术自信还是市场判断？本章只记事实，未记罗伊斯的理由。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-royce-henry-ch17",
+   "title": "亨利·罗伊斯",
+   "description": "1863—1933 年的英国工程师与汽车制造者，1907 年制造奢华型轿车劳斯莱斯\"银魂\"，坚持不扩大生产线、为小部分市场持续制造同一产品至 1925 年。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Royce（亨利·罗伊斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "亨利·罗伊斯（Henry Royce, 1863—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1863—1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "亨利·罗伊斯（Henry Royce, 1863—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国工程师、汽车制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "亨利·罗伊斯（Henry Royce, 1863—1933年）在1907年制造了一台奢华型轿车"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "劳斯莱斯\"银魂\"（1907）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "亨利·罗伊斯（Henry Royce, 1863—1933年）在1907年制造了一台奢华型轿车，劳斯莱斯“银魂”（Silver Ghost）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其\"不扩产、只做同一产品\"的策略被视为英国路线代表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "但罗伊斯没有扩大生产线而是持续为小部分市场制造同一产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其产品与策略，未记其早年电机制造背景与公司合伙关系",
+     "state": "inferred",
+     "basis": "早年经历与合伙关系本章未记",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "亨利·罗伊斯（Henry Royce, 1863—1933年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与福特的对照构成全章最清晰的一组对立：一个做同一件东西给少数人，一个做同一件东西给所有人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-austin-herbert-ch17",
+   "title": "赫伯特·奥斯汀",
+   "description": "1866—1941 年的英国汽车制造者，1905 年开始制造汽车，但直到 1922 年\"奥斯汀 7 号\"面市才真正打开局面。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Herbert Austin（赫伯特·奥斯汀）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "赫伯特·奥斯汀（Herbert Austin, 1866—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1941 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "赫伯特·奥斯汀（Herbert Austin, 1866—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国汽车制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "赫伯特·奥斯汀（Herbert Austin, 1866—1941年）从1905年开始制造汽车"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"奥斯汀 7 号\"（Austin Seven，1922）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "直到 1922 年 “奥斯汀 7 号” （Austin Seven）的面市才真正打开局面"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "1905 年起步后长期未成局面，1922 年才有突破",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "赫伯特·奥斯汀（Herbert Austin, 1866—1941年）从1905年开始制造汽车"
+      },
+      {
+       "block": "S0033",
+       "quote": "但是 直到 1922 年 “奥斯汀 7 号” （Austin Seven）的面市才真正打开局面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其起步与转折年份，未记公司规模与车型细节",
+     "state": "inferred",
+     "basis": "车型细节与产量本章未记",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "从1905年开始制造汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "十七年才等来一款打开局面的车型，说明\"小型车\"在英国要等到战后才具备市场条件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-europe-small-series-limit-ch17",
+   "title": "欧洲后发国家汽车业的规模局限",
+   "description": "其他国家虽有机械工厂与车厢制作商试图造车，但无法在一年内有大的产量：一是眼光过度聚焦高端市场，二是未研发出比法国更物美价廉的产品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在其他国家也有机械工厂和车厢制作商曾试图制作汽车，但是他们无法一年内有大的产量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "在其他国家也有机械工厂和车厢制作商曾试图制作汽车，但是他们无法一年内有大的产量"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "一是这些公司眼光太过聚焦于高端市场；二是它们并没有研发出比法国更加物美价廉的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "一方面是因为这些公司眼光太过聚焦于高端市场"
+      },
+      {
+       "block": "S0034",
+       "quote": "另一方面则是因为它们并没有研发出比法国更加物美价廉的产品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "法国在 20 世纪初期一直是汽车设计的先驱，欧洲其他地方的汽车工业发展一直追随法国的脚步",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "但法国在20世纪初期一直是汽车设计的先驱，欧洲其他地方的汽车工业发展也一直是追随法国的脚步"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "意大利早期汽车制造采用法国底盘与本土车身，即这一追随关系的具体形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "在意大利，早期的汽车制造一直采用法国生产的底盘和本土制造的车身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给各国年产量数据",
+     "state": "inferred",
+     "basis": "无各国产量统计",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "无法一年内有大的产量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条给出规模经济的两道门槛：市场定位与成本能力，缺一即无法量产。",
+   "questions": "意大利\"法国底盘＋本土车身\"的分工，说明追随也可以是一种产业策略。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-finnish-car-poster-ch17",
+   "title": "卡伦-卡勒拉的芬兰汽车海报",
+   "description": "芬兰艺术家阿克塞里·卡伦-卡勒拉为 Bill-aktie-Bolaget（汽车公司）生产的芬兰车设计的海报，描绘一个疯司机绑架一个女人，唤起芬兰民歌史诗中主人公用雪橇带走女人的记忆。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "汽车广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "最不寻常的汽车海报是早期一个芬兰艺术家阿克塞里·卡伦-卡勒拉（Akseli Gallen-Kallela）为Bill-aktie-Bolaget（汽车公司）生产的芬兰车而设计的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿克塞里·卡伦-卡勒拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "芬兰艺术家阿克塞里·卡伦-卡勒拉（Akseli Gallen-Kallela）"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "Bill-aktie-Bolaget（芬兰汽车公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "为Bill-aktie-Bolaget（汽车公司）生产的芬兰车而设计的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷海报（本章未记印制方式）",
+     "state": "inferred",
+     "basis": "据其为汽车海报的用途推定，本章未记印制方式",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "最不寻常的汽车海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以疯司机绑架女人的场面唤起民歌史诗中用雪橇带走女人的记忆，把汽车置入民族叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "海报描绘了一个疯司机绑架一个女人"
+      },
+      {
+       "block": "S0034",
+       "quote": "这引起了对于 芬兰民歌史诗的记忆：史诗，主人公用雪橇带走了一个女人"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "汽车广告宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "为Bill-aktie-Bolaget（汽车公司）生产的芬兰车而设计的"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章彩图 59 收录此图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "（彩图 59）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记海报尺寸、年代与存世情况",
+     "state": "not_found",
+     "scope": "尺寸与年代本章无据",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "（彩图 59）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章称其\"最不寻常\"，未比较其他国家的汽车海报",
+     "state": "inferred",
+     "basis": "无跨国海报比较",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "最不寻常的汽车海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把新车写成史诗里的雪橇：技术物由此获得民族文化的合法性。",
+   "questions": "\"绑架\"意象用于汽车广告，在当时是否引起争议？本章未记。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-uchiyama-komanosuke-ch17",
+   "title": "内山·克玛诺萨克",
+   "description": "生卒年不详的日本前自行车机械师，造出日本第一台燃油驱动汽车\"田栗\"，被视为日本第一位专业汽车设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Uchiyama Komanosuke（内山·克玛诺萨克）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "内山·克玛诺萨克（Uchiyama Komanosuke, 生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "内山·克玛诺萨克（Uchiyama Komanosuke, 生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "前自行车机械师；日本第一位专业汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "它出自于前自行车机械师内山·克玛诺萨克（Uchiyama Komanosuke, 生卒年不详）之手"
+      },
+      {
+       "block": "S0034",
+       "quote": "内山·克玛诺萨克也可视作是日本的第一位专业汽车设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "日本第一台燃油驱动汽车\"田栗\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "日本第一台燃油驱动的汽车是田栗，但这款车并没有制造太多"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其身份与作品，未记生卒年、制造年份与产量",
+     "state": "not_found",
+     "scope": "生卒年、制造年份与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "但这款车并没有制造太多"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "日本汽车史的起点同样落在自行车机械师身上，与美德两国的路径一致。",
+   "questions": "\"田栗\"是车名还是厂名？本章表述含混，存疑。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-car-elite-market-ch17",
+   "title": "汽车最初的有钱人市场与低价车的突破",
+   "description": "起初欧美汽车都是为有钱人制作，并非大众用品：欧洲拥有者多为富有贵族，美国购买者多是医生、商人、工程师等重要领域的佼佼者；多数厂家为高额利润坚持做限量豪华车，奥茨最先开拓低价市场，福特则以 T 型车变革整个制造业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "起初欧洲和美国的汽车是为有钱人而制作的，并非大众用品；大部分厂家为了高额利润还是坚持做限量的豪华车辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "起初，欧洲和美国的汽车是为有钱人而制作的，并非大众用品"
+      },
+      {
+       "block": "S0039",
+       "quote": "但是大部分厂家为了高额的利润还是坚持做限量的豪华车辆"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "欧洲的拥有者大多是富有的贵族；美国的购买者多是医生、商人、工程师等重要领域的佼佼者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "在欧洲，汽车的拥有者大多是富有的贵族"
+      },
+      {
+       "block": "S0039",
+       "quote": "而在美国，汽车购买者多是重要领域中的佼佼者：医生、商人、工程师等"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "一些杂志试图说服厂家低端车有一定市场，但多数厂家不为所动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "虽然一些杂志试图说服厂家告诉他们低端车有一定的市场"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "兰塞姆·奥茨最先为开拓更广阔市场开发低价汽车；变革整个汽车制造业的则是福特的 T 型车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "兰塞姆·奥茨（Ransom Olds, 1864—1950年）最先为开拓更广阔的市场而开发低价汽车"
+      },
+      {
+       "block": "S0039",
+       "quote": "但变革整个汽车制造业的却是亨利·福特研发的“T型发动机小汽车”（Model T）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给各国汽车保有量与价格数据",
+     "state": "inferred",
+     "basis": "无价格与保有量数据",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "起初，欧洲和美国的汽车是为有钱人而制作的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条把汽车史分成两段：身份消费品与大众交通工具，分界线是价格与产量。",
+   "questions": "杂志为低端市场说话，说明需求端早有信号，供给端的迟疑来自利润结构。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-olds-ransom-ch17",
+   "title": "兰塞姆·奥茨",
+   "description": "1864—1950 年的美国汽车制造者，最先为开拓更广阔市场开发低价汽车；其奥斯莫比车的曲面仪表盘借鉴雪橇与马车原理设计，1901 至 1905 年一直用于汽车设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ransom Olds（兰塞姆·奥茨）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "兰塞姆·奥茨（Ransom Olds, 1864—1950年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1864—1950 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "兰塞姆·奥茨（Ransom Olds, 1864—1950年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "美国汽车制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "兰塞姆·奥茨（Ransom Olds, 1864—1950年）最先为开拓更广阔的市场而开发低价汽车"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "低价汽车；奥斯莫比的曲面仪表盘",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "它是兰塞姆·奥茨（Ransom Olds）借鉴雪橇和马车的原理而设计的"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被视为最先开拓低价汽车市场者，但真正变革制造业的是福特的 T 型车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "兰塞姆·奥茨（Ransom Olds, 1864—1950年）最先为开拓更广阔的市场而开发低价汽车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其公司名与产量",
+     "state": "inferred",
+     "basis": "公司与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "最先为开拓更广阔的市场而开发低价汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"最先\"与\"变革\"在此被分开：奥茨开了头，福特完成了转变。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-oldsmobile-dashboard-ch17",
+   "title": "奥斯莫比曲面仪表盘",
+   "description": "美国第一批汽车最大的设计亮点：兰塞姆·奥茨借鉴雪橇与马车原理设计的曲面仪表盘，1901 至 1905 年一直应用于汽车设计。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "汽车仪表盘（车身部件）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "美国第一批汽车制作最大的设计亮点在于奥斯莫比的曲面仪表盘"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "兰塞姆·奥茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "它是兰塞姆·奥茨（Ransom Olds）借鉴雪橇和马车的原理而设计的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1901 至 1905 年间应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这项设计自1901年至1905年一直应用在汽车设计中"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "奥斯莫比的曲面仪表盘"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "本章未记制作工艺",
+     "state": "not_found",
+     "scope": "工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这项设计自1901年至1905年一直应用在汽车设计中"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "借鉴雪橇与马车的曲面形式，为当时缺乏训练有素的汽车设计师条件下的替代方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在缺少训练有素的汽车设计师的情况下，艺术家们为改善汽车的外观设计提供了大量建议"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "汽车前部仪表与操纵界面的承载体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "奥斯莫比的曲面仪表盘"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记具体车型、尺寸与存世实物",
+     "state": "not_found",
+     "scope": "车型与实物本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这项设计自1901年至1905年一直应用在汽车设计中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记来源与应用年限，未记形制细节",
+     "state": "inferred",
+     "basis": "形制细节本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "借鉴雪橇和马车的原理而设计的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "马车与雪橇的曲面转入汽车，是\"旧形式承载新动力\"的第一个具体证据。",
+   "questions": "同期被否弃的\"睡莲叶挡泥板\"说明新艺术曲线在汽车上并不通行，审美迁移有边界。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-duryea-first-us-car-ch17",
+   "title": "杜里埃兄弟造出美国第一台燃油驱动机动车（1893）",
+   "description": "自行车机械师查尔斯与弗兰克·杜里埃于 1893 年研制出美国第一台燃油驱动机动车；二人受德国本茨三轮车启发，但未应用戴姆勒与迈巴赫的新技术，几乎没有创新。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "首台国产机动车制成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "最终于1893年研制出了美国第一台燃油驱动机动车"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1893 年（图 17.05 记为 1892 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "最终于1893年研制出了美国第一台燃油驱动机动车"
+      },
+      {
+       "block": "S0042",
+       "quote": "图 17.05: 查尔斯·E. 杜里埃在他的第一辆汽车上，1892 年。"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "美国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "研制出了美国第一台燃油驱动机动车"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "查尔斯·杜里埃、弗兰克·杜里埃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "自行车机械师查尔斯（Charles, 1861—1938年）和弗兰克·杜里埃（Frank Duryea, 1869—1967年）"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "兄弟二人受德国本茨三轮车启发，但并未应用戴姆勒与迈巴赫的新技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "兄弟二人虽受德国本茨三轮车的启发，然而并没有应用戴姆勒和迈巴赫的新技术"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以马车为原型，在折叠式车上安装内燃机与折叠顶棚，并采用自行车的齿轮与锯条结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "杜里埃汽车原型来自马车"
+      },
+      {
+       "block": "S0040",
+       "quote": "同样也具有自行车的齿轮和锯条结构"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "美国第一台燃油驱动机动车；采用一个大舵柄控制方向与速度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "杜里埃兄弟选择采用一个大舵柄来控制方向和速度"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记年份、参与者与技术来源，未记试车过程与制造地点",
+     "state": "inferred",
+     "basis": "试车与制造地点本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "最终于1893年研制出了美国第一台燃油驱动机动车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "马车底盘＋自行车零件＋内燃机，这台车的构成方式说明 1890 年代的\"汽车\"仍是拼装物。",
+   "questions": "正文记 1893 年、图注记 1892 年，两处年代不一致，须保留分歧。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-us-body-supplier-split-ch17",
+   "title": "美国车身制造业的三分化与五家垄断",
+   "description": "美国汽车业初期很少有制造商自己生产车身，车身由专门厂商依图纸与规格制作，通常先做模型以便讨论修改；车身业很快分为大批量车身、车身定制设计与小批量（半定制或系列定制）三类，后者由五家公司垄断。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在美国汽车制造业发展初期，很少有制造商自己生产车身；这部分工作由车身制造商负责，他们依照制造商提供的图纸和规格进行生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在美国汽车制造业发展初期，很少有制造商自己生产车身"
+      },
+      {
+       "block": "S0045",
+       "quote": "他们依照制造商提供的图纸和规格进行生产"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "车身业很快分为三类：为大批量生产车辆制作车身者、车身定制设计师、小批量（半定制或系列定制）生产者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "汽车车身行业很快分为三种类型"
+      },
+      {
+       "block": "S0045",
+       "quote": "生产小批量汽车车身的生产者，也称为半定制或系列定制"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "通常车身制造商先做模型，以便在交付前讨论和修改",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "通常，车身制造商会制作一个模型以便在生产所需要汽车车身数量交付给汽车制造商之前进行讨论和修改"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "小批量一类由 C.R.威尔逊、费希博德、布里格制造、美国美利、爱德华·G.巴德五家公司垄断",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "其中后者由五家公司所垄断"
+      },
+      {
+       "block": "S0045",
+       "quote": "即C.R.威尔逊公司（C.R.Wilson Co.）、费希博德公司（Fisher Body）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各公司的产能与合同关系",
+     "state": "inferred",
+     "basis": "产能与合同本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "由五家公司所垄断"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一结构说明美国汽车业从一开始就是\"总装＋配套\"的分工体系，而非单厂全能。",
+   "questions": "车身业的分化与后来的\"年度换型\"有何关系？本章未连。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-pope-manufacturing-ch17",
+   "title": "教皇制造公司",
+   "description": "原为美国领先的自行车制造公司，1897 年开始销售\"哥伦比亚牌\"电动汽车，其电动出租车在 1899 年仅纽约就有 100 多辆；1901 年后因财政问题仅少量生产，电动出租车项目在其他城市亦告失败。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Pope Manufacturing Company（教皇制造公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项技术的主要投资者是教皇制造公司（Pope Manufacturing Company）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营制造公司（原自行车企业）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "它之前是国内领先的自行车制造公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "\"哥伦比亚牌\"电动汽车；电动出租车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "该公司于1897年开始销售“哥伦比亚牌”（Columbia）电动汽车"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1897 年起销售电动车；1899 年纽约有 100 多辆电动出租车；被投资者收购后生产数百辆；1901 年后因财政问题仅少量生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "该公司于1897年开始销售“哥伦比亚牌”（Columbia）电动汽车"
+      },
+      {
+       "block": "S0046",
+       "quote": "1899年仅纽约就有100多辆"
+      },
+      {
+       "block": "S0046",
+       "quote": "但是1901年以后因为财政问题只制作了一些电动车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司成立年、产量与倒闭时间",
+     "state": "inferred",
+     "basis": "成立年与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这项技术的主要投资者是教皇制造公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "电动车在美国一度领先欧洲，且以出租车队形式运营——这条路线在 1901 年后让位于燃油车。",
+   "questions": "电动出租车\"原本盈利\"却失败，原因在技术还是资本？本章只记财政问题。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-cadillac-ch17",
+   "title": "凯迪拉克汽车公司",
+   "description": "在福特及主要合伙人离开亨利·福特公司后，由工程师亨利·利兰加入并运营的新公司；在生产中引用标准配件，显著提高生产效率，1908 年并入通用汽车集团。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Cadillac Automobile Company（凯迪拉克汽车公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "新的公司重新命名为凯迪拉克汽车公司（Cadillac Automobile Company）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "在福特离开后组建（本章未记具体年份）",
+     "state": "not_found",
+     "scope": "成立年本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "凯迪拉克是福特和一些主要合伙人离开之后在亨利·福特公司基础上发展起来的新产品"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "工程师亨利·利兰加入并运营",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "工程师亨利·利兰（Henry Leland, 1843—1932年）加入并运营新的公司"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "在生产中引用标准配件，显著提高生产效率；1908 年并入通用汽车集团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1908年，美国汽车工业经历了第一次的大规模合并"
+      },
+      {
+       "block": "S0047",
+       "quote": "凯迪拉克在生产过程中引用了标准配件，这一决定显著提高了生产效率"
+      },
+      {
+       "block": "S0047",
+       "quote": "合并后的别克、奥兹、凯迪拉克和其他一些小公司组成了通用汽车集团公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记厂址、产量与股权",
+     "state": "inferred",
+     "basis": "产量与股权本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "凯迪拉克在生产过程中引用了标准配件"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"标准配件\"把汽车制造从手工装配推向互换性生产，这一决定比任何造型创新都更影响产量。",
+   "questions": "惠特尼为美军造火枪的互换性生产被直接移植到汽车，是本章少见的跨世纪技术转用。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-leland-henry-ch17",
+   "title": "亨利·利兰",
+   "description": "1843—1932 年的美国工程师，加入并运营凯迪拉克汽车公司，在生产中引用标准配件，使汽车制造从车间手工艺变为更机械化的过程。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Leland（亨利·利兰）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "工程师亨利·利兰（Henry Leland, 1843—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1843—1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "工程师亨利·利兰（Henry Leland, 1843—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师、汽车公司经营者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "工程师亨利·利兰（Henry Leland, 1843—1932年）加入并运营新的公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在凯迪拉克推行标准配件生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "凯迪拉克在生产过程中引用了标准配件"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其举措使汽车制造从车间手工艺制作变为更机械化的过程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "利兰此举使汽车制造从车间手工艺制作变为更机械化的过程"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其早年军械工作与后来另办公司",
+     "state": "inferred",
+     "basis": "早年经历与后期事业本章未记",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "工程师亨利·利兰（Henry Leland, 1843—1932年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把军械互换性生产的方法带入汽车，是\"制造方式即设计\"的最佳例证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "merger",
+   "role": "subject",
+   "id": "event-general-motors-1908-ch17",
+   "title": "通用汽车集团的组建（1908）",
+   "description": "1908 年美国汽车工业经历第一次大规模合并，别克、奥兹、凯迪拉克及其他小公司合并组成通用汽车集团公司。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "企业合并",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1908年，美国汽车工业经历了第一次的大规模合并"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1908 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "1908年，美国汽车工业经历了第一次的大规模合并"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "美国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "美国汽车工业经历了第一次的大规模合并"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "别克、奥兹、凯迪拉克及其他一些小公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "合并后的别克、奥兹、凯迪拉克和其他一些小公司"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "多家公司合并组成为一个集团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "组成了通用汽车集团公司"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "通用汽车集团成立，成为美国汽车业第一次大规模合并的产物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "组成了通用汽车集团公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记合并的资本规模、股权结构与主导者",
+     "state": "inferred",
+     "basis": "资本与主导者本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "组成了通用汽车集团公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "合并发生在凯迪拉克引入标准配件之后：标准化使多厂协同成为可能，合并才有意义。",
+   "questions": "本章未提杜兰特，合并的推动者因此缺位，须在后文美国部分补看。"
+  }
+ ]
+}

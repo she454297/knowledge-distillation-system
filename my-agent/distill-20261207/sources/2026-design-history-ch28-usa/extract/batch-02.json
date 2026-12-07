@@ -1,0 +1,886 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-herbert-hoover-ch28",
+   "title": "赫伯特·胡佛（Herbert Hoover）",
+   "description": "商务部长与总统，推崇工业效率，推动标准化简化以减少工业废物，并支持企业海外扩张。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Herbert Hoover",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "工 程师赫伯特·胡佛（Herbert Hoover）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商务部长、总统、工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "1921年至1929年期间曾担任商务部长的工 程师赫伯特·胡佛"
+      },
+      {
+       "block": "S0014",
+       "quote": "1929年他就任总统后继续支持类似的政策"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在《1921年工业废物报告》制定中起重要作用；发起简化操作的新部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "在《1921年工业废物报告》的制定中起到重要作用"
+      },
+      {
+       "block": "S0014",
+       "quote": "胡佛发起了一个简化操作的新部门，推动制造商和消费者之间达成协议，来削减消费商品的尺寸和规格"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "强烈支持美国公司无需政府许可的海外扩张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "强烈支持美国公司无需政府许可的海外扩张"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "赫伯特·胡佛（Herbert Hoover）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表了政府以效率与标准化介入设计的早期立场。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-industrial-waste-1921-ch28",
+   "title": "《1921年工业废物报告》",
+   "description": "胡佛参与制定的报告，提出通过标准化与简化制造方式减少工业废物。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《1921年工业废物报告》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "在《1921年工业废物报告》的制定中起到重要作用"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这份报告提出要通过标准化和简化的制造方式来减少工业废物"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1921年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "在《1921年工业废物报告》的制定中起到重要作用"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "提出要通过标准化和简化的制造方式来减少工业废物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这份报告提出要通过标准化和简化的制造方式来减少工业废物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记报告的作者与出版机构",
+     "state": "not_found",
+     "scope": "作者与出版机构未见于本章",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "在《1921年工业废物报告》的制定中起到重要作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它奠定了标准化作为美国设计政策工具的基础。",
+   "questions": "作者与出版机构需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-stuart-chase-ch28",
+   "title": "斯图尔特·蔡斯（Stuart Chase）",
+   "description": "统计学家，减少废物运动与消费者运动的代表人物，批评美国工业过度生产与滥用资源。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stuart Chase",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "斯图尔特·蔡斯（Stuart Chase）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "统计学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他是一位统计学家，曾在20世纪20年代撰写了一系列著作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《垃圾的悲剧》（1925年）、《你的金钱的价值》（1927年）、《人和机器》（1929年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "包括《垃圾的悲剧》（1925年）、与F.J.肖林克合作的（F.J.Shlink）《你的金钱的价值》（1927年）和《人和机器》（1929年）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "提出美国工业正在生产远超过人民需要的东西，许多商品质量可疑；特别反对滥用资源，生产“破烂、垃圾和废物”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他提出美国工业正在生产远超过人民需要的东西，许多商品质量可疑"
+      },
+      {
+       "block": "S0015",
+       "quote": "蔡斯特别反对滥用资源，生产“破烂、垃圾和废物”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "斯图尔特·蔡斯（Stuart Chase）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他为消费批判与产品评价提供了思想资源。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-your-moneys-worth-ch28",
+   "title": "《你的金钱的价值》",
+   "description": "蔡斯与肖林克合著的著作，以标准局为评价产品、辨别劣质产品的常规监管机构典范。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《你的金钱的价值》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "《你的金钱的价值》（1927年）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在《你的金钱的价值》中，他和他的合作者将赫伯特·胡佛管理了8年的商务部下属的一个联邦实验室——“标准局”"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "《你的金钱的价值》（1927年）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "斯图尔特·蔡斯、F.J.肖林克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "与F.J.肖林克合作的（F.J.Shlink）《你的金钱的价值》（1927年）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "将标准局作为评价产品和辨别劣质产品的常规监管机构的典范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "作为评价产品和辨别劣质产品的常规监管机构的典范"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出版社",
+     "state": "not_found",
+     "scope": "出版社未见于本章",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "《你的金钱的价值》（1927年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把产品评价制度引入消费者保护的讨论。",
+   "questions": "出版社需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "research_institute",
+   "role": "context",
+   "id": "institution-bureau-of-standards-ch28",
+   "title": "标准局",
+   "description": "商务部下属的联邦实验室，被蔡斯视为评价产品、辨别劣质产品的常规监管机构典范。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "标准局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "商务部下属的一个联邦实验室——“标准局”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "评价产品和辨别劣质产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "作为评价产品和辨别劣质产品的常规监管机构的典范"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "赫伯特·胡佛曾管理8年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "赫伯特·胡佛管理了8年的商务部下属的一个联邦实验室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "商务部下属的一个联邦实验室——“标准局”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是产品测试与标准化理念在政府机构中的体现。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-consumers-union-ch28",
+   "title": "消费者协会",
+   "description": "1936年成立的产品测试与信息发布组织，源于20世纪30年代初期的消费者运动。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "消费者协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这场运动最终导致了1936年“消费者协会”的成立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "独立的产品—测试和信息发布组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "作为一家独立的产品—测试和信息发布组织"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创办人",
+     "state": "not_found",
+     "scope": "创办人未见于本章",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这场运动最终导致了1936年“消费者协会”的成立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志消费者运动走向制度化。",
+   "questions": "创办人需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-consumer-engineering-ch28",
+   "title": "消费者工程",
+   "description": "广告业提出的概念，认为美国经济真正问题是消费不足，设计是让产品更诱人以提升消费吸引力的技巧。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国经济的真正问题是消费不足，广告代理的功能是使消费者相信新产品即使还能使用也应该经常被替换",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "他们在其著作《消费者工程》（1932）中指出美国经济的真正问题是消费不足"
+      },
+      {
+       "block": "S0017",
+       "quote": "他们提出广告代理的功能是使美国消费者相信，新产品即使还能使用也应该经常被替换"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "资源是充裕的，用户更喜欢源源不断的新产品；强调改进产品质量使其更具吸引力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "他们改进了这种方法，声称资源是充裕的，用户更喜欢源源不断的新产品"
+      },
+      {
+       "block": "S0018",
+       "quote": "他们强调改进产品质量使其更具吸引力"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "设计被当作让产品看起来更诱人、提升消费吸引力的技巧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "对这些广告人而言，设计仅仅是一种让产品看起来更诱人，从而提升消费吸引力的技巧"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "完全无视蔡斯和其他人所称的“有计划废止制”将带来大量废物，为未来后代子孙留下不得不偿还的债务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "但他们做出这样的声明，完全无视蔡斯和其他人所称的“有计划废止制”将带来大量废物，为未来后代子孙留下不得不偿还的债务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出该词更完整的定义文本",
+     "state": "not_found",
+     "scope": "完整定义未见于本章",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "称“消费者工程”为新的商业科学"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示了广告业如何把设计纳入刺激消费的逻辑。",
+   "questions": "完整定义需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "context",
+   "id": "person-ernest-calkins-ch28",
+   "title": "尼斯特·埃尔莫·卡尔金斯（Ernest Elmo Calkins）",
+   "description": "广告经理人，“消费者工程”一词最初来自他1932年以前对广告职业规则的论述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ernest Elmo Calkins",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "尼斯特·埃尔莫·卡尔金斯（Ernest Elmo Calkins, 1868—1964）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告经理人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "这个词最初来自广告经理人尼斯特·埃尔莫·卡尔金斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1932年以前某次对广告职业规则的论述",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1932年以前某次对广告职业规则的论述"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1868—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "尼斯特·埃尔莫·卡尔金斯（Ernest Elmo Calkins, 1868—1964）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该论述的篇名",
+     "state": "not_found",
+     "scope": "论述篇名未见于本章",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "某次对广告职业规则的论述"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他提供了“消费者工程”概念的语源。",
+   "questions": "论述篇名需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-sheldon-arens-ch28",
+   "title": "罗伊·谢尔顿与埃格蒙特·阿伦斯",
+   "description": "广告业代言人，著《消费者工程》，反对蔡斯的减少废物观点。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Roy Sheldon / Egmont Arens",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "最著名的有罗伊·谢尔顿（Roy Sheldon）和埃格蒙特·阿伦 斯（Egmont Arens）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告业代言人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "遭到广告业的代言人的反对，最著名的有罗伊·谢尔顿（Roy Sheldon）和埃格蒙特·阿伦 斯（Egmont Arens）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《消费者工程》（1932）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "他们在其著作《消费者工程》（1932）中指出美国经济的真正问题是消费不足"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "将妇女定位为这个国家的主要消费者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "谢尔顿和阿伦斯将妇女定位为这个国家的主要消费者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记二人生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "罗伊·谢尔顿（Roy Sheldon）和埃格蒙特·阿伦 斯（Egmont Arens）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他们代表设计服务于消费扩张的立场。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-women-as-consumers-ch28",
+   "title": "妇女作为主要消费者",
+   "description": "广告人、制造商与设计师将妇女定位为国家主要消费者；1920年妇女获得投票权并进入职场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "谢尔顿和阿伦斯将妇女定位为这个国家的主要消费者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "谢尔顿和阿伦斯将妇女定位为这个国家的主要消费者"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1920年妇女获得投票权，她们逐渐出现在职场上，最初为秘书性的工作和其他一些“粉领”工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "1920年，妇女获得投票权。她们逐渐出现在职场上，最初为秘书性的工作和其他一些“粉领”工作，这带来新的机遇"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "还有大量的已婚妇女待在家里，多数广告都将她们视为目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "然而，还有大量的已婚妇女待在家里，多数广告都将她们视为目标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未讨论女性设计师对此定位的回应",
+     "state": "not_found",
+     "scope": "女性设计师回应未见于本章",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "多数广告都将她们视为目标"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示了性别定位如何塑造消费设计与广告。",
+   "questions": "女性设计师的回应需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-home-electrification-ch28",
+   "title": "家庭电气化与家电市场",
+   "description": "家庭电气化从1917年的24%上升到1940年的90%，为电器产品创造巨大市场；电话、收音机、汽车销售最快。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国家庭的电气化从1917年的24%上升到1940年的90%，为各种电器产品创造了巨大的市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "美国家庭的电气化从1917年的 $24\\%$ 上升到1940年的 $90\\%$ 。这为各种电器产品创造了巨大的市场"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "20世纪20年代销售最快的新产品是电话、收音机和汽车；电话从1900年的1百万跃升到1930年的2千万以上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "20世纪20年代销售最快的新产品是电话、收音机和汽车"
+      },
+      {
+       "block": "S0020",
+       "quote": "电话数量从1900年的1百万跃升到1930年的2千万以上"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "收音机造就了能使人民分享文化和新闻事件的现场转播的国家广播网络，也使广告商有可能将听众作为主要的国内市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "造就了能使人民分享文化和新闻事件的现场转播的国家广播网 络，同时也使广告商有可能将听众作为主要的国内市场"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未 breakdown 各电器的具体销量",
+     "state": "not_found",
+     "scope": "各电器具体销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "收音机迅速普及，超过了人均汽车拥有量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它说明基础设施普及如何催生消费设计市场。",
+   "questions": "各电器销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-auto-growth-ch28",
+   "title": "汽车产业的爆发式增长",
+   "description": "汽车增长远超其他产业，改变美国景观，造就道路建设、加油站与郊区住宅产业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "汽车的增长远远超过其他产业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "然而，汽车的增长远远超过其他产业"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "汽车数量从1900年的不到50万辆跳升至1920年的近1千万辆，1930年达到2.6千万辆，1940年则超过3.2千万辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "从1900年的不到50万辆汽车和其他交通工具跳升至1920年的近1千万辆，1930年达到2.6千万辆，1940年则超过3.2千万辆"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "汽车销售以亨利·福特的便宜车型为主导，通用汽车的样式也很热门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "汽车销售以亨利·福特的便宜车型为主导，通用汽车的样式也很热门"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "大量的汽车改变了美国的景观，造就了巨大的道路建设产业、加油站和郊区住宅的建造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "大量的汽车改变了美国的景观，造就了巨大的道路建设产业、加油站和郊区住宅的建造"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章此处未展开车型设计细节",
+     "state": "not_found",
+     "scope": "车型设计细节在交通工具设计一节另述",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "汽车销售以亨利·福特的便宜车型为主导"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它构成美国工业设计与交通设计扩张的需求背景。",
+   "questions": "车型设计详见后文交通工具设计一节。"
+  }
+ ]
+}

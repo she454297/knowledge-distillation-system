@@ -1,0 +1,729 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-22",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-maxim-gorky-plane-ch27",
+   "title": "「马克西姆·高尔基」宣传飞机",
+   "description": "图波列夫设计、用于散布宣传单的8缸飞机，被设想为能飞行的宣传列车或轮船，有容纳70人的客舱、印刷间、广播中心、摄影电影实验室等。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "马克西姆·高尔基（Maxim Gorky）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "设计了“马克西姆·高尔基”（Maxim Gorky），一款用于散布宣传单的8缸飞机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "一款用于散布宣传单的8缸飞机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "安德烈·图波列夫（Andrei Tupolev）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "安德烈·图波列夫（Andrei Tupolev）设计了“马克西姆·高尔基”"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "米哈伊尔·科利佐夫（杂志编辑）倡议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "杂志编辑米哈伊尔·科利佐夫（Mikhail Koltsov）提出以他的名义制造一架飞机，费用主要来自发行的稿酬"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "为庆祝高尔基写作生涯40周年而造，计划成为一架能够飞行的宣传列车或者轮船；除记者招待会沙龙外还有能容纳70人的客舱、印刷间、能对地面广播的广播中心、摄影和电影实验室、电影放映机、单独电力电话中心及厨房餐厅床位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "为了庆祝高尔基写作生涯40周年，杂志编辑米哈伊尔·科利佐夫（Mikhail Koltsov）提出以他的名义制造一架飞机"
+      },
+      {
+       "block": "S0311",
+       "quote": "这家飞机计划成为一架能够飞行的宣传列车或者轮船，后两者在内战时期曾广泛使用（图27.38）"
+      },
+      {
+       "block": "S0311",
+       "quote": "除了一间用于举办记者招待会的沙龙，这家飞机还有能容纳70人的客舱、印刷间、一个能对地面广播的广播中心、摄影和电影实验室、电影放映机、单独的电力和电话中心以及厨房、餐厅以及床位"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "图波列夫使用轻质金属硬铝合金代替铸铁制造了一台印刷机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "图波列夫为了实现这一构思，使用轻质金属硬铝合金代替铸铁制造了一 台印刷机"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "经过许多次成功展示飞行之后，一名飞行员表演空中特技时与其他飞机相撞坠毁；虽没能重建，许多优点成功用于后来飞机设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "这家飞机在经过许多次成功展示飞行之后，一名飞行员表演空中特技时与其他飞机相撞坠毁"
+      },
+      {
+       "block": "S0311",
+       "quote": "虽然没能重建，“马克西姆·高尔基”飞机的许多优点成功地用在后来的飞机设计上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是图27.38所示1934年宣传飞机",
+     "state": "inferred",
+     "basis": "图注所指即为该飞机",
+     "evidence": [
+      {
+       "block": "S0309",
+       "quote": "图 27.38：马克西姆·高尔基宣传飞机，1934 年，AKG 图像 / RIA Nowosti。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其航程和载重",
+     "state": "not_found",
+     "scope": "航程和载重未见于本章",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "一款用于散布宣传单的8缸飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现斯大林「巨无霸」情结与宣传技术的结合。",
+   "questions": "航程载重需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-raul-de-caldevilla-ch27",
+   "title": "劳尔·德·卡德维拉（Raul de Caldevilla）",
+   "description": "曾在巴黎学习广告设计，1914 年创办葡萄牙第一家广告公司 ETP，相信海报是任何成功商业活动的中心，也是葡萄牙第一名制作广告电影的人。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Raul de Caldevilla",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "劳尔·德·卡德维拉（Raul de Caldevilla, 1877—1951）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1951",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "劳尔·德·卡德维拉（Raul de Caldevilla, 1877—1951）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告代理商；广告电影制作人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "1914年创办了葡萄牙第一家广告公司"
+      },
+      {
+       "block": "S0315",
+       "quote": "尽管他也是葡萄牙第一名制作广告电影的人"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在巴黎高级商业研究学院学习广告设计；在西班牙获领事职位、在阿根廷任商务代理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "曾在巴黎高级商业研究学院学习广告设计的劳尔·德·卡德维拉"
+      },
+      {
+       "block": "S0315",
+       "quote": "在西班牙获得领事职位，并且在阿根廷担任商务代理"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1914年创办葡萄牙第一家广告公司ETP；1916年更名ETP-劳尔·德·卡德维拉有限公司；1919年变为ETP-技术广告公司平面电影-卡德维拉公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "1914年创办了葡萄牙第一家广告公司"
+      },
+      {
+       "block": "S0315",
+       "quote": "1916 年广告公司更名为ETP-劳尔·德·卡德维拉有限公司（ETP-Raul de Caldevilla and Company Ltd）"
+      },
+      {
+       "block": "S0315",
+       "quote": "1919年变为ETP-技术广告公司平面电影-卡德维拉公司"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "非常了解市场，相信海报是任何成功的商业活动的中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他非常了解市场，相信海报是任何成功的商业活动的中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "劳尔·德·卡德维拉（Raul de Caldevilla, 1877—1951）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是葡萄牙现代广告业的奠基人。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-etp-caldevilla-ch27",
+   "title": "ETP（技术广告代理公司）",
+   "description": "卡德维拉 1914 年在波尔图创办的葡萄牙第一家广告公司，主要客户是红酒和利口酒厂商，位于葡萄牙红酒产业中心。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "ETP（技术广告代理公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他领导的广告公司ETP（技术广告代理公司）位于波尔图"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1914年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "1914年创办了葡萄牙第一家广告公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "波尔图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他领导的广告公司ETP（技术广告代理公司）位于波尔图，这里是葡萄牙的红酒产业中心"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "红酒和利口酒厂商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "因此卡德维拉的大多数客户都是红酒和利口酒厂商"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "劳尔·德·卡德维拉；迪奥戈·德·马塞（主要海报设计师之一）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "卡德维拉旗下的主要海报设计师之一是居住和工作在巴黎的雕塑家迪奥戈·德·马塞（Diogo de Macedo, 1889—195）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其解散年份与完整客户名单",
+     "state": "not_found",
+     "scope": "解散年份与客户名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他领导的广告公司ETP（技术广告代理公司）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙商业广告与红酒品牌设计的源头。",
+   "questions": "客户名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-sandeman-don-ch27",
+   "title": "「桑德曼·唐」商标形象",
+   "description": "1928 年由乔治·马斯沃特-布朗为「桑德曼之家」红酒公司创作的广为流传商标，描绘穿科英布拉黑色传统斗篷和宽檐西班牙帽的人物轮廓。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "桑德曼·唐",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "它描绘了一个叫作“桑德曼·唐”的人物轮廓"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "商标形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "这个形象成为了广为流传的商标"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "乔治·马斯沃特-布朗（George Massiot-Brown）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "它是1928年由乔治·马斯沃特-布朗（George Massiot-Brown，生卒不详）为一家1790年创立于英国，1810年建于波尔图的英国红酒公司——“桑德曼之家”创作的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "它是1928年由乔治·马斯沃特-布朗"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "桑德曼之家（1790年创立于英国、1810年建于波尔图的英国红酒公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "为一家1790年创立于英国，1810年建于波尔图的英国红酒公司——“桑德曼之家”创作的"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "描绘穿来自科英布拉的黑色传统斗篷和宽檐西班牙帽的人物轮廓；最值得纪念的波尔图红酒广告并不来自葡萄牙艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "它描绘了一个叫作“桑德曼·唐”的人物轮廓，穿着来自科英布拉（Coimbra）的黑色传统斗篷和宽檐西班牙帽子（图27.39）"
+      },
+      {
+       "block": "S0316",
+       "quote": "事实上，最值得纪念的波尔图红酒广告并不来自葡萄牙艺术家"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其印刷材料",
+     "state": "not_found",
+     "scope": "印刷材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "这个形象成为了广为流传的商标"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是图27.39所示1928年海报",
+     "state": "inferred",
+     "basis": "图注所指即为该海报",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "图 27.39：乔治·马斯沃特-布朗，《桑德曼的港口》，海报，1928年“桑德曼·唐”，由苏加比·文霍斯（Sogrape Vinhos）提供。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其使用年限",
+     "state": "not_found",
+     "scope": "使用年限未见于本章",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "这个形象成为了广为流传的商标"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙最成功的商业商标形象之一。",
+   "questions": "使用年限需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jose-stuart-carvalhais-ch27",
+   "title": "何塞·斯图尔特·卡瓦海斯",
+   "description": "全页漫画的葡萄牙创始人（漫画小说前身），也为漫画与幽默插图做贡献，是著名杂志、书籍和音乐唱片封面插画家。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "José Stuart Carvalhais",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "Stuart Carvalhais, 1887—1961"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1961",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "Stuart Carvalhais, 1887—1961"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "漫画家；插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "斯图尔特·卡瓦海斯是全页漫画的葡萄牙创始人"
+      },
+      {
+       "block": "S0321",
+       "quote": "斯图尔特·卡瓦海斯还是著名的杂志、书籍和音乐唱片封面插画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "全页漫画；杂志、书籍和音乐唱片封面插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "全页漫画也就是今天的漫画小说的前身，艾莫瑞考·努内斯也对这种媒介做出了贡献"
+      },
+      {
+       "block": "S0321",
+       "quote": "斯图尔特·卡瓦海斯还是著名的杂志、书籍和音乐唱片封面插画家"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在漫画和幽默插图的创作中，出现了一批葡萄牙著名现代画家、插画家和平面设计师，他是代表人物之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "在漫画和幽默插图的创作中，出现了一批葡萄牙著名现代画家、插画家和平面设计师，代表人物有艾莫瑞考·哈特维奇·努内斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "Stuart Carvalhais, 1887—1961"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是葡萄牙漫画与插画现代主义的奠基者。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-almada-negreiros-ch27",
+   "title": "阿尔马达·尼格瑞若斯（Almada Negreiros）",
+   "description": "杂志美术总监，1915 年创办葡萄牙现代文学杂志《Orpheu》的创始人之一，后来也参与费罗的国家宣传团队。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Almada Negreiros",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "阿尔马达·尼格瑞若斯（Almada Negreiros, 1893—1970）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1970",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "阿尔马达·尼格瑞若斯（Almada Negreiros, 1893—1970）"
+      }
+     ]
+    },
+    {
+     "key": "name_variants",
+     "value": "何塞·索布拉尔·德·阿尔马达·尼格瑞艾罗斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "何塞·索布拉尔·德·阿尔马达·尼格瑞艾罗斯（José Sobral de Almada Negreiros, 1893—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "杂志美术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "是一位杂志美术总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1915年创办《Orpheu》；为Orpheu设计第一期封面；参与费罗的国家宣传团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "也是1915年创办的葡萄牙现代文学杂志《Orpheu》的创始人之一"
+      },
+      {
+       "block": "S0323",
+       "quote": "他曾经为Orpheu设计过第一期封面"
+      },
+      {
+       "block": "S0335",
+       "quote": "其他与这个宣传秘书处有关联的设计师还有阿尔马达·尼格瑞艾罗斯（Almada Negreiros）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "阿尔马达·尼格瑞若斯（Almada Negreiros, 1893—1970）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他从第一共和国现代主义过渡到新国家体制宣传。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fernando-correia-dias-ch27",
+   "title": "费尔南多·科雷亚·迪亚斯",
+   "description": "早期杂志美术总监，为《阵风》《艺术与字体》等许多杂志工作，也绘制讽刺插画。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fernando Correia Dias",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "费尔南多·科雷亚·迪亚斯（Fernando Correia Dias, 1892—1935）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1935",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "费尔南多·科雷亚·迪亚斯（Fernando Correia Dias, 1892—1935）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "杂志美术总监；讽刺插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "另外一位早期的杂志美术总监是费尔南多·科雷亚·迪亚斯"
+      },
+      {
+       "block": "S0322",
+       "quote": "除此之外，他也绘制讽刺插画"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《阵风》（A Rajada）；《艺术与字体》（Arte e Letras）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "他为许多杂志工作过，其中包括《阵风》（A Rajada）和《艺术与字体》（Arte e Letras）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "费尔南多·科雷亚·迪亚斯（Fernando Correia Dias, 1892—1935）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是葡萄牙早期杂志美术总监的代表。",
+   "questions": "作品目录需另查。"
+  }
+ ]
+}

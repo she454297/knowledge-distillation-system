@@ -1,0 +1,2402 @@
+{
+ "doc_id": "2026-design-history-ch26-scandinavia",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-ab-svenska-mobelfabrikerna-ch26",
+   "title": "AB 瑞典家具厂（AB Svenska Möbelfabrikerna）",
+   "description": "与瑞典工艺和设计协会合作、大规模生产大众高品质家具的家具制造商，产出庞大，含约 100 种不同家具套房。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "AB 瑞典家具厂（AB Svenska Möbelfabrikerna）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "瑞典的工艺与设计还会与例如AB瑞典家具厂（AB Svenska Möbelfabrikerna）等家具制造商进行业务合作"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "大规模生产大众的高品质家具；产出庞大，包括约 100 种不同的家具套房以及个别其他的部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "从而大规模生产大众的高品质家具"
+      },
+      {
+       "block": "S0032",
+       "quote": "其中包括约100种不同的家具套房以及个别其他的部分"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "与瑞典工艺和设计协会合作生产高品质工业品家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "该公司与瑞典工艺和设计协会合作生产的产品仅仅是其产出的一小部分"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "以手工为主的作坊（包括瑞典家具业的大部分作坊）因这种合作而获得强有力的支持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "还要鼓励许多以手工为主的作坊，其中包括瑞典家具业的大部分作坊，因为这些作坊可以提供强有力的支持"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份、地点与设计师名录",
+     "state": "not_found",
+     "scope": "创立信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "该公司与瑞典工艺和设计协会合作生产的产品仅仅是其产出的一小部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章「协会 × 工业制造商」合作生产模式的家具业代表。",
+   "questions": "本章未给创立年份与地点。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "subject",
+   "id": "institution-nordiska-kompaniet-ch26",
+   "title": "北欧百货公司（家具作坊）",
+   "description": "大型百货公司，具备自己的家具作坊，瑞典著名家具工匠和建筑师大多为其设计家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "北欧百货公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "大多都为 北欧百货公司设计家具，它是一个大型百货公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "具备自己的家具作坊；瑞典的一些著名家具工匠和建筑师大多为其设计家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并且具备自己的家具作坊"
+      },
+      {
+       "block": "S0032",
+       "quote": "瑞典的一些著名家具工匠和建筑师大多都为 北欧百货公司设计家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份、地点与作坊工匠名录",
+     "state": "not_found",
+     "scope": "创立信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "并且具备自己的家具作坊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它承接本章「零售渠道直接组织设计生产」的商业结构。",
+   "questions": "本章未给其原文拼写。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-yemla-ch26",
+   "title": "耶姆拉（玩具与家具公司）",
+   "description": "生产玩具和家具的公司，在国外专家帮助下开始生产自己的曲木家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "耶姆拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "耶姆拉，一个生产玩具和家具的公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "玩具和家具；在国外专家的帮助下开始生产自己的曲木家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "一个生产玩具和家具的公司"
+      },
+      {
+       "block": "S0032",
+       "quote": "在国外专家的帮助下开始生产自己的曲木家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给其原文拼写、创立年份与地点",
+     "state": "not_found",
+     "scope": "原文拼写本章未给",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "耶姆拉，一个生产玩具和家具的公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现本章「企业引进外国专家升级工艺」的路径。",
+   "questions": "原文拼写本章未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-svenskt-tenn-ch26",
+   "title": "瑞典锡（Svenskt Tenn）室内设计公司",
+   "description": "埃里克森 1924 年创办的室内设计公司，兼制家具与纺织品，在斯德哥尔摩有店铺；1935 年弗兰克任首席设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "「瑞典锡」（Svenskt Tenn）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1924 年由艾斯特里德·埃里克森成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "室内设计；同时制作家具以及纺织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这家公司同时还制作家具以及纺织品"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "在斯德哥尔摩拥有店铺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "同时，它在斯德哥尔摩还拥有店铺，同时进场销售"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "埃里克森对现代锡的青睐融入公司名字；1933 年约瑟夫·弗兰克移民瑞典，两年后成为其首席设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "由于埃里克森对现代锡的青睐，所以他将其融入公司的名字中去"
+      },
+      {
+       "block": "S0033",
+       "quote": "在1933年，奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）从奥地利移民到了瑞典"
+      },
+      {
+       "block": "S0033",
+       "quote": "两年后成为Svenskt Tenn的首席设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其解散年份与完整产品目录",
+     "state": "not_found",
+     "scope": "解散信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这家公司同时还制作家具以及纺织品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章「移民设计师 × 本土企业」结合的关键载体。",
+   "questions": "本章称成立用「于1924成立」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-estrid-ericson-ch26",
+   "title": "艾斯特里德·埃里克森（Estrid Ericson）",
+   "description": "1894—1981，1924 年创办「瑞典锡」室内设计公司，因对现代锡的青睐将锡融入公司名字。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Estrid Ericson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "室内设计公司创办人；家具与纺织品经营者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司"
+      },
+      {
+       "block": "S0033",
+       "quote": "这家公司同时还制作家具以及纺织品"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创办「瑞典锡」（Svenskt Tenn）室内设计公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与完整作品清单",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是本章瑞典女性企业主办设计的代表案例。",
+   "questions": "本章未给其单独设计的作品。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josef-frank-ch26",
+   "title": "约瑟夫·弗兰克（Josef Frank，瑞典时期）",
+   "description": "奥地利设计师和建筑师，1933 年移民瑞典，两年后任 Svenskt Tenn 首席设计师；偏爱植物或动物的复杂纺织图案，家具呈简化的新古典主义。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josef Frank",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）从奥地利移民到了瑞典"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "奥地利设计师和建筑师；Svenskt Tenn 首席设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）"
+      },
+      {
+       "block": "S0033",
+       "quote": "两年后成为Svenskt Tenn的首席设计师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "Svenskt Tenn（1933 年移民瑞典两年后任首席设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在1933年，奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）从奥地利移民到了瑞典"
+      },
+      {
+       "block": "S0033",
+       "quote": "两年后成为Svenskt Tenn的首席设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为 Svenskt Tenn 制造纺织品并进行家具设计；偏爱来自植物或动物的复杂纺织图案；家具品位呈简化的新古典主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "开始制造纺织品以及进行家具设计"
+      },
+      {
+       "block": "S0033",
+       "quote": "弗兰克比较喜欢许多来自植物或动物的复杂纺织图案（彩图32）"
+      },
+      {
+       "block": "S0033",
+       "quote": "而他对家具的品位又表现出了简化的新古典主义，又可以称作没有严格功能限制的现代主义"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其奥地利时期的完整履历",
+     "state": "not_found",
+     "scope": "奥地利时期见第 25 章卡",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在1933年，奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）从奥地利移民到了瑞典"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章解释瑞典现代主义「无严格功能限制」一脉的核心人物。",
+   "questions": "本章记其生卒 1885—1967。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-gustav-dalen-ch26",
+   "title": "古斯塔夫·达伦（Gustav Dalén）",
+   "description": "1869—1937，Svenska AB 气体蓄能器公司首席工程师，1922 年设计革命性的 AGA 炉。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustav Dalén",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "古斯塔夫·达伦（Gustav Dalén, 1869—1937）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1869—1937",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "古斯塔夫·达伦（Gustav Dalén, 1869—1937）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；Svenska AB 气体蓄能器公司首席工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "是Svenska AB气体蓄能器公司的首席工程师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "Svenska AB 气体蓄能器公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "是Svenska AB气体蓄能器公司的首席工程师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "于 1922 设计革命性的 AGA 炉（彩图33）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "于1922设计了革命AGA炉（彩图33）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与其他发明",
+     "state": "not_found",
+     "scope": "其他发明未见于本章",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "是Svenska AB气体蓄能器公司的首席工程师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章「工程师主导工业产品设计」路线的代表人物。",
+   "questions": "本章未给其训练经历。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-aga-stove-ch26",
+   "title": "AGA 炉",
+   "description": "达伦 1922 年设计的电炉，以公司首字母缩写命名；双炉异温、恒温器控热无需旋钮，1929 年传入大不列颠大获成功。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "AGA 炉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "于1922设计了革命AGA炉（彩图33）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "家用炉灶（电炉）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "采用了两大电炉，能从内部存储单元传递强烈热量"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "古斯塔夫·达伦（Gustav Dalén, 1869—1937）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "古斯塔夫·达伦（Gustav Dalén, 1869—1937）是Svenska AB气体蓄能器公司的首席工程师，于1922设计了革命AGA炉（彩图33）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "Svenska AB 气体蓄能器公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "古斯塔夫·达伦（Gustav Dalén, 1869—1937）是Svenska AB气体蓄能器公司的首席工程师"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1922 年设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "于1922设计了革命AGA炉（彩图33）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以公司首字母缩写命名；采用两大电炉，从内部存储单元传递强烈热量，取代现有燃气燃烧器；双炉与热源距离互不相同，可保持炉内温度不同；恒温器控制热量，无需旋钮或刻度盘",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "它以该公司的首字母缩写命名，采用了两大电炉，能从内部存储单元传递强烈热量，从而取代了现有的燃气燃烧器"
+      },
+      {
+       "block": "S0034",
+       "quote": "此炉具有双炉，两个炉和热源的距离互不相同，从而可以保持炉内的温度不同"
+      },
+      {
+       "block": "S0034",
+       "quote": "恒温器可以控制热量，所以不需要旋钮或刻度盘"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材质",
+     "state": "not_found",
+     "scope": "材质未见于本章",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "恒温器可以控制热量，所以不需要旋钮或刻度盘"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "最早在 1929 年 AGA 被传入大不列颠并投入使用，获得巨大成功，促进 20 世纪 30 年代瑞典经济复苏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "最早在1929年，AGA被传入大不列颠并投入使用，并获得了巨大成功"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与价格",
+     "state": "not_found",
+     "scope": "产量价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "最早在1929年，AGA被传入大不列颠并投入使用，并获得了巨大成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典工业产品「技术性能即设计」的标志性案例。",
+   "questions": "原文作「革命AGA炉」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-elektrolux-ch26",
+   "title": "伊莱克斯（Elektrolux）",
+   "description": "1919 年由 Lux 公司与另一家斯德哥尔摩公司共同创立；1921 年推出 V 型吸尘器，1925 年购入制冷机器产权后生产 L1 冰箱，30 年代中期在英美法建厂。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伊莱克斯（Elektrolux）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "共同创立了伊莱克斯（Elektrolux）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1919 年由勒克斯吸尘器（Lux vacuum）公司和另一家斯德哥尔摩公司共同创立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "勒克斯吸尘器（Lux vacuum）公司和另一家斯德哥尔摩公司在1919年共同创立了伊莱克斯（Elektrolux）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "真空吸尘器；1925 年购入制冰机器产权后生产第一台冰箱；继续生产大容量冰箱及越来越多的电器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "并于1921年推出了V型真空吸尘器"
+      },
+      {
+       "block": "S0038",
+       "quote": "该机器可以将高温转换为低温，并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）"
+      },
+      {
+       "block": "S0038",
+       "quote": "该公司继续生产大容量冰箱"
+      },
+      {
+       "block": "S0038",
+       "quote": "从而生产出越来越多的电器"
+      },
+      {
+       "block": "S0038",
+       "quote": "在 1925 年，该公司购买了一台由两个瑞典工程专业学生制作的机器的产权"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "20 世纪 30 年代中期在大不列颠、法国和美国纷纷建立工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "到 20 世纪 30 年代中期，该公司在大不列颠、法国和美国纷纷建立了工厂"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后续沿革",
+     "state": "not_found",
+     "scope": "后续沿革未见于本章",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "勒克斯吸尘器（Lux vacuum）公司和另一家斯德哥尔摩公司在1919年共同创立了伊莱克斯（Elektrolux）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典家电工业全球扩张的代表企业。",
+   "questions": "本章亦提及其委托 Loewy 设计（见 work-loewy-elektrolux-ch26 语境，S0041）。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-elektrolux-v-vacuum-ch26",
+   "title": "伊莱克斯 V 型真空吸尘器",
+   "description": "1921 年推出的真空吸尘器，采用滑动圆筒、清洁器连延长软管；多年来一直是其他真空吸尘器的原型（图26.05）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "V 型真空吸尘器（模型 V）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "并于1921年推出了V型真空吸尘器"
+      },
+      {
+       "block": "S0037",
+       "quote": "模型V借鉴了它的装置原理"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "真空吸尘器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "并于1921年推出了V型真空吸尘器"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器，模型 V 借鉴其装置原理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器，模型V借鉴了它的装置原理"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "伊莱克斯（Elektrolux）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "共同创立了伊莱克斯（Elektrolux），并于1921年推出了V型真空吸尘器"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1921 年推出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "并于1921年推出了V型真空吸尘器"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "采用滑动圆筒并带有一个清洁器连接一个延长软管上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "采用了滑动圆筒并且带有一个清洁器连接一个延长软管上"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材质",
+     "state": "not_found",
+     "scope": "材质未见于本章",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "采用了滑动圆筒并且带有一个清洁器连接一个延长软管上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "多年来这种模式一直是其他真空吸尘器的原型（图26.05）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "多年来，这种模式一直是其他真空吸尘器的原型（图26.05）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与价格",
+     "state": "not_found",
+     "scope": "产量价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "采用了滑动圆筒并且带有一个清洁器连接一个延长软管上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典家电「模式输出」的最早案例。",
+   "questions": "原文作「模型V」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-axel-wenner-gren-ch26",
+   "title": "阿克塞尔·温纳·格伦（Axel Wenner Gren）",
+   "description": "1881—1961，发明第一个真空吸尘器，伊莱克斯模型 V 借鉴其装置原理。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Axel Wenner Gren",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1961",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家；伊莱克斯相关方",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "发明第一个真空吸尘器，伊莱克斯模型 V 借鉴其装置原理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器，模型V借鉴了它的装置原理"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒地与完整事业履历",
+     "state": "not_found",
+     "scope": "履历未见于本章",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章瑞典吸尘器工业的发明源头。",
+   "questions": "本章未记其与公司关系的更多细节。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-elektrolux-l1-fridge-ch26",
+   "title": "伊莱克斯 L1 冰箱",
+   "description": "1925 年购入两名瑞典工科学生制冰机器产权后生产的第一台冰箱，1931—1937 年生产。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "伊莱克斯 L1",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "冰箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "伊莱克斯（Elektrolux）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）"
+      },
+      {
+       "block": "S0038",
+       "quote": "该公司继续生产大容量冰箱"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "源自 1925 年购入的两名瑞典工程专业学生制作的机器产权，该机器可将高温转换为低温",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "在 1925 年，该公司购买了一台由两个瑞典工程专业学生制作的机器的产权，该机器可以将高温转换为低温"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材质",
+     "state": "not_found",
+     "scope": "材质未见于本章",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "该公司继续生产大容量冰箱"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1931—1937 年生产；此后公司继续生产大容量冰箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）"
+      },
+      {
+       "block": "S0038",
+       "quote": "该公司继续生产大容量冰箱"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者姓名与产量",
+     "state": "not_found",
+     "scope": "设计者本章未给",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现本章「购买技术产权转化产品」的创新路径。",
+   "questions": "本章未给设计者姓名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-husqvarna-ch26",
+   "title": "富世华公司（Husqvarna）",
+   "description": "1689 年成立、瑞典最古老的工业公司之一；从步枪桶、铸造厂到缝纫机、自行车、摩托车，30 年代中期转向二冲程小循环机。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "富世华公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "其中大多摩托车都是由富世华公司制造的"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "成立于 1689 年，是瑞典最古老的工业公司之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "该公司成立于1689年，是瑞典最古老的工业公司之一"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "步枪桶起步；1872 年建铸造厂后从木材燃烧炉缝纫机转向家用电器；1896 年第一辆自行车；1903 年起生产摩托车；1920 年具备自己的发动机；30 年代中期转向二冲程小循环机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "该公司最开始制造一些步枪桶"
+      },
+      {
+       "block": "S0042",
+       "quote": "但是随着1872年建造了铸造厂，该公司开始从单纯制造木材燃烧炉缝纫机变为制造应用广泛的家用电器"
+      },
+      {
+       "block": "S0042",
+       "quote": "在1896年，该公司生产了第一辆自行车，从1903开始生产摩托车"
+      },
+      {
+       "block": "S0042",
+       "quote": "直到1920年才具备自己的发动机"
+      },
+      {
+       "block": "S0044",
+       "quote": "并停止其大型发动机的生产，而主要集中在二冲程发动机小循环机的生产制造"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "20 世纪 30 年代中期不再参加摩托车追逐赛，停止大型发动机生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "然而在20世纪30年代中期，该公司不再参加这场摩托车的追逐赛，并停止其大型发动机的生产"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其总部地点与完整产品线",
+     "state": "not_found",
+     "scope": "地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "该公司成立于1689年，是瑞典最古老的工业公司之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典企业「多线转产」的典型案例。",
+   "questions": "本章称摩托车制造「非常活跃」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-folke-mannerstedt-ch26",
+   "title": "福克·曼纳斯特（Folke Mannerstedt）",
+   "description": "1901—1987，工程师兼设计师，约 1929 年加入富世华以提高摩托车在欧洲的竞争力；善用轻质合金。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Folke Mannerstedt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1987",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师兼设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "富世华公司（约 1929 年加入以提高摩托车在欧洲的竞争力）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "大约在1929年，工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司以提高该公司摩托车在"
+      },
+      {
+       "block": "S0043",
+       "quote": "欧洲的竞争力。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在发动机以及车身设计上利用轻质合金，帮助公司逐渐发展壮大成为市场佼佼者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他善于在发动机以及车身设计上利用轻质合金，曼纳斯特帮助公司逐渐发展壮大，成为市场的佼佼者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与离开公司后的履历",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他善于在发动机以及车身设计上利用轻质合金"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章「企业聘请设计师提升竞争力」的摩托业案例。",
+   "questions": "「约1929年」据原文「大约在1929年」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-husqvarna-motorcycles-ch26",
+   "title": "富世华摩托车",
+   "description": "两次大战间瑞典摩托车制造的主体；1922 年起占据大型四冲程市场，与 Harley-Davidson、BMW 相媲美；30 年代中期转产二冲程小循环机。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "富世华摩托车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "其中大多摩托车都是由富世华公司制造的"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "摩托车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "在两次世界大战期间，瑞典的摩托车制造也非常活跃"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "富世华公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "其中大多摩托车都是由富世华公司制造的"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "早期车架装备从其他制造商引进的发动机；曼纳斯特在发动机与车身设计上利用轻质合金；30 年代中期停止大型发动机，集中生产二冲程小循环机（部分因无需驾照即可运行，卖出好几千台，非常受大众欢迎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "最初，公司的车架装备的是从其他制造商引进的发动机"
+      },
+      {
+       "block": "S0044",
+       "quote": "他善于在发动机以及车身设计上利用轻质合金"
+      },
+      {
+       "block": "S0044",
+       "quote": "部分原因是这些设备不需要驾照就可以运行，富世华卖出了好几千台，这也证明了其非常受大众欢迎"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其车身材质",
+     "state": "not_found",
+     "scope": "材质未见于本章",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他善于在发动机以及车身设计上利用轻质合金"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "开始占据大型四冲程循环机市场，尺寸可与 Harley-Davidson 和 BMW 相媲美（图26.06）；据本章「两年后」语境，始于具备自有发动机（1920 年）之后两年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "两年后，富世华公司开始占据大型四冲程循环机的市场"
+      },
+      {
+       "block": "S0042",
+       "quote": "其尺寸可以与印度的相媲美，如Harley-Davidson和BMW（图26.06）"
+      },
+      {
+       "block": "S0042",
+       "quote": "直到1920年才具备自己的发动机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体型号命名与价格",
+     "state": "not_found",
+     "scope": "型号与价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "其中大多摩托车都是由富世华公司制造的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章交通工具设计的瑞典代表；起始年份由「两年后」推得。",
+   "questions": "本章作「两年后」，未直接给 1922。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-funkis-tradis-debate-ch26",
+   "title": "功能主义（funkis）与传统主义（tradis）之争",
+   "description": "20 世纪 20 年代后期瑞典工艺与设计协会内爆发的路线之争：玛姆斯登领导传统主义者捍卫个体工匠，功能主义者最终占上风。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20 世纪 20 年代后期，随着波尔森、阿伦等人对功能性家居用品和建筑美学的促进，功能主义（funkis）与传统主义（tradis）之间的争论加剧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "随着雷格尔·波尔森、乌诺·阿伦和其他人对功能性家居用品和建筑美学的促进，功能主义（funkis）与传统主义（tradis）之间的争论加剧"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "功能主义者：雷格尔·波尔森、乌诺·阿伦等；传统主义者：家具设计师卡尔·玛姆斯登领导，捍卫个体工匠的地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "随着雷格尔·波尔森、乌诺·阿伦和其他人对功能性家居用品和建筑美学的促进"
+      },
+      {
+       "block": "S0045",
+       "quote": "在家具设计师卡尔·玛姆斯登的领导下，“传统主义者”纷纷站出来捍卫个体工匠的地位"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "功能主义者占了上风，1930 年波尔森带领组织斯德哥尔摩展览，功能主义设计在瑞典设计中占据主导地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "尽管如此，功能主义者还是占了上风，在1930年，波尔森带领组织了斯德哥尔摩展览"
+      },
+      {
+       "block": "S0045",
+       "quote": "其在瑞典的设计中占据主导地位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记争论双方的具体文本交锋",
+     "state": "not_found",
+     "scope": "文本交锋未见于本章",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "功能主义（funkis）与传统主义（tradis）之间的争论加剧"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是解释 1930 年斯德哥尔摩展览为何由协会主办的直接前因。",
+   "questions": "本章未给双方文本。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-stockholm-exhibition-1930-ch26",
+   "title": "1930 年斯德哥尔摩展览",
+   "description": "波尔森 1930 年带领组织、阿斯普朗德设计主体结构的展览，广泛展示功能主义家居用品与建筑，使功能主义在瑞典设计占主导。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "斯德哥尔摩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "雷格尔·波尔森带领组织；主体结构由建筑师冈纳·阿斯普朗德设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+      },
+      {
+       "block": "S0046",
+       "quote": "建筑师冈纳·阿斯普朗德设计了其主体结构"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "广泛展示具备功能主义设计精华的家居用品和建筑；展出全系列家居用品（家具、纺织品、杯具、陶瓷和金属制品）；游客可看到工业化社会工作间、医院以及酒店内部的廉价结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "广泛展示了一些家居用品和建筑，这些东西都具备功能主义设计的精华"
+      },
+      {
+       "block": "S0046",
+       "quote": "展出的是全系列的家居用品，如家具、纺织品、杯具、陶瓷和金属制品"
+      },
+      {
+       "block": "S0046",
+       "quote": "游客们也可以看到一个工业化社会工作间、医院以及酒店内部的廉价结构"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "为计划着「共享美丽事物」的社会注入新活力，导致家居用品设计朝低成本和大规模生产方向深入发展，诞生大量功能性风格商品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "展览为计划着“共享美丽事物”的社会注入了新的活力，并导致家具用品设计朝着低成本和大规模生产方向深入发展，诞生了大量功能性风格的商品"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "功能主义在瑞典设计中占据主导地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "其在瑞典的设计中占据主导地位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展期与参观人数",
+     "state": "not_found",
+     "scope": "展期与人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典功能主义确立的标志事件。",
+   "questions": "本章未给展期。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gunnar-asplund-ch26",
+   "title": "冈纳·阿斯普朗德（Gunnar Asplund）",
+   "description": "建筑师（1885—1940）；1925 年巴黎博览会瑞典馆内昂贵成套家具的设计者，1930 年斯德哥尔摩展览主体结构设计者，「接受」宣言五建筑师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "冈纳·阿斯普朗德（1885—1940）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "以及由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1940",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "以及由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1925 年巴黎博览会瑞典馆内昂贵的成套家具；1930 年斯德哥尔摩展览主体结构（玻璃墙壁、屋顶花园和平坦的展览大厅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "以及由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具"
+      },
+      {
+       "block": "S0018",
+       "quote": "在1925年法国国际艺术和装饰博览会上获得一枚金牌"
+      },
+      {
+       "block": "S0045",
+       "quote": "在1930年，波尔森带领组织了斯德哥尔摩展览"
+      },
+      {
+       "block": "S0046",
+       "quote": "建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "为「接受」（acceptera）宣言五位建筑师之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔联合瑞典设计大师雷格尔·波尔森发行了一本宣言书"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑作品全录",
+     "state": "not_found",
+     "scope": "建筑作品全录未见于本章",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "建筑师冈纳·阿斯普朗德设计了其主体结构"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他连接本章瑞典「展览建筑 × 家具设计」两条线。",
+   "questions": "本章未给其名字原文拼写，仅中文名与生卒。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-praktika-ceramics-ch26",
+   "title": "布拉格提卡（Praktika）陶器制品",
+   "description": "科格 1933 年为古斯塔夫斯贝里设计的餐具：每件带简易绿色圆环、避免民族传统参照，可嵌套经济存储；好评但未赢得大众市场。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "布拉格提卡（Praktika）陶器制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "陶器餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这种布拉格提卡陶器餐具的每个碗碟上都有一个简易绿色圆环"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "威廉·科格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "古斯塔夫斯贝里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933 年设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "每个碗碟上都有一个简易绿色圆环，避免参照任何一个民族的传统；盘子被设计成可以彼此嵌套以便于经济存储，特别是放在更小的隔间里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这种布拉格提卡陶器餐具的每个碗碟上都有一个简易绿色圆环，从而避免参照任何一个民族的传统"
+      },
+      {
+       "block": "S0047",
+       "quote": "这些盘子还被设计成可以彼此间嵌套以便于经济存储，特别是可以放在更小的隔间里面"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其陶土与釉料材质",
+     "state": "not_found",
+     "scope": "材质未见于本章",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这些盘子还被设计成可以彼此间嵌套以便于经济存储"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "与科格早期派生于瑞典民间风格的蓝色百合制品不同；尽管饱受好评，并未像 Eva 椅那样吸引瑞典大众市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "与科格早期派生于瑞典民间风格的蓝色百合制品不同，这种布拉格提卡陶器餐具的每个碗碟上都有一个简易绿色圆环"
+      },
+      {
+       "block": "S0047",
+       "quote": "然而，尽管饱受好评，布拉格提卡陶器餐具并没有像马森设计于 1934 年的 Eva 椅那样吸引瑞典的大众市场"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与价格",
+     "state": "not_found",
+     "scope": "产量价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这些盘子还被设计成可以彼此间嵌套以便于经济存储"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章展览后功能主义商品的「翘楚」案例。",
+   "questions": "本章称「为古斯塔夫斯贝里地区设计」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bruno-mathsson-ch26",
+   "title": "布鲁诺·马森（Bruno Mathsson）",
+   "description": "1907—1988，木匠出身的家具设计师；通过研究弯木曲线与网状织物弹性设计出最舒适坐姿的 Eva 椅，因无制造商而自制。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bruno Mathsson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1988",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "木匠；家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Eva 椅（1934 年设计）；通过研究弯木曲线形式与网状织物弹性提供最舒适坐姿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅，其中 Eva 椅由弯曲的压层木和网状的织物制作而成"
+      },
+      {
+       "block": "S0047",
+       "quote": "马森设计于 1934 年的 Eva 椅"
+      },
+      {
+       "block": "S0047",
+       "quote": "马森通过研究发现，这种弯木的曲线形式和网状织物带来的弹性可以为人们提供最舒适的坐姿"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其研究成果均打破瑞典家具制造产业当时的技术与传统；因找不到现有制造商生产，只能在自己工作车间加工（图26.07）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "然而这两样成果均打破了瑞典家具制造产业当时的技术与传统"
+      },
+      {
+       "block": "S0047",
+       "quote": "由于找不到现有的制造商来生产这种椅子，马森只能在他自己的工作车间进行加工（图 26.07）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与完整作品清单",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章「工坊自制突破产业传统」的代表。",
+   "questions": "本章记其为木匠。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-eva-chair-ch26",
+   "title": "Eva 椅",
+   "description": "马森 1934 年设计的椅子，弯曲压层木加网状织物；吸引瑞典大众市场，与未受北欧欢迎的钢管家具形成对照。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Eva 椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "座椅（家具）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "创作的 Eva 椅，其中 Eva 椅由弯曲的压层木和网状的织物制作而成"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "布鲁诺·马森（Bruno Mathsson, 1907—1988）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "弯曲的压层木和网状的织物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "其中 Eva 椅由弯曲的压层木和网状的织物制作而成"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1934 年设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "马森设计于 1934 年的 Eva 椅"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "马森通过研究发现弯木的曲线形式和网状织物带来的弹性可以为人们提供最舒适的坐姿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "马森通过研究发现，这种弯木的曲线形式和网状织物带来的弹性可以为人们提供最舒适的坐姿"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "因找不到现有制造商，马森在自己的工作车间进行加工（图26.07）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "由于找不到现有的制造商来生产这种椅子，马森只能在他自己的工作车间进行加工（图 26.07）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "吸引了瑞典大众市场；与钢管家具不同，后者虽在斯德哥尔摩展览上广泛展出但未受北欧欢迎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "布拉格提卡陶器餐具并没有像马森设计于 1934 年的 Eva 椅那样吸引瑞典的大众市场"
+      },
+      {
+       "block": "S0047",
+       "quote": "虽然钢管类家具在斯德哥尔摩展览上广泛展出，但是它并没有受到瑞典或者其他斯堪的纳维亚国家的欢迎"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与价格",
+     "state": "not_found",
+     "scope": "产量价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "创作的 Eva 椅，其中 Eva 椅由弯曲的压层木和网状的织物制作而成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章瑞典现代家具「自然材料」路线的典范。",
+   "questions": "本章未给产量价格。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-acceptera-ch26",
+   "title": "《接受》（acceptera）宣言书",
+   "description": "作为 1931 年展览后续升温，五位建筑师联合波尔森发行的功能主义宣言书，呼吁大众把功能主义、标准化、大批量生产视为新文化价值体系。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "「接受」宣言书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "发行了一本宣言书来支持功能主义。宣言的辩论议题为“接受”"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "宣言书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "发行了一本宣言书来支持功能主义"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔，联合瑞典设计大师雷格尔·波尔森",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔联合瑞典设计大师雷格尔·波尔森发行了一本宣言书"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "作为 1931 年展览的后续升温发行（本章未给出确切出版年）",
+     "state": "inferred",
+     "basis": "以 1931 年展览后续语境推断",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "作为1931年展览的后续升温，五位建筑师"
+      },
+      {
+       "block": "S0049",
+       "quote": "发行了一本宣言书来支持功能主义"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "辩论议题为「接受」，呼吁大众意识到功能主义、标准化、大批量生产是新文化价值体系的重要组成部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "宣言的辩论议题为“接受”，并以此来呼吁大众意识到功能主义、标准化、大批量生产是新文化价值体系的重要组成部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出版社与页数",
+     "state": "not_found",
+     "scope": "出版信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "发行了一本宣言书来支持功能主义"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是瑞典功能主义理论化的核心文本。",
+   "questions": "本章原文作「1931年展览的后续升温」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-kollektivhus-ch26",
+   "title": "服务舱住宅区（集体住宅）",
+   "description": "马克利乌斯与社会学家麦达尔合作设计的新建筑类型，以日托等基础设施缓解职业女性家务压力，与金斯伯格俄国构建主义实验相似。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "服务舱住宅区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "合作设计的服务舱住宅区"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "住宅区（集体住宅类型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "由此产生了新的建筑类型，例如建筑师兼策划人斯文·马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "建筑师兼策划人斯文·马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "建筑师兼策划人斯文·马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "本章未记其具体地址",
+     "state": "not_found",
+     "scope": "地址未见于本章",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "由此产生了新的建筑类型"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "目的是缓解已生育的职业女性面对照顾小孩、洗衣做饭的压力，并通过为其日托功能提供基础设施来实现家庭性功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "马克利乌斯设计这种住宅区的目的是缓解已经生育的职业女性面对照顾小孩、洗衣做饭的压力，并通过为其日托功能提供基础设施来实现家庭性功能"
+      }
+     ]
+    },
+    {
+     "key": "current_state",
+     "value": "与 20 世纪 30 年代莫西·金斯伯格（Moisei Ginzburg）在俄国开展的构建主义实验相似",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "与一些20世纪30年代莫西·金斯伯格（Moisei Ginzburg）在俄国开展的构建主义实验相似"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其地址与建成年份",
+     "state": "not_found",
+     "scope": "地址年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "合作设计的服务舱住宅区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章功能主义社会议程落到建筑类型的实例。",
+   "questions": "本章未给原文拼写与建成年份。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-sven-markelius-ch26",
+   "title": "斯文·马克利乌斯（Sven Markelius）",
+   "description": "建筑师兼策划人（1889—1972），「接受」宣言五建筑师之一，与阿尔瓦·麦达尔合作设计服务舱住宅区。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sven Markelius",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔联合瑞典设计大师雷格尔·波尔森"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "斯文·马克利乌斯（Sven Markelius, 1889—1972）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师兼策划人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "例如建筑师兼策划人斯文·马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计服务舱住宅区；「接受」宣言五位建筑师之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "斯文·马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区"
+      },
+      {
+       "block": "S0049",
+       "quote": "斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔联合瑞典设计大师雷格尔·波尔森"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "服务舱住宅区（集体住宅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "合作设计的服务舱住宅区"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整建筑作品清单",
+     "state": "not_found",
+     "scope": "作品全录未见于本章",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "合作设计的服务舱住宅区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章瑞典功能主义建筑师中「社会研究协作」的代表。",
+   "questions": "本章未给其作品全录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-gustavsberg-ch26",
+   "title": "古斯塔夫斯贝里瓷器工厂",
+   "description": "以高品质餐具著称；1937 年被瑞典合作联盟收购后显著关注社会需求，1939 年起生产卫浴陶瓷；奥尔森领导下成为设计管理先驱。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "古斯塔夫斯贝里瓷器工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "古斯塔夫斯贝里瓷器工厂开始显著关注社会需求"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1937 年被瑞典合作联盟（瑞典合作批发协会）收购",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "1937年被瑞典合作联盟(瑞典合作批发协会)收购后，古斯塔夫斯贝里瓷器工厂开始显著关注社会需求"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "以提供高品质餐具而广为人知；1939 年开始生产卫浴陶瓷，如浴盆、水槽和浴缸；此前有布拉格提卡陶器餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "以提供高品质餐具而广为人知的古斯塔夫斯贝里工厂于1939年开始生产卫浴陶瓷，如浴盆、水槽和浴缸"
+      },
+      {
+       "block": "S0046",
+       "quote": "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "亚尔莫·奥尔森（Hjalmar Olson, 1902—1990）；设计管理者威廉·科格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "在亚尔莫·奥尔森（Hjalmar Olson, 1902—1990）的领导下，该公司作为设计管理领域的先驱带着强烈的社会责任感"
+      },
+      {
+       "block": "S0046",
+       "quote": "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与地点",
+     "state": "not_found",
+     "scope": "创立信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "以提供高品质餐具而广为人知的古斯塔夫斯贝里工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章「合作社所有制 × 社会责任设计」的典型。",
+   "questions": "本章未给创立年份。"
+  }
+ ]
+}

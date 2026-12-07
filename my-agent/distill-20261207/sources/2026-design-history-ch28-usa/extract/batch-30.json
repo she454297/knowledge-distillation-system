@@ -1,0 +1,403 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-30",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-century-of-progress-1933-ch28",
+   "title": "1933—1934 芝加哥\"世纪进程展\"",
+   "description": "为庆祝芝加哥建立100周年举办，创意更多来自建筑师，主题是科学和工业改善生活，强调\"实际过程中的动态展示\"。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1933年至1934年在芝加哥举办的“世纪进程展”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1933年至1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1933年至1934年在芝加哥举办的“世纪进程展”"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1933年至1934年在芝加哥举办的“世纪进程展”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以庆祝芝加哥建立100周年为主题展开构思，创意更多来自建筑师而不是工业设计师；组织者目的是使产品展示从属于\"一种实际过程中的动态展示\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "“世纪进程展”的设计以庆祝芝加哥建立100周年为主题展开构思，创意更多来自建筑师而不是工业设计师"
+      },
+      {
+       "block": "S0337",
+       "quote": "组织者的目的是使产品的展示从属于“一种实际过程中的动态展示”"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "展会举办开幕式的同时，芝加哥的新\"科学与工业博物馆\"开馆，强化了这一目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "这次展会举办开幕式的同时，芝加哥的新“科学与工业博物馆”开馆，强化了这一目的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其参观总人数",
+     "state": "not_found",
+     "scope": "参观总人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1933年至1934年在芝加哥举办的“世纪进程展”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是大萧条时期以科学工业叙事提振公众信心的展览。",
+   "questions": "参观总人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-world-fairs-science-industry-theme-ch28",
+   "title": "两次世博会的\"科学—工业改善生活\"主题",
+   "description": "芝加哥与纽约世博会共享科学和工业帮助创造更美好生活的主题，但纽约更露骨地把美国公司资本主义作为手段。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "两次展会共享的主题是科学和工业在帮助人们创造更美好生活中所起的作用；芝加哥展会表达更明确，希望展现基础科学的发现如何转变成能改善人的生活的富有成效的公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "这两次展会共享的主题是科学和工业在帮助人们创造更美好生活中所起的作用"
+      },
+      {
+       "block": "S0337",
+       "quote": "通过这种方式，他们希望展现基础科学的发现如何转变成能改善人的生活的富有成效的公司"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "纽约世博会组织者同样理想主义地提出促进人类进步，但更露骨地提出美国公司资本主义是手段；比芝加哥招募更多公司，把强烈商业气息添加到描述美国精彩未来的高尚辞藻中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "纽约世博会的组织者同样充满理想主义地提出他们的目的是促进人类进步，但他们更露骨地提出美国公司资本主义是实现这个目的的手段"
+      },
+      {
+       "block": "S0338",
+       "quote": "纽约世博会比芝加哥世博会招募了更多的公司，因而将强烈的商业气息添加到描述美国精彩未来的高尚的辞藻中"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "联邦艺术项目提出的失业、种族、文化掠夺等问题与两次世博会的想法相差很远",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "联邦艺术项目提出的失业、种族、文化掠夺等问题，与20世纪30年代两次重要的世博会的想法相差很远"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该主题的正式宣言文本",
+     "state": "not_found",
+     "scope": "正式宣言文本未见于本章",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "这两次展会共享的主题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示新政公共艺术与世博会商业乐观之间的落差。",
+   "questions": "正式宣言需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "exhibition_body",
+   "role": "context",
+   "id": "institution-century-of-progress-board-ch28",
+   "title": "\"世纪进程展\"建设委员会",
+   "description": "负责整体设计策略的委员会，由多位著名建筑师组成，决定沿湖畔采用现代风格与多彩建筑主题。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "\"世纪进程展\"建设委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "负责整体设计策略的建设委员会中包括一些美国最著名的建筑师"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "哈维·威利·科贝特、雷蒙德·胡德（纽约）；保罗·菲利普·克瑞特（费城）；约翰·霍拉伯德、路易斯·斯基德莫尔（芝加哥）；诺曼·贝尔·盖迪斯（灯光顾问）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "来自纽约的哈维·威利·科贝特（Harvey Wiley Corbett）和雷蒙德·胡德（Raymond Hood），费城的保罗·菲利普·克瑞特（Paul Phillipe Cret）和芝加哥的约翰·霍拉伯德（John Holabird）和路易斯·斯基德莫尔（Louis Skidmore）"
+      },
+      {
+       "block": "S0339",
+       "quote": "诺曼·贝尔·盖迪斯担任了这个委员会的灯光顾问"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "负责整体设计策略；同意沿城市湖畔建造的展厅建筑采用现代风格，但不采纳盖迪斯的建议，决定与1893年芝加哥博览会\"白城\"形成对比，采用多彩建筑主题；盖迪斯另提出旋转\"空中餐厅\"与水下\"水族餐厅\"构思",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "经过深思熟虑，委员会同意沿城市湖畔建造的展厅建筑采用现代风格，但他们并没有采纳贝尔·盖迪斯的建议"
+      },
+      {
+       "block": "S0340",
+       "quote": "他们决定与1893年芝加哥博览会的“白城”形成对比，采用了多彩的建筑主题"
+      },
+      {
+       "block": "S0339",
+       "quote": "并且后来为展览提出了一些大胆的建筑构思，其中包括建在高楼上的旋转的“空中餐厅”和建在水下堤坝内的“水族餐厅”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整成员名单",
+     "state": "not_found",
+     "scope": "完整成员名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "负责整体设计策略的建设委员会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现建筑师主导、工业设计师仅任顾问的芝加哥模式。",
+   "questions": "完整成员名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-century-of-progress-color-scheme-ch28",
+   "title": "\"世纪进程展\"多彩建筑主题",
+   "description": "为与1893年\"白城\"形成对比，由色彩协调总监约瑟夫·厄本选择23种颜色统一展馆，营造节日氛围。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "为与1893年芝加哥博览会\"白城\"形成对比，委员会采用多彩的建筑主题，由色彩协调总监约瑟夫·厄本选择23种颜色统一整个展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "他们决定与1893年芝加哥博览会的“白城”形成对比，采用了多彩的建筑主题"
+      },
+      {
+       "block": "S0340",
+       "quote": "声名显赫的舞台设计师约瑟夫·厄本被任命为色彩协调总监，他选择了23种颜色统一整个展馆"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "其中3或4种被用于大多数建筑，营造一种万花筒般的色彩效果，赋予展览一种节日氛围",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "其中3或4种被用于大多数建筑，营造了一种万花筒般的色彩效果，赋予展览一种节日氛围"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整色卡",
+     "state": "not_found",
+     "scope": "完整色卡未见于本章",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "采用了多彩的建筑主题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以舞台设计的色彩统筹塑造了博览会的整体视觉。",
+   "questions": "完整色卡需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-new-york-worlds-fair-1939-ch28",
+   "title": "1939—1940 纽约世博会（\"明日的世界展\"）",
+   "description": "原为纪念华盛顿就任150周年，设计委员会把主题转向\"建造明日世界\"，由工业设计师主导展区设计。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”，也叫作“明日的世界展”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1939年至1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”，也叫作“明日的世界展”"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约城外的昆斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "组织者最初想向乔治·华盛顿就任美国第一任总统150周年致敬，但设计委员会将重点移向未来，把主题定为\"建造明日世界\"；工业设计师承担了芝加哥建筑师所起的决定性作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0351",
+       "quote": "最初，纽约世博会的组织者想要向乔治·华盛顿就任美国第一任总统150周年致敬"
+      },
+      {
+       "block": "S0351",
+       "quote": "将重点移向未来，把主题定为“建造明日世界”"
+      },
+      {
+       "block": "S0351",
+       "quote": "如果说建筑师在“世纪成就展”的外观和内容上起到了决定性的作用，那么纽约世博会则由工业设计师承担了这样的职能"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "工业设计师创作大量公司展示并设计制造、销售、运输、传播和食品等主题区的核心展区；但第二年博览会的财务困难和欧洲与亚洲的战争破坏了提升国家精神的目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0351",
+       "quote": "他们不仅创作了大量的公司展示，而且还设计了大多数主题区的核心展区"
+      },
+      {
+       "block": "S0351",
+       "quote": "这些展区包括制造、销售、运输、传播和食品"
+      },
+      {
+       "block": "S0369",
+       "quote": "然而，第二年博览会的财务困难和欧洲与亚洲的战争破坏了这一目的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其参观总人数",
+     "state": "not_found",
+     "scope": "参观总人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是工业设计师取代建筑师主导博览会的转折点。",
+   "questions": "参观总人数需另查。"
+  }
+ ]
+}

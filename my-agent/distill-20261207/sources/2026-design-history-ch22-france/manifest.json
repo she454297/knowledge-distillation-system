@@ -1,0 +1,36 @@
+{
+ "doc_id": "2026-design-history-ch22-france",
+ "doc_type": "book-chapter",
+ "title": "第二十二章 法国（1918—1939）",
+ "citation": "维克多·马格林. 《世界设计史》第 2 卷：一战至二战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 097–130.",
+ "citation_status": "complete",
+ "citation_note": "章页取自 registry/books.yaml（纸质目录页），与 `pipeline.py cite` 同源。",
+ "source_file": "MinerU_markdown_202612020100166_cdc28c8f.md",
+ "source_batch": "2026-12-04 upload F/18",
+ "raw_sha1": "43207a0a3af7",
+ "chars": 41017,
+ "blocks": 217,
+ "ingested": "2026-12-04",
+ "coverage_notes": [
+  {
+   "block": "S0050",
+   "decision": "不建卡",
+   "reason": "节标题（「艺术家 - 装饰家协会和现代艺术联盟」）。该节内容已由 institution-sad-ch22、institution-uam-ch22、idea-david-luxury-defense-ch22 等卡承接。"
+  },
+  {
+   "block": "S0080",
+   "decision": "不建卡",
+   "reason": "图 22.11 图注（马塞尔·普尔图，标致“日食 401”，1934 年）。该车本体已由 work-peugeot-eclipse-401-ch22 建卡，图注仅重复作者、车型与年份。"
+  },
+  {
+   "block": "S0175",
+   "decision": "不建卡",
+   "reason": "文献综述块：法国现代设计通史、装饰艺术风格、风格派与纯粹主义、达达、单个设计师专著及 1925／1937 展览研究。属史学史评述，不作为本章设计知识元；其存在已在各卡 research_boundary 中体现。"
+  },
+  {
+   "block": "S0176",
+   "decision": "不建卡",
+   "reason": "文献综述块：装饰艺术平面设计通论与卡桑德拉、柯林、布罗多维奇等个案研究。属史学史评述，不建卡。"
+  }
+ ]
+}

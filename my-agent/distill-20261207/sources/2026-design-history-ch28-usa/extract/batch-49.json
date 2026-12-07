@@ -1,0 +1,70 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-49",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-horizons-streamlined-models-ch28",
+   "title": "《地平线》中的流线型模型",
+   "description": "盖迪斯与员工制作的流线型火车、飞机、汽车、游艇和建筑模型，其中火车模型说服铁路改用流线型设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "《地平线》加入了他和员工制作的流线型火车、飞机、汽车、游艇以及建筑物模型照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "在《地平线》中，贝尔·盖迪斯加入了一些照片，是他和他的员工制作的流线型的火车、飞机、汽车、游艇以及建筑物模型。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "他的火车模型起到影响，说服铁路将传统蒸汽机车和方形客车改为流线型设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "其中，他的火车模型起到影响，说服铁路将以往使用的传统蒸汽机车和方形的客车改为流线型设计"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "流线型模型都指向先进技术的未来，所呈现的形式在以往历史上并无参考",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "《地平线》中的流线型模型都指向先进技术的未来，它们所呈现的形式在以往历史上并无参考。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这些模型的制作材料",
+     "state": "not_found",
+     "scope": "制作材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "是他和他的员工制作的流线型的火车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把公众注意力从旧时代转移到技术未来。",
+   "questions": "制作材料需另查。"
+  }
+ ]
+}

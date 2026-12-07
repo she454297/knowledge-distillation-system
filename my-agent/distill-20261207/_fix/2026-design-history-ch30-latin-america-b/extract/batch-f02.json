@@ -1,0 +1,178 @@
+{
+ "doc_id": "2026-design-history-ch30-latin-america-b",
+ "batch": "batch-f02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "pub-don-quijote-ch30",
+   "title": "《唐吉诃德》",
+   "description": "1880年布宜诺斯艾利斯正式成为首都后，在新首都出版的第一本插图杂志，1884年创刊、出至1905年；在法国政治讽刺漫画与英国《庞奇》的幽默写作、插图基础上，与后续刊物共同建立本国的政治文化新闻传统。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《唐吉诃德》（Don Quijote）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在新首都出版的第一本插图杂志是《唐吉诃德》（Don Quijote），该刊从1884年诞生一直出版到1905年。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "插图杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在新首都出版的第一本插图杂志是《唐吉诃德》（Don Quijote），该刊从1884年诞生一直出版到1905年。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1884—1905",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在新首都出版的第一本插图杂志是《唐吉诃德》（Don Quijote），该刊从1884年诞生一直出版到1905年。"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "布宜诺斯艾利斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "虽然布宜诺斯艾利斯作为一个省会城市拥有悠久的历史，但1880年它才正式成为阿根廷的首都，这也成为促进这座城市文化生活的一个因素。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "政治讽刺漫画与幽默写作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在法国政治讽刺和漫画的丰富遗产、英国《庞奇》（Punch）的幽默写作和插图的基础上，《唐吉诃德》和之后的插图杂志创造了自己的政治文化新闻传统。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在新首都出版的第一本插图杂志是《唐吉诃德》（Don Quijote），该刊从1884年诞生一直出版到1905年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "法国讽刺画与英国《庞奇》是其直接范本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "inst-claridad-publishing-ch30",
+   "title": "明晰出版社（Editorial Claridad）",
+   "description": "1922年由倾向社会主义的西班牙移民安东尼奥·萨莫拉创办；首举是出版平价小书丛书《思想家》，收阿根廷与外国社会进步作家译作，1924年停刊后继续出小说与非小说，起初委托外部印刷，最终自购莱诺铸排机自行排印与设计。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "明晰出版社（Editorial Claridad）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "明晰出版社是由爱好社会主义的西班牙移民安东尼奥·萨莫拉（Antonio Zamora, 1896—1976）于1922年创办的。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1922年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "明晰出版社是由爱好社会主义的西班牙移民安东尼奥·萨莫拉（Antonio Zamora, 1896—1976）于1922年创办的。"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "安东尼奥·萨莫拉（Antonio Zamora, 1896—1976）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "明晰出版社是由爱好社会主义的西班牙移民安东尼奥·萨莫拉（Antonio Zamora, 1896—1976）于1922年创办的。"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "《思想家》平价译丛，以及此后的小说与非小说书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "该社的首次冒险尝试，是出版一系列的平价小书《思想家》（Los Pensadores），一套阿根廷和外国社会进步作家的著作译丛。"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "自购莱诺铸排机，得以自行排字、印刷与设计书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "起初他依靠外界的印刷公司，但最终自己购买了莱诺铸排机（linotype machine），得以自行打印并设计书籍。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "明晰出版社是由爱好社会主义的西班牙移民安东尼奥·萨莫拉（Antonio Zamora, 1896—1976）于1922年创办的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从委托印刷转向自有排印，是拉美左翼出版自主化的技术前提。",
+   "questions": ""
+  }
+ ]
+}

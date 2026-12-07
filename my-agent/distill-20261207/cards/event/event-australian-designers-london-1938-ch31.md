@@ -1,0 +1,54 @@
+---
+id: event-australian-designers-london-1938-ch31
+title: "伦敦澳大利亚商业艺术展"
+type: event
+sub_type: exhibition
+role: subject
+sources:
+  - doc_id: 2026-design-history-ch31-commonwealth
+    citation: "维克多·马格林. 《世界设计史》第 2 卷：一战至二战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 621–692."
+    location: "块 S0262（第 554 行）"
+    original_quote: "1938年中，柯林斯夫妇和阿利斯泰尔·莫里森在伦敦的伦德·汉弗莱斯画廊（Lund Humphries galleries）举办了自己的商业艺术展览。"
+evidence_status: source_backed
+confidence: low
+created: "2026-12-06"
+updated: "2026-12-06"
+---
+
+## 描述
+
+1938年柯林斯夫妇与阿利斯泰尔·莫里森在伦敦伦德·汉弗莱斯画廊办商业艺术展，获E.麦克奈特·考夫高度赞扬，认为作品展现澳大利亚更智慧的一面；展览由戈登·安德鲁斯撮合。
+
+## 核心内容
+
+| 字段 | 值 | 值状态 | 证据 |
+|---|---|---|---|
+| `event_type` | 1938年中，柯林斯夫妇和阿利斯泰尔·莫里森在伦敦的伦德·汉弗莱斯画廊（Lund Humphries galleries）举办了自己的商业艺术展览。 | stated | [S0262]「1938年中，柯林斯夫妇和阿利斯泰尔·莫里森在伦敦的伦德·汉弗莱斯画廊（Lund Humphries galleries）举办了自己的商业艺术展览。」 |
+| `date_range` | 该展览得到了著名的美国平面设计师、后来在伦敦工作的E.麦克奈特·考夫（E.McKnight Kauffer）的高度赞扬。 | stated | [S0262]「该展览得到了著名的美国平面设计师、后来在伦敦工作的E.麦克奈特·考夫（E.McKnight Kauffer）的高度赞扬。」 |
+| `process` | 本章未记事件过程 | not_found | scope: 本章相关块；[S0262]「1938年中，柯林斯夫妇和阿利斯泰尔·莫里森在伦敦的伦德·汉弗莱斯画廊（Lund Humphries galleries）举办了自己的商业艺术展览。」 |
+| `research_boundary` | 本章未记该项的完整信息 | not_found | scope: 本章该主题相关块；[S0262]「1938年中，柯林斯夫妇和阿利斯泰尔·莫里森在伦敦的伦德·汉弗莱斯画廊（Lund Humphries galleries）举办了自己的商业艺术展览。」 |
+
+## 外部补足
+
+本批次无外部补足：卡内一切陈述均来自所引块，未引入块外知识。
+
+## 历史意义
+
+安德鲁斯1939年因战争威胁返澳。
+
+## 比较与研究问题
+
+本批次暂无可比较对象；待后续章节同主题卡建立后再问。
+
+## 关系
+
+| 谓词 | 目标 | 语境 | 证据 |
+|---|---|---|---|
+
+## 验证状态
+
+- 证据状态：source_backed（由 must 字段派生，非自评）
+- 引用块：块 S0262（第 554 行）；逐字引文 4 条，均通过块内比对
+- 必填落实：2/4（仅计 verified/stated，推定不计）
+- 未解决：process、research_boundary
+- 核对范围：仅本批次所引块内文字；未做外部核对，未核对外部数据库

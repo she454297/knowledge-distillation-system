@@ -1,0 +1,2805 @@
+{
+ "doc_id": "2026-design-history-ch18-avant-garde",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-cabaret-voltaire-ch18",
+   "title": "伏尔泰酒馆（Cabaret Voltaire，苏黎世，1916）",
+   "description": "一战期间瑞士中立，成为反战艺术家与作家的避难所；亨宁 1916 年在苏黎世创立伏尔泰酒馆，以舞者、音乐家与诗人的挑衅性表演为形式，鲍尔的语音诗亦在此朗诵。其活动被鲍尔描述为对现行社会秩序的抵制。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Cabaret Voltaire（伏尔泰酒馆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "苏黎世（瑞士）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "瑞士是一个中立的国家，因而成为反对这场战争的欧洲各地的艺术家和作家的避难所"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "艾美·亨宁；雨果·鲍尔（搭档）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "歌舞表演：舞蹈、音乐、语音诗朗诵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "在那里，他们有新的挑衅表演，包括舞者、音乐家和诗人"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "雨果·鲍尔（语音诗）；特里斯坦·扎拉等后来者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "这吸引了其他人到伏尔泰酒馆，包括特里斯坦·扎拉（Tristan Tzara, 1896—1963年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其经营时长与节目单",
+     "state": "not_found",
+     "scope": "经营时长与节目单本章无据",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "达达不是从画室开始的，而是从一间酒馆的舞台开始的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-ball-ch18",
+   "title": "雨果·鲍尔",
+   "description": "1886—1927 年，德国作家，伏尔泰酒馆创办者之一（与亨宁）；创作由无意义音节组成的\"语音诗\"，有时穿着烦琐的圆柱形纸板服装朗诵；把歌舞表演视为对现行社会秩序的抵制，称\"我们的歌舞表演是一种姿态\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hugo Ball, 1886—1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "雨果·鲍 尔(Hugo Ball, 1886—1927年)"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "雨果·鲍 尔(Hugo Ball, 1886—1927年)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "作家；酒馆创办者；语音诗作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "鲍尔创作了语音诗（phonetic poem），由无意义音节组成"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "语音诗（在伏尔泰酒馆朗诵）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "他有时在一个烦琐的圆柱形纸板服装上朗诵"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "艾美·亨宁（搭档，共同创办伏尔泰酒馆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "关于歌舞表演的自我陈述（本章未记篇名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "“我们的歌舞表演是一种姿态，”他写道"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后期转向天主教与日记著作",
+     "state": "not_found",
+     "scope": "后期经历本章无据",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "雨果·鲍 尔(Hugo Ball, 1886—1927年)"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "语音诗的真正主张是：意义可以暂时被拿掉，声音留下来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-hennings-ch18",
+   "title": "艾美·亨宁",
+   "description": "1885—1948 年，德国演员与作家，鲍尔的搭档，1916 年在苏黎世创立伏尔泰酒馆；其表演包含舞蹈、音乐与诗歌，构成酒馆挑衅性节目的基础。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Emmy Hennings, 1885—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "艾美·亨宁（Emmy Hennings, 1885—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "艾美·亨宁（Emmy Hennings, 1885—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "演员；作家；酒馆创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伏尔泰酒馆的演出节目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "在那里，他们有新的挑衅表演，包括舞者、音乐家和诗人"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "雨果·鲍尔（搭档）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "和他的搭档艾美·亨宁"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其个人创作与演出曲目",
+     "state": "not_found",
+     "scope": "个人创作本章无据",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "亨宁在1916年创立了伏尔泰酒馆"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "酒馆是她创办的，但史书常只记住搭档的名字——这条差异本身值得记录。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-dada-ch18",
+   "title": "达达（苏黎世，1916—1919；后及柏林、巴黎、纽约）",
+   "description": "1916—1919 年活跃于苏黎世的艺术运动，源于伏尔泰酒馆的表演与出版；发起者包括扎拉、简科、胡森贝克、里希特、爱坡。\"达达\"一词在法语中为儿童对\"木马\"的称谓，从词典中随机抽取；与其他先锋派不同，它未定义明确纲领，创立者分途发展：1918 年起在柏林转向明显政治行动，1919 年后在巴黎走向美学终端。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "艺术运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "这些都是达达运动的主要发起人"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1916—1919 年（苏黎世阶段）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "这场运动从1916年到1919年活跃在苏黎世"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "苏黎世；柏林；巴黎；纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "其一是从1918年开始在柏林开展明显的政治行动；另一个发展方向是在1919年后，在巴黎向美学的终端这个方向发展"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "无统一纲领；以表演、同时诗、拼贴与杂志为手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "“达达”没有明确定义该组织的纲领"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "扎拉；简科；胡森贝克；里希特；爱坡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "包括特里斯坦·扎拉（Tristan Tzara, 1896—1963年），来自罗马尼亚的马塞尔·简科（MarcelJanco, 1895—1985年），理查德·胡森贝克（Richard Huelsenbeck, 1892—1974年）"
+      }
+     ]
+    },
+    {
+     "key": "formations",
+     "value": "伏尔泰酒馆；《伏尔泰酒馆》；《达达》杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期"
+      }
+     ]
+    },
+    {
+     "key": "naming_history",
+     "value": "\"达达\"自词典随机抽取，法语中为儿童对木马的称谓",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "“达达”（dada）这一术语，在法国是儿童对“木马”（hobby horse）的称谓，是从词典中随机抽取的"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "1918 年后分途：柏林政治化，巴黎美学化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "其一是从1918年开始在柏林开展明显的政治行动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其名称发现者的确切身份",
+     "state": "not_found",
+     "scope": "命名者身份本章无据",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "虽然现在还不确定谁发现了它"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "达达不是一种风格，而是一种\"拒绝给出纲领\"的组织方式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-dada-name-ch18",
+   "title": "\"达达\"（dada）",
+   "description": "在法语中为儿童对\"木马\"（hobby horse）的称谓，系从词典中随机抽取，发现者已不可确定；与其他先锋派名称不同，它不界定任何纲领，因此成为\"反定义\"的自我命名。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "dada",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "“达达”（dada）这一术语，在法国是儿童对“木马”（hobby horse）的称谓，是从词典中随机抽取的"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "\"达达\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "“达达”（dada）这一术语"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念（运动自称）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "在法国是儿童对“木马”（hobby horse）的称谓"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "随机取自词典的词，不承载纲领性含义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "是从词典中随机抽取的"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "仅指该运动的自称；本章明确指出它不定义组织纲领",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "“达达”没有明确定义该组织的纲领"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "1916 年，苏黎世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "这场运动从1916年到1919年活跃在苏黎世"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记谁最先发现该词",
+     "state": "not_found",
+     "scope": "命名者本章无据",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "虽然现在还不确定谁发现了它"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个随机词成为运动之名，等于宣布：命名本身不必有意义。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-cabaret-voltaire-ch18",
+   "title": "《伏尔泰酒馆》（1916，仅一期）",
+   "description": "苏黎世达达的第一份出版物，仅发行一期；特点是强烈的红色封面与一个由汉斯·爱坡印在金箔上的小木刻；其最具创新性的贡献是刊出胡森贝克、简科与扎拉的\"同时诗\"《海军上将寻找出租的房子》，排版虽普通，但布局描绘三位诗人的独立声音并令人想起乐谱。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Cabaret Voltaire（《伏尔泰酒馆》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "运动刊物（单期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "本章未记编者（撰稿含胡森贝克、简科、扎拉）",
+     "state": "inferred",
+     "basis": "编者姓名本章未明记",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "其出版的理查德·胡森贝克、马塞 尔·简科和特里斯坦·扎拉的“同时诗”"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1916 年（仅一期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）"
+      },
+      {
+       "block": "S0225",
+       "quote": "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "红色封面；爱坡在金箔上的小木刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "它的特点是一个强烈的红色封面和一个由汉斯·爱坡印在金箔上的小木刻"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "同时诗《海军上将寻找出租的房子》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "题为“海军上将寻找出租的房子”（L'Amiral cherche une maison à louer）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其印数与发行范围",
+     "state": "not_found",
+     "scope": "印数与发行本章无据",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "仅发行了一期"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一期就够：达达的第一份刊物把\"同时诗\"变成可传播的版面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-simultaneous-poem-ch18",
+   "title": "同时诗（poème simultanée）",
+   "description": "由胡森贝克、简科与扎拉在《伏尔泰酒馆》上发表的诗歌形式：排版本身普通，但布局同时呈现三位诗人各自独立的声音，使页面读起来像一份乐谱——多个声部并行而非依次。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "多个声部在同一页面上并行呈现，阅读被组织成\"合奏\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "这首诗的排版是普通的，但其布局描绘了三位诗人的独立的声音，并回忆起了一个乐谱"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "理查德·胡森贝克；马塞尔·简科；特里斯坦·扎拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "其出版的理查德·胡森贝克、马塞 尔·简科和特里斯坦·扎拉的“同时诗”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《海军上将寻找出租的房子》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "题为“海军上将寻找出租的房子”（L'Amiral cherche une maison à louer）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与未来主义的\"自由之词\"同属版面实验，但目标由噪音转向复调",
+     "state": "inferred",
+     "basis": "本章未直接比较两者",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞 尔·简科和特里斯坦·扎拉的“同时诗”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其演出方式与声响效果",
+     "state": "inferred",
+     "basis": "演出方式本章未记",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "并回忆起了一个乐谱"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把页面当总谱，是达达对版面最实在的贡献：它规定了\"同时\"如何被读。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-dada-journal-ch18",
+   "title": "《达达》（1917—1919，共 7 期）",
+   "description": "苏黎世达达团体的第二份期刊，1917 年首刊，至 1919 年共出 7 期；前两期外形如传统文学评论，自扎拉接任编辑后第三期引入更具戏剧性的格式，其\"达达宣言\"于 1918 年发表于第三期，以最普通的方式表达达达主义——对现状的否定与对资产阶级的批判。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Dada（《达达》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "这个团体的第二份期刊, 直接命名为《达达》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "运动期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "这个团体的第二份期刊, 直接命名为《达达》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "特里斯坦·扎拉（第三期起接任编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1917 年首刊，至 1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "最早发行于 1917 年, 截至 1919 年持续办了 7 期"
+      }
+     ]
+    },
+    {
+     "key": "editions",
+     "value": "共 7 期；前两期如传统文学评论，第三期起改版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "截至 1919 年持续办了 7 期"
+      },
+      {
+       "block": "S0226",
+       "quote": "前两期看起来像传统的文学评论"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "扎拉《达达宣言》（1918，第三期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "他的 “达达宣言” 于 1918 年发表在第三期"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "以最普通的方式表达达达主义：否定现状、批判资产阶级",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "以最为普通的方式表达达达主义, 作为对现状的否定和对资产阶级的批判"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其各期印数与发行量",
+     "state": "not_found",
+     "scope": "印数与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "持续办了 7 期"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从文学评论到\"戏剧性格式\"，改版本身就是宣言。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-tzara-ch18",
+   "title": "特里斯坦·扎拉",
+   "description": "1896—1963 年，罗马尼亚出身，达达主要发起人之一；1917 年起接编《达达》，第三期起引入戏剧性格式并渐成运动主要发言人；1918 年在第三期发表\"达达宣言\"；封面选用红色大型哥特式粗体字，与笛卡尔引语并列、对角横过封面；1919 年迁巴黎后其出版设计反被皮比亚《391》的排版所塑造。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Tristan Tzara, 1896—1963 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "特里斯坦·扎拉（Tristan Tzara, 1896—1963年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1963 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "特里斯坦·扎拉（Tristan Tzara, 1896—1963年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；期刊编辑；运动发言人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "他逐渐成为该组织的主要发言人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"达达宣言\"（1918）；《达达》第 3 期封面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "他的 “达达宣言” 于 1918 年发表在第三期"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "简科、爱坡、胡森贝克（苏黎世达达）；皮比亚（影响其排版）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其改版仿效《爆炸》封面而更具戏剧性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "可能已经成为扎拉重新设计达达的先例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后期超现实主义活动",
+     "state": "not_found",
+     "scope": "后期活动本章无据",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "1919年，扎拉搬到巴黎后"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他接手一本文学评论，把它改成了一场演出。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-dada-3-cover-ch18",
+   "title": "《达达》第 3 期封面（1918）",
+   "description": "扎拉设计的封面：为刊名选择红色而非黑色的大型哥特式粗体字，与法国理性主义哲学家笛卡尔的引语并列，字组对角横过封面并与标题重叠；另含一枚简科所作小木刻，风格与前两期封面相近。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "期刊封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "图 18.20: 特里斯坦·扎拉，《达达》，第 3 期，封面，1918 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "特里斯坦·扎拉；马塞尔·简科（木刻）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "还包括一个马塞尔·简科制作的小木刻"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "《达达》，第 3 期，封面，1918 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铅字印刷封面与木刻（本章未记印数）",
+     "state": "inferred",
+     "basis": "印数与纸张本章未记",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "他为杂志的标题选择了红色而不是黑色的大型哥特式粗体字"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以红色哥特粗体与笛卡尔引语并置、对角叠压，制造观念冲突",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "将它们与法国理性主义哲学家笛卡尔的引语并列，它们对角地横过封面并与标题重叠（图18.20）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记第 3 期封面，未记前两期封面细节",
+     "state": "not_found",
+     "scope": "前两期封面本章无据",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "与简科为前两个杂志封面制作相类似"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记笛卡尔引语的具体文句",
+     "state": "not_found",
+     "scope": "引语文句本章无据",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "将它们与法国理性主义哲学家笛卡尔的引语并列"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把理性主义的祖师爷与红色哥特字排在一起——这是排版层面的挖苦。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-janco-ch18",
+   "title": "马塞尔·简科",
+   "description": "1895—1985 年，罗马尼亚出身，达达主要发起人之一；与爱坡一起为达达出版物与苏黎世事件制作大部分图像；1916 年为扎拉小说《安替比林先生的第一次天体冒险》设计封面，全用大写字母、由插图切出木刻、字母前后倾斜在不稳定平衡中；1917 年为克里美术馆首次达达展作海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marcel Janco, 1895—1985 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "来自罗马尼亚的马塞尔·简科（MarcelJanco, 1895—1985年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1895—1985 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "马塞尔·简科（MarcelJanco, 1895—1985年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；木刻与封面设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "马塞尔·简科以及汉斯·爱坡为达达出版物和苏黎世的事件制作了大部分图片"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《安替比林先生的第一次天体冒险》封面（1916）；首次达达展海报（1917）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "更使人感兴趣的是他为1916年的扎拉的小说设计的封面"
+      },
+      {
+       "block": "S0234",
+       "quote": "简科为1917年在克里美术馆（Galerie Corray）举办的首次达达展览的海报"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "汉斯·爱坡（共同制作图像）；特里斯坦·扎拉（出版合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "马塞尔·简科以及汉斯·爱坡为达达出版物和苏黎世的事件制作了大部分图片"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其木刻把字母置于不稳定平衡，制造与达达一致的不规则感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "这些字母向前和向后倾斜，在假想的线条上不稳定地平衡着，创造出与达达美学一致的不规则感"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后来的建筑与教学",
+     "state": "not_found",
+     "scope": "后期经历本章无据",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "马塞尔·简科"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的木刻故意让字母\"站不稳\"——不稳即立场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-janco-antipyrine-cover-ch18",
+   "title": "《安替比林先生的第一次天体冒险》封面（1916）",
+   "description": "简科为扎拉小说所作封面：黑色印在灰色地面上，封面完全由大写字母组成，木刻自小说插图中切出；字母向前与向后倾斜，在假想线条上不稳定地平衡，制造与达达美学一致的不规则感。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "书籍封面（木刻）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "更使人感兴趣的是他为1916年的扎拉的小说设计的封面"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·简科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "马塞尔·简科"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "他为1916年的扎拉的小说设计的封面"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "黑墨印于灰色地面，木刻版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "黑色印在灰色的地面上，盖子完全由大写字母组成，简科从小说的插图中切出木材"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以倾斜与不稳定平衡的字母制造不规则感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "在假想的线条上不稳定地平衡着，创造出与达达美学一致的不规则感"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记印数与开本",
+     "state": "not_found",
+     "scope": "印数与开本本章无据",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "《安替比林先生的第一次天体冒险》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书出版者",
+     "state": "not_found",
+     "scope": "出版者本章无据",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "为1916年的扎拉的小说设计的封面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "封面全是大写字母，却不打算被顺畅地读——这是对\"可读性\"的主动放弃。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-arp-ch18",
+   "title": "汉斯（让）·爱坡",
+   "description": "1887—1966 年，法国出身，达达主要发起人之一；与简科共同为达达出版物与苏黎世事件制作大部分图像；在《伏尔泰酒馆》封面于金箔上印小木刻；其图像观仍受表现主义（特别是康定斯基）影响，把图像视为情感而非理性的声明。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans（Jean）Arp, 1887—1966 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "来自法国的汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1966 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；木刻与拼贴作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "马塞尔·简科以及汉斯·爱坡为达达出版物和苏黎世的事件制作了大部分图片"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《伏尔泰酒馆》封面金箔木刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "一个由汉斯·爱坡印在金箔上的小木刻"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "马塞尔·简科（图像合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "马塞尔·简科以及汉斯·爱坡为达达出版物和苏黎世的事件制作了大部分图片"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其图像观受表现主义、尤其康定斯基影响，视图像为情感声明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "在苏黎世，简科和爱坡都受到了表现主义者 特别是康定斯基的影响，仍然将图像视为情感而不是理性的声明"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后来的浮雕与拼贴作品",
+     "state": "not_found",
+     "scope": "后期作品本章无据",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "达达里最\"不达达\"的一位：他仍相信图像可以表达情感。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-dada-exhibition-1917-ch18",
+   "title": "首次达达展览（克里美术馆，苏黎世，1917）",
+   "description": "1917 年在苏黎世克里美术馆（Galerie Corray）举办的首次达达展览；简科为其海报制作木刻，从一块木头上刻出文字主体，并以反复出现的\"dada\"一词环绕形成装饰性边界。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "群展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "简科为1917年在克里美术馆（Galerie Corray）举办的首次达达展览的海报"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1917 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "简科为1917年在克里美术馆（Galerie Corray）举办的首次达达展览的海报"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "苏黎世，克里美术馆（Galerie Corray）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "在克里美术馆（Galerie Corray）举办的首次达达展览"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "马塞尔·简科（海报）等达达成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "简科为1917年在克里美术馆（Galerie Corray）举办的首次达达展览的海报，制作了类似的木刻设计"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以木刻海报统一视觉识别：文字主体加\"dada\"重复边框",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "他从一块木头上雕刻出文字的主体，并用“dada”这个词包围着，一直不断地重复，以形成一个装饰性的边界"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展品清单与观众",
+     "state": "not_found",
+     "scope": "展品与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "首次达达展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一次以\"达达\"为名的展览，先有一张海报，再有一个流派。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-huelsenbeck-ch18",
+   "title": "理查德·胡森贝克",
+   "description": "1892—1974 年，德国出身，达达主要发起人之一；参与《伏尔泰酒馆》上的\"同时诗\"；1918 年返回柏林，成为柏林达达政治化一路的代表人物。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Huelsenbeck, 1892—1974 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "理查德·胡森贝克（Richard Huelsenbeck, 1892—1974年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1974 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "理查德·胡森贝克（Richard Huelsenbeck, 1892—1974年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "作家；运动组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "其出版的理查德·胡森贝克、马塞 尔·简科和特里斯坦·扎拉的“同时诗”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "同时诗《海军上将寻找出租的房子》（合写）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "题为“海军上将寻找出租的房子”（L'Amiral cherche une maison à louer）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "扎拉；简科（苏黎世达达）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "这些都是达达运动的主要发起人"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "返柏林（在苏黎世达达结束前一年），与柏林达达的政治化方向相关",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "前一年，胡森贝克回到柏林"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在柏林的具体活动",
+     "state": "inferred",
+     "basis": "柏林时期活动本章未详",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "胡森贝克回到柏林"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把达达从酒馆带回柏林，也把它从诗变成了政治。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-dada-berlin-paris-ch18",
+   "title": "达达的两条去向：柏林的政治化与巴黎的美学化",
+   "description": "达达未定义纲领，创立者朝不同方向发展：一路自 1918 年起在柏林开展明显的政治行动；另一路在 1919 年后于巴黎朝\"美学的终端\"发展。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "同一运动的两个出口：政治行动与美学终结，二者并行而非替代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "其一是从1918年开始在柏林开展明显的政治行动；另一个发展方向是在1919年后，在巴黎向美学的终端这个方向发展"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "因无统一纲领，分途在运动内部即为合法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "“达达”没有明确定义该组织的纲领"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "柏林达达的政治行动；巴黎达达的出版与展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "在巴黎向美学的终端这个方向发展"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"美学的终端\"论巴黎一路，含判断意味",
+     "state": "inferred",
+     "basis": "\"终端\"一词出自本章叙述者",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "在巴黎向美学的终端这个方向发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记柏林达达的具体事件与参与者名单",
+     "state": "not_found",
+     "scope": "柏林事件与人名本章无据",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "在柏林开展明显的政治行动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个自称没有纲领的运动，最后给出了两种纲领——这是它最诚实的部分。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-armory-show-1913-ch18",
+   "title": "军械库展览（纽约，1913）",
+   "description": "国际现代艺术展览会（International Exhibition of Modern Art），又称军械库展览，1913 年在纽约开幕；杜尚《下楼梯的裸女》在此引起哗然。该画描绘不同运动阶段的机械人物走下楼梯，并像 1910—1911 年最复杂的立体主义画面一样打破既有理解。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际现代艺术群展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1913 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "于1913年在纽约开幕"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "于1913年在纽约开幕"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "马塞尔·杜尚（《下楼梯的裸女》）等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》（Nude Descending a Staircase）引起了人们的一片哗然"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "美国首次大规模引入欧洲现代主义，观众对《下楼梯的裸女》反应激烈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "引起了人们的一片哗然"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "杜尚由此展开\"现成品\"系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "1913年，杜尚建造了他的第一个“现成品”（readymades）"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "对艺术普遍定义的挑战成为杜尚职业生涯的标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "这种对艺术的普遍定义的挑战成为杜尚职业生涯的标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参展人数与展品总数",
+     "state": "not_found",
+     "scope": "参展人数与展品数本章无据",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "又称军械库展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "美国的现代艺术史从一次\"哗然\"开始，而从不是从一次理解开始。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-duchamp-ch18",
+   "title": "马塞尔·杜尚",
+   "description": "1887—1968 年，法国艺术家。1913 年军械库展览以《下楼梯的裸女》引起哗然；同年制作第一个\"现成品\"；主张艺术可以是想法也可以是对象，把小便池提交展览被拒后以《盲人》杂志记录事件；改广告牌 Sapolin 为 Apolinère Enameled；1919 年给《蒙娜丽莎》明信片加山羊胡并题 L.H.O.O.Q.。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marcel Duchamp, 1887—1968 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1968 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "马塞尔·杜尚（Marcel Duchamp, 1887—1968年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；现成品作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "杜尚的语言表达的主要主张是艺术可以是一个想法，也可以是一个对象"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《下楼梯的裸女》；《泉》（小便池）；Apolinère Enameled；L.H.O.O.Q.",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "弗朗西斯·皮比亚；阿尔弗雷德·斯蒂格利茨（纽约圈）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "与斯蒂格利茨合作的是墨西哥艺术家马里乌斯·代·萨亚斯"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其方法：把对象置于新语境，或稍作改动使其成为别的东西",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "一个对象或图像的意义可以简单地通过将它放在一个新的上下文中来进行改变"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其早期绘画训练与晚年活动",
+     "state": "not_found",
+     "scope": "训练与晚年本章无据",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "马塞尔·杜尚（Marcel Duchamp, 1887—1968年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他不是\"不画了\"，而是把\"选择\"提升为一种创作工序。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-readymade-ch18",
+   "title": "现成品（readymades）与\"艺术可以是想法\"",
+   "description": "杜尚的主张：艺术可以是一个想法，也可以是一个对象；艺术家不必亲手制作，只需宣布某物——甚至一个姿态——即是艺术。其手段的重要性在于：对象或图像的意义可通过换语境（如进入画廊）或轻微改动而被改变。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "宣布与移位即可构成艺术，制作技艺不再是必要条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "杜尚的语言表达的主要主张是艺术可以是一个想法，也可以是一个对象"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马塞尔·杜尚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "艺术家实际上不需要做任何事，但可以简单地宣布一件事，甚至是一种姿态"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1913 年，纽约／巴黎（第一个现成品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "1913年，杜尚建造了他的第一个“现成品”（readymades），日常生活的对象，如瓶架和安装在凳子上的自行车轮"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "意义可由语境或细微改动而改变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "一个对象或图像的意义可以简单地通过将它放在一个新的上下文中来进行改变"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "小便池；改造的 Sapolin 广告牌；《蒙娜丽莎》明信片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "杜尚改变了一个金属的法国广告标志，显示一个小女孩正在画一张床"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "后达达主义者与超现实主义者的拼贴与照片蒙太奇沿此方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "杜尚关于对象或图像的概念方法的重要性，在后达达主义（later Dadaists）和超现实主义者（Surrealists）的拼贴画和照片中体现得尤为明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记\"现成品\"一词的确切提出时间",
+     "state": "inferred",
+     "basis": "术语提出时间本章未记",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "杜尚建造了他的第一个“现成品”（readymades）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条主张把设计史与艺术史的边界彻底搅乱：选择即设计。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-fountain-ch18",
+   "title": "《泉》（瓷质小便池，1917）",
+   "description": "杜尚提交给纽约独立艺术家协会展览的瓷质小便池，签署\"杂种狗\"，被展览拒绝；事件随后由艺术家在《盲人》杂志上完整记录，阿波利奈尔在巴黎收到文件后撰文支持，讨论艺术提升日常物品的能力。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "现成品（工业瓷质小便池）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "他向纽约独立艺术家协会（New York's Society of Independent Artists）组织的一个展览提交了一个瓷质小便池"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·杜尚（选择与署名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "小便池上，杜尚签署了“杂种狗”，但被拒绝了"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份（只记提交于纽约独立艺术家协会展览）",
+     "state": "inferred",
+     "basis": "年份本章未标",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "他向纽约独立艺术家协会（New York's Society of Independent Artists）组织的一个展览提交了一个瓷质小便池"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "瓷（工业制成品，本章未记厂牌）",
+     "state": "inferred",
+     "basis": "厂牌与型号本章未记",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "一个瓷质小便池"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "署名\"杂种狗\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "小便池上，杜尚签署了“杂种狗”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以被拒的方式把\"谁有权定义艺术\"推到极限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "将这一说法推到极限"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "原件下落本章未记（只记事件与记录）",
+     "state": "not_found",
+     "scope": "原件下落本章无据",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "小便池上，杜尚签署了“杂种狗”，但被拒绝了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其复制品与展陈史",
+     "state": "inferred",
+     "basis": "复制品本章未记",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "然而，艺术家在一本名为《盲人》（The Blind Man）的杂志上记录了整个事件"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "被拒绝才是作品的一部分——这件东西的意义在制度反应里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-blind-man-ch18",
+   "title": "《盲人》（The Blind Man）",
+   "description": "记录杜尚小便池被拒事件的杂志；艺术家通过刊物把一次展览拒绝转化为公共事件，使\"拒绝\"本身成为作品的一部分。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Blind Man（《盲人》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "艺术家在一本名为《盲人》（The Blind Man）的杂志上记录了整个事件"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "艺术小杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "在一本名为《盲人》（The Blind Man）的杂志上"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "本章未记编者",
+     "state": "not_found",
+     "scope": "编者本章无据",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "一本名为《盲人》（The Blind Man）的杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记刊期年份",
+     "state": "inferred",
+     "basis": "刊期年份本章未记",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "记录了整个事件"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "小便池被拒事件的记录与辩护",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "记录了整个事件"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与发行量",
+     "state": "not_found",
+     "scope": "期数与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "记录了整个事件"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "杂志在这里是\"二次展览\"：被展厅拒绝的东西，在纸面上重新展出。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-apolinere-enameled-ch18",
+   "title": "Apolinère Enameled（改造的广告牌）",
+   "description": "杜尚改造的一块法国金属广告牌：原图为一个小女孩正在画一张床，最可能是为 Sapolin 搪瓷（法国油漆品牌）做广告；他把\"Sapolin\"改为\"Apolinère\"、\"Enamel\"改为\"Enameled\"，由此暗示对诗人阿波利奈尔的性阅读——床代表诗人，小女孩涂画床暗示性行为。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "改造的广告牌（现成品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "杜尚改变了一个金属的法国广告标志，显示一个小女孩正在画一张床"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·杜尚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "但杜尚将“Sapolin”改为“Apolinère”，将“Enamel”改为“Enameled”"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "杜尚改变了一个金属的法国广告标志"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属广告牌（原为工业印刷品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "一个金属的法国广告标志"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "改字：Sapolin→Apolinère；Enamel→Enameled",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "将“Sapolin”改为“Apolinère”，将“Enamel”改为“Enameled”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以两处改字暗示性阅读，不作明说",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "这一切都不是明确指出，这就显示了杜尚的机智"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记藏地与尺寸",
+     "state": "not_found",
+     "scope": "藏地与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "杜尚改变了一个金属的法国广告标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记原广告牌的厂商与年代",
+     "state": "inferred",
+     "basis": "原牌年代本章未记",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "这个标志最有可能是给Sapolin搪瓷（Sapolin Enamel）做广告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他改了两个字母，就让一块商业广告变成了诗——这是\"设计语境\"最锋利的一次演示。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-lhooq-ch18",
+   "title": "L.H.O.O.Q.（1919）",
+   "description": "杜尚 1919 年重新加工的达·芬奇《蒙娜丽莎》明信片：在脸上画法国式山羊胡，并在明信片下缘写\"L.H.O.O.Q.\"，法语快速读出即成\"她有一个热屁股\"（Elle a chaud au cul）。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "改造的明信片（现成品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·杜尚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "杜尚，他经常玩与性别有关的想法"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷明信片与铅笔",
+     "state": "inferred",
+     "basis": "笔具本章未记",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "在蒙娜丽莎的脸上画了一个法国山羊胡子"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "\"L.H.O.O.Q.\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "并将“L.H.O.O.Q.”写在明信片的边缘下方"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以谐音与添加胡子同时冒犯名作与性别规范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "用法语快速阅读这就变成了“她有一个热屁股”（Elle a chaud au cul）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记版本与藏地",
+     "state": "not_found",
+     "scope": "版本与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "L.H.O.O.Q."
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后续复制版本",
+     "state": "inferred",
+     "basis": "后续版本本章未记",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "五个字母把杰作变成笑话，也把\"作者\"变成可以被改写的位置。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-291-ch18",
+   "title": "《291》（1915 年起，纽约）",
+   "description": "斯蒂格利茨在杜尚抵达纽约那年（1915）开始出版的艺术杂志，刊名取自其自 1905 年以来运营的现代艺术画廊地址；合作者包括代·萨亚斯与皮比亚。代·萨亚斯曾与诗人迈尔合作\"同时诗\"，把页面分成若干小块、结合特殊字词与不寻常字体并加入抽象画；皮比亚为其创作\"机械化\"肖像。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "291",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "开始出版一本名为《291》的艺术杂志"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "艺术杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "开始出版一本名为《291》的艺术杂志"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "阿尔弗雷德·斯蒂格利茨（出版）；代·萨亚斯、皮比亚（合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "命名源自1905年以来一直运营的现代艺术画廊的地址"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "杜尚抵达纽约之年（本章未标该年数字）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "他抵达纽约的那一年，美国摄影师阿尔弗雷德·斯蒂格利茨"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "\"同时诗\"；\"机械化\"肖像；抽象画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "他曾与诗人阿格奈什·埃恩斯特·迈尔（Agnes Ernst Meyer, 1887—1970年）合作了一首“同时诗”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与停刊时间",
+     "state": "not_found",
+     "scope": "期数与停刊本章无据",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "开始出版一本名为《291》的艺术杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "杂志以画廊门牌号为名——出版与展览在此合为一体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-stieglitz-ch18",
+   "title": "阿尔弗雷德·斯蒂格利茨",
+   "description": "1864—1946 年，美国摄影师，自 1905 年起运营现代艺术画廊（其地址后成为杂志刊名《291》），1915 年起出版该杂志；与代·萨亚斯、皮比亚合作，把新视觉诗歌与欧洲先锋派引入美国。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alfred Stieglitz, 1864—1946 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1864—1946 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影师；画廊主持人；杂志出版人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "开始出版一本名为《291》的艺术杂志"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《291》杂志；现代艺术画廊（1905 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "开始出版一本名为《291》的艺术杂志"
+      },
+      {
+       "block": "S0245",
+       "quote": "命名源自1905年以来一直运营的现代艺术画廊的地址"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "代·萨亚斯；皮比亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "与斯蒂格利茨合作的是墨西哥艺术家马里乌斯·代·萨亚斯（Marius de Zayas, 1880—1961年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其摄影作品与画廊展历",
+     "state": "not_found",
+     "scope": "摄影与展历本章无据",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "美国摄影师阿尔弗雷德·斯蒂格利茨"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "画廊、杂志、朋友圈三位一体——美国现代主义的入口是一间小房间。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-picabia-ch18",
+   "title": "弗朗西斯·皮比亚",
+   "description": "1879—1953 年，法国与西班牙混血艺术家，生于巴黎；为《291》创作\"机械化\"肖像（以机器替代人，常带性暗示，如把自己代表斯蒂格利茨画成破碎的波纹管相机）；1917 年在巴塞罗那创办《391》向斯蒂格利茨致敬；1918 年抵苏黎世，为扎拉编辑的《达达》第 4—5 期作机器图纸。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francis Picabia, 1879—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "弗朗西斯·皮比亚（Francis Picabia, 1879—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1879—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "弗朗西斯·皮比亚（Francis Picabia, 1879—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；杂志创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“机械化”肖像；《391》（1917 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画"
+      },
+      {
+       "block": "S0247",
+       "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "斯蒂格利茨；杜尚；扎拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以机器替代人物，常带性暗示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "“机械化”的肖像是人的替代物，经常带有性暗示"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后来的绘画转向",
+     "state": "inferred",
+     "basis": "后期绘画本章未记",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "皮比亚于1918年抵达苏黎世"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他画人像的方法是画机器——这是对\"肖像\"这个概念的技术性拆解。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-391-ch18",
+   "title": "《391》（1917 年起，巴塞罗那／苏黎世／巴黎）",
+   "description": "皮比亚 1917 年在巴塞罗那创办的\"尖刻的文学报\"，刊名向斯蒂格利茨的《291》致敬；合作者含杜尚与曼·雷；1918 年皮比亚抵苏黎世后续出，并为扎拉编辑的《达达》第 4—5 期作机器图纸。其挑衅的排版与图像后来深刻塑造了扎拉迁巴黎后的出版设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "391",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "他将之称为《391》，以此向斯蒂格利茨致敬"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学报（小杂志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "皮比亚在巴塞罗那开始创办一份尖刻的文学报"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "弗朗西斯·皮比亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "巴塞罗那起，后及苏黎世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "皮比亚于1918年抵达苏黎世，与达达主义者保持联系，并出版了另一期《391》报纸"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1917 年起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "机器图纸；挑衅性排版与图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "也为扎拉做编辑的《达达》第4-5期创作了机器图纸"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与印数",
+     "state": "not_found",
+     "scope": "期数与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "并出版了另一期《391》报纸"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《391》是对《291》的致敬，也是它的反面：一个挑衅，一个经营。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-ny-dada-misnomer-ch18",
+   "title": "\"纽约达达主义\"是一个不恰当的命名",
+   "description": "1918 年之前，杜尚与皮比亚均未与达达主义有任何牵连；因此以\"纽约达达主义\"命名两人同在纽约的那段时期并不恰当。但两人共享的图像概念关系对达达实践产生了重要影响，并最终影响超现实主义者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以运动之名追认未参与者的时期，属于年代错置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "以“纽约达达主义”这一术语对两人同在纽约的那段时期进行命名并不恰当"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1918 年之前两人与达达无涉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "1918年之前，杜尚和皮比亚都未曾与达达主义有任何牵连"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "两人的图像概念关系实际影响了达达与超现实主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "他们共享的图像的概念关系，对达达主义的实践产生了重要影响，并最终影响超现实主义者"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章明确否定该命名，属史学辨正",
+     "state": "inferred",
+     "basis": "该判断出自本章叙述者",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "对两人同在纽约的那段时期进行命名并不恰当"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该术语的提出者与流行时间",
+     "state": "not_found",
+     "scope": "术语提出者本章无据",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "以“纽约达达主义”这一术语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "给历史贴标签的冲动，常常先于事实——这一条辨正值得留在图谱里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-dada-dispersal-ch18",
+   "title": "达达在苏黎世的消散（1919）",
+   "description": "到 1919 年，随一战结束，达达主义在苏黎世开始消散；前一年胡森贝克已回柏林；扎拉 1919 年迁巴黎，其出版设计方式反被皮比亚《391》的挑衅排版与图像大大塑造。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "战争结束抽走了达达的成立条件，运动随之解体并向巴黎转移",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "到1919年，随着第一次世界大战结束，达达主义在苏黎世开始消散"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "人员先行离开：胡森贝克返柏林，扎拉迁巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "前一年，胡森贝克回到柏林"
+      },
+      {
+       "block": "S0248",
+       "quote": "1919年，扎拉搬到巴黎后"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "扎拉的出版设计反被皮比亚《391》的排版与图像塑造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"消散\"而非\"终结\"记之，未给确切终点",
+     "state": "inferred",
+     "basis": "本章未给确切终止年份",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "达达主义在苏黎世开始消散"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记苏黎世成员的后续去向",
+     "state": "not_found",
+     "scope": "后续去向本章无据",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "达达主义在苏黎世开始消散"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "达达没有闭幕式，只有人陆续离开——这本身就是它的组织形式。",
+   "questions": ""
+  }
+ ]
+}

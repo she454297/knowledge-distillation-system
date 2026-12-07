@@ -1,0 +1,1214 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-wilde-american-taste-ch13",
+   "title": "王尔德对美国品位的批评与\"神化日常用具\"",
+   "description": "王尔德1882年周游美国演讲，指美国充斥设计拙劣的壁纸、彩色地毯与马宗沙发，呼吁一种\"神化日常用具\"的装饰艺术，主张把艺术家与手工艺者聚合起来。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国缺乏品位，应以\"神化日常用具\"的装饰艺术矫正历史风格的大杂烩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "王尔德在他的关于“居家装饰”（House Decoration）的演讲中呼吁一种“神化日常用具”的装饰艺术。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "奥斯卡·王尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "1882年，作家、批评家奥斯卡·王尔德（Oscar Wilde）指责美国人，说他们没有品位"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "壁纸设计拙劣、地毯彩色、马宗沙发令人沮丧；手工艺者需鼓励才能营造美好环境",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "我无论走到哪里，都能够看到设计拙劣的 壁纸，还有那些彩色的地毯，以及看起来像一名累犯的马宗沙发"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1882年美国巡回演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "1882年，作家、批评家奥斯卡·王尔德（Oscar Wilde）指责美国人，说他们没有品位"
+      },
+      {
+       "block": "S0103",
+       "quote": "他在周游美国的大城小镇时还做了几次讲座"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与拉斯金、莫里斯提倡的工艺品质改进同一路线，与美国理论家与生产商的思虑一致",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "王尔德却力主约翰·拉斯金和威廉莫里斯曾经提倡过的工艺品质的改进。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其批评与主张，不记其演讲全稿",
+     "state": "inferred",
+     "basis": "来源只作要点转述",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "王尔德的纠正意在将艺术家和手工艺者聚合在一起"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "王尔德把英国改革话语直接带入美国，是本章\"工艺美术运动作为道德力量\"传入的第一波。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-oscar-wilde-ch13",
+   "title": "奥斯卡·王尔德",
+   "description": "作家、批评家，1882年周游美国并作\"居家装饰\"系列演讲，批评美国品位并呼吁神化日常用具的装饰艺术。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Oscar Wilde（奥斯卡·王尔德）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "作家、批评家奥斯卡·王尔德（Oscar Wilde）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "作家；批评家；演讲者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "作家、批评家奥斯卡·王尔德（Oscar Wilde）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“居家装饰”演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "王尔德在他的关于“居家装饰”（House Decoration）的演讲中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其美国演讲与批评，不记其文学创作",
+     "state": "inferred",
+     "basis": "来源只作演讲叙述",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "他在周游美国的大城小镇时还做了几次讲座"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-american-ceramics-japan-ch13",
+   "title": "美国陶瓷设计的改良路径与日本影响",
+   "description": "瓦利斯批评美国陶瓷商迎合低水准趣味、装饰过度；百年博览会上美国陶瓷远逊欧洲对手，厂商转而学习欧洲与日本，接受极简主义与聪敏的空间布置。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国陶瓷须以学习欧洲与日本来矫正装饰过度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "乔治·瓦利斯；特伦顿陶瓷厂商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "乔治·瓦利斯在1853年给英国政府的报告中对美国陶瓷生产商持批评态度"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "华而不实、装饰过度是店主的要求，消弭了造出更好东西的意图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "他批评那种“装饰过度”，称它是店主们的要求。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "百年博览会美国陶瓷品质远逊欧洲对手，日本展品印象至深",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "大多数评论家都认为国内的参展作品品质远逊于其欧洲对手。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "展会后厂商试图将学到的东西付诸实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "展会过后，美国人试图将学到的东西付诸实践。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记批评与改良方向，不记各厂配方",
+     "state": "inferred",
+     "basis": "来源只作评述",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "华而不实，”他写道，“它们就是为适应市场的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-ott-brewer-ch13",
+   "title": "奥特和布鲁尔公司",
+   "description": "新泽西州特伦顿的陶瓷厂，博览会时期美国最成功的陶瓷厂商之一，其瓷瓶形状与装饰可见日本极简主义与空间布置的影响。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Ott and Brewer（奥特和布鲁尔公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这在奥特和布鲁尔公司（Ott and Brewer）生产的瓷瓶的形状和装饰中显而易 见"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未记成立年",
+     "state": "not_found",
+     "scope": "来源只记厂址与地位，未记成立年份",
+     "evidence": []
+    },
+    {
+     "key": "locations",
+     "value": "新泽西州特伦顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "该公司位于新泽西州的特伦顿"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "瓷瓶等艺术陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "奥特和布鲁尔公司（Ott and Brewer）生产的瓷瓶的形状和装饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其地位与产品风格，不记其经营数据",
+     "state": "inferred",
+     "basis": "来源只作地位说明",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "在博览会时期是美国最成功的陶瓷厂商之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "context",
+   "id": "person-mcclellan-ch13",
+   "title": "乔治·B.麦克莱伦",
+   "description": "新泽西州州长，对设计给出鲜有的开明官方支持：派特伦顿陶瓷业代表赴1878年巴黎世博会学习布展，拨款为州立图书馆购陶瓷书籍，并协助建立陶瓷制作学校。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George B. McClellan（乔治·B.麦克莱伦）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "新泽西州州长乔治·B.麦克莱伦（George B. McClellan）对设计表示出鲜有的开明的官方支持"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "州长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "新泽西州州长乔治·B.麦克莱伦"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "派员赴巴黎世博会学陶瓷布展；拨款购书；协助建陶瓷学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "他派一名特伦顿陶瓷业的代表去1878年巴黎世博会学习陶瓷布展。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设计相关的官方举措，不记其军政生涯",
+     "state": "inferred",
+     "basis": "来源只作举措列举",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "对设计表示出鲜有的开明的官方支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "麦克莱伦是本章唯一被点名的州级设计政策推动者，说明设计改良也有官方渠道。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-rookwood-pottery-ch13",
+   "title": "鲁克伍德陶瓷厂",
+   "description": "1880年由尼克尔斯在辛辛那提建立的艺术陶瓷厂，首开美国艺术陶瓷萌芽；商务由泰勒打理，仅少数女性被允许设计陶瓷实体并装饰。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Rookwood Pottery（鲁克伍德陶瓷厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "其中最为突出的是辛辛那提的鲁克伍德陶瓷厂（Rookwood Pottery）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1880年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "辛辛那提",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "其中最为突出的是辛辛那提的鲁克伍德陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "玛丽亚·朗沃思·尼克尔斯；其父资助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "女性创业在当时来讲还比较少见，但尼克尔斯得到了她父亲的资助。"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "艺术陶瓷，尤以花瓶著称",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管鲁克伍德的产品，尤其是花瓶，往往有着更多的图解性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创立、产品与人事政策，不记其年产量",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "在那里首度出现了艺术陶瓷的萌芽"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "鲁克伍德是本章艺术陶瓷的起点，也是\"女性创业但受限于管理与岗位\"的样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-maria-nichols-ch13",
+   "title": "玛丽亚·朗沃思·尼克尔斯",
+   "description": "鲁克伍德陶瓷厂创办者，得父亲资助而绕开中产阶级妇女受限的工作环境；对日本美学有强烈兴趣，醉心企业艺术层面而将商务交托经理泰勒。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Maria Longworth Nichols（1849—1932年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷企业家；艺术指导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "她对于日本美学有着强烈的兴趣"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创建鲁克伍德陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "在1880年建立了鲁克伍德陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创业与艺术取向，不记其家族背景全貌",
+     "state": "inferred",
+     "basis": "来源只作一句说明",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "但尼克尔斯得到了她父亲的资助"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "尼克尔斯的案例说明女性创业可绕开受限环境，但企业内部的分工仍复制了性别等级。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-marie-mclaughlin-ch13",
+   "title": "玛丽·路易丝·麦克劳林",
+   "description": "美国陶瓷画工，试验法国釉下彩技术，其试验促使尼克尔斯创办鲁克伍德；她在百年博览会的陶瓷展留下深刻印象，并使辛辛那提成为女性陶瓷画工中心。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marie Louise McLaughlin（1847—1939年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "玛丽·路易丝·麦克劳林（Marie Louise McLaughlin, 1847—1939年）的法国釉下彩技术的试验"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷画工；技术试验者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "法国釉下彩技术试验",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "玛丽·路易丝·麦克劳林（Marie Louise McLaughlin, 1847—1939年）的法国釉下彩技术的试验"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其釉下彩试验与影响，不记其著作",
+     "state": "inferred",
+     "basis": "来源只作因果一句",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "的法国釉下彩技术的试验促使"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-royal-school-needlework-ch13",
+   "title": "皇家艺术刺绣学校",
+   "description": "1872年创建于伦敦，意在培养出身书香门第而时运不济的妇女，使其靠出售\"女红\"谋生；其女学生刺绣展对惠勒产生天翻地覆的影响。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Royal School of Art Needlework（皇家艺术刺绣学校）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "伦敦的皇家艺术刺绣学校的女学生做的刺绣展"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1872年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "皇家艺术刺绣学校创建于1872年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "伦敦的皇家艺术刺绣学校"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "刺绣教学与制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "意在培养那些出身书香门第而又时运不济的妇女"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其宗旨与对惠勒的影响，不记其课程与财务",
+     "state": "inferred",
+     "basis": "来源只作宗旨说明",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "皇家艺术刺绣学校创建于1872年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-candace-wheeler-ch13",
+   "title": "坎迪斯·惠勒",
+   "description": "美国装饰设计师与女性装饰事业推动者，受皇家艺术刺绣学校启发，建立装饰艺术协会与艺术家联盟，主张培养女性的经济自立并帮其开发设计技能。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Candace Wheeler（1827—1923年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "对坎迪斯·惠勒（Candace Wheeler, 1827—1923年）来说有着天翻地覆的影响"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "装饰设计师；行业协会创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "惠勒在纽约建立了装饰艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "装饰艺术协会；艺术家联盟；与蒂芙尼合作的公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "惠勒与蒂芙尼分道扬镳，并建立 了艺术家联盟"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其组织创建与染织设计，不记其著作",
+     "state": "inferred",
+     "basis": "来源只作组织叙述",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "惠勒在纽约建立了装饰艺术协会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "惠勒是本章女性装饰事业的组织者：她把慈善性的销售平台逐步转为有设计能力培养的纺织企业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-society-decorative-art-ch13",
+   "title": "装饰艺术协会",
+   "description": "1877年惠勒在纽约建立，目的为鼓励有艺术才华的女性从事盈利产业并帮助销售作品，首年约2,000名妇女寄来作品，并在多城设分支，但始终未成为正规企业。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Society of Decorative Art（装饰艺术协会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "惠勒在纽约建立了装饰艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "百年博览会之后的第二年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "百年博览会之后的第二年，惠勒在纽约建立了装饰艺术协会。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约；芝加哥、圣路易斯、底特律等分支",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "装饰艺术协会在芝加哥、圣路易斯、底特律和其他城市建立了分支机构"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "坎迪斯·惠勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "惠勒在纽约建立了装饰艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "绘画雕塑、木刻、陶瓷、针织与织锦的销售与课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "惠勒感兴趣的门类包括绘画和雕塑、木刻、陶瓷、针织和织锦。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其宗旨、规模与组织局限，不记其账目",
+     "state": "inferred",
+     "basis": "来源只作组织评述",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "该协会从未成为一个正规的企业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "协会的\"慈善而非投资\"性质，解释了为何美国女性装饰事业长期停留在销售平台而非产业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-louis-tiffany-ch13",
+   "title": "路易斯·康福特·蒂芙尼",
+   "description": "放弃画家生涯的室内装饰设计师，主张先形成室内整体设计概念再按助手才能分派任务，建立协同设计事务所，使公司能完成主题与风格统一的整室项目。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis Comfort Tiffany（路易斯·康福特·蒂芙尼）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "室内装饰设计师；设计事务所主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "蒂芙尼放弃了画家生涯，转而成为当时最为成功的室内装饰设计师之一。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "协同设计事务所；与惠勒合作的公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "蒂芙尼和惠勒建立起公司并短暂合作之后"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设计组织方式，不记其玻璃产品线",
+     "state": "inferred",
+     "basis": "来源只作方法说明",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "蒂芙尼将自己看作一个可以给一个室内环境形成大的设计概念的人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "蒂芙尼的\"总设计概念+分工协作\"模式，是本章所说美国少数能完成整室统一设计的组织形态。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-associated-artists-ch13",
+   "title": "艺术家联盟",
+   "description": "1883年惠勒与蒂芙尼分道扬镳后建立，1883至1907年成功运作，主营收染织设计，产品含高档服装面料与廉价印花棉布，戏水鲤鱼纹样常印于丝绸与棉布。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Associated Artists（艺术家联盟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "并建立 了艺术家联盟"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1883年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "1883年，惠勒与蒂芙尼分道扬镳"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "惠勒与蒂芙尼分道扬镳，并建立 了艺术家联盟"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "坎迪斯·惠勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "惠勒与蒂芙尼分道扬镳，并建立 了艺术家联盟"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "染织设计；高档服装面料与廉价印花棉布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "艺术家联盟所生产的纺织品包括高档服装面料以及廉价的印花棉布。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其经营期与产品线，不记其股权结构",
+     "state": "inferred",
+     "basis": "来源只作经营概述",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "她在1883年至1907年期间成功运作了这家公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "艺术家联盟是惠勒把\"慈善销售\"转为\"有设计能力培养的企业\"的产物，与鲁克伍德的用人政策形成对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-rookwood-vase-ch13",
+   "title": "鲁克伍德花瓶",
+   "description": "鲁克伍德陶瓷厂的代表产品，图形更具图解性而非日本式的形式简约；数年间尼克尔斯的设计由程式化演进为更自然主义的动植物描绘。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "鲁克伍德花瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管鲁克伍德的产品，尤其是花瓶，往往有着更多的图解性"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "艺术陶瓷花瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管鲁克伍德的产品，尤其是花瓶，往往有着更多的图解性"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "鲁克伍德陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管鲁克伍德的产品，尤其是花瓶"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "陶瓷；釉彩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "这比不得那种釉彩形成的微妙的色调那样动人"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以自然主义的动植物描绘与釉彩色调取胜，而非日本式的形式简约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尼克尔斯的程式化的设计演进成为更为自然主义的植物和动物的描绘"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "玛丽亚·朗沃思·尼克尔斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尼克尔斯的程式化的设计演进成为更为自然主义的植物和动物的描绘"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记鲁克伍德花瓶的类型特征，不指认单件藏品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管鲁克伍德的产品，尤其是花瓶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记风格与技术特征，不记款识与年代序列",
+     "state": "inferred",
+     "basis": "来源只作风格评述",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管鲁克伍德的产品，尤其是花瓶"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "context",
+   "id": "person-laura-fry-ch13",
+   "title": "劳拉·弗莱",
+   "description": "鲁克伍德陶瓷厂少数被允许设计陶瓷实体并加以装饰的女性画工之一；经理泰勒因女性工资低而保留部分女画工，弗莱是其中之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Laura Fry（1847—1943年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "其中包括劳拉·弗莱（Laura Fry, 1847—1943年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷画工；陶瓷装饰设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "在鲁克伍德，只有少数的女性被允许设计陶瓷实体并对其进行装饰，劳拉·弗莱是其中之一。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "鲁克伍德陶瓷的设计与装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "劳拉·弗莱是其中之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其在鲁克伍德的岗位处境，不记其作品目录",
+     "state": "inferred",
+     "basis": "来源只作岗位说明",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "只有少数的女性被允许设计陶瓷实体并对其进行装饰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-women-decorative-arts-employment-ch13",
+   "title": "女性在装饰艺术中的就业结构",
+   "description": "女性被集中安置于装饰与绘画工序，工资低而晋升受限；鲁克伍德仅少数女性可设计器形，惠勒则助女雇员开发设计技能，两种用人路线形成对照。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "女性在装饰艺术中被集中于低薪装饰工序，能否设计器形取决于雇主路线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "当然，在人员组织方面，泰勒赶走了一些女性业余画工，并试图以男画工取而代之。"
+      },
+      {
+       "block": "S0107",
+       "quote": "毫无疑问，他也认识到女性的工资低，这又使他在员工中保留了一些女画工"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "鲁克伍德仅少数女性可设计陶瓷实体；惠勒帮助女雇员开发设计技能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "在鲁克伍德，只有少数的女性被允许设计陶瓷实体并对其进行装饰"
+      },
+      {
+       "block": "S0112",
+       "quote": "她帮助她的女性雇员开发她们自身的设计技能"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪美国装饰艺术行业的性别分工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "使她在装饰艺术领域为女性创造新的机会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两厂的用人差异，不记全行业工资统计",
+     "state": "inferred",
+     "basis": "来源只作两例对照",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "只有少数的女性被允许设计陶瓷实体并对其进行装饰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一结构说明\"女性进入装饰艺术\"并不等于获得设计权，岗位分层才是关键。",
+   "questions": ""
+  }
+ ]
+}

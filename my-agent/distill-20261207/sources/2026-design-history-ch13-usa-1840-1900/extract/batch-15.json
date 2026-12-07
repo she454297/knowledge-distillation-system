@@ -1,0 +1,1775 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-15",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-commercial-artist-five-trades-ch13",
+   "title": "商业画家受雇的五个行业",
+   "description": "19世纪末商业画家受雇于印刷、书籍报刊出版、平版印刷与招贴、广告代理、商业艺术工作室五个行业；并非人人都自认跨全五类。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商业画家受雇于印刷、出版、平版印刷与招贴、广告代理、商业艺术工作室五个行业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "19世纪末，商业画家受雇于 五个行业：印刷，书籍报刊出版，平版印刷和招贴，广告代理以及商业艺术工作室"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "印刷所或平版印刷所的艺术家专攻把油画与素描转为木版或石版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "如在印刷所或平版印刷所工作的艺术家会专攻将油画和素描转化成为木版或石版以便批量复制的技术"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "出版与广告行业跨行较易；商业艺术工作室数量不多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "在出版和广告行业工作的人跨行会比较容易"
+      },
+      {
+       "block": "S0425",
+       "quote": "商业艺术工作室没有多少"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "高迪与布拉德利一类独立设计师力求建立行业模式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "像弗莱德·高迪（Fred Goudy, 1865—1947年）和威尔·布拉德利（Will Bradley, 1868—1962年）一类的独立设计师们力求建立某种行业模式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记职业分工的框架，不记各行具体从业者名录",
+     "state": "inferred",
+     "basis": "来源只作分工描述",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "并非所有商业画家都会认为自己涉及汤姆森所说的所有职业类型"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这张卡把\"平面设计职业化\"从人物轶事提升为行业结构问题。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fred-goudy-ch13",
+   "title": "弗雷德·高迪",
+   "description": "美国字体设计师与商业艺术家，一生创作122种字体；1894年与人合伙开办宣传册印刷所，后更名卡美洛印刷所，与妻子贝莎共创魏乐志印刷所。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fred Goudy（1865—1947年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "像弗莱德·高迪（Fred Goudy, 1865—1947年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师；商业艺术家；版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "尽管主要是靠字体设计谋生，他也是一位多才的商业艺术家和版画家"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "受凯姆斯科特与英国私人印刷所印书影响；在芝加哥麦克勒格盖尔书店见到这些书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他的创作方向受到凯姆斯科特印刷所和其他英国私人印刷所印刷书籍的极大影响"
+      },
+      {
+       "block": "S0429",
+       "quote": "他在该城的麦克勒格盖尔书店看到了这些书"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "宣传册印刷所（后更名卡美洛印刷所）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "1894年，他与人合伙开办了宣传册印刷所"
+      },
+      {
+       "block": "S0429",
+       "quote": "在公司更名为卡美洛印刷所之后，他做这个做了一年"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与妻子贝莎共同掌管魏乐志印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "122种字体；卡美洛字体；魏乐志字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "在漫长的设计生涯中，他一共创作了122种字体"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "1900年加盟弗兰克·霍姆斯插图学校任字体设计教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0431",
+       "quote": "在1900年，他作为字体设计教师加盟弗兰克·霍姆斯插图学校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其字体与印刷事业，不记其字体逐一的形式分析",
+     "state": "inferred",
+     "basis": "来源只作事业概述",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "尽管主要是靠字体设计谋生"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "高迪是本章\"自由设计师\"这一职业形态最早成形的样本：在字体、排版、招贴、书装之间自由穿梭。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bertha-goudy-ch13",
+   "title": "贝莎·高迪",
+   "description": "高迪的妻子与事业伙伴，专攻排版，也做书籍装订；魏乐志印刷所出版的书籍几乎都用她排的魏乐志字体，偏好洁净平正的版面。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bertha（1869—1935年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "排版师；书籍装订者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "贝莎专攻排版"
+      },
+      {
+       "block": "S0429",
+       "quote": "像艾伦·盖茨·斯塔尔一样，贝莎也做书籍装订"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与高迪共同掌管魏乐志印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "而贝莎在他们共同的事业中一直充当着他的合作伙伴"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "魏乐志印刷所书籍的版面排版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "几乎在印刷所出版的所有书籍中，她都使用高迪的魏乐志字体"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "威尔·兰塞姆称她从手织机到铅字盘转变得笃定，一开始就有页面构图的天赋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "从手织机到铅字盘，她转变得颇为笃定，从一开始，她就表现出一种页面构图的天赋"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其排版工作与同行评价，不记其独立署名作品",
+     "state": "inferred",
+     "basis": "来源只作工作描述",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "她倾向于洁净平正的版面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "贝莎把\"排版\"从辅助工序变成有作者性的工作，是本章少见的女性技术主导案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-goudy-camelot-font-ch13",
+   "title": "卡美洛字体",
+   "description": "高迪的第一种字体，以他与人合办的卡美洛印刷所命名；1896年卖给波士顿迪金森铸字厂。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "卡美洛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他把卡美洛这个名称用在了他的第一种字体上"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他把卡美洛这个名称用在了他的第一种字体上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗雷德·高迪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他把卡美洛这个名称用在了他的第一种字体上"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1896年售出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "1896年他将该字体卖给了波士顿迪金森铸字厂"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字",
+     "state": "inferred",
+     "basis": "来源只记售予铸字厂",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "1896年他将该字体卖给了波士顿迪金森铸字厂"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "波士顿迪金森铸字厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "1896年他将该字体卖给了波士顿迪金森铸字厂"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记卡美洛这一种字体，不记高迪其他字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他把卡美洛这个名称用在了他的第一种字体上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记命名与售出，不记字形来源",
+     "state": "inferred",
+     "basis": "来源只作品评",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "这是一种别样的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-goudy-village-font-ch13",
+   "title": "魏乐志字体",
+   "description": "高迪1903年设计的字体，很大程度上归功于莫里斯的戈尔登字体；由贝莎排入魏乐志印刷所出版的几乎所有书籍。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "魏乐志字体（Village font）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗雷德·高迪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字；字形归功于莫里斯的戈尔登字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "而那种字体在很大程度上归功于莫里斯的戈尔登字体"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "由贝莎排版，用于印刷所出版书籍的页面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "几乎在印刷所出版的所有书籍中，她都使用高迪的魏乐志字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记魏乐志字体，不记其后的复兴与摹刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "算不上他在1903年设计的魏乐志字体（Village font）的前身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其来源与版面效果，不记字形细节",
+     "state": "inferred",
+     "basis": "来源只作版面描述",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "尽管高迪那种莫里斯式的字体在页面上留下了厚重的黑色印记"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-village-press-ch13",
+   "title": "魏乐志印刷所",
+   "description": "高迪夫妇创办的私人印刷所，因读到《手工艺》上\"魏乐志手工艺\"一文而迁往马萨诸塞州欣厄姆；因难以生存再迁纽约，1908年火灾后复兴。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "魏乐志印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "高迪设计魏乐志字体与魏乐志印刷所的建立是紧密相关的"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1904年迁至欣厄姆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0432",
+       "quote": "在 1904 年，当高迪夫妇在波士顿工艺美术社团的杂志《手工艺》上读到了一篇关于“魏乐志手工艺”的文章时"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗雷德·高迪；贝莎·高迪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0429",
+       "quote": "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马萨诸塞州欣厄姆；纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0432",
+       "quote": "他们对工艺美术理想的信仰引领他们将魏乐志印刷所迁至马萨诸塞州的欣厄姆"
+      },
+      {
+       "block": "S0436",
+       "quote": "机会更多的纽约"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1908年火灾毁掉魏乐志印刷，其后复兴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0436",
+       "quote": "在1908年，一次火灾毁掉了魏乐志印刷，但高迪夫妇还继续着他们的事业"
+      },
+      {
+       "block": "S0436",
+       "quote": "他们后来使魏乐志印刷所得以复兴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其迁移与存续，不记其出版书目",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0432",
+       "quote": "但由于在那里无法生存，他们又迁至工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-will-bradley-ch13",
+   "title": "威尔·布拉德利",
+   "description": "美国自学成才的插画家、排字师、字体与书籍设计师；1894年为《尹兰德印刷》设计封面并连做12套，后创韦赛德印刷所，为《小伙子》作系列招贴。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Will Bradley（1868—1962年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0425",
+       "quote": "威尔·布拉德利（Will Bradley, 1868—1962年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；排字师；字体设计师；书籍设计师；版式设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "可以游刃有余地从事包括插画、排字、字体、书籍设计和版式格局的行业"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "自学成才，早先受教于印刷业；孩童时代即为印刷商工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "他是一位自学成才的艺术家，早先受教于印刷业"
+      },
+      {
+       "block": "S0437",
+       "quote": "他在孩童时代就为一位印刷商工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "兰德·麦克纳利地图印刷公司；奈特和列奥纳多印刷公司；《尹兰德印刷》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "在进入兰德·麦克纳利地图印刷公司设计部工作后开始了在芝加哥的自由职业"
+      },
+      {
+       "block": "S0438",
+       "quote": "芝加哥一家名为《尹兰德印刷》（Inland Printer）的印刷业期刊邀请他设计永久性封面"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《尹兰德印刷》12套封面；布拉德利体；《小伙子》招贴；《布拉德利：他的书》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "这使得该杂志在1894至1896年之间印刷了他设计的12套封面"
+      },
+      {
+       "block": "S0438",
+       "quote": "并以布拉德利体为名发行这种字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其职业路径与主要作品，不记其晚年画风转变",
+     "state": "inferred",
+     "basis": "来源只作职业描述",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "但又不受限于其中任何一项"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布拉德利是\"一个人包办插图、字体与版面\"的典型，也是美国工艺美术运动转入商业平面的枢纽。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-bradley-font-ch13",
+   "title": "布拉德利体",
+   "description": "源自1894年12月《尹兰德印刷》封面的字体：把比亚兹莱式女性与一窄行粗重文字结合，字形启示一半来自女性面孔、一半来自德国黑体；美国铸字厂买下专利后以布拉德利体发行。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "布拉德利体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "并以布拉德利体为名发行这种字体"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "并以布拉德利体为名发行这种字体"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "威尔·布拉德利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "美国铸字厂买 下了他的字体专利权"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1894年12月的封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "在1894年12月的一幅封面上，他将一个比亚兹莱式的女性与一窄行粗重的文字结合在一起"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字",
+     "state": "inferred",
+     "basis": "来源只记铸字厂购权",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "美国铸字厂买 下了他的字体专利权"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "字形启示一半来自女性面孔、一半来自德国黑体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "而这种字体的启示一半来自女性面孔，一半来自德国黑体字"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "美国铸字厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "美国铸字厂买 下了他的字体专利权"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记布拉德利体，不记他为各刊所作的其他字样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "并以布拉德利体为名发行这种字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其来源封面与发行，不记后续字库版本",
+     "state": "inferred",
+     "basis": "来源只记字形来源",
+     "evidence": [
+      {
+       "block": "S0438",
+       "quote": "而这种字体的启示一半来自女性面孔，一半来自德国黑体字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-bradley-his-book-ch13",
+   "title": "《布拉德利：他的书》",
+   "description": "韦赛德印刷所的主要出版物，文学与艺术期刊；布拉德利独任编辑、设计、插图，有时还为其撰文。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《布拉德利：他的书》(Bradley: His Book)",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "印刷所主要的出版物是文学和艺术期刊《布拉德利：他的书》(Bradley: His Book)"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与艺术期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "印刷所主要的出版物是文学和艺术期刊《布拉德利：他的书》(Bradley: His Book)"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1894年离芝加哥后一年创刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "1894年，布拉德利离开芝加哥，前往马萨诸塞州的斯普林菲尔德"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "韦赛德印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "一年以后，他创立了韦赛德印刷所"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊性与编者，不记各期内容",
+     "state": "inferred",
+     "basis": "来源只作刊物描述",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "布拉德利为这本刊物做了一切：编辑、设计、插图，有时甚至会为其撰文"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-wayside-press-ch13",
+   "title": "韦赛德印刷所",
+   "description": "布拉德利1894年离芝加哥后一年在斯普林菲尔德创立，或受凯姆斯科特印刷所启发；主要出版物为《布拉德利：他的书》。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "韦赛德印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "一年以后，他创立了韦赛德印刷所"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1894年离芝加哥后一年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "1894年，布拉德利离开芝加哥，前往马萨诸塞州的斯普林菲尔德"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "威尔·布拉德利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "一年以后，他创立了韦赛德印刷所"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马萨诸塞州斯普林菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "前往马萨诸塞州的斯普林菲尔德"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "文学与艺术期刊；纸业样书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "印刷所主要的出版物是文学和艺术期刊《布拉德利：他的书》(Bradley: His Book)"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1898年陷入财政困境",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "1898年，韦赛德印 刷所处于财政困境"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创立与困境，不记其设备与印量",
+     "state": "inferred",
+     "basis": "来源只作推测性交代",
+     "evidence": [
+      {
+       "block": "S0440",
+       "quote": "这或许是受了威廉·莫里斯的凯姆斯科特印刷所的启发"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-chicago-design-community-ch13",
+   "title": "芝加哥的活跃设计群体",
+   "description": "19世纪90年代早期，高迪与布拉德利同属芝加哥活跃的设计群体；它靠小型出版商、工艺美术运动兴趣、印刷需求与商贸文化共同支撑。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "90年代早期高迪与布拉德利都是芝加哥活跃设计群体的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0426",
+       "quote": "在19世纪90年代早期，高迪和布拉德利都是芝加哥活跃设计群体的一部分"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "靠小型出版商捧场，如斯通和金博尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0426",
+       "quote": "在一定程度上，它是靠着一些小型出版商的捧场来支撑的，如斯通和金博尔公司"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "也得益于对工艺美术运动的广泛兴趣与主要印刷需求，如湖畔印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0426",
+       "quote": "但也得益于广泛的对工艺美术运动的兴趣，得益于一些主要的印刷上的需求，如湖畔印刷所（Lakeside Press）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "还有雄心勃勃的商贸文化，从安德鲁的家具制造到蒙哥马利-沃德与西尔斯·罗巴克的邮购",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0428",
+       "quote": "Andrews and Company）的家具制造到蒙哥马利-沃德公司（Montgomery Ward）和西尔斯·罗巴克公司（Sears Roebuck）的邮购产业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一群体的支撑条件，不记其成员的全部作品",
+     "state": "inferred",
+     "basis": "来源只作环境描述",
+     "evidence": [
+      {
+       "block": "S0426",
+       "quote": "在19世纪90年代早期，高迪和布拉德利都是芝加哥活跃设计群体的一部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-bradley-not-beardsley-ch13",
+   "title": "\"美国的比亚兹莱\"这一称呼不准确",
+   "description": "批评家称布拉德利为\"美国的比亚兹莱\"并不准确：他反对比亚兹莱的性挑逗，只借其风格描绘温婉纯洁的形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "称布拉德利为\"美国的比亚兹莱\"不准确，他反对比亚兹莱的性挑逗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "尽管许多批评家称他为“美国的比亚兹莱”，这种称呼却是不准确的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "布拉德利喜欢比亚兹莱妖娆的绘画，可能在《黄面志》上看到",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "他也喜欢奥伯利·比亚兹莱那妖娆的绘画，他可能是在《黄面志》上看到过它们"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "他只采用这位英国画家的风格来描绘自己温婉纯洁的形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "他只是采用这位英国画家的风格来描绘自己温婉纯洁的任务而已"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一称呼的辨析，不记布拉德利全部风格来源",
+     "state": "inferred",
+     "basis": "来源只作辨析",
+     "evidence": [
+      {
+       "block": "S0437",
+       "quote": "布拉德利反对比亚兹莱那种性挑逗"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-packaging-as-ad-space-ch13",
+   "title": "包装成为产品的新广告空间",
+   "description": "包装货品取代散装货品后，包装直接面对顾客，成为产品新的广告空间，并激发诱人名称与商标的开发。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "包装取代散装后成为产品新的广告空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "随着包装货品取代了散装货品，包装就成了产品的新的广告空间。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国家品牌之前，货品以木箱等集装箱远途运输；罐藏工序完善后罐装食品可运往全国市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0442",
+       "quote": "如在采用纸箱之前，产品都是用笨重的木箱运输的"
+      },
+      {
+       "block": "S0442",
+       "quote": "随着罐藏工序的完善和能够生产物美价廉的包装罐的机器的发明，罐装食品可以进行储藏并被运往全国市场"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "包装物激发了诱人名称与商标的开发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "其包装物激发了那些诱人的名称和商标的开发"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "公司创建者或雇员选用早先的商标，并发明稀奇古怪的产品名称",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "新公司创建者或是为他们工作的雇员们会选用早先的商标，并发明一些稀奇古怪的产品名称"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记包装与商标的关系，不记具体包装材料工艺",
+     "state": "inferred",
+     "basis": "来源只作机制说明",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "包装好的东西直接销售给顾客"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-coca-cola-logotype-ch13",
+   "title": "可口可乐的名称与书写式标志",
+   "description": "\"可口可乐\"之名由药剂师伯顿的记账人弗兰克·罗宾逊琢磨出来，书写式标志也得益于他的书法专长；数年后福特汽车公司同样采用书写式标志。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "产品名称与书写式标志由同一人凭书法专长完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "如“可口可乐”这个名称是由弗兰克·罗宾逊（Frank Robinson）琢磨出来的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "罗宾逊是发明这种碳酸饮料的药剂师伯顿的记账人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "他是发明这种碳酸饮料的药剂师约翰潘·S.伯顿（John S. Pemberton）的记账人"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "罗宾逊设计了书写式标志，得益于其书法专长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "罗宾逊还设计了书写式的标志，这得益于他的书法专长"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "福特汽车公司数年后也用书写式标志，即公司创建者的名字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "几年以后，福特汽车公司，也使用了一种书写式标志作为汽车上的商标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记名称与标志的创制，不记其后的品牌经营",
+     "state": "inferred",
+     "basis": "来源只作创制叙述",
+     "evidence": [
+      {
+       "block": "S0443",
+       "quote": "这得益于他的书法专长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-wordmark-vs-image-trademark-ch13",
+   "title": "单词商标与图像商标的分野",
+   "description": "早期商标用一个单词表示一种产品；图像商法则描绘小的叙事场景、呈现产品特征，或用能代表产品的通俗形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "早期单词商标与描绘叙事场景的图像商标形成对比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0444",
+       "quote": "早期的商标用一个单词来表示一种产品，这与图像商标形成对比"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "图像商标描绘小的叙事场景或通俗形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0444",
+       "quote": "后者既描绘了一个小的叙事场景，呈现出产品的一些特征，或是能够代表它的一个或几个通俗形象"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "李维斯牛仔裤商标即以此法表现结实",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0444",
+       "quote": "李维·斯特劳斯蓝色牛仔裤的商标描绘了两匹马在用力将一条李"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两类商标的形制差别，不记商标法制度",
+     "state": "inferred",
+     "basis": "来源只作形制对比",
+     "evidence": [
+      {
+       "block": "S0444",
+       "quote": "早期的商标用一个单词来表示一种产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-levis-trademark-ch13",
+   "title": "李维·斯特劳斯公司商标",
+   "description": "1897年的牛仔裤商标：两匹马用力把一条牛仔裤拉开，以夸张手法强调结实程度；标牌上写明旧金山工厂与铜铆钉。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "李维·斯特劳斯公司商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0448",
+       "quote": "图 13.28: 李维·斯特劳斯公司，商标，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "商品商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0448",
+       "quote": "李维·斯特劳斯公司，商标，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1897年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0448",
+       "quote": "李维·斯特劳斯公司，商标，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印有厂名与铜铆钉字样的标牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0445",
+       "quote": "LEVI STRAUSS & CO. FACTORY-SAN FRANCISCO-CAL. COPPER RIVETED"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以夸张手法强调牛仔裤的结实程度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "呈现出典型的19世纪的倾向，即用一种夸张的手法强调一种产品的质量"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "李维·斯特劳斯公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0448",
+       "quote": "李维·斯特劳斯公司，商标，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记1897年这一商标，不记其后的版本与变体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0448",
+       "quote": "图 13.28: 李维·斯特劳斯公司，商标，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记商标图像与标牌文字，不记其注册与诉讼",
+     "state": "inferred",
+     "basis": "来源只作图像解读",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "它要强调牛仔裤的结实程度"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-his-masters-voice-ch13",
+   "title": "《主人的声音》商标",
+   "description": "源自英国画家巴罗的油画：小狗尼帕专注听唱机，仿佛那是主人的声音；这种乱真方式增强了唱机声音复制的逼真性。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "His Master's Voice（主人的声音）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "在“主人的声音”（His Master's Voice）商标里，也显现出类似的夸张"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "商品商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "在“主人的声音”（His Master's Voice）商标里，也显现出类似的夸张"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "法兰西斯·巴罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "源自维克多留声机公司在1901年从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年）那里买的一张油画"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1889年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0452",
+       "quote": "图 13.29: 法兰西斯·巴罗，主人的声音，1889 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "由油画转制的商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "源自维克多留声机公司在1901年从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年）那里买的一张油画"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以小狗听唱机的乱真方式增强声音复制的逼真性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "小狗尼帕对于唱 机十分关注，仿佛那录音是它的主人的声音似的，这种乱真的方式增强了唱机声音复制的逼真性"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "维克多留声机公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "源自维克多留声机公司在1901年从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年）那里买的一张油画"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记这一商标及其油画来源，不记其后的品牌沿用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0452",
+       "quote": "图 13.29: 法兰西斯·巴罗，主人的声音，1889 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记图像来源与宣传逻辑，不记留声机技术",
+     "state": "inferred",
+     "basis": "来源只作图像解读",
+     "evidence": [
+      {
+       "block": "S0450",
+       "quote": "这种乱真的方式增强了唱机声音复制的逼真性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-uneeda-biscuit-trademark-ch13",
+   "title": "尤尼塔饼干商标",
+   "description": "N.W.艾尔公司为国家饼干公司新产品拟名\"尤尼塔\"，并创制披雨衣的小男孩抱饼干的商标；使用次年售出1亿盒。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "尤尼塔饼干商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "如N.W.艾尔公司（N.W.Ayer）就想出了国家饼干公司新产品的名称，尤尼塔饼干"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "商品商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在胸脯上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "N.W.艾尔公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "如N.W.艾尔公司（N.W.Ayer）就想出了国家饼干公司新产品的名称，尤尼塔饼干"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以平民人物营建产品的人情味",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "各公司也会选择一些平民人物作为商标，意在营建一种产品的人情味儿"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记商标的印制材料",
+     "state": "not_found",
+     "scope": "来源只记商标图像，未记印制材料",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在胸脯上"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "使用该商标的第二年售出1亿盒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "在使用该商标的第二年，国家饼干公司售出了1亿盒尤尼塔饼干"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "国家饼干公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "国家饼干公司售出了1亿盒尤尼塔饼干"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记尤尼塔饼干这一商标，不记该公司其他产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在胸脯上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记命名、图像与销量，不记饼干配方与包装工艺",
+     "state": "inferred",
+     "basis": "来源只作效果评述",
+     "evidence": [
+      {
+       "block": "S0454",
+       "quote": "这足以证明产品营销中图像的力量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "尤尼塔用一次命名加一个图像，把\"包装成为广告空间\"这句话变成了可计量的销售数字。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-trademark-racial-stereotype-ch13",
+   "title": "商标中的种族表征",
+   "description": "19世纪末美国制造业的种族隔离因素在许多商标中显而易见：印第安人被表现为高贵武士以示可靠，灭鼠药以留辫子的中国人形象标示，黑人造型则兼有贬抑与罗曼蒂克两版。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "种族隔离因素在许多产品商标中显而易见，或神话或嘲弄非白人群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0455",
+       "quote": "19世纪末，美国制造业的种族隔离因素在许多产品商标中都显而易见，它们或神话或嘲弄了那些非白人的种族群体。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "印第安人常被表现为高贵武士，表示产品真实可靠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0455",
+       "quote": "印第安人常常被表现为高贵的武士，他们往往表示产品的真实可靠"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "灭鼠药广告以留辫子的中国人形象标示，以其吃老鼠的方式灭鼠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0455",
+       "quote": "而灭鼠药的广告以留辫子的中国人形象来标示：这个人以吃掉老鼠的方式灭鼠"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "黑人造型一面隐喻不好的东西，一面有罗曼蒂克版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0455",
+       "quote": "一方面，黑颜色隐喻不好的东西，这现于N.K.费尔班克公司（N.K.Fairbank）的金砂洗涤粉的商标"
+      },
+      {
+       "block": "S0455",
+       "quote": "相比之下，黑人形象也有罗曼蒂克的版本：一位黑人大妈像家里人一样为白人工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记商标中的族群表征类型，不记其后的广告监管",
+     "state": "inferred",
+     "basis": "来源只作图像分析",
+     "evidence": [
+      {
+       "block": "S0455",
+       "quote": "19世纪末，美国制造业的种族隔离因素在许多产品商标中都显而易见"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章唯一正面处理商标与族群政治关系的地方，与博览会\"殖民地展示\"一节互为表里。",
+   "questions": ""
+  }
+ ]
+}

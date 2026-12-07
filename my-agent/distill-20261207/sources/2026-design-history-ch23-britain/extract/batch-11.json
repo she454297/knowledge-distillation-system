@@ -1,0 +1,1256 @@
+{
+ "doc_id": "2026-design-history-ch23-britain",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-morison-ch23",
+   "title": "斯坦利·莫里森",
+   "description": "1922 年被任命为蒙纳公司版式设计顾问的英国印刷顾问与字体设计者，此后四十年对英国排版印刷业影响极大，帮助蒙纳成为英国机器活字印刷的主要供应商；此前是曼彻斯特「Cloister」出版社的设计主任，并是装饰协会创立者成员之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stanley Morison",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "斯坦利·莫里森（Stanley Morison, 1889—1967）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "斯坦利·莫里森（Stanley Morison, 1889—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷顾问；字体设计者；印刷史学者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "除了为蒙纳公司做字体设计之外，莫里森还是一名杰出的印刷历史学家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Times New Roman（1932）；《艺术印刷四百年》《印刷术基本原理》《打字的类型》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "1932年《泰晤士报》使用了这种字体"
+      },
+      {
+       "block": "S0164",
+       "quote": "其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（1924）"
+      },
+      {
+       "block": "S0164",
+       "quote": "在这个过程中他设计了一种新的字体，即新罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "蒙纳公司（版式设计顾问）；《泰晤士报》（顾问）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "被任命为蒙纳公司的版式设计顾问"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与在 Cloister 出版社之前的经历",
+     "state": "not_found",
+     "scope": "教育背景本章无据",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "莫里森在此之前并不是一名印刷工人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国印刷现代化的组织者：不是靠一种字体，而是靠一家公司、一份杂志与一套标准。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-monotype-ch23",
+   "title": "蒙纳公司",
+   "description": "英国机器活字排印设备与字体供应商，1922 年起聘莫里森为版式设计顾问，藉此成为英国机器活字印刷的主要供应商；公司把传统手动机器排字改为商业印刷机，重新启用巴斯克维尔、福尼尔、本博与瓦尔鲍姆四种古典字体，并委托吉尔、沃尔普等设计现代字体。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "蒙纳公司（Monotype Corporation）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "埃里克·吉尔（Eric Gill）的文字形式是蒙纳公司（Monotype Corporation）1928年所发布的新形式"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "他在接下来的40年里对英国排版印刷业发展方面产生了极大影响"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "斯坦利·莫里森（版式顾问）；埃里克·吉尔（Gill Sans 设计）；伯特霍尔德·沃尔普（Albertus 设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "机器活字排印设备；字体（古典字体复兴与新字体委托）；《蒙纳纪事》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "在蒙纳公司，莫里森推进将传统手动类型机器印刷改变成商业印刷机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司创立年份、规模与工厂位置",
+     "state": "not_found",
+     "scope": "创立年份与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "在这一时期，莫里森帮助蒙纳公司成为英国机器活字印刷的主要供应商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字体公司的「文化策略」：请一位印刷史学者来做顾问，把商业排印变成有传统依据的事业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-fleuron-society-ch23",
+   "title": "装饰协会",
+   "description": "1922 年莫里森参与创立的英国印刷团体，旨在发行印本并使手印本具有同样品质；创立成员还有奥利弗·西蒙、弗朗西斯·梅内尔与伯纳德·纽迪吉特，均积极接受新的设计与印刷标准，推动 19 世纪私人出版社活动向现代商业印刷发展。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "装饰协会（Fleuron Society）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "莫里森成为装饰协会（Fleuron Society）的创立者成员之一"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1922 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "1922年，莫里森成为装饰协会（Fleuron Society）的创立者成员之一"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "该协会旨在发行印本，并使其手印本具有同样的品 质"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "斯坦利·莫里森；奥利弗·西蒙；弗朗西斯·梅内尔；伯纳德·纽迪吉特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "当时的加盟创始人有奥利弗·西蒙（Oliver Simon, 1895—1956）、弗朗西斯·梅内尔（Francis Meynell, 1891—1975）和伯纳德·纽迪吉特（Bernard Newdigate, 1869—1944）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "发行印本；制定新的设计与印刷标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "这些成员都在接受新的设计和印刷标准方面非常积极"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会规模与存续时间",
+     "state": "not_found",
+     "scope": "规模与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "该协会旨在发行印本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "私人出版社传统被制度化：一群人以协会的形式，把「好书」的标准推向商业印刷。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-the-fleuron-ch23",
+   "title": "《装饰》（The Fleuron）",
+   "description": "1923 年莫里森与奥利弗·西蒙创办的印刷杂志，属奢侈出版物；发表相当多学者的文章，一直运营到 1930 年停刊。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《装饰》（The Fleuron）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "即发行杂志《装饰》（The Fleuron）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "印刷专业杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "发行杂志《装饰》（The Fleuron）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923—1930",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "1923年，他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作"
+      },
+      {
+       "block": "S0155",
+       "quote": "一直到它在1930年停止运营"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "斯坦利·莫里森；奥利弗·西蒙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "1923年，他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "学者的印刷研究文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "这本杂志发表了相当多学者的文章"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该刊期数、印量与定价",
+     "state": "not_found",
+     "scope": "期数与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "这本杂志发表了相当多学者的文章"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份只出了几年的杂志，却成为英国印刷史的坐标：专业刊物的影响力不在发行量。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-gill-sans-ch23",
+   "title": "Gill Sans 字体",
+   "description": "吉尔为蒙纳公司设计、1928 年发布的无衬线字体（图 23.16）；与约翰斯顿为伦敦地铁所作无衬线字体有诸多相似，但更有动势，吉尔自认为设计的是「文本」而约翰斯顿的是「符号」。商业上广泛使用，吉尔另作至少 7 种不同字重，包括他称为「两头象」的超大粗体。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "无衬线字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "图23.16：埃里克·吉尔，“GillSans”字体，1928年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（本章未记具体合金）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "# Aa Bb Cc Dd Ee Ff Gg Hh li JJj Kk Ll Mm Nn Oo Pp Qq RRr Ss Tt Uu Vv Ww Xx & Yy Zz 1234567890!?"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃里克·吉尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "埃里克·吉尔（Eric Gill）的文字形式是蒙纳公司（Monotype Corporation）1928年所发布的新形式"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928 年发布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "“GillSans”字体，1928年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "较约翰斯顿字体更有动势；吉尔自称设计的是文本而非符号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "但是 “Gill Sans” 字体更有一些动势的感觉在里面"
+      },
+      {
+       "block": "S0161",
+       "quote": "他认为自己设计的是一种文本，而约翰斯顿设计的更加倾向于符号"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "至少 7 种字重，含超粗体「两头象」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "吉尔还创造了至少 7 种不同体量的形式，包括 “超大粗体版本”（Extra Boldversion）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Gill Sans 字体家族，不含吉尔的其他字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "“Gill Sans” 字体在商业上获得广泛的运用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该字体的字重清单与各号尺寸",
+     "state": "not_found",
+     "scope": "字重清单本章无据",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "Light: Normal: Bold: Extra B.: Ultra"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国最成功的字体：把「人文主义」的手感装进无衬线的几何骨架。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gill-ch23",
+   "title": "埃里克·吉尔",
+   "description": "雕刻师与书法家，曾在中央工艺美术学院学习字体设计，与约翰斯顿同学；受蒙纳委托设计 Gill Sans，另作 Perpetua、Golden Cockerel 等字体，并为戈尔登可克瑞出版社刻制木刻插图。1946 年小册子《印刷术随笔》阐述其「工业印刷」与「人工印刷」二分的设计哲学。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eric Gill",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕刻师；书法家；字体与书籍设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Gill Sans（1928）；Perpetua；Golden Cockerel；《四福音》木刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "“GillSans”字体，1928年"
+      },
+      {
+       "block": "S0162",
+       "quote": "吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "蒙纳公司（字体委托）；戈尔登可克瑞出版社（木刻与字体）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "而戈尔登可克瑞是专为哥尔登可克瑞出版社设计的"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年本章未记",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与宗教身份",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "书法家的手与机器活字之间：吉尔的全部矛盾都在这条缝里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-gill-printing-philosophy-ch23",
+   "title": "吉尔的「工业印刷」与「人工印刷」",
+   "description": "吉尔在 1946 年《印刷术随笔》中提出的二分：工业印刷绝对朴素明细，因其高效而好看；人工印刷永远达不到机器的完美，与机械印刷相比终究粗糙。他谴责机械地创造奇特字母的尝试，但因对工匠的浪漫化言说而与莫里森区别开来——后者崇拜精致印刷却不否定机器与精致的协作。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "印刷分「工业印刷」与「人工印刷」两类",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "有两个方面，分别是“工业印刷”与“人工印刷”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃里克·吉尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "工业印刷因高效而好看；人工印刷终究粗糙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "前者是绝对朴素明细的，而且因为其高效而显得很好看"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "其争论未意识到技术工人在使用机器时调整设计的重要性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "吉尔的争论并没有意识到技术工人的技能的重要性"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "因浪漫化的工匠论而与莫里森的机器协作论分道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "不过，他还是因为对工匠的罗曼蒂克式的言论将自身与莫里森区别开来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该小册子的出版社与篇幅",
+     "state": "not_found",
+     "scope": "出版信息本章无据",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在1946年的小册子《印刷术随笔》中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "工艺美术的余音进入字体设计：吉尔用「工匠」的道德反对机器的完美，却为机器设计了最好的字体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-perpetua-golden-cockerel-ch23",
+   "title": "Perpetua 与 Golden Cockerel 字体",
+   "description": "吉尔设计的两款更接近罗马字母直接联系的字体：Perpetua（1929—1930）是莫里森为蒙纳机型设计的第一批新字体之一；Golden Cockerel（1929）专为罗伯特·吉宾斯创办的戈尔登可克瑞出版社设计，该社专用传统工艺印刷，相关书籍多为木刻，常由吉尔亲自刻制。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "罗马体字体两款",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字与木刻插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "戈尔登可克瑞字体所涉及的所有书都是木刻的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃里克·吉尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "蒙纳公司（Perpetua）；戈尔登可克瑞出版社（Golden Cockerel）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "佩尔佩图阿是莫里森为蒙纳机型设计的第一类新字体的其中一种"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1929—1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "“佩尔佩图阿”（Perpetua）（1929—1930）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "更倾向于与罗马字母的直接联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "这两种都更加倾向于与罗马字母的直接联系"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Perpetua 与 Golden Cockerel 两款，不含 Gill Sans",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "这两种都更加倾向于与罗马字母的直接联系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两款字体的字重与字号",
+     "state": "not_found",
+     "scope": "字重与字号本章无据",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "“戈尔登可克瑞”（Golden Cockerel）（1929）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一双手做两种字体：一款服务机器排印，一款服务手工印刷的私塾式出版社。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-morison-typography-books-ch23",
+   "title": "莫里森的印刷史著作",
+   "description": "莫里森一生出版大量关于历史出版物的书籍，包括《艺术印刷四百年》（1924）、《印刷术基本原理》（1929）与《打字的类型》（1953）；他并为伦敦《泰晤士报》与剑桥大学出版社提供字母印刷方面的建议。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《艺术印刷四百年》《印刷术基本原理》《打字的类型》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（1924）、《印刷术基本原理》（First Principles of Typography）（1929）和《打字的类型》（A Tally of Types）（1953）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "印刷史与排印技术著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "莫里森出版了大量的关于历史出版物的书籍"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1924—1953",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "《艺术印刷四百年》（Four Centuries of Fine Printing）（1924）"
+      },
+      {
+       "block": "S0164",
+       "quote": "《打字的类型》（A Tally of Types）（1953）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "斯坦利·莫里森",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "印刷史研究；排印基本原理；字体分类与样本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "莫里森出版了大量的关于历史出版物的书籍"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各书的出版社与版次",
+     "state": "not_found",
+     "scope": "出版社与版次本章无据",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把排印变成一门有历史的学科：莫里森的著作让「好印刷」有了可引用的依据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-times-new-roman-ch23",
+   "title": "Times New Roman 字体",
+   "description": "莫里森 1929 年起为《泰晤士报》作顾问时，批评该报的印刷与布局并设计的新字体（图 23.17），很大程度上受早期 Plantin 印刷体影响；1932 年《泰晤士报》开始使用，随后经蒙纳公司推广获得更广泛用途，既满足现代字体需求又植根于传统。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "罗马体字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "图23.17：斯坦利·莫里斯，新罗马字体，1932年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "# ABCDEFGHIJKLMNOPQRSTUVWXYZ 890?!£ abcdefghjklmnopqrstuvwxyz ABCDEGHKMNQRSTUWY"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "斯坦利·莫里森",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "在这个过程中他设计了一种新的字体，即新罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "纳公司却让这种字体获得更广泛的用处"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1929 年起设计，1932 年启用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "当1929年他开始在《泰晤士报》当顾问的时候"
+      },
+      {
+       "block": "S0164",
+       "quote": "1932年《泰晤士报》使用了这种字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "受早期 Plantin 印刷体影响；满足现代需求而植根传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "这一新的字体很大程度上受到一种早期“Plantin”印刷体的影响"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Times New Roman，不含 Plantin 原字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这种字体在市场上很受欢迎，很是满足了现代字体的需求，却又植根于传统字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "图 23.17 图注作者名作「斯坦利·莫里斯」，与正文「莫里森」不一致；本章未记该字体的字重与各号尺寸",
+     "state": "disputed",
+     "conflict": "图注作者名与正文译名不一致（莫里斯／莫里森）",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "图23.17：斯坦利·莫里斯，新罗马字体，1932年"
+      },
+      {
+       "block": "S0164",
+       "quote": "当1929年他开始在《泰晤士报》当顾问的时候"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "为一份报纸设计的字体成为全世界最常用的字体：功能性需求造就了最大的普遍性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-albertus-ch23",
+   "title": "Albertus 字体",
+   "description": "德国印刷工人伯特霍尔德·沃尔普 1932 至 1940 年间设计、由蒙纳公司出品的字体；他常使用这种字体以唤起人们对鲁道夫·科赫厚黑体的感觉与记忆。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "另外一种字体是“艾伯塔斯（Albertus）”（1932—1940）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "另外一种字体是“艾伯塔斯（Albertus）”（1932—1940）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伯特霍尔德·沃尔普",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "是由伯特霍尔德·沃尔普（Berthold Wolpe, 1905—1989）设计的"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "公司也会委托一些现代设计师去补充“Gill Sans”字体的使用"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932—1940 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "“艾伯塔斯（Albertus）”（1932—1940）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "唤起对鲁道夫·科赫厚黑体的感觉与记忆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "为了唤起人们关于鲁道夫·科赫的厚黑体的感觉和记忆"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Albertus，不含同期的 Ashley Script 等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "另外一种字体是“艾伯塔斯（Albertus）”（1932—1940）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该字体的字重与使用场合",
+     "state": "not_found",
+     "scope": "字重本章无据",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "他会经常使用这种字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "移民设计师在英国字体工业中的位置：德国印刷传统被带进蒙纳的产品线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-beatrice-warde-ch23",
+   "title": "比阿特莉斯·沃德",
+   "description": "美国印刷学者，1927 年起编辑《蒙纳纪事》，两年后成为蒙纳公司外宣经理，持续撰写印刷文章；1932 年在《印刷是无形的》一文中把好的印刷比作水晶玻璃的透明性，该文后以《水晶高脚杯》之名行世。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Beatrice Warde",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "比阿特莉斯·沃德（Beatrice Warde, 1900—1969）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "比阿特莉斯·沃德（Beatrice Warde, 1900—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷学者；企业外宣经理；编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "沃德成为蒙纳公司的外宣经理"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《印刷是无形的》（后名《水晶高脚杯》，1932）；编辑《蒙纳纪事》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "1932年，他在《印刷是无形的》这篇文章中把好的印刷比作水晶玻璃的透明性"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "蒙纳公司（《蒙纳纪事》编辑、外宣经理）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯·沃德（Beatrice Warde, 1900—1969）从1927年开始编辑的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与赴英时间",
+     "state": "not_found",
+     "scope": "教育背景本章无据",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "他继续写了不少关于印刷方面的文章"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「印刷是无形的」——这句话成了现代排印的伦理基础：好的排版应让人忘记排版。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-monotype-recorder-ch23",
+   "title": "《蒙纳纪事》",
+   "description": "蒙纳公司的对外刊物，1927 年起由沃德编辑，藉此把公司的活动与印刷知识传递到大众之中，提升了公司声誉。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《蒙纳纪事》（Monotype Recorder）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "企业印刷刊物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯·沃德（Beatrice Warde, 1900—1969）从1927年开始编辑的"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1927 年起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "从1927年开始编辑的"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "比阿特莉斯·沃德（编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "从1927年开始编辑的"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "蒙纳公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "蒙纳公司 的活动传递到大众之中"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "公司活动与印刷知识文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "蒙纳公司 的活动传递到大众之中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该刊期数与发行范围",
+     "state": "not_found",
+     "scope": "期数与发行本章无据",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "企业刊物的软性影响：一家字体公司靠一本杂志建立了专业权威。",
+   "questions": ""
+  }
+ ]
+}

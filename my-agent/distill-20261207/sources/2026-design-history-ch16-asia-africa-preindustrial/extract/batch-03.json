@@ -1,0 +1,1807 @@
+{
+ "doc_id": "2026-design-history-ch16-asia-africa-preindustrial",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-jaipur-exhibition-ch16",
+   "title": "斋浦尔展览（1883）",
+   "description": "斋浦尔王公出资筹划、1883年举办、持续两个月的工艺品展览，由英国人托马斯·霍尔本·亨得利负责，展品约7,000件，以斋浦尔及邻近地区特色为主。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "本土工艺品展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "为了促进本土工艺的发展，斋浦尔的王公出资筹划了斋浦尔展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1883年举办，持续两个月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "展览于1883年举办，持续了两个月的时间"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "斋浦尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "斋浦尔的王公出资筹划了斋浦尔展览"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "斋浦尔王公出资；英国人托马斯·霍尔本·亨得利任展览负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "展览负责人是英国人托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年）"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "为促进本土工艺发展；主办者希望保留印度手工业的真实性与正宗性并使其免受欧洲影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "与吉卜林和伯德伍德相类似，亨得利想要保留印度手工业的真实性、正宗性，并希望保护它使它免受欧洲影响"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展品从印度许多地区征集，实际以斋浦尔及若干邻国特色为主，品类含纺织品、军备装甲、涂料、家具、毛毯、陶器、铜器等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "虽然展览包含了从印度许多地区征集而来的物品，但是它更多地体现了斋浦尔及其他一些邻国的特色"
+      },
+      {
+       "block": "S0044",
+       "quote": "具体囊括了纺织品、军备装甲、涂料、家具、毛毯、陶器、铜器以及其他项目"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "参展展品约7,000件；为在展后继续陈列，亨得利与王公在1887年合办向公众开放的博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "参展的展品约7,000件"
+      },
+      {
+       "block": "S0044",
+       "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "被史家视为由当地人民主动发起、体现当地经济文化倾向的展会，而非听命于英国政策",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "它们是由当地人民主动发起，并且体现了当地经济和文化发展的倾向性，而不是被动地听命于英国的政策"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记展期、负责人、品类与件数，未记预算、场地与观众数",
+     "state": "inferred",
+     "basis": "经费、场地与参观人次本章未记",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "参展的展品约7,000件"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章第一个\"由本地出资、本地发起\"的展会样本，与伦敦的帝国展会构成一组对照：同样的工艺，不同的主办者，不同的叙事。",
+   "questions": "若展品以斋浦尔本地为主，展览究竟在展示\"印度\"还是\"斋浦尔\"？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-hendley-thomas-ch16",
+   "title": "托马斯·霍尔本·亨得利",
+   "description": "1847—1917年的英国人，医生出身而兴趣远及医药培训之外；1883年斋浦尔展览的负责人，1887年与王公合办博物馆。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Thomas Holbein Hendley（托马斯·霍尔本·亨得利）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1847—1917年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "医生；斋浦尔展览负责人；博物馆合办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他是一名兴趣爱好远不止医药培训的医生"
+      },
+      {
+       "block": "S0044",
+       "quote": "展览负责人是英国人托马斯·霍尔本·亨得利"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "主持1883年斋浦尔展览；1887年与斋浦尔王公合办博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "展览于1883年举办，持续了两个月的时间"
+      },
+      {
+       "block": "S0044",
+       "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "与吉卜林、伯德伍德相类，主张保留印度手工业的真实性与正宗性并使其免受欧洲影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "与吉卜林和伯德伍德相类似，亨得利想要保留印度手工业的真实性、正宗性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其职务与主张，未记其行政身份与著述",
+     "state": "inferred",
+     "basis": "官职、任期与著作本章未记",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他是一名兴趣爱好远不止医药培训的医生"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个殖民地官员以\"保护正宗性\"为名办展，保护与占有在此难以分开。",
+   "questions": "他与伯德伍德的\"纯粹性\"论调几乎同构，差别只在他是办展者而非著书者。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "museum",
+   "role": "subject",
+   "id": "institution-jaipur-museum-ch16",
+   "title": "斋浦尔博物馆",
+   "description": "1887年由亨得利与斋浦尔王公合办、向公众开放的博物馆，用于在展会后继续陈列1883年斋浦尔展览的展品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "斋浦尔博物馆（本章未记正式馆名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1887年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "亨得利与斋浦尔王公合办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "斋浦尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "承接斋浦尔展览的展品，供展后继续陈列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "为了在展会结束后能够把这些物品继续陈列出来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记馆名、馆址与藏品数量",
+     "state": "not_found",
+     "scope": "馆名与藏品规模本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "合办了一个向公众开放的博物馆"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "展览→博物馆的转换使\"临时陈列\"变成常设制度：工艺被固定为可反复观看的对象。",
+   "questions": "这一博物馆与孟买的印度工业制造博物馆在藏品性质上有何不同？本章未作比较。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-tillotson-local-initiative-ch16",
+   "title": "提洛森论斋浦尔展会与博物馆的本地主动性",
+   "description": "历史学家吉尔斯·提洛森认为，斋浦尔的展会与博物馆不同于印度其他地方，它们由当地人民主动发起并体现当地经济文化发展的倾向，而非被动听命于英国政策。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "斋浦尔的展会和博物馆不同于印度其他地方：由当地人民主动发起、体现当地经济和文化发展的倾向性，而不是被动地听命于英国的政策",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这个展会和博物馆不同于印度的其他地方，它们是由当地人民主动发起"
+      },
+      {
+       "block": "S0044",
+       "quote": "而不是被动地听命于英国的政策"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "吉尔斯·提洛森（Giles Tillotson）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "正如历史学家吉而斯·提洛森（Giles Tillotson）指出的那样"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "斋浦尔是没有直接由英国统治的相对独立国家，政策由当地王公设定",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "斋浦尔是一个没有直接由英国统治的相对独立国家"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "同一判断可用来解释斋浦尔艺术学校与展览均由王公主导这一系列事实",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "斋浦尔的王公出资筹划了斋浦尔展览"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只转述提洛森的结论，未引其原著，也未给出与其他地区的系统比较",
+     "state": "inferred",
+     "basis": "未引提洛森原文，比较范围仅限本章所及地区",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "正如历史学家吉而斯·提洛森（Giles Tillotson）指出的那样"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条判断为本章提供了一个反例坐标：殖民地的工艺政策并非只有\"英国强制\"一种来源。",
+   "questions": "\"本地发起\"是否等于\"本地受益\"？展览的负责人仍是英国人，这一点提洛森的判断未涉及。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-colonial-india-exhibition-ch16",
+   "title": "殖民文化与印度文明展会（1886，伦敦）",
+   "description": "1886年在伦敦举办的帝国展会，吸引550万参观者；印度展区位于中心位置，把印度描绘成遍布奢华宫殿与乐观匠人的珍稀宝地。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民与殖民地文明主题展会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "殖民文化与印度文明展会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1886年在伦敦召开",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一展会于1886年在伦敦成功召开并且吸引了550万参观者"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一展会于1886年在伦敦成功召开"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "印度织工、制陶工、木雕工、冶金工、漂染工等手工匠人在展场设工作室现场呈现技艺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "印度织工、制陶工、木雕工、冶金工、漂染工和其他手工匠人设立了各个工作室"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "印度展区以木雕屏风与取自印度各地的建筑材料装饰，由吉卜林召集团队完成；设本土村庄模型，内有成排商店与真人大小的商人形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "会展中的印度展区使用木雕屏风和取材于印度不同地方的建筑材料作为装饰"
+      },
+      {
+       "block": "S0049",
+       "quote": "展会区设置了一个本土村庄的模型，在模型内部有着成排的商店和真人大小的商人形象"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "参观者达550万人次；《伦敦时报》称其展示了东方土地上\"亘古不变的壮观景象\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "吸引了550万参观者"
+      },
+      {
+       "block": "S0049",
+       "quote": "展示了这块古老的东方土地上亘古不变的壮观景象"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "展会的鲜明特色实现了宣传目的：营造英国帮助印度维护传统的和谐景象，而实际是英国为自身经济所得对印度加以开发利用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "即创造了一幅英国人民帮助印度维护传统的和谐景象"
+      },
+      {
+       "block": "S0049",
+       "quote": "而实际情况却是英国为了自身经济所得而无情地对印度进行开发利用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记展期、观众量与展区布置，未记主办机构与财政",
+     "state": "inferred",
+     "basis": "主办方与展区面积本章未记",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "吸引了550万参观者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章的核心案例：工艺的真实性被当作帝国宣传的素材，\"保护传统\"与\"开发掠夺\"在同一展场中同时完成。",
+   "questions": "真人大小的商人形象与真人匠人同处一室，观看关系如何被安排？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-gwalior-gate-ch16",
+   "title": "瓜廖尔大门石刻",
+   "description": "从印度装船运至伦敦、用作1886年殖民文化与印度文明展会宫殿分会场入口的石刻大门，构思出自J.B.基思；同时被寄望于为印度石刻工艺打开出口市场。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "石刻建筑构件（门）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "展会的标志是瓜廖尔大门石刻"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "J.B.基思（构思）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这个大门的想法来自J.B.基思（J.B.Keith，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "石材（石刻）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "展会的标志是瓜廖尔大门石刻"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "殖民文化与印度文明展会（1886，伦敦），由瓜廖尔王公赞助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一展会于1886年在伦敦成功召开"
+      },
+      {
+       "block": "S0048",
+       "quote": "他成功地说服了瓜廖尔的王公赞助这一项目"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "作为展会中宫殿分会场的入口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "并把它用作展览中宫殿分会场的入口"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "基思主张该项目一方面可帮助2000名穷困的印度手工业者，另一方面为印度石刻工艺打开出口市场；斯皮尔指出他混合了印度教与穆斯林不同时期的教义，生成一个混合的结果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他坚称这一项目一方面可以帮助2000名穷困的印度手工业者"
+      },
+      {
+       "block": "S0048",
+       "quote": "另一方面还能为印度的石刻工艺打开出口市场"
+      },
+      {
+       "block": "S0048",
+       "quote": "基思混合了印度教和穆斯林在不同时期的教义并一次生成了一个混合的结果"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1886年在伦敦殖民文化与印度文明展会中展出，由印度装船运抵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这一展会于1886年在伦敦成功召开"
+      },
+      {
+       "block": "S0045",
+       "quote": "人们把它从印度装船运到展会"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章所述为展场中的一次搭建，实物现状与保存地点未记",
+     "state": "not_found",
+     "scope": "展后去向本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "并把它用作展览中宫殿分会场的入口"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记构思者、运输与用途，未记尺寸、原址与雕工",
+     "state": "inferred",
+     "basis": "尺寸、原建筑位置与工匠本章未记",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "展会的标志是瓜廖尔大门石刻"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一座真实的印度建筑构件被拆运到伦敦充当\"入口\"，这正是本章所说的\"开发利用\"最直白的形式。",
+   "questions": "\"混合教义\"的评语与伯德伍德谴责的\"混合形式\"正好相反：同样混杂，一个被批评，一个被采用。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-keith-jb-ch16",
+   "title": "J.B.基思",
+   "description": "生卒年不详的印度中心纪念馆馆长，说服瓜廖尔王公赞助1886年伦敦展会的瓜廖尔大门项目，并为其给出就业与出口两重理由。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "J.B. Keith（J.B.基思）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "J.B.基思（J.B.Keith，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "J.B.基思（J.B.Keith，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印度中心纪念馆馆长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "中心纪念馆馆长，他成功地说服了瓜廖尔的王公赞助这一项目"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "策划瓜廖尔大门运往伦敦参展，并说服瓜廖尔王公赞助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他成功地说服了瓜廖尔的王公赞助这一项目"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "斯皮尔评其把印度教与穆斯林不同时期的教义混合，生成一个混合的结果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "正如杰弗瑞·L.斯皮尔（Jeffrey L. Spear）所说，基思混合了印度教和穆斯林在不同时期的教义并一次生成了一个混合的结果"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任职机构全称与在印经历，生卒年亦缺",
+     "state": "not_found",
+     "scope": "生卒年、任职履历本章无据",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "中心纪念馆馆长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他给出的两条理由——救济穷困匠人、打开出口市场——把\"保护工艺\"直接换算成殖民地贸易政策。",
+   "questions": "以救济为名的工艺项目，其受益者是匠人还是出口商？本章只记基思的说法。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-harmony-display-narrative-ch16",
+   "title": "帝国展会中的\"和谐景象\"叙事",
+   "description": "把印度呈现为亘古不变、原始纯粹的东方，从而营造英国帮助印度维护传统的和谐景象；这一叙事与英国对印度的经济开发并行。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展会以\"亘古不变的壮观景象\"描述印度，宣称这些文化传统只有在印度才能作为原始纯粹形态保存下来，由此营造英国帮助印度维护传统的和谐景象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "展示了这块古老的东方土地上亘古不变的壮观景象"
+      },
+      {
+       "block": "S0049",
+       "quote": "这些文化传统只有在印度才能作为一种原始的纯粹形态得以保存下来"
+      },
+      {
+       "block": "S0049",
+       "quote": "即创造了一幅英国人民帮助印度维护传统的和谐景象"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "对本土匠人装饰技巧的推崇本出于保护文化完整性的愿望，但同一态度很容易被移用于殖民展会的宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "对印度本土匠人装饰技巧的推崇是基于保护印度传统文化完整性的一种发自本心的愿望"
+      },
+      {
+       "block": "S0045",
+       "quote": "但是相同的态度也比较容易适用于殖民文化与印度文明展会的宣传"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "展区以木雕屏风、各地建材、匠人工作室与本土村庄模型构成一个自足的\"印度\"，观者所见即全部证据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "印度展区使用木雕屏风和取材于印度不同地方的建筑材料作为装饰"
+      },
+      {
+       "block": "S0049",
+       "quote": "并把他们的工艺技巧带到了英国的展会上分别呈现"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "实际情形是英国为自身经济所得而无情地对印度进行开发利用，展场的和谐与经济的掠夺同时成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "而实际情况却是英国为了自身经济所得而无情地对印度进行开发利用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章引用《伦敦时报》评语作为叙事样本，未记其全文与刊期",
+     "state": "inferred",
+     "basis": "报评原文与刊期未记",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "《伦敦时报》（London Times）对这些展览大加赞扬"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "工艺的\"纯粹性\"在此变成了意识形态装置：越是强调不变，越能掩盖正在发生的经济改造。",
+   "questions": "这套叙事与第 15 章各殖民博览会的\"文明分野\"话术是否同一套？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-swadeshi-ch16",
+   "title": "斯瓦黛西（swadeshi）",
+   "description": "1872年拉内德在浦那的经济演说中提出的观念：坚持购买本土产品，哪怕它们比外国商品更贵或质量更差。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "要坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "在演说过程中他提出了“斯瓦黛西”（swadeshi）的观念"
+      },
+      {
+       "block": "S0053",
+       "quote": "即要坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "\"swadeshi\"（斯瓦黛西）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他提出了“斯瓦黛西”（swadeshi）的观念"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1872年，浦那",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年），在浦那城做了一系列有关经济的演说"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "加斯提斯·买哈德·歌韦德·拉内德；G.V.乔什；后由甘地在20世纪20年代早期实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "其中的领军人物是英国经济剥削的主要批评家G.V.乔什（G.V.Joshi, 1851—1911年）也开始为自己本土服饰纺纱织线"
+      },
+      {
+       "block": "S0053",
+       "quote": "正像穆罕默德·甘地（Mohandas Gandhi）在20世纪20年代早期的所作所为一样"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "以购买本土商品支持本地工厂；在大约1903年的孟加拉有可能发展为全面抵制英货运动或闭关锁国举措",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "支持当地工厂生产更多产品的动力是购买印度制造的商品，而不是外国制造的产品"
+      },
+      {
+       "block": "S0052",
+       "quote": "在大约1903年的孟加拉，这有可能会发展成全面抵制英货运动或闭关锁国举措"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪90年代全国各地报纸鼓吹快速工业化，呼吁抵制外国货、销售本土产品、成立协会（如1881年创建的德希提拉）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "到了19世纪90年代，全国各地的报纸都在鼓吹快速的工业化"
+      },
+      {
+       "block": "S0053",
+       "quote": "如创建于1881年的德希提拉（Deshi Tirjat）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记观念提出与传播，未记其组织形态与成效数据",
+     "state": "inferred",
+     "basis": "无销售量或抵制成败的统计",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "即要坚持购买本土产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把消费选择变成政治判断：明知更贵更差仍须买本国货，这是以经济代价换主权的早期表述。",
+   "questions": "与 20 世纪甘地的土布运动相比，19 世纪末的斯瓦黛西更多出自中产阶级的职业诉求，二者可否同论？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-ranade-ch16",
+   "title": "加斯提斯·买哈德·歌韦德·拉内德",
+   "description": "1842—1901年的印度改革者、印度国会创立者，1872年在浦那作经济演说提出斯瓦黛西观念，是印度第一批工业化的支持者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Justice Mahadev Govind Ranade（加斯提斯·买哈德·歌韦德·拉内德）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1842—1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印度改革者、印度国会创立者、工业化倡导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "印度改革者、后来印度国会的创立者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1872年在浦那作一系列经济演说并提出斯瓦黛西观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年），在浦那城做了一系列有关经济的演说"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "经济演说（本章未记单篇题名）",
+     "state": "inferred",
+     "basis": "演说题名与结集情况本章未记",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "在演说过程中他提出了“斯瓦黛西”（swadeshi）的观念"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其演说激起很多正面回应；他成为印度第一批工业化的支持者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他的演说激起了很多正面的回应"
+      },
+      {
+       "block": "S0053",
+       "quote": "拉内德成为印度第一批工业化的支持者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其演说与主张，未记其司法职务与具体政策主张",
+     "state": "inferred",
+     "basis": "其法官身份与著作本章仅一句带过",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "拉内德成为印度第一批工业化的支持者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的立场是\"先用外国技术与机械，直到不再需要外国帮助\"：以借用求自主，与伯德伍德的拒斥机器正好相反。",
+   "questions": "同一位作者既倡斯瓦黛西又主张引进外国机械，这一张力如何在国大党内部被消化？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-joshi-gv-ch16",
+   "title": "G.V.乔什",
+   "description": "1851—1911年的印度评论者，英国经济剥削的主要批评家，斯瓦黛西主张的领军人物，亲自为本族服饰纺纱织线。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "G.V. Joshi（G.V.乔什）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "G.V.乔什（G.V.Joshi, 1851—1911年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1851—1911年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "G.V.乔什（G.V.Joshi, 1851—1911年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国经济剥削的主要批评家、斯瓦黛西主张的领军人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "其中的领军人物是英国经济剥削的主要批评家G.V.乔什（G.V.Joshi, 1851—1911年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为本土服饰纺纱织线，以行动实践斯瓦黛西",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "也开始为自己本土服饰纺纱织线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在斯瓦黛西的响应者中点名，未记其著述与职业",
+     "state": "inferred",
+     "basis": "其经济学著作与任职本章无据",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "英国经济剥削的主要批评家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把主张落到自纺自织，是本章中\"观念—身体实践\"最短的一次连接，也预示了后来甘地的做法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-bose-pramathanath-ch16",
+   "title": "帕拉马森纳·博斯",
+   "description": "1855—1935年的孟加拉地质学家，1886年出版小册子，呼吁孟加拉提供更好的技术教育、成立独立的科学与技术研究所、建设工业发展的社会，并提出\"科学工业\"术语。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pramathanath Bose（帕拉马森纳·博斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1855—1935年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "孟加拉地质学家、工业教育倡导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1886年出版小册子，提出技术教育、独立科研机构与工业社会三项呼吁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "比如在1886年，孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子"
+      },
+      {
+       "block": "S0054",
+       "quote": "其内容包括呼吁孟加拉提供更好的技术教育"
+      },
+      {
+       "block": "S0054",
+       "quote": "呼吁成立一家独立的科学和技术研究所，呼吁建设一个工业发展的社会"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "小册子（本章未记题名），其中提出\"科学工业\"（science-industries）术语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他提出了“科学工业”（science-industries）这一术语"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其倡议引发1891年工业会议召开，会议的主要影响是印度工业协会成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "博斯的倡议引发了1891年工业会议的召开"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其身份、小册子与倡议后果，未记其地质学著作",
+     "state": "inferred",
+     "basis": "其专业著作与任职本章未记",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "孟加拉地质学家帕拉马森纳·博斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把\"技术教育\"从工艺训练推向科学研究，这是本章中唯一明确提出独立科研机构的主张。",
+   "questions": "为何是地质学家而非工艺学校的教师提出科学工业？本章未作答。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-science-industries-ch16",
+   "title": "\"科学工业\"（science-industries）",
+   "description": "博斯1886年小册子中提出的术语，涵盖纺织、制革、玻璃制造与冶金，把工业界定为以科学为基础的产业门类。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以\"科学工业\"统称纺织、制革、玻璃制造和冶金等以科学为基础的产业门类",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他提出了“科学工业”（science-industries）这一术语"
+      },
+      {
+       "block": "S0054",
+       "quote": "其内容涵盖了纺织、制革、玻璃制造和冶金"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "science-industries",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他提出了“科学工业”（science-industries）这一术语"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1886年，博斯的小册子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "比如在1886年，孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "帕拉马森纳·博斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他提出了“科学工业”（science-industries）这一术语"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "配套主张为兴办技术教育、设立独立的科学与技术研究所、建设工业发展的社会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "呼吁成立一家独立的科学和技术研究所，呼吁建设一个工业发展的社会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记术语与所涵盖门类，未记其定义与论证",
+     "state": "inferred",
+     "basis": "小册子原文未引，定义边界不明",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "其内容涵盖了纺织、制革、玻璃制造和冶金"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这个术语把\"工艺\"与\"科学\"接通，为后来印度工业协会的议程提供了词库。",
+   "questions": "与英国\"应用艺术\"的分类相比，\"科学工业\"把重心从形式移到了材料与流程。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-indian-industrial-association-ch16",
+   "title": "印度工业协会",
+   "description": "1891年工业会议后成立的协会，负责举办公益讲座、尝试新的工业流程、通过会展促进工业化；1905年后重要性减弱。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "印度工业协会（本章未记英文原名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这次会议举行的主要的影响是印度工业协会就此成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1891年工业会议后成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "博斯的倡议引发了1891年工业会议的召开"
+      },
+      {
+       "block": "S0054",
+       "quote": "印度工业协会就此成立"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "由1891年工业会议催生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "博斯的倡议引发了1891年工业会议的召开"
+      },
+      {
+       "block": "S0054",
+       "quote": "这次会议举行的主要的影响是印度工业协会就此成立"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "负责举办公益讲座、尝试新的工业流程、通过会展促进工业化；1905年重要性减弱，因其他组织也开始讨论类似问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "协会负责举办公益讲座，尝试新的工业流程，并通过会展促进工业化进程"
+      },
+      {
+       "block": "S0054",
+       "quote": "然而到了1905年，协会的重要性减弱了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会章程、会员与经费",
+     "state": "not_found",
+     "scope": "组织章程与会员构成本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "印度工业协会就此成立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章唯一一个以\"试新工艺\"为日常职能的协会，把工业化从言论推进到试验。",
+   "questions": "1905年之后接替其议程的是哪些组织？本章只说\"其他组织\"，未点名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-deshi-tirjat-ch16",
+   "title": "德希提拉（Deshi Tirjat）",
+   "description": "1881年创建的协会，被19世纪90年代鼓吹工业化的报纸举为实现抵制外国货、销售本土产品等目标的组织手段。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "德希提拉（Deshi Tirjat）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "如创建于1881年的德希提拉（Deshi Tirjat）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1881年创建",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "如创建于1881年的德希提拉（Deshi Tirjat）"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "被报纸举为帮助实现抵制外国货与销售本土产品等目标的协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "呼吁成立协会以帮助实现这些目标，如创建于1881年的德希提拉（Deshi Tirjat）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在举例中出现，未记其活动与规模",
+     "state": "inferred",
+     "basis": "仅有名称与创建年，活动内容本章无据",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "如创建于1881年的德希提拉（Deshi Tirjat）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它的存在说明斯瓦黛西已从消费倡议走向组织化，但本章对其只留下一行。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-naroji-dadabhai-ch16",
+   "title": "达达拜·那鲁吉",
+   "description": "1825—1917年的印度学者与国大党创始人，19世纪60年代最早提出印度贫困问题的学者，其经济理论是多种抵抗政策的重要依据。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dadabhai Naroji（达达拜·那鲁吉）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1825—1917年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "学者、国大党创始人、独立运动领袖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "达达拜·那鲁吉是国会的创始人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在19世纪60年代第一个提出印度贫困问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "也是第一个在19世纪60年代提出印度贫困问题的学者"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其经济理论在多种抵抗政策的缘由中影响较大；最初呼吁英国政府负主要责任，随后成为独立运动领袖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）经济理论影响较大"
+      },
+      {
+       "block": "S0055",
+       "quote": "最初，那鲁吉呼吁英国政府需要负主要责任，但随后他成为独立运动的领袖"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体著作名与\"财富外流\"论的表述",
+     "state": "inferred",
+     "basis": "其著作与理论内容本章未展开",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "经济理论影响较大"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把贫困解释为英国抽走财富的结果，这一经济学论证比工艺保护论更能支撑政治动员。",
+   "questions": "他的\"财富外流\"说与伯德伍德的\"工艺衰败\"说指向同一现象，解释路径却完全不同。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-inc-ch16",
+   "title": "印度国民大会党（INC）",
+   "description": "1885年成立的印度政党，为通过改革创新抵抗殖民政策提供组织支持；19世纪90年代初呼吁放弃外国服饰与奢侈品，1901年开始把工业化提上议程。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "印度国民大会党（INC）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "1885年成立的印度国民大会党（INC）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1885年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "1885年成立的印度国民大会党（INC）"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "19世纪90年代初代表强烈呼吁同伴放弃外国服饰和奢侈品；1901年开始把工业化提上议程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "19世纪90年代初，国会代表强烈呼吁自己的同伴放弃外国服饰和奢侈品"
+      },
+      {
+       "block": "S0055",
+       "quote": "而到了1901年，国会开始把工业化提上议程"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "达达拜·那鲁吉为其创始人之一，其经济理论影响党内抵抗路线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "达达拜·那鲁吉是国会的创始人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记成立年、主张演变与思想来源，未记组织结构与派系",
+     "state": "inferred",
+     "basis": "组织章程、派系与地方分支本章未记",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "促成了一个组织的形成，可以通过改革创新为抵抗政策提供支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从\"放弃外国服饰\"到\"把工业化提上议程\"，国大党的主张把消费抵制推进到产业政策，正是本章所记趋势的制度化。",
+   "questions": "1901年\"提上议程\"的具体决议内容为何？本章未记。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-india-industrialization-thrust-ch16",
+   "title": "19世纪末印度的工业化诉求趋势",
+   "description": "至世纪末，拒绝外国商品的意愿强于本土产品取而代之的能力，但工业化作为方向已不可逆；它并非1947年独立运动的驱动因素，而最终成为印度发展的中心需要。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "拒绝外国商品的意愿比印度本土产品取而代之的能力更加强烈，但趋势无可避免，更多国家领导人因此呼吁印度工业化，而英国一直抵制印度的工业化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "虽然人们拒绝外国商品的意愿比印度本土产品取而代之的能力更加强烈"
+      },
+      {
+       "block": "S0056",
+       "quote": "这一趋势最终将鼓励更多国家领导人呼吁印度工业化进程，尽管英国一直抵制印度的工业化"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "新的印度中产阶级在1850年后出现，多从事股票经纪或英国企业中层管理，其中有人兼具资本精神与企业精神，因而避开工艺浪漫主义、转而思考印度如何发展自己的工业力量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "尤其是新的印度中产阶级在1850年后开始出现，他们对工业化有很大的诉求"
+      },
+      {
+       "block": "S0051",
+       "quote": "他们会避开工艺的浪漫主义，开始思考印度如何才可能发展自己的工业力量"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "工业化不是导致1947年印度独立的驱动因素，但它最终成为印度发展的中心需要",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "工业化不是导致1947年印 度独立运动的驱动因素"
+      },
+      {
+       "block": "S0056",
+       "quote": "虽然它最终成为印度发展的中心需要"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "19世纪末20世纪初的印度领导人开始在理论与实践两方面为工业化奠定基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "其部分原因是19世纪末20世纪初的印度领导人开始从理论和实践两方面不断为工业化奠定基础"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章给出的是趋势判断，未给产业统计或投资数据",
+     "state": "inferred",
+     "basis": "无产量、投资与关税数据",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "这一趋势最终将鼓励更多国家领导人呼吁印度工业化进程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章以这条判断收束印度部分：工艺保护论让位于工业化的政治经济学，而设计教育的问题始终悬在两者之间。",
+   "questions": "中产阶级的诉求与匠人的处境在此分道：谁代表\"印度工艺\"发言？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "fair",
+   "role": "context",
+   "id": "event-bengal-religious-fairs-ch16",
+   "title": "孟加拉年度宗教聚会中的工艺展示（1867—1880年前后）",
+   "description": "在加尔各答举行的年度印度教徒集会及其后的宗教聚会，从1867年持续到1880年左右，展示印度工艺美术与艺术、文学、音乐活动，促进民族精神。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "宗教聚会兼工艺与文艺展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "从1867年开始一直持续到1880年左右的宗教聚会展示了印度的工艺美术以及别具特色的艺术、文学、音乐等活动"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1867年起持续到1880年左右",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "从1867年开始一直持续到1880年左右的宗教聚会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "加尔各答（孟加拉）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "在加尔各答孟加拉市举行"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "一年一度的印度教徒集会之后，宗教聚会展示工艺美术及艺术、文学、音乐活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "然而在此之前是一年一度的印度教徒集会"
+      },
+      {
+       "block": "S0052",
+       "quote": "展示了印度的工艺美术以及别具特色的艺术、文学、音乐等活动"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "促进了民族精神",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "促进了民族精神"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在论述抵制英货的背景时提到，未记主办方与规模",
+     "state": "inferred",
+     "basis": "主办者、规模与展品本章未记",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "促进了民族精神"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "工艺展示在此不是殖民地宣传，而是民族精神的培养场：同一批器物，换了语境就换了政治含义。",
+   "questions": "宗教聚会中的工艺展示与帝国展会的工艺陈列，观众与目的如何不同？"
+  }
+ ]
+}

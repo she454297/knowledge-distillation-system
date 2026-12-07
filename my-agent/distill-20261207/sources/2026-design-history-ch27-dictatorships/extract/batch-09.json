@@ -1,0 +1,1117 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "factory",
+   "role": "subject",
+   "id": "building-lingotto-ch27",
+   "title": "菲亚特灵格托汽车厂（Lingotto）",
+   "description": "20 世纪 20 年代初开办的巨大钢筋混凝土建筑，屋顶有测试轨道，由建筑师与造船工程师迈特-图科设计。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "灵格托（Lingotto）汽车厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "菲亚特公司开办灵格托（Lingotto）汽车厂"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "factory",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这是一座巨大的钢筋混凝土建筑，屋顶有一条测试轨道"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "吉亚卡莫·迈特-图科（Giacomo Matte-Trucco）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这座工厂是由建筑师和造船工程师吉亚卡莫·迈特-图科（Giacomo Matte-Trucco, 1869—1934）设计的"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "本章未记其确切地址",
+     "state": "not_found",
+     "scope": "确切地址未见于本章",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "菲亚特公司开办灵格托（Lingotto）汽车厂"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "巨大的钢筋混凝土建筑，屋顶有一条测试轨道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这是一座巨大的钢筋混凝土建筑，屋顶有一条测试轨道"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢筋混凝土",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这是一座巨大的钢筋混凝土建筑"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "菲亚特公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "工厂展现了菲亚特的意愿，它要成为一座现代工业公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其确切地址与现存状况",
+     "state": "not_found",
+     "scope": "地址与现存状况未见于本章",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "菲亚特公司开办灵格托（Lingotto）汽车厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是菲亚特采用美国大批量生产模式的建筑象征。",
+   "questions": "现存状况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-fiat-ch27",
+   "title": "菲亚特公司（Fiat）",
+   "description": "意大利最大汽车制造商，一战中供应军备，20 世纪 20 年代雇佣 30000 名工人；采用美国大批量生产方法改变意大利汽车制造系统。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "菲亚特公司（Fiat）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "菲亚特公司采用了美国大批量生产的方法"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "20世纪20年代已雇佣30000名工人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "到了20世纪20年代，已雇佣30000名工人"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "有轨电车、公交车、飞机、公路车、冰箱；发动机与车身设计制造分设部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "公司也生产多种产品，包括许多不同形式的交通工具——有轨电车、公交车、飞机、公路车等"
+      },
+      {
+       "block": "S0136",
+       "quote": "正如前面所提到的，它甚至制造冰箱"
+      },
+      {
+       "block": "S0137",
+       "quote": "阿涅利为发动机和车身的设计制造建立了不同部门"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "乔瓦尼·阿涅利（创始人）；丹特·吉奥科萨；马里奥·瑞维利·德·博蒙特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "菲亚特的创始人乔瓦尼·阿涅利（Giovanni Agnelli），是墨索里尼的支持者"
+      },
+      {
+       "block": "S0138",
+       "quote": "由1927年加入菲亚特的机械工程师丹特·吉奥科萨（Dante Giacosa, 1905—1996）设计"
+      },
+      {
+       "block": "S0138",
+       "quote": "马里奥·瑞维利·德·博蒙特（Mario Revelli de Beaumont, 1907—1985）"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "意大利政府（法西斯时期获得大量帮助）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "在法西斯时期，公司从意大利政府获得了大量帮助"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与完整车型目录",
+     "state": "not_found",
+     "scope": "创立年份与车型目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "菲亚特公司为意大利军队提供军备"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利汽车工业现代化与对美学习的主要案例。",
+   "questions": "车型目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-giovanni-agnelli-ch27",
+   "title": "乔瓦尼·阿涅利（Giovanni Agnelli）",
+   "description": "菲亚特创始人，墨索里尼的支持者；法西斯时期公司获得政府大量帮助，为发动机与车身设计制造建立不同部门。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giovanni Agnelli",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "菲亚特的创始人乔瓦尼·阿涅利（Giovanni Agnelli）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "菲亚特创始人；企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "菲亚特的创始人乔瓦尼·阿涅利（Giovanni Agnelli）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为发动机和车身的设计制造建立不同部门；采用美国大批量生产方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "阿涅利为发动机和车身的设计制造建立了不同部门"
+      },
+      {
+       "block": "S0137",
+       "quote": "菲亚特公司采用了美国大批量生产的方法，改变了意大利汽车制造系统"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "是墨索里尼的支持者，在法西斯时期公司从意大利政府获得了大量帮助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "菲亚特的创始人乔瓦尼·阿涅利（Giovanni Agnelli），是墨索里尼的支持者，在法西斯时期，公司从意大利政府获得了大量帮助"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整履历",
+     "state": "not_found",
+     "scope": "生卒年与履历未见于本章",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "乔瓦尼·阿涅利（Giovanni Agnelli）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他连接了菲亚特的大批量生产改革与法西斯政权。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fiat-508-balilla-ch27",
+   "title": "菲亚特 508「巴利拉」汽车",
+   "description": "1932 年推出，意大利第一款低价车，到 1937 年已销售 113000 辆；杜多维奇海报将其与时髦女郎并置突出优雅。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "菲亚特508「巴利拉」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "1932年，菲亚特推出了508型汽车，并使用了一个非常爱国的名字“巴利拉”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "这也是意大利第一款低价车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "1932年，菲亚特推出了508型汽车"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "菲亚特公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "菲亚特推出了508型汽车"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "到1937年已销售113000辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "到1937年已销售113000辆"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "使用非常爱国的名字「巴利拉」；杜多维奇1932年海报将这款车与衣着时髦的女郎摆在一起，把造型描绘为具有「女性的优雅」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "并使用了一个非常爱国的名字“巴利拉”"
+      },
+      {
+       "block": "S0137",
+       "quote": "马塞洛·杜多维奇（Marcello Dudovich）1932年设计的海报突出了这款汽车的优雅，他将这款车与衣着时髦的女郎摆在一起，将它的造型描绘为具有“女性的优雅”（图27.14）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "这也是意大利第一款低价车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1932年推出，到1937年已销售113000辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "1932年，菲亚特推出了508型汽车"
+      },
+      {
+       "block": "S0137",
+       "quote": "到1937年已销售113000辆"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者与尺寸",
+     "state": "not_found",
+     "scope": "设计者与尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "菲亚特推出了508型汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利第一款面向大众的低价汽车。",
+   "questions": "设计者与尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fiat-1500-ch27",
+   "title": "菲亚特 1500 汽车",
+   "description": "1934 年推出，受「克莱斯勒气流」流线型设计影响，由马里奥·瑞维利·德·博蒙特设计，是欧洲流线型汽车的先驱。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "菲亚特1500",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "1934年当它推出菲亚特1500时，受到了“克莱斯勒气流”流线型设计的影响"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "菲亚特在欧洲推出了流线型汽车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "1934年当它推出菲亚特1500时"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马里奥·瑞维利·德·博蒙特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "马里奥·瑞维利·德·博蒙特（Mario Revelli de Beaumont, 1907—1985），这位与许多意大利车企合作过的设计师，负责了这项设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "受到了「克莱斯勒气流」流线型设计的影响；是美国设计和制造方式影响菲亚特公司策略和实践的例子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "受到了“克莱斯勒气流”流线型设计的影响"
+      },
+      {
+       "block": "S0138",
+       "quote": "也是美国设计和制造方式影响这家公司策略和实践的例子"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "菲亚特在欧洲推出了流线型汽车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1934年推出的流线型汽车，本章未记产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "1934年当它推出菲亚特1500时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与售价",
+     "state": "not_found",
+     "scope": "尺寸与售价未见于本章",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "菲亚特1500"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是菲亚特挑战欧洲车身造型传统的标志。",
+   "questions": "产量与尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fiat-500-topolino-ch27",
+   "title": "菲亚特 500「米老鼠」（Topolino）",
+   "description": "1936 年开始生产的便宜大批量两座车，由丹特·吉奥科萨设计造型与发动机，是世界上最小的汽车之一。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "菲亚特500「Topolino」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "推出了一款便宜的大批量生产的两座车——菲亚特500型。因为它的尺寸，它被 亲切地称为“Topolino”，这是“米老鼠”的意大利昵称（图27.15）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "一款便宜的大批量生产的两座车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "1936年，菲亚特500开始生产的时候，是世界上最小的汽车之一"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "丹特·吉奥科萨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "它的造型和发动机都由1927年加入菲亚特的机械工程师丹特·吉奥科萨（Dante Giacosa, 1905—1996）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "弧线型格栅和稍微向后倾斜的前窗也受到美国流线型设计的影响，但没有尺寸更大的菲亚特1500那么明显",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "弧线型格栅和稍微向后倾斜的前窗也受到美国流线型设计的影响，但没有在它之前，尺寸更大的菲亚特1500那么明显"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "一款便宜的大批量生产的两座车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1936年开始生产，是世界上最小的汽车之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "1936年，菲亚特500开始生产的时候，是世界上最小的汽车之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与售价",
+     "state": "not_found",
+     "scope": "产量与售价未见于本章",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "它便宜的价格也使其比“巴利拉”车更容易被消费者接受"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它比巴利拉更易被消费者接受，是大众汽车普及的里程碑。",
+   "questions": "产量与售价需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-dante-giacosa-ch27",
+   "title": "丹特·吉奥科萨（Dante Giacosa）",
+   "description": "1927 年加入菲亚特的机械工程师，整个职业生涯为该公司服务，设计菲亚特 500 的造型和发动机。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dante Giacosa",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "丹特·吉奥科萨（Dante Giacosa, 1905—1996）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1905—1996",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "丹特·吉奥科萨（Dante Giacosa, 1905—1996）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机械工程师；汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "机械工程师丹特·吉奥科萨"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "菲亚特公司（1927年加入，整个职业生涯服务）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "由1927年加入菲亚特的机械工程师丹特·吉奥科萨（Dante Giacosa, 1905—1996）设计，他的整个职业生涯都在为这家公司服务"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "菲亚特500型造型与发动机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "推出了一款便宜的大批量生产的两座车——菲亚特500型"
+      },
+      {
+       "block": "S0138",
+       "quote": "它的造型和发动机都由1927年加入菲亚特的机械工程师丹特·吉奥科萨（Dante Giacosa, 1905—1996）设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型清单",
+     "state": "not_found",
+     "scope": "车型清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "他的整个职业生涯都在为这家公司服务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是菲亚特大众车型的核心技术设计者。",
+   "questions": "车型清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-marcello-dudovich-ch27",
+   "title": "马塞洛·杜多维奇（Marcello Dudovich）",
+   "description": "意大利顶级海报艺术家，为菲亚特 508 设计突出优雅的海报，并为「文艺复兴」商场制作大幅平版海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marcello Dudovich",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "马塞罗·杜多维奇（Marcello Dudovich, 1878—1962）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1878—1962",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "马塞罗·杜多维奇（Marcello Dudovich, 1878—1962）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家；插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "顶级海报艺术家主要有雷奥纳多·卡皮耶罗（Leonetto Cappiello, 1875—1942）、马塞罗·杜多维奇（Marcello Dudovich, 1878—1962）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1932年菲亚特508海报；「文艺复兴」商场「海和山」海报；战前为瑞考迪公司工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "1932年，菲亚特推出了508型汽车，并使用了一个非常爱国的名字“巴利拉”"
+      },
+      {
+       "block": "S0137",
+       "quote": "马塞洛·杜多维奇（Marcello Dudovich）1932年设计的海报突出了这款汽车的优雅"
+      },
+      {
+       "block": "S0166",
+       "quote": "图 27.18：马塞洛·杜多维奇，“文艺复兴”商场的《海和山》，海报，20世纪20年代"
+      },
+      {
+       "block": "S0159",
+       "quote": "杜多维奇是战前曾为米兰大型平版印刷公司瑞考迪（Ricordi）公司工作过的著名海报设计师之一"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "创造了富裕的米兰中产阶级的形象，这些顾客出入优雅的餐馆和咖啡厅，购买庞蒂等「20世纪艺术运动」设计师的昂贵家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "和其他人一样，杜多维奇创造了富裕的米兰中产阶级的形象，这些顾客出入优雅的餐馆和咖啡厅，他们购买吉奥·庞蒂以及其他“20世纪艺术运动”的设计师创造的昂贵的家具和装饰品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整海报目录",
+     "state": "not_found",
+     "scope": "海报目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "顶级海报艺术家主要有"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是意大利商业海报黄金时代的代表，也参与法西斯时期汽车广告。",
+   "questions": "海报目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-battista-pininfarina-ch27",
+   "title": "巴蒂斯塔·平尼·法拉利（Battista Pinin Farina）",
+   "description": "1930 年创建车身制造公司，设计兰吉雅阿普里利亚轿跑车，以极富诱惑力的车身设计举世闻名。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Battista Pinin Farina",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "巴蒂斯塔·平尼·法拉利（Battista Pinin Farina, 1893—1966）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1966",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "巴蒂斯塔·平尼·法拉利（Battista Pinin Farina, 1893—1966）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "车身设计师；企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "1930年创建的车身制造公司设计的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1930年创建车身制造公司；1937年兰吉雅阿普里利亚轿跑车造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "它的造型是由巴蒂斯塔·平尼·法拉利（Battista Pinin Farina, 1893—1966）1930年创建的车身制造公司设计的"
+      },
+      {
+       "block": "S0141",
+       "quote": "1937年，兰吉雅（Lancia）"
+      },
+      {
+       "block": "S0142",
+       "quote": "Lancia）创立的公司推出了阿普里利亚（Aprilia）轿跑车"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "曾经为传统车身制造商工作，也为菲亚特工作过；以其极富诱惑力的车身设计举世闻名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "曾经为传统车身制造商工作，也为菲亚特工作过，懂得车身制造业实现现代化的需要"
+      },
+      {
+       "block": "S0142",
+       "quote": "法拉利以其极富诱惑力的车身设计举世闻名"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型清单",
+     "state": "not_found",
+     "scope": "车型清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "法拉利以其极富诱惑力的车身设计举世闻名"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是意大利车身设计现代化的重要推手。",
+   "questions": "车型清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-vittorio-jano-ch27",
+   "title": "维托里奥·亚诺（Vittorio Jano）",
+   "description": "阿尔法·罗密欧主要设计师，1911 年从菲亚特起步，1923 年转入阿尔法·罗密欧，设计 P2 赛车与 6C 系列。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vittorio Jano",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "维托里奥·亚诺(Vittorio Jano, 1891—1965)"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1891—1965",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "维托里奥·亚诺(Vittorio Jano, 1891—1965)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计师；工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "另一家著名汽车制造商阿尔法·罗密欧(Alfa Romeo)的主要设计师是维托里奥·亚诺"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "菲亚特（1911年起）；阿尔法·罗密欧（1923年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "1911年他从菲亚特公司开 始了自己的职业生涯，1923年换到阿尔法·罗密欧公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "阿尔法·罗密欧P2型车；1930年6C 1750；1933年6C 2300",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "在那里设计了阿尔法·罗密欧P2型车，这款成功的赛车后来在多次大奖赛中获得第一名"
+      },
+      {
+       "block": "S0143",
+       "quote": "1930年，亚诺还设计了6C 1750"
+      },
+      {
+       "block": "S0143",
+       "quote": "此外还有1933年生产的6C 2300"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型清单",
+     "state": "not_found",
+     "scope": "车型清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "维托里奥·亚诺(Vittorio Jano, 1891—1965)"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他奠定阿尔法·罗密欧在赛车与运动汽车市场的地位。",
+   "questions": "车型清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-moto-guzzi-ch27",
+   "title": "古奇摩托公司（Moto Guzzi）",
+   "description": "1921 年成立于热那亚附近，规模不大但是意大利顶级摩托车制造商；初始车型由前飞机工程师卡罗·古奇设计。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "古奇摩托公司（Moto Guzzi）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "古奇摩托公司（Moto Guzzi）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1921年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "1921年成立于热那亚附近的古奇摩托公司（Moto Guzzi）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "热那亚附近",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "1921年成立于热那亚附近"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "卡罗·古奇（Carlo Guzzi）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "最初的摩托车由前飞机工程师卡罗·古奇（Carlo Guzzi, 1889—1964）设计"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "顶级摩托车制造商；不创造激进式创新的摩托车，而创造现有技术集成和造型最合理的摩托车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "规模不大，但是意大利的顶级摩托车制造商"
+      },
+      {
+       "block": "S0145",
+       "quote": "古奇并不创造有任何激进式创新的摩托车，而是创造现有技术集成和造型的设计上最合理的摩托车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型目录与产量",
+     "state": "not_found",
+     "scope": "车型目录与产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "后续的型号直到20世纪50年代变化也很小"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以技术集成与造型合理化而非激进创新著称。",
+   "questions": "车型目录需另查。"
+  }
+ ]
+}

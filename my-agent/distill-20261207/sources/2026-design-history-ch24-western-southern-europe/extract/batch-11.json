@@ -1,0 +1,1409 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-paillard-ch24",
+   "title": "派拉德公司（E. Paillard & Cie）",
+   "description": "自 1898 年起制造唱机的瑞士公司。1925 年生产了一种与众不同的精密设备——微型扩音器；这种微型唱机由匈牙利两兄弟沃达斯设计。公司也创造了一系列唱机原型，其中一些以不同品牌名称销往国外。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "派拉德公司（E. Paillard & Cie）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "一家名为“派拉德”的公司（E. Paillard & Cie）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营精密机械制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "自1898年起制造唱机的一家名为“派拉德”的公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1898 年（开始制造唱机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "自1898年起制造唱机"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "唱机；微型扩音器；唱机原型机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "生产了一种与众不同的精密设备——微型扩音器"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "部分原型以不同品牌名称售往国外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "其中一些以不同的品牌名称售往国外"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模与厂址",
+     "state": "not_found",
+     "scope": "规模与厂址本章无据",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "自1898年起制造唱机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瑞士「精密机械」优势在音响产品上先于手表显现，本章以此说明钟表业的技术外溢。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-vadasz-microphone-ch24",
+   "title": "派拉德微型扩音器／微型唱机",
+   "description": "1925 年由派拉德公司生产的精密设备，金属装置内安装听筒和扬声器；由匈牙利两兄弟尼古拉斯·沃达斯与艾铁恩·沃达斯设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "微型扩音器（沃达斯兄弟设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "生产了一种与众不同的精密设备——微型扩音器"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "微型扩音器／微型唱机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "这种微型唱机由匈牙利的两兄弟尼古拉斯（Nicolas，生 卒不详）和艾铁恩·沃达斯（Etienne Vadasz，生卒不详）设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "尼古拉斯·沃达斯；艾铁恩·沃达斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "由匈牙利的两兄弟尼古拉斯（Nicolas，生 卒不详）和艾铁恩·沃达斯（Etienne Vadasz，生卒不详）设计"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "派拉德公司（E. Paillard & Cie）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "一家名为“派拉德”的公司（E. Paillard & Cie）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "1925年，自1898年起制造唱机的一家名为“派拉德”的公司（E. Paillard & Cie）生产了"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "它的金属装置内安装了听筒和扬声器"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "听筒与扬声器内置于金属装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "它的金属装置内安装了听筒和扬声器"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该微型扩音器，不含派拉德其他唱机原型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "生产了一种与众不同的精密设备——微型扩音器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机尺寸、功率与产量",
+     "state": "not_found",
+     "scope": "尺寸与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "它的金属装置内安装了听筒和扬声器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「把听筒与扬声器塞进金属壳」是微型化命题，与同期荷兰飞利浦的大机柜路线相反。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-compass-camera-ch24",
+   "title": "指南针相机（Compass Camera）",
+   "description": "1937 年由日内瓦积家公司生产的另一种微型产品。它平整而不笨重，可以轻松地装进口袋里。本章以它作为瑞士精密仪器制造能力的代表。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "指南针相机（Compass Camera）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "于1937年生产的指南针相机（Compass Camera）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "微型相机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "另一种微型产品"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "积家（Jaeger Le Coultre，日内瓦）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "由日内瓦的一家公司“积家”（Jaeger Le Coultre）于1937年生产"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1937 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "于1937年生产的指南针相机（Compass Camera）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属机身（本章未记具体材质）",
+     "state": "not_found",
+     "scope": "材质本章无据",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "它平整而不笨重，可以轻松地装进口袋里"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "可装进口袋的平整小型化尺寸（本章未记具体数值）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "它平整而不笨重，可以轻松地装进口袋里（图24.17）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以便携与平整为设计目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "它平整而不笨重，可以轻松地装进口袋里"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.17（指南针相机，1937 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "图24.17：指南针相机，1937年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该相机，不含积家其他产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "于1937年生产的指南针相机（Compass Camera）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机画幅、镜头与产量",
+     "state": "not_found",
+     "scope": "技术规格本章无据",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "它平整而不笨重"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "相机是瑞士「精密＋便携」的最终证明，也是本章唯一以器物尺寸命名的现代性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-autophon-ch24",
+   "title": "奥托弗恩（Autophon）公司",
+   "description": "瑞士收音机制造商，1932 年开始生产。其 305S 系原型几乎完全复制 1928 年由沃尔特·凯斯廷设计的德国收音机，本章以此说明瑞士在收音机设计上缺少自主方案。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥托弗恩（Autophon）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "瑞士的收音机则是由奥托弗恩（Autophon）公司制造的"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营电器制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "这家公司从1932年开始进行生产"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1932 年（开始生产收音机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "这家公司从1932年开始进行生产"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "收音机（305S 系列原型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "然而他们的305S系原型却几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模与其余产品线",
+     "state": "not_found",
+     "scope": "规模与产品线本章无据",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "瑞士的收音机则是由奥托弗恩（Autophon）公司制造的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瑞士收音机靠复制德国机型起步，与「精密小件领先、家电落后」的整体格局一致。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-autophon-305s-ch24",
+   "title": "奥托弗恩 305S 收音机",
+   "description": "瑞士奥托弗恩公司生产的收音机原型，几乎完全复制 1928 年由沃尔特·凯斯廷设计的德国机型。本章把它列为「瑞士家电缺少自主设计」的证据。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "奥托弗恩 305S 系原型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "然而他们的305S系原型却几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "收音机原型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "305S系原型"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "奥托弗恩（Autophon）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "瑞士的收音机则是由奥托弗恩（Autophon）公司制造的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932 年之后（公司开始生产收音机后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "这家公司从1932年开始进行生产"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记机身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "305S系原型"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "几乎完全复制凯斯廷 1928 年的德国设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机"
+      }
+     ]
+    },
+    {
+     "key": "counterfeit_note",
+     "value": "非仿冒，但为直接复制德国机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 305S 原型，不含奥托弗恩其他机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "305S系原型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机的产量与市场表现",
+     "state": "not_found",
+     "scope": "产量本章无据",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章对「复制」的措辞很克制（「几乎完全复制」），但仍把瑞士家电的自主性判为低。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-red-arrow-ch24",
+   "title": "「红箭」（Red Arrow）列车",
+   "description": "1935 年开始投入运行的有轨电车，是瑞士联邦铁路选择流线型作为新火车首选风格后的第一列。车身有改良的流线型外观，很可能借鉴了匈牙利工程师保罗·亚雷早前在瑞士做顾问时开发的原型流线型汽车车体；它不用于拖动车辆，功能像铁路上的公交车或有轨电车，大玻璃窗提供良好视野，尤其方便进山旅游的滑雪者。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "「红箭」（Red Arrow）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "其中第一列就是“红箭”（Red Arrow）火车"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "有轨电车（流线型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "它是一辆1935年开始投入运行的有轨电车"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "瑞士联邦铁路公司（SBB）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "20世纪30年代，瑞士联邦铁路公司（SBB）仍选择流线型作为数列新火车的首选风格"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1935 年投入运行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "它是一辆1935年开始投入运行的有轨电车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车体材料",
+     "state": "not_found",
+     "scope": "车体材料本章无据",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "此车有着改良的流线型外观"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "流线型车体与大玻璃窗；不设牵引功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "这辆火车并不是用于拖动车辆，所以它的功能很像是在铁路上运行的公交车或者有轨电车"
+      },
+      {
+       "block": "S0210",
+       "quote": "它大大的玻璃窗提供了很好的视野"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "借鉴亚雷的原型流线型汽车车体，服务进山旅游的滑雪客",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "很可能借鉴了匈牙利工程师保罗·亚雷（Paul Jaray, 1899—1974）早前在瑞士做顾问工作时开发的原型流线型汽车车体"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "铁路公交化运营；观光与滑雪客流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "尤其是对那些坐火车进山旅游的滑雪爱好者来说"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收「红箭」一型，不含 SBB 其他流线型车辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "其中第一列就是“红箭”（Red Arrow）火车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该车编组、载客量与制造厂",
+     "state": "not_found",
+     "scope": "编组与载客本章无据",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "它是一辆1935年开始投入运行的有轨电车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "流线型从汽车车体移植到轨道车辆，亚雷的顾问工作是这条技术转移的中间环节。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "fair",
+   "role": "subject",
+   "id": "event-landi-1939-ch24",
+   "title": "1939 年瑞士国家展览会（Landi）",
+   "description": "瑞士政府自 1914 年以来举办的第一次全国展览，地点在苏黎世河岸。最初为庆祝工业成就，后主题改为「精神抵御」，因瑞士面对纳粹在东欧的进击与意大利法西斯主义的逼近；目标是提高民族凝聚力。展览分现代与传统两个并列部分，传统村落（Dörfli）仍是主要看点；约 80 名设计师参与海报、展品与宣传册，汉斯·艾尔尼绘制了一幅比足球场还长的壁画。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "全国性展览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "1939年，瑞士政府举办了自1914年以来的第一次全国展览——瑞士国家展览会（the Schweizerische Landesausstellung，或称Landi）"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1939 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "1939年，瑞士政府举办了自1914年以来的第一次全国展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "苏黎世河岸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "举办地点在苏黎世河岸"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "瑞士政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "1939年，瑞士政府举办了自1914年以来的第一次全国展览"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "原为庆祝工业成就，后因纳粹东进与意大利法西斯逼近改为「精神抵御」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "但它的主题后来改为“精神抵御”，因为瑞士面对着纳粹在东欧的进击和意大利法西斯主义的逼近"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "设现代与传统两个并列部分 → 委约大量建筑与户外家具 → 约 80 名设计师参与平面宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "这次展览会可以分为两个并列的部分，兼顾现代和传统"
+      },
+      {
+       "block": "S0216",
+       "quote": "大约有80名设计师"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "兰迪椅；戈沙三联海报；艾尔尼巨型壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "以民族凝聚力为目标，同时展示现代性与传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "会的目标是提高民族凝聚力"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展期、观众人数与展场面积",
+     "state": "not_found",
+     "scope": "展期与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "大约有80名设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "Landi 是本章唯一「政治危机直接改写展览主题」的案例，其设计产物（兰迪椅）反而最持久。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-landi-chair-ch24",
+   "title": "「兰迪」（Landi）椅",
+   "description": "汉斯·科雷为 1939 年瑞士国家展览会设计的一款户外家具，成为该届展览的标志性印记。可折叠堆放，具有弯曲的铝制框架，椅背与椅面上的小孔起装饰作用。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "「兰迪」（Landi）椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "户外叠放椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "一款户外家具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·科雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "瑞士国家展览会组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "组织者委托设计了大量的建筑物和一款户外家具"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1938 年（图注年代）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "图 24.18：汉斯·科雷，“兰迪”椅，1938年。"
+      },
+      {
+       "block": "S0215",
+       "quote": "这款椅子成为此次展览会标志性的印记"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铝（弯曲铝制框架）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "具有弯曲的铝制框架"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "弯曲铝制框架；可折叠堆放；椅背与椅面开孔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "这款椅子可以折叠堆放"
+      },
+      {
+       "block": "S0215",
+       "quote": "椅背和椅面上的小孔可以起到装饰作用（图24.18）"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "铝板冲压成形（本章未记工艺细节）",
+     "state": "inferred",
+     "basis": "本章只记铝制框架与开孔，未述工艺",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "具有弯曲的铝制框架"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "展览会户外休息用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "一款户外家具"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收兰迪椅，不含 Landi 其他展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该椅的产量与现存数量",
+     "state": "not_found",
+     "scope": "产量本章无据",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "这款椅子可以折叠堆放"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一把展览用椅成了瑞士现代家具的原型，其可叠放与铝材选择都指向公共空间。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hans-coray-ch24",
+   "title": "汉斯·科雷",
+   "description": "1906—1991。瑞士设计师，1938 年设计「兰迪」椅，用于 1939 年瑞士国家展览会的户外家具，成为该届展览的标志性物件；其妻维丽娜·罗温伯格是苏黎世具象艺术家团体的成员。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Coray",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1906—1991",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "（Hans Coray, 1906—1991）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师（家具）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「兰迪」椅（1938）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "图 24.18：汉斯·科雷，“兰迪”椅，1938年。"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "维丽娜·罗温伯格（其妻，苏黎世具象艺术家成员）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "设计师汉斯·科雷的妻子维丽娜·罗温伯格（Verena Loewensberg, 1912—1986）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他作品",
+     "state": "not_found",
+     "scope": "教育与其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "科雷以一件展览家具进入设计史，其家庭与苏黎世具象艺术圈的联系也说明了瑞士的小圈子结构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-pierre-gauchat-ch24",
+   "title": "皮埃尔·戈沙",
+   "description": "1902—1956。瑞士海报设计师，为 1939 年瑞士国家展览会设计由三部分组成的海报：描绘四个身着传统衣裙、面带微笑的女性，展现瑞士不同语种的群体，用以表达提高民族凝聚力的展览目标。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pierre Gauchat",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "皮埃尔·戈沙（Pierre Gauchat, 1902—1956）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "（Pierre Gauchat, 1902—1956）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "在皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报上可以体现出来"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "瑞士国家展览会三联海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "海报上描绘了四个身着传统衣裙、面带微笑的女性，展现了瑞士不同语种的群体（彩图23）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他作品",
+     "state": "not_found",
+     "scope": "教育与其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以「不同语种的女性」表达国家团结，是 1939 年瑞士宣传的核心图像策略。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-gauchat-landi-poster-ch24",
+   "title": "戈沙 1939 年展览会三联海报",
+   "description": "皮埃尔·戈沙为 1939 年瑞士国家展览会设计，由三个部分组成。海报描绘四个身着传统衣裙、面带微笑的女性，展现瑞士不同语种的群体，以图像方式落实展览「提高民族凝聚力」的目标。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "瑞士国家展览会三联海报（皮埃尔·戈沙）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "在皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报上可以体现出来"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览会宣传海报（三联）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "由三个部分组成的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "皮埃尔·戈沙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "在皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报上"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "瑞士国家展览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "会的目标是提高民族凝聚力"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "海报上描绘了四个身着传统衣裙、面带微笑的女性"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以不同语种群体的女性形象表达民族凝聚力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "展现了瑞士不同语种的群体（彩图23）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该三联海报，不含戈沙其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "由三个部分组成的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报尺寸、印量与张贴范围",
+     "state": "not_found",
+     "scope": "尺寸与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "展现了瑞士不同语种的群体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三联形式对应三种语言区，版式本身即政治声明。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hans-erni-ch24",
+   "title": "汉斯·艾尔尼",
+   "description": "1909 年生。画家兼海报设计师，为 1939 年瑞士国家展览会设计栩栩如生的立体布景——一幅巨大壁画，比足球场还长，画在一家知名酒店的墙壁上；从田园诗般的乡村活动到水电站，全方位传达瑞士生活的各个方面，对活跃公民作乐观化表现，以支撑国家抵御战争阴云。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Erni",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1909—（卒年本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "汉斯·艾尔尼（Hans Erni，1909—？）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；海报设计师；壁画作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "画家兼海报设计师汉斯·艾尔尼"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "瑞士国家展览会巨型壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "展览会栩栩如生的立体布景是由画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）设计的一幅巨大壁画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他作品",
+     "state": "not_found",
+     "scope": "教育与其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "画家兼海报设计师汉斯·艾尔尼"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "壁画把「乡村—水电」的连续叙事铺满整面墙，是 1939 年瑞士自我形象的最大尺度表达。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-erni-mural-ch24",
+   "title": "艾尔尼 1939 年展览会巨型壁画",
+   "description": "汉斯·艾尔尼为 1939 年瑞士国家展览会设计的立体布景，是一幅比足球场还长的壁画，画在一家知名酒店的墙壁上。内容从田园诗般的乡村活动到水电站，全方位传达瑞士生活的各个方面；对活跃公民作乐观化表现，以支撑国家抵御即将降临的战争阴云。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "瑞士国家展览会巨型壁画（汉斯·艾尔尼）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "展览会栩栩如生的立体布景是由画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）设计的一幅巨大壁画"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "一幅巨大壁画"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·艾尔尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "由画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）设计"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "瑞士国家展览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "展览会栩栩如生的立体布景"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "比足球场还长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "这幅壁画比足球场还要长"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "墙面绘制（本章未记颜料与基层）",
+     "state": "not_found",
+     "scope": "颜料与基层本章无据",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "画在一家知名酒店的墙壁上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以乡村到水电的连续叙事塑造乐观的国民形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "从田园诗般的乡村活动到水电站，这幅作品全方位地传达出瑞士生活的各个方面"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该壁画，不含展览会其他展陈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "一幅巨大壁画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记壁画的确切长度与现存状态",
+     "state": "not_found",
+     "scope": "长度与现状本章无据",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "这幅壁画比足球场还要长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「比足球场还长」是本章给出的唯一尺度数据，说明宣传的规模本身即论点。",
+   "questions": ""
+  }
+ ]
+}

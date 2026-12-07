@@ -1,0 +1,2114 @@
+{
+ "doc_id": "2026-design-history-ch25-central-eastern-europe",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-polish-industrial-design-absence-ch25",
+   "title": "两次大战间期波兰工业设计专业的缺席",
+   "description": "本章指出 20 世纪二三十年代工业设计行业还不被波兰人所知：艺术家、手工艺者及建筑师设计家具和室内用品，而电器、汽车、火车、船舶和飞机由工程师负责；工程师与手工艺者的分工，使外壳与机械分别由不同人群完成。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业设计作为专业在两次大战间期的波兰尚不存在，技术产品归工程师、审美外壳归手工艺者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在20世纪二三十年代间，工业设计行业还不被波兰人所知"
+      },
+      {
+       "block": "S0171",
+       "quote": "艺术家、手工艺者及建筑师设计家具和室内用品，但像制造电器、汽车、火车、船舶和飞机却是工程师的工作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与捷克斯洛伐克不同，波兰没有汽车工业；收音机木制外壳由手工艺者制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "与捷克斯洛伐克不同，波兰没有汽车工业"
+      },
+      {
+       "block": "S0171",
+       "quote": "收音机的木制外壳盒子和磨圆的棱边大多由手工艺者制作"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "Elektrit 收音机；CWS T-1 汽车；Pm36 流线型机车；两艘远洋舰的室内设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "无线电制造商电力（Elektrit）公司，在1927年生产了第一台收音机"
+      },
+      {
+       "block": "S0172",
+       "quote": "但该国仍制造了一辆汽车，CWS T-1"
+      },
+      {
+       "block": "S0172",
+       "quote": "更持久的是流线型铁路发动机，被称为Pm36"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记波兰是否设有工业设计教育或职业团体",
+     "state": "not_found",
+     "scope": "教育与团体本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "有些由工程师设计，有些由工业设计师设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰部分与捷克部分最尖锐的结构差异：一边有苏特奈尔式的设计专业，一边只有工程师与手工艺者。",
+   "questions": "本章末句「有些由工业设计师设计」与「行业还不被波兰人所知」是否自相矛盾？未解释。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-elektrit-ch25",
+   "title": "电力（Elektrit）无线电公司",
+   "description": "1927 年生产出波兰第一台收音机的无线电制造商，十年后其接收机销量约占全国九成；雇用工程师和技术人员保持技术领先，收音机的木制外壳盒子与磨圆棱边则大多由手工艺者制作。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "电力（Elektrit）公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "无线电制造商电力（Elektrit）公司，在1927年生产了第一台收音机"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章以 1927 年产出第一台收音机为起点，未给公司成立年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "在1927年生产了第一台收音机"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "收音机接收机；木制外壳盒子与磨圆棱边由手工艺者制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "其接收机销量占全国的 $90\\%$ 左右"
+      },
+      {
+       "block": "S0171",
+       "quote": "收音机的木制外壳盒子和磨圆的棱边大多由手工艺者制作"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "工程师与技术人员负责技术领先；手工艺者负责外壳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "该公司雇用工程师和技术人员以保持技术领先"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记厂址、资本与产品目录",
+     "state": "not_found",
+     "scope": "厂址与资本本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "该公司雇用工程师和技术人员以保持技术领先"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章说明「工程师 + 手工艺者」分工的最完整企业个案，也显示波兰本土收音机市场的规模。",
+   "questions": "原文以 $90\\%$ 记销量占比，本章未给统计来源。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-elektrit-auto-z-radio-ch25",
+   "title": "电力（Elektrit）自动 Z 型收音机",
+   "description": "1938—1939 年出产的收音机，机身上设 12 个印有广播电台名称的按钮，并补充一个旋钮以防所有者想手动找台；本章以之说明技术由工程师、外壳由手工艺者分别完成的产品形态。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自动 Z 型收音机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "1938—1939年出产的电力（Elektrit）自动Z型"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木制外壳盒子与磨圆的棱边；本章未给内部元件材质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "收音机的木制外壳盒子和磨圆的棱边大多由手工艺者制作"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1938—1939 年出产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "1938—1939年出产的电力（Elektrit）自动Z型"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "12 个印有广播电台名称的按钮，另加一个手动选台旋钮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "有12个按钮，其上有广播电台的名称，并补充有一个旋钮，以防所有者想手动找到电台"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅记此型号为 1938—1939 年出产的 Elektrit 产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "1938—1939年出产的电力（Elektrit）自动Z型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量、价格与设计师",
+     "state": "not_found",
+     "scope": "尺寸与设计师本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "该公司雇用工程师和技术人员以保持技术领先"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰工业制品中唯一被写到操作界面的具体型号，按钮与旋钮构成早期预置选台方案。",
+   "questions": "本章未说该机型是否出口，也未记其外壳由谁设计。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-cws-t1-ch25",
+   "title": "CWS T-1 汽车",
+   "description": "波兰在没有汽车工业的条件下仍制造的一辆汽车，1928 年首次生产，专为波兰道路条件设计的四座椅跑车，1931 年被取消生产。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "四座椅跑车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "是专为波兰的道路条件设计的四座椅跑车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928 年首次生产；1931 年取消生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "于1928年首次生产"
+      },
+      {
+       "block": "S0172",
+       "quote": "然而，好景不长，它于1931年被取消生产"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料与制造工艺",
+     "state": "not_found",
+     "scope": "材料与工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "与捷克斯洛伐克不同，波兰没有汽车工业"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "适应波兰道路条件的四座跑车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "是专为波兰的道路条件设计的四座椅跑车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅记此一款为波兰制造、且生命周期止于 1931 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "但该国仍制造了一辆汽车，CWS T-1"
+      },
+      {
+       "block": "S0172",
+       "quote": "它于1931年被取消生产"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记厂商、设计者与产量",
+     "state": "not_found",
+     "scope": "厂商与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "与捷克斯洛伐克不同，波兰没有汽车工业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章与捷克斯洛伐克汽车工业（斯柯达、塔特拉）对照时的反例：只有单车、没有产业。",
+   "questions": "CWS 缩写所指机构本章未展开。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-pm36-locomotive-ch25",
+   "title": "Pm36 流线型铁路发动机",
+   "description": "为波兰国家铁路于 1937 年设计、比 CWS T-1 更持久的流线型机车；设计工程师来自华沙理工学院空气动力学研究所，壳体由泽布鲁斯基团队完成、另一团队处理结构问题，外壳覆盖除三个驱动轮外的所有机械。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "流线型铁路发动机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "更持久的是流线型铁路发动机，被称为Pm36"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1937 年为波兰国家铁路设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "为建设波兰国家铁路设计于1937年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "华沙理工学院空气动力学研究所工程师；卡西米尔·泽布鲁斯基团队负责壳体；另一团队处理结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "设计工程师来自华沙理工学院空气动力学研究所"
+      },
+      {
+       "block": "S0172",
+       "quote": "壳体设计由卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）带领的团队完成，另一个团队处理结构问题"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "外壳与骨架相连架并覆盖机械；本章未给具体材质",
+     "state": "not_found",
+     "scope": "具体材质本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "外壳与骨架相连架，并覆盖了除三个驱动轮之外的所有机械"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章以 Pm36 的回扫式外观与美国、英国、苏联等地同期流线型机车并列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "Pm36的回扫式外观，与同一时间内设计于美国、英国、苏联和其他地方的流线型机车相似"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记产量、线路与技术参数",
+     "state": "not_found",
+     "scope": "产量与参数本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "有些由工程师设计，有些由工业设计师设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把「空气动力学研究所」写进设计史的唯一案例，也是工程师主导流线型形式的国际对照物。",
+   "questions": "本章把 Pm36 与国外流线型机车并列，却未指明谁属工程师、谁属工业设计师。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-kazimierz-zembrzuski-ch25",
+   "title": "卡西米尔·泽布鲁斯基",
+   "description": "带领团队完成 Pm36 流线型铁路发动机壳体设计的工程师，与处理结构问题的另一团队分工；本章仅在此处记其姓名与生卒年。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Kazimierz Zembrzuski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1905—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "（Kazimierz Zembrzuski, 1905—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；Pm36 壳体设计团队负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "壳体设计由卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）带领的团队完成"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Pm36 流线型铁路发动机壳体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "壳体设计由卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）带领的团队完成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、任职机构与其他作品",
+     "state": "not_found",
+     "scope": "训练与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "设计工程师来自华沙理工学院空气动力学研究所"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章少数被点名的工程师型设计负责人，与艺术家—设计师谱系形成对照。",
+   "questions": "本章未说明他是否隶属华沙理工学院空气动力学研究所。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-ms-pilsudski-batory-ch25",
+   "title": "M/S 毕苏斯基与 M/S 巴托远洋舰",
+   "description": "20 世纪 30 年代波兰为格丁尼亚美洲航线制造的两艘远洋舰，1934 与 1936 年先后完成，用于把波兰移民运到北美并维持其与祖国的联系；在意大利造船厂建造，室内设计与家具由波兰建筑师和设计师完成，强调国家风格。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "远洋客轮（两艘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "20世纪30年代波兰一个雄心勃勃的项目是制造两艘远洋舰，M/S毕苏斯基和M/S巴托（Batory）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "第一艘 1934 年完成，第二艘 1936 年完成；1939 年毕苏斯基号沉没",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "第一艘于1934年完成，第二艘于1936年完成，但不幸的是一德国油矿在1939年使毕苏斯基号沉没了"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记船体材料；室内家具由波兰设计师添置",
+     "state": "not_found",
+     "scope": "船体材料本章无据",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "它们在意大利造船厂建造，但由波兰建筑师和设计师进行室内设计和家具添置"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "把波兰移民运到北美，并作为他们和波兰之间的联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "两艘船主要设计用于将波兰移民运到北美，并作为他们和波兰之间的联系"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "室内与家具强调船舶的国家风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "强调了船舶的国家风格"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记两船为 30 年代国家项目，克拉科夫学校未主导，而与现代主义艺术家合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "与20世纪20年代早期的政府组织不同，克拉科夫学校的建筑师和设计师并没有主导这个项目"
+      },
+      {
+       "block": "S0173",
+       "quote": "这是一个合作，代表了波兰不同的建筑和设计学派思想间的新归宿"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记吨位、舱室清单与设计者姓名",
+     "state": "not_found",
+     "scope": "吨位与设计者本章无据",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "两者均为格丁尼亚美洲航线设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两船是本章波兰不同设计学派由对立走向合作的标志性国家项目，也把「国家风格」带出本土、带上航线。",
+   "questions": "「一德国油矿」使毕苏斯基号沉没，原文表述疑为「水雷」之误，建卡照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "scene",
+   "role": "subject",
+   "id": "culture-polish-art-poster-ch25",
+   "title": "波兰早期艺术海报",
+   "description": "19 世纪末克拉科夫应用艺术运动氛围催生的波兰第一幅艺术海报传统：为艺术展与文化运动设计，受新艺术风格与慕恰影响；学会成员亦设计海报，接受法国时尚插画、克林格尔与卡皮罗等影响，华沙时期出现波兰文俄文双语文本。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "波兰早期艺术海报（新艺术—民族风格阶段）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "在19世纪末，在克拉科夫培养了应用艺术运动的这种文化氛围同时也催生了波兰第一幅艺术海报"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "19 世纪末起；一战后图形艺术中心转移到华沙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "在19世纪末，在克拉科夫培养了应用艺术运动的这种文化氛围"
+      },
+      {
+       "block": "S0179",
+       "quote": "与应用艺术一样，一战后，图形艺术的中心转移到华沙"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "为艺术展与文化运动设计；新艺术风格影响强；身着民族服饰的女性形象；字体与绘画风格多样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "许多海报为艺术展而设计，还有一些为文化运动设计"
+      },
+      {
+       "block": "S0176",
+       "quote": "最初的新艺术风格影响力很强"
+      },
+      {
+       "block": "S0178",
+       "quote": "但弗雷兹的那些作品展示了不同的绘画风格以及字体"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "特尔多拉·埃克森托维斯；约瑟夫·柴可夫斯基；沃杰赫·亚斯杰博斯基；约瑟夫·墨赫夫尔；斯坦尼斯拉夫·维斯彼斯基；卡罗尔·弗雷兹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "这些人中有约瑟夫·柴可夫斯基、沃杰赫·亚斯杰博斯基、约瑟夫·墨赫夫尔（Józef Mehoffer, 1869—1946）、斯坦尼斯拉夫·维斯彼斯基和卡罗尔·弗雷兹（Karol Frycz, 1877—1963）"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "与布鲁塞尔、维也纳或慕尼黑运动相似，致力于解除美术和应用艺术之间的界限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "与在布鲁塞尔、维也纳或慕尼黑的运动相似，年轻的波兰艺术家致力于解除美术和应用艺术之间的界限"
+      }
+     ]
+    },
+    {
+     "key": "contested_boundaries",
+     "value": "本章评波兰海报没有打破任何新的基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "总的来说，波兰海报没有打破任何新的基础"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记首幅艺术海报的作者与年份",
+     "state": "not_found",
+     "scope": "首幅作者本章无据",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "同时也催生了波兰第一幅艺术海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰平面设计从克拉科夫手工民族风格向华沙现代商业艺术过渡的前史。",
+   "questions": "本章把「第一幅艺术海报」作为事件提出却未命名，需与文献综述核对。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-teodor-axentowicz-ch25",
+   "title": "特尔多拉·埃克森托维斯",
+   "description": "为克拉科夫艺术协会（Sztuka）设计海报的设计师，与新波兰运动及波兰应用艺术协会联系密切；其海报以身着波兰民族服饰的漂亮女人体现新艺术风格影响，并使人想起慕恰的巴黎海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Teodor Axentowicz",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "设计师特尔多拉·埃克森托维斯（Teodor Axentowicz, 1859—1938）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1859—1938",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "（Teodor Axentowicz, 1859—1938）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；海报作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "如设计师特尔多拉·埃克森托维斯（Teodor Axentowicz, 1859—1938）为克拉科夫艺术协会（Sztuka）设计的海报所展示的那样"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "克拉科夫艺术协会（Sztuka）海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "为克拉科夫艺术协会（Sztuka）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其海报中民族服饰的漂亮女人使人回想起巴黎的艾尔冯斯·慕恰海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "海报中身着波兰民族服饰的漂亮女人使人回想起巴黎的艾尔冯斯·慕恰（Alphonse Mucha）海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、其他作品与协会职务",
+     "state": "not_found",
+     "scope": "训练与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "设计师与新波兰运动和波兰应用艺术协会联系密切"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的海报是本章把「新艺术 + 民族服饰」具体化的最早图像例证，并与第 25 章开头慕恰形成回环。",
+   "questions": "本章未给该海报的年份。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-axentowicz-sztuka-poster-ch25",
+   "title": "埃克森托维斯为克拉科夫艺术协会设计的海报",
+   "description": "为克拉科夫艺术协会（Sztuka）设计的海报，以身着波兰民族服饰的漂亮女人体现初期新艺术风格的强影响，并令人联想到慕恰的巴黎海报；本章以之展示波兰第一幅艺术海报传统的风格来源。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "艺术展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "为克拉科夫艺术协会（Sztuka）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "特尔多拉·埃克森托维斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "如设计师特尔多拉·埃克森托维斯（Teodor Axentowicz, 1859—1938）为克拉科夫艺术协会（Sztuka）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张、印刷工艺与尺寸",
+     "state": "not_found",
+     "scope": "材质与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "许多海报为艺术展而设计，还有一些为文化运动设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以身着波兰民族服饰的漂亮女人唤起民族认同，并呼应慕恰式新艺术女性形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "海报中身着波兰民族服饰的漂亮女人使人回想起巴黎的艾尔冯斯·慕恰（Alphonse Mucha）海报"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅记此一张 Sztuka 协会海报，未给年份与版次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "为克拉科夫艺术协会（Sztuka）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报的年代、尺寸与收藏",
+     "state": "not_found",
+     "scope": "年代与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "最初的新艺术风格影响力很强"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰民族风格与新艺术国际语汇叠加的第一件具体平面作品。",
+   "questions": "本章未说明该海报是否为「波兰第一幅艺术海报」本身。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-zycie-ch25",
+   "title": "《生活》文学杂志",
+   "description": "新波兰运动附属的文学杂志，促进了现代风格的排版、插图和页面布局；本章将它与慕尼黑的《青年》和维也纳的《神圣的春天》并列，作为年轻波兰艺术家解除美术与应用艺术界限的出版物例证。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《生活》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "如新波兰运动附属的文学杂志《生活》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学杂志（新波兰运动附属）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "如新波兰运动附属的文学杂志《生活》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未给创刊与停刊年",
+     "state": "not_found",
+     "scope": "刊期本章无据",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "其促进 了现代风格的排版、插图和页面布局"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "现代风格的排版、插图和页面布局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "其促进 了现代风格的排版、插图和页面布局"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "解除美术和应用艺术之间的界限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "年轻的波兰艺术家致力于解除美术和应用艺术之间的界限"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记编者、期号与插图作者",
+     "state": "not_found",
+     "scope": "编者与期号本章无据",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "与慕尼黑的《青年》（Jugend）和维也纳的《神圣的春天》（Ver Sacrum）杂志相似"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章波兰海报的「总体艺术」诉求延伸到期刊版面，并与德奥新艺术刊物形成三点对照。",
+   "questions": "《生活》的波兰文原名本章未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-karol-frycz-ch25",
+   "title": "卡罗尔·弗雷兹",
+   "description": "波兰应用艺术学会成员，积极参与应用艺术或建筑活动并设计海报支持学会展览与文化活动；本章称其作品展示了不同的绘画风格以及字体，是波兰海报未打破新基础这一评价中的例外。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Karol Frycz",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "卡罗尔·弗雷兹（Karol Frycz, 1877—1963）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "（Karol Frycz, 1877—1963）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "应用艺术家；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "他们都积极参与应用艺术或建筑活动"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为学会展览与文化活动设计的海报；展示不同绘画风格与字体的作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "一些波兰应用艺术学会的成员也设计海报，支持进学会的展览和其他文化活动"
+      },
+      {
+       "block": "S0178",
+       "quote": "但弗雷兹的那些作品展示了不同的绘画风格以及字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练与作品清单",
+     "state": "not_found",
+     "scope": "训练与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "其中许多带有波兰文和俄文双语文本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章唯一被单独点出「展示了不同绘画风格以及字体」的早期海报设计师。",
+   "questions": "本章未给其任何一张海报的题名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-zygmunt-kaminski-ch25",
+   "title": "瑟格蒙特·卡米斯基",
+   "description": "曾在华沙理工学院建筑系教书、与巴特洛米切克同为波兰第一批现代海报艺术家之师的教师；举办徒手绘画活动并发展紧密的四年绘图课程，从几何形状到自然、石膏模型与实物模型，指导学生使用铅笔、钢笔、粉笔和油漆。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Zygmunt Kamiński",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "瑟格蒙特·卡米斯基（Zygmunt Kamiński, 1888—1969）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "（Zygmunt Kamiński, 1888—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "华沙理工学院建筑系教师；徒手绘图课程设计者；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "二者曾在华沙理工学院建筑系教书"
+      },
+      {
+       "block": "S0179",
+       "quote": "卡米斯基举办了徒手绘画活动"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "紧密的四年绘图课程；与巴特洛米切克共同奠定华沙现代海报训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "并发展了一个紧密的四年绘图课程，从几何形状开始，然后转移到大自然、石膏模型和实物模型"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "从几何形状开始，转移到大自然、石膏模型和实物模型；使用铅笔、钢笔、粉笔和油漆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "在卡米斯基的指导下，学生学会了使用不同的媒介工作，包括铅笔、钢笔、粉笔和油漆"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其与巴特洛米切克都采用描绘性风格、在媒介上没有开辟新天地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "卡米斯基和巴特洛米切克都设计海报，但他们都采用描绘性的风格，在媒介上没有开辟新天地"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其海报作品清单与著作",
+     "state": "not_found",
+     "scope": "作品与著作本章无据",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "波兰的第一批现代海报艺术家的工作可以与欧洲任何其他地方的艺术家相媲美"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与巴特洛米切克构成华沙理工学院海报训练的两极：徒手描绘与角度绘图，共同解释了后文格诺夫斯基等人的形式能力来源。",
+   "questions": "本章「第一批现代海报艺术家是二人的前学生」一句主语含混，未给姓名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-edmund-bartlomiejczyk-ch25",
+   "title": "埃德蒙德·巴特洛米切克",
+   "description": "华沙理工学院建筑系教师，1917 年起以角度绘图方式领导绘图项目，教导学生用平面空间渲染三维形式；本身是熟练木刻艺术家，有书籍插图、雕刻、邮票、纸币和广告传单设计背景；1926 年任华沙美术学院新成立应用平面设计学院院长。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edmund Bartłomiejczyk",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "埃德蒙德·巴特洛米切克（Edmund Bartłomiejczyk, 1885—1950）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1950",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "（Edmund Bartłomiejczyk, 1885—1950）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "教师；木刻艺术家；书籍插图与邮票纸币设计师；学院院长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "他是一个熟练的木刻艺术家，有着广泛的书籍插图、雕刻以及邮票、纸币和广告传单设计背景的设计师"
+      },
+      {
+       "block": "S0185",
+       "quote": "为新成立的应用平面设计学院院长"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "华沙理工学院建筑系；华沙美术学院应用平面设计学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "二者曾在华沙理工学院建筑系教书"
+      },
+      {
+       "block": "S0185",
+       "quote": "1926年，巴特洛米切克（Bartłomiejcyzk）到华沙美术学院任职"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1917 年起的角度绘图项目；应用平面设计学院；1926 年任院长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "从1917年起，巴特洛米切克以角度绘图的方式领导该项目"
+      },
+      {
+       "block": "S0185",
+       "quote": "1926年，巴特洛米切克（Bartłomiejcyzk）到华沙美术学院任职，为新成立的应用平面设计学院院长"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "以角度绘图方式教学，学生被教导利用平面空间渲染三维形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "学 生被教导利用平面空间渲染三维形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体海报与纸币作品清单",
+     "state": "not_found",
+     "scope": "作品清单本章无据",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "卡米斯基和巴特洛米切克都设计海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他一人连起华沙理工学院的绘图训练与美术学院的应用平面设计学院，是本章波兰平面设计教育制度化的关键人物。",
+   "questions": "本章 S0185 把其姓拼作 Bartłomiejcyzk，与 S0179 的 Bartłomiejczyk 不一，建卡并存保留。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-tadeusz-gronowski-ch25",
+   "title": "塔迪乌斯·格诺夫斯基",
+   "description": "华沙理工学院出身、可能是波兰第一位拥抱现代海报广告风格的设计师；从未实践建筑，只有平面设计学位；1923 年与耶日·格尔巴德等创立波兰第一个广告工作室「海报」（Plakat），受卡桑德尔影响，把波兰海报从说明风格转向概念性风格。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Tadeusz Gronowski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "塔迪乌斯·格诺夫斯基（Tadeusz Gronowski, 1894—1990）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1990",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "（Tadeusz Gronowski, 1894—1990）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报与广告设计师；杂志插图作者；LOT 标志设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "他可能是波兰第一位拥抱海报广告现代风格的艺术家"
+      },
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为航空公司设计了第一个标志"
+      },
+      {
+       "block": "S0182",
+       "quote": "他还为各种流行杂志做插图"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1923 年共创「海报」（Plakat）工作室；Radion 广告；LOT 第一个标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "在1923年，他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室"
+      },
+      {
+       "block": "S0181",
+       "quote": "从早期的一个帮他建立声誉的为Radion制作的广告中，这点显而易见"
+      },
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为航空公司设计了第一个标志"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "耶日·格尔巴德；卡桑德尔（影响源）；民航运输部与 LOT",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室"
+      },
+      {
+       "block": "S0181",
+       "quote": "卡桑德尔（Cassandre）对格诺夫斯基影响很大"
+      },
+      {
+       "block": "S0182",
+       "quote": "他还帮助推进波兰国家航空公司LOT的启用"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其掌握喷枪等现代再生产技术，使图像可以表达想法而不仅是作为图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "除了掌握喷枪等现代再生产技术之外，格诺夫斯基还有助于将波兰海报设计从说明风格转变为更具概念性的风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练细节与全部客户名单",
+     "state": "not_found",
+     "scope": "训练与客户本章无据",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为不同的客户服务，如肥皂、巧克力或香烟制造商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章波兰平面设计由描绘性转向概念性、由艺术海报转向商业广告的枢纽人物。",
+   "questions": "「只有平面设计的学位」与理工学院建筑系训练的关系，本章未说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-plakat-studio-ch25",
+   "title": "「海报」（Plakat）广告工作室",
+   "description": "1923 年由塔迪乌斯·格诺夫斯基与耶日·格尔巴德等人共同创立的波兰第一个广告工作室；本章以之标志波兰平面设计从艺术学院训练转向专门的商业广告机构。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "「海报」（Plakat）广告工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "共同创立了波兰第一个广告工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "在1923年，他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "塔迪乌斯·格诺夫斯基；耶日·格尔巴德等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "现代风格海报与广告；概念性图像；喷枪等现代再生产技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "除了掌握喷枪等现代再生产技术之外"
+      },
+      {
+       "block": "S0181",
+       "quote": "从而使图像可以表达想法，而不仅仅是作为图像"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记成员规模、客户名单与存续时间",
+     "state": "not_found",
+     "scope": "规模与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "由于他们在视觉艺术的密集培训，不出意外地，华沙理工学院的一些学生决定成为海报艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰第一个专门广告机构，把格诺夫斯基的个人转变固化成行业形态。",
+   "questions": "本章未说明该工作室与 LOT、Radion 的委托是否经其承接。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-radion-poster-ch25",
+   "title": "Radion 洗涤剂广告",
+   "description": "帮格诺夫斯基建立声誉的早期广告：为描述洗涤复合物的功效，画一只黑猫跳进肥皂水桶、另一只白猫跳出，配简洁口号；本章以之说明波兰海报从说明风格转向概念性风格、让图像表达想法。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "洗涤剂广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "那是一个洗涤复合物的广告"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "塔迪乌斯·格诺夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "从早期的一个帮他建立声誉的为Radion制作的广告中，这点显而易见"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记印刷材质、尺寸与媒介",
+     "state": "not_found",
+     "scope": "材质与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "除了掌握喷枪等现代再生产技术之外"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以黑猫入桶、白猫跳出的视觉隐喻描述洗涤功效",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "格诺夫斯基描绘了一个黑猫跳进一个肥皂水桶，然后另一只白色的猫跳出来的画面（彩图28）"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "简洁口号「Radion为你清洁」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "伴随着图像的是简洁的口号"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅记此一张早期 Radion 广告，未给年份与投放媒体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "从早期的一个帮他建立声誉的为Radion制作的广告中，这点显而易见"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记客户、投放范围与获奖",
+     "state": "not_found",
+     "scope": "客户与投放本章无据",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为不同的客户服务，如肥皂、巧克力或香烟制造商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章「图像可以表达想法」这一转向的唯一具体图例，用视觉隐喻取代产品说明。",
+   "questions": "口号原文带引号，本章照录；彩图 28 未在本章文字中展开。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-lot-ch25",
+   "title": "LOT 波兰国家航空公司",
+   "description": "由民航运输部于 1928 年建立、格诺夫斯基帮助推进启用的国家航空公司；他以第一个标志与一系列海报给航空公司和乘客时尚体验，鼓励旅客商业活动。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "波兰国家航空公司 LOT",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "他还帮助推进波兰国家航空公司LOT的启用"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1928 年由民航运输部建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "由民航运输部于1928年建立"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "民航运输部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "由民航运输部于1928年建立"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "LOT 标志（飞行中起重机的抽象图像）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "这是飞行中起重机的抽象图像"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "塔迪乌斯·格诺夫斯基（标志与海报设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为航空公司设计了第一个标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记航线、机队与标志使用规范",
+     "state": "not_found",
+     "scope": "航线与规范本章无据",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "之后通过一些海报，同时给航空公司和乘客一个时尚的体验"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章商业平面设计与国家机构结合的典型客户，把现代视觉形式用于塑造新交通业的时尚感。",
+   "questions": "「飞行中起重机」是鹤还是机械起重机？本章中文表述含混。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-lot-logo-ch25",
+   "title": "LOT 航空公司第一个标志",
+   "description": "格诺夫斯基为 1928 年建立的波兰国家航空公司设计的第一个标志，为飞行中起重机的抽象图像；其后以一系列海报延续，给航空公司与乘客时尚体验并鼓励旅客商业活动。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "航空公司标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为航空公司设计了第一个标志"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "塔迪乌斯·格诺夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为航空公司设计了第一个标志"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记标志载体、颜色与制作工艺",
+     "state": "not_found",
+     "scope": "载体与颜色本章无据",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "这是飞行中起重机的抽象图像"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以飞行中起重机的抽象图像塑造航空公司的时尚体验",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "这是飞行中起重机的抽象图像"
+      },
+      {
+       "block": "S0182",
+       "quote": "同时给航空公司和乘客一个时尚的体验"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记其为 LOT 的第一个标志，随后配有一系列海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "格诺夫斯基为航空公司设计了第一个标志"
+      },
+      {
+       "block": "S0182",
+       "quote": "之后通过一些海报，同时给航空公司和乘客一个时尚的体验"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记启用年份、字体与后续改版",
+     "state": "not_found",
+     "scope": "启用与改版本章无据",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "从而鼓励了航空公司推进旅客商业活动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰企业形象设计的早期个案，与后文 KAGR、《广告》月刊共同构成商业设计制度化线索。",
+   "questions": "本章未给该标志的设计年份，只给航空公司建立年 1928。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-warsaw-academy-graphic-design-ch25",
+   "title": "华沙美术学院应用平面设计学院",
+   "description": "1926 年巴特洛米切克到华沙美术学院任职时新成立的学院，为艺术图形学院的分支工作室，教授版画和其他平面艺术，由传统木刻艺术家瓦德斯拉夫·斯高切拉斯指导；其学生比华沙理工学院更注重艺术方法。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "华沙美术学院应用平面设计学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "为新成立的应用平面设计学院院长"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1926 年（本章记巴特洛米切克该年到职并任新学院院长）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "1926年，巴特洛米切克（Bartłomiejcyzk）到华沙美术学院任职，为新成立的应用平面设计学院院长"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "华沙美术学院艺术图形学院（分支工作室）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "这是艺术图形学院一个分支工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "版画和其他平面艺术；注重艺术方法的平面设计训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "教授版画和其他平面艺术"
+      },
+      {
+       "block": "S0185",
+       "quote": "在美术学院跟随巴特洛米切克学习平面设计的学生通常比华沙理工学院更注重艺术方法"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "埃德蒙德·巴特洛米切克（院长）；瓦德斯拉夫·斯高切拉斯（指导）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "由传统木刻艺术家瓦德斯拉夫·斯高切拉斯指导"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记学制、招生人数与课程设置细目",
+     "state": "not_found",
+     "scope": "学制与课程本章无据",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "教授版画和其他平面艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它与华沙理工学院构成本章波兰平面设计教育的两种取向：艺术方法 vs 建筑与绘图的密集训练。",
+   "questions": "本章未说明该学院与「艺术图形学院」的层级是否等同于系科。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-mewa-studio-ch25",
+   "title": "「海鸥」（Mewa）工作室",
+   "description": "1933 年由爱德华德·曼提夫、安托尼·瓦沃德与亚德维嘉·华德奇三人组成、合作至 1936 年的工作室；一些人认为它是波兰两次世界大战期间最重要的工作室，三位设计师能从事海报、邮票设计及大型彩绘壁画。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "「海鸥」（Mewa）工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "这三个人组成了一个工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "1933年，这三个人组成了一个工作室"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1936 年（一起工作到该年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "他们在那里一起工作直到1936年"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "爱德华德·曼提夫；安托尼·瓦沃德；亚德维嘉·华德奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "这些人中包括爱德华德·曼提夫（Edward Manteuffel, 1908—1941）、安托尼·瓦沃德（Antoni Wajwód, 1905—1944）和亚德维嘉·华德奇（Jadwiga Hładki, 1904—1044）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "海报；邮票设计；大型彩绘壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "能够从事海报、邮票设计以及大型彩绘壁画的一系列工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记作品清单、客户与工作室地址",
+     "state": "not_found",
+     "scope": "作品与客户本章无据",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "三位主要设计师多才多艺"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章美术学院艺术方法路线结出的最高评价成果，与理工学院的商业海报群体形成并置。",
+   "questions": "「最重要」为本章引述的他人评价，未署名来源。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-lewitt-him-ch25",
+   "title": "莱维特-赫姆（Lewitt-Him）",
+   "description": "1933 年扬·莱维特与耶瑟·赫姆合作形成的海报与广告组合，以幽默方式制作；1937 年搬到伦敦，其低调机智被认为与英国感性更合拍。本章以之代表非理工、非美术学院出身而成绩突出的自学成才路径。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "莱维特-赫姆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "合作形成了莱维特-赫姆"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "1933年，扬·莱维特（Jan Lewitt）和耶瑟·赫姆（Jerzy Him，英国定居时改名为George Him）合作形成了莱维特-赫姆"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "扬·莱维特；耶瑟·赫姆（赴英后改名 George Him）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "1933年，扬·莱维特（Jan Lewitt）和耶瑟·赫姆（Jerzy Him，英国定居时改名为George Him）合作形成了莱维特-赫姆"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "幽默风格的海报和广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "以幽默的方式制作海报和广告"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "1937 年搬到伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "他们于1937年搬到伦敦"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记作品清单、客户与波兰时期地址",
+     "state": "not_found",
+     "scope": "作品与客户本章无据",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "然而仍然有一些来自其他院校或自学成才的艺术家成绩突出"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章少数跨出国境的波兰平面设计个案，也补足了「理工/美院」二分之外的第三条来源。",
+   "questions": "本章未说明二人赴英后是否仍以同名组合工作。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-stefan-norblin-ch25",
+   "title": "斯特凡·诺布林",
+   "description": "画家、插画家和图形艺术家，在德国和比利时学习时发展出一种现实主义风格；20 世纪 20 年代中期为当局促进旅游业的一系列海报刻画波兰风格英雄形象，包括西里西亚矿工、沃维奇民族服装男女与扎科帕内登山者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stefan Norblin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "斯特凡·诺布林（Stefan Norblin, 1892—1939）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1939",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "（Stefan Norblin, 1892—1939）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；插画家；图形艺术家；旅游海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "是一名画家、插画家和图形艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1925 年《波兰，扎科帕内》海报；促进旅游业的一系列英雄形象海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "图 25.13：斯特凡·诺布林，波兰，扎科帕内，海报，1925 年。"
+      },
+      {
+       "block": "S0186",
+       "quote": "当局喜欢用一系列的海报，以促进旅游业"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "在德国和比利时学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "在德国和比利时学习时，他发展了一种现实主义风格"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其以现实主义风格刻画波兰风格的英雄形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "诺布林刻画了很多波兰风格的英雄形象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品清单与委托机构",
+     "state": "not_found",
+     "scope": "作品与委托本章无据",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "因为20世纪20年代中期，当局喜欢用一系列的海报，以促进旅游业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把本章「民族风格」题材带进商业旅游海报，与格诺夫斯基的概念性现代广告构成同期两种取向。",
+   "questions": "图注 25.13 与 S0190 的「扎科帕内」题材相呼应，但本章未逐张对应。"
+  }
+ ]
+}

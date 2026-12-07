@@ -1,0 +1,592 @@
+{
+  "doc_id": "2026-design-history-ch01-prehistory",
+  "batch": "batch-05",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-neolithic-ch01",
+      "title": "新石器时代",
+      "description": "从狩猎采集的游牧群体转向耕作、驯养与定居社群的转换时期，本章视之为人类历史上的重大变革。卡片只记录本章给出的这一转换内容与其历史定位。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0041–S0050；来源只给中文“新石器时代”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "新石器时代",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0041",
+              "quote": "新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0041",
+              "quote": "它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "第一个定居社会并不出现在此时期内，旧石器时代晚期已存在一些分散的定居者；这一转变是人类历史上的重大变革，为农业的诸多发展和生活方式创新开辟道路，这种生活方式也是后来城市空间组织的先例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0041",
+              "quote": "第一个定居社会并不是出现在此时期内，原因是在旧石器时代晚期就已经存在一些分散的定居者"
+            },
+            {
+              "block": "S0041",
+              "quote": "这种生活方式也是后来城市空间组织的先例"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词指一个时期范畴，不是材料名或器物类型名",
+          "evidence": [
+            {
+              "block": "S0041",
+              "quote": "新石器时代非常重要"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与“定居社会”不是同义词：定居现象早于该时期出现，该时期的特征是耕作、驯养与固定居所三者的结合。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0041",
+              "quote": "第一个定居社会并不是出现在此时期内"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章对该时期转换内容与历史定位的陈述；新石器时代在各地区的起始年代与考古学分期不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0041 只给转换内容与定位，未给各地区年代",
+          "evidence": [
+            {
+              "block": "S0041",
+              "quote": "这种转变是人类历史上的一次重大变革"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它作为定居、农业与后续城市空间组织的起点。",
+      "questions": "来源未给新石器时代在各地区的具体年代，也未说明定居与农业孰先孰后。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-polished-stone-axe-ch01",
+      "title": "磨制石斧与扁斧",
+      "description": "新石器时代以玄武岩、绿岩等硬石打磨抛光的斧类工具，典型扁斧为石质斧头加木柄的复合型工具。卡片描述的是这一器物类型，不是某一件出土实物。",
+      "fields": [
+        {
+          "key": "object_type",
+          "value": "斧（抛光斧头与扁斧）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "新石器时代",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "玄武岩、绿岩等不适合做片刀的硬石；斧杆为木制",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+            }
+          ]
+        },
+        {
+          "key": "procedures",
+          "value": "对硬石作打磨和抛光",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+            }
+          ]
+        },
+        {
+          "key": "manufacturers",
+          "value": "英国湖区兰代尔斧头工场（图 1.04 所示绿岩斧的产地）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "图 1.04：绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品"
+            }
+          ]
+        },
+        {
+          "key": "structure_joint",
+          "value": "扁斧为复合型工具：斧子头部由磨制石器制成，斧子杆为木制",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "扁斧用于磨平或雕刻纹路粗糙的木头；在定居社群中用于砍伐森林植被、创建耕地和放牧，以及制造房屋和船舶所用的木材。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头"
+            },
+            {
+              "block": "S0042",
+              "quote": "它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等"
+            }
+          ]
+        },
+        {
+          "key": "distribution",
+          "value": "中欧自中石器时代后期一直使用；早期东南亚文化中也有使用；英国湖区为硬石产区之一。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡描述的是磨制石斧与扁斧这一器物类型，不是某一件出土实物；图 1.04 所示绿岩斧属新石器时代公元前 3500 至公元前 2100 年的实例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "新石器时代，公元前 3500—公元前 2100 年"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的材料、工序、结构与用途；斧头与木柄的固定方式、各地区的形制差异与产量不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0042 只给材料、工序、结构与用途，未给固定方式与产量",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "新时期时代典型的扁斧是复合型工具"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明新石器时代工具从打制转向打磨抛光，并把扁斧的复合结构与其在定居生活中的价值联系起来。",
+      "questions": "来源未说明斧头与木柄如何连接；原文“新时期时代”一处为笔误（应为新石器时代），卡片照录原文引文未改。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-sickle-ch01",
+      "title": "镰刀",
+      "description": "用来割草或谷物的弯刀片工具，第一批镰刀为火石锯齿刀片插入木或骨柄的复合型工具。卡片描述的是这一器物类型，不是某一件出土实物。",
+      "fields": [
+        {
+          "key": "object_type",
+          "value": "镰刀（弯刀片收割工具）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "镰刀作为一种用来割草或谷物的弯刀片工具"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "可追溯至 18,000 年到 8,000 年前",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "可追溯至18,000年到8,000年前"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "火石制成的锯齿形刀片；弯曲的木头或骨头块作柄",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "这些镰刀有用火石制成的锯齿形刀片，插入弯曲的木头或骨头块里"
+            }
+          ]
+        },
+        {
+          "key": "structure_joint",
+          "value": "刀片插入弯曲的木头或骨头块里，属复合型工具",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "第一批镰刀是复合型工具"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "割草或谷物；使用时依靠拉锯动作，不同于之后金属镰刀的弯曲扫除型收割姿势。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "这种镰刀使用时需要 依靠拉锯动作，而不是像之后的金属镰刀一样采用弯曲的扫除型收割姿势"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "巴勒斯坦附近和约旦境内发现镰刀残余。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "人们在巴勒斯坦附近和约旦境内发现了镰刀的残余"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡描述的是镰刀这一器物类型，不是巴勒斯坦或约旦出土的某件具体残件；该残件无馆藏号与尺寸记录。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "人们在巴勒斯坦附近和约旦境内发现了镰刀的残余"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的年代、材料、结构与使用方式；锯齿规格、柄的固定法与各地区形制差异不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0043 只给年代、材料、结构与动作",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "这表明在农业成为定居社会的主要活动之前，原始耕作工具就已经存在很久了"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它证明原始耕作工具早于农业成为定居社会主要活动之时就已长期存在。",
+      "questions": "来源未说明该年代的测定依据；「18,000 年到 8,000 年前」的区间跨度较大，未区分早期与晚期形制。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-pottery-ch01",
+      "title": "陶器",
+      "description": "以黏土制成、主要用于做饭与贮存的器皿，本章视之为从工具制造转向“物的恒定形态”的一步。卡片只记录本章给出的年代、装饰与设计判断。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0041–S0050；来源只给中文“陶器”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "陶器",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "以黏土制成、主要用来做饭和贮存东西的器皿；与矛、弓箭或扁斧不同，它不是人类行动的延伸，而是装盛器皿。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "考古学家在中国南部湖南省发掘出 18,000 年前的陶器碎片；早期样本与公元前约 12000 到公元前 300 年的日本绳文（Jomon）时代有关，被普遍认为是世界上最古老的陶器之一。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片"
+            },
+            {
+              "block": "S0047",
+              "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "陶罐作为一种满足人类需求的新型器物，在设计上有所突破"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "中国南部湖南省，18,000 年前（陶器碎片）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片"
+            }
+          ]
+        },
+        {
+          "key": "usage_examples",
+          "value": "陶罐（装盛、做饭、贮存）；图 1.05 所示早期绳文文化陶制炊具，约公元前 5000 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与工具制造的区别在于：陶罐的用途在找到泥土制造技术之前就已经构想好了，其基本功能自发明以来几个世纪没有改变，故绳文陶罐代表的是早期工艺而非工具制造。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "可以说绳文陶罐代表的是早期工艺而不是工具制造"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的年代、装饰与设计判断；各地陶器的胎土、烧成温度、器型分类与制陶工艺细节不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0047 只给年代、装饰与设计判断，未给胎土与烧成参数",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "常用装饰为绳子按压所形成的图案"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把“容器的恒定性”与“工具的身体延伸”区分开，作为设计史上的一次形态突破。",
+      "questions": "来源承认部分几何图形可能蕴含无法知晓的特殊含义，却仍推断其仅有装饰功能，这一推断的依据未给出。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-rock-art-ch01",
+      "title": "岩石艺术",
+      "description": "在洞穴与岩石上描绘日常生活尤其是狩猎的叙事性图像与刻痕，本章称其可能是人类制作的首批图像。卡片只记录本章给出的类型、地点与年代争议。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0041–S0050；来源只给中文“岩石艺术”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "岩石艺术",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像；不全是绘画，也包括石刻与极少数以塑性蜜蜡在岩石表面做出的浮雕图案。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "时代与位置仍有争议：中央邦礼堂洞穴的石刻被认为至少有 290,000 年历史，并推断可能达到 700,000 年；澳大利亚南部欧莱里地区有圆形、轨道形与杯形石刻；北部阿纳姆地有数百处遗迹、上千幅图画；法国西南部与西班牙北部的岩画被归入旧石器时代晚期，约公元前 40000 年到公元前 10000 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年"
+            },
+            {
+              "block": "S0050",
+              "quote": "更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "然而不是所有的早期图像都是绘画，有些是石刻"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "中央邦礼堂洞穴的石刻，至少 290,000 年（学者主张，尚有争议）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "他们认为这些石刻至少有290,000年的历史"
+            }
+          ]
+        },
+        {
+          "key": "usage_examples",
+          "value": "中央邦礼堂洞穴石刻；欧莱里地区的圆形、轨道形、杯形石刻；阿纳姆地岩画；拉斯科、阿尔塔米拉、卡斯蒂约、佩什摩尔、哥姆洞穴的岩画。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0050",
+              "quote": "佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的类型、地点与年代争议；各遗址的图像内容分析、断代方法与风格分期不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0049、S0050 只给类型、地点与年代争议",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "考古学家们仍然有争议"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它作为视觉再现的开端，并强调其断代仍无定论。",
+      "questions": "来源给出的年代跨度从 290,000 年到公元前 10,000 年，未说明如何区分这些相差极大的遗存。"
+    }
+  ],
+  "mentions": [
+    {
+      "surface": "绳文",
+      "block": "S0047",
+      "reason": "作为陶器年代与类型的限定语出现，本身无独立文化描述，暂随陶器卡记录"
+    },
+    {
+      "surface": "兰代尔斧头工场",
+      "block": "S0039",
+      "reason": "仅在图注中作为产品产地出现，无工场规模、存续期与组织信息"
+    },
+    {
+      "surface": "拉斯科",
+      "block": "S0050",
+      "reason": "仅作为岩画地点列举，无洞窟形制、图像内容与年代细节"
+    },
+    {
+      "surface": "阿纳姆地",
+      "block": "S0049",
+      "reason": "仅作为岩画富集区列举，无具体遗址与图像描述"
+    }
+  ]
+}

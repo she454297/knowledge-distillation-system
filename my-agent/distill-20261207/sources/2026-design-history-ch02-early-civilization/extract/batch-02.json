@@ -1,0 +1,950 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-02",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-cuneiform-ch02",
+      "title": "楔形文字（cuneiform）",
+      "aliases": [
+        "cuneiform",
+        "楔形文字"
+      ],
+      "description": "发源于象形文字系统、每个单字形似实物的文字；随时间抽象化、字数缩减近三分之二。来源称学者认为它是最早有记载的文字。卡片只记录该词的定义与来源给出的年代。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "cuneiform",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "术语“楔形文字”（cuneiform）源于拉丁词语“楔形的”（wedge-shaped）"
+            }
+          ]
+        },
+        {
+          "key": "term_language",
+          "value": "拉丁语（词源）；书写语言为苏美尔文与阿卡德文。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0022",
+              "quote": "苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "楔形文字",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "其中最重要的还是楔形文字的发明"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "发源于象形文字系统、每字初形似实物的文字；随使用而抽象化，字数缩减近三分之二，保留下来的字多具多重含义并趋于表音。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "楔形文字发源于象形文字系统，即每个单字都形似实物"
+            },
+            {
+              "block": "S0020",
+              "quote": "保留下来的部分都带有了多重含义"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源称学者认为它是最早有记载的文字，同时承认乌鲁克早期已有「类文字的形式」；两说并置，未判定先后关系。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "虽然之前类文字的形式与乌鲁克早期有关"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "可追溯至公元前 3000 年前。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "可追溯到公元前3000年前"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一套文字系统，非材料、工艺或器物类型",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "楔形文字是最早有记载的文字"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与埃及象形文字相对：来源说楔形文字走向抽象与表音，埃及则保留了象形系统（见埃及一节）。",
+          "state": "inferred",
+          "basis": "本章把两者作为「可视化表达」的两条不同路线处理",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "象形文字逐渐抽象化"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该词的定义、词源与来源给出的年代；泥板形制、字符表与释读史不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批 S0019–S0025 只给定义、书写方式与用途",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "楔形文字发源于象形文字系统"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把楔形文字当作「可视化表达」的第一种制度化形式，与印章并列构成苏美尔的两条图像传统。",
+      "questions": "来源未给字符总数、泥板存量与释读经过；「最早有记载的文字」一说也未注明依据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "forming",
+      "role": "subject",
+      "id": "procedure-cuneiform-tablet-ch02",
+      "title": "泥板刻写与干燥",
+      "description": "在莎草纸与纸张出现之前，记录员用芦苇笔在湿黏土上刻写楔形文字，再置于太阳下晒干或放入窑中烤干。卡片只记录来源所述的工序与用途。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "泥板刻写（芦苇笔在湿黏土上刻字后干燥）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "记录员都是用芦苇笔在湿黏土上刻写楔形文字"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "记录商业与行政事务；也用于学校练习、皇家与私人刻印、书信与宗教或仪式宣讲。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0025",
+              "quote": "生产这些文字泥板的动力是为了促进商业发展"
+            },
+            {
+              "block": "S0025",
+              "quote": "它还用于皇家和私人刻印、私人和官方书信以及宗教或仪式宣讲"
+            }
+          ]
+        },
+        {
+          "key": "period_developed",
+          "value": "该地区莎草纸和纸张发明之前的很长一段时间。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "在该地区莎草纸和纸张发明之前的很长一段时间"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "湿黏土；芦苇笔。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "用芦苇笔在湿黏土上刻写楔形文字"
+            }
+          ]
+        },
+        {
+          "key": "tools",
+          "value": "芦苇笔；晒干用日光，或窑。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "然后将其放在太阳下晒干或放进窑里烤干"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "在湿黏土上刻写 → 太阳下晒干，或放入窑中烤干。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "用芦苇笔在湿黏土上刻写楔形文字，然后将其放在太阳下晒干或放进窑里烤干"
+            }
+          ]
+        },
+        {
+          "key": "division_of_labour",
+          "value": "由记录员（抄写员）承担记录工作；来源说他们承担了日后复印机的职能，区别在于复印机须提前输入。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0024",
+              "quote": "抄写员们承担了日后复印机的职能"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "文字泥板：以商业或行政事务为主，也有学校用的书写练习。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0025",
+              "quote": "这些泥板文书的主要内容是关于商业或行政事务"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记刻写、干燥与用途；泥板尺寸、烧成温度与黏土配比来源均未给出。",
+          "state": "inferred",
+          "basis": "S0020、S0024、S0025 只描述工具、干燥方式与文书内容",
+          "evidence": [
+            {
+              "block": "S0025",
+              "quote": "其中一些文本很可能源于识别食物袋和陶器内容的"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明文字并非先有观念后有载体：湿黏土的物理限制直接决定了笔具与字形（楔形）。",
+      "questions": "来源未说明晒干与窑烤两种处理是否对应不同用途（如是否用于长期存档）。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "object_type",
+      "role": "subject",
+      "id": "term-seal-ch02",
+      "title": "印章（苏美尔）",
+      "aliases": [
+        "印模",
+        "图章"
+      ],
+      "description": "一面刻有设计样式的黏土图章，按压在潮湿黏土表面即留下反向图案，用于签署文件、标记容器盖与贮藏室门廊。卡片只记录来源对该器物的描述与功能判断。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0026–S0034；来源只给中文「印章」「印模」，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "印章",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0027",
+              "quote": "第一批印章是其中一面刻有设计样式的黏土图章"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "一面刻有设计样式的图章；按压潮湿黏土表面时留下反向图案，用于签署文件、标记容器盖子和贮藏室门廊，并通过独特视觉符号标记所有权。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0027",
+              "quote": "当按压潮湿的黏土表面时，印章就会在黏土上留下反向图案"
+            },
+            {
+              "block": "S0026",
+              "quote": "这些印章通过独特的视觉符号来标记所有权"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源区分了两个阶段：最早的印章由烘烤过的砖块制成、含统治者标志与象征图案；约公元前 3400 年神庙档案管理者改用硬岩、以圆柱体形式重做印模。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0027",
+              "quote": "印章由烘烤过的砖块制成"
+            },
+            {
+              "block": "S0029",
+              "quote": "以圆柱体的形式重新设计了印模"
+            },
+            {
+              "block": "S0029",
+              "quote": "大约公元前3400年，神庙档案管理者用硬 岩为材料"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "object_type",
+          "state": "inferred",
+          "basis": "印章是一类可指认的器物，来源也给了它的制作材料与形制变化",
+          "evidence": [
+            {
+              "block": "S0027",
+              "quote": "第一批印章是其中一面刻有设计样式的黏土图章"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "大概创制于有文字记录的早期。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0027",
+              "quote": "大概创制于有文字记录的早期"
+            }
+          ]
+        },
+        {
+          "key": "usage_examples",
+          "value": "签署文件、标记容器盖与贮藏室门廊；图 2.03 为苏美尔圆柱印章及其现代印记。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0027",
+              "quote": "它们用于签署文件，标记容器盖子和贮藏室门廊"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记印章的形制、材料变化与功能；印章的图像母题分类、出土层位与所有权制度不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0026–S0029 只给器物描述、功能与一次形制改动",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "另一种是印章的设计"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把印章当作「图像承担公共信用」的最早制度装置：它不装饰，而是替人作证。",
+      "questions": "来源未说明印章由谁刻制（是否专职工匠），也未给印章与楔形文字孰先孰后的判断。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "graphic",
+      "role": "subject",
+      "id": "work-cylinder-seal-ch02",
+      "title": "图 2.03 苏美尔圆柱印章",
+      "description": "图 2.03 所示的苏美尔圆柱印章，正文称约公元前 3400 年由神庙档案管理者以硬岩重做印模，刻印人与动物斗争的场景，模印于黏土版上产生浮雕；图注标注的年代为公元前 2350—公元前 2150 年。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0029–S0035；图注只给中文名与年代，未给藏品名或编号"
+        },
+        {
+          "key": "object_type",
+          "value": "圆柱印章（滚印）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "以圆柱体的形式重新设计了印模"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "硬岩。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "用硬 岩为材料"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "正文称约公元前 3400 年；图 2.03 标注的年代为公元前 2350—公元前 2150 年。两说并存，未说明是否同一件。",
+          "state": "disputed",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "大约公元前3400年，神庙档案管理者用硬 岩为材料"
+            },
+            {
+              "block": "S0034",
+              "quote": "图2.03：苏美尔圆柱印章，公元前2350—公元前2150年及现代印记"
+            },
+            {
+              "block": "S0029",
+              "quote": "大约公元前3400年，神庙档案管理者用硬 岩为材料"
+            }
+          ],
+          "conflict": "正文称此类印模约公元前 3400 年重做，图 2.03 图注标注该件为公元前 2350—公元前 2150 年，两者相差近千年，来源未说明是否为同一件。"
+        },
+        {
+          "key": "designers",
+          "value": "神庙档案管理者（重做印模者）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "神庙档案管理者用硬 岩为材料"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "刻印人类与动物斗争的类似场景，在黏土版上模印时产生相同的浮雕；印模属于拥有或控制该图像的个人。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "刻印着人类与动物斗争的类似场景，将它在黏土版上模印时会产生相同的浮雕"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "压印在广口瓶盖或房门上，证明该财产属于某个特定的人。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "当这些图像被压印在广口瓶盖或房门上时，就证明该财产属于某个特定的人"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.03 所示者为一件圆柱印章，并附现代印记；来源未给收藏机构。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "公元前2350—公元前2150年及现代印记"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述图 2.03 所示这一件圆柱印章；不含该器类的形制谱系，也不含尺寸与藏地。正文所说「约公元前 3400 年重做印模」是一次器类改动，不等于此件年代。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0034",
+              "quote": "图2.03：苏美尔圆柱印章"
+            },
+            {
+              "block": "S0029",
+              "quote": "大约公元前3400年，神庙档案管理者用硬 岩为材料"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记形制、材料、图像母题与用途；该件的尺寸、藏地与印面完整图样不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批关于此件只有一条图注，正文只泛论圆柱印模的设计与功能",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "以圆柱体的形式重新设计了印模"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "这是本章给出的第一件「图版实物」，用来说明图像的权威性如何被做成可重复使用的装置。",
+      "questions": "正文的年代（约公元前 3400 年）与图注的年代（公元前 2350—公元前 2150 年）相差近千年，来源未解释；两者是否为同一件无法判断。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-image-public-authority-ch02",
+      "title": "图像作为公共权威的载体",
+      "description": "本章的判断：印章以全体平民都能辨识的图案证明物件的官方性，从而确保社会接纳度；在公众眼中这些图像与真实权力等同，形成视觉类比，并由后世的城镇徽章、旗帜与图标设计继承。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "印章通过全体平民都能辨识的图案证明物件的官方性，因而确保其社会接纳度；在公众眼中图像与真实权力等同，形成视觉类比，后世以徽章、旗帜与图标证明商品价值的做法由此继承。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0028",
+              "quote": "通过全体平民都能辨识的图案，印章证明了物件的官方性，因而确保了其社会接纳度"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "印章证实物件权威性的功能也是特定图像具备公众权威性的早期例子。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0028",
+              "quote": "印章证实物件权威性的功能也是特定图像具备公众权威性的早期例子"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "苏美尔的两条可视化表达传统：一条是楔形文字，另一条是印章的设计（与印度河流域文明所见的相似）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "楔形文字的发明是在苏美尔地区可视化表达的一种类型"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "印章的图案须为平民普遍辨识；辨识带来社会接纳；图像与权力在公众认知中等同；这一功用世代相传，形成制度化的视觉权威。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0028",
+              "quote": "在公众眼中，它们和真实的权力是等同的，因此形成了视觉类比的作用"
+            },
+            {
+              "block": "S0028",
+              "quote": "这种通过图像体现政治或社会当局的功用由中世纪城镇、城市徽章"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "印章；视觉类比；公众权威",
+          "state": "inferred",
+          "basis": "主张以印章为起点，以视觉类比为机制",
+          "evidence": [
+            {
+              "block": "S0028",
+              "quote": "因此形成了视觉类比的作用"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一关于图像权威的判断及其继承链条；不对「图像是否真能代替权力」作评价，也不涉及近代商标法。",
+          "state": "inferred",
+          "basis": "S0028 单块给出判断与继承链，无其他例证",
+          "evidence": [
+            {
+              "block": "S0028",
+              "quote": "印章证实物件权威性的功能也是特定图像具备公众权威性的早期例子"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "这是全章关于「设计为何有社会效力」的核心论断之一：效力不来自图像的美，而来自它可以被共同辨认。",
+      "questions": "来源只给继承链条（徽章→旗帜→图标），未给中间环节的证据；「公众眼中与真实权力等同」是作者判断，未引具体研究。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "object_type",
+      "role": "subject",
+      "id": "term-coin-ch02",
+      "title": "硬币（吕底亚）",
+      "aliases": [
+        "钱币",
+        "硬币"
+      ],
+      "description": "标准重量的金属块，作为价值的象征用于交换货物与服务；来源称其外形秉承苏美尔印章，并把最早的硬币之一定位在吕底亚国王克利萨斯王统治时期。卡片只记录该词的定义与来源给出的时间地点。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0030–S0031；来源只给中文「硬币」「钱币」，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "硬币",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0031",
+              "quote": "最早的硬币之一铸造于公元前560年到公元前546年间"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "标准重量的金属块，是价值的象征，可用来交换货物和服务；其外形秉承苏美尔印章。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "制造出的标准重量的硬币"
+            },
+            {
+              "block": "S0030",
+              "quote": "它秉承于苏美尔印章的外形"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源把硬币的出现归为苏美尔印章所导致的结果之一，并把制造者定为公元前 7 世纪安纳托利亚西部的吕底亚人；这是一条因果论断，不是直接证据。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "公元前 7 世纪，安纳托利亚西部的吕底亚人；最早的硬币之一铸于公元前 560 年至公元前 546 年的克利萨斯王时期。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "公元前7世纪安纳托利亚西部的吕底亚人"
+            },
+            {
+              "block": "S0031",
+              "quote": "公元前560年到公元前546年间的吕底亚国王克利萨斯王"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "object_type",
+          "state": "inferred",
+          "basis": "硬币是一类可指认的器物，来源给了它的重量、图案与铸造年代",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "硬币是价值的象征，可以用来交换货物和服务"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与印章之别：印章证明所有权与官方性，硬币本身就是可流通的价值单位。",
+          "state": "inferred",
+          "basis": "来源既说硬币秉承印章外形，又把二者功能分别陈述",
+          "evidence": [
+            {
+              "block": "S0028",
+              "quote": "证明了物件的官方性"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该词的定义与来源给出的时间地点；铸币制度、成色与流通范围不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0030、S0031 只给功能、来源与两个年代",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "硬币是价值的象征"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把货币纳入「符号系统」这条线索：与文字一样，它是用符号替代实物本身的技术。",
+      "questions": "「硬币秉承苏美尔印章的外形」是作者的类比，来源未给形制上的直接比对；吕底亚人如何得知印章形制也未说明。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-money-as-sign-system-ch02",
+      "title": "货币作为价值的符号系统",
+      "description": "本章的判断：货币是一个经济价值的符号系统，把财富与实际货物分离开来，正如语言作为符号体系把经历与其表达分开；因此财富可以积累、货物可以在更广范围内交换。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "货币作为经济价值的符号系统，将财富与实际货物分离开来；如同语言把经历与其表达分割开来，符号使积累与更广范围的交换成为可能。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "货币作为一个经济价值的符号系统，将财富与实际货物分离开来"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "就像语言成为将经历与其表达分割开来的符号体系一样，货币作为一个经济价值的符号系统，将财富与实际货物分离开来。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "就像语言成为将经历与其表达分割开来的符号体系一样"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "苏美尔印章确立的「以符号证明」传统；早期的苏美尔城市生活带来运输与人力的需求，市场交换随之扩大。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "苏美尔印章所导致的结果之一"
+            },
+            {
+              "block": "S0040",
+              "quote": "这种市场经济的基础是农业产品生产的富余、一系列初级工艺品的制造、文字的发明以及以钱币作为财富象征的符号体系"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "以货币形式积累财富成为可能；货币可交换实际货物；作为符号系统它覆盖面更广，且不必储存过量货物；它把能发展交换体系的社会与仍依靠以物易物甚至掠夺的社会区分开来。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "以货币形式积累财富成为可能"
+            },
+            {
+              "block": "S0030",
+              "quote": "在不需要储存过量货物的情况下促进财富的积累"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "符号系统；货币；财富",
+          "state": "inferred",
+          "basis": "主张以「符号／实物」二分贯穿语言与货币两例",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "作为一种符号系统"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一符号论主张及其论证；不涉及货币数量论、价格史或近代金融制度，也不判断波斯时期「初级市场经济」这一提法是否成立。",
+          "state": "inferred",
+          "basis": "S0030 一块给出类比与四项后果，无其他支撑材料",
+          "evidence": [
+            {
+              "block": "S0030",
+              "quote": "将财富与实际货物分离开来"
+            },
+            {
+              "block": "S0040",
+              "quote": "该地区历代民族已经建立起一种初级的市场经济"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此把设计史与符号问题接上：一旦价值可以被符号替代，物的外形就开始承担说服功能。",
+      "questions": "把语言与货币并置为「符号体系」是作者的结构类比，来源未引语言学或经济学的相应论述；「划分了明确的界限」一说也无实例。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "vehicle",
+      "role": "subject",
+      "id": "work-wheeled-vehicle-ch02",
+      "title": "轮动车辆（苏美尔）",
+      "description": "公元前 3500 年出现的轮动车辆，最初轮子由木头制成、中间有供车轴穿过的孔洞，牛与马先后作为拉车牲畜；公元前 2000 年后出现更轻便的两轮推车与带辐条的轮子，并发展为军用二轮战车。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0032；来源只给中文「轮动车辆」「两轮推车」「二轮战车」，未附原语言词形"
+        },
+        {
+          "key": "object_type",
+          "value": "轮动车辆（含两轮推车与二轮战车）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "这最初由公元前3500年出现的轮动车辆所满足"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "木（最初的轮子由木头制成）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "最初的轮子是由木头制成的"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "公元前 3500 年出现轮动车辆；公元前 2000 年后出现更轻便的两轮推车与带辐条的轮子。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "这最初由公元前3500年出现的轮动车辆所满足"
+            },
+            {
+              "block": "S0032",
+              "quote": "公元前2000年后，苏美尔人创造了更轻便的两轮推车，并引进了带辐条的轮子"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "满足城邦聚合与建筑规划带来的人力和材料运输需求；战车前端的弯曲用于防御敌人投石。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "这激发了人力和材料方面的运输需求"
+            },
+            {
+              "block": "S0032",
+              "quote": "车的前端弯曲以防御敌人投石等"
+            }
+          ]
+        },
+        {
+          "key": "structure_joint",
+          "value": "轮子中间有一个可供车轴穿过的孔洞。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "中间有一个可供车轴穿过的孔 洞"
+            }
+          ]
+        },
+        {
+          "key": "variants",
+          "value": "两轮推车（公元前 2000 年后，更轻便，带辐条轮）；其后为军用二轮战车。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "轮车后来发展为用于军事的二轮战车"
+            },
+            {
+              "block": "S0032",
+              "quote": "公元前2000年后，苏美尔人创造了更轻便的两轮推车"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡记的是轮动车辆这一器物类型及其形制演变，不指某一件出土实物；来源未给任何车辆实物。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "最初的轮子是由木头制成的"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、材料、结构与变体；系驾方式、载重量与车辆尺寸来源均未给出，也未交代北高加索与欧洲中部的同期车辆是否同源。",
+          "state": "inferred",
+          "basis": "S0032 是全批唯一相关块，只作类型与年代陈述",
+          "evidence": [
+            {
+              "block": "S0032",
+              "quote": "它不仅存在于美索不达米亚，也出现在北高加索和欧洲中部"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把车轮当作「运输需求倒逼设计」的早期例子：先有城邦聚合带来的运量，后有轮车。",
+      "questions": "来源未说明轮车与犁的动力替换是否同一时期完成，也未给车轮直径与车轴结构的具体数据。"
+    }
+  ],
+  "mentions": []
+}

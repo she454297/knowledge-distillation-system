@@ -1,0 +1,834 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-18",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-bill-mitchell-ch28",
+   "title": "比尔·米切尔（Bill Mitchell）",
+   "description": "广告插画家出身，1935年末被通用雇用，一年后领导凯迪拉克工作室，1959年接替厄尔任设计总监。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bill Mitchell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "比尔·米切尔（Bill Mitchell, 1912—1988）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计师、设计总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "厄尔任命他担任“凯迪拉克”工作室的领导"
+      },
+      {
+       "block": "S0237",
+       "quote": "1959年厄尔退休后他接替担任设计总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "凯迪拉克60特别款轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "在那里最初他负责“凯迪拉克60特别款”轿车，这款车优雅的造型、迷人的曲线格栅、平顶、无踏板以及车窗周边的细镀铬外框，影响了整个汽车工业"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在1935年年末通用雇用他之前是一位广告插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "在1935年年末通用公司雇用他之前是一位广告插画家"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1912—1988",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "比尔·米切尔（Bill Mitchell, 1912—1988）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计",
+     "state": "not_found",
+     "scope": "更多设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "米切尔一生为通用公司工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他延续了通用以工作室培养设计领袖的传统。",
+   "questions": "更多设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-buick-y-job-ch28",
+   "title": "别克Y-Job概念车",
+   "description": "厄尔1938年设计的概念车，被认为是世界第一款概念车，用于向公众呈现新设计观念并观察公众诉求。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "概念车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "1938年，厄尔设计了“别克Y-Job”车，被认为是世界第一款概念车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "它建造在别克底盘上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指厄尔1938年设计的别克Y-Job概念车，未量产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "1938年，厄尔设计了“别克Y-Job”车，被认为是世界第一款概念车"
+      },
+      {
+       "block": "S0238",
+       "quote": "虽然别克Y-Job没有量产，但无疑有助于为通用公司赢得主要汽车制造商中最具远见的名声"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "两个座位、细长子弹头引擎盖、鱼雷形挡泥板与隐藏头灯、小长方形格栅、电动顶；概念车在年度车展推出以观察公众诉求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "它建造在别克底盘上，但拥有许多新鲜的特征：两个座位，细长的引擎盖具有修改后的子弹头造型"
+      },
+      {
+       "block": "S0238",
+       "quote": "配有鱼雷形挡泥板，上面安装着隐藏的头灯"
+      },
+      {
+       "block": "S0238",
+       "quote": "它还有一个电动顶，藏在座椅背后的金属板后面"
+      },
+      {
+       "block": "S0238",
+       "quote": "这些概念车在年度车展上推出，创造惊喜并产生有关公众诉求的信息"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该车展的具体年份",
+     "state": "not_found",
+     "scope": "车展具体年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "这些概念车在年度车展上推出"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它开创以概念车探测市场诉求的设计方法。",
+   "questions": "车展具体年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-gm-diversification-ch28",
+   "title": "通用汽车的多元化业务",
+   "description": "通用1919年收购弗瑞吉戴尔冰箱公司，1925年取得黄色车身制造公司所有权，1930年购买电动势与温顿发动机公司。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "通用汽车公司（General Motors）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "通用汽车已经成为美国汽车公司中最成功的一家"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "冰箱（弗瑞吉戴尔）、公交车（黄色车身）、柴油火车（电动势分公司）、铁路电动化主题设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "1919年，通用收购了生产冰箱的弗瑞吉戴尔（Frigidaire）公司"
+      },
+      {
+       "block": "S0240",
+       "quote": "1925年，通用汽车取得了“黄色车身制造公司”的所有权，这是制造公交车的“黄色汽车公司”的分支机构"
+      },
+      {
+       "block": "S0241",
+       "quote": "1930年，通用汽车购买了轨道车制造商电动势公司（Electro-Motive）和它的发动机提供商温顿发动机公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "阿尔弗雷德·斯隆（行政领导）、亨利·厄尔（设计工作室领导）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "由于阿尔弗雷德·斯隆的行政领导和亨利·厄尔领导的精力充沛的设计工作室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各业务线的营收",
+     "state": "not_found",
+     "scope": "营收未见于本章",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "通用公司制造了比竞争对手更多的汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示汽车集团的设计能力向家电与轨道交通延伸。",
+   "questions": "营收需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-ncl-ch28",
+   "title": "国家城市道路公司（NCL）",
+   "description": "通用1936年组建的持股公司，购买有轨电车系统并换成通用公交车，1949年被联邦政府指控密谋取代电力交通。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "国家城市道路公司（NCL）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "组建了一家持股公司——“国家城市道路”公司（简称“NCL”）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "在45个城市购买100多项有轨电车系统，最终拆除并换上通用公交车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "NCL在45个城市购买了100多项有轨电车系统"
+      },
+      {
+       "block": "S0240",
+       "quote": "这些最终被拆除，换上了通用公交车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记NCL的解散年份",
+     "state": "not_found",
+     "scope": "解散年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "虽然联邦政府1949年指控NCL密谋用汽-柴油公交车取代电力交通工具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示大型企业重塑城市交通基础设施的做法。",
+   "questions": "解散年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-walter-chrysler-ch28",
+   "title": "沃尔特·克莱斯勒（Walter Chrysler）",
+   "description": "铁路机械工程师出身，1925年创办克莱斯勒公司，以\"克莱斯勒6\"等创新车型和克莱斯勒大楼闻名。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Chrysler",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车制造商、机械工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "克莱斯勒最初是一位铁路行业的机械工程师，1911年加入别克汽车公司转向汽车生产"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创办克莱斯勒公司；\"克莱斯勒6\"；克莱斯勒大楼；成立克莱斯勒艺术与色彩部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）1925年创办的克莱斯勒公司"
+      },
+      {
+       "block": "S0244",
+       "quote": "“克莱斯勒6”成为了他的新克莱斯勒公司销售的第一款汽车"
+      },
+      {
+       "block": "S0246",
+       "quote": "沃尔特·克莱斯勒在纽约修建了一栋公司大楼"
+      },
+      {
+       "block": "S0247",
+       "quote": "1928年成立了自己的造型办公室"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在别克解决生产问题使产量从一天40辆上升到500辆；曾任别克总裁和通用负责生产的副总裁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "在那里他解决了许多生产问题，最终使别克汽车的产量从一天40辆上升到500辆"
+      },
+      {
+       "block": "S0242",
+       "quote": "他担任了别克总裁，也被提名为别克公司的母公司通用汽车公司负责生产的副总裁"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1950",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多生平",
+     "state": "not_found",
+     "scope": "更多生平未见于本章",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以工程创新与大胆建筑塑造克莱斯勒品牌。",
+   "questions": "更多生平需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-three-musketeers-ch28",
+   "title": "“三个火枪手”：泽伯、斯克尔顿与布里尔",
+   "description": "弗莱德·泽伯、欧文·斯克尔顿和卡尔·布里尔三人组成ZSB工程公司，开发\"克莱斯勒6\"原型车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fred M. Zeder / Owen M. Skelton / Carl Breer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "弗莱德·M.泽伯（Fred M. Zeder, 1886—1951）、欧文·M.斯克尔顿（Owen M. Skelton，生卒不详）和卡尔·布里尔（Carl Breer, 1883—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "这三人被合称为“三个火枪手”，他们1920年离开斯图特贝克，组建了泽伯-斯克尔顿-布里尔工程公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"克莱斯勒6\"原型车（高压缩比发动机、四轮液压刹车）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "他们的第一款原型车，以“克莱斯勒”的名字命名，叫作“克莱斯勒6”"
+      },
+      {
+       "block": "S0243",
+       "quote": "它有许多技术上的创新，例如高压缩比发动机和四轮液压刹车"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1924年马克斯韦尔把\"克莱斯勒6\"投放市场销售32000辆；克莱斯勒买下ZSB及其开发的汽车所有权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "1924年马克斯韦尔把这款汽车投放市场时销售了32000辆"
+      },
+      {
+       "block": "S0243",
+       "quote": "当沃尔特·克莱斯勒转去马克斯韦尔，他买下了ZSB以及他们开发的汽车的所有权"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记三人的生卒年细节",
+     "state": "not_found",
+     "scope": "生卒年细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "欧文·M.斯克尔顿（Owen M. Skelton，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他们为克莱斯勒奠定工程技术基础。",
+   "questions": "生卒年细节需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "office",
+   "role": "subject",
+   "id": "building-chrysler-building-ch28",
+   "title": "克莱斯勒大楼",
+   "description": "沃尔特·克莱斯勒在纽约修建的公司大楼，曾是世界最高建筑，威廉姆·凡·艾伦采用装饰艺术风格并融入汽车特征。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "办公大楼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "沃尔特·克莱斯勒在纽约修建了一栋公司大楼"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "在较短的一段时期内，它是世界最高建筑，直到帝国大厦超过了它"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "威廉姆·凡·艾伦（William Van Alen）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "克莱斯勒大楼的建筑师是最初学习传统美术威廉姆·凡·艾伦（William Van Alen, 1883—1954）"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "装饰艺术风格；角上镀铬鹰复制1929年克莱斯勒车引擎盖装饰，角饰基于轮毂罩设计；阶梯状皇冠由钢覆层七层同心圆覆盖三角造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "这种装饰艺术风格加入了克莱斯勒汽车上的一些特征，例如角上的镀铬的鹰复制了1929年克莱斯勒车的引擎盖上的装饰"
+      },
+      {
+       "block": "S0246",
+       "quote": "它包括由钢覆层做成的七层同心圆，上面覆盖着三角造型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记大楼的竣工年份",
+     "state": "not_found",
+     "scope": "竣工年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "直到帝国大厦超过了它"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把汽车造型语言转译为建筑雕塑。",
+   "questions": "竣工年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-chrysler-art-color-ch28",
+   "title": "克莱斯勒艺术与色彩部",
+   "description": "克莱斯勒1928年成立的造型办公室，设计师在工程师控制下主要负责装饰细节、内饰和整理装饰。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克莱斯勒艺术与色彩部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "1928年成立了自己的造型办公室，并且起了相似的名字——克莱斯勒艺术与色彩部"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "负责装饰细节、内饰和整理装饰，车身工程师设计大部分外车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "克莱斯勒的设计师牢牢地在工程师的控制下，最初主要负责装饰细节、内饰和整理装饰"
+      },
+      {
+       "block": "S0247",
+       "quote": "公司的车身工程师在奥利弗·H.克拉克（Oliver H. Clark，生卒不详）的领导下，设计了大部分的外车身"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "赫伯特·V.亨德森（首任领导）、奥利弗·H.克拉克（车身工程师领导）、雷蒙德·迪特里希（1932年聘请）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "开始时“艺术与色彩部”的领导是室内设计师赫伯特·V.亨德森"
+      },
+      {
+       "block": "S0247",
+       "quote": "1932年，沃尔特·克莱斯勒聘请了雷蒙德·迪特里希（Raymond Dietrich, 1894—1980）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该部门的解散时间",
+     "state": "not_found",
+     "scope": "解散时间未见于本章",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "克莱斯勒艺术与色彩部保持规模不大，一直充当工程部的补充"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示造型部门在工程师主导企业中的从属地位。",
+   "questions": "解散时间需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-raymond-dietrich-ch28",
+   "title": "雷蒙德·迪特里希（Raymond Dietrich）",
+   "description": "精于车身制造的设计师，1932年被克莱斯勒聘请，1935年接管艺术与色彩部，1940年离开公司。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Raymond Dietrich",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "雷蒙德·迪特里希（Raymond Dietrich, 1894—1980）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "车身设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "不像亨德森，他精于车身制造，曾经是勒·巴伦·克罗斯尔（Le Baron"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "成功的\"勒奥·皇家8号\"设计；为克莱斯勒和迪索托车型设计外观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "还是成功的“勒奥·皇家8号”的设计师"
+      },
+      {
+       "block": "S0249",
+       "quote": "最初迪特里希作为独立设计师为“艺术与色彩部”工作，为一些克莱斯勒和迪索托的车型设计外观"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1935年亨德森离职后接管艺术与色彩部，但没能克服工程师的强烈影响，1940年离开克莱斯勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1935年亨德森离职后，他接管了“艺术与色彩部”"
+      },
+      {
+       "block": "S0249",
+       "quote": "因此1940年他离开了克莱斯勒公司"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1980",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "雷蒙德·迪特里希（Raymond Dietrich, 1894—1980）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计",
+     "state": "not_found",
+     "scope": "更多设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "Carrossiers)公司的合伙人,还是成功的“勒奥·皇家8号”的设计师。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表车身制造经验向企业造型部门的转移。",
+   "questions": "更多设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-chrysler-airflow-ch28",
+   "title": "克莱斯勒“气流”车（Airflow）",
+   "description": "1934年推出的流线型汽车，基于风洞试验设计，技术与空气动力学创新但商业失败，流线型太超前于公众趣味。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "1934年，克莱斯勒推出了宣传力度最强的汽车“克莱斯勒气流”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢质车架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "包括用钢质车架彻底替换了当时普遍采用的在金属底盘上用螺钉铆钉的木质车身结构"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1934年推出的克莱斯勒\"气流\"车，销售至1937年中断",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "1934年，克莱斯勒推出了宣传力度最强的汽车“克莱斯勒气流”"
+      },
+      {
+       "block": "S0251",
+       "quote": "继续销售“气流”的其他版本直到1937年才中断"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "基于一系列风洞试验，曲线前端、圆形格栅、凹陷车大灯；钢质车架替换木质车身，创新悬架，后座椅移到后桥前面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "并且它的设计实际上是基于一系列风洞试验"
+      },
+      {
+       "block": "S0250",
+       "quote": "克莱斯勒工程师取而代之为空气动力学车身，带有曲线的前端，圆形的格栅以及凹陷的车大灯"
+      },
+      {
+       "block": "S0250",
+       "quote": "并且因为使用了创新的悬架系统，将后座椅移到后桥前面的位置上，使乘坐更加平顺"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体销量",
+     "state": "not_found",
+     "scope": "具体销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "它的流线型设计太超前于公众趣味，销售并不理想"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是技术领先但市场失败的流线型先驱案例。",
+   "questions": "具体销量需另查。"
+  }
+ ]
+}

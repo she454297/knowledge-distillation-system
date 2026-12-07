@@ -1,0 +1,482 @@
+{
+ "doc_id": "2026-design-history-ch36-asia-japan",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-japan-mci-ch36",
+   "title": "日本商工部",
+   "description": "1925年农商部拆分后设立，吉野信次主导下聚焦国际贸易，1926年成立国内产品促进委员会。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "1925年3月，农商部一分为二。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "1925年3月，农商部一分为二。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "786 交给了商工部（MCI）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "786 交给了商工部（MCI）。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "新的商工部成立后，吉野信次始终将焦点放在国际贸易上。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "新的商工部成立后，吉野信次始终将焦点放在国际贸易上。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "1925年3月，农商部一分为二。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-iari-ch36",
+   "title": "工业艺术研究所",
+   "description": "1928年商工部成立以提高出口产品质量，初设仙台、1930年迁东京，设计师多来自东京高等艺术与技术大学。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "相比于工业艺术研究所的地理位置，它的设计师则主要来源于东京学校，大部分就读于东京高等艺术与技术大学。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "相比于工业艺术研究所的地理位置，它的设计师则主要来源于东京学校，大部分就读于东京高等艺术与技术大学。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bruno-taut-japan-ch36",
+   "title": "布鲁诺·陶特在日本",
+   "description": "1933年受聘为工业艺术研究所顾问，在三越展览公开批评设计模型，其看法带有东方主义色彩。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "在东京三越百货展览时，陶特公开对研究所的设计发表了批评，由此引起了工业艺术研究所部长国井喜太郎的关注。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "在东京三越百货展览时，陶特公开对研究所的设计发表了批评，由此引起了工业艺术研究所部长国井喜太郎的关注。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "尽管对西方产品的粗劣模仿和日本粗劣作品极度厌恶，陶特对日本设计的看法却毫无疑问是东方主义的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "尽管对西方产品的粗劣模仿和日本粗劣作品极度厌恶，陶特对日本设计的看法却毫无疑问是东方主义的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-japan-rationalization-educators-ch36",
+   "title": "小暮与森谷的合理化教育",
+   "description": "东京高校教授参与工业合理化，森谷延雄游历欧美学习家具制图，偏向手工艺与理性主义之间的折中。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在陶特来日本之前，日本艺术与技术高校的小暮穰一（1882—1943）和森谷延雄（1893—1927）教授积极地参与工业合理化运动。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "在陶特来日本之前，日本艺术与技术高校的小暮穰一（1882—1943）和森谷延雄（1893—1927）教授积极地参与工业合理化运动。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1920年到1922年，训练有素的设计师森谷延雄以教育部成员的身份游历欧洲和美国。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "1920年到1922年，训练有素的设计师森谷延雄以教育部成员的身份游历欧洲和美国。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "然而，就像莎拉·塔斯利(Sarah Teasley)所说，森谷并非彻彻底底的理性主义者。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "然而，就像莎拉·塔斯利(Sarah Teasley)所说，森谷并非彻彻底底的理性主义者。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "在陶特来日本之前，日本艺术与技术高校的小暮穰一（1882—1943）和森谷延雄（1893—1927）教授积极地参与工业合理化运动。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-kurata-standard-furniture-ch36",
+   "title": "藏田周忠与标准化家具",
+   "description": "东京艺术与技术高校教授与同事通过《主妇手册》推广邮购标准化家具，椅子趋向简单线条与木构。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计工作室，名为形而工坊（Keiji Kobo）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计工作室，名为形而工坊（Keiji Kobo）。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计工作室，名为形而工坊（Keiji Kobo）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-shapely-workshop-ch36",
+   "title": "形之工坊与包豪斯",
+   "description": "形之工坊受欧洲现代设计影响但无包豪斯直接证据，川喜田七郎1931年在东京开办短期私人学校。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Kogei-Gakuin）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Kogei-Gakuin）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-kawakita-design-education-ch36",
+   "title": "川喜田七郎",
+   "description": "1931年创办新建筑工业艺术大学，1934年与竹由川出版《基础设计教育》推动艺术设计教育。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Kogei-Gakuin）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Kogei-Gakuin）。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "1934年，川喜田七郎和小学教师竹由川（Takei Katsuo）（生卒不详）出版了艺术与设计教育的相关书籍。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "1934年，川喜田七郎和小学教师竹由川（Takei Katsuo）（生卒不详）出版了艺术与设计教育的相关书籍。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1937年，日本政府明白了向国际社会展现日本现代化形象的重要性，同年便委派建筑师坂仓准三（Sakakura Junzo，1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本展馆。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "1937年，日本政府明白了向国际社会展现日本现代化形象的重要性，同年便委派建筑师坂仓准三（Sakakura Junzo，1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本展馆。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Kogei-Gakuin）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-japan-modern-image-abroad-ch36",
+   "title": "1937年日本现代化形象展示",
+   "description": "政府委派建筑师坂仓准三等人向国际社会展现日本现代化形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1937年，日本政府明白了向国际社会展现日本现代化形象的重要性，同年便委派建筑师坂仓准三（Sakakura Junzo，1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本展馆。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "1937年，日本政府明白了向国际社会展现日本现代化形象的重要性，同年便委派建筑师坂仓准三（Sakakura Junzo，1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本展馆。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "1937年，日本政府明白了向国际社会展现日本现代化形象的重要性，同年便委派建筑师坂仓准三（Sakakura Junzo，1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本展馆。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  }
+ ]
+}

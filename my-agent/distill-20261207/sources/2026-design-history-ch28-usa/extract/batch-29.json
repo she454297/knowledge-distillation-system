@@ -1,0 +1,597 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-29",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-design-laboratory-ch28",
+   "title": "设计实验室（纽约）",
+   "description": "1935—1940年开办于纽约、以德国包豪斯为榜样的学校，由 WPA\"联邦艺术项目\"资助并免学费，1937年后转私营。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "设计实验室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "这所学校叫作“设计实验室”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1935年开办于纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "1935年到1940年开办于纽约"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1940年停办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "1935年到1940年开办于纽约"
+      },
+      {
+       "block": "S0333",
+       "quote": "主要教师和学生将它作为一家私人公司继续运营直到1940年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "1935年到1940年开办于纽约"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "吉尔伯特·罗德（校长）；希尔达·赖斯、莱拉·乌尔里希、威廉姆·普莱斯利（教师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "这所学校的校长吉尔伯特·罗德已经是一位知名的工业设计师"
+      },
+      {
+       "block": "S0333",
+       "quote": "其中几位教师，如希尔达·赖斯（Hilda Reiss）和莱拉·乌尔里希（LeilaUlrich，生卒不详）"
+      },
+      {
+       "block": "S0333",
+       "quote": "第三位教师，威廉姆·普莱斯利（William Priestley，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "综合教授美学、产品设计、机器制造和销售的知识；创立时包括设计学院（工业设计、纺织品、陶瓷设计）、平面艺术学院和纯艺术学院；对学生免学费",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "他说，学校的使命是综合教授美学、产品设计、机器制造和销售的知识"
+      },
+      {
+       "block": "S0333",
+       "quote": "学校创立时，包括一所提供工业设计、纺织品和陶瓷设计课程的设计学院，一所平面艺术学院和一所纯艺术学院"
+      },
+      {
+       "block": "S0333",
+       "quote": "它资助了这所学校，并对学生免学费"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1937年6月因WPA经费削减失去政府支持，主要教师和学生将它作为私人公司继续运营直到1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "1937年6月由于WPA经费削减，设计实验室失去政府支持，主要教师和学生将它作为一家私人公司继续运营直到1940年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其招生人数",
+     "state": "not_found",
+     "scope": "招生人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "这所学校叫作“设计实验室”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是新政时期以公共经费兴办设计教育的实验。",
+   "questions": "招生人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "context",
+   "id": "institution-federal-art-project-ch28",
+   "title": "联邦艺术项目（工作项目总署 WPA）",
+   "description": "罗斯福新政的一部分，资助设计实验室并免学费，也资助社区艺术中心把艺术与手工艺培训带到边远地区。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "联邦艺术项目（工作项目总署 WPA）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "工作项目总署（WPA）建立了“联邦艺术项目”"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "富兰克林·德拉诺·罗斯福新政",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "作为富兰克林·德拉诺·罗斯福新政的一部分"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "资助设计实验室并对学生免学费；也资助社区艺术中心，试图将艺术与手工艺培训和展览带到难以接触到艺术学校、画廊或博物馆的边远地区或郊区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "它资助了这所学校，并对学生免学费"
+      },
+      {
+       "block": "S0334",
+       "quote": "“联邦艺术项目”也资助社区艺术中心，试图将艺术与手工艺培训和展览带到难以接触到艺术学校、画廊或博物馆的边远地区或郊区"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整项目清单",
+     "state": "not_found",
+     "scope": "完整项目清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "工作项目总署（WPA）建立了“联邦艺术项目”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章设计教育与社区艺术教育的公共经费来源。",
+   "questions": "完整项目清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-harlem-community-art-center-ch28",
+   "title": "哈莱姆社区艺术中心",
+   "description": "\"联邦艺术项目\"资助的社区艺术中心中最著名的一家，1937—1942年间向大量黑人学生提供课程。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "哈莱姆社区艺术中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "哈莱姆社区艺术中心是其中最著名的一家"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "1937年到1942年之间向大量黑人学生提供艺术、手工艺和设计课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "1937年到1942年之间，哈莱姆社区艺术中心向大量黑人学生提供了艺术、手工艺和设计课程"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "奥古斯塔·萨维奇（1938年前主管）；格温·班尼特（接任）；路易丝·E.杰佛逊（纺织品设计）、奥克塔维亚·克拉克（礼服设计）、萨拉·维斯特（金属工艺）等非洲裔美国女教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962）"
+      },
+      {
+       "block": "S0334",
+       "quote": "接着诗人、艺术家和插画家格温·班尼特（Gwen Bennett, 1902—1981）接任这个工作"
+      },
+      {
+       "block": "S0334",
+       "quote": "她们中有教授纺织品设计的商业艺术家路易丝·E.杰佛逊（Louise E. Jefferson, 1908—2002）、擅长礼服设计的奥克塔维亚·克拉克（Octavia Clark，生卒不详）、教授金属工艺的萨拉·维斯特（Sarah West，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其招生人数",
+     "state": "not_found",
+     "scope": "招生人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "哈莱姆社区艺术中心是其中最著名的一家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是新政把设计教育延伸到非洲裔美国人社区的代表。",
+   "questions": "招生人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-augusta-savage-ch28",
+   "title": "奥古斯塔·萨维奇（Augusta Savage）",
+   "description": "女雕刻家、著名艺术教育家，1938年之前任哈莱姆社区艺术中心主管。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Augusta Savage",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "女雕刻家；著名艺术教育家；哈莱姆社区艺术中心主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962）"
+      },
+      {
+       "block": "S0334",
+       "quote": "她也是一名著名的艺术教育家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1938年之前任哈莱姆社区艺术中心主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1962",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其雕塑作品",
+     "state": "not_found",
+     "scope": "雕塑作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "中心主管是女雕刻家奥古斯塔·萨维奇"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是非洲裔美国艺术教育社区化的关键组织者。",
+   "questions": "雕塑作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-gwen-bennett-ch28",
+   "title": "格温·班尼特（Gwen Bennett）",
+   "description": "诗人、艺术家和插画家，接任哈莱姆社区艺术中心主管工作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gwen Bennett",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "接着诗人、艺术家和插画家格温·班尼特（Gwen Bennett, 1902—1981）接任这个工作"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人、艺术家和插画家；哈莱姆社区艺术中心接任主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "接着诗人、艺术家和插画家格温·班尼特（Gwen Bennett, 1902—1981）接任这个工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "接任哈莱姆社区艺术中心主管工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "接着诗人、艺术家和插画家格温·班尼特（Gwen Bennett, 1902—1981）接任这个工作"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "接着诗人、艺术家和插画家格温·班尼特（Gwen Bennett, 1902—1981）接任这个工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体作品",
+     "state": "not_found",
+     "scope": "具体作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "诗人、艺术家和插画家格温·班尼特"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她延续了哈莱姆社区艺术中心的运营。",
+   "questions": "具体作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-south-side-community-art-center-ch28",
+   "title": "南部社区艺术中心（芝加哥）",
+   "description": "1940年创办于芝加哥，成为非洲裔美国人接受艺术教育的场所并讨论其从事设计工作的可能性。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "南部社区艺术中心（芝加哥）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在芝加哥，1940年创办的南部社区艺术中心"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1940年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在芝加哥，1940年创办的南部社区艺术中心"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在芝加哥，1940年创办的南部社区艺术中心"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "成为非洲裔美国人接受艺术教育的场所，并讨论非洲裔美国人从事设计工作的可能性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "也成为非洲裔美国人接受艺术教育的场所，并且在那里，人们讨论了非洲裔美国人从事设计工作的可能性"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "玛格丽特·巴勒斯（主要创立者）；威廉·迈克布莱德（对设计感兴趣的著名教师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "它的主要创立者是艺术家玛格丽特·巴勒斯（Margaret Burroughs, 1915—2010）"
+      },
+      {
+       "block": "S0334",
+       "quote": "其中对设计感兴趣的著名教师还有威廉·迈克布莱德（William McBride, ?—2000）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其课程清单",
+     "state": "not_found",
+     "scope": "课程清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在芝加哥，1940年创办的南部社区艺术中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把设计职业的可能性议题带入非洲裔美国人社区。",
+   "questions": "课程清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-margaret-burroughs-ch28",
+   "title": "玛格丽特·巴勒斯（Margaret Burroughs）",
+   "description": "艺术家，1940年创办的芝加哥南部社区艺术中心的主要创立者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Margaret Burroughs",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "它的主要创立者是艺术家玛格丽特·巴勒斯（Margaret Burroughs, 1915—2010）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；南部社区艺术中心主要创立者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "它的主要创立者是艺术家玛格丽特·巴勒斯（Margaret Burroughs, 1915—2010）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1940年参与创办芝加哥南部社区艺术中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在芝加哥，1940年创办的南部社区艺术中心"
+      },
+      {
+       "block": "S0334",
+       "quote": "它的主要创立者是艺术家玛格丽特·巴勒斯"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1915—2010",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "它的主要创立者是艺术家玛格丽特·巴勒斯（Margaret Burroughs, 1915—2010）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体艺术作品",
+     "state": "not_found",
+     "scope": "具体艺术作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "艺术家玛格丽特·巴勒斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是芝加哥非洲裔美国人艺术教育机构的奠基者。",
+   "questions": "具体艺术作品需另查。"
+  }
+ ]
+}

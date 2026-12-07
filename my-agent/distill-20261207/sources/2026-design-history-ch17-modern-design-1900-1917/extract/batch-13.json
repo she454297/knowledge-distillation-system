@@ -1,0 +1,2076 @@
+{
+ "doc_id": "2026-design-history-ch17-modern-design-1900-1917",
+ "batch": "batch-13",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-us-product-design-lag-ch17",
+   "title": "美国电气产品的外观设计缺位",
+   "description": "19 世纪晚期电的发现激发一代新产品（小家电到厨房与洗衣设备），20 世纪初才真正开始，一年新产品数量高于世界任何地方以往的新产品数量，但其机械创造性受阻于差强人意的发明形式；通用电气、西屋电气等大公司充分利用电力资源、极大扩展产品线，却只花很小一部分精力设计产品外观；缺少像德国 AEG 那样为风扇、发电机、电水壶设定设计质量标准的公司。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国电气工业扩展迅速，但外观设计投入极少，缺乏设定标准的标杆企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "但他们只花很小一部分精力去设计产品的外观"
+      },
+      {
+       "block": "S0281",
+       "quote": "缺少像德国通用电力这样的公司，为风扇、发电机或电水壶等新产品的设计质量设定一个标准"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "一年新产品数量高于世界任何地方以往新产品的数量，但机械创造性受阻于差强人意的发明形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "当时一年的新产品数量就高于世界任何一个地方以往新产品的数量"
+      },
+      {
+       "block": "S0281",
+       "quote": "但他们对于机械的创造性又受阻于他们差强人意的发明形式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此前德国 AEG 已由贝伦斯建立整套设计体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "缺少像德国通用电力这样的公司"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "通用电气、西屋电气扩展产品线而不重外观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "像美国通用电气公司和西屋电气公司这样的大公司充分利用了潜在的电力资源，极大地扩大了他们的产品线"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "造成美国产品以技术而非形式取胜",
+     "state": "inferred",
+     "basis": "本章未直接陈述其后果，据其判断推得",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "缺少像德国通用电力这样的公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各公司设计部门的规模",
+     "state": "inferred",
+     "basis": "设计部门规模本章无据",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "只花很小一部分精力去设计产品的外观"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "有电力、有产能、有市场，唯独没有\"设定标准的公司\"——这把德国经验反衬得极清楚。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-us-ornament-copying-ch17",
+   "title": "美国工业产品照搬旧图案与新艺术装饰",
+   "description": "制造商热衷用不必要的装饰点缀工业产品，如以卷曲状图案美化火炉、收银机，这些图案从旧时图案书甚至新艺术装饰物中直接照搬。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业产品的外观装饰来自旧图案书与新艺术母题的直接挪用，而非针对功能的创造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "而制造商似乎热衷于使用不必要的装饰品去装点工业产品"
+      },
+      {
+       "block": "S0281",
+       "quote": "这些图案都是从旧时的图案书上，甚至是新艺术主义的装饰物中直接照搬过来的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "火炉、收银机等以卷曲状图案美化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "比如用卷曲状的图案美化火炉、收银机等"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "把产品特征隐藏于冗余装饰之中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "把产品特征都隐藏于各种冗余的装饰中"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "同期德国以类型化与标准形式取代装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "缺少像德国通用电力这样的公司"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "成为 20 世纪美国工业设计职业化的直接动因",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "产品缺乏的是新型的、有辨识度的图案设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体产品与图案书名称",
+     "state": "inferred",
+     "basis": "具体产品与图案书本章无据",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "从旧时的图案书上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"装饰是挪用来的\"这一判断，把美国 1900 年代的产品外观问题定性为设计缺位而非品味问题。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-pulos-ch17",
+   "title": "亚瑟·普罗斯",
+   "description": "历史学家，指出美国产品缺乏的是新型的、有辨识度的图案设计和能充分展现产品功能的艺术形式，而不是照搬旧样式与古老装饰形式、把产品特征隐藏于冗余装饰之中。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Arthur Pulos（本章未记生卒年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "历史学家亚瑟·普罗斯（Arthur Pulos）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计史学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "历史学家亚瑟·普罗斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其具体著作，仅记其批评判断",
+     "state": "not_found",
+     "scope": "具体著作本章无据",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "说产品缺乏的是新型的、有辨识度的图案设计和能充分展现产品功能的艺术形式"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "对美国产品\"照搬旧样式\"的批评（本章未记书名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "说产品缺乏的是新型的、有辨识度的图案设计和能充分展现产品功能的艺术形式"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其判断被本章用来说明美国产品外观问题的实质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "而不是照搬一些旧样式和古老的装饰艺术形式，把产品特征都隐藏于各种冗余的装饰中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作名与出版年",
+     "state": "inferred",
+     "basis": "著作名与出版年本章无据",
+     "evidence": [
+      {
+       "block": "S0281",
+       "quote": "历史学家亚瑟·普罗斯（Arthur Pulos）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的判据是\"形式是否展现功能\"，这正是功能主义批评的标准句式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-us-design-education-lack-ch17",
+   "title": "美国实用美术教育的缺失",
+   "description": "人们不重视新产品外观的原因之一是美国美术设计教育的缺失：19 世纪只有寥寥无几的人在琢磨如何把实用美术引入学校教育、或加强公立学校美术课；从来没有任何举措像英国建立中央工艺美术学校与皇家美术学院、或德国穆特修斯发起应用美术学校改革那样，付出如此多努力把实用美术运用于现代现实环境。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国缺乏把实用美术纳入学校教育的系统性努力，这是产品外观落后的制度原因",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "人们不重视新产品外观的原因之一是美国美术设计教育的缺失"
+      },
+      {
+       "block": "S0282",
+       "quote": "19世纪只有寥寥无几的人在琢磨怎样把实用美术引入学校教育中去"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "英国有中央工艺美术学校与皇家美术学院，德国有穆特修斯主导的应用美术学校改革，美国无对等举措",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "从来没有一项举措，像英国建立中央工艺美术学校和皇家美术学院或者德国赫尔曼·穆特修斯发起的应用美术学校改革一样"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "德国由制造联盟与艺校改革共同推进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "或者德国赫尔曼·穆特修斯发起的应用美术学校改革一样"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "报告建议从整个教育水平提升工业艺术设计师的技能训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "建议从整个教育水平上提升工业艺术设计师的技能训练"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "构成此后美国设计教育改革的起点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "美国急需对设计教育进行大规模的提升"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记 19 世纪美国开设实用美术课程的具体学校",
+     "state": "inferred",
+     "basis": "具体学校本章无据",
+     "evidence": [
+      {
+       "block": "S0282",
+       "quote": "19世纪只有寥寥无几的人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把产品问题追溯到教育，是本章最\"制度主义\"的一次诊断。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-grand-rapids-report-ch17",
+   "title": "国家教育委员会与大急流家具产业报告",
+   "description": "由国家教育委员会与名为大急流家具产业的组织共同编制的报告，建议从整个教育水平上提升工业艺术设计师的技能训练；报告认为，为解决已推向市场的产品因忽视设计而带来的坏影响，美国急需对设计教育进行大规模提升。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "政府委员会与产业组织联合编制的教育报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "由国家教育委员会与一个名为大急流家具产业的组织共同编制的报告"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "本章未记年份",
+     "state": "inferred",
+     "basis": "报告年份本章未记",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "由国家教育委员会与一个名为大急流家具产业的组织共同编制的报告"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "美国（大急流城，密歇根州）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "大急流家具产业"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "国家教育委员会；大急流家具产业组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "由国家教育委员会与一个名为大急流家具产业的组织"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "已推向市场的产品因忽视设计而带来坏影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "为了解决已推向市场的产品由于忽视产品设计而带来的坏的影响"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "联合调查并编制报告，建议全教育层级提升工业艺术设计师的技能训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "建议从整个教育水平上提升工业艺术设计师的技能训练"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "一份要求大规模提升设计教育的报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "美国急需对设计教育进行大规模的提升"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记报告名称、页数与后续政策",
+     "state": "inferred",
+     "basis": "报告名称与后续本章无据",
+     "evidence": [
+      {
+       "block": "S0283",
+       "quote": "共同编制的报告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "产业界主动向教育要人，说明设计人才短缺已成为制造业的瓶颈。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-black-designers-obstacles-ch17",
+   "title": "黑人学生进入工业设计与机械艺术领域的障碍",
+   "description": "许多黑人学院与协会提供工业培训，但只有很少一部分毕业生能在机械制造艺术与艺术设计领域找到工作；此事在 W.E.B. 杜波依斯 1902 年编辑的《黑人艺术家》（The Negro Artisan）中被谨慎提及；研究显示黑人艺术家面临低薪水、与白人竞争、对最先进机械与工业发展缺乏认知等障碍；杜波依斯呼吁进一步加强技能训练、提高就业机会，并指出这些障碍源于种族歧视。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "培训存在而就业通道狭窄，障碍源于低薪、竞争与信息隔绝，根子在种族歧视",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "许多黑人学院和协会提供一些工业培训，但只有很少一部分毕业生能在机械制造艺术和艺术设计领域找到工作"
+      },
+      {
+       "block": "S0284",
+       "quote": "这项研究表明了所有黑人艺术家面临的障碍：低薪水、与白人竞争、对最先进的机械和工业发展缺乏认知"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "W.E.B. 杜波依斯（《黑人艺术家》编者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "这篇报道是由一个黑人学者W.E.B.杜波依斯（W.E.B.DuBois）在1902年编辑的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "亚特兰大大学会议的研究报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "提到一个在亚特兰大大学召开的会议"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "杜波依斯呼吁进一步技能训练与提高就业机会，同时要求社会认识障碍源于种族歧视",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "他强烈地呼吁应该对黑人学生进行进一步的技能训练和提高黑人学生的就业机会"
+      },
+      {
+       "block": "S0284",
+       "quote": "因为这些障碍均源于种族歧视"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"谨慎地提及\"形容该书对此事的处理，暗示当时讨论的受限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "这个事件在《黑人艺术家》（The Negro Artisan）一书中被谨慎地提及"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参与培训的学院名单与毕业生数据",
+     "state": "inferred",
+     "basis": "学院名单与数据本章无据",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "许多黑人学院和协会提供一些工业培训"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是全章唯一一段正面处理种族与设计职业门槛的文字，必须完整保留其归因：障碍源于歧视。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-dubois-ch17",
+   "title": "W.E.B. 杜波依斯",
+   "description": "黑人学者，1902 年编辑《黑人艺术家》（The Negro Artisan），记录黑人学院与协会的工业培训状况及毕业生就业困境，呼吁加强技能训练、提高就业机会，并指出障碍源于种族歧视。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "W.E.B. DuBois（本章未记生卒年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "一个黑人学者W.E.B.杜波依斯（W.E.B.DuBois）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "学者；编者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "一个黑人学者W.E.B.杜波依斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《黑人艺术家》（The Negro Artisan，1902 年编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "这篇报道是由一个黑人学者W.E.B.杜波依斯（W.E.B.DuBois）在1902年编辑的"
+      },
+      {
+       "block": "S0284",
+       "quote": "这个事件在《黑人艺术家》（The Negro Artisan）一书中被谨慎地提及"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其研究成为本章讨论黑人设计者处境的主要依据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "这项研究表明了所有黑人艺术家面临的障碍"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与全书内容",
+     "state": "inferred",
+     "basis": "生卒年与全书内容本章无据",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "W.E.B.杜波依斯（W.E.B.DuBois）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份 1902 年的调查报告，把设计职业的门槛问题第一次放到种族结构里讨论。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-newark-german-applied-arts-1912-ch17",
+   "title": "纽瓦克博物馆\"现代德国实用艺术\"展（1912）",
+   "description": "1912 年在纽瓦克博物馆举办，由馆长约翰·科顿·达纳（1856—1929年）策划，展出 1,300 件由德意志制造联盟挑选的德国实用与图形艺术样品，是现代欧洲设计首次在美国展出；达纳原向纽约大都会艺术博物馆提供展品被拒（该馆不展商用产品），但展览成功促使大都会改变主意。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "外国现代实用艺术展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1912年在纽瓦克博物馆举办展览，展出的是约翰·科顿·达纳（John Cotton Dana, 1856—1929年）提出的“现代德国实用艺术”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1912年在纽瓦克博物馆举办展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽瓦克博物馆（新泽西州）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1912年在纽瓦克博物馆举办展览"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "约翰·科顿·达纳（馆长）；德意志制造联盟（挑选展品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "引用了1,300个由德意志制造联盟挑选出来的德国实用和图形艺术的样品"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "德意志制造联盟选送的 1,300 件实用与图形艺术样品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他的展品中，引用了1,300个由德意志制造联盟挑选出来的德国实用和图形艺术的样品"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "美国政府与企业对提高设计质量缺乏动力，达纳以展览施压",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "解决政府对提高美国艺术设计的质量缺乏动力的方法就是1912年在纽瓦克博物馆举办展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "先向大都会艺术博物馆提供展品被拒，改在纽瓦克展出，并列举本地制造的陶瓷、纺织品等商业产品例证",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "达纳原本向纽约大都会艺术博物馆提供制造联盟的展品，但是纽 约大都会艺术博物馆拒绝了"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "现代欧洲设计首次在美国展出；促使大都会改变立场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "这是现代欧洲设计首次在美国展出"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "1917 年大都会举办\"设计师和博物馆\"展，首次展出美国工业艺术品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1917年，纽约大都会艺术博物馆在名为“设计师和博物馆”（The Designer and the Museum）的展览中首次展出了美国工业艺术品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展期与观众人数",
+     "state": "inferred",
+     "basis": "展期与观众数本章无据",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1912年在纽瓦克博物馆举办展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次被大都会拒绝的展览，反而撬动了美国博物馆界对商用产品的态度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-dana-john-cotton-ch17",
+   "title": "约翰·科顿·达纳",
+   "description": "1856—1929 年，纽瓦克博物馆主管，被工艺美术运动的哲学打动（关于生命与制造联盟展品之间的艺术关系）；1912 年策划\"现代德国实用艺术\"展，引用 1,300 件制造联盟挑选的样品；并继续列举新泽西本地制造的陶瓷、纺织品等商业产品例证。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Cotton Dana, 1856—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "约翰·科顿·达纳（John Cotton Dana, 1856—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1856—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "约翰·科顿·达纳（John Cotton Dana, 1856—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "博物馆主管；展览策划者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "达纳是博物馆的主管"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "纽瓦克博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "达纳是博物馆的主管"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"现代德国实用艺术\"展（1912）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1912年在纽瓦克博物馆举办展览"
+      },
+      {
+       "block": "S0285",
+       "quote": "提出的“现代德国实用艺术”（Modern German Applied Arts）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被工艺美术运动关于艺术与生活关系的哲学打动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他曾经被工艺美术运动的哲学打动，这个哲学是关于生命和随后的制造联盟展品间的艺术关系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任馆长年限与其他展览",
+     "state": "inferred",
+     "basis": "任期与其他展览本章无据",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "达纳是博物馆的主管"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把商业产品请进博物馆，是他对美国人审美意识最直接的一次干预。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-met-designer-museum-1917-ch17",
+   "title": "大都会艺术博物馆\"设计师和博物馆\"展（1917）",
+   "description": "1917 年纽约大都会艺术博物馆在\"设计师和博物馆\"（The Designer and the Museum）展中首次展出美国工业艺术品，但展品取自该馆自己的收藏而非制造商；本章判断，纽瓦克与大都会相继展出商用产品，意味着重要支持者已出现，美国人的审美意识将提高，并鼓励制造商投入更多精力于产品的艺术形式。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "博物馆的工业艺术品展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1917年，纽约大都会艺术博物馆在名为“设计师和博物馆”（The Designer and the Museum）的展览中首次展出了美国工业艺术品"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1917 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1917年，纽约大都会艺术博物馆"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约大都会艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "纽约大都会艺术博物馆"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "纽约大都会艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "纽约大都会艺术博物馆在名为“设计师和博物馆”（The Designer and the Museum）的展览中首次展出了美国工业艺术品"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "纽瓦克 1912 年展览成功，促使大都会改变\"不展商用产品\"的立场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "1912年在纽瓦克博物馆举办展览"
+      },
+      {
+       "block": "S0285",
+       "quote": "但是该展览取得的成功促使纽约大都会艺术博物馆改变了主意"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展品从本馆收藏中挑取，而非直接向制造商征集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "但展品是从他们自己的收藏品中挑取出来的，而不是从制造商中选出来的"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "美国工业艺术品首次进入大都会展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "首次展出了美国工业艺术品"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "重要支持者出现，美国人审美意识有望提高，并鼓励制造商投入产品形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "意味着重要的支持者已经出现，美国人的审美意识也将得到提高"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展品数量与展期",
+     "state": "inferred",
+     "basis": "展品数量与展期本章无据",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "首次展出了美国工业艺术品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "展品来自馆藏而非工厂，说明这次\"承认\"仍是半心半意的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-advertising-media-shift-ch17",
+   "title": "美国广告媒介的结构转移（杂志、公路广告牌）",
+   "description": "20 世纪初美国广告业发生巨变：杂志比报纸或海报成为更重要的广告载体；联邦与州政府建设公路时可登广告牌，随着汽车普及，高速公路旁广告可吸引乘客目光；1912 年采用标准 24 张尺寸的广告牌海报，使制造商可在全国广告牌上刊登相同广告。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "杂志取代报纸与海报成为主载体，公路广告牌随汽车普及而标准化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "杂志比起报纸或海报，成为一个更为重要的广告载体"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1912 年采用标准 24 张尺寸的广告牌海报，使全国投放同一广告成为可能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "1912年，标准24张尺寸的广告牌海报被采用"
+      },
+      {
+       "block": "S0288",
+       "quote": "这意味着制造商可以在全国的广告牌上刊登相同的广告"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "联邦与州政府修路、汽车普及共同创造路侧媒介",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "在联邦政府和州政府建设公路时，可以登到广告牌，随着汽车的普及，高速公路旁的广告可以吸引乘客的目光"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "全国性品牌得以用同一广告覆盖不同地区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "制造商可以在全国的广告牌上刊登相同的广告"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "标准化媒介尺寸成为全国广告业的基础设施",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "标准24张尺寸的广告牌海报被采用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记杂志发行量与广告费率",
+     "state": "inferred",
+     "basis": "发行量与费率本章无据",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "杂志比起报纸或海报，成为一个更为重要的广告载体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "媒介标准化（24 张）与全国市场是一体两面——这是美国广告规模化的技术前提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-advertising-psychology-ch17",
+   "title": "斯科特的广告心理学",
+   "description": "19 世纪后期只有零星广告心理学文章，沃尔特·迪尔·斯科特（1869—1955年）提出的基于广告创作的心理学理论改变了行业；其 1903 年《广告理论》与 1910 年扩展版《广告心理学》涉及广告各方面，指出人们更喜欢回应简短、简单、带强烈语言色彩的话语，以及能产生情感共鸣的陈述；其理论使广告更科学，并提高市场调研人员在广告设计中的作用。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以心理学规律（简短、简单、强色彩、情感共鸣）指导广告写作与版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "书中说人们更喜欢对带有以下特征的语言做回应：简短、简单、带有强烈语言色彩的话语，以及能让他们产生情感共鸣的陈述"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "1903 年《广告理论》，1910 年扩展为《广告心理学》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "1903年出版的《广告理论》（The Theory of Advertising）和它1910年的扩展版本《广告心理学》（The Psychology of Advertising）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃尔特·迪尔·斯科特（西北大学心理学教授，1869—1955年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "由西北大学心理学教授斯科特（Scott, 1869—1955年）编写"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "提高市场调研人员在广告设计时的作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "这些理论包括提高市场调研人员在广告设计时发挥的作用"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "使广告从经验手艺变为以心理学为依据的\"科学\"方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "他的理论成为做广告更科学的方法"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其研究方法与样本",
+     "state": "inferred",
+     "basis": "研究方法与样本本章无据",
+     "evidence": [
+      {
+       "block": "S0289",
+       "quote": "涉及广告的方方面面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"情感共鸣\"被写进方法论，广告设计由此进入心理学化的阶段。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-trademark-emotional-basis-ch17",
+   "title": "美国商标选择依赖偶然与情感，而非设计原则",
+   "description": "不论斯科特的分析方法是否正确，选择合适的商标去代表产品或公司可以说建立在偶然性基础上；尽管专业艺术家经常设计商标，很多商标却基于理想的情感基础而非正规设计原则（如德国德法克等人提出的原则）。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国商标多凭偶然与情感联想产生，缺少德国式的设计原则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "选择合适的商标去代表一个产品或者一个公司可以说是建立在偶然性的基础上"
+      },
+      {
+       "block": "S0291",
+       "quote": "很多商标都是基于理想的情感基础而不是正规的设计原则"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "德国德法克与亨基尔斯已提出商标设计原则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "就像威廉·德克（Wilhelm Deffke）和一些人在德国提出的原则一样"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "菲斯克轮胎的睡衣男孩、金宝汤儿童、布斯特布朗童鞋、莫顿盐业撑伞女孩等形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "1907年，菲斯克轮胎（Fisk Tires）的商标就是一个穿着睡衣，一只手拿着一个轮胎，另一只手拿着蜡烛正在打哈欠的小男孩"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "设计过分依赖人的主观情感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "商标的设计过分依赖人的主观情感"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "使美国商业形象以故事与角色取胜，而非以形式系统取胜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "这在另一家选择儿童代言的公司也十分明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记商标注册与法律保护的细节",
+     "state": "inferred",
+     "basis": "注册与法律本章无据",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "建立在偶然性的基础上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"情感基础 vs 设计原则\"是本章对美德商业形象差异最凝练的一句概括。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-fisk-tire-boy-ch17",
+   "title": "菲斯克轮胎商标（1907）",
+   "description": "1907 年菲斯克轮胎（Fisk Tires）商标：一个穿睡衣的小男孩，一手拿轮胎，一手拿蜡烛正在打哈欠，由广告艺术家博尔·E. 格里芬（生卒年不详）设计；理念基于一个拙劣的双关——\"是时候换胎了吧？\"（Time to Re-tire?）。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "品牌商标与广告形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "1907年，菲斯克轮胎（Fisk Tires）的商标"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "博尔·E. 格里芬（Burr E. Griffin，生卒年不详）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "这个商标是由广告艺术家博尔·E.格里芬（Burr E. Griffin，生卒年不详）设计的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1907 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "1907年，菲斯克轮胎（Fisk Tires）的商标"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "菲斯克轮胎（Fisk Tires）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "菲斯克轮胎（Fisk Tires）的商标"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷图版（本章未记载体与工艺）",
+     "state": "inferred",
+     "basis": "载体与印制本章未记",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "这个商标是由广告艺术家博尔·E.格里芬"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以打哈欠的睡衣男孩与\"Time to Re-tire?\"的双关，把换胎与睡眠疲惫联系起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "他的理念是基于一个拙劣的双关——“是时候换胎了吧？”（Time to Re-tire?）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记其使用年限与投放媒介",
+     "state": "not_found",
+     "scope": "使用年限与投放本章无据",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "1907年，菲斯克轮胎（Fisk Tires）的商标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记格里芬的其他作品",
+     "state": "inferred",
+     "basis": "其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "Burr E. Griffin，生卒年不详"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个双关语撑起一个品牌形象，正是\"偶然性商标\"的典型。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-campbell-kids-ch17",
+   "title": "\"金宝汤儿童\"（Campbell Kids，约 1910）",
+   "description": "费城卡通画师、儿童图书插图画家格雷丝·威德赛姆·德雷顿（1877—1936年）在 1910 年左右为金宝汤罐头设计的商标形象。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "食品品牌商标形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "在1910年左右为金宝来汤罐头设计了“金宝来儿童”（Campbell Kids）的商标形象"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "格雷丝·威德赛姆·德雷顿（1877—1936年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "费城卡通画师、儿童图书插图画家格雷丝·威德赛姆·德雷顿（Grace Wiederseim Drayton, 1877—1936年）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "约 1910 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "在1910年左右为金宝来汤罐头"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "金宝汤（Campbell）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "为金宝来汤罐头设计了"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "罐头包装印刷（本章未记工艺）",
+     "state": "inferred",
+     "basis": "包装印刷工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "为金宝来汤罐头设计了“金宝来儿童”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以儿童形象与家庭情感建立品牌亲近感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "这在另一家选择儿童代言的公司也十分明显"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记该形象的使用年限与版本变化",
+     "state": "not_found",
+     "scope": "使用年限与版本本章无据",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "“金宝来儿童”（Campbell Kids）的商标形象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记德雷顿的其他商业作品",
+     "state": "inferred",
+     "basis": "其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "格雷丝·威德赛姆·德雷顿"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个女性插画师笔下的儿童，成了美国食品包装上最长寿的形象之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-outcault-ch17",
+   "title": "R.F. 奥特考特",
+   "description": "1863—1928 年，画了首份报纸连环漫画\"黄皮肤的小孩\"（The Yellow Kid），并提出让布斯特布朗（美国连环画中衣着华丽的儿童）代言童鞋广告。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "R.F. Outcault, 1863—1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "R.F.奥特考特（R.F.Outcault, 1863—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1863—1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "R.F.奥特考特（R.F.Outcault, 1863—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "连环漫画家；广告形象设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "画了首份报纸连环漫画“黄皮肤的小孩”（The Yellow Kid）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"黄皮肤的小孩\"（首份报纸连环漫画）；布斯特布朗童鞋广告形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "并提出让布斯特布朗（美国连环画中的一个衣着华丽的儿童）代言童鞋广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其连载报刊与创作年份",
+     "state": "inferred",
+     "basis": "连载报刊与年份本章无据",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "画了首份报纸连环漫画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "连环漫画角色直接转为广告代言人，这是美国商业图像跨媒介复用的早期案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-morton-salt-girl-1911-ch17",
+   "title": "莫顿盐业\"撑伞女孩\"形象提案（1911）",
+   "description": "N.W. 艾耶父子广告公司（N.W. Ayer & Son）1911 年提议莫顿盐业公司使用一个在装满盐的船上撑伞的女孩作为品牌形象（原文在此处断句）。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "广告公司向客户提出的品牌形象方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "N.W.艾耶父子的广告公司（N.W.Ayer & Son）在1911年提议莫顿盐业公司使用一个在装满盐的船上撑伞的女孩"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1911 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "在1911年提议莫顿盐业公司"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "N.W. 艾耶父子广告公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "N.W.艾耶父子的广告公司（N.W.Ayer & Son）"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "莫顿盐业公司（客户）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "提议莫顿盐业公司使用一个在装满盐的船上撑伞的女孩"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "代理商为盐业品牌寻找可识别的视觉形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "提议莫顿盐业公司使用一个在装满盐的船上撑伞的女孩"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "由广告公司提出形象方案，交由客户采纳（原文在此断句，后续未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "在1911年提议莫顿盐业公司"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "一个\"盐船上撑伞的女孩\"的形象提案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "一个在装满盐的船上撑伞的女孩"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该形象是否被采纳及其后续",
+     "state": "inferred",
+     "basis": "采纳结果本章在断句处中断",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "在1911年提议莫顿盐业公司使用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "代理商主动\"发明\"品牌角色，说明广告业已从排版服务升级为形象生产。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-packaging-brand-ch17",
+   "title": "包装从保鲜分装变为品牌载体",
+   "description": "19 世纪包装（易拉罐、玻璃瓶、纸箱）主要关乎食物与产品的保鲜和分装；随着国内品牌崛起，商品被运往遥远地区并依靠包装标识自己；1872 年史密斯兄弟咳嗽药水的生产商威廉和安德鲁·史密斯公司也许是第一家用包装销售产品的公司，带商标的小而密封纸箱限制了竞争对手冒用其商标；凯洛格等公司随之模仿，在包装纸上印品牌名与商标；随着猪仔超市这类自助商店普及，包装设计逐渐成为一门科学，需考虑颜色、风格类型与其他图形要素。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "包装的功能从保鲜分装转为品牌识别与竞争壁垒，并在自助零售下成为一门设计科学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "1872 年，史密斯兄弟咳嗽药水（Smith Brothers Cough Drops）的生产商"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "带商标、小而密封的纸箱限制了竞争对手用其商标销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "带有商标、小而密封的纸箱限制了他们的竞争对手不可以用史密斯兄弟的商标去销售他们的产品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国内品牌崛起、商品远运，包装成为\"自我标识\"手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "商品用船被运到遥远的地区，并依靠他们的包装标识自己"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "凯洛格等公司在包装纸上印品牌名与商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "并在包装外面的包装纸上印上品牌名称和商标"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "自助商店普及后，包装设计需考虑顾客偏好（颜色、风格类型、图形要素）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "包装的设计逐渐发展成为一门科学，它需要把顾客的偏好考虑进去，如颜色、风格类型以及其他图形要素"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记史密斯兄弟公司的商标注册细节",
+     "state": "inferred",
+     "basis": "商标注册细节本章无据",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "也许是第一家用包装销售产品的公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"包装成为一门科学\"这句话，标记了平面设计职业化的又一个节点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-gibson-girl-ch17",
+   "title": "\"吉布森女孩\"（Gibson Girl）",
+   "description": "查尔斯·丹吉布森（1867—1944年）所绘人物：干练、神采奕奕的女性，带独立女性气质又显强烈女权色彩；一战前是国民偶像，形象不仅见于杂志，还被授权用于烟灰缸、桌布、枕头套、纪念品汤匙等物品。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "杂志插图与授权形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "丹吉布森绘制的人物“女孩丹吉布森”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "查尔斯·丹吉布森（Charles Dana Gibson, 1867—1944年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "像查尔斯·丹吉布森(Charles Dana Gibson, 1867—1944 年)"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "杂志印刷与授权商品（本章未记工艺）",
+     "state": "inferred",
+     "basis": "印刷与商品制作工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "她的形象不仅出现在杂志中，还在如烟灰缸、桌布、枕头套、纪念品汤匙"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "塑造干练、神采奕奕、具独立气质的女性形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "描绘的是一个干练、神采奕奕的女性，带着一种独立女性的气质，但又有展现强烈的女权主义的一面"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "杂志发表并以授权方式用于烟灰缸、桌布、枕头套、纪念品汤匙等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "还有其他一些物品的再生产中获得使用许可"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "一战前为国民偶像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "一战前，她是一个国民偶像"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记该形象的首刊年份与授权规模",
+     "state": "not_found",
+     "scope": "首刊年份与授权规模本章无据",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "一战前，她是一个国民偶像"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记吉布森的其他作品",
+     "state": "inferred",
+     "basis": "其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "查尔斯·丹吉布森(Charles Dana Gibson, 1867—1944 年)"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个插图人物被授权到汤匙上，说明\"形象\"已成为可拆分的资产。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-arrow-collar-man-ch17",
+   "title": "\"箭领男士\"（Arrow Collar Man）",
+   "description": "J.C. 雷恩德克（1874—1951年）所绘人物：身材高挑、彬彬有礼、温文尔雅而具男子气概，与\"吉布森女孩\"地位相当；雷恩德克先把自己与该形象联系，作品随后演变为箭领衬衫，1905 年至 1930 年持续刊登该广告形象，其间把箭牌建立为美国最成功的男士衬衫品牌。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "服装品牌广告形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "J.C. 雷恩德克的作品箭领男士（Arrow Collar Man）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "J.C. 雷恩德克（J. C. Leyendecker, 1874—1951 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "J. C. 雷 恩德克（J. C. Leyendecker, 1874—1951 年）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1905—1930 年持续刊登",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "从1905年一直刊登这一广告形象直至1930年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "箭牌（Arrow）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "箭领男士把箭牌建立成一个美国最成功的男士衬衫品牌"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "杂志广告印刷（本章未记工艺）",
+     "state": "inferred",
+     "basis": "印刷工艺与投放媒介本章未记",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "从1905年一直刊登这一广告形象直至1930年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以高挑、彬彬有礼而具男子气概的形象承载衬衫与衣领的商品诉求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "描绘的是一个身材高挑、彬彬有礼、温文尔雅，具有男子气概的人物"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "形象由\"箭领\"演变为\"箭领衬衫\"，并在其他公司广告中延续",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "随后作品演变成为箭领衬衫"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记该形象的首幅广告年份与创作者署名方式",
+     "state": "not_found",
+     "scope": "首幅年份与署名本章无据",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "从1905年一直刊登这一广告形象直至1930年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记雷恩德克为《周六晚报》所绘封面的数量",
+     "state": "inferred",
+     "basis": "封面具体数量本章未记",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "雷恩德克同时为《周六晚报》（Saturday Evening Post）设计了上百个封面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个衣领形象撑起一个品牌二十五年，这是美国广告\"角色化\"的最高成就。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-smith-jessie-ch17",
+   "title": "杰西·威尔考克斯·史密斯",
+   "description": "1863—1935 年，当时为数不多的女性插画家之一，擅长描绘母亲与孩子；其插图成为《科利尔周刊》《家庭妇女期刊》《生活》《周六晚报》等主流杂志封面与内页的重要内容（原文在其图书插画处断句）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jessie Wilcox Smith, 1863—1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "杰西·威尔考克斯·史密斯（Jessie Wilcox Smith, 1863—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1863—1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "杰西·威尔考克斯·史密斯（Jessie Wilcox Smith, 1863—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "在那个时代作为为数不多的女性插画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《科利尔周刊》《家庭妇女期刊》《生活》《周六晚报》等杂志插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "成为像《科利尔周刊》（Collier's Weekly）、《家庭妇女期刊》（Ladies' Home Journal）、《生活》（Life）和《周六晚报》这些主流杂志的封面和内页里的重要内容"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "以描绘母亲与孩子见长；为当时少数女性插画家之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "擅长描绘母亲和孩子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其受训经历与图书插画作品（原文在此断句）",
+     "state": "inferred",
+     "basis": "受训经历与图书插画本章在断句处中断",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "她是画图书 插"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "在以男性为主的商业插图界，她以母子题材占据了一席之地。",
+   "questions": ""
+  }
+ ]
+}

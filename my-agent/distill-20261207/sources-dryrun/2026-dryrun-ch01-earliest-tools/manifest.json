@@ -1,0 +1,87 @@
+{
+  "doc_id": "2026-dryrun-ch01-earliest-tools",
+  "doc_type": "book-chapter",
+  "title": "第一章 史前时代 · 最早的工具（沙箱演练切片）",
+  "citation": "维克多·马格林. 《世界设计史》第 1 卷：史前时代至一战. 汪芸译. 南京: 江苏凤凰美术出版社, 2020: 031–040.",
+  "citation_status": "complete",
+  "carrier": "markdown-text",
+  "source_file": "sources/2026-design-history-ch01-prehistory/raw.md 第 34–111 行（切片，仅用于演示全链，不新增史实）",
+  "defects": [
+    {
+      "kind": "excerpt-slice",
+      "lines": [
+        1,
+        77
+      ],
+      "note": "本节起止截自第一章原文，未做任何改写；切片边界处的段落可能被截断，引文不得跨越切片首尾。"
+    }
+  ],
+  "notes": "沙箱演练用文档：验证 raw.md → blocks → prompts → extract → cards → 审查 全链可跑通，且卡片与报告不落进正式卡区。",
+  "raw_sha1": "1c056e080825",
+  "chars": 5061,
+  "blocks": 31,
+  "ingested": "2026-12-03",
+  "coverage_notes": [
+    {
+      "block": "S0002",
+      "decision": "不建卡",
+      "reason": "工具作为身体延伸的一般性论述，无具体对象；正式库已有 idea-tool-as-body-extension-ch01 承接，本演练不重复建卡"
+    },
+    {
+      "block": "S0007",
+      "decision": "不建卡",
+      "reason": "手斧用途推测与科恩、米森的象征性假说；正式库 idea-handaxe-symbolic-purpose-ch01 已承接，本演练只做记录"
+    },
+    {
+      "block": "S0010",
+      "decision": "不建卡",
+      "reason": "图 1.01 图注，仅标识器物与出土地；该类器物本身已在正式库 work-oldowan-chopper-melka-ch01，演练不另建"
+    },
+    {
+      "block": "S0013",
+      "decision": "不建卡",
+      "reason": "图 1.02 图注，仅给出图版年代区间，无超出图题的实质陈述"
+    },
+    {
+      "block": "S0015",
+      "decision": "不建卡",
+      "reason": "图 1.03 图注，仅给出图版年代区间与 Mode 4 标号"
+    },
+    {
+      "block": "S0017",
+      "decision": "未建卡（演练范围外）",
+      "reason": "Mode 3 莫斯特、勒瓦卢瓦技术与穴居人年代序列，本可建 3 张卡；本演练只截取到 batch-01 的判定，未展开"
+    },
+    {
+      "block": "S0018",
+      "decision": "未建卡（演练范围外）",
+      "reason": "Mode 4 与奥瑞纳文化，正式库 term-aurignacian-ch01 已承接；沙箱未建同名卡"
+    },
+    {
+      "block": "S0019",
+      "decision": "未建卡（演练范围外）",
+      "reason": "Mode 5 细石器、复合工具与候姆皋弓，可建 work 与 procedure；本演练未展开"
+    },
+    {
+      "block": "S0020",
+      "decision": "未建卡（演练范围外）",
+      "reason": "三时代系统与托姆森、丹尼尔·威尔逊，正式库有 term-three-period-system-ch01 与两张 person 卡"
+    },
+    {
+      "block": "S0021",
+      "decision": "未建卡（演练范围外）",
+      "reason": "旧石器、中石器、新石器的年代区间，正式库由 term-stone-age-ch01 与 term-neolithic-ch01 承接"
+    },
+    {
+      "block": "S0025",
+      "decision": "未建卡（演练范围外）",
+      "reason": "新石器时代由游牧转向定居的叙述，正式库 term-neolithic-ch01 已承接"
+    },
+    {
+      "block": "S0027",
+      "decision": "未建卡（演练范围外）",
+      "reason": "镰刀及其复合工具结构，正式库 work-sickle-ch01 已承接"
+    }
+  ],
+  "coverage_note_summary": "12 个未覆盖块逐一判定：5 块为图注或一般论述（不建卡），7 块属本演练未展开的段落（正式库均有对应卡）。未覆盖率 60% 因此不代表内容丢失，而是这次只建了 8 张卡。"
+}

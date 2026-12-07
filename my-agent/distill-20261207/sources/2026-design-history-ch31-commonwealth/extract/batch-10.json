@@ -1,0 +1,288 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-brigdens-ch31",
+   "title": "布里格登有限公司",
+   "description": "1913年成立的多伦多雕刻公司子公司，位于温尼伯，与格瑞普有诸多相似；聘请康福特、萨里、温特、布兰特纳与伯格曼等艺术家，伯格曼曾为伊顿百货商品目录制作木刻。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布里格登艺术家比七人画派更倾向国际化现代主义。",
+   "questions": "",
+   "batch": "batch-10"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canadian-art-education-ch31",
+   "title": "七人画派成员的艺术教育职务",
+   "description": "李斯默1916至1919年任哈利法克斯维多利亚艺术设计学院校长；约翰斯顿1920至1924年负责温尼伯艺术与美术学院；瓦利1926年赴温哥华装饰与应用艺术学院任教十年。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在七人画派成立之前，亚瑟·李斯默（Arthur Lismer）曾于1916—1919年间担任位于哈利法克斯（Halifax）的维多利亚艺术设计学院（Victoria School of Art and Design）的校长。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "在七人画派成立之前，亚瑟·李斯默（Arthur Lismer）曾于1916—1919年间担任位于哈利法克斯（Halifax）的维多利亚艺术设计学院（Victoria School of Art and Design）的校长。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1926年，弗雷德·瓦利去了温哥华装饰与应用艺术学院（Vancouver School of Decorative and Applied Arts），在那里待了十年，主要担任素描、油画和构成课程的导师。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "1926年，弗雷德·瓦利去了温哥华装饰与应用艺术学院（Vancouver School of Decorative and Applied Arts），在那里待了十年，主要担任素描、油画和构成课程的导师。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "在七人画派成立之前，亚瑟·李斯默（Arthur Lismer）曾于1916—1919年间担任位于哈利法克斯（Halifax）的维多利亚艺术设计学院（Victoria School of Art and Design）的校长。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瓦利主要教授素描、油画与构成。",
+   "questions": "",
+   "batch": "batch-10"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-macdonald-educator-ch31",
+   "title": "麦克唐纳的教育与商业设计课程",
+   "description": "麦克唐纳1921年加入安大略艺术学院设计与应用艺术系后任系主任，1929年任校长；1909年为多伦多肖函授学校设计第一套商业设计招生系列手册，次年成为该校商业设计系主任。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "麦克唐纳是七人画派资深成员，于1921年加入安大略艺术学院设计与应用艺术系，随后成为系主任。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "麦克唐纳是七人画派资深成员，于1921年加入安大略艺术学院设计与应用艺术系，随后成为系主任。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "1909年，他为多伦多肖函授学校（Shaw Correspondence School）的商业设计课程的学生设计了第一套此类招生的系列手册，并因此参与到商业艺术教育中。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "1909年，他为多伦多肖函授学校（Shaw Correspondence School）的商业设计课程的学生设计了第一套此类招生的系列手册，并因此参与到商业艺术教育中。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "麦克唐纳是七人画派资深成员，于1921年加入安大略艺术学院设计与应用艺术系，随后成为系主任。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "麦克唐纳是七人画派资深成员，于1921年加入安大略艺术学院设计与应用艺术系，随后成为系主任。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "艺术教育家，商业设计课程开创者。",
+   "questions": "",
+   "batch": "batch-10"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-macdonald-freelance-range-ch31",
+   "title": "麦克唐纳的自由商业艺术实践",
+   "description": "麦克唐纳离开格瑞普后始终活跃于自由商业艺术领域，身兼插画家、书法家与平面设计师；工作包括手册、宣传册、扉页、书皮、藏书票、杂志封面、报刊广告与信纸等。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他身兼插画家、书法家和平面设计师三种身份。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "他身兼插画家、书法家和平面设计师三种身份。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "他的客户范围广泛，其工作包括设计手册、宣传册、秩序册、书的扉页和书皮、印字、小插图、藏书票、杂志封面、书的边框和顶部装饰图案、报刊广告和信纸，偶尔还会有海报、纪念碑、牌匾和手写证书。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "他的客户范围广泛，其工作包括设计手册、宣传册、秩序册、书的扉页和书皮、印字、小插图、藏书票、杂志封面、书的边框和顶部装饰图案、报刊广告和信纸，偶尔还会有海报、纪念碑、牌匾和手写证书。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "他身兼插画家、书法家和平面设计师三种身份。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "偶尔也设计海报、纪念碑与牌匾。",
+   "questions": "",
+   "batch": "batch-10"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-macdonald-book-design-style-ch31",
+   "title": "麦克唐纳的书籍设计与工艺美术风格",
+   "description": "麦克唐纳擅长形象化插画，字体多基于传统衬线与手写体；为麦克莱伦斯图尔与瑞尔森出版社设计扉页，以工艺美术运动风格辅以装饰边框、手工刻字和线条画，并为《加拿大杂志》《加拿大论坛》《加拿大速递》设计装饰。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "为《加拿大速递》绘制大量装饰小插图与刊头。",
+   "questions": "",
+   "batch": "batch-10"
+  }
+ ]
+}

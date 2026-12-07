@@ -1,0 +1,1915 @@
+{
+ "doc_id": "2026-design-history-ch17-modern-design-1900-1917",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-industry-concentration-ch17",
+   "title": "20 世纪初工业生产的集中与制造业的实际水平",
+   "description": "20 世纪初的工业生产与国际贸易由英、法、美、德等极少数国家掌控；但这些国家与他国的贸易中原材料远多于工业产品，说明即便在工业最发达的国家，制造业仍处萌芽阶段。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20 世纪初期的工业生产及国际贸易被英国、法国、美国及德国等极少数几个国家所掌控",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "20世纪初期的工业生产及国际贸易被英国、法国、美国及德国等极少数几个国家所掌控"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "在这些国家与他国的贸易往来中，原材料远远多于工业产品，说明哪怕在工业最发达的国家，制造业依然处于萌芽阶段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "在这些国家与他国的贸易往来中，原材料远远多于工业产品"
+      },
+      {
+       "block": "S0004",
+       "quote": "这说明了哪怕在工业最为发达的国家，制造业依然处于萌芽阶段"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19 世纪末许多国家出现的新现代视觉语言表明，工业化远比它的实际影响更为深远",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "很多国家出现新现代视觉语言的现象表明，工业化远比它实际的影响要更深远"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章给出的是贸易结构的定性判断，未附各国工业产值与贸易额",
+     "state": "inferred",
+     "basis": "无工业产值与贸易统计数据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "原材料远远多于工业产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一判断为全章定调：现代设计的视觉语言先于工业实力扩散，观念跑在产能前面。",
+   "questions": "\"制造业处于萌芽阶段\"与传统工业史叙事（此时已是第二次工业革命盛期）如何协调？本章的尺度是国际贸易结构，不是单国产量。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-electricity-ic-engine-ch17",
+   "title": "电力与内燃机带来的新一轮技术变革",
+   "description": "电力能源的广泛使用与内燃机的发明促成新一轮技术变革，并为汽车与飞机制造奠定基础；1900 年高压交流供电技术投入使用后，电力被工业制造广泛利用，公共交通随之电气化。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "电力能源的广泛使用以及内燃机的发明促使人类世界迎来了新一轮的技术变革，这两项技术为汽车和飞机制造奠定了基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "电力能源的广泛使用以及内燃机的发明促使人类世界迎来了新一轮的技术变革"
+      },
+      {
+       "block": "S0005",
+       "quote": "这两项技术为汽车和飞机制造奠定了基础"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1900 年高压交流供电技术投入使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "1900年，随着高压交流电的供电技术出现并投入使用，电力被工业制造广泛利用"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "公共交通电气化；小型电机制造出制冷、制热、烹饪、清扫与照明等新型电器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "公共交通开始电力化"
+      },
+      {
+       "block": "S0005",
+       "quote": "包括制冷、制热、烹饪、清扫；当然，还有照明，街上亮起了电灯"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "标准化问题随之凸显：不同家电须在不同系统中都能传递电流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "但是标准化问题依然需要注意，以便不同的家电在不同的系统中都能够传递电流"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各国电气化率、发电量与标准制定机构",
+     "state": "inferred",
+     "basis": "无电气化率与标准文本",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "电力被工业制造广泛利用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"标准化\"一句看似旁注，实为本章少见的、把技术系统与设计规范直接挂钩的判断。",
+   "questions": "标准化由谁推动（企业、国家还是专利池）？本章未记，但这是理解后文德国 AEG 与制造联盟的钥匙。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-transport-shift-ch17",
+   "title": "20 世纪出行方式由铁路、自行车转向汽车与飞机",
+   "description": "19 世纪人们出行主要靠铁路与自行车，进入 20 世纪转而依靠汽车，个人出行的灵活性大大提升；飞机的出现使长途旅行变得轻松。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "19 世纪时人们的出行主要靠铁路和自行车，进入 20 世纪则转而依靠汽车，汽车令个人出行的灵活性大大提升",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "如果说19世纪时人们的出行主要靠铁路和自行车"
+      },
+      {
+       "block": "S0006",
+       "quote": "汽车令个人出行的灵活性大大提升"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "飞机的出现使长途旅行得以轻松完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "飞机的出现使我们能够轻松地完成长途旅行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记汽车保有量与出行里程的统计",
+     "state": "inferred",
+     "basis": "无保有量与里程数据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "我们则转而依靠汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"灵活性\"是本章为汽车给出的核心设计价值：不是更快，而是可以自己决定去哪儿。",
+   "questions": "私人机动化与公共交通电气化两条路线在此并行，二者的竞争关系本章未论。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-designer-role-redefined-ch17",
+   "title": "新技术条件下设计师职能的重新定义",
+   "description": "新技术为设计师带来可能性的同时也带来挑战，设计师的职能被重新定义；小公司看重德莱赛式的设计师，大公司更多依靠发明家、机械师与工程师等技术人。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这些新技术为设计师带来更多可能性的同时也伴随着挑战，设计师的职能被重新定义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "这些新技术为设计师带来更多可能性的同时也伴随着挑战，设计师的职能被重新定义"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "自英国在 19 世纪 30 年代建立设计学院以来，设计对产品质量的重要性被广泛认可，但还没有任何国家把设计与新兴的机械文化完全联系起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "虽然自大不列颠在19世纪30年代建立设计学院以来，设计对于产品质量的重要性被广泛认可"
+      },
+      {
+       "block": "S0007",
+       "quote": "但还没有任何一个国家把设计和新兴的机械文化完全联系起来"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "小公司极为看重克里斯托弗·德莱赛这样的设计师；大公司则更多依靠发明家、机械师以及工程师这样的技术人员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "小公司极为看重克里斯托弗·德莱赛（Christopher Dresser）这样的设计师"
+      },
+      {
+       "block": "S0007",
+       "quote": "而大公司则更多的依靠发明家、机械师以及工程师这样的技术人员"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1907 年德意志制造联盟成立，德国成为世界上第一个把设计师与工艺制作者联合起来的国家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "随着1907年德意志制造联盟的成立，德国成为世界上第一个把设计师和工艺制作者联合起来的国家"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "设计在企业中的位置取决于企业规模与技术类型：小公司需要风格，大公司需要工程",
+     "state": "inferred",
+     "basis": "由小公司/大公司用人差异两句对读推得，作者未作此概括",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "而大公司则更多的依靠发明家、机械师以及工程师这样的技术人员"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各国设计师的职业组织与教育统计",
+     "state": "inferred",
+     "basis": "无职业统计与教育数据",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "设计师的职能被重新定义"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条把\"设计师\"从一个职业名词变成一个位置变量：他在企业里的位置由技术结构决定。",
+   "questions": "德莱赛式的独立设计师在 20 世纪为何让位于企业内的工程师？本章给出趋势，未给机制。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "source_document",
+   "id": "publication-das-plakat-ch17",
+   "title": "《海报》（Das Plakat）",
+   "description": "德国为推广大众商业艺术在工业中的应用而创办的杂志之一，是德国认可商业艺术工业价值的具体举措。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Das Plakat（《海报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "并创立了诸如《海报》（Das Plakat）等杂志来推动其应用"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志（专业刊物）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "创立了诸如《海报》（Das Plakat）等杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记创刊年",
+     "state": "not_found",
+     "scope": "创刊年与刊期本章无据",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "创立了诸如《海报》（Das Plakat）等杂志"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "德国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "比如在平面设计中，德国认可了商业艺术在工业中的价值"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "推动商业艺术在工业中的应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "并创立了诸如《海报》（Das Plakat）等杂志来推动其应用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在举例中出现刊名与宗旨，未记编者与期数",
+     "state": "inferred",
+     "basis": "编者、期数与版式本章无据",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "《海报》（Das Plakat）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份专业杂志的出现，标志商业艺术在德国已被当作可讨论、可推广的工业配套。",
+   "questions": "该刊与后来的《商业美术》类刊物如何分工？本章未记。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-germany-design-industry-link-ch17",
+   "title": "德国率先把设计教育接入工业",
+   "description": "当 19 世纪各国追随英国办设计学校、建博物馆提升设计认知时，20 世纪初的德国率先变革工艺美术教育，建立可供设计师与企业紧密合作的机构，并提出设计对国家崛起具有重要性的前瞻观点。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20 世纪伊始的德国率先变革了它的工艺美术教育，建立了可供设计师与企业紧密合作的机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "20 世纪伊始的德国率先变革了它的工艺美术教育"
+      },
+      {
+       "block": "S0008",
+       "quote": "建立了可供设计师与企业紧密合作的机构"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19 世纪众多国家追随英国创办设计学校、建立博物馆以提升民众对设计的认知",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "当 19 世纪众多国家追随英国去创办设计学校培养设计师，建立博物馆来提升民众对设计的认知感时"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "德国提出的前瞻性观点是：设计对于一个国家异军突起有一定的重要性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "并提出了具有前瞻性的观点：设计对于一个国家异军突起有一定的重要性"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这一转向使德国在制度上先于英法美把设计纳入国家竞争工具",
+     "state": "inferred",
+     "basis": "由\"率先\"与\"国家异军突起\"两句推得，作者未比较各国成效",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "德国率先变革了它的工艺美术教育"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体机构名称与改革法令",
+     "state": "inferred",
+     "basis": "机构名称与法规本章在此段未记（后文另有专节）",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "建立了可供设计师与企业紧密合作的机构"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英德之差在此被写成分工之差：英国办学校，德国办\"学校＋企业\"的接口。",
+   "questions": "这一\"接口\"的制度形态是什么（制造联盟、职业学校还是企业驻校设计师）？后文德国专节展开。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-american-efficiency-german-art-ch17",
+   "title": "美国效率范式与德国艺术—工业范式的双重效仿",
+   "description": "美国在制造业上仍居世界领先，尤其体现在流水线作业，并开创了泰勒的\"科学管理\"与斯科特等人的广告心理学；其他工业国因此纷纷学习美国的高效生产与运营，同时效仿德国把艺术与工业结合。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国在制造业上依旧处在世界的领先地位，尤其体现在流水线作业；其他工业国家纷纷学习美国的高效生产和运营方式，同时又效仿德国将艺术与工业相结合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "美国在制造业上依旧处在世界的领先地位，尤其体现在流水线作业"
+      },
+      {
+       "block": "S0009",
+       "quote": "其他工业国家及工业化的国家纷纷学习美国的高效生产和运营方式"
+      },
+      {
+       "block": "S0009",
+       "quote": "同时又效仿德国将艺术与工业相结合"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "美国开创了调整人工劳动力输出以提高机械化生产效能的理念，如泰勒的\"科学管理\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "调整人工劳动力的输出以提高机械化生产的效能"
+      },
+      {
+       "block": "S0009",
+       "quote": "如弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "广告领域不再单纯审美至上，斯科特等人奠定了广告说服力的心理学基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "不同于以往单纯的审美至上，理论学者沃尔特·迪尔·斯科特（Walter Dill Scott）等人奠定了广告说服力的心理学基础"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "目标是以美国效率加德国艺术—工业结合，生产出审美与功能兼备的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "为生产出审美和功能兼备的产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给各国学习成效的比较证据",
+     "state": "inferred",
+     "basis": "无成效比较数据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "纷纷学习美国的高效生产和运营方式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条给出全章的双轴：效率来自美国，形式来自德国。20 世纪设计的制度骨架在此定型。",
+   "questions": "两条轴在同一国家内部如何相容？后文美国\"审美标准的缺乏\"一节正是对这一张力的处理。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-taylor-frederick-ch17",
+   "title": "弗雷德里克·温斯洛·泰勒",
+   "description": "美国\"科学管理\"的提出者，其理念通过调整人工劳动力的输出以提高机械化生产的效能，成为其他工业国效仿美国效率范式的核心内容。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederick Winslow Taylor（弗雷德里克·温斯洛·泰勒）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "管理理论家（\"科学管理\"提出者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"科学管理\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "如弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被列为美国提高机械化生产效能理念的代表，为其他工业国所效仿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "它开创了一些理念，调整人工劳动力的输出以提高机械化生产的效能"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作名、生卒年与实验细节",
+     "state": "not_found",
+     "scope": "生卒年与著作本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "的“科学管理”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的位置说明：20 世纪设计的\"效率\"一侧由管理学家而非设计师奠定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-scott-walter-dill-ch17",
+   "title": "沃尔特·迪尔·斯科特",
+   "description": "美国理论学者，与同人一起奠定了广告说服力的心理学基础，使广告领域不再单纯以审美至上。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Dill Scott（沃尔特·迪尔·斯科特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "理论学者沃尔特·迪尔·斯科特（Walter Dill Scott）等人"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "理论学者（广告心理学研究者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "理论学者沃尔特·迪尔·斯科特（Walter Dill Scott）等人奠定了广告说服力的心理学基础"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "广告说服力的心理学研究",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "奠定了广告说服力的心理学基础"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其工作被视为广告从审美至上转向说服科学的标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "不同于以往单纯的审美至上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作、任职与生卒年",
+     "state": "not_found",
+     "scope": "生卒年、任职与著作本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "沃尔特·迪尔·斯科特（Walter Dill Scott）等人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "广告的合法性从\"好看\"转到\"有效\"，这是商业艺术在 20 世纪初获得学术支撑的关键一步。",
+   "questions": "心理学进入广告，与德国把商业艺术接入工业，是同一进程的两条路径。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "manufacturing",
+   "role": "context",
+   "id": "procedure-four-stroke-engine-ch17",
+   "title": "四冲程内燃机",
+   "description": "以燃料燃烧时大量气体的膨胀驱动活塞、从而为车辆供能的动力装置；戴姆勒把它做得更小更轻并提高转速，1885 年与迈巴赫共同获得四冲程内燃机专利。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "四冲程内燃机（燃料燃烧驱动活塞）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "内燃机的能量来源于燃料燃烧时大量气体的膨胀，这种膨胀驱动活塞以给车辆供能"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "为机动车提供动力，取代蒸汽机的小型化方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "汽车的批量生产以及飞机最初的研发都得益于一项技术的革新：内燃机"
+      }
+     ]
+    },
+    {
+     "key": "period_developed",
+     "value": "19 世纪 80 年代中期趋于完善，1885 年获专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "在19世纪80年代中期完善了内燃机并制造出第一批机动车"
+      },
+      {
+       "block": "S0016",
+       "quote": "戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利"
+      }
+     ]
+    },
+    {
+     "key": "developed_by",
+     "value": "戈特利布·戴姆勒、威廉·迈巴赫、卡尔·本茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "以及卡尔·本茨（Karl Benz, 1844—1929年）在19世纪80年代中期完善了内燃机"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "燃料（汽油）与空气",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "内燃机的能量来源于燃料燃烧时大量气体的膨胀"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "燃料燃烧产生大量气体并膨胀，膨胀推动活塞往复，进而驱动车辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这种膨胀驱动活塞以给车辆供能"
+      }
+     ]
+    },
+    {
+     "key": "parameters",
+     "value": "戴姆勒使其更小、更轻，并提升了转速",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他将内燃机变得更小更轻并提升了它的转速"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "可用于摩托车、三轮与四轮机动车，以及小艇、轮船与飞艇的动力机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "这些引擎可以适用于小艇、轮船甚至飞艇"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记冲程循环的细节、压缩比与功率参数",
+     "state": "inferred",
+     "basis": "技术参数与循环细节本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "内燃机的能量来源于燃料燃烧时大量气体的膨胀"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"更小、更轻、转速更高\"——这三项改进是内燃机从实验室走向车辆的关键，也是设计约束的来源。",
+   "questions": "戴姆勒不是内燃机发明者这一点被原文特意点明，提示我们区分\"发明\"与\"可用化\"。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-daimler-gottlieb-ch17",
+   "title": "戈特利布·戴姆勒",
+   "description": "1834—1900 年的德国工程师，与迈巴赫把内燃机做得更小更轻并提高转速，1885 年获四冲程内燃机专利并造出世界第一辆摩托车，1886 年制成第一台四轮机动车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gottlieb Daimler（戈特利布·戴姆勒）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "德国人戈特利布·戴姆勒（Gottlieb Daimler,"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1834—1900 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "1834—1900年）、威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德国工程师、发动机制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "虽然戴姆勒并不是内燃机的发明者，但他将内燃机变得更小更轻并提升了它的转速"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1885 年与迈巴赫获四冲程内燃机专利、造出世界第一辆摩托车；1886 年制成第一台四轮机动车；1896 年为英国客户造出第一辆卡车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利"
+      },
+      {
+       "block": "S0016",
+       "quote": "同年，他们制造了一台摩托车，这也是世界上第一辆摩托车"
+      },
+      {
+       "block": "S0016",
+       "quote": "同在1886年，戴姆勒定制了一台车身并装上了高速引擎，将它变成了第一台四轮机动车"
+      },
+      {
+       "block": "S0017",
+       "quote": "1896年，戴姆勒公司为一位英国客户创造了世上第一辆卡车"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与威廉·迈巴赫长期协作；与本茨竞争，至 1924 年合并",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "在迈巴赫的协作之下，戴姆勒与本茨之间的竞争一直很激烈。直到1924年本茨和二者最终合并"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "相比发动机的实际应用，他更着迷于发动机本身的改进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "相比发动机的实际应用，戴姆勒更着迷于发动机本身的改进"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其技术贡献与竞争关系，未记其教育背景与公司组织",
+     "state": "inferred",
+     "basis": "教育与公司结构本章未记",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "虽然戴姆勒并不是内燃机的发明者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章第一位\"技术人型\"设计者：改进的是机构，不是外形。",
+   "questions": "\"更着迷于发动机本身的改进\"这一评价，解释了早期汽车外形为何仍沿用马车形态。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-maybach-wilhelm-ch17",
+   "title": "威廉·迈巴赫",
+   "description": "1846—1929 年的德国工程师，与戴姆勒协作改进内燃机，1893 年设计出现代前驱汽化器，并参与后续一系列更强引擎的研制。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wilhelm Maybach（威廉·迈巴赫）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1846—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德国工程师、发动机设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "在迈巴赫的协作之下"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1893 年设计现代前驱汽化器；参与设计适用于小艇、轮船与飞艇的多型引擎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "迈巴赫在1893年设计了现代前驱汽化器"
+      },
+      {
+       "block": "S0017",
+       "quote": "他和迈巴赫设计了一系列动力更强的引擎"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与戴姆勒长期协作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "在迈巴赫的协作之下，戴姆勒与本茨之间的竞争一直很激烈"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其两项技术贡献，未记其任职与后期独立设厂",
+     "state": "inferred",
+     "basis": "任职与后期事业本章未记",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "迈巴赫在1893年设计了现代前驱汽化器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "汽化器是内燃机可用化的关键部件，他的工作说明早期汽车史的创新多发生在部件层面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-benz-karl-ch17",
+   "title": "卡尔·本茨",
+   "description": "1844—1929 年的德国工程师，1886 年设计制作由发动机驱动的三轮燃油汽车，在汽油动力汽车生产领域居功至伟；1894 年奔驰一号系列获专利，成为第一辆系列型汽车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Karl Benz（卡尔·本茨）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "以及卡尔·本茨（Karl Benz, 1844—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1844—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "以及卡尔·本茨（Karl Benz, 1844—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德国工程师、汽车制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这在汽油动力汽车生产领域，本茨是功不可没的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "三轮燃油汽车；奔驰一号系列（第一辆系列型汽车）；两年后公司生产第一台机动公交车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "本茨设计制作了一辆由发动机驱动的三轮燃油汽车"
+      },
+      {
+       "block": "S0017",
+       "quote": "本茨的奔驰一号系列获得专利，这也是第一辆系列型汽车"
+      },
+      {
+       "block": "S0017",
+       "quote": "两年后，本茨的公司生产了第一台机动公交车"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "奔驰一号系列获专利（迈巴赫设计汽化器的次年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "次年，本茨的奔驰一号系列获得专利"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "起初众人对其发明持怀疑态度，在其妻与两个儿子共乘完成 65 英里试驾之后大众开始购买",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "起初众人对他的这项发明持怀疑态度，但在他妻子和两个儿子共乘完成了65英里的试驾之后，大众开始购买这款车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其车型与专利，未记其公司资本与工厂规模",
+     "state": "inferred",
+     "basis": "公司与工厂数据本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "本茨设计制作了一辆由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "65 英里试驾是汽车史上最早的一次\"用户验证\"：产品说服力来自实际行驶，而非图纸。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-benz-three-wheeler-ch17",
+   "title": "奔驰三轮汽油机动车（1886）",
+   "description": "卡尔·本茨 1886 年设计制作的三轮燃油汽车，是汽油动力汽车生产的开端；本章图 17.01 即此车的图版。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "三轮机动车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "本茨设计制作了一辆由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卡尔·本茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "本茨设计制作了一辆由发动机驱动的三轮燃油汽车（图17.01）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1886 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "图 17.01：卡尔·弗里德里希·奔驰，第一辆汽油动力，三轮机动车，1886年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属车架与发动机（本章未记具体材料）",
+     "state": "inferred",
+     "basis": "据车型与同期工艺推定，本章未记材料",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "一辆由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "以汽油内燃机驱动，三轮布置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "三轮底盘，前轮转向，后部装发动机",
+     "state": "inferred",
+     "basis": "据\"三轮\"与\"由发动机驱动\"两句推得布置方式，本章未记底盘细节",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "一辆由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "个人交通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "本茨设计制作了一辆由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章图 17.01 为其图版，版权 INTERFOTO/Alamy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "图 17.01：卡尔·弗里德里希·奔驰，第一辆汽油动力，三轮机动车，1886年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "图注作者名作\"卡尔·弗里德里希·奔驰\"，与正文\"卡尔·本茨\"为同一人的不同译写",
+     "state": "inferred",
+     "basis": "原件收藏地与车况本章无据",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "卡尔·弗里德里希·奔驰，第一辆汽油动力，三轮机动车，1886年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记年份、轮数与动力，未记功率、排量与尺寸",
+     "state": "inferred",
+     "basis": "功率与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "一辆由发动机驱动的三轮燃油汽车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三个轮子、一台内燃机：这一组合避开了四轮转向的复杂机构，是早期汽车的典型工程折衷。",
+   "questions": "图注与正文译名不一致（奔驰／本茨），须在图注层面保留原样。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-daimler-motorcycle-ch17",
+   "title": "戴姆勒与迈巴赫的摩托车（1885）",
+   "description": "1885 年戴姆勒与迈巴赫在获得四冲程内燃机专利的同一年制造的摩托车，是世界上第一辆摩托车。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "摩托车（两轮机动车）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他们制造了一台摩托车，这也是世界上第一辆摩托车"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "戈特利布·戴姆勒、威廉·迈巴赫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属车架与内燃机（本章未记具体材料）",
+     "state": "inferred",
+     "basis": "据车型与同期工艺推定，本章未记材料",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他们制造了一台摩托车"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "以内燃机直接驱动两轮车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他们制造了一台摩托车"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "试验内燃机装车的可行性",
+     "state": "inferred",
+     "basis": "据其与专利同年出现、次年才有四轮车的事实推为试验性用途，本章未明记用途",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "同年，他们制造了一台摩托车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未附图版、尺寸与存世情况",
+     "state": "not_found",
+     "scope": "图版与存世情况本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他们制造了一台摩托车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅一句记载，未记结构、功率与试车记录",
+     "state": "inferred",
+     "basis": "结构与试车本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这也是世界上第一辆摩托车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"世界第一辆\"的判定落在摩托车而非汽车上，说明两轮是内燃机装车的最省力路径。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-daimler-four-wheeler-ch17",
+   "title": "戴姆勒的第一台四轮机动车（1886）",
+   "description": "1886 年戴姆勒定制了一台车身并装上高速引擎，将其变成第一台四轮机动车。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "四轮机动车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "将它变成了第一台四轮机动车"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "戈特利布·戴姆勒（定制车身并装高速引擎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒定制了一台车身并装上了高速引擎"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1886 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "同在1886年，戴姆勒定制了一台车身并装上了高速引擎"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "定制车身与高速引擎（本章未记具体材料）",
+     "state": "inferred",
+     "basis": "据\"定制车身\"的表述推为既有车身加装引擎，本章未记材料",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒定制了一台车身并装上了高速引擎"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "以既有车身加装高速引擎而成，属改装而非全新设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒定制了一台车身并装上了高速引擎"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "四轮底盘配高速内燃机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "将它变成了第一台四轮机动车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未附图版、尺寸与存世情况",
+     "state": "not_found",
+     "scope": "图版与存世情况本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "同在1886年，戴姆勒定制了一台车身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记做法与年份，未记车身制作者与底盘来源",
+     "state": "inferred",
+     "basis": "车身制作者本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戴姆勒定制了一台车身并装上了高速引擎"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"定制车身＋高速引擎\"是早期汽车的标准生产模式：车与机分属两个行业。",
+   "questions": "车身由马车作坊承制这一事实，正是后文\"无马马车\"名称得以延续的原因。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-peugeot-armand-ch17",
+   "title": "阿尔芒·标致",
+   "description": "1849—1915 年的法国制造商，经营五金工具与金属加工企业，购买潘哈德勒瓦所公司发动机；19 世纪 80 年代把企业大规模转型为自行车制造，1889 年开始生产小型动力车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Armand Peugeot（阿尔芒·标致）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "阿尔芒·标致（Armand Peugeot, 1849—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1849—1915 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "阿尔芒·标致（Armand Peugeot, 1849—1915年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "五金工具与金属加工企业经营者、自行车与汽车制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "这家公司将其产品出售给经营五 金工具金属加工企业的阿尔芒·标致"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "19 世纪 80 年代转型自行车制造；1889 年开始生产小型动力车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "19世纪80年代，标致大规模地转型为自行车制造企业，并在1889年开始生产小型动力车"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "采购潘哈德勒瓦所公司生产的发动机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在戴姆勒说服法国机械制造商潘哈德勒瓦所公司为他生产发动机的同时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其转型与产品，未记企业资本与产量",
+     "state": "inferred",
+     "basis": "产量与企业数据本章未记",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "标致大规模地转型为自行车制造企业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从五金到自行车再到汽车，这条转型路径说明早期汽车业的技术与渠道都来自既有金属加工业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-panhard-levassor-ch17",
+   "title": "潘哈德—勒瓦索公司（Panhard-Levassor）",
+   "description": "法国机械制造企业，先为戴姆勒生产发动机，后将产品售予标致，随后自行生产汽车；1891 年做出前置发动机、后轮驱动的新设计，1895 年把引擎封闭在前部轻微曲面的金属箱内。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Panhard-Levassor（潘哈德—勒瓦索公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "潘哈德－勒瓦索尔（Panhard-Levassor）1895年的设计即是明证"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营机械制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在戴姆勒说服法国机械制造商潘哈德勒瓦所公司为他生产发动机的同时"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "法国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "将汽车制造业也传播到了法国"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "发动机；整车；自行车相关零部件（本章未细列）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "不久之后，潘哈德勒瓦所公司决定自己生产汽车"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1891 年推出前置发动机、后轮驱动设计；1895 年以前部金属箱封闭引擎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "1891年，勒瓦所做出了一个新设计是将发动机前置并采用后轮驱动"
+      },
+      {
+       "block": "S0022",
+       "quote": "潘哈德－勒瓦索尔（Panhard-Levassor）1895年的设计即是明证"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司成立年、创始人全名与产量",
+     "state": "not_found",
+     "scope": "成立年与创始人本章无据",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "法国机械制造商潘哈德勒瓦所公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "前置发动机＋后轮驱动＋金属引擎盖，这三件事都出自这家公司，它因此定义了此后四十年的汽车基本布局。",
+   "questions": "\"直到 20 世纪 30 年代后置发动机重新兴起\"——布局的轮回说明工程最优解并非单向进步。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-de-dion-albert-ch17",
+   "title": "艾伯特·德·迪翁",
+   "description": "1856—1946 年的法国伯爵，1881 年雇巴黎手工匠人制作蒸汽马车未达要求，1895 年与乔治·伯顿转而研发燃油发动机，计划与标致、勒瓦索和戴姆勒竞争。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Albert De Dion（艾伯特·德·迪翁）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "伯爵艾伯特·德·迪翁（Albert De Dion, 1856—1946 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1856—1946 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "伯爵艾伯特·德·迪翁（Albert De Dion, 1856—1946 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "法国伯爵、机动车制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "伯爵艾伯特·德·迪翁（Albert De Dion, 1856—1946 年）曾在 1881 年雇佣两名巴黎手工匠人制作了一辆蒸汽马车"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1881 年蒸汽马车；1895 年转研燃油发动机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "伯爵艾伯特·德·迪翁（Albert De Dion, 1856—1946 年）曾在 1881 年雇佣两名巴黎手工匠人制作了一辆蒸汽马车"
+      },
+      {
+       "block": "S0019",
+       "quote": "但是他们的成品没有达到他的要求"
+      },
+      {
+       "block": "S0019",
+       "quote": "1895 年，迪翁和他的朋友乔治·伯顿（George Bouton, 1847—1938 年）转而研发燃油发动机"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与乔治·伯顿合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "迪翁和他的朋友乔治·伯顿（George Bouton, 1847—1938 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其两次尝试，未记其公司规模与产品线",
+     "state": "inferred",
+     "basis": "公司与产品线本章未记",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "曾在 1881 年雇佣两名巴黎手工匠人制作了一辆蒸汽马车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他 1881 年找手工匠人做蒸汽马车失败、1895 年转做燃油机，这十四年正是动力路线的分水岭。",
+   "questions": "\"雇两名巴黎手工匠人\"这一细节说明 1880 年代造车仍属手工作坊式生产。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-michelin-bibendum-ch17",
+   "title": "米其林橡胶人（Bibendum）",
+   "description": "1898 年安德烈·米其林据其兄弟堆积成人形的轮胎展示所构想的经典标识，委托艺术家马吕斯·罗西永设计；罗西永笔名欧家洛普（O'Galup），亦称\"Bibendum\"。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "企业标识（吉祥物形象）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "安德烈·米其林制作了米其林的经典标识：米其林橡胶人"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马吕斯·罗西永（笔名欧家洛普／Bibendum）设计，安德烈·米其林构想",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "这个标识委托艺术家马吕斯·罗西永（Marius Rossillon,"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1898 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "在1898年，安德烈·米其林制作了米其林的经典标识：米其林橡胶人"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "米其林公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "在1898年，安德烈·米其林制作了米其林的经典标识"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "创意源自其兄弟所做的堆积成人形的轮胎展示；名称\"Bibendum\"为拉丁语\"饮料\"之意，出自早期海报中管状图形饮下混有尖刺、钉子与玻璃的饮料以寓其强韧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "此创意源自他兄弟所做的堆积成人形的轮胎展示"
+      },
+      {
+       "block": "S0021",
+       "quote": "是拉丁语饮料的意思"
+      },
+      {
+       "block": "S0021",
+       "quote": "在海报中一个管状图形喝着一杯混着尖刺、钉子和玻璃的饮料，寓意着它的强韧"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "企业与产品标识图形（本章未记载体与制作方式）",
+     "state": "not_found",
+     "scope": "标识的载体、尺寸与制作方式本章无据",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "米其林的经典标识：米其林橡胶人"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "笔名 O'Galup 与别称 Bibendum",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "马吕斯·罗西永的笔名为欧家洛普（O'Galup），他同时也被称作“Bibendum”"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "企业与产品标识；广告海报形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "（彩图58）"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章彩图 58 收录其早期海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "（彩图58）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记标识的早期版本差异与注册信息",
+     "state": "not_found",
+     "scope": "版本差异与注册本章无据",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "米其林的经典标识：米其林橡胶人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记构思、作者与命名缘由，未记标识的修改史与使用范围",
+     "state": "inferred",
+     "basis": "标识修改史本章无据",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "这个标识委托艺术家马吕斯·罗西永"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个由轮胎堆成的形象成了企业本身：工业制成品在此转化为可识别的图形资产。",
+   "questions": "吸食尖刺与玻璃的\"强韧\"寓意，与今日的品牌人格化逻辑有何不同？"
+  }
+ ]
+}

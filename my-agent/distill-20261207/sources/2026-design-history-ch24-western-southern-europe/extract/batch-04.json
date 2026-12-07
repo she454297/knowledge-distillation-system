@@ -1,0 +1,1362 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-philips-ch24",
+   "title": "飞利浦公司（Philips）",
+   "description": "荷兰大企业中的例外：1914 年已是大型公司，几乎完全专注于电灯泡；因荷兰一战中立，在英德对手卷入战争时扩大国际市场。1922 年安东·飞利浦接任董事长，推动公司由重型机器制造转向消费品，先后研发出无线阀门、扩音器与无线电接收器。1929 年左右设立自己的设计院，同年底创建宣传中心统一广告事务，到 1930 年代已在多个世博会设立展馆。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "飞利浦公司（Philips）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "飞利浦公司（Philips）是个例外"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "股份制制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "飞利浦公司在1914年就已经成为一个大型公司，几乎完全专注于生产电灯泡"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "电灯泡；无线阀门；扩音器；无线电接收机；剃须刀；电视与 X 射线设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "后来飞利浦开始加速发展其他产品线，包括麦克风、自行车灯、X射线设备和电视"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "Philite（酚醛树脂材料）；Master Singer（收音机）；Philishave（剃须刀）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "很快飞利浦开始自己生产销售这种材料，并将其命名为“Philite”"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "1929 年约两万人；其后增长至四万五千人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "到1929年，公司的员工数量翻了一番，达到20000人"
+      },
+      {
+       "block": "S0077",
+       "quote": "而此时飞利浦公司的员工人数已增长至45000人"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "安东·飞利浦（董事长）；路易斯·卡尔夫（艺术宣传）；霍洛维茨（剃须刀）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "1922年，安东·飞利浦（Anton Philips）接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "荷兰一战中立期间扩大国际市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "在飞利浦公司的英国和德国竞争对手卷入战争的时候，它扩大了国际市场"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司营收、厂区与股权结构",
+     "state": "not_found",
+     "scope": "营收与股权本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "20世纪二三十年代荷兰工业生产大部分依靠小型或中型公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "飞利浦是本章唯一的「大企业内建设计部门」案例，与荷兰中小企业主导的整体格局形成反差。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-anton-philips-ch24",
+   "title": "安东·飞利浦",
+   "description": "1922 年接替其兄杰拉德出任飞利浦公司董事长，推动公司脱离重型机器制造业转向消费品；碟形扬声器即由其倡导。其任期内地产品线从灯泡扩展到收音机、剃须刀与电视。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Anton Philips",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "1922年，安东·飞利浦（Anton Philips）接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业董事长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "成为飞利浦公司的董事长，并推动公司脱离重型机器制造业而转向消费品"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "推动飞利浦转向消费品；确立碟形扬声器方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "这种形状（碟形）是安东·飞利浦倡导的"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "飞利浦公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "成为飞利浦公司的董事长"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与任期终止时间",
+     "state": "not_found",
+     "scope": "生卒与任期本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "1922年，安东·飞利浦（Anton Philips）接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章把飞利浦的产品转向归因于一次人事更替，而非市场需求，这是本章的因果判断。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-louis-kalff-ch24",
+   "title": "路易斯·卡尔夫",
+   "description": "1897—1976。在代尔夫特科技大学受训，1925 年加入飞利浦公司，负责管理公司广告、产品和建筑的艺术方面；创作最初的灯具与无线阀门包装，其为无线阀门设计的星星波浪状外包装后来演变为公司标志。1929 年底领导宣传中心的艺术宣传部门，负责海报、展牌、广告、宣传册与展览合作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis Kalff",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "建筑师路易斯·卡尔夫（Louis Kalff, 1897—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "（Louis Kalff, 1897—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；企业设计主管；广告与展览负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "负责管理公司的广告、产品和建筑的艺术方面"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "无线阀门星星波浪状包装（后演变为公司标志）；飞利浦世博会展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他为无线阀门设计的星星波浪状外包装，后演变为公司的标志"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "代尔夫特科技大学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "曾在代尔夫特科技大学受训"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "飞利浦公司（1925 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "并于1925年加入飞利浦公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其离职时间与独立开业情况",
+     "state": "not_found",
+     "scope": "任期与后期本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "负责管理公司的广告、产品和建筑的艺术方面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "卡尔夫是「企业内艺术总监」的荷兰样本，其权力覆盖产品、包装、广告与展馆四个层面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-philips-philite-radio-ch24",
+   "title": "飞利浦酚醛树脂外壳收音机（Philite／「歌唱大师」）",
+   "description": "飞利浦最初只生产收音机而不生产机壳，后与各家具厂订立合同生产机壳，先用水架与酚醛树脂（最早的合成塑料，贝克兰 1907 至 1909 年研发）；随后自行生产销售该材料并命名为 Philite。扬声器与接收器最初为分开部件，碟形扬声器之后是七面型的「歌唱大师」，可带支架或不带；1931 年两者合并为一个单元，方形机成为主导形式。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Philite 外壳收音机；「歌唱大师」（Master Singer）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "公司又生产出了七面型的被称作“歌唱大师”（Master Singer）的收音机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "收音机（含机壳）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "最初飞利浦公司是生产收音机的，而不是橱柜"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "飞利浦公司（机壳另与各家具厂订约）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "生产橱柜是因为公司与各个家具厂建立了合同"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木架；酚醛树脂（Philite）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "一开始，公司使用的是木架和酚醛树脂，酚醛树脂是最早用合成材料制成的塑料制品"
+      },
+      {
+       "block": "S0076",
+       "quote": "很快飞利浦开始自己生产销售这种材料，并将其命名为“Philite”"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "扬声器与接收器由分离部件合为一单元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "到1931年，飞利浦公司将扬声器和接收器合并为一个单元"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "碟形扬声器；七面型「歌唱大师」（可带支架或不带）；方形机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "继最初的碟形扬声器后"
+      },
+      {
+       "block": "S0076",
+       "quote": "1931年，方形收音机成为主导形式"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以自产合成材料统一机壳供应，并降低低价机型与高价机型的技术差距",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "并且飞利浦公司开始生产价格较低的收音机和设备，这些产品在技术方面与昂贵的型号基本没有差异"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该时期收音机系列，不含其后电视与剃须刀",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "在整个20世纪30年代，飞利浦收音机的形状、材料、外观装饰和旋钮的位置变更频繁"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各型号产量与售价",
+     "state": "not_found",
+     "scope": "产量与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "在整个20世纪30年代，飞利浦收音机的形状、材料、外观装饰和旋钮的位置变更频繁"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "机壳的材料选择（酚醛树脂）比外形更能说明 1930 年代家电的工业化程度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-philishave-ch24",
+   "title": "飞利浦剃须刀（Philishave）",
+   "description": "1939 年该公司生产的第一款电动剃须刀，由工程师亚历山大·霍洛维茨设计，以 Philishave 之名投放市场。本章未记其刀头结构与售价。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "飞利浦剃须刀（Philishave）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "并将其定名为“飞利浦剃须刀”（Philishave）投放市场"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "电动剃须刀",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "该公司生产出了第一款电动剃须刀"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大·霍洛维茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "由工程师亚历山大·霍洛维茨（Alexandre Horowitz, 1904—1982）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1939 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1939年，该公司生产出了第一款电动剃须刀"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "飞利浦公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "该公司生产出了第一款电动剃须刀"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记外壳与刀头材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "并将其定名为“飞利浦剃须刀”（Philishave）投放市场"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以旋转刀头与手持机身构成新的个人护理品类",
+     "state": "inferred",
+     "basis": "本章仅记品类首创，未述结构原理",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "该公司生产出了第一款电动剃须刀"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收第一款电动剃须刀，不含后续型号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "该公司生产出了第一款电动剃须刀"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记刀头结构、功率与售价",
+     "state": "not_found",
+     "scope": "结构与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "由工程师亚历山大·霍洛维茨（Alexandre Horowitz, 1904—1982）设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "剃须刀是飞利浦从「家电」跨到「个人器物」的标志，也把工业设计带入身体接触的尺度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-philips-decision-ch24",
+   "title": "飞利浦的新产品联合决策机制",
+   "description": "1930 年代，飞利浦研制新产品的决策由管理部、调研部、销售部和设计部等不同部门的领导共同参加会议制定。设计院主要聘请技术绘图人员与建筑专家；1929 年底另设宣传中心协调所有广告服务。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "新产品由管理、调研、销售、设计四部门领导联席会议决定，而非设计师单独裁量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "研制新产品的决策是由管理部、调研部、销售部和设计部等不同部门的领导共同参加会议制定的"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "飞利浦公司管理层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "20世纪30年代期间，研制新产品的决策是由管理部、调研部、销售部和设计部等不同部门的领导共同参加会议制定的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "设计院（技术绘图与建筑专家）＋宣传中心（广告协调）的双轨建制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "1929年左右，飞利浦公司就有了自己的设计院，该院聘请的主要是技术绘图人员和建筑专家"
+      },
+      {
+       "block": "S0079",
+       "quote": "1929年年底，飞利浦公司创建了一个宣传中心，协调所有与广告有关的服务"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "本章同时指出卡尔夫虽为负责人，但可能还有其他人参与设计决策",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "虽然卡尔夫是公司很多产品设计的负责人，但可能还有其他人参与设计决策"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该会议的议事规则与决策记录",
+     "state": "not_found",
+     "scope": "议事规则本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "研制新产品的决策是由管理部、调研部、销售部和设计部等不同部门的领导共同参加会议制定的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章唯一描述「企业内设计如何被决定」的段落，可用于反驳「设计师个人天才」的叙事。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-philips-expo-pavilions-ch24",
+   "title": "飞利浦世博会展馆（1935 布鲁塞尔、1937 巴黎）",
+   "description": "由卡尔夫领导的宣传中心艺术宣传部门负责的展览合作项目，包括 1935 年布鲁塞尔世博会与 1937 年巴黎博览会上的飞利浦展馆。大部分制图在公司内部完成，同时也向国外著名艺术家定制海报，如比利时的马塞尔·巴格涅特与法国的卡桑德尔。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "飞利浦世博会展馆（布鲁塞尔、巴黎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "例如1935年的布鲁塞尔世博会（Brussels World's Fair）和1937年的巴黎博览会（Paris Exposition）都有飞利浦公司的华丽展馆"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "企业展览馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "都有飞利浦公司的华丽展馆"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯·卡尔夫（艺术宣传部门主持）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "卡尔夫在这个中心扮演着重要角色，并领导了艺术宣传部门"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "飞利浦公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "协调所有与广告有关的服务"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以展馆把企业形象与国家场合同步",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "该部门负责海报、展牌、广告、宣传册以及展览方面的合作"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "1935 年布鲁塞尔世博会展馆；1937 年巴黎博览会展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "例如1935年的布鲁塞尔世博会（Brussels World's Fair）和1937年的巴黎博览会（Paris Exposition）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收这两处世博会展馆，不含飞利浦其他展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "都有飞利浦公司的华丽展馆"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记展馆结构与展陈材料",
+     "state": "not_found",
+     "scope": "结构与材料本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "都有飞利浦公司的华丽展馆"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展馆面积、设计者署名与展品清单",
+     "state": "not_found",
+     "scope": "面积与署名本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "大部分制图是由卡尔夫和他的员工在公司内部完成的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "企业展馆是荷兰设计进入国际场合的主要通道，其设计权掌握在宣传部门而非建筑师手中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-fokker-ch24",
+   "title": "福克飞机公司",
+   "description": "由安东尼·福克创立：1912 年在柏林设厂，一战中造出德国「红色男爵」所用三翼机；1919 年回荷兰创办本国第一家飞机制造厂，并在美国拥有三家工厂。产品包括三引擎 F-7、十座客机与 F-7B；荷兰皇家航空创立后大量采购。因飞行速度有限，1930 年代末被新式美国飞机超过。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "福克飞机公司（Fokker）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "另一家具有较高国际地位的荷兰公司是由安东尼·福克（Anthony Fokker, 1890—1939）创立的"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营飞机制造企业（总部荷兰，另有美国三厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "除了荷兰的工厂，他在美国还拥有三家工厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "柏林设厂（第一架飞机之后两年）；1919 年回荷兰设厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "两年后，他在柏林创立了福克飞机公司"
+      },
+      {
+       "block": "S0080",
+       "quote": "1919年，福克回到荷兰，并创办了荷兰第一家飞机制造厂"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "安东尼·福克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "由安东尼·福克（Anthony Fokker, 1890—1939）创立的"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "柏林；荷兰；美国（三厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "1919年，福克回到荷兰，并创办了荷兰第一家飞机制造厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "三翼战斗机；F-7 三引擎机；十座客机；F-7B",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "并且在美国首次推出F-7型号，这款飞机带有三台发动机，被称为三引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "荷兰皇家航空、比利时航空、瑞士航空等采购；美国航空逾百架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1919年，荷兰皇家航空公司（KLM）创立后，购买了大量的福克飞机"
+      },
+      {
+       "block": "S0080",
+       "quote": "尽管福克至少向美国航空出售了100架飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各型产量、工厂规模与财务数据",
+     "state": "not_found",
+     "scope": "产量与财务本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "严重影响了福克飞机在欧洲的销量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "福克的兴衰被本章归因于速度：技术领先转为落后，市场随即被美国产品夺走。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-anthony-fokker-ch24",
+   "title": "安东尼·福克",
+   "description": "1890—1939。航空先驱，1910 年造出第一架飞机，1912 年在柏林创立福克飞机公司并研发出德国「红色男爵」所用的三翼机；1919 年回荷兰创办本国第一家飞机制造厂，在美国另有三家工厂。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Anthony Fokker",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "安东尼·福克（Anthony Fokker, 1890—1939）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1939",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "（Anthony Fokker, 1890—1939）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空工程师；飞机制造企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他是一位航空领域的先驱者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一架自制飞机；三翼战斗机；F-7 三引擎机；荷兰首家飞机制造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "于1910年建造了他的第一架飞机"
+      },
+      {
+       "block": "S0080",
+       "quote": "并在这里研发出了三翼飞机"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "福克飞机公司（创办者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "两年后，他在柏林创立了福克飞机公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与技术专利",
+     "state": "not_found",
+     "scope": "教育与专利本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他是一位航空领域的先驱者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "福克的跨国布局（柏林—荷兰—美国）说明荷兰航空业的技术起点在德国。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fokker-f7-ch24",
+   "title": "福克 F-7 三引擎飞机",
+   "description": "福克在美国首次推出的机型，装有三台发动机，故称三引擎飞机；另有可载十人的客机版本，拥有宽敞内部空间、弹簧垫座椅与布料机壁。至少向美国航空出售 100 架，但市场份额被福特资助的「铁皮鹅」大量抢占——后者几乎是 F-7 的翻版，只是外覆金属板而非胶合板。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "福克 F-7（三引擎飞机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "并且在美国首次推出F-7型号，这款飞机带有三台发动机，被称为三引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "三引擎客机／运输机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这款飞机带有三台发动机，被称为三引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "安东尼·福克（公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "由安东尼·福克（Anthony Fokker, 1890—1939）创立的"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "福克飞机公司（美国工厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他在美国还拥有三家工厂"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "胶合板机身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "除了铁皮鹅外覆金属板而不是胶合板"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "三发布局；客舱为宽敞内部、弹簧垫座椅与布料机壁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "该机拥有宽敞的内部空间、弹簧垫座椅和布料机壁"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以三发与舒适客舱面向民用航线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他还设计了能载客10人的飞机"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "向美国航空出售至少 100 架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "尽管福克至少向美国航空出售了100架飞机"
+      }
+     ]
+    },
+    {
+     "key": "counterfeit_note",
+     "value": "「铁皮鹅」几乎是 F-7 的翻版，仅外壳改为金属板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "由亨利·福特（Henry Ford）的儿子埃德塞尔（Edsel）资助的“铁皮鹅”几乎是福克F-7的翻版"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 F-7 一型，不含 F-7B 与其他福克机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "并且在美国首次推出F-7型号"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机航速、航程与产量",
+     "state": "not_found",
+     "scope": "航速与航程本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "尽管福克至少向美国航空出售了100架飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「铁皮鹅」一节是本章对「材料观感决定市场」的明确判断：金属皮比胶合板更让乘客安心。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fokker-f7b-ch24",
+   "title": "福克 F-7B 洲际航线飞机",
+   "description": "荷兰皇家航空创立后采购的福克机型之一，是第一架从荷兰飞到荷属东印度首府巴达维亚的洲际航线飞机。比利时航空、瑞士航空等也购买福克飞机；但福克飞机飞行速度有限，1930 年代末被新式美国飞机超过，严重影响其欧洲销量。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "福克 F-7B",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "其中就包括Fokker-"
+      },
+      {
+       "block": "S0082",
+       "quote": "7B，这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "洲际航线客机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "安东尼·福克（公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "由安东尼·福克（Anthony Fokker, 1890—1939）创立的"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "荷兰皇家航空公司（KLM）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1919年，荷兰皇家航空公司（KLM）创立后，购买了大量的福克飞机"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "福克飞机公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "购买了大量的福克飞机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记该机机身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以洲际航程服务荷兰本土与荷属东印度之间的航线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 F-7B，不含 F-7 与其他福克机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "其中就包括Fokker-"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机航程、载客量与交付数量",
+     "state": "not_found",
+     "scope": "航程与数量本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "其他航空公司如比利时航空、瑞士航空公司也购买了福克公司的飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "F-7B 把荷兰的殖民航线与本国航空工业绑在一起，是「帝国市场养技术」的案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-dutch-graphic-conflict-ch24",
+   "title": "荷兰平面艺术中的三重价值冲突",
+   "description": "工艺美术运动、现代派与先锋派价值观的冲突不仅见于家具、家居用品与建筑，也彰显在荷兰平面艺术上：风格派的形式与原色系统进入广告；德·鲁斯、凡·科里本等排版与书籍设计师继续借鉴历史先例并改造为现代设计。20 年代中期前后，阿姆斯特丹学派的影响被结合了法国装饰艺术、德国海报风格、风格派与新印刷派的设计师削弱。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "荷兰平面设计在工艺美术、现代派与先锋派三套价值之间分裂，而非单线进化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "工艺美术运动、现代派和先锋派价值观的冲突不仅反映在20世纪20年代至30年代的家具设计、家居用品和建筑上，而且也彰显在荷兰的平面艺术上"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "一方坚持历史先例（德·鲁斯、凡·科里本），一方推行严格形式系统（风格派）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "风格派提出的形式与原色的严格系统，不仅表现在风格派自己的出版物设计上，后来也被运用到广告中"
+      },
+      {
+       "block": "S0084",
+       "quote": "和其他专门从事排版印刷和书籍设计的设计师继续借鉴历史先例，并将其改造运用到现代设计中"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "海报、书籍、字体与广告成为三方角力的场域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "这些设计师结合了法国装饰艺术、德国海报风格、风格派和新印刷派"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此后荷兰图形设计师主要受德国影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "到20世纪30年代中期，荷兰图形设计师主要受德国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出三方各自的市场份额或印量比例",
+     "state": "not_found",
+     "scope": "份额数据本章无据",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "风格派成员更多从事绘画、室内设计和建筑，在出版物和海报设计方面比较少"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一判词把荷兰平面设计史从「风格派一枝独秀」改写为「三方角力」，是本章的关键修正。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-de-roos-anti-decoration-ch24",
+   "title": "德·鲁斯对装饰性版式与「建筑式」布局的双重反对",
+   "description": "德·鲁斯被认为是荷兰 20 世纪最重要的书籍和印刷设计师，他既反对韦德维尔德装饰性的 Wendingen 风格，也反对来源于德国「新印刷派」的皮特·兹瓦特「建筑式」布局。其立场是对两种极端的中间路线主张。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "既不接受装饰性的曲折风格，也不接受新版面的建筑式版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他反对T.H.韦德维尔德装饰性的Wendingen风格，他也反对来源于德国“新印刷派”（New Typography）的皮特·兹瓦特“建筑式”布局"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "舒尔德·亨德里克·德·鲁斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "例如德·鲁斯，他被认为是荷兰20世纪最重要的书籍和印刷设计师"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "其立场建立在字体、文本与装饰的和谐关系之上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "他对字体和书籍设计的观念受到新艺术的影响，强调字体、文本和装饰的和谐关系"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "凡·科里本反过来批评其字体与书籍过度装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "他最后还批评德·鲁斯的字体和书籍过度装饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未录其论战文章的原文与出处",
+     "state": "not_found",
+     "scope": "论战原文本章无据",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他反对T.H.韦德维尔德装饰性的Wendingen风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "德·鲁斯的位置说明荷兰书籍设计界存在第三条路：既非装饰复兴，也非新版面。",
+   "questions": ""
+  }
+ ]
+}

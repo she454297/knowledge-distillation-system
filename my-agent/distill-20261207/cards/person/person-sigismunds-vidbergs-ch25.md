@@ -1,0 +1,56 @@
+---
+id: person-sigismunds-vidbergs-ch25
+title: "西吉斯蒙德·维贝格斯"
+type: person
+sub_type: designer
+role: subject
+sources:
+  - doc_id: 2026-design-history-ch25-central-eastern-europe
+    citation: "维克多·马格林. 《世界设计史》第 2 卷：一战至二战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 243–312."
+    location: "块 S0361（第 785 行）"
+    original_quote: "西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）"
+evidence_status: partially_verified
+confidence: low
+created: "2026-12-05"
+updated: "2026-12-05"
+---
+
+## 描述
+
+1924 年与罗斯·苏塔夫妇共同创建 Baltars 瓷器车间的艺术家之一。
+
+## 核心内容
+
+| 字段 | 值 | 值状态 | 证据 |
+|---|---|---|---|
+| `name_original` | Sigismunds Vidbergs | stated | [S0361]「西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）」 |
+| `birth_death` | 1890—1970 | stated | [S0361]「（Sigismunds Vidbergs, 1890—1970）」 |
+| `partnerships` | 罗斯·苏塔；亚历山大·贝尔科娃 | stated | [S0361]「和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars」 |
+| `professional_roles` | 艺术家；瓷器车间创办者 | stated | [S0361]「三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）」；[S0361]「创建了瓷器车间Baltars」 |
+| `major_works` | Baltars 瓷器车间；现代主义风格民俗主题盘子 | stated | [S0361]「创建了瓷器车间Baltars，用来生产和销售日常使用的现代陶瓷物品」；[S0361]「他们和其他艺术家制作了现代主义风格民俗主题的盘子」 |
+| `research_boundary` | 本章未记其训练、个展与作品归属明细 | not_found | scope: 训练与归属本章无据；[S0361]「他们和其他艺术家制作了现代主义风格民俗主题的盘子」 |
+
+## 外部补足
+
+本批次无外部补足：卡内一切陈述均来自所引块，未引入块外知识。
+
+## 历史意义
+
+他是本章拉脱维亚 Baltars 三人组中的第三位成员。
+
+## 比较与研究问题
+
+本章只把他列入创建名单，未单独展开其风格。
+
+## 关系
+
+| 谓词 | 目标 | 语境 | 证据 |
+|---|---|---|---|
+
+## 验证状态
+
+- 证据状态：partially_verified（由 must 字段派生，非自评）
+- 引用块：块 S0361（第 785 行）；逐字引文 8 条，均通过块内比对
+- 必填落实：3/4（仅计 verified/stated，推定不计）
+- 未解决：research_boundary
+- 核对范围：仅本批次所引块内文字；未做外部核对，未核对外部数据库

@@ -1,0 +1,876 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-etr200-ch27",
+   "title": "布雷达 ETR200 电动机车",
+   "description": "意大利第一款电动机车，1936 年投入使用；空气动力学造型在都灵理工大学风道测试，最高每小时125英里，后被法西斯党用作政权标志。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "ETR200",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "它的ETR200是 意大利第一款电动机车，1936年投入使用"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "意大利第一款电动机车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "1936年投入使用"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "米兰布雷达公司（Breda）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "米兰布雷达公司（Breda）也在20世纪30年代推出了一些流线型设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "朱赛佩·帕加诺；吉奥·庞蒂（内饰）；火车头造型咨询",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "布雷达公司委托建筑师朱赛佩·帕加诺和吉奥·庞蒂设计机车内饰，他们采用了理性主义风格"
+      },
+      {
+       "block": "S0146",
+       "quote": "同时他们还为火车头造型提供了咨询"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "它开始只是简单的轻型火车"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "空气动力学造型在都灵理工大学进行了风道测试，能达到每小时125英里的速度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "它的空气动力学造型在都灵理工大学进行了风道测试，能达到每小时125英里的速度"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1936年投入使用，后被法西斯党用作政权标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "1936年投入使用"
+      },
+      {
+       "block": "S0146",
+       "quote": "直到法西斯党决定将它用作政权的标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与载客量",
+     "state": "not_found",
+     "scope": "产量与载客量未见于本章",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "它开始只是简单的轻型火车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把理性主义内饰设计引入意大利铁路。",
+   "questions": "产量与载客量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-italian-streamlined-trains-ch27",
+   "title": "法西斯时期意大利流线型铁路设计",
+   "description": "墨索里尼大规模投资铁路车辆与建设；1934—1939 年菲亚特与布雷达推出流线型火车，呼应「法西斯时代，火车准点出发」口号。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "「法西斯时代，火车准点出发」这句口号流传甚广",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "20世纪20年代末，“法西斯时代，火车准点出发”这句口号流传甚广"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "墨索里尼在意大利公路系统上投入大量资源，在新的铁路车辆和新铁路建设上也投资巨大；火车晚点工程师需缴纳罚款",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "墨索里尼在意大利公路系统上投入了大量资源，在新的铁路车辆和新铁路建设上也投资巨大"
+      },
+      {
+       "block": "S0146",
+       "quote": "“准时”事实上至关重要，并且如果他们的火车晚点，工程师不得不缴纳罚款"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1934年到1939年菲亚特推出一系列流线型火车，后期型号采用圆润格栅和向后倾斜窗户；米兰布雷达推出意大利第一款电动机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "1934年到1939年，菲亚特公司推出了一系列流线型火车，后期的型号采用了圆润的格栅和向后倾斜的窗户"
+      },
+      {
+       "block": "S0146",
+       "quote": "它的ETR200是 意大利第一款电动机车，1936年投入使用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记完整车型清单",
+     "state": "not_found",
+     "scope": "完整车型清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "菲亚特公司推出了一系列流线型火车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示流线型美学从汽车向铁路的扩散。",
+   "questions": "车型清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-caproni-ch27",
+   "title": "意大利卡普罗尼公司（Caproni）",
+   "description": "工程师詹尼·卡普罗尼 1908 年创建，到 20 世纪 50 年代停运时共制造约 180 种飞机；一战中批量生产重型轰炸机。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "意大利卡普罗尼公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "意大利卡普罗尼公司由工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957）创建于1908年"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1908年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "创建于1908年，当时使用另外一个名字"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "詹尼·卡普罗尼（Gianni Caproni）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "由工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957）创建"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "20世纪50年代停止运营",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "到20世纪50年代停止运营时，这家公司一共制造了大约180种飞机"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "约180种飞机；一战中的重型轰炸机；一战后乘用和货用飞机原型机；CA60、CA73、CA90",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "到20世纪50年代停止运营时，这家公司一共制造了大约180种飞机"
+      },
+      {
+       "block": "S0148",
+       "quote": "第一次世界大战期间，卡普罗尼公司大批量制造的重型轰炸机在意大利和国外均有使用"
+      },
+      {
+       "block": "S0149",
+       "quote": "设计了CA60运输机"
+      },
+      {
+       "block": "S0149",
+       "quote": "这家公司的CA73型飞机更为成功"
+      },
+      {
+       "block": "S0149",
+       "quote": "1930年，CA90创造了飞行高度和耐久性的世界记录"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其员工规模与完整机型表",
+     "state": "not_found",
+     "scope": "员工规模与完整机型表未见于本章",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "一共制造了大约180种飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利航空工业先驱之一。",
+   "questions": "机型表需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-caproni-ca60-ch27",
+   "title": "卡普罗尼 CA60 运输机",
+   "description": "早期跨大西洋客机尝试：三套三翼、八个引擎、每侧浮筒的飞艇，设计搭载 100 名乘客，只生产一台，1921 年首航坠毁。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "CA60运输机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "设计了CA60运输机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "这是一种带有三套三翼，八个引擎，每侧安装浮筒确保稳定性的飞艇"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "意大利卡普罗尼公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "卡普罗尼公司早期尝试制造跨大西洋客机"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "带有三套三翼，八个引擎，每侧安装浮筒确保稳定性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "这是一种带有三套三翼，八个引擎，每侧安装浮筒确保稳定性的飞艇"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "只生产了一台",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "只生产了一台，1921年3月首航就在马久里湖坠毁"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "设计搭载100名乘客的跨大西洋运输",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "它设计为搭载100名乘客"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "这是一种带有三套三翼，八个引擎，每侧安装浮筒确保稳定性的飞艇"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1921年3月首航即坠毁，仅生产一台",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "只生产了一台，1921年3月首航就在马久里湖坠毁，它一接触水面就破裂了，沉入湖底"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者与尺寸",
+     "state": "not_found",
+     "scope": "设计者与尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0149",
+       "quote": "卡普罗尼公司早期尝试制造跨大西洋客机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是早期大型跨洋客机的失败实验。",
+   "questions": "设计者与尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-savoia-marchetti-s55-ch27",
+   "title": "萨沃亚-马尔凯蒂 S-55 飞船",
+   "description": "1924 年开始制造，由亚历山大·马尔凯蒂设计；1933 年巴尔博率 24 架 S-55 飞往芝加哥，成为法西斯政权标志形象。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "萨沃亚-马尔凯蒂 S-55",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "1924年，萨沃亚-马尔凯蒂开始制造S-55，它可能是这家公司最著名的一款飞机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "能在两个浮桥的船体内装载乘客和行李"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大·马尔凯蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "它由马尔凯蒂设计，响应了新成立的航空航天部的需求"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "1924年，萨沃亚-马尔凯蒂开始制造S-55"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "萨沃亚-马尔凯蒂公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "萨沃亚-马尔凯蒂开始制造S-55"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "两个发动机前后排列安装在机翼顶部的框架内；驾驶员和副驾驶员在高高机翼中间的驾驶室内工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "能在两个浮桥的船体内装载乘客和行李，同时驾驶员和副驾驶员在高高的机翼中间的驾驶室内工 作（图27.16）"
+      },
+      {
+       "block": "S0152",
+       "quote": "两个发动机前后排列安装在机翼顶部的框架内"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "它由马尔凯蒂设计"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1933年伊塔诺·巴尔博指挥包括24架S-55的中队以V型编队穿过大西洋到达芝加哥；成为法西斯政权标志形象，在海报、明信片、绘画中大量复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "1933年以V型编队穿过大西洋到达芝加哥"
+      },
+      {
+       "block": "S0152",
+       "quote": "S-55成为了法西斯政权的标志性形象，在海报、明信片、绘画和其他宣传品上被大量复制"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1924年开始制造，1933年中队跨洋飞行；意大利国家航空公司仍主要使用德国和丹麦飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "1924年，萨沃亚-马尔凯蒂开始制造S-55"
+      },
+      {
+       "block": "S0152",
+       "quote": "1933年以V型编队穿过大西洋到达芝加哥"
+      },
+      {
+       "block": "S0152",
+       "quote": "主要还是使用德国和丹麦的飞机，直到后来它能启用一些意大利自己的军用飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其总产量与尺寸",
+     "state": "not_found",
+     "scope": "总产量与尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "它可能是这家公司最著名的一款飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是法西斯现代化宣传最具辨识度的技术形象。",
+   "questions": "总产量与尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-alessandro-marchetti-ch27",
+   "title": "亚历山大·马尔凯蒂（Alessandro Marchetti）",
+   "description": "1922 年加入萨沃亚-马尔凯蒂公司的工程师，设计 S-55 飞船，响应新成立的航空航天部需求。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alessandro Marchetti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1966",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空工程师；飞机设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "1922年工程师亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）加入这家公司"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "萨沃亚-马尔凯蒂公司（1922年加入）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "1922年工程师亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）加入这家公司后才使用了战后的名字——萨沃亚-马尔凯蒂公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "S-55飞船；1933年24架S-55中队跨洋飞行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "它由马尔凯蒂设计，响应了新成立的航空航天部的需求"
+      },
+      {
+       "block": "S0152",
+       "quote": "1933年以V型编队穿过大西洋到达芝加哥"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整机型清单",
+     "state": "not_found",
+     "scope": "机型清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他设计的 S-55 成为法西斯政权的技术标志。",
+   "questions": "机型清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-rex-liner-ch27",
+   "title": "「雷克斯」号（Rex）游轮",
+   "description": "1932 年热那亚意大利公司制造、安萨尔多和 C. 公司建造的跨大西洋游轮，与「萨沃亚伯爵」号同被视为意大利造船实力胜利。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "雷克斯号（Rex）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "“雷克斯”号（Rex）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "两艘跨大西洋航海游轮的成功推出"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "1932年热那亚 的意大利公司（Compagnia Italia）制造的“雷克斯”号（Rex）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "安萨尔多和C.公司（Ansaldo & C.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "“雷克斯”号由实力雄厚的安萨尔多和C.公司（Ansaldo & C.）制造"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "由安萨尔多和C.公司在热那亚和那不勒斯的船厂制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "“雷克斯”号由实力雄厚的安萨尔多和C.公司（Ansaldo & C.）制造，它在热那亚和那不勒斯拥有船厂"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "两者都是意大利海军工程和造船实力的胜利"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1932年制造的跨大西洋游轮，本章未记其吨位",
+     "state": "not_found",
+     "scope": "吨位未见于本章",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "1932年热那亚 的意大利公司（Compagnia Italia）制造的“雷克斯”号（Rex）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者与内部装饰",
+     "state": "not_found",
+     "scope": "设计者与内装未见于本章",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "两者都是意大利海军工程和造船实力的胜利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是法西斯政权展示现代化与技术实力的象征。",
+   "questions": "吨位与内装需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gustavo-pulitzer-finali-ch27",
+   "title": "古斯塔沃·普利策·法纳利（Gustavo Pulitzer Finali）",
+   "description": "工程师，受劳埃德·亚得里亚聘请设计「萨沃亚伯爵」号室内，其科隆纳沙龙风格介于「20世纪艺术运动」与「维也纳分离派」之间。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustavo Pulitzer Finali",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "工程师古斯塔沃·普利策·法纳利（Gustavo Pulitzer Finali, 1887—1967）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "古斯塔沃·普利策·法纳利（Gustavo Pulitzer Finali, 1887—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；船舶室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "工程师古斯塔沃·普利策·法纳利"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "劳埃德·亚得里亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "劳埃德·亚得里亚是第一家顺从这一潮流的意大利公司。它聘请了工程师古斯塔沃·普利策·法纳利"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「萨沃亚伯爵」号室内与科隆纳沙龙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "设计“萨沃亚伯爵”号的室内，他选择的风格在他豪华的科隆纳沙龙（Salone Colonna）中可以看到"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其风格介于「20世纪艺术运动」风格和「维也纳分离派」之间；庞蒂在《多姆斯》撰文赞扬其设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "介于“20世纪艺术运动”风格和“维也纳分离派”之间"
+      },
+      {
+       "block": "S0154",
+       "quote": "吉奥·庞蒂在《多姆斯》中撰文对普利策·法纳利的设计大加赞扬"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整项目清单",
+     "state": "not_found",
+     "scope": "项目清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "古斯塔沃·普利策·法纳利（Gustavo Pulitzer Finali, 1887—1967）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把现代室内设计引入意大利远洋客轮。",
+   "questions": "项目清单需另查。"
+  }
+ ]
+}

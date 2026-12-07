@@ -1,0 +1,2209 @@
+{
+ "doc_id": "2026-design-history-ch20-soviet-union",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-vkhutemas-design-enrolment-ch20",
+   "title": "Vkhutemas 设计系科的招生困境与毕业生数量",
+   "description": "金工与木工课程实践性强、俄国国内工业设计职业鲜为人知，很少学生进入这两系。在1927年3名木工系学生被授予艺术工程学位之前，两系尚无毕业生；据俄国学者卡恩·马戈梅多夫的观点，这三人是首批苏联设计师。直到1930年学校关闭，约只有20名学生获得设计学位。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业设计在当时的俄国还不是一个被认识的职业，导致设计系科长期没有毕业生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "在俄国国内工业设计的职业也鲜为人知，很少有学生进入这两个系学习"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "1927 年 3 名木工系学生获艺术工程学位，被视为首批苏联设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "在1927年3名木工系学生被授予艺术工程学位之前，这两个系尚没有毕业生"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "塞利姆·卡恩·马戈梅多夫（俄国学者，提出\"首批苏联设计师\"之说）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "根据俄国学者塞利姆·卡恩·马戈梅多夫（Selim Khan-Magomedov）的观点"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1927 年（首批学位授予）；统计至 1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "在1927年3名木工系学生被授予艺术工程学位之前"
+      },
+      {
+       "block": "S0087",
+       "quote": "直到1930年莫斯科高等艺术暨技术学院关闭为止"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "艺术工程学位；首批苏联设计师；设计学位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "他们是首批苏联设计师"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "两系课程实践性强，且国内缺乏对应的职业岗位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "由于金工和木工课程的实践性较强"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "毕业生少不等于教育失败：该职业本身尚未在苏联成型",
+     "state": "inferred",
+     "basis": "由\"职业鲜为人知\"与招生少并列推知",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "在俄国国内工业设计的职业也鲜为人知"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "至 1930 年全校约 20 名学生获设计学位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "直到1930年莫斯科高等艺术暨技术学院关闭为止，大概只有20名学生获得了设计学位"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记校方为招生所做的努力",
+     "state": "not_found",
+     "scope": "招生措施本章无据",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "很少有学生进入这两个系学习"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两系历年招生数",
+     "state": "not_found",
+     "scope": "历年招生本章无据",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "大概只有20名学生获得了设计学位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所为工业培养设计师的学校，十年只送出二十个设计师——因为工厂还没开始要人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-woodworking-dept-ch20",
+   "title": "木工系（Vkhutemas）",
+   "description": "Vkhutemas 的木工系。成立初期课程基于工艺传统而非指向大规模生产：家具项目重点在表面装饰与样式；木质建筑重点在设计展览木制展馆与乡村风格阅览室；雕刻集中强调装饰板、浮雕与建筑细节。第一阶段后，随拉温斯基等来自艺术文化学院的新教授加入，重点转为\"为木材工业培养艺术建造者\"，教学转向工人俱乐部、图书馆、招待所的内部规划，以及运输车辆与车站的内部设计。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "木工系（本章未给俄文缩写）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "木工系，金工系以及建筑系"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "建校时设系（1920 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些院系包括绘画系，雕塑系，纺织系，陶瓷系，印刷、字体及插画系，木工系"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家具；木质建筑（展馆、阅览室）；雕刻装饰；工人俱乐部与图书馆内部规划；车辆与车站内部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在家具项目中，最初重点是设计家具表面的装饰和家具样式"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "拉温斯基等来自艺术文化学院的新教授（第一阶段后加入）；利西茨基与塔特林（合并前后加入）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "来自艺术文化学院的安东·拉温斯基（Anton Lavinsky）等几位新教授加入了教师团队"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "安东·拉温斯基；埃尔·利西茨基；弗拉基米尔·塔特林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "埃尔·利西茨基和弗拉基米尔·塔特林相继加入了木工系"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "与金工系合并为\"金木系\"（Dermetfak）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系学生人数与工场设备",
+     "state": "not_found",
+     "scope": "人数与设备本章无据",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在木工系成立初期"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先教装饰，再教造房子，最后教设计俱乐部——课程表跟着国家需求改。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-ceramics-dept-ch20",
+   "title": "陶瓷系（Vkhutemas）",
+   "description": "Vkhutemas 的陶瓷系，最有影响力的教师是阿列克谢·菲利波夫。塔特林亦在陶瓷系设计儿童护理杯：柔和弯曲的外形与乳头形杯口象征女人乳房，体现其对有机元素的重视，与罗德琴科等的直线型结构形成鲜明对比。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "陶瓷系（本章未给俄文缩写）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "纺织系，陶瓷系，印刷、字体及插画系"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "建校时设系（1920 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "纺织系，陶瓷系，印刷、字体及插画系"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "陶瓷器形与装饰设计；儿童用护理杯等日用器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在陶瓷系他设计出儿童用的护理杯"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "阿列克谢·菲利波夫（最有影响力的教师）；塔特林（兼任设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "阿列克谢·菲利波夫（Alexei Filippov，生卒不详）是最有影响力的教师"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "阿列克谢·菲利波夫；弗拉基米尔·塔特林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在陶瓷系他设计出儿童用的护理杯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系课程结构与产量",
+     "state": "not_found",
+     "scope": "课程与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在陶瓷系，阿列克谢·菲利波夫"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一所学校里，有人画直线，有人做奶嘴形的杯子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-filippov-ch20",
+   "title": "阿列克谢·菲利波夫（Alexei Filippov，生卒不详）",
+   "description": "Vkhutemas 陶瓷系最有影响力的教师。曾在旧斯特罗加诺夫应用艺术学院求学，但反对装饰、支持干净简约的风格。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alexei Filippov",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "阿列克谢·菲利波夫（Alexei Filippov，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒不详（原文如此）",
+     "state": "not_found",
+     "scope": "原文即标生卒不详",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "Alexei Filippov，生卒不详"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷系教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在陶瓷系，阿列克谢·菲利波夫（Alexei Filippov，生卒不详）是最有影响力的教师"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在旧斯特罗加诺夫应用艺术学院求学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "虽然菲利波夫曾在旧斯特罗加诺夫应用艺术学院求学"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科高等艺术暨技术学院（陶瓷系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "是最有影响力的教师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "阿列克谢·菲利波夫（Alexei Filippov，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章以其\"反对装饰、支持干净简约\"作为教学取向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "但他反对装饰，支持干净简约的风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体教学成果与作品",
+     "state": "not_found",
+     "scope": "教学成果本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "是最有影响力的教师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他学过装饰，然后反对装饰——这是那一代教师最典型的履历。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-textile-dept-ch20",
+   "title": "纺织系（Vkhutemas）",
+   "description": "Vkhutemas 的纺织系。尽管曾受构成主义者斯捷潘诺娃的短暂影响，该系仍相当保守；学生纺织设计作品中很多带有政治意象，如把锤子和镰刀用作装饰图案。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "纺织系（本章未给俄文缩写）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些院系包括绘画系，雕塑系，纺织系"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "建校时设系（1920 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些院系包括绘画系，雕塑系，纺织系"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "织物图案设计；带政治意象的装饰图案（锤子与镰刀）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在学生纺织设计作品中有很多是带有政治意象的，如将锤子和镰刀作为装饰图案"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "瓦尔瓦拉·斯捷潘诺娃（短暂影响）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尽管曾受到构成主义者瓦尔瓦拉·斯捷潘诺娃的短暂影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系课程与教师名单",
+     "state": "not_found",
+     "scope": "课程与教师本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "纺织系还是相当保守的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "政治符号进了图案，形式语言却没进门——这就是\"相当保守\"的意思。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-graphic-dept-ch20",
+   "title": "印刷、字体及插画系（平面艺术系）",
+   "description": "Vkhutemas 的平面艺术系，早期由法沃尔斯基主导，教授书籍印刷但专注木刻插图，结合传统印刷术设计书籍与期刊；另一位教授库普里亚诺夫赞同构成主义的创新图形风格，引进更实用的排版与出版设计方法。在此影响下，特林格特与普鲁萨科夫等毕业生后来成为著名书籍与海报设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "印刷、字体及插画系（本章亦称平面艺术系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "印刷、字体及插画系"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "建校时设系（1920 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "早期平面艺术系由弗拉基米尔·法沃尔斯基主导"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "书籍印刷；木刻插图；排版与出版设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他教授书籍印刷，但专注于木刻插图，并结合传统印刷术来设计书籍和期刊"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "法沃尔斯基（主导）；库普里亚诺夫（引进构成主义排版法）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "另一位教授尼古拉·库普里亚诺夫（Nikolai Kuprianov, 1894—1933）赞同构成主义的创新图形风格"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "法沃尔斯基；库普里亚诺夫；毕业生特林格特（1903—1969）与普鲁萨科夫（1900—1952）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "如所罗门·特林格特（Solomon Telingater, 1903—1969）和尼古拉·普鲁萨科夫（Nikolai Prusakov, 1900—1952）后来成为著名书籍和海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系课程细节与学生人数",
+     "state": "not_found",
+     "scope": "课程与人数本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "早期平面艺术系由弗拉基米尔·法沃尔斯基主导"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个系里同时教木刻和构成主义排版——学生自己选边站。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-kuprianov-ch20",
+   "title": "尼古拉·库普里亚诺夫（Nikolai Kuprianov, 1894—1933）",
+   "description": "Vkhutemas 平面艺术系教授，赞同构成主义的创新图形风格，引进一种更实用的排版和出版设计方法。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nikolai Kuprianov",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尼古拉·库普里亚诺夫（Nikolai Kuprianov, 1894—1933）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1933",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "Nikolai Kuprianov, 1894—1933"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；教授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "另一位教授尼古拉·库普里亚诺夫"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科高等艺术暨技术学院（平面艺术系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "早期平面艺术系由弗拉基米尔·法沃尔斯基主导"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列具体作品（仅记其引进的排版与出版设计方法）",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "并引进了一种更实用的排版和出版设计方法"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其方法影响了特林格特、普鲁萨科夫等毕业生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在此影响之下，几个平面艺术系的毕业生"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生平与著作",
+     "state": "not_found",
+     "scope": "生平与著作本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尼古拉·库普里亚诺夫（Nikolai Kuprianov, 1894—1933）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把\"排版\"从手艺改成了方法——这是一门课能留下的最深痕迹。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-telingater-ch20",
+   "title": "所罗门·特林格特（Solomon Telingater, 1903—1969）",
+   "description": "Vkhutemas 平面艺术系毕业生，受库普里亚诺夫影响，后成为著名书籍与海报设计师。1925至1927年间为印刷工业杂志《印刷生产》做设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Solomon Telingater",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "所罗门·特林格特（Solomon Telingater, 1903—1969）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "Solomon Telingater, 1903—1969"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师；海报设计师；杂志设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "后来成为著名书籍和海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "Vkhutemas 平面艺术系毕业，受库普里亚诺夫影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在此影响之下，几个平面艺术系的毕业生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "印刷工业杂志《印刷生产》的设计（1925—1927）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "1925年至1927年间，他为印刷工业杂志《印刷生产》（Pol"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被本章列为该系培养出的著名书籍与海报设计师之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "后来成为著名书籍和海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体书籍作品清单",
+     "state": "not_found",
+     "scope": "作品清单本章未展开",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "20世纪20年代另一位活跃的出版设计师是所罗门·特林格特"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个被写进\"毕业生\"名单的人，后来成了整个1920年代苏联出版设计的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-prusakov-ch20",
+   "title": "尼古拉·普鲁萨科夫（Nikolai Prusakov, 1900—1952）",
+   "description": "Vkhutemas 平面艺术系毕业生，受库普里亚诺夫影响，后成为著名书籍与海报设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nikolai Prusakov",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尼古拉·普鲁萨科夫（Nikolai Prusakov, 1900—1952）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1952",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "Nikolai Prusakov, 1900—1952"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "后来成为著名书籍和海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "Vkhutemas 平面艺术系毕业，受库普里亚诺夫影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在此影响之下，几个平面艺术系的毕业生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尼古拉·普鲁萨科夫（Nikolai Prusakov, 1900—1952）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅举名，未记其作品",
+     "state": "inferred",
+     "basis": "原文仅作并列点名",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "后来成为著名书籍和海报设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与特林格特同批毕业，同批被记入\"著名\"——作品本章一件没提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-vkhutemas-closure-ch20",
+   "title": "Vkhutemas 关闭与第一个五年计划的转向",
+   "description": "到1930年学校关闭时，苏联已进入第一个五年计划时期，其主要目标是发展大型工业企业，而不是学院设计师此前接受培训并准备进入的消费行业。此后学校几个系成为独立学院（如莫斯科图形学院），其余并入现有艺术机构。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "国家目标从消费行业转向大型工业企业，学院的培养方向随之失效",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "其主要目标是发展大型工业企业，而不是学院设计师们此前接受培训并准备进入的消费行业"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "关闭学校，把系拆分或并入既有机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "后来学校的几个系成为独立的学院"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "苏联政府（决策方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "到 1930 年学校关闭时，苏联进入了第一个五年计划时期"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "到 1930 年学校关闭时"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "第一个五年计划；大型工业企业；消费行业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "第一个五年计划时期"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "学院培养的是消费品与工业品设计师，而国家此时要求重工业产能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "而不是学院设计师们此前接受培训并准备进入的消费行业"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "机构命运取决于它在国家计划中的位置，而非其教育质量",
+     "state": "inferred",
+     "basis": "由关闭时点与计划目标重合推知",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "其主要目标是发展大型工业企业"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "系科分拆：莫斯科图形学院等独立学院；其余并入既有艺术机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "如莫斯科图形学院（Moscow Graphics Institute）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "苏联设计教育由此转入按工业部门设置的技术学院体系",
+     "state": "inferred",
+     "basis": "由系科分流的去向推知",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "其他系则并入了现有的艺术机构"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记关闭的具体法令与各系去向细目",
+     "state": "not_found",
+     "scope": "法令与去向细目本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "到 1930 年学校关闭时"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它不是被否定的，是被计划挪走了位置。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-pravda-textile-call-ch20",
+   "title": "1923 年《真理报》号召艺术家进入纺织厂",
+   "description": "十月革命后纺织工业因缺乏原材料而主要依赖廉价纤维。设计师反对革命前纺织品上的花卉图案，寻求更能代表新苏联国家的设计。1923年工业状况稳定后，共产党官方报纸《真理报》发表文章呼吁艺术家到纺织厂工作；斯捷潘诺娃与波波娃响应号召，在莫斯科国立第一纺织品印花厂成立设计车间。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以党报号召把先锋派艺术家直接派进工厂，取代旧的花卉图案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "共产党的官方报纸《真理报》（Pravda）发表了一篇文章呼吁艺术家们去纺织厂工作"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "反对革命前花卉图案，寻求更能代表新苏联国家的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "设计师们反对使用革命前纺织品上的花卉图案，并寻求一种更能代表新苏联国家的设计"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "《真理报》（号召方）；斯捷潘诺娃与波波娃（响应者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "1923年，随着工业状况稳定下来"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "真理报；花卉图案；纺织厂设计车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "呼吁艺术家们去纺织厂工作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "纺织业缺原材料，只能主要依赖廉价纤维",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "纺织工业由于缺乏原材料而不得不主要依赖廉价纤维"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "图案的更替被当作国家形象更替的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "寻求一种更能代表新苏联国家的设计"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "莫斯科国立第一纺织品印花厂的设计车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "两人在艺术文化学院已决定拒绝单纯绘画、要为工业服务，故对织物设计产生兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "她们当初在艺术文化学院决定拒绝单纯绘画而是要为工业服务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该文作者与该车间的规模",
+     "state": "not_found",
+     "scope": "文章作者与车间规模本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "发表了一篇文章呼吁艺术家们去纺织厂工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张党报的文章，把两个构成主义者送进了印花厂。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-textile-print-workshop-ch20",
+   "title": "莫斯科国立第一纺织品印花厂设计车间",
+   "description": "斯捷潘诺娃与波波娃响应1923年《真理报》号召，在莫斯科国立第一纺织品印花厂成立的设计车间。两人此前都参与过艺术文化学院关于构成主义的辩论。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "莫斯科国立第一纺织品印花厂设计车间（本章未给厂名原文）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1923 年（响应《真理报》号召之后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "1923年，随着工业状况稳定下来"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在莫斯科国立第一纺织品印花厂"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科国立第一纺织品印花厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "构成主义风格的印花织物图案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "斯捷潘诺娃和波波娃引进了一种全新的模式，这种模式源自构成主义者的实验设计和相应的材料处理方法"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "瓦尔瓦拉·斯捷潘诺娃；柳博芙·波波娃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记车间人数、产量与存续时间",
+     "state": "not_found",
+     "scope": "人数与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "成立了一个设计车间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个车间的成立，等于把艺术文化学院的辩论搬到了印花机旁边。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-stepanova-ch20",
+   "title": "瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）",
+   "description": "构成主义设计师，罗德琴科之妻，构成主义第一小组成员。1923年与波波娃在第一纺织品印花厂设设计车间，创作超过150种织物设计，其中约24种投产。同年在《现代服装——工作服》一文中从工业产品角度讨论服装设计：支持大规模生产取代手工缝制，反对把服装当装饰物，推广能实现特定功能的服装；设计工作服（生产服装）与休闲服（运动服装）两大类（彩图03）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Varvara Stepanova",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1958",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "Varvara Stepanova, 1894—1958"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "构成主义设计师；织物与服装设计师；舞台服装设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "斯捷潘诺娃创作出了超过150种设计，其中约24种投入生产"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科国立第一纺织品印花厂设计车间；莫斯科高等艺术暨技术学院（纺织系影响）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在莫斯科国立第一纺织品印花厂成立了一个设计车间"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "超过 150 种织物设计（约 24 种投产）；工作服与运动服两大类服装；《慷慨的乌龟》舞台服装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "斯捷潘诺娃创作出了超过150种设计，其中约24种投入生产"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《现代服装——工作服》（1923）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "罗德琴科（丈夫，构成主义第一小组同人）；波波娃（印花厂合作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "曾在 Vkhutemas 纺织系产生短暂影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尽管曾受到构成主义者瓦尔瓦拉·斯捷潘诺娃的短暂影响"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其服装主张被本章概括为\"以功能取代装饰\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她也反对将服装作为装饰物，推广能够实现特定功能的服装"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与纺织设计图样的具体样式",
+     "state": "not_found",
+     "scope": "图样样式本章无据",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "斯捷潘诺娃创作出了超过150种设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "150种图案，24种上了机器——设计师第一次知道自己的稿子有没有被印出来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-popova-ch20",
+   "title": "柳博芙·波波娃（Liubov Popova, 1889—1924）",
+   "description": "构成主义设计师，构成主义第一小组成员（据洛德的推测名单）。1923年与斯捷潘诺娃在第一纺织品印花厂设设计车间。她提出把两人的几何织物结合设计服装，设计类型更灵活多样，更注重线条的典雅与优美。此外为梅耶赫德导演的《慷慨的乌龟》作舞台布景设计（1922）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Liubov Popova",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "柳博芙·波波娃（Liubov Popova, 1889—1924）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1924",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "Liubov Popova, 1889—1924"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "构成主义设计师；织物与服装设计；舞台设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "波波娃还提出将她和斯捷潘诺娃的几何织物结合设计服装"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科国立第一纺织品印花厂设计车间；卡莫尼剧院与梅耶赫德剧院（舞台设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "图 20.12: 柳博芙·波波娃，《慷慨的乌龟》，舞台布景图片，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与斯捷潘诺娃合作的几何织物；《慷慨的乌龟》舞台布景（1922）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "而且她的设计在类型上更灵活多样，更加注重线条的典雅和优美"
+      },
+      {
+       "block": "S0113",
+       "quote": "柳博芙·波波娃，《慷慨的乌龟》，舞台布景图片，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "斯捷潘诺娃（印花厂合作者）；梅耶赫德（舞台设计合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "波波娃还提出将她和斯捷潘诺娃的几何织物结合设计服装"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其设计被本章评为\"类型更灵活多样\"、重线条典雅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "更加注重线条的典雅和优美"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与绘画作品",
+     "state": "not_found",
+     "scope": "师承与绘画本章无据",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "柳博芙·波波娃（Liubov Popova, 1889—1924）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她把几何图案穿在人身上，也把几何结构搭在舞台上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-lamanova-ch20",
+   "title": "纳德日达·拉玛诺娃（Nedezda Lamanova, 1861—1941）",
+   "description": "革命前即拥有自己服装店的著名设计师。1918年成立\"当代服装作坊\"，接受为工人阶级制造实用美观服装的挑战：尽管用的是染色粗糙、颜色暗沉的单薄面料，仍设计出裁剪精良、线条简洁、简单易造且成本低廉的服装。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nedezda Lamanova",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "（Nedezda Lamanova, 1861—1941）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1861—1941",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "Nedezda Lamanova, 1861—1941"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "服装设计师；作坊创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "在革命前就已经是拥有自己服装店的著名设计师了"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "\"当代服装作坊\"（1918 年创办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "她在1918年成立了“当代服装作坊”（Workshop on Contemporary Dress）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为工人阶级设计的实用服装：裁剪精良、线条简洁、易造、低成本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "她还是设计出了裁剪精良、线条简洁的服装，并且简单易造、成本低廉"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章以其在劣质面料条件下仍达成设计质量作为评价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "尽管她用的是染色粗糙、颜色暗沉的单薄面料"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与具体服装样式",
+     "state": "not_found",
+     "scope": "师承与样式本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "在革命前就已经是拥有自己服装店的著名设计师了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "别人用构成主义做衣服，她用最差的面料做出最合身的裁剪。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-workshop-contemporary-dress-ch20",
+   "title": "\"当代服装作坊\"（Workshop on Contemporary Dress）",
+   "description": "拉玛诺娃于1918年成立的服装设计作坊，目标是为工人阶级制造实用而美观的服装；在染色粗糙、颜色暗沉的单薄面料条件下，设计出裁剪精良、线条简洁、易造且成本低廉的服装。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "\"当代服装作坊\"（Workshop on Contemporary Dress）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "她在1918年成立了“当代服装作坊”（Workshop on Contemporary Dress）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "她在1918年成立了“当代服装作坊”"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "纳德日达·拉玛诺娃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "她在1918年成立了"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "面向工人阶级的实用服装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "当时要为工人阶级制造实用美观的服装"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "本章未记产量",
+     "state": "not_found",
+     "scope": "产量本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "“当代服装作坊”（Workshop on Contemporary Dress）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "纳德日达·拉玛诺娃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "（Nedezda Lamanova, 1861—1941）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记作坊地点、人数与存续时间",
+     "state": "not_found",
+     "scope": "地点与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "她在1918年成立了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "革命后第一批\"为人民做衣服\"的机构，主持人是旧制度里的名店老板。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-present-day-dress-ch20",
+   "title": "斯捷潘诺娃《现代服装——工作服》，1923 年",
+   "description": "斯捷潘诺娃1923年发表的文章，从工业产品的角度讨论服装设计：支持用大规模生产代替手工缝制，反对把服装作为装饰物，推广能够实现特定功能的服装。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Present Day Dress—Production Clothing",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "《现代服装——工作服》（Present Day Dress—Production Clothing）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "journal（文章，非独立出版物）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "瓦尔瓦拉·斯捷潘诺娃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "斯捷潘诺娃从工业产品的角度讨论了服装设计"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "在1923年发表的一篇题为"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记发表刊物）",
+     "state": "not_found",
+     "scope": "发表刊物本章无据",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以工业产品视角论服装：量产取代手工、反对装饰、主张功能化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她不仅支持用大规模生产代替手工缝制服装，而且她也反对将服装作为装饰物"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "功能主义：服装应按特定功能设计，不作装饰物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "推广能够实现特定功能的服装"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "设计界与纺织服装业界",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "斯捷潘诺娃从工业产品的角度讨论了服装设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记发表刊物名与篇幅",
+     "state": "not_found",
+     "scope": "刊物名与篇幅本章无据",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一篇把衣服定义成\"工业产品\"的文章——这是现代服装设计的起点之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-production-and-sportswear-ch20",
+   "title": "斯捷潘诺娃的两类服装：工作服与运动服",
+   "description": "斯捷潘诺娃把服装分为两大类：工作服（生产服装）与休闲服（运动服装）（彩图03）。这一分类以使用场景与功能为依据，而非以时尚或装饰为依据。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以功能场景（生产／运动）二分服装，取代以装饰与场合分类",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）（彩图03）"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "工作服＝生产服装；休闲服＝运动服装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "工作服（生产服装）和休闲服（运动服装）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "瓦尔瓦拉·斯捷潘诺娃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她设计了两大类服装"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1923 年（《现代服装——工作服》发表之年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "工作服；生产服装；休闲服；运动服装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "工作服（生产服装）和休闲服（运动服装）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "大规模生产取代手工缝制，服装须按批量生产的逻辑分类",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她不仅支持用大规模生产代替手工缝制服装"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "分类依据是\"实现特定功能\"，而非装饰或身份",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "推广能够实现特定功能的服装"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "生产服装与运动服装两大系列（彩图03）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她设计了两大类服装"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此后苏联的功能服装设计沿此二分展开（本章未记后续）",
+     "state": "inferred",
+     "basis": "由分类的持久性推知，本章未记后续",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "推广能够实现特定功能的服装"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两类服装的具体款式与用料",
+     "state": "not_found",
+     "scope": "款式与用料本章无据",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把衣服分成\"上班穿\"和\"运动穿\"，看似简单，其实是把时装的分类法废掉了。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-textile-revolutionary-icons-ch20",
+   "title": "苏联纺织品图案的\"革命图标\"主流",
+   "description": "除斯捷潘诺娃与波波娃的几何纺织品外，许多 Vkhutemas 毕业的纺织设计师倾向使用重复图案，抽象或写实程度各不相同。在20世纪二三十年代，苏联纺织品设计的主流趋势是创造现代性的革命图标，例如飞机、汽车、工厂工人、机器零件或红军士兵。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "重复图案＋革命图标成为 20 世纪二三十年代苏联纺织品的主流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "在20世纪二三十年代，苏联纺织品设计的主流趋势是创造现代性的革命图标"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以飞机、汽车、工厂工人、机器零件、红军士兵作图案母题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "例如飞机汽车、工厂工人、机器零件或红军士兵"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "Vkhutemas 毕业的纺织设计师群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "许多从莫斯科高等艺术暨技术学院毕业的纺织设计师倾向于使用重复图案"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "20 世纪二三十年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "在20世纪二三十年代"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "重复图案；革命图标；现代性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "主流趋势是创造现代性的革命图标"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "几何图案之外，还需要可直接识读的政治内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "然而这些图案在抽象或写实的程度上各不相同"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "图案的现代性由母题（机器、工厂、红军）而非形式语言定义",
+     "state": "inferred",
+     "basis": "由母题清单推知判断标准",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "创造现代性的革命图标"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "印花布上的飞机、汽车、工人、机器零件、红军士兵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "例如飞机汽车、工厂工人、机器零件或红军士兵"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记这种图标化对织物使用者的实际影响",
+     "state": "not_found",
+     "scope": "接受效果本章无据",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "主流趋势是创造现代性的革命图标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各厂印量与图案存留",
+     "state": "not_found",
+     "scope": "印量与存留本章无据",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "许多从莫斯科高等艺术暨技术学院毕业的纺织设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布上印飞机和拖拉机——穿衣也成了一种政治表态。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mayakovskaya-ch20",
+   "title": "柳德米拉·马雅科夫斯卡娅（Ludmilla Mayakovskaya, 1884—1963）",
+   "description": "纺织设计师，诗人弗拉基米尔·马雅科夫斯基的姐姐。革命前在斯特罗加诺夫应用艺术学院研究纺织品设计，随后在丝绸工厂工作、学习喷绘技术。20世纪20年代风格灵感来自构成主义几何形式，但设计也表现花朵或闪电，以及充满光与能量爆发感的抽象图案。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ludmilla Mayakovskaya",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "柳德米拉·马雅科夫斯基亚（Ludmilla Mayakovskaya, 1884—1963）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "Ludmilla Mayakovskaya, 1884—1963"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "纺织设计师；丝绸厂喷绘技师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "革命前马雅科夫斯基亚在斯特罗加诺夫应用艺术学院研究纺织品设计"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "斯特罗加诺夫应用艺术学院（纺织品设计）；丝绸工厂学习喷绘技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "随后在丝绸工厂工作，学习喷绘技术"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "花朵、闪电与能量爆发感的抽象图案织物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "她的设计也会表现花朵或闪电以及充满光和能量爆发感的抽象图案"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "诗人弗拉基米尔·马雅科夫斯基（弟弟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "她是诗人弗拉基米尔·马雅科夫斯基的姐姐"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章将其列为偏爱抽象图案的设计师代表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "偏爱抽象的设计师中有柳德米拉·马雅科夫斯基亚"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体任职厂与作品数量",
+     "state": "not_found",
+     "scope": "任职与作品数本章无据",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "随后在丝绸工厂工作，学习喷绘技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是诗人的姐姐，也是把构成主义变成花与闪电的那个人。",
+   "questions": ""
+  }
+ ]
+}

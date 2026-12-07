@@ -1,0 +1,1623 @@
+{
+ "doc_id": "2026-design-history-ch11-exhibition-europe",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "context",
+   "id": "person-napoleon-iii-ch11",
+   "title": "拿破仑三世",
+   "description": "法国第二共和国皇帝，推动法国工业扩张、公共建设与1855年世界博览会。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Napoléon III",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "1852年，拿破仑三世被正式宣布为第二共和国皇帝"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "法国皇帝；工业与公共建设的推动者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "他大力推动公共建设，支持铁路建设，鼓励创建能够为企业家、受支持的发明家提供贷款的机构，并监督现代巴黎的重建工作。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1855年法国第一次世界博览会；巴黎现代化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "法国1855年组织了该国的第一次世界博览会"
+      },
+      {
+       "block": "S0013",
+       "quote": "与此同时，拿破仑三世开始了激进的巴黎城现代化"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其工业与展览政策，不记全部政治史",
+     "state": "inferred",
+     "basis": "来源只作政策背景",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "皇帝想要使法国成为强大的工业力量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他视为法国工业与展览政策的中心推动者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-paris-1855-exposition-ch11",
+   "title": "1855年巴黎世界博览会",
+   "description": "法国第一次世界博览会，皇帝支持展览具有艺术特色并宣示法国作为文明力量。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世界博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "法国1855年组织了该国的第一次世界博览会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1855年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "法国1855年组织了该国的第一次世界博览会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以法国与巴黎语境叙述",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "法国1855年组织了该国的第一次世界博览会"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "拿破仑三世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "在拿破仑三世的指导下"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "皇帝支持展览具有艺术特色，展览宣示法国作为一种文明力量的强烈意识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "皇帝支持展览具有艺术特色，并且展览宣示着法国作为一种文明力量的强烈意识。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "展览推动了拉贝德对应用艺术与工业联合问题的著述",
+     "state": "inferred",
+     "basis": "来源按时间先后叙述",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "1856年，在展览之后，里奥·德·拉贝德"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该展览的定位与后续著述，不记全部展品",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "它与水晶宫展览不同"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其不同于水晶宫展览，具有艺术特色与文明宣示。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-de-lunion-ch11",
+   "title": "《关于艺术与产业的联合》",
+   "description": "拉贝德1856年出版的著作，探讨应用艺术对产业发展的贡献并提出改进法国装饰艺术的措施。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "在一部不朽著作"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "里奥·德·拉贝德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "里奥·德·拉贝德（Léon de Laborde），一位水晶宫展览批评家"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1856年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "1856年，在展览之后"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "探讨应用艺术对于产业发展的贡献，抱怨法国装饰艺术与工业生产的隔离并提出改进措施",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "在一部不朽著作《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）中探讨了应用艺术对于产业发展的贡献，在书中，他抱怨法国装饰艺术与工业生产的隔离，并提出很多改进措施以挽救这种状况。"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "其工业美学以材料的诚实和与英国普金、科尔相似的言论为基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "拉贝德所拥护的工业美学是以材料的诚实和那些与英国的普金和科尔的言论极为相似的事实为基础。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记书名、作者、年份与主张，不逐条复述全部改革建议",
+     "state": "inferred",
+     "basis": "来源列举部分建议",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "在他的书中，对在校儿童的制图教育"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它视为法国国家设计政策的理论文本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-laborde-ch11",
+   "title": "里奥·德·拉贝德",
+   "description": "水晶宫展览批评家，主张法国政府干预应用艺术教育、博物馆与城市设计。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Léon de Laborde",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "里奥·德·拉贝德（Léon de Laborde）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "水晶宫展览批评家；应用艺术改革倡导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "一位水晶宫展览批评家"
+      },
+      {
+       "block": "S0013",
+       "quote": "因此只被看作是这项国家设计政策的提出者和倡导者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《关于艺术与产业的联合》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "在一部不朽著作《关于艺术与产业的联合》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设计政策主张，不记全部政治活动",
+     "state": "inferred",
+     "basis": "来源只作立场说明",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "拉贝德期待拿破仑三世挽救应用艺术的处境"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调他期待政府挽救法国应用艺术。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-laborde-state-design-policy-ch11",
+   "title": "拉贝德的国家设计政策",
+   "description": "来源所述以政府主导制图教育、工作室培训、应用艺术学校、博物馆与示范工厂的法国设计改革方案。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在法国，工业发展是政府的事情，拉贝德期待拿破仑三世挽救应用艺术的处境",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "然而，在法国，工业发展是政府的事情，拉贝德期待拿破仑三世挽救应用艺术的处境。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "里奥·德·拉贝德",
+     "state": "inferred",
+     "basis": "来源以书中主张为据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "在他的书中，对在校儿童的制图教育"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在校儿童的制图教育、年轻人的工作室培训、能够服务于多达24,000名学生的大量应用艺术高级学校、出版物、剧院与露天展示、城市设计项目和机器示范性工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "对在校儿童的制图教育、年轻人的工作室培训和能够服务于多达24,000名学生的大量应用艺术高级学校的开办予以着重强调。"
+      },
+      {
+       "block": "S0009",
+       "quote": "他还要求政府通过发行出版物、发展剧院与露天展示，并开展一项雄心勃勃的城市设计项目"
+      },
+      {
+       "block": "S0012",
+       "quote": "最后，为激励民族产品，他要求政府开办机器的示范性工厂。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源列举的政策主张，不把它们写成已全部实施",
+     "state": "inferred",
+     "basis": "来源只作成效限定",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "他没有像柯尔贝尔那样接近权力，因此只被看作是这项国家设计政策的提出者和倡导者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他的主张与英国政府与产业互补模式相对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "context",
+   "id": "person-haussmann-ch11",
+   "title": "乔治－欧仁·奥斯曼",
+   "description": "负责拿破仑三世时期巴黎激进现代化的官员，以加尼叶歌剧院为标志建设现代都市。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Baron George-Eugène Hausmann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "巴恩·乔治－欧仁·奥斯曼（Baron George-Eugène Hausmann, 1809—1891年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1809—1891年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "巴恩·乔治－欧仁·奥斯曼（Baron George-Eugène Hausmann, 1809—1891年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "巴黎现代化负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "由巴恩·乔治－欧仁·奥斯曼（Baron George-Eugène Hausmann, 1809—1891年）负责"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴黎林荫大道系统；查尔斯·加尼叶歌剧院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这位官员以查尔斯·加尼叶歌剧院（Charles Garnier's Opera）为标志建筑建立起了一座现代化都市。"
+      },
+      {
+       "block": "S0013",
+       "quote": "引进了一套有着可以关闭干线以阻止民间骚乱的宽阔林荫大道系统。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其巴黎改造与设计史相关部分，不记全部市政工程",
+     "state": "inferred",
+     "basis": "来源只作社会后果说明",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "奥斯曼将各社会阶层隔离成不同的居住区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把巴黎改造列为法国现代化的重要部分。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-paris-modernization-ch11",
+   "title": "巴黎现代化与阶级分区",
+   "description": "来源所述奥斯曼主持的巴黎改造：以歌剧院为标志、以宽阔林荫大道和居住分区重构城市。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "拿破仑三世开始了激进的巴黎城现代化，由奥斯曼负责",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "与此同时，拿破仑三世开始了激进的巴黎城现代化，由巴恩·乔治－欧仁·奥斯曼"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "以查尔斯·加尼叶歌剧院为标志建筑；将各社会阶层隔离成不同居住区；引进可关闭干线以阻止民间骚乱的宽阔林荫大道系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "这位官员以查尔斯·加尼叶歌剧院（Charles Garnier's Opera）为标志建筑建立起了一座现代化都市。"
+      },
+      {
+       "block": "S0013",
+       "quote": "奥斯曼将各社会阶层隔离成不同的居住区，引进了一套有着可以关闭干线以阻止民间骚乱的宽阔林荫大道系统。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述城市改造手段，不扩展到全部城市规划史",
+     "state": "inferred",
+     "basis": "来源另段叙述展览",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "与此同时，拿破仑三世开始了激进的巴黎城现代化"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与1855年博览会并列为法国现代化进程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-bon-marche-ch11",
+   "title": "蓬马歇百货公司",
+   "description": "巴黎零售业革命中的百货公司，以钢铁和玻璃构建现代室内并举办文化活动吸引消费者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "蓬马歇（Bon Marché）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "百货商店或大型百货商场如蓬马歇（Bon Marché）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "百货零售；举办音乐会与展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "为将消费者吸引进店里，他们举办音乐会、展览及其他活动。"
+      },
+      {
+       "block": "S0014",
+       "quote": "它们通过起到商品汇集节点的作用而促成了中产阶级生活方式的形成。"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "路易斯－查尔斯·布洛瓦；古斯塔夫·埃菲尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "由著名建筑师路易斯－查尔斯·布洛瓦（Louis-Charles Boileau, 1837—1914年）与后来的埃菲尔铁塔工程师古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）合作设计的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该店在建筑与文化商业上的角色，不记全部经营史",
+     "state": "inferred",
+     "basis": "来源只作总体评价",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些商店引领了文化与商业的融合"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以蓬马歇说明巴黎零售业革命与文化商业融合。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "shop",
+   "role": "context",
+   "id": "building-bon-marche-interior-ch11",
+   "title": "蓬马歇室内",
+   "description": "由布洛瓦与埃菲尔合作设计的百货公司室内，用钢铁和玻璃构成现代化空间。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "百货公司室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "用钢铁和玻璃构建起现代化室内的蓬马歇"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以巴黎百货为语境",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "巴黎经历了零售业的革命"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯－查尔斯·布洛瓦；古斯塔夫·埃菲尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "由著名建筑师路易斯－查尔斯·布洛瓦（Louis-Charles Boileau, 1837—1914年）与后来的埃菲尔铁塔工程师古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）合作设计的。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢铁；玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "用钢铁和玻璃构建起现代化室内的蓬马歇"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记室内结构与设计者，不记店铺全部陈设",
+     "state": "inferred",
+     "basis": "来源另作商业说明",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这些商店引领了文化与商业的融合"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以钢铁玻璃室内说明百货公司的现代化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-paris-1867-exposition-ch11",
+   "title": "1867年巴黎世界博览会",
+   "description": "法国1867年世界博览会，以廉价住房、家具和厨房用具等设计突出劳动阶级需求。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世界博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在 1867 年的世界博览会中"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1867年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在 1867 年的世界博览会中"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以法国展览系列为语境",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "伴随着 1855 年的世界博览会，直到 19 世纪末，法国又组织了一系列其他展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展览上有针对廉价的住房、家具和厨房用具、工具、衣服和书籍的新设计；一些示范性房屋被建起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "展览上有针对廉价的住房、家具和厨房用具、工具、衣服和书籍的新设计。"
+      },
+      {
+       "block": "S0015",
+       "quote": "一些示范性房屋被建起来"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "500家法国及一些其他国家公司的廉价商品展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "500家法国及一些其他国家公司的廉价商品的展示无疑凸显了廉价商品市场的重要性。"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "格林哈尔希指出，1867年之后的每一次法国展览都包含廉价设计展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "格林哈尔希指出，1867年之后的每一次法国展览都包含廉价设计展示"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记廉价设计展示及其评价，不记全部展馆",
+     "state": "inferred",
+     "basis": "来源只作限定",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "尽管这可能很容易就表现为屈尊俯就"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称它把焦点从风格质疑转向设计的社会目的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-cheap-design-social-purpose-ch11",
+   "title": "廉价设计与设计的社会目的",
+   "description": "来源引格林哈尔希所述，1867年巴黎展览对劳动阶级设计的强调把焦点从风格转向社会目的。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展览中对于为劳动阶级而设计的强调将焦点从对风格的质疑转向了设计的社会目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的，展览中对于为劳动阶级而设计的强调将焦点从对风格的质疑转向了设计的社会目的。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "保罗·格林哈尔希",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1867年之后的每一次法国展览都包含廉价设计展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "1867年之后的每一次法国展览都包含廉价设计展示"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "英国官方报告提及廉价产品展示，清楚表明英国将不得不改善廉价商品质量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "但在关于展览会的英国官方报告中对于廉价产品展示的提及清楚表明，英国将不得不改善其廉价商品的质量"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述展览评价，不写成普遍设计理论",
+     "state": "inferred",
+     "basis": "来源只作限定",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "尽管这可能很容易就表现为屈尊俯就"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它解释法国展览设计焦点的转向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-napoleon-iii-revival-furniture-ch11",
+   "title": "拿破仑三世的怀旧家具趣味",
+   "description": "来源所述皇帝与中产阶级对路易十五、路易十六样式家具的回溯，兼及东方奢侈品意象。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "拿破仑三世支持巴黎现代化，但他对家具的品位无疑是怀旧的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "拿破仑三世支持巴黎的现代化，但他对家具的品位无疑是怀旧的。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "让首席家具师复制路易十五和路易十六时期的家具；中产阶级选择参考过往样式但满足现代舒适标准的家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他让首席家具师复制路易十五和路易十六时期的家具，这得到了他的妻子欧仁皇后的支持。"
+      },
+      {
+       "block": "S0016",
+       "quote": "中产阶级支持这种回溯，倾向于选择参考过往样式但又满足现代舒适标准的家具。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "普兰当百货公司1880年左右产品目录中的长榻和脚凳以前面的昂贵木雕、镀金和流苏象征社会稳定与巴黎上流社会富足",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "以普兰当（Printemps）百货公司1880年左右产品目录中的长榻和脚凳为例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述趣味与目录实例，不推及全部法国家具",
+     "state": "inferred",
+     "basis": "来源只作补充",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这些参考不仅来自过去的法国，也包括奇幻的东方奢侈品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以皇帝与中产阶级的共同趣味解释历史主义家具流行。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-paris-1878-exposition-ch11",
+   "title": "1878年巴黎世界博览会",
+   "description": "第三共和国为恢复民族骄傲策划的世界展览，展示建筑、装饰艺术、美术和机器画廊。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世界博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "第三共和国的领导人策划了另一场将于1878年举办的世界展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1878年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "将于1878年举办的世界展览"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以巴黎为展览语境",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "法国在与普鲁士的艰苦战争中战败，巴黎已经在1871年经历了血腥的工人阶级“公社”的暴动"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "第三共和国试图修复法国世界重要性断言所受的伤害",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "为修复这些事件形成的关于法国对于世界的重要性的断言所造成的伤害"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "建筑、装饰艺术以及美术品被展示出来；巨大的用铁和玻璃构成的“机器画廊”展示蒸汽机、发电机和第一个水力电梯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "当时，建筑、装饰艺术以及美术品被展示出来，以此试图恢复法国民族的骄傲。"
+      },
+      {
+       "block": "S0017",
+       "quote": "在展览中同样有特色的是巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "展览显示法国工程技术发展，但技术与装饰的隔离仍然严重",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "自1789年的法国大革命以来，法国工程技术已经有了大幅度的发展，但技术与装饰的隔离在法国仍然很严重"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展览的定位、展陈与评价，不列全部展品",
+     "state": "inferred",
+     "basis": "来源只作结构性说明",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "它缺少一群能够为中产阶级市场生产一系列经过深度设计的产品的精明企业家。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以1878年展览说明法国技术进展与装饰艺术脱节并存。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "building-galerie-des-machines-1878-ch11",
+   "title": "1878年机器画廊",
+   "description": "1878年巴黎世界博览会上以铁和玻璃构成的巨大机器画廊，设有蒸汽机、发电机和水力电梯。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以巴黎展览为语境",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "第三共和国的领导人策划了另一场将于1878年举办的世界展览"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁；玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "蒸汽机、发电机和第一个水力电梯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "它有着看起来无数排的蒸汽机、发电机，以及第一个水力电梯。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记机器画廊的材料与展陈，不混同后期同名机械馆",
+     "state": "inferred",
+     "basis": "来源另以同名馆记后期建筑",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以机器画廊说明1878年展览的工程技术展示。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "building-eiffel-tower-ch11",
+   "title": "埃菲尔铁塔",
+   "description": "1889年巴黎博览会的高耸铁塔，由15,000个铁制构件现场组装，高984英尺。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "埃菲尔铁塔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "博览会建筑",
+     "state": "inferred",
+     "basis": "来源以博览会建筑物叙述",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在为庆祝法国大革命一百周年而举办的1889年博览会上"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "俯瞰巴黎这个极其现代的大都市"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大-古斯塔夫·埃菲尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "由15,000个铁制构件构成的984英尺高铁塔，在现场组装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "由15,000个铁制构件构成的984英尺高的埃菲尔铁塔是在现场被组装起来。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁制构件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "由15,000个铁制构件构成"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "984英尺高",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "984英尺高的埃菲尔铁塔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述设计者、结构、尺度与象征，不记后续保养史",
+     "state": "inferred",
+     "basis": "来源只作记录说明",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它作为世界最高建筑的记录保持了40年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其象征技术无限可能与法国对未来技术成就的期许。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "context",
+   "id": "building-galerie-des-machines-1889-ch11",
+   "title": "1889年机械馆",
+   "description": "由费尔南德·杜特与维克多·康泰明合作设计的1889年博览会巨大机械馆。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "巨大的机械馆（Galerie des Machines）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以巴黎博览会为语境",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在为庆祝法国大革命一百周年而举办的1889年博览会上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "费尔南德·杜特；维克多·康泰明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年）和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计者与展馆身份，不混同前期同名机器画廊",
+     "state": "inferred",
+     "basis": "来源另记前期展馆",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "巨大的机械馆（Galerie des Machines）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源将其与埃菲尔铁塔并列为1889年博览会的象征性建筑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-paris-1889-exposition-ch11",
+   "title": "1889年巴黎世界博览会",
+   "description": "为庆祝法国大革命一百周年举办的博览会，以埃菲尔铁塔和机械馆展示法国技术实力。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世界博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在为庆祝法国大革命一百周年而举办的1889年博览会上"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1889年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "在为庆祝法国大革命一百周年而举办的1889年博览会上"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源以巴黎博览会为语境",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "俯瞰巴黎这个极其现代的大都市"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展示埃菲尔构想的高耸铁塔和杜特与康泰明设计的巨大机械馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "尤其是两个象征性建筑物：一是由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "埃菲尔铁塔与机械馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "二是由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年）和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计的巨大的机械馆（Galerie des Machines）。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "法国在技术上日益增长的实力比1878年时更为提升",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "法国在技术上日益增长的实力比1878年时更为提升"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两座象征建筑与总体评价，不列全部展项",
+     "state": "inferred",
+     "basis": "来源另记建筑记录",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "它作为世界最高建筑的记录保持了40年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以1889年博览会说明法国工程技术实力的提升。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-schneider-ch11",
+   "title": "施耐德公司",
+   "description": "由阿道夫与欧仁·施耐德兄弟1836年成立的法国龙头企业，以多样化产品与系统化生产组织著称。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "施耐德公司（Schneider et Cie）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "施耐德公司（Schneider et Cie）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1836年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "阿道夫·施耐德；欧仁·施耐德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "由阿道夫（Adolphe）和欧仁·施耐德（Eugène Schneider）兄弟于1836年成立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "蒸汽机车和铁轨；蒸汽船；桥梁；军备；加农炮；科里斯蒸汽机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "开始生产蒸汽机车和铁轨方面的产品。"
+      },
+      {
+       "block": "S0026",
+       "quote": "到1858年，施耐德公司也因其桥梁设计以及它的蒸汽船、火车车皮和其他铁路设备而知名"
+      },
+      {
+       "block": "S0028",
+       "quote": "施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记公司组织、产品线与示范意义，不记全部财务史",
+     "state": "inferred",
+     "basis": "来源只作组织说明",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "公司管理非常高效，将不断涌现的新产品合并为千变万化的组织结构"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其系统化控制方法具有重要示范意义。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "quality_control",
+   "role": "context",
+   "id": "procedure-schneider-standardization-ch11",
+   "title": "施耐德的生产标准化",
+   "description": "来源所述施耐德公司通过实验室监督质量、追随美国做法标准化生产工序的做法。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "监督产品质量并标准化生产工序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "创办了监督公司现有产品质量以及考证工程师对新产品所提出的建议的实验室"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "为客户确保稳定的产品质量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "从而为施耐德的客户确保稳定的产品质量"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "现有产品质量；工程师对新产品所提出的建议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "监督公司现有产品质量以及考证工程师对新产品所提出的建议"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "约1850年创办实验室；监督现有产品质量；考证工程师的新产品建议；追随美国做法将生产工序标准化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "1850年，他创办了监督公司现有产品质量以及考证工程师对新产品所提出的建议的实验室。"
+      },
+      {
+       "block": "S0025",
+       "quote": "实验室的一个主要目的是追随美国的做法，将生产工序标准化"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "稳定的产品质量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "从而为施耐德的客户确保稳定的产品质量"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述实验室与标准化做法，不推及全部工艺流程",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "欧仁·施耐德在公司初期阶段领导着该公司，非常注重质量"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以标准化说明施耐德对质量的重视。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-french-art-industry-divide-ch11",
+   "title": "法国工程学与装饰艺术的分隔",
+   "description": "来源所述法国工程教育与装饰艺术分离，使制造商难以融合二者，直到德国1907年成立德意志制造联盟。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工程学和装饰艺术两者在法国如此明显的区别使其对于制造商而言难以将二者融合起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "工程学和装饰艺术两者在法国如此明显的区别使其对于制造商而言难以将二者融合起来。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "施耐德公司设计军事装备产品系统时，法国工匠继续因手工艺品受到欢迎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在施耐德公司在设计军事装备产品系统时，法国工匠继续因为他们的手工艺品而受到欢迎"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "德国人在1907年为了这一目的成立德意志制造联盟，从应用艺术和制造文化更紧密关系中获益",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "最后，是德国人在1907年为了这一目的而成立了德意志制造联盟（Deutscher Werkbund）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述法德对比，不写成两国全部设计史",
+     "state": "inferred",
+     "basis": "来源只作前史",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "里奥·德·拉贝德（Léon de Laborde）曾竭力主张将装饰艺术与技术艺术更为紧密地联合起来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以此解释法国国家设计政策未能充分弥合技术与装饰。",
+   "questions": ""
+  }
+ ]
+}

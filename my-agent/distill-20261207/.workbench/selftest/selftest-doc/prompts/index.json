@@ -1,0 +1,33 @@
+{
+  "doc_id": "selftest-doc",
+  "registry": {
+    "version": "0.3.0",
+    "digest": "8fee01c54f2f"
+  },
+  "batches": [
+    {
+      "batch": "batch-01",
+      "blocks": [
+        "S0001",
+        "S0002",
+        "S0003",
+        "S0004",
+        "S0005",
+        "S0006",
+        "S0007",
+        "S0008",
+        "S0009",
+        "S0010"
+      ],
+      "chars": 13348
+    },
+    {
+      "batch": "batch-02",
+      "blocks": [
+        "S0011",
+        "S0012"
+      ],
+      "chars": 12548
+    }
+  ]
+}

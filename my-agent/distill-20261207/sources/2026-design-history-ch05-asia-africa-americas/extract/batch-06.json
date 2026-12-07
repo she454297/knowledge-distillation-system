@@ -1,0 +1,386 @@
+{
+ "doc_id": "2026-design-history-ch05-asia-africa-americas",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-kanji-to-kana-ch05",
+   "title": "汉字与假名的分化",
+   "description": "10世纪初日本因唐亡动乱切断与中国的联系，本土文化萌发；此前以汉字书写日语，9世纪在简化汉字基础上创制平假名与片假名两个音节表。平假名源自中国草书，最初在女性间流行而称\"女手\"，楷书称\"男手\"。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "9世纪在简化汉字基础上创制平假名与片假名两个音节表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在9世纪，在简化汉字的基础上，他们又创建了两个音节表——平假名和片假名，用此来代表语音。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "平假名来源于中国书法的草书，最初在女性间流行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "平假名文字来源于中国书法的草书。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "汉字加假名的混合书写最终成为书面日语标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "最终，一种由数千个中文汉字加假名组合而成的混合书写方式成为书面日语的标准。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在9世纪，在简化汉字的基础上，他们又创建了两个音节表——平假名和片假名，用此来代表语音。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "文字系统的性别分工是设计史中少见的、由使用者群体塑造的案例。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-tale-of-genji-ch05",
+   "title": "《源氏物语》",
+   "description": "藤原紫式部所著长篇小说，平安时代女性文学代表；最初为手绘插图的画卷，早期流通副本亦手工完成，直到17世纪才以雕版批量印刷。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "长篇小说（绘卷抄本形态）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "藤原紫式部的长篇小说《源氏物语》（The Tale of Genji），以及清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记载体材料",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "最初两本书都是手绘插图的画卷。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "平安时代成书，17世纪始有雕版印本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "它们第一次作为流通的副本也由手工完成，直到17世纪的时候才用雕版批量印刷。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "藤原紫式部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "藤原紫式部的长篇小说《源氏物语》（The Tale of Genji），以及清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该作品及其绘卷抄本形态，不含后世版本谱系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "它们第一次作为流通的副本也由手工完成，直到17世纪的时候才用雕版批量印刷。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其文本形态与复制方式，不涉文学内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "在平安时代，女性创作了经久不衰的文学。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "长篇叙事在抄本时代以绘卷形式流通，复制方式决定其物质形态。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-pillow-book-ch05",
+   "title": "《枕草子》",
+   "description": "清少纳言所著宫廷生活回忆录，平安时代女性文学代表；初为手绘插图画卷，早期副本手工完成，17世纪才雕版印刷。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "宫廷生活随笔（绘卷抄本形态）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "藤原紫式部的长篇小说《源氏物语》（The Tale of Genji），以及清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记载体材料",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "最初两本书都是手绘插图的画卷。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "平安时代成书，17世纪始有雕版印本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "它们第一次作为流通的副本也由手工完成，直到17世纪的时候才用雕版批量印刷。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "清少纳言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "藤原紫式部的长篇小说《源氏物语》（The Tale of Genji），以及清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该作品及绘卷抄本形态，不含后世刊本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "它们第一次作为流通的副本也由手工完成，直到17世纪的时候才用雕版批量印刷。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其形态与复制方式，不涉文本内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "藤原紫式部的长篇小说《源氏物语》（The Tale of Genji），以及清少纳言（Sei Shonagon）的宫廷生活回忆录《枕草子》（The Pillow Book）都是突出的代表。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与《源氏物语》共同证明女性写作是假名文字的主要使用场景。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-ono-michikaze-ch05",
+   "title": "小野道风",
+   "description": "日本政府官员、诗人、书法家，894—966年在世，日本新书法风格创始人，受王羲之行书影响而在严整结构中增添自由运动感。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "小野道风（Ono Michikaze）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "小野道风（Ono Michikaze, 894—966年）是一位政府官员，也是一个诗人和书法家，他是这种新书法风格的创始人。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "政府官员、诗人、书法家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "小野道风（Ono Michikaze, 894—966年）是一位政府官员，也是一个诗人和书法家，他是这种新书法风格的创始人。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "日本新书法风格的开创之作，本章未列具体作品名",
+     "state": "not_found",
+     "scope": "本章该段",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "小野道风（Ono Michikaze, 894—966年）是一位政府官员，也是一个诗人和书法家，他是这种新书法风格的创始人。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "894—966年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "小野道风（Ono Michikaze, 894—966年）是一位政府官员，也是一个诗人和书法家，他是这种新书法风格的创始人。"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "受4世纪中国行书大家王羲之影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "他的作品受到4世纪中国行书大家王羲之（年代不详）的一些影响。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其风格开创与王羲之影响，不涉具体传世件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "道风在原本有严格结构的中国书法基础上增添了更多的自由运动感。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "日本书法的\"本土化\"是在中国范式内部松动结构完成的。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-japan-three-brushes-ch05",
+   "title": "日本书法三迹",
+   "description": "藤原佐理（944—998）与藤原行成（972—1027）精炼小野道风的创新，与小野道风并称日本书法史上的\"三迹\"。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "藤原佐理与藤原行成精炼小野道风的创新",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "藤原佐理（Fujiwara Sukemasa, 944—998年）和藤原行成（Fujiwara Yukinari, 972—1027年）精炼了他的创新，和小野道风一起被称作日本书法史上的“三迹”。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "三人并称日本书法史上的\"三迹\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "藤原佐理（Fujiwara Sukemasa, 944—998年）和藤原行成（Fujiwara Yukinari, 972—1027年）精炼了他的创新，和小野道风一起被称作日本书法史上的“三迹”。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "藤原佐理（Fujiwara Sukemasa, 944—998年）和藤原行成（Fujiwara Yukinari, 972—1027年）精炼了他的创新，和小野道风一起被称作日本书法史上的“三迹”。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以三人谱系确立日本书法的自主传统。",
+   "questions": "",
+   "batch": "batch-06"
+  }
+ ]
+}

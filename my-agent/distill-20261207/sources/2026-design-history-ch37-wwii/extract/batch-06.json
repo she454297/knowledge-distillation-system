@@ -1,0 +1,1263 @@
+{
+ "doc_id": "2026-design-history-ch37-wwii",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-us-production-system-ch37",
+   "title": "美国战时生产系统",
+   "description": "美国建立整合资源、设计与武器运送的系统，协调军事机关、研究所与工业企业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在二战期间，美国建立了一个涵盖了整合资源、设计和生产武器，并最终把这些资源和武器运送到战场的有效系统。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "在二战期间，美国建立了一个涵盖了整合资源、设计和生产武器，并最终把这些资源和武器运送到战场的有效系统。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此外，武器生产的规划必须与军事战略相配合，因此，军事规划者、新武器的研发机构以及武器的制造工厂或船厂之间都要求协调一致。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "此外，武器生产的规划必须与军事战略相配合，因此，军事规划者、新武器的研发机构以及武器的制造工厂或船厂之间都要求协调一致。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "美国战时动员的关键就是协调，军事机关、研究所和工业企业的通力合作在德国、意大利、日本甚至是英国都是不常见的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "美国战时动员的关键就是协调，军事机关、研究所和工业企业的通力合作在德国、意大利、日本甚至是英国都是不常见的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "在二战期间，美国建立了一个涵盖了整合资源、设计和生产武器，并最终把这些资源和武器运送到战场的有效系统。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-us-military-procurement-ch37",
+   "title": "美国陆海军采购体系",
+   "description": "陆海军多部门分工研发与采购，萨默维尔统合采购，1944年使用供应管理系统管理复杂流程。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "海军部门分为了几个不同的军事组织，包括海军陆战队、海岸警卫队以及美国陆军部，后者又分为陆军和陆军航空队。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "海军部门分为了几个不同的军事组织，包括海军陆战队、海岸警卫队以及美国陆军部，后者又分为陆军和陆军航空队。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "在美国陆军部，陆地和空中作战武器的开发分别由陆军地面部队和陆军航空队负责，而陆军服务队则负责确保武器生产和交付的复杂工作，隶属于陆军服务队的军械部和辎重队主要负责采购。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "在美国陆军部，陆地和空中作战武器的开发分别由陆军地面部队和陆军航空队负责，而陆军服务队则负责确保武器生产和交付的复杂工作，隶属于陆军服务队的军械部和辎重队主要负责采购。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "领导陆军服务队的布里恩·萨默维尔将军（Brehon B. Somervell, 1892—1955）试图将陆军和海军分散的采购活动统一起来。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "领导陆军服务队的布里恩·萨默维尔将军（Brehon B. Somervell, 1892—1955）试图将陆军和海军分散的采购活动统一起来。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "为了管理复杂的采购过程，军队供应计划处在1944年年初使用了供应管理系统。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0197",
+       "quote": "为了管理复杂的采购过程，军队供应计划处在1944年年初使用了供应管理系统。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "海军部门分为了几个不同的军事组织，包括海军陆战队、海岸警卫队以及美国陆军部，后者又分为陆军和陆军航空队。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-baruch-planning-ch37",
+   "title": "巴鲁克规划与战时生产委员会",
+   "description": "1942年成立战时生产委员会监督经济转换，纳尔逊领导WPB，规划思想源自巴鲁克30年代提议。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在二战期间运用的采购系统很大一部分是源自伯纳德·巴鲁克（Bernard Baruch）早在30年代早期就开始煽动提议的规划，巴鲁克是一名在一战期间及之后为威尔逊总统提供经济事务建议的金融家。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "在二战期间运用的采购系统很大一部分是源自伯纳德·巴鲁克（Bernard Baruch）早在30年代早期就开始煽动提议的规划，巴鲁克是一名在一战期间及之后为威尔逊总统提供经济事务建议的金融家。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1942年军事生产扩张到了前所未有的程度，1942年1月总统成立了“战时生产委员会”来监督战时经济生产的转换，保证整个工业能满足战时需要，将稀缺材料分配给战备物资生产，并且禁止生产非必需品。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "1942年军事生产扩张到了前所未有的程度，1942年1月总统成立了“战时生产委员会”来监督战时经济生产的转换，保证整个工业能满足战时需要，将稀缺材料分配给战备物资生产，并且禁止生产非必需品。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "战时危机将不同行业联系起来，以满足军队的武器需求。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "战时危机将不同行业联系起来，以满足军队的武器需求。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "在二战期间运用的采购系统很大一部分是源自伯纳德·巴鲁克（Bernard Baruch）早在30年代早期就开始煽动提议的规划，巴鲁克是一名在一战期间及之后为威尔逊总统提供经济事务建议的金融家。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-chrysler-production-ch37",
+   "title": "克莱斯勒的军用生产",
+   "description": "克莱斯勒作为主要军事生产公司之一，生产超过35种不同类型的车辆和武器。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "克莱斯勒汽车公司（Chrysler Corporation）是从事军事生产的主要公司之一，生产了超过35种不同类型的车辆和武器，其中包括各种坦克和坦克装备，防空炮、旋转罗盘、测距仪，以及制造原子弹的装置。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "克莱斯勒汽车公司（Chrysler Corporation）是从事军事生产的主要公司之一，生产了超过35种不同类型的车辆和武器，其中包括各种坦克和坦克装备，防空炮、旋转罗盘、测距仪，以及制造原子弹的装置。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "克莱斯勒汽车公司（Chrysler Corporation）是从事军事生产的主要公司之一，生产了超过35种不同类型的车辆和武器，其中包括各种坦克和坦克装备，防空炮、旋转罗盘、测距仪，以及制造原子弹的装置。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-liberty-ships-ch37",
+   "title": "凯泽与自由舰大规模生产",
+   "description": "亨利·凯泽引入批量生产工艺，将造船平均时间从230天削减到42天并创纪录建造自由舰。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "为了将武器生产量化以满足战争需求，大规模生产是必不可少的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "为了将武器生产量化以满足战争需求，大规模生产是必不可少的。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "造船业也进行了相似的大规模生产改革，胡佛大坝(Hoover Dam)施工总承包方——亨利·凯泽（Henry Kaiser）工程公司引入了大规模生产技术来生产自由舰。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "造船业也进行了相似的大规模生产改革，胡佛大坝(Hoover Dam)施工总承包方——亨利·凯泽（Henry Kaiser）工程公司引入了大规模生产技术来生产自由舰。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "凯泽引入的批量大规模生产工艺将建造一艘船的平均时间由230天大幅削减到了42天，从而制造了创纪录的自由舰。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "凯泽引入的批量大规模生产工艺将建造一艘船的平均时间由230天大幅削减到了42天，从而制造了创纪录的自由舰。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "为了将武器生产量化以满足战争需求，大规模生产是必不可少的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-jeep-development-ch37",
+   "title": "吉普车原型的竞争",
+   "description": "陆军1940年向班塔姆与威利斯征集吉普车原型，小型四驱车成为战时标志性车辆。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "船只的制造只是美国为战争而制造的大量武器的部分实例。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "船只的制造只是美国为战争而制造的大量武器的部分实例。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "陆军在1940年中期开始从班塔姆（Bantam）汽车公司和威利斯（Willys）越野车公司征求吉普车设计原机模型。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0207",
+       "quote": "陆军在1940年中期开始从班塔姆（Bantam）汽车公司和威利斯（Willys）越野车公司征求吉普车设计原机模型。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "船只的制造只是美国为战争而制造的大量武器的部分实例。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-sherman-tank-ch37",
+   "title": "M4舍曼坦克",
+   "description": "M4中型坦克是美军使用最广的机械化作战车辆，焊接与铸造两种车体兼顾生产与防护。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "M4 中型坦克是军队使用最广泛的机械化作战车辆，也被称为“舍曼 -M4”（Sherman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "M4 中型坦克是军队使用最广泛的机械化作战车辆，也被称为“舍曼 -M4”（Sherman"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "M4），它是以英国内战将军的名字命名的，这一车型是美国基于租借法案而设计建造的供给坦克。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "M4），它是以英国内战将军的名字命名的，这一车型是美国基于租借法案而设计建造的供给坦克。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "舍曼-M4型坦克的特征是炮塔上的机枪更大，并且制造了两个版本，一个采用了焊接车体，另一个采用了单件铸造车体，后一种实际上提高了生产难度。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "舍曼-M4型坦克的特征是炮塔上的机枪更大，并且制造了两个版本，一个采用了焊接车体，另一个采用了单件铸造车体，后一种实际上提高了生产难度。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "M4 中型坦克是军队使用最广泛的机械化作战车辆，也被称为“舍曼 -M4”（Sherman"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-landing-craft-ch37",
+   "title": "登陆舰与两栖攻击",
+   "description": "平底登陆舰以可放下的斜道运送士兵与坦克，是诺曼底与太平洋岛屿两栖攻击的关键。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "运送士兵、轻型车辆和坦克的登陆舰是在诺曼底和许多太平洋岛屿海滩上进行两栖攻击的关键。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "运送士兵、轻型车辆和坦克的登陆舰是在诺曼底和许多太平洋岛屿海滩上进行两栖攻击的关键。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "陆舰起初是为墨西哥湾沿岸的浅水沼泽和湿地工作的石油钻工和猎人设计的，经过多年改良的新版本吸引了海军和海军陆战队的注意，海军陆战队自己也倾向于船体采用斜道而不是最原始弓弧形的设计。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0215",
+       "quote": "陆舰起初是为墨西哥湾沿岸的浅水沼泽和湿地工作的石油钻工和猎人设计的，经过多年改良的新版本吸引了海军和海军陆战队的注意，海军陆战队自己也倾向于船体采用斜道而不是最原始弓弧形的设计。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "运送士兵、轻型车辆和坦克的登陆舰是在诺曼底和许多太平洋岛屿海滩上进行两栖攻击的关键。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-us-transport-aircraft-ch37",
+   "title": "美军运输机需求",
+   "description": "太平洋战场对远程运输部队装备与重型弹药提出新需求，佩奇推动宽货舱运输机设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "到了 1939 年，凭借发达的航空工业，美国的民用航空在世界上已经处于领先地位，但是在军用飞机的设计和生产方面依然落后于德国、英国和日本。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "到了 1939 年，凭借发达的航空工业，美国的民用航空在世界上已经处于领先地位，但是在军用飞机的设计和生产方面依然落后于德国、英国和日本。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "美国加入了太平洋战场，对能够远距离运输部队和装备的飞机提出了新的需求，同时轰炸机也需要足够空间以运载沉重的弹药。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "美国加入了太平洋战场，对能够远距离运输部队和装备的飞机提出了新的需求，同时轰炸机也需要足够空间以运载沉重的弹药。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "修改后的设计采用了扩大的双货舱门，可以支撑超强负载的地板、液压操作起货机，以及可以很容易转换功能来运送物资或部队的客舱。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "修改后的设计采用了扩大的双货舱门，可以支撑超强负载的地板、液压操作起货机，以及可以很容易转换功能来运送物资或部队的客舱。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "到了 1939 年，凭借发达的航空工业，美国的民用航空在世界上已经处于领先地位，但是在军用飞机的设计和生产方面依然落后于德国、英国和日本。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-us-heavy-bombers-ch37",
+   "title": "B-17、B-24与B-29",
+   "description": "陆军航空队开发重型轰炸机，B-17投弹量最大，B-29成为投掷原子弹的机型。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在20世纪30年代中期，陆军航空队开始开发一系列的重型轰炸机，这些轰炸机在空战中 发挥了关键的战略作用。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0222",
+       "quote": "在20世纪30年代中期，陆军航空队开始开发一系列的重型轰炸机，这些轰炸机在空战中 发挥了关键的战略作用。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "B-17因在二战中投下了比美国的其他机型更多的炸弹而知名，它配合另外两个重要的机型，轰炸机B-24解放者和B-29超级空中堡垒共同作战。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "B-17因在二战中投下了比美国的其他机型更多的炸弹而知名，它配合另外两个重要的机型，轰炸机B-24解放者和B-29超级空中堡垒共同作战。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "美国最大的重型轰炸机B-29就是把原子弹投在日本的飞机。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "美国最大的重型轰炸机B-29就是把原子弹投在日本的飞机。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "设计变更非常频繁，因此在这些飞机离开工厂之后以及准备飞行之前，都需要特殊的改装中心来为飞机进行专门服务。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "设计变更非常频繁，因此在这些飞机离开工厂之后以及准备飞行之前，都需要特殊的改装中心来为飞机进行专门服务。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0222",
+       "quote": "在20世纪30年代中期，陆军航空队开始开发一系列的重型轰炸机，这些轰炸机在空战中 发挥了关键的战略作用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-bazooka-radio-ch37",
+   "title": "火箭筒与便携无线电",
+   "description": "火箭筒作为便携式反坦克火箭发射器源自戈达德研究，高尔文公司的双向无线电改善地面通信。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "除了大型车辆、船只和飞机，小型武器和设备也是战争胜利不可或缺的要素。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "除了大型车辆、船只和飞机，小型武器和设备也是战争胜利不可或缺的要素。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "由于两款便携式双向无线电的发明，地面通信变得更加有效，这两款无线电都是高尔文（Galvin）制造公司（1947年更名为摩托罗拉）为陆军通信兵制造的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "由于两款便携式双向无线电的发明，地面通信变得更加有效，这两款无线电都是高尔文（Galvin）制造公司（1947年更名为摩托罗拉）为陆军通信兵制造的。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "充气救生背心是最简单然而使用最广泛的设备之一，也被称为“梅·韦斯特”（Mae West），这是因为使用者在穿着这款背心时仿佛有着像梅·韦斯特一样的丰满身材。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "充气救生背心是最简单然而使用最广泛的设备之一，也被称为“梅·韦斯特”（Mae West），这是因为使用者在穿着这款背心时仿佛有着像梅·韦斯特一样的丰满身材。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "除了大型车辆、船只和飞机，小型武器和设备也是战争胜利不可或缺的要素。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-industrial-designers-war-ch37",
+   "title": "工业设计师在战时",
+   "description": "伊姆斯、蒂格与多诺万情报室设计显示工程师之外的设计师作用，视觉呈现被战略服务办公室采纳。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "战时的大部分设计都是由工程师和科学家们完成的，但设计师也起到必要的作用。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "战时的大部分设计都是由工程师和科学家们完成的，但设计师也起到必要的作用。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "温·蒂格（Walter Dorwin Teague）的工作室为军火局开展了多个项目，包括海军火炮控制器的设计，而在克利夫兰艺术学院教授工业设计的维克多·斯里肯（Viktor Shreckengost）则成了海军研究中心主任，在那里他解决了截肢与假肢安装的问题，还开发了一个可以指导肌肉运动过程的系统。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0244",
+       "quote": "温·蒂格（Walter Dorwin Teague）的工作室为军火局开展了多个项目，包括海军火炮控制器的设计，而在克利夫兰艺术学院教授工业设计的维克多·斯里肯（Viktor Shreckengost）则成了海军研究中心主任，在那里他解决了截肢与假肢安装的问题，还开发了一个可以指导肌肉运动过程的系统。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "监视作战行动的情报室的设计或许是工业设计师所涉及的最知名的项目了。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0245",
+       "quote": "监视作战行动的情报室的设计或许是工业设计师所涉及的最知名的项目了。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "虽然如此，这种视觉呈现的价值还是得到了战略服务办公室的认可，战略服务办公室建立了一个视觉呈现部门，图形部分的带头人是唐纳德·麦克劳林（Donal McLaughlin, 1907—2009），他之前和沃尔特·多温·蒂格共同为1939年的世界博览会设计了展品和展览。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "虽然如此，这种视觉呈现的价值还是得到了战略服务办公室的认可，战略服务办公室建立了一个视觉呈现部门，图形部分的带头人是唐纳德·麦克劳林（Donal McLaughlin, 1907—2009），他之前和沃尔特·多温·蒂格共同为1939年的世界博览会设计了展品和展览。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "战时的大部分设计都是由工程师和科学家们完成的，但设计师也起到必要的作用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-osrd-systems-ch37",
+   "title": "OSRD与系统化方法",
+   "description": "1940年NDRC成立，OSRD与三百多个实验室合作，提出集成化系统化方法应对雷达与火控系统。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1940年7月，罗斯福总统成立了国家发展与改革委员会（NDRC），其目的是进行与战争有关的武器的科学研究。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "1940年7月，罗斯福总统成立了国家发展与改革委员会（NDRC），其目的是进行与战争有关的武器的科学研究。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "国家发展和改革委员会以及科学研究和发展局，与全美300多个研究和工业实验室合作，共同执行了超过2000个项目，并生产了200多个新设备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "国家发展和改革委员会以及科学研究和发展局，与全美300多个研究和工业实验室合作，共同执行了超过2000个项目，并生产了200多个新设备。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "由于反对将关于控制系统的任务进行分解并分包给多个承包商分化处理的工作方式，一个集成化、系统化的工作方法被提出，雷达、计算机、火力控制设备等所有零部件将被统一设计，而个别组件的技术兼容性问题会在集成工作开展前解 决。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "由于反对将关于控制系统的任务进行分解并分包给多个承包商分化处理的工作方式，一个集成化、系统化的工作方法被提出，雷达、计算机、火力控制设备等所有零部件将被统一设计，而个别组件的技术兼容性问题会在集成工作开展前解 决。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "麻省理工学院的另一位工程师哈罗德·哈森（Harold Hazen, 1901—1980）也进行了早期的系统设计工作，他的研究重点是在人机交互系统，而非仅仅针对技术性系统进行设计。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "麻省理工学院的另一位工程师哈罗德·哈森（Harold Hazen, 1901—1980）也进行了早期的系统设计工作，他的研究重点是在人机交互系统，而非仅仅针对技术性系统进行设计。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "1940年7月，罗斯福总统成立了国家发展与改革委员会（NDRC），其目的是进行与战争有关的武器的科学研究。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-servo-systems-ch37",
+   "title": "伺服系统与仪表实验室",
+   "description": "布朗的伺服系统实验室与德雷珀的仪表实验室推动火控、导航与控制系统研究。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "电气工程师戈登·S.布朗（Gordon S. Brown, 1907—1996）是伺服系统研究的先驱，他所领导的伺服系统实验室关注的重点也是系统设计。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "电气工程师戈登·S.布朗（Gordon S. Brown, 1907—1996）是伺服系统研究的先驱，他所领导的伺服系统实验室关注的重点也是系统设计。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "机械工程师查尔斯·斯塔克·德拉普尔（Charles Stark Draper, 1901—1987）为首的仪表实验室主要从事指挥和控制系统研究。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "机械工程师查尔斯·斯塔克·德拉普尔（Charles Stark Draper, 1901—1987）为首的仪表实验室主要从事指挥和控制系统研究。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "美国科学研究与发展局的最大项目就是制造了原子弹的“曼哈顿计划”。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "美国科学研究与发展局的最大项目就是制造了原子弹的“曼哈顿计划”。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "电气工程师戈登·S.布朗（Gordon S. Brown, 1907—1996）是伺服系统研究的先驱，他所领导的伺服系统实验室关注的重点也是系统设计。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-mine-detector-crash-ch37",
+   "title": "地雷探测器与飞机安全",
+   "description": "SCR-625地雷探测器成为地面部队装备，航空医学研究推动座椅、控制面板、安全带与逃生舱重设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "国家发展改革委员会与哈泽尔顿（Hazeltine）服务公司开展合作，生产了名为SCR-625的地雷探测器，这一设备后来成为了地面部队的标准设备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "国家发展改革委员会与哈泽尔顿（Hazeltine）服务公司开展合作，生产了名为SCR-625的地雷探测器，这一设备后来成为了地面部队的标准设备。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "美国科学研究与发展局（OSRD）的航空医学部（NDRC）合作研究了飞机事故的原因，并建议重新设计飞机座椅、控制面板、安全带和逃生舱。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "美国科学研究与发展局（OSRD）的航空医学部（NDRC）合作研究了飞机事故的原因，并建议重新设计飞机座椅、控制面板、安全带和逃生舱。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "触摸就可以很简单区分出来，使得飞行员不会再混淆功能键，并大大减少了跑道事故。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0260",
+       "quote": "触摸就可以很简单区分出来，使得飞行员不会再混淆功能键，并大大减少了跑道事故。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "在国家发展改革委员和美国科学研究与发展局所研发的大量针对技术系统和服务的局部研究之外，美国科学研究与发展局还负责了主要战斗车辆两栖装甲车杜克（DUKW）的生产，杜克是可以在水里和陆地上运行的设备（图37.18），俗称“鸭子”，是由游艇设计师小史蒂芬斯（Rod Stephens Jr., 1909—1995）、英国水手丹尼斯·普利斯顿（Dennis Puleston, 1905—2001）以及弗兰克·W.斯皮尔（Frank W. Speir）所构思出来的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "在国家发展改革委员和美国科学研究与发展局所研发的大量针对技术系统和服务的局部研究之外，美国科学研究与发展局还负责了主要战斗车辆两栖装甲车杜克（DUKW）的生产，杜克是可以在水里和陆地上运行的设备（图37.18），俗称“鸭子”，是由游艇设计师小史蒂芬斯（Rod Stephens Jr., 1909—1995）、英国水手丹尼斯·普利斯顿（Dennis Puleston, 1905—2001）以及弗兰克·W.斯皮尔（Frank W. Speir）所构思出来的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "国家发展改革委员会与哈泽尔顿（Hazeltine）服务公司开展合作，生产了名为SCR-625的地雷探测器，这一设备后来成为了地面部队的标准设备。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-us-operations-research-ch37",
+   "title": "运筹学引入美国",
+   "description": "1940年英国代表团将运筹学引入美国，海军军械局与航空队将其用于反潜和轰炸精度。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1940年9月一支英国代表团带着分享英国军事技术的使命将运筹学引入了美国，美国得以在自己的研究基础上推动了运筹学的发展从而使双方获益。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1940年9月一支英国代表团带着分享英国军事技术的使命将运筹学引入了美国，美国得以在自己的研究基础上推动了运筹学的发展从而使双方获益。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "也正因于此，科学研究与发展局很少涉及运筹学的应用。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "也正因于此，科学研究与发展局很少涉及运筹学的应用。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "最初，航空部采用运筹学来提高驻扎在英格兰的第8航空军的轰炸精度，很快其他空军指挥部也设立了运筹学部门。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "最初，航空部采用运筹学来提高驻扎在英格兰的第8航空军的轰炸精度，很快其他空军指挥部也设立了运筹学部门。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1940年9月一支英国代表团带着分享英国军事技术的使命将运筹学引入了美国，美国得以在自己的研究基础上推动了运筹学的发展从而使双方获益。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-early-computers-ch37",
+   "title": "马克一号与穿孔卡片",
+   "description": "战时对射击精度的需求加速计算机发展，布什微分分析仪与艾肯马克一号推进自动计算。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以计算机来处理大量计算的关注在第二次世界大战之前就有了，但战时对于复杂计算的需要才真正加快了其发展。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "以计算机来处理大量计算的关注在第二次世界大战之前就有了，但战时对于复杂计算的需要才真正加快了其发展。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "万尼瓦尔·布什的微分分析仪压缩了计算时间，但它在速度方面有所欠缺。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "万尼瓦尔·布什的微分分析仪压缩了计算时间，但它在速度方面有所欠缺。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "艾肯的工作是工程师顾问，确定所需的功能，然后让他们开发硬件。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "艾肯的工作是工程师顾问，确定所需的功能，然后让他们开发硬件。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "虽然IBM在马克一号身上倾注了很多心血，但是沃森更多的是把它作为一种军需品，而非进行商业开发的产品。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "虽然IBM在马克一号身上倾注了很多心血，但是沃森更多的是把它作为一种军需品，而非进行商业开发的产品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "以计算机来处理大量计算的关注在第二次世界大战之前就有了，但战时对于复杂计算的需要才真正加快了其发展。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-eniac-ch37",
+   "title": "ENIAC与计算潜力",
+   "description": "斯蒂比兹与ENIAC团队推动电子计算，但国家发改委与OSRD未充分意识到计算机器的未来潜力。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "虽然斯蒂比兹在国家发展改革委员会做了这么多工作，但是国家发改委和科学研究与发展局并没有完全意识到计算机器的未来潜力，因此，开创了计算机革命的计算器的发明并没有发生在 主要的战时研究组织中。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "虽然斯蒂比兹在国家发展改革委员会做了这么多工作，但是国家发改委和科学研究与发展局并没有完全意识到计算机器的未来潜力，因此，开创了计算机革命的计算器的发明并没有发生在 主要的战时研究组织中。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "电子数字积分计算机的设计和生产是在宾夕法尼亚大学穆尔（Moore）工程学院进行的，它与弹道研究实验室已经有非常久的合作关系。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "电子数字积分计算机的设计和生产是在宾夕法尼亚大学穆尔（Moore）工程学院进行的，它与弹道研究实验室已经有非常久的合作关系。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "虽然斯蒂比兹在国家发展改革委员会做了这么多工作，但是国家发改委和科学研究与发展局并没有完全意识到计算机器的未来潜力，因此，开创了计算机革命的计算器的发明并没有发生在 主要的战时研究组织中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-home-front-consumer-ch37",
+   "title": "国内阵线与战后消费品想象",
+   "description": "战时生产委员会减少消费品，政府与制造商鼓励公众展望战后生活，设计师构想明日之屋。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1942年，战时生产委员会发布命令大幅减少了美国公司生产的消费品的数量，这让所有美国人都感受到了政府所提倡的奉献精神。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "1942年，战时生产委员会发布命令大幅减少了美国公司生产的消费品的数量，这让所有美国人都感受到了政府所提倡的奉献精神。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "基于战争年代所需的紧缩政策，政府和商业制造商鼓励公众展望战后更加美好的日子的做法就显得并不奇怪了。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "基于战争年代所需的紧缩政策，政府和商业制造商鼓励公众展望战后更加美好的日子的做法就显得并不奇怪了。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "设计师也希望去那些他们能提供服务的公司工作，这样他们基于战后世界的新设计才有用武之地。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "设计师也希望去那些他们能提供服务的公司工作，这样他们基于战后世界的新设计才有用武之地。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "关于“明日之屋”的话题引起了相当大的讨论，电子产品制造商预想这是一个装满了各种器具的容器，可以大大减轻家务劳动的辛苦。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "关于“明日之屋”的话题引起了相当大的讨论，电子产品制造商预想这是一个装满了各种器具的容器，可以大大减轻家务劳动的辛苦。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "1942年，战时生产委员会发布命令大幅减少了美国公司生产的消费品的数量，这让所有美国人都感受到了政府所提倡的奉献精神。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-06"
+  }
+ ]
+}

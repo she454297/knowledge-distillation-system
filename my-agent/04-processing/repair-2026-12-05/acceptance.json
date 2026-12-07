@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "project": "D:/知识库/my-agent",
+  "checks": {
+    "maintenance": {
+      "exit": 0,
+      "output": "门禁模式：maintenance；错误 0；待完善卡 185；待审关系 26。\r\n"
+    },
+    "release": {
+      "exit": 1,
+      "output": "门禁模式：release；错误 1；待完善卡 185；待审关系 26。\r\n[错误] Semantic acceptance incomplete; see pending records\r\n"
+    },
+    "status": {
+      "exit": 0,
+      "output": "检查 185 张卡；状态/正文差异 0 张；待语义完善 185 张。\r\n"
+    },
+    "index": {
+      "exit": 0,
+      "output": "知识元索引：一致\r\n"
+    },
+    "structure": {
+      "exit": 0,
+      "output": "结构索引：一致\r\n"
+    },
+    "graph": {
+      "exit": 0,
+      "output": "关系投影漂移 0 个。\r\n"
+    },
+    "format": {
+      "exit": 0,
+      "output": "校验 185 张卡：结构错误 0 处。\r\n"
+    }
+  },
+  "tests": {
+    "passed": 28,
+    "failed": 0,
+    "log": "修复回归测试.log"
+  },
+  "sources": {
+    "source_files": 4,
+    "changed_sources": []
+  },
+  "remaining": {
+    "claim_coverage_cards": 185,
+    "relation_reviews": 26,
+    "protected_skill_synced": false,
+    "client_hook_verified": false,
+    "template_regression_rerun": false
+  }
+}

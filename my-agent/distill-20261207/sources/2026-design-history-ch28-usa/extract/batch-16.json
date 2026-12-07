@@ -1,0 +1,805 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-16",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-design-profession-growth-ch28",
+   "title": "工业设计职业的成长",
+   "description": "20世纪20年代到二战工业设计职业迅猛成长，案例表明设计不仅改进外观与功能，也能更高效低成本制造并提升销售。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业设计职业在20世纪20年代到二战时成长迅猛，二战中许多设计师应征入伍效力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "工业设计职业在20世纪20年代到二战时成长迅猛，二战中许多设计师应征入伍效力"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "不断有案例表明，工业设计不仅能改进产品外观，经常也能改进产品功能，而且还能更高效和低成本地制造这些产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "不断有案例表明，工业设计不仅能改进产品外观，经常也能改进产品功能，而且还能更高效和低成本地制造这些产品"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "最重要的是能提升，经常还是非常可观地提升销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "并且最重要的是能提升，经常还是非常可观地提升销售"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "对于谁可以成为设计师仍存在一些限制",
+     "state": "inferred",
+     "basis": "首句转折",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "尽管对于谁可以成为设计师，存在一些限制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记设计师人数的统计",
+     "state": "not_found",
+     "scope": "人数统计未见于本章",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "工业设计职业在20世纪20年代到二战时成长迅猛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它概括工业设计作为职业确立的价值论证。",
+   "questions": "人数统计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-horizons-ch28",
+   "title": "《地平线》（Horizons）",
+   "description": "贝尔·盖迪斯的著作，也许是第一部试图向公众解释设计师工作的著作，将设计师描述为在商业世界创造美丽的艺术家。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《地平线》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "贝尔·盖迪斯的《地平线》也许是第一部试图向公众解释设计师工作的著作"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "贝尔·盖迪斯的《地平线》也许是第一部试图向公众解释设计师工作的著作"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他认为，并且很可能借鉴了诺曼·贝尔·盖迪斯1932年的著作《地平线》中的观点"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "将设计师描述为在商业世界创造美丽的艺术家；“正如14世纪的艺术家凭借他们创作的大教堂被人铭记，20世纪的（艺术师）也会因为他们的工厂和那些工厂的产品被人记住”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "贝尔·盖迪斯也将设计师描述为在商业世界创造美丽的艺术家"
+      },
+      {
+       "block": "S0206",
+       "quote": "“正如14世纪的艺术家凭借他们创作的大教堂被人铭记，”他写道，“20世纪的（艺术师）也会因为他们的工厂和那些工厂的产品被人记住。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版社",
+     "state": "not_found",
+     "scope": "出版社未见于本章",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "贝尔·盖迪斯的《地平线》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是工业设计向公众自我阐释的早期文本。",
+   "questions": "出版社需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "manual",
+   "role": "subject",
+   "id": "publication-industrial-design-practical-handbook-ch28",
+   "title": "《工业设计：实用手册》",
+   "description": "凡·杜伦1932年出版的经典教科书，细化效果图、油泥模型和机械图纸等技巧，把流线型当作广义现代形式与标准设计技巧。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《工业设计：实用手册》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0207",
+       "quote": "当哈罗德·凡·杜伦出版《工业设计：实用手册》时"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "教科书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在1940年撰写的经典教科书《工业设计：实用手册》中说到"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1940年（正文另记“8年后”，表述不一）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在1940年撰写的经典教科书《工业设计：实用手册》中说到"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "将大批量制造和销售竞争定义为雇佣设计师的两个最重要理由；产品外观仍是最重要一点；细化效果图、油泥模型和机械图纸等技巧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0207",
+       "quote": "他通过将大批量制造和销售竞争定义为雇佣设计师的两个最重要的理由，小心翼翼地适应商业化的格调"
+      },
+      {
+       "block": "S0208",
+       "quote": "对凡·杜伦而言，产品外观仍是最重要的一点，他煞费苦心地使设计师的工作不再神秘，细节地阐述了设计的技巧，包括效果图、油泥模型 和机械图纸"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章对该书出版年份表述不一（正文“8年后”与前文“1940年”）",
+     "state": "stated",
+     "conflict": "第 079 块记为 1940 年撰写，第 207 块以贝尔·盖迪斯《地平线》后“8年后”表述，二者不一致",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在1940年撰写的经典教科书《工业设计：实用手册》"
+      },
+      {
+       "block": "S0207",
+       "quote": "8年后，当哈罗德·凡·杜伦出版《工业设计：实用手册》时"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志工业设计从浪漫走向与制造结合的职业化。",
+   "questions": "出版年份存在歧义，见冲突字段。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-nonfunctional-streamlining-ch28",
+   "title": "“非功能的流线型”",
+   "description": "凡·杜伦把流线型等同于广义现代形式，盖住暴露机械结构、用按钮替代操作杆成为标准设计技巧。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "凡·杜伦将流线型等同于广义的现代形式，而不是将它呈现为一种视觉隐喻；他写道：“流线型的浴盆今天意味着现代的洗衣盆”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "他也将流线型等同于广义的现代形式，而不是将它呈现为一种视觉隐喻"
+      },
+      {
+       "block": "S0208",
+       "quote": "他写道：“流线型的浴盆今天意味着现代的洗衣盆。”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "“非功能的流线型”成为标准设计技巧——盖住暴露的机械结构，用按钮替代操作杆，在视觉上将控制面板和指针与机械功能联系起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "“非功能的流线型”现在是标准设计技巧——盖住暴露的机械结构，用按钮替代操作杆，在视觉上将控制面板和指针更有效地与它们所实现机械功能联系起来"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "曲线和圆角也能产生有吸引力的产品形态；二战后盖迪斯30年代极力提倡的流线型失去光彩，但在飞机火车等形式上仍有功能意义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "无论如何，曲线和圆角也能产生有吸引力的产品形态"
+      },
+      {
+       "block": "S0208",
+       "quote": "二战后，贝尔·盖迪斯曾在20世纪30年代初极力提倡的流线型会失去光彩也就不奇怪了，尽管它仍然在交通工具，特别是飞机和火车的某些形式上还具有功能上的意义"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该术语的首次出处",
+     "state": "not_found",
+     "scope": "首次出处未见于本章",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "“非功能的流线型”现在是标准设计技巧"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释了流线型作为视觉语言的普及与消退。",
+   "questions": "首次出处需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-auto-industry-concentration-ch28",
+   "title": "两次大战间汽车制造业的集中",
+   "description": "到1929年美国制造商控制世界85%汽车制造，福特、通用汽车和克莱斯勒控制国内市场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "到了1929年，美国制造商控制了世界85%的汽车制造，而三家大型公司——福特、通用汽车和克莱斯勒控制了国内市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "到了1929年，美国制造商控制了世界85%的汽车制造，而三家大型公司——福特、通用汽车和克莱斯勒控制了国内市场"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "美国社会大多数人拥有了汽车，不断增长的汽车使用从道路建设到加油站和郊区住宅建设产生巨大经济影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "美国社会大多数人拥有了汽车，并且事实上他们不断增长的汽车使用对经济产生的巨大影响，从道路建设到快速增加的加油站以及郊区住宅的建设"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各公司的具体产量",
+     "state": "not_found",
+     "scope": "具体产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "控制了世界85%的汽车制造"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它构成车身与造型设计兴起的产业结构背景。",
+   "questions": "具体产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-henry-ford-ch28",
+   "title": "亨利·福特（Henry Ford）",
+   "description": "大批量汽车制造先驱，1921年占美国销售55%，后因拒绝更改T型车设计与年度款式更新而销售下滑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Ford",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "亨利·福特在大批量汽车制造占据领先地位"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家、汽车制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "他是一位具有远见的企业家，在第一次世界大战结束时开始发展多样化的业务"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "T型车；红河工厂；A型车（机械设计领导）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "亨利·福特拒绝更改 T 型车的设计"
+      },
+      {
+       "block": "S0213",
+       "quote": "并且将这一点体现在建造他的巨型的红河工厂上"
+      },
+      {
+       "block": "S0217",
+       "quote": "亨利·福特亲自领导了机械设计，与工程师团队密切沟通"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1921年占美国销售主要份额55%，比通用汽车领先12个百分点；拒绝聘请外观设计师，喜欢保持自己对设计变化的控制权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "1921 年，亨利·福特在大批量汽车制造占据领先地位，保持了美国销售的主要份额，达到 55%，比最接近的竞争对手通用汽车领先了 12 个百分点"
+      },
+      {
+       "block": "S0213",
+       "quote": "他拒绝聘请外观设计师，喜欢保持自己对设计变化的控制权"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "亨利·福特在大批量汽车制造占据领先地位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以垂直整合和坚持单一车型主导早期汽车业。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "factory",
+   "role": "subject",
+   "id": "building-river-rouge-plant-ch28",
+   "title": "红河工厂（River Rouge Plant）",
+   "description": "福特1917年始建、1928年完工的巨型垂直整合工厂，93栋建筑、占地1英里长1.5英里宽，控制从原料到成品的全部制造。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "并且将这一点体现在建造他的巨型的红河工厂上"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "本章未记具体地点的城市名",
+     "state": "not_found",
+     "scope": "具体地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "红河工厂始建于1917年，1928年完工"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔伯特·卡恩（大部分工厂建筑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "公司擅长工业建筑的建筑师阿尔伯特·卡恩（Albert Kahn, 1869—1942）设计了大部分工厂建筑"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "93栋建筑，占地1英里长1.5英里宽；铺设120多英里传送带、100英里铁轨及15英里公路；使用钢筋混凝土替代木材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "它是一家巨大的企业，包括93栋建筑，占地1英里长，1.5英里宽"
+      },
+      {
+       "block": "S0213",
+       "quote": "福特铺设了120多英里的传送带、100英里的铁轨以及15英里的公路"
+      },
+      {
+       "block": "S0213",
+       "quote": "使用钢筋混凝土替代了当时许多工厂结构使用的木材"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "超10万名员工，控制从原料处理到最终成品的所有汽车制造资源；建焦炉、炼钢炉、轧钢厂、工具模具车间等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "一家拥有超10万名员工的企业，能控制从原料处理到最终成品的所有汽车制造所需的资源"
+      },
+      {
+       "block": "S0214",
+       "quote": "福特建造了一个生产生铁的焦炉"
+      },
+      {
+       "block": "S0214",
+       "quote": "1926年又建造了炼钢炉和轧钢厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记工厂的造价",
+     "state": "not_found",
+     "scope": "造价未见于本章",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "红河工厂始建于1917年，1928年完工"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是垂直整合大批量生产的工业建筑典范。",
+   "questions": "造价与具体地点需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-albert-kahn-ch28",
+   "title": "阿尔伯特·卡恩（Albert Kahn）",
+   "description": "擅长工业建筑的建筑师，设计福特红河工厂大部分建筑，使用钢筋混凝土替代木材。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Albert Kahn",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "阿尔伯特·卡恩（Albert Kahn, 1869—1942）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "公司擅长工业建筑的建筑师阿尔伯特·卡恩"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "福特红河工厂大部分工厂建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "设计了大部分工厂建筑，使用钢筋混凝土替代了当时许多工厂结构使用的木材"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1869—1942",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "阿尔伯特·卡恩（Albert Kahn, 1869—1942）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其其他建筑作品",
+     "state": "not_found",
+     "scope": "其他建筑作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "阿尔伯特·卡恩（Albert Kahn, 1869—1942）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以钢筋混凝土工厂建筑支持大批量生产。",
+   "questions": "其他建筑作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-ford-model-a-ch28",
+   "title": "福特A型车",
+   "description": "福特1927年停产T型车后推出的接替车型，名字象征新开始，亨利·福特领导机械设计，埃德塞尔设计车身。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "1927年公司开始拟定计划生产 A 型车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "图 28.15: 福特汽车公司，A 型车，1927 年"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指福特1927年推出的A型车（图28.15），T型车的接替车型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "在 1927 年福特停止生产 T 型车之前，共制造了超过 1500 万辆"
+      },
+      {
+       "block": "S0216",
+       "quote": "图 28.15: 福特汽车公司，A 型车，1927 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "名字象征新的开始；亨利·福特亲自领导机械设计，儿子埃德塞尔将车身设计为林肯车缩小版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "这款车的名字象征了一个新的开始"
+      },
+      {
+       "block": "S0217",
+       "quote": "亨利·福特亲自领导了机械设计，与工程师团队密切沟通"
+      },
+      {
+       "block": "S0217",
+       "quote": "埃德塞尔将这款车设计为林肯车的缩小版"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其销量",
+     "state": "not_found",
+     "scope": "销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "A型车作为一款大众汽车非常成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志福特从单一车型转向年度换型的开端。",
+   "questions": "销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-jozef-galamb-ch28",
+   "title": "约瑟夫·加兰（Józef Galamb）",
+   "description": "1905年从匈牙利移民的工程师，福特总工程师，设计T型车许多部分，协助埃德塞尔设计A型车并参与V-8型车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Józef Galamb",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "约瑟夫·加兰（Józef Galamb, 1881—1955）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师、总工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "加兰当年加入福特公司，后来成为公司总工程师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计T型车许多部分；协助A型车设计；参与福特V-8型车设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "1913年他负责规划公司产品线，设计了 T 型车的许多部分"
+      },
+      {
+       "block": "S0218",
+       "quote": "在帮助埃德塞尔设计 A 型车之前，也曾担任福特森拖拉机的设计工作"
+      },
+      {
+       "block": "S0218",
+       "quote": "随后，他参与了福特 V-8 型车的设计，这是 A 型车的改进车型，1932年开始生产"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1955",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "约瑟夫·加兰（Józef Galamb, 1881—1955）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计",
+     "state": "not_found",
+     "scope": "更多设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "约瑟夫·加兰（Józef Galamb, 1881—1955）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是福特早期工程设计与产品线的核心人物。",
+   "questions": "更多设计需另查。"
+  }
+ ]
+}

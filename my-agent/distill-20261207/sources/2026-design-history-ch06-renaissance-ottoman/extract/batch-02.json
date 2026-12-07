@@ -1,0 +1,2516 @@
+{
+ "doc_id": "2026-design-history-ch06-renaissance-ottoman",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-fluitschip-ch06",
+   "title": "快速平底船",
+   "aliases": [
+    "fluitschip"
+   ],
+   "description": "荷兰为大宗货运设计的长窄三桅商船，只装货不作战。本卡只记来源所述其形制与经济效果。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "商船（长窄三桅、单层甲板下大货仓）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0057 只述造型、桅数与货仓，未写木材"
+    },
+    {
+     "key": "design_rationale",
+     "value": "专为装货，运输谷物木材等大宗货物；所需船员少以降低运输成本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "荷兰船只设计的主要用途就是装货"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "利用风车驱动的机械锯片与承重机械，配合标准件储藏与合理规划的船厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "通过利用风车驱动的机械锯片和承重机械，以及标准件的储藏和应用"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指快速平底船这一船型，不指某一条船；来源未给吨位",
+     "state": "inferred",
+     "basis": "来源只述船型特征与成本优势",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这个 发明让荷兰这一小国成功在17世纪登上了海洋霸主的地位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记船型与造船组织，不记荷兰东印度公司的经营；后者另卡",
+     "state": "inferred",
+     "basis": "来源把船型与公司分述，公司只交代授权与股票",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "1602年，荷兰东印度公司（East India Company）成立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其为 15 世纪末至 19 世纪船舶设计中最伟大的创新，并把荷兰的海上地位归因于它。",
+   "questions": "造船成本的具体差额，来源只说「远为低廉」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-colbert-ch06",
+   "title": "简·巴普蒂斯特·科博特",
+   "aliases": [
+    "Jean-Baptiste Colbert"
+   ],
+   "description": "路易十四的财政部长，以国家经济主义政策扶植法国制造业。本卡只记来源所述其施政。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jean-Baptiste Colbert",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "简·巴普蒂斯特·科博特(Jean-Baptiste Colbert, 1619—1683年)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "财政部长（法国）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "他指派了颇具才能的简·巴普蒂斯特·科博特(Jean-Baptiste Colbert, 1619—1683年)就任财政部长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设立造船学校；创办法国东印度公司；发布数百种产品的生产标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "之后设立了三所学校研究造船理论"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1619—1683 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "(Jean-Baptiste Colbert, 1619—1683年)"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "提高了产量与贸易、催生永久性产业，但粗放的管制体系难以孵化创新",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "结果是产量提高、贸易扩大、新的永久性产业成型了，但这一粗放的法国体系在孵化创新方面难有建树"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其产业政策与后果，不评价其财政整体成绩",
+     "state": "inferred",
+     "basis": "来源集中于制造业管制与造船两项",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "科博特的管理方法是国家经济主义的一个经典案例"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他作为国家主导工业化的样本，并与英国靠中产阶级市场的路径对照。",
+   "questions": "「数百种产品」的指南数量，来源未给确数。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "actor",
+   "id": "institution-gobelins-ch06",
+   "title": "哥白林厂",
+   "aliases": [
+    "Gobelins",
+    "皇家家具工厂之冠"
+   ],
+   "description": "巴黎皇家家具与挂毯工场，1667 年升为皇家家具工厂之冠。本卡只记来源所述其沿革与产品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "哥白林厂（Gobelins；Manufacture Royale des Meubles de la Couronne）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "哥白林厂的地位被提升为“皇家家具 工厂之冠”（Manufacture Royale des Meubles de la Couronne）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "原为挂毯工坊，1667 年升格为皇家家具工厂之冠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "1667年，哥白林厂的地位被提升为“皇家家具 工厂之冠”"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "巴黎",
+     "state": "inferred",
+     "basis": "来源把它与巴黎市郊的制镜厂并述，未直说厂址",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "路易要求科博特在巴黎市郊的圣安东尼（Saint-Antoine）街区建立一间制镜工厂"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "查尔斯·勒·布朗（1663 年任主事）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）在1663年任主事"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家具、挂毯与艺术品；织工、细木工、金匠、银匠分工制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其沿革、主持者与产品门类，不记其账目与存世藏品",
+     "state": "inferred",
+     "basis": "来源只作制度与产品层面的叙述",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "除了指导哥白林厂的工作，勒·布朗继续自己的设计工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明皇家工场把奢华家具的生产集中于一个国家机构之内。",
+   "questions": "升格前的挂毯工坊由谁设立，来源只提福格。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-le-brun-ch06",
+   "title": "查尔斯·勒·布朗",
+   "aliases": [
+    "Charles Le Brun"
+   ],
+   "description": "路易十四的首席画师与哥白林厂主事，统筹皇家宫殿的室内装饰。本卡只记来源所述其职责。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Le Brun",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画师；皇家工场管理者；装饰设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "勒·布朗是工匠群体的管理者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "凡尔赛宫等皇家宫殿的家具与室内物件统筹；凯旋门设计；图书卷头插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "同年，他为路易十四和玛利亚·特丽莎（Maria Theresa）王后回到巴黎设计了凯旋门"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1619—1690 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "（Charles Le Brun, 1619—1690年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其管理职责与设计门类，不评价其绘画作品",
+     "state": "inferred",
+     "basis": "来源只从工场管理与装饰设计角度叙述",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "如小 圆桌（guéridons）、挂链（portières"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明皇家风格由一名总设计师统合各工种来实现。",
+   "questions": "他统辖的工匠人数，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-boulle-ch06",
+   "title": "安德烈·查尔斯·布勒",
+   "aliases": [
+    "André-Charles Boulle"
+   ],
+   "description": "路易十四的皇家细木工匠，以黄铜与玳瑁镶嵌的「布勒风格」闻名。本卡只记来源所述其技艺。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "André-Charles Boulle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "安德烈·查尔斯·布勒（André-Charles Boulle, 1642—1732年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "细木工匠；家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "路易十四在1672年挑选他作为凡尔赛宫的细木工匠"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "凡尔赛宫大部分家具；《家具和物品的铜质与镶嵌细工新设计》图录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "其图录著作《家具和物品的铜质与镶嵌细工新设计》"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1642—1732 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "（André-Charles Boulle, 1642—1732年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其镶嵌技艺与风格传播，不逐一著录其存世家具",
+     "state": "inferred",
+     "basis": "来源以风格特征与图录内容为主",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "使用黄铜和玳瑁镶嵌处理——这种技艺最早出自16世纪的意大利工匠"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明一种以材料对比为标志的家具风格如何以工匠之名命名并流传数代。",
+   "questions": "「布勒风格」的工艺细节（先镶后锯还是分件镶），来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-nonesuch-chest-ch06",
+   "title": "无双柜",
+   "aliases": [
+    "nonesuch chests"
+   ],
+   "description": "16 世纪英国流行的镶嵌储物箱，因无双宫得名并引领家具镶嵌技法。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家具（镶嵌储物箱）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这些储物箱通常被称为“无双柜”（nonesuch chests）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0079 只述镶嵌形式与来源，未写木种"
+    },
+    {
+     "key": "design_rationale",
+     "value": "镶嵌形式模仿建筑风格，用于储纳衣物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "其镶嵌形式模仿了建筑的风格， 并引领了所有家具的镶嵌技巧"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "16 世纪下半叶（因 1541 年建成的无双宫得名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "因亨利八世1541年建成的“无双宫”（Nonesuch Palace）得名"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "从德国进口，或由居住在英国的德国工人制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "模仿自意大利原型的储藏箱或是从德国进口，或是由居住在英国的德国工人制造"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指无双柜这一家具类型，不指某件藏品；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源按类型叙述镶嵌做法与得名由来",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "靠背椅变得比凳子更常见"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记储物箱，不记同期椅凳与橱柜；后两者另段",
+     "state": "inferred",
+     "basis": "来源把储物箱、靠背椅、抽屉柜分述",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1620年的另一项重要创新是简洁的抽屉柜"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明英国家具的镶嵌技法由外来工匠带入，并成为本土样式的起点。",
+   "questions": "「无双宫」与箱名的直接关系，来源只说因它得名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-tallboy-ch06",
+   "title": "高脚橱柜",
+   "aliases": [
+    "tallboys",
+    "highbys"
+   ],
+   "description": "17 世纪英国把橱柜空间改为全抽屉并加高的双层柜。本卡只记来源所述其结构与名称差异。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家具（全抽屉双层橱柜）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "到了本世纪80年代，整个橱柜空间全部换成了抽屉"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0081 只述结构变化，未写木种"
+    },
+    {
+     "key": "design_rationale",
+     "value": "以抽屉替代柜内空间，并加倍高度以扩大储藏量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "框架加高后插入带把手的长方形抽屉，扩大了传统橱柜的储藏空间"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1620 年起；到本世纪 80 年代全抽屉化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1620年的另一项重要创新是简洁的抽屉柜"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "英国称 tallboys，美国称 highbys",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这种双层衣柜在英国被称之为“高脚橱柜”（tallboys），在美国被称之为“高脚抽屉柜”（highbys）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指高脚橱柜这一家具类型，不指某件藏品；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源只述结构演变与两国叫法",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "橱柜用轮子或其他形式的平台支撑起来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记橱柜形制，不记同期百褶裙椅与伸缩桌；后者在同段另述",
+     "state": "inferred",
+     "basis": "来源把椅、桌、柜分述为三项",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "伸缩桌下方可以从桌面下方拉出两个板片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明家具设计从展示性转向储物效率，并出现跨国的名称分化。",
+   "questions": "两国名称是否同源，来源未作词源说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-garrett-jensen-ch06",
+   "title": "加瑞特·简森",
+   "aliases": [
+    "Gerrit Jensen",
+    "英国的布勒"
+   ],
+   "description": "为英国王室制作镶嵌家具的细木工匠，被称为「英国的布勒」。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gerrit Jensen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "加瑞特·简森（Gerrit Jensen），生于1680年之前，卒于1715年"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "细木工匠；工坊主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "他是大师级细木工匠的代表"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为威廉三世和玛丽二世制作涂漆与金属镶嵌家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "为威廉三世和玛丽二世制作了不少家具"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生于 1680 年之前，卒于 1715 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "生于1680年之前，卒于1715年"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "可能是英国第一位获得个人声誉的家具工匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "他可能是英国第一位获得个人声誉的家具工匠"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其王室委托与声誉，不评价其与布勒的技艺高下",
+     "state": "inferred",
+     "basis": "来源只说他「有时被称为英国的布勒」，未作比较",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "简森有时被称为“英国的布勒”（English Boulle）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明法式镶嵌工艺传入英国后出现了本土名家。",
+   "questions": "他是否为移民工匠，来源未交代出身。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-gutenberg-ch06",
+   "title": "约翰·古腾堡",
+   "aliases": [
+    "Johann Gutenberg"
+   ],
+   "description": "美因茨金匠出身，15 世纪中期设计出活字印刷方法。本卡只记来源所述其三难题与结局。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Johann Gutenberg",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金匠；印刷匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "古腾堡和其他佛罗伦萨的画师一样，从金匠学徒起步"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "四十二行《圣经》（1450—1455 年印制）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "1450 到 1455 年间，古腾堡为了完成第一本《圣经》的印刷做出了一系列努力"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1398—1468 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "（Johann Gutenberg, 1398—1468年）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "金匠学徒出身，把金属加工技能移用于印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "从金匠学徒起步，但是将学到的技能应用到了另一个行业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其技术方案与《圣经》始末，不判定活字印刷的优先权",
+     "state": "inferred",
+     "basis": "来源并列中国活字与欧洲雕版两条前史，未作优先权裁定",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "虽然活字印刷术起源于大约1045年的中国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明活字印刷需要同时解决活字、压印机械与油墨三个问题。",
+   "questions": "他与福斯特诉讼的判决细节，来源只说被迫还债。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-gutenberg-bible-ch06",
+   "title": "四十二行《圣经》",
+   "aliases": [
+    "Gutenberg Bible",
+    "大号字体《圣经》"
+   ],
+   "description": "古腾堡 1450—1455 年印制的拉丁文《圣经》，每页两栏四十二行。本卡只记来源所述其排版与工艺。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "印本书（拉丁文《圣经》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "这本书设计精美，每页设计了两个42行的分栏"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纸与牛皮纸；亚麻籽油与灯烟制成的浓墨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "古腾堡发明了一种利用亚麻籽油和灯烟制作的浓墨水"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1450—1455 年间印制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "1450 到 1455 年间"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "钢凸模压入铜或黄铜制凹模，铸活字排版；红字与姓名缩写仍手工加印",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "书中所有的姓名缩写和其他例外的元素都要靠手工印刷"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "共 1,282 页，每页排版 2,500 多字；一副字型含 290 种活字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "这本书每页排版了2,500多字，共1,282页"
+      },
+      {
+       "block": "S0097",
+       "quote": "古腾堡的一副字型包括了290种活字"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指四十二行《圣经》这一版本，不指其他早期印本《圣经》",
+     "state": "inferred",
+     "basis": "来源以「第一本《圣经》」与行数描述该书，未提其余版本",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "舍弗也设计了大号字体《圣经》中相当多的内容"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记排版与工艺，不记存世部数与藏地",
+     "state": "inferred",
+     "basis": "来源只作工艺叙述，未给存世数量",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "福斯特与皮特达成共同印刷《圣经》的协议，并使其于1455年问世"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "manufactured_by",
+     "target": "institution-gutenberg-workshop-ch06",
+     "scope": "1450—1455 年美因茨印制",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "古腾堡为了完成第一本《圣经》的印刷做出了一系列努力"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以它说明活字印刷的成品标准：版式、行数、字体与手工加印的装饰并存。",
+   "questions": "印刷部数与纸张用量，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-schoffer-ch06",
+   "title": "皮特·舍弗",
+   "aliases": [
+    "Peter Schöffer"
+   ],
+   "description": "古腾堡的助手与领班，后与福斯特合伙印书。本卡只记来源所述其角色。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Peter Schöffer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他的助手和领班皮特·舍弗（Peter Schöffer, 1425—"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "图书彩饰员；抄写员；印刷匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "是一位有丰富经验的图书彩饰员和抄写员"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "参与设计大号字体《圣经》；与福斯特合印《拉丁诗集》等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "舍弗也设计了大号字体《圣经》中相当多的内容"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1425—1503 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "皮特·舍弗（Peter Schöffer, 1425—"
+      },
+      {
+       "block": "S0091",
+       "quote": "1503年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其在古腾堡诉讼中的角色与合伙印书，不评价其道德",
+     "state": "inferred",
+     "basis": "来源陈述其作证事实，未加评断",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "前雇员皮特·舍弗指证了他的前老板"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明印刷工场的技术骨干往往出身抄写与彩饰，故早期印本模仿手写体。",
+   "questions": "他在字体设计中的具体贡献，来源只说「很可能也参与」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "actor",
+   "id": "institution-gutenberg-workshop-ch06",
+   "title": "古腾堡印刷工场",
+   "aliases": [
+    "美因茨印刷所"
+   ],
+   "description": "古腾堡在美因茨设立、后由福斯特与舍弗接手的印刷工场。本卡只记来源所述其归属变化。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "古腾堡印刷工场（美因茨）",
+     "state": "inferred",
+     "basis": "来源未给正式名称，只称其印刷设备与合伙公司",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "并把自己的印刷设备抵押了出去"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1450 年前后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "1450 到 1455 年间，古腾堡为了完成第一本《圣经》的印刷做出了一系列努力"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "美因茨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "这是奠定两人在欧洲印刷业主要地位的第一家合伙公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "古腾堡；约翰·福斯特；皮特·舍弗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "福斯特与皮特达成共同印刷《圣经》的协议"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "因债务诉讼由福斯特与舍弗的合伙公司接手",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "福斯特要求他立刻连本带息还清欠款"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设立与易手，不记其设备清单",
+     "state": "inferred",
+     "basis": "来源只说印刷设备被抵押，未列设备",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "学者们认为，古腾堡曾一度获得支持去开设另一家印刷厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明早期印刷业需靠借贷维持，资金链断裂即导致技术与设备易主。",
+   "questions": "诉讼后古腾堡是否保留部分设备，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-nuremberg-chronicle-ch06",
+   "title": "《纽伦堡纪事》",
+   "aliases": [
+    "Liber Chronicarium"
+   ],
+   "description": "1493 年克伯格公司出版的世界史插图本，用 645 块雕版印 1,800 多幅插图。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Liber Chronicarium",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "《纽伦堡纪事》（Liber Chronicarium）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "插图本史书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "最出名的一本插图书是1493年出版的《纽伦堡纪事》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1493 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "1493年出版的《纽伦堡纪事》"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "纽伦堡安东·克伯格公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "645 块原创雕版组成 1,800 多幅木刻插图；史实人物与城市风景的雕版可重复利用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "共使用645块原创雕版组成了1,800多幅木刻插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书规模与插图生产，不评价其史料价值",
+     "state": "inferred",
+     "basis": "来源只作规模与制作方式的叙述",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "他们还要制作样本或模型，用来帮助决定最终的页面设计"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "哈特曼·斯科德所撰世界史，六百页；史实人物与城市风景的雕版可重复利用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "六百页的《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明大规模插图出版需要可复用的雕版与版面样本。",
+   "questions": "印数与售价，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-koberger-ch06",
+   "title": "安东·克伯格",
+   "aliases": [
+    "Anton Koberger"
+   ],
+   "description": "纽伦堡印刷出版商，15—16 世纪最大的印刷商。本卡只记来源所述其规模。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Anton Koberger",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "安东·克伯格（Anton Koberger，约1440/1445—1513年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷商；出版商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "它是15世纪至16世纪最大的印刷商"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《纽伦堡纪事》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "六百页的《纽伦堡纪事》"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 1440/1445—1513 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "（Anton Koberger，约1440/1445—1513年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其企业规模与代表出版物，不记其销售网络",
+     "state": "inferred",
+     "basis": "来源只给出版社数与雇工人数",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "克伯格公司拥有24家出版社，雇用工匠数目超过100人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明印刷业已出现拥有多家出版社与百人以上雇工的企业。",
+   "questions": "「24 家出版社」是分支还是书坊数，来源未辨。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-cranach-ch06",
+   "title": "老卢卡斯·克拉纳赫",
+   "aliases": [
+    "Lucas Cranach the Elder"
+   ],
+   "description": "萨克森宫廷画师，为路德绘制肖像并经营高产工坊。本卡只记来源所述其工坊与印刷合作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lucas Cranach the Elder",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "老卢卡斯·克拉纳赫（Lucas Cranach the Elder, 1472—1553年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "宫廷画师；工坊主持人；印刷社管理者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "曾在维滕堡任职萨克森州（Saxony）公爵的宫廷画师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "路德及其家人肖像；路德画像木刻雕版；《新约全书》木刻插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "克拉纳赫的工坊还制作了路德1522年9月译本的《新约全书》（New Testament）的木刻插图"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1472—1553 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "（Lucas Cranach the Elder, 1472—1553年）"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "两个儿子与十多个助手在工坊协作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "两个儿子和十多个助手一起帮助他完成各式各样的委托任务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其工坊组织与印刷宣传品，不评价其绘画风格",
+     "state": "inferred",
+     "basis": "来源侧重工坊产能与宗教宣传用途",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "他们的工坊依靠高产占据了德国部分市场"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明图像成为宗教改革的传播手段，且靠工坊的高产实现。",
+   "questions": "工坊的委托分工如何计价，来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-durer-ch06",
+   "title": "阿尔布雷特·丢勒",
+   "aliases": [
+    "Albrecht Dürer"
+   ],
+   "description": "德国画家与版画技师，兼写比例与造字理论。本卡只记来源所述其技艺与著作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Albrecht Dürer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "阿尔布雷特·丢勒（Albrecht Dürer, 1471—1528年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；版画技师；理论作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "丢勒还是一位理论家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "纽伦堡市盾形纹章；《度量的艺术，圆规和尺子》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "为纽伦堡市设计了一枚市徽"
+      },
+      {
+       "block": "S0142",
+       "quote": "《度量的艺术，圆规和尺子》（Underweysung der Messung mit dem Zirckel und Richtscheyt）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1471—1528 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "（Albrecht Dürer, 1471—1528年）"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "提出把罗马字母限制在方形框内的造字体系，以及在手抄本基础上构造 Textura 的模型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0142",
+       "quote": "提出了一个将罗马字母限制在一个方形框中的造字体系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其版画技艺与造字理论，不评价其绘画成就",
+     "state": "inferred",
+     "basis": "来源侧重其多技艺与理论著作，未作画作分析",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "他熟练掌握了木刻印版、雕版、蚀刻和铜版雕刻技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明版画技师同时可以是字体与比例理论的作者。",
+   "questions": "其造字体系是否实际用于铸字，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-holbein-ch06",
+   "title": "小汉斯·霍尔拜因",
+   "aliases": [
+    "Hans Holbein the Younger"
+   ],
+   "description": "巴塞尔画家与书籍插图师，为弗罗本设计标题页与首字母装饰。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Holbein the Younger",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "汉斯·霍尔拜因（Hans Holbein the Younger，约1497—1543年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；书籍插图师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "并在那里担任了木刻插画和书籍标题页的设计工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《死亡之舞》系列；《旧约全书》插图；书籍标题页与首字母装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "特别是其《死亡之舞》（Dance of Death）系列以及《旧约全书》（Old Testament）中的作品"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 1497—1543 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "（Hans Holbein the Younger，约1497—1543年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其书籍装饰与插图，不评价其肖像画",
+     "state": "inferred",
+     "basis": "来源只叙述他在巴塞尔的印书工作",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "霍尔拜因曾使用木刻雕版创造了一种全新的书籍装饰设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明书籍装饰从纹样堆砌转向与文本主题呼应的设计。",
+   "questions": "他与弗罗本的雇佣关系年限，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-froben-ch06",
+   "title": "约翰·弗罗本",
+   "aliases": [
+    "Johann Froben"
+   ],
+   "description": "巴塞尔印刷匠与出版人，与伊拉兹马斯合作推动人文读物印刷。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Johann Froben",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "约翰·弗罗本（Johann Froben, 1460—1527年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷匠；出版人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "是一位为推动巴塞尔成为重要出版中心做出很多贡献的印刷匠和出版人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伊拉兹马斯部分书稿的出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "其中还将自己的一些书稿交给他出版"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1460—1527 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "（Johann Froben, 1460—1527年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其与人文主义学者的合作及企业传承，不记其书目",
+     "state": "inferred",
+     "basis": "来源只提伊拉兹马斯与家族继承",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "弗罗本去世之后，他的印刷和出版企业由他的儿子，之后再由他的孙子继承"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明印刷商与学者结盟，使巴塞尔成为人文主义出版中心。",
+   "questions": "弗罗本印行的书目数量，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-jenson-ch06",
+   "title": "尼古拉斯·简森",
+   "aliases": [
+    "Nicolas Jenson"
+   ],
+   "description": "法国铸币匠出身的威尼斯印刷匠，制出影响深远的罗马字模。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nicolas Jenson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "法国人尼古拉斯·简森（Nicolas Jenson, 1420—1480年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "铸币匠；印刷匠；字模制作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "作为法国图尔市（Tours）皇家造币厂的前任大师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "尤西比乌斯《福音护教论》罗马字体（1470）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "简森在1470年为尤西比"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1420—1480 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "（Nicolas Jenson, 1420—1480年）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其字体被一些学者认为是有史以来最出众的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "制作了被一些学者认为是有史以来最为出众的字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字模成就与方法转向，不记其出版书目",
+     "state": "inferred",
+     "basis": "来源集中于字体设计与排版原则",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "简森将字体设计构建于排版印刷的原则上，而非基于早期的手抄本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明字体设计摆脱手抄传统、转向印刷自身的排版原则。",
+   "questions": "他是否在美因茨随古腾堡学艺，来源只说「有人推测」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-aldus-ch06",
+   "title": "阿尔都斯·马努蒂乌斯",
+   "aliases": [
+    "Aldus Manutius"
+   ],
+   "description": "威尼斯阿尔丁出版社创办人，以希腊罗马经典与口袋书著称。本卡只记来源所述其出版。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Aldus Manutius",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "学者；印刷出版人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "阿尔都斯是研究希腊的学者，周围聚集了一群古典文学的学者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "阿尔丁出版社（1494 年成立）；1502 年希腊罗马作家系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "他在1494年成立了阿尔丁（Aldine）出版社"
+      },
+      {
+       "block": "S0160",
+       "quote": "在1502年出版了一系列希腊和罗马著名作者的作品"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1450—1515 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "（Aldus Manutius, 1450—1515年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其出版活动与书版设计，不评价其校勘质量",
+     "state": "inferred",
+     "basis": "来源侧重书目、字体与版式",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "阿尔都斯可能是口袋书的发明人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明出版人可同时是学者与版式创新者，并把罗马字体推广到德国以外。",
+   "questions": "阿尔丁出版社的规模与印数，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-hypnerotomachia-ch06",
+   "title": "《寻爱绮梦》",
+   "aliases": [
+    "Hypnerotomachia Poliphili"
+   ],
+   "description": "1499 年阿尔丁出版社印行的插图本，以简洁版式树立新的优雅标准。本卡只记来源所述其排版。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Hypnerotomachia Poliphili",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "《寻爱绮梦》（Hypnerotomachia Poliphili"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "插图本小说",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "这是阿尔都斯出版的唯一一本插图丰富的图书"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1499 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "《寻爱绮梦》，1499年"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "普力菲罗在古代城市游历，书中记录古城废墟与历史碑文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "这本书讲述了普力菲罗（Poliphilus）在古代城市的游历"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "木刻印版轮廓很薄，文字与插图周围留白充足",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "木刻印版的轮廓很薄，不同于大部分德国印刷的造型和阴影"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其版式与插图风格，不解读其文本寓意",
+     "state": "inferred",
+     "basis": "来源只作版式与视觉描述",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "published_by",
+     "target": "institution-aldine-press-ch06",
+     "scope": "1499 年威尼斯印行",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "阿尔都斯·马努蒂乌斯，《寻爱绮梦》，1499年"
+      }
+     ]
+    }
+   ],
+   "significance": "来源把它与《纽伦堡纪事》的拥挤排版对照，作为插图本版式的转折。",
+   "questions": "插图的绘者与刻工，来源未交代。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "actor",
+   "id": "institution-aldine-press-ch06",
+   "title": "阿尔丁出版社",
+   "aliases": [
+    "Aldine Press"
+   ],
+   "description": "阿尔都斯 1494 年在威尼斯设立的出版社。本卡只记来源所述其书目与字体。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "阿尔丁出版社（Aldine）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "他在1494年成立了阿尔丁（Aldine）出版社"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1494 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "他在1494年成立了阿尔丁（Aldine）出版社"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "威尼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "苏比亚克之后，威尼斯成为意大利印刷业的中心"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "阿尔都斯·马努蒂乌斯；字体设计弗兰西斯科·格里夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "其设计师是博洛尼亚的弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "「海豚与锚缠绕」图形，印于书籍末页作社徽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "阿尔都斯著名的“海豚与锚缠绕”图形被印在了书籍的末页上，作为出版社的徽章符号"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设立、主持者与社徽，不记其经营账目",
+     "state": "inferred",
+     "basis": "来源只作书目与版式层面的叙述",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "在1502年出版了一系列希腊和罗马著名作者的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明出版社开始以固定徽记作为品牌标识。",
+   "questions": "社徽的设计者，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-griffo-ch06",
+   "title": "弗兰西斯科·格里夫",
+   "aliases": [
+    "Francesco Griffo"
+   ],
+   "description": "博洛尼亚字模设计师，斜体字设计与制作第一人。本卡只记来源所述其字体。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francesco Griffo",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "博洛尼亚的弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字模设计师；字模雕刻师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "格里夫是斜体字字体设计与制作的第一人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "斜体字；为阿尔丁设计的两款罗马字体（含《寻爱绮梦》用字）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "格里夫为阿尔都斯设计了另两 款罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1450—1518 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "（Francesco Griffo, 1450—1518年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体创新，不评价其与阿尔都斯的合作纠纷",
+     "state": "inferred",
+     "basis": "来源只述字体来源与用途",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "这种字体由教皇官邸或档案馆手写的尚书院草体（cancelleresca corsiva）或宫廷草体（chancery cursive）发展而来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明斜体字源自宫廷草书，本为节省版面而非强调。",
+   "questions": "斜体字首次用于哪本书，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-tory-ch06",
+   "title": "杰弗里·托里",
+   "aliases": [
+    "Geoffroy Tory"
+   ],
+   "description": "法国印刷匠、字型设计师与著者，1529 年著《鲜花遍野》。本卡只记来源所述其贡献。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Geoffroy Tory",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "杰弗里·托里（Geoffroy Tory, 1480—1533年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "学者；印刷匠；字型设计师；雕工；书籍彩饰师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "一位曾留学意大利，并为艾斯提艾尼做过校读的学者、印刷匠、字型设计师和雕工"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《鲜花遍野》；1530 年被任命为国王印刷匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0187",
+       "quote": "1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury）"
+      },
+      {
+       "block": "S0187",
+       "quote": "这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1480—1533 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "（Geoffroy Tory, 1480—1533年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其著作与官职，不评价其字体设计水平",
+     "state": "inferred",
+     "basis": "来源以《鲜花遍野》的三项主张为主",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "他建议对彼时罗马字母表中的23个字母在 $10 \\times 10$ 的网格中进行构建并给出了方法"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明字体设计开始以网格与人体比例为据，并进入国家任命体系。",
+   "questions": "《鲜花遍野》的印数与影响范围，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-champ-fleury-ch06",
+   "title": "《鲜花遍野》",
+   "aliases": [
+    "Champ Fleury"
+   ],
+   "description": "托里 1529 年所著、以字体为主题的第一份理论文本。本卡只记来源所述其三项目的。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Champ Fleury",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0187",
+       "quote": "《鲜花遍野》（Champ Fleury）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "字体理论著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0187",
+       "quote": "《鲜花遍野》是以字体为主题的第一份理论文本"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1529 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0187",
+       "quote": "1529年，托里完成了一件重要的字体创作"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "提出重音与变音符号以精确表音；重审罗马字体史与人体比例；给出 23 个字母的网格构字法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "撇号、变音符号以及简单的标点符号来促进法语更加精确地表示语言的细微差别"
+      },
+      {
+       "block": "S0209",
+       "quote": "他建议对彼时罗马字母表中的23个字母在"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "以打点版画技术作出白点构成的花饰方框",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "运用打点版画技术制作出了白点构成的精致花纹图案"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其三项主张与版式，不评估其构字法的数学正确性",
+     "state": "inferred",
+     "basis": "来源只列出主张，未作技术评价",
+     "evidence": [
+      {
+       "block": "S0209",
+       "quote": "托里重新改良了字体比例"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "authored_by",
+     "target": "person-tory-ch06",
+     "scope": "1529 年著",
+     "evidence": [
+      {
+       "block": "S0187",
+       "quote": "1529年，托里完成了一件重要的字体创作——《鲜花遍野》"
+      }
+     ]
+    }
+   ],
+   "significance": "来源把它列为以字体为主题的第一份理论文本。",
+   "questions": "书中 23 字母网格法的具体尺寸，来源只提 10×10。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-garamond-ch06",
+   "title": "克劳德·加拉蒙蒂",
+   "aliases": [
+    "Claude Garamond"
+   ],
+   "description": "托里门下的独立印刷匠与字模雕刻师，以罗马体与希腊皇家字体著称。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Claude Garamond",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷匠；字模雕刻师；字体设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "希腊皇家字体；1550 年前后为罗伯特·艾斯提艾尼设计的罗马体与斜体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "特别是1550年左右为印刷商罗伯特·艾斯提艾尼（Robert Estienne, 1503—1559年）设计的罗马体和斜体"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 1490—1561 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体作品与师承，不记其印本目录",
+     "state": "inferred",
+     "basis": "来源集中于字体委托与风格评价",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "加拉蒙蒂在大小写字母的设计上十分注重协调"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "trained_under",
+     "target": "person-tory-ch06",
+     "scope": "16 世纪初习艺",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以他说明字体设计脱离书法模仿、转向以金属字模为准的形态。",
+   "questions": "「希腊皇家字体」的委托人与用途，来源只提为 19 世纪前希腊字母设计奠定基调。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-romain-du-roi-ch06",
+   "title": "皇家罗马字体",
+   "aliases": [
+    "Romain du roi"
+   ],
+   "description": "1692 年起由法国学者委员会设计、格朗让刻模的皇家字体。本卡只记来源所述其方法。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体（罗马体活字）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "新的字母表叫作“皇家罗马字体”（Romain du roi）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铜质雕版（字模）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "格朗让拿到的铜质雕版是在学院派的栅格网约束下制作出来 的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "尼古拉斯·加宗领导的委员会；字型雕刻师菲利普·格朗让",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1692 年起设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "到了1692年，他的继任者路易十四召集了一批学者"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以 48×48 网格规范每个字母，追求数学上的和谐",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "他们决定使用一种 $48\\times48$ 的网格栅来规范每个字母的设计，希望以此来实现数学上的和谐"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指皇家罗马字体这一套字模，不指其后世复刻",
+     "state": "inferred",
+     "basis": "来源只述设计与雕刻过程，未提复刻与数字化",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "与早期模仿书法制作的字模已经大不相同"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其设计方法与刻模，不评价其排版效果",
+     "state": "inferred",
+     "basis": "来源只作方法叙述",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "使得最终的形式克服了原始绘图的生硬与刻板"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "designed_by",
+     "target": "person-grandjean-ch06",
+     "scope": "1692 年起刻模",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以它说明字体设计首次由委员会按几何网格统一规范。",
+   "questions": "该字体实际用于哪些书，来源未说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-grandjean-ch06",
+   "title": "菲利普·格朗让",
+   "aliases": [
+    "Philippe Grandjean"
+   ],
+   "description": "法国字型雕刻师，把网格图纸转为铜质字模。本卡只记来源所述其工作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Philippe Grandjean",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "菲利普·格朗让（Philippe Grandjean, 1666—1714年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字型雕刻师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "字模设计由字型雕刻师菲利普·格朗让"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "皇家罗马字体的字模",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "新的字母表叫作“皇家罗马字体”（Romain du roi）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1666—1714 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "（Philippe Grandjean, 1666—1714年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其刻模工作，不记其其他字体",
+     "state": "inferred",
+     "basis": "来源只提他与皇家罗马字体的关系",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "格朗让能够凭借自己的经验完成从纸质到铜版上的转换"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明图纸与字模之间仍需工匠经验来修正几何的生硬。",
+   "questions": "他的学徒与工坊，来源未提。"
+  }
+ ],
+ "mentions": []
+}

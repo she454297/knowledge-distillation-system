@@ -1,0 +1,492 @@
+{
+ "doc_id": "2026-design-history-ch05-asia-africa-americas",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-gunpowder-formula-ch05",
+   "title": "火药配方与《武经总要》",
+   "description": "火药配方最早记录于1044年出版的《武经总要》，早于1250年罗吉尔·培根所记成分；该书涵盖战舰、火攻船、喷火器、发射机等武器，同时是雕版印刷代表作。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "火药配方最早记录于1044年出版的《武经总要》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "该书早于1250年培根所记火药成分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "该书同时是插图丰富的雕版印刷代表作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器，同时也是令人印象深刻的雕版印刷代表作。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把军事技术文献同时作为印刷史证据使用。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "pub-wujing-zongyao-ch05",
+   "title": "《武经总要》",
+   "description": "1044年刊行的军事技术汇编，记录最早的火药配方，涵盖战舰、火攻船、喷火器、发射机等武器类型，插图丰富。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《武经总要》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "军事技术专著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1044年出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "涵盖海军战舰、火攻船到喷火器、发射机等武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器，同时也是令人印象深刻的雕版印刷代表作。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只用其火药配方与印刷特征，不涉全书版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器，同时也是令人印象深刻的雕版印刷代表作。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "现存最早载有火药配方的印刷文献，兼具技术史与印刷史价值。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-firearms-ch05",
+   "title": "宋代火器谱系",
+   "description": "火药战争早于配方刊行：五代十国已有活塞泵喷火器；宋代设大型制造厂生产火长矛、火箭、火焰喷射器、火攻船，另有装炸药的铸铁壳炸弹、空中爆炸的信号弹、陶瓷或金属容器手榴弹与发射小型炮弹的青铜炮。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "宋代设大型制造厂生产火长矛、火箭、火焰喷射器与火攻船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在宋代，有生产使用火药的“火器”大型制造厂，其中包括火长矛、火箭、火焰喷射器和火攻船。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "另有铸铁壳炸弹、信号弹、早期手榴弹与青铜炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "其他火药驱动的装备包括装满炸药和铸铁外壳的炸弹、在空中爆炸的信号弹、扔向敌人的装满火药的陶瓷或金属容器的早期手榴弹和发射小型炮弹的青铜大炮。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "活塞泵喷火器在宋代之前的五代十国已用于战斗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "例如，在宋朝之前的五代十国时期，活塞泵喷火器就已在战斗中使用。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在宋代，有生产使用火药的“火器”大型制造厂，其中包括火长矛、火箭、火焰喷射器和火攻船。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "呈现火器从燃烧剂到爆炸性弹药的连续谱系。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-song-shipyard-navy-ch05",
+   "title": "宋代造船业与常设海军",
+   "description": "海外奢侈品与香料需求催生海上贸易，政府支持的造船业成为主要产业并雇用大量熟练工匠，带动灯塔与港口仓库建设，泉州、广州、厦门兴起；1161年对金战役中宋海军造出明轮快船，装备发射火药炸弹的弹射器。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "政府支持的造船业成为主要产业并雇用大量熟练工匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "中国国内对外国奢侈品和香料的高需求孕育 了海上贸易，因此获得政府支持的造船产业成为主要产业，进而雇用了许多熟练的工匠。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1161年对金战役中造出明轮驱动快船并装火药弹射器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "1161年，在北方对金的战役中，宋朝海军建造了由明轮驱动的快船。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "李约瑟记1162至1183年间造大量不同大小的明轮船，个别一边有十一个桨轮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "乔瑟芬·李约瑟（Joseph Needham）认为，在1162至1183年之间，海军建造了大量不同大小的明轮船只，一些船只仅一边就有十一个桨轮。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "中国国内对外国奢侈品和香料的高需求孕育 了海上贸易，因此获得政府支持的造船产业成为主要产业，进而雇用了许多熟练的工匠。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "军事需求与海外贸易共同推动造船成为国家产业。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cai-lun-paper-ch05",
+   "title": "蔡伦造纸与卷轴形制",
+   "description": "汉代主要创新为纸，归功于汉和帝时期官员蔡伦于105年的发明：天然纤维浸泡捣浆稀释，以筛浸取纸浆淋干；书写卷轴由纸张黏合而成，形制类似埃及纸莎草卷轴。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "蔡伦于105年以纤维捣浆抄造之法发明纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "中国在汉朝的一项主要创新发明是纸，这要归功于汉和帝时期的一位官员蔡伦（50-121年）在105年的发明。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "卷轴由纸张黏合而成，形制类同纸莎草卷轴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "书写的卷轴是由纸张黏合而成，类似于埃及人之前制作的纸莎草卷轴。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此前中国在印刷上已有大规模机械化生产的倾向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "在欧洲出现类似的发明之前，中国在印刷上已经有大规模机械化生产的倾向。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "中国在汉朝的一项主要创新发明是纸，这要归功于汉和帝时期的一位官员蔡伦（50-121年）在105年的发明。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "造纸是印刷与书籍形制的前提技术。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-woodblock-diamond-sutra-ch05",
+   "title": "雕版印刷与《金刚经》",
+   "description": "约公元770年凸版印刷已很发达：书画家或工匠在宣纸上以毛笔墨绘，再雕镌于木板、上墨印刷，与欧洲数百年后的木版印刷方式相似；雕版用于印刷现存最古老书籍之一的中国版《金刚经》，868年唐刊，手卷形式。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "雕版印刷流程为书绘于纸、雕镌木板、上墨印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "用于印刷868年唐刊手卷本《金刚经》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "该方式与欧洲数世纪后的木版印刷相似",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "这类似于欧洲几个世纪后产生的木版印刷方式。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "雕版印刷的完整工序在此定型，并留下有明确纪年的实物。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-diamond-sutra-868-ch05",
+   "title": "《金刚经》868年印本",
+   "description": "现存最古老的印刷书籍之一，中国版佛教文本，手卷形式，868年唐刊，以雕版印刷制成。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "雕版印刷佛经手卷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）；"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纸与墨，雕版木版印制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "868年，唐朝",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版。"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "先绘写于宣纸，再雕镌木板印制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指868年唐刊手卷本，不含后世刻本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其印制方式与纪年，不涉译本与出土地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "印刷史断代的基准实物。",
+   "questions": "",
+   "batch": "batch-03"
+  }
+ ]
+}

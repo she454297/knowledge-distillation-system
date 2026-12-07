@@ -1,0 +1,2352 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-meyer-directorship-ch21",
+   "title": "汉斯·迈耶接任包豪斯校长",
+   "description": "格罗皮乌斯辞职后，1927 年被他聘来领导第一建筑学院的瑞士建筑师迈耶成为新校长；其政见与格罗皮乌斯同属左倾现代社会主义。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "校长更替",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "汉斯·迈耶成为新的校长"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "格罗皮乌斯辞职之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "1927年，格罗皮乌斯聘请这位瑞士建筑师担任第一建筑学院的领导者"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德绍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "汉斯·迈耶成为新的校长"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "汉斯·迈耶；沃尔特·格罗皮乌斯（前任）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "格罗皮乌斯聘请这位瑞士建筑师担任第一建筑学院的领导者"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "由建筑学院领导者升任校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "实际上，迈耶与格罗皮乌斯并无太大的差异"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "建筑学院成为托腾住宅项目的主要支撑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "在迈耶的管理下，建筑学院成为格罗皮乌斯在德绍完成托腾住宅（Törten housing）时最为重要的支撑者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记任命的表决程序与任期条款",
+     "state": "not_found",
+     "scope": "任命程序本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "汉斯·迈耶成为新的校长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从建筑学院的头，变成整所学校的头。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-torten-housing-ch21",
+   "title": "托腾住宅（Törten housing）",
+   "description": "格罗皮乌斯在德绍完成的住宅项目，由标准化组件构成，建筑学院为其最重要支撑；虽存在结构问题，但所倡导的廉价高效住宅模式逐渐在德国建筑业普及。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Törten housing（托腾住宅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "格罗皮乌斯在德绍完成托腾住宅（Törten housing）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "住宅区（标准化组件建造）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "这座由标准化组件构成的建筑"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·格罗皮乌斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "格罗皮乌斯在德绍完成托腾住宅"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记建造年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "格罗皮乌斯在德绍完成托腾住宅（Törten housing）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "标准化组件（本章未记具体材料）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "由标准化组件构成的建筑"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以廉价高效的标准化住宅应对住房需求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "这个先锋项目所倡导的廉价高效住宅模式"
+      }
+     ]
+    },
+    {
+     "key": "condition",
+     "value": "存在结构问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "虽然这座由标准化组件构成的建筑还存在结构问题"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该住宅项目整体，非单栋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "托腾住宅（Törten housing）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记户数、造价与现存状况",
+     "state": "not_found",
+     "scope": "户数与造价本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "托腾住宅（Törten housing）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "结构有问题的住宅，模式却流传下来了。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-meyer-social-housing-ch21",
+   "title": "从社会与经济角度造房",
+   "description": "迈耶更关注如何从社会和经济角度建造合理合用的房屋，而非单纯从设计角度考量；这一取向使他与格罗皮乌斯在政见上同属左倾现代社会主义，却在方法上更偏工程与统计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "住宅的合理性优先于形式的设计感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "他更关注如何从社会和经济的角度上去建造合理合用的房屋"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“合理合用”替代“设计考量”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "而非单纯从设计的角度考量"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "汉斯·迈耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "他更关注如何从社会和经济的角度上去建造合理合用的房屋"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与格罗皮乌斯同属左倾现代社会主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "在政见上，他与格罗皮乌斯一样，都是左倾现代社会主义理念的拥护者"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "住房问题的约束是造价与使用，不是风格",
+     "state": "inferred",
+     "basis": "由“社会经济角度”与“非单纯设计角度”的对立推出",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "如何从社会和经济的角度上去建造合理合用的房屋"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "托腾住宅；建筑学院的教学取向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "建筑学院成为格罗皮乌斯在德绍完成托腾住宅（Törten housing）时最为重要的支撑者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体的造价核算方法",
+     "state": "not_found",
+     "scope": "核算方法本章无据",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "从社会和经济的角度"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先算得起，再谈好不好看。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-meyer-contributions-ch21",
+   "title": "迈耶的三项实事",
+   "description": "尽管迈耶对科学与技术的偏重及极端左翼主张引起师生对立，本章仍列出其三件实事：引入科学、工程与社会学讲师；将家具工作室并入金属工作室并研究廉价家具；以展览宣传亲民家具成果。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "迈耶的贡献在课程结构与廉价家具课题，而非产品风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "迈耶依然还是为包豪斯做了许多实事"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "三件事：引讲师、并工作室、办展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "首先，迈耶带来了一批掌握着科学、工程和社会学的讲师"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "汉斯·迈耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "迈耶依然还是为包豪斯做了许多实事"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "其科学主义与左翼政治令不少师生产生对立情绪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "虽然迈耶对科学与技术的注重，以及他极端的左翼政治主张令不少师生产生了对立情绪"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "理论演说对课程发展有至关重要的影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "他们的这些理论演说对课程的发展有着至关重要的影响"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "家具工作室并入金属工作室；廉价家具课题；莱比锡与莫斯科展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "他将家具工作室并入金属工作室中，在实践课程中重点研究廉价家具的设计课题"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "家具工作室在其任内“默默无闻”，不及布劳耶时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "迈耶时期的家具工作室就显得有些默默无闻了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记所聘讲师的具体名单",
+     "state": "not_found",
+     "scope": "名单本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "一批掌握着科学、工程和社会学的讲师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他做的都是建制上的事，作品史里看不见。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hassenpflug-ch21",
+   "title": "古斯塔夫·哈森福鲁格（Gustav Hassenpfug）",
+   "description": "1907—1997，包豪斯设计师；以亚伯斯设计的模块单元制成木制折叠桌椅，为迈耶时期家具工作室的重要作品之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustav Hassenpfug",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "古斯塔夫·哈森福鲁格（Gustav Hassenpfug, 1907—1997）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1997",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "古斯塔夫·哈森福鲁格（Gustav Hassenpfug, 1907—1997）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用了约瑟夫·亚伯斯设计的模块单元制成的木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "木制折叠桌椅（用亚伯斯模块单元）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用了约瑟夫·亚伯斯设计的模块单元制成的木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其学籍与后续执业",
+     "state": "not_found",
+     "scope": "学籍本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "古斯塔夫·哈森福鲁格（Gustav Hassenpfug, 1907—1997）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "亚伯斯的模块，被拿去做折叠桌。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-hassenpflug-folding-ch21",
+   "title": "哈森福鲁格的木制折叠桌椅",
+   "description": "以亚伯斯设计的模块单元制成的木制折叠桌椅，迈耶时期家具工作室的重要作品；在“人民公寓”与莫斯科展中展出。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "木制折叠桌椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用了约瑟夫·亚伯斯设计的模块单元制成的木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "折叠桌、折叠椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "古斯塔夫·哈森福鲁格（采用亚伯斯的模块单元）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "古斯塔夫·哈森福鲁格（Gustav Hassenpfug, 1907—1997）运用了约瑟夫·亚伯斯设计的模块单元"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木材；亚伯斯的模块单元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "以标准模块单元拼接并可折叠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用了约瑟夫·亚伯斯设计的模块单元"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "面向廉价家具课题，便于收纳与运输",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "在实践课程中重点研究廉价家具的设计课题"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1929 年莱比锡“人民公寓”；次年莫斯科展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "第一次是在1929年的莱比锡城"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该套折叠桌椅，非单件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量与售价",
+     "state": "not_found",
+     "scope": "尺寸与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "木制折叠桌椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "能折叠、能拼装，才进得了小公寓。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bredendieck-ch21",
+   "title": "欣·布雷登迪克（Hin Bredendieck）",
+   "description": "1904—1995，包豪斯设计师；以钢管与胶合板设计折叠椅，为迈耶时期家具工作室的重要作品之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hin Bredendieck",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "欣·布雷登迪克（Hin Bredendieck, 1904—1995）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1995",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "欣·布雷登迪克（Hin Bredendieck, 1904—1995）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "钢管胶合板折叠椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其学籍与后续执业",
+     "state": "not_found",
+     "scope": "学籍本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "欣·布雷登迪克（Hin Bredendieck, 1904—1995）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "钢管加胶合板，是迈耶时期最经济的一组材料。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-bredendieck-folding-chair-ch21",
+   "title": "布雷登迪克钢管胶合板折叠椅",
+   "description": "以钢管与胶合板制成的折叠椅，迈耶时期家具工作室的重要作品；与哈森福鲁格的木制折叠桌椅同属廉价家具课题的成果。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "钢管胶合板折叠椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "折叠椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "欣·布雷登迪克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "欣·布雷登迪克（Hin Bredendieck, 1904—1995）运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢管；胶合板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "钢管框架＋胶合板座面，可折叠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "廉价家具课题下的可折叠方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "重点研究廉价家具的设计课题"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该椅型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量与是否投产",
+     "state": "not_found",
+     "scope": "尺寸与投产本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用钢管和胶合板设计的折叠椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两种工业材料，一把可折的椅子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-people-apartment-ch21",
+   "title": "“人民公寓”（People's Apartment）展",
+   "description": "1929 年莱比锡城的包豪斯展览，把亲民家具陈列在公寓的起居室、卧室与厨房中；是迈耶宣传廉价家具成果的第一次展示。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "住宅陈设展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "它们被陈列在包豪斯“人民公寓”（People's Apartment）内的起居室、卧室以及厨房中"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1929",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "第一次是在1929年的莱比锡城"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "莱比锡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "第一次是在1929年的莱比锡城"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "包豪斯（迈耶主持）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "迈耶在一些展览中宣传了这些亲民的家具设计成果"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以整套公寓的起居室、卧室与厨房为陈列场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "它们被陈列在包豪斯“人民公寓”（People's Apartment）内的起居室、卧室以及厨房中"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "哈森福鲁格折叠桌椅等廉价家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "运用了约瑟夫·亚伯斯设计的模块单元制成的木制折叠桌椅"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "以整套公寓陈设展示廉价家具的使用场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "陈列在包豪斯“人民公寓”（People's Apartment）内的起居室、卧室以及厨房中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展场面积与观众人数",
+     "state": "not_found",
+     "scope": "展场与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "第一次是在1929年的莱比锡城"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "不是摆家具，是摆一整套生活。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-moscow-exhibition-ch21",
+   "title": "莫斯科展（1930）",
+   "description": "“人民公寓”之后的第二次展出，总结包豪斯 1928 至 1930 年间的设计成果；本章以“第二年”指称其年份。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "成果展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "随后则是在第二年举办的莫斯科展上"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1929 年次年",
+     "state": "inferred",
+     "basis": "原文称“第二年”，据 1929 年推算为 1930 年",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "第一次是在1929年的莱比锡城"
+      },
+      {
+       "block": "S0152",
+       "quote": "随后则是在第二年举办的莫斯科展上"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "莫斯科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "在第二年举办的莫斯科展上"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "此次展览总结了包豪斯在1928年至1930年间的设计成果"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以展览总结三年间的设计成果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "此次展览总结了包豪斯在1928年至1930年间的设计成果"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "1928—1930 年间的设计成果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "此次展览总结了包豪斯在1928年至1930年间的设计成果"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展期、场馆与展品清单",
+     "state": "not_found",
+     "scope": "展期与场馆本章无据",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "随后则是在第二年举办的莫斯科展上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所德国学校，把三年的成果搬到莫斯科去展。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-junkers-ch21",
+   "title": "容克斯飞机厂（Junkers）",
+   "description": "德绍的飞机制造企业；约斯特·施密特的部门为其设计展览，是包豪斯展览设计业务的客户之一。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "容克斯飞机厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "他的部门不仅为德绍的容克斯飞机厂设计展览"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "工业企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "德绍的容克斯飞机厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "德绍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "德绍的容克斯飞机厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "容克斯飞机厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份、规模与产品型号",
+     "state": "not_found",
+     "scope": "厂史本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "德绍的容克斯飞机厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所设计学校，给飞机厂做展台。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-ig-farben-ch21",
+   "title": "I. G. 法尔本（I.G. Farben）",
+   "description": "大型化学工厂；施密特的广告与印刷工作室获得其所有报纸广告的订单，是包豪斯在迈耶时期最大的商业客户之一。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "I. G. 法尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "还获得了I. G. 法尔本（I.G.Farben）这家大型化学工厂所有报纸广告的订单"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "工业企业（化工）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "这家大型化学工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "化工产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "大型化学工厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与规模",
+     "state": "not_found",
+     "scope": "厂史本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "这家大型化学工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家化学托拉斯把全部报纸广告交给了一所设计学校。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-peterhans-ch21",
+   "title": "沃尔特·佩德汉斯（Walter Peterhans）",
+   "description": "1897—1960，摄影工作室掌管者（该室 1929 年成立）；加入包豪斯前已是知名工业与肖像摄影师，尤擅静物特写，故在广告摄影中如鱼得水。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Peterhans",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "沃尔特·佩德汉斯（Walter Pederhans, 1897—1960）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "沃尔特·佩德汉斯（Walter Pederhans, 1897—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影师；摄影工作室掌管者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "掌管者沃尔特·佩德汉斯"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德绍包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "施密特的广告和印刷工作室得到了1929年成立的摄影工作室的支持"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列其摄影作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "沃尔特·佩德汉斯（Walter Pederhans, 1897—1960）"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "静物特写与广告摄影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "他尤其擅长静物特写摄影，这也令他能够在广告摄影中的发展如鱼得水"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "中译名作“佩德汉斯”而原文拼作 Pederhans，疑译名与拼写来源不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "沃尔特·佩德汉斯（Walter Pederhans, 1897—1960）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学或受聘细节与作品目录",
+     "state": "not_found",
+     "scope": "履历本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "在加入包豪斯前就已是知名的工业及肖像摄影师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先成名，再进校——他带来的是行业标准。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "textile",
+   "role": "subject",
+   "id": "work-rasch-wallpaper-ch21",
+   "title": "拉施墙纸",
+   "description": "舍佩尔率壁画工作室为墙纸生产商埃米尔·拉施设计，质地精细、花纹与众不同；仅第一年就销售 450 万卷，是迈耶时期最成功的商业运作。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "拉施（Rasch）墙纸系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "受墙纸生产商埃米尔·拉施（Emil Rasch）委托而设计的这些墙纸"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "墙纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "这些墙纸有着精细的质地和与众不同的花纹"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉尼克·舍佩尔（率壁画工作室）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "由汉尼克·舍佩尔率领的壁画工作室完成的墙纸设计"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "埃米尔·拉施（Emil Rasch）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "受墙纸生产商埃米尔·拉施（Emil Rasch）委托"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纸（本章未记具体纸质）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "有着精细的质地和与众不同的花纹"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "第一年销售 450 万卷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "仅在第一年就销售了450万卷"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以精细质地与特殊花纹替代具象图案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "有着精细的质地和与众不同的花纹"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该系列墙纸，非单卷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "这些墙纸有着精细的质地和与众不同的花纹"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的花色数量与单价",
+     "state": "not_found",
+     "scope": "花色与单价本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "仅在第一年就销售了450万卷"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "四百五十万卷——包豪斯最成功的一件“产品”其实是墙纸。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-rasch-ch21",
+   "title": "埃米尔·拉施（Emil Rasch）",
+   "description": "墙纸生产商；委托包豪斯壁画工作室设计墙纸系列，该系列首年销售 450 万卷。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "埃米尔·拉施（Emil Rasch）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "受墙纸生产商埃米尔·拉施（Emil Rasch）委托"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "工业企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "墙纸生产商埃米尔·拉施"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "墙纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "受墙纸生产商埃米尔·拉施（Emil Rasch）委托"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "汉尼克·舍佩尔（外部设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "由汉尼克·舍佩尔率领的壁画工作室完成的墙纸设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该企业所在地与创立年份",
+     "state": "not_found",
+     "scope": "厂史本章无据",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "墙纸生产商埃米尔·拉施（Emil Rasch）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个人名，同时是厂名。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-meyer-dismissal-ch21",
+   "title": "1930 年迈耶被要求辞职",
+   "description": "格罗皮乌斯在任时力求政治中立，迈耶却容许共产党员入校并与莫斯科保持紧密联系；1930 年德绍市政委员会决定命其辞去校长一职。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "校长被免职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "这种政治态度使得德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1930",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "1930年，这种政治态度使得德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德绍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "德绍市政委员会"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "德绍市政委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "汉斯·迈耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "命他辞去校长一职"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "容许共产党员入校，并与莫斯科保持紧密联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "迈耶却容许共 产党员进入到学校中来，并与莫斯科保持着紧密的联系"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "市政委员会以其政治态度为由要求辞职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "1930年，这种政治态度使得德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "迈耶去职，部分学生随其赴苏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "他将一部分学生带去了苏联"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记表决票数与继任安排",
+     "state": "not_found",
+     "scope": "表决与继任本章无据",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "德绍市政委员会最终决定命他辞去校长一职"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "政治立场成了校长的任期条件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-bauhaus-brigade-ch21",
+   "title": "包豪斯旅（Bauhaus Brigade）",
+   "description": "迈耶去职后带往苏联的一部分学生组成的团队；以饱满热情参加“斯大林第一个五年计划”中一个充满野心的建筑项目。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "建筑师与学生团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "这支被称作“包豪斯旅”（Bauhaus Brigade）的团队"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "迈耶去职之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "他将一部分学生带去了苏联"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "苏联",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "他将一部分学生带去了苏联"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "由包豪斯师生组成，参与苏联五年计划的建筑项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "也以饱满的热情参加了“斯大林第一个五年计划”（Stalin's First Five-Year Plan）中一个充满野心的建筑项目"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "汉斯·迈耶及其带走的部分学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "他将一部分学生带去了苏联"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记团队人数、项目名称与建成情况",
+     "state": "not_found",
+     "scope": "人数与项目本章无据",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "这支被称作“包豪斯旅”（Bauhaus Brigade）的团队"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所学校的政治分歧，最后变成了一支赴苏的建筑队。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mies-ch21",
+   "title": "米斯·凡·德·罗（Mies van der Rohe）",
+   "description": "1886—1969，建筑师；1930 年取代迈耶任包豪斯校长，把研究重心转向建筑，将家具、金属与壁画工作室整合为独立的室内设计学院；1932 年迁柏林，1933 年 8 月关闭学校。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mies van der Rohe",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "米斯·凡·德·罗（Mies van der Rohe, 1886—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；包豪斯第三任校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德绍／柏林包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "取代了迈耶的位置"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "包豪斯末期的建筑与室内教学体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "米斯将学校划分为两个主要的发展领域：建筑与室内设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其此前建筑作品与流亡经历",
+     "state": "not_found",
+     "scope": "作品与流亡本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "最后一任校长，把学校改回建筑，然后关掉了它。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-mies-restructuring-ch21",
+   "title": "米斯对包豪斯的重组",
+   "description": "米斯将家具、金属与壁画工作室整合为独立的室内设计学院，自 1932 年起由丽丽·莱许掌管（她同时主管纺织工作室）；学校被划分为建筑与室内设计两个领域。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "教学建制重组",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "家具、金属和壁画工作室被整合为独立的室内设计学院"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1932 年起（莱许掌管内设学院）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "自1932年起，室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德绍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "在学校发展的最后阶段"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "米斯·凡·德·罗；丽丽·莱许",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "三个工作室合并为室内设计学院，学校分为建筑与室内设计两域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "米斯将学校划分为两个主要的发展领域：建筑与室内设计"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "教学重心转向建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他将研究的重心转移到了建筑的方向"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记重组后的课程表与师资名单",
+     "state": "not_found",
+     "scope": "课程与师资本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "家具、金属和壁画工作室被整合为独立的室内设计学院"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三个工作室并成一个学院，方向重新回到建筑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-reich-ch21",
+   "title": "丽丽·莱许（Lilly Reich）",
+   "description": "1885—1947，室内建筑师；1932 年起掌管包豪斯室内设计学院，同时是纺织工作室的主管；认为关键是如何为家庭提供价格合适的家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lilly Reich",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1947",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "丽丽·莱许（Lilly Reich, 1885—1947）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "室内建筑师；室内设计学院与纺织工作室主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "掌管着这个部门，同时她还是纺织工作室的主管"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德绍／柏林包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "自1932年起，室内建筑师丽丽·莱许"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "包豪斯室内设计学院的教学组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "掌管着这个部门"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "她认为关键是如何为家庭提供价格合适的家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "在丽丽·莱许看来，其中的关键则是如何为家庭提供价格合适的家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其此前与米斯的合作项目",
+     "state": "not_found",
+     "scope": "合作项目本章无据",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "丽丽·莱许（Lilly Reich, 1885—1947）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她管两个部门，关心的只有一件事：家具的价格。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-arndt-ch21",
+   "title": "阿尔弗雷德·阿恩特（Alfred Arndt）",
+   "description": "1896—1976，包豪斯旧学生；在室内设计研讨会中最早注意到独户住宅设计问题。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alfred Arndt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "室内设计师；包豪斯旧学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "最早注意到这个问题的是曾经的学生阿尔弗雷德·阿恩特"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "最早注意到这个问题的是曾经的学生阿尔弗雷德·阿恩特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列其作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其学籍与后续执业",
+     "state": "not_found",
+     "scope": "学籍本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "讨论独户住宅时，最先开口的是一个旧学生。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-mies-single-family-house-ch21",
+   "title": "米斯时期的独户住宅取向",
+   "description": "米斯任校长时极为关注独户住宅设计，这与迈耶的激进社会议程有较大差别；室内设计研讨会的关键问题转为如何为家庭提供价格合适的家具。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "教学重心由集体社会议程转向独户住宅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "他极为关注独户住宅的设计，这与汉斯·迈耶所提出的激进社会议程有较大的差别"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以独户住宅为室内设计的核心对象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "他极为关注独户住宅的设计"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "米斯·凡·德·罗；阿尔弗雷德·阿恩特（最早提出）；丽丽·莱许",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "最早注意到这个问题的是曾经的学生阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "迈耶时期以廉价集合住宅与社会议程为主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "这与汉斯·迈耶所提出的激进社会议程有较大的差别"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "对象从“社会”缩到“家庭”，设计问题随之具体化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "其中的关键则是如何为家庭提供价格合适的家具"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "室内设计研讨会的家具课题；1931 年制造联盟家用标准化家具大赛获奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "并在1931年德意志制造联盟家用标准化家具大赛中获得了奖项"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记独户住宅的具体方案",
+     "state": "not_found",
+     "scope": "方案本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "他极为关注独户住宅的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从“社会住宅”退到“独户住宅”，问题变小，也更具体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-bauhaus-closure-final-ch21",
+   "title": "1932 年德绍闭校与 1933 年最终关闭",
+   "description": "1932 年年末，已含众多纳粹党人的德绍议会关闭包豪斯；米斯把学校迁到柏林一间空置的电话工厂，1933 年 8 月不得不彻底关闭。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "学校被关闭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "在1932年年末，已经包含有众多纳粹党人的德绍议会关闭了包豪斯"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1932—1933",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "在1932年年末"
+      },
+      {
+       "block": "S0157",
+       "quote": "1933年8月，他不得不关闭了学校"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德绍；柏林（空置电话工厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "米斯将学校搬到了柏林一间空置的电话工厂里"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "德绍议会（含众多纳粹党人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "已经包含有众多纳粹党人的德绍议会"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "米斯将学校搬到了柏林"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "包豪斯的社会主义、共产主义或现代主义价值观与纳粹党截然不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "都与纳粹政党的看法截然不同"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "德绍闭校→迁柏林电话工厂→1933 年 8 月关闭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "米斯将学校搬到了柏林一间空置的电话工厂里"
+      },
+      {
+       "block": "S0157",
+       "quote": "1933年8月，他不得不关闭了学校"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "包豪斯终结",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "1933年8月，他不得不关闭了学校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记迁移后的师生人数与最后一批学生去向",
+     "state": "not_found",
+     "scope": "师生人数本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "1933年8月，他不得不关闭了学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所学校被两次关闭：一次断经费，一次断政体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-bauhaus-values-vs-nazis-ch21",
+   "title": "包豪斯价值与纳粹的对立",
+   "description": "本章结语：包豪斯中无论是社会主义、共产主义还是简单的现代主义价值观，都与纳粹政党的看法截然不同——这是学校最终无法存续的根本原因。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "包豪斯的价值取向与纳粹意识形态不可兼容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "归根结底，包豪斯中无论是社会主义、共产主义还是简单的现代主义价值观，都与纳粹政党的看法截然不同"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "三种价值（社会主义、共产主义、现代主义）在结论中被并列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "无论是社会主义、共产主义还是简单的现代主义价值观"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "包豪斯师生；纳粹政党（对立面）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "都与纳粹政党的看法截然不同"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "德绍议会已含众多纳粹党人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "已经包含有众多纳粹党人的德绍议会"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "现代主义本身即被视为与纳粹世界观冲突",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "还是简单的现代主义价值观"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未展开纳粹方面的具体指控",
+     "state": "inferred",
+     "basis": "本章只作断言，未引纳粹方面文献",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "都与纳粹政党的看法截然不同"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记纳粹文化政策的具体条文",
+     "state": "not_found",
+     "scope": "政策条文本章无据",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "都与纳粹政党的看法截然不同"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "不是风格不合，是世界观不合。",
+   "questions": ""
+  }
+ ]
+}

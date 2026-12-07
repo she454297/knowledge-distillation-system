@@ -1,0 +1,1098 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-henri-julien-ch14",
+   "title": "亨利·朱利安",
+   "description": "蒙特利尔画家、插画家与漫画家；为《蒙特利尔明星报》画政治漫画，并为许多关于法裔加拿大人生活的图书作插图。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henri Julien（1852—1908年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "以及亨利·朱利安（Henri Julien, 1852—1908年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；插画家；漫画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "蒙特利尔画家、插画家和漫画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《蒙特利尔明星报》政治漫画；法裔加拿大人生活题材插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他也为《蒙特利尔明星报》（Montreal Star）绘制政治漫画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其职业与刊物，不记其具体漫画作品",
+     "state": "inferred",
+     "basis": "来源只作职业交代",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他还为许多关于法裔加拿大人生活的图书画过插图"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-grip-ch14",
+   "title": "《格里普》",
+   "description": "政治讽刺周报，由漫画家约翰·本戈创立，1873至1894年间出版，带线刻插图，刊载针对首相麦克唐纳的辛辣讽刺画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Grip（《格里普》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "另外一家同时期出现的杂志是政治讽刺周报《格里普》（Grip）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "政治讽刺周报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "另外一家同时期出现的杂志是政治讽刺周报《格里普》（Grip）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1873年至1894年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "《格里普》在1873年至1894年之间出版，带有线刻插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊期与讽刺对象，不记各期内容",
+     "state": "inferred",
+     "basis": "来源只作刊物介绍",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "它刊载了本戈那辛辣的针对首相约翰·A.麦克唐纳（John A. McDonald）的讽刺画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-john-bengough-ch14",
+   "title": "约翰·本戈",
+   "description": "加拿大漫画家，《格里普》创办人；其针对首相麦克唐纳的讽刺画是该刊的核心内容。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Bengough（1851—1923年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "漫画家；刊物创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《格里普》及其政治讽刺画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "它刊载了本戈那辛辣的针对首相约翰·A.麦克唐纳（John A. McDonald）的讽刺画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊物与讽刺画，不记其个人生平",
+     "state": "inferred",
+     "basis": "来源只作创办交代",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-grip-ltd-ch14",
+   "title": "格里普有限公司",
+   "description": "由《格里普》在90年代中期孕育出的照相凸版印刷所兼商业艺术工作室，位于多伦多，承揽广告、招贴、日历与书籍插图。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Grip Ltd（格里普有限公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "《格里普》孕育了格里普有限公司（Grip Ltd）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "90年代中期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "到了90年代中期，《格里普》孕育了格里普有限公司（Grip Ltd）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "多伦多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "它位于多伦多"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "照相凸版印刷；广告、招贴、日历、书籍插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "这是一家照相凸版印刷所，也是商业艺术工作室"
+      },
+      {
+       "block": "S0053",
+       "quote": "承揽各种业务，包括 广告、招贴、日历和书籍插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其业务范围，不记其客户",
+     "state": "inferred",
+     "basis": "来源只作业务描述",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "承揽各种业务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-toronto-art-league-almanacs-ch14",
+   "title": "多伦多艺术联盟年历",
+   "description": "多伦多艺术学生联盟1893至1904年间出版的年历，成为工艺美术运动与新艺术运动影响加拿大的端口；设计者熟悉克兰、也受《工作室》与美国杂志封面影响。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "联盟年历成为工艺美术与新艺术运动对加拿大施加影响的端口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "设计年历的艺术家都是联盟成员，联盟1898年更名为多伦多美术联盟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "设计日历的艺术家都是多伦多美术学生联盟的成员"
+      },
+      {
+       "block": "S0054",
+       "quote": "该联盟在1898年更名为多伦多美术联盟，主要负责描绘加拿大主题"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "成员熟悉克兰《书籍装饰插图》，并受《工作室》与布拉德利、里德等人封面影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "一些成员对于沃尔特·克兰（Walter Crane）的《书籍装饰插图》（The Decorative Illustration of Books）之类的书籍驾轻就熟"
+      },
+      {
+       "block": "S0054",
+       "quote": "还可能有威尔·布拉德利（Will Bradley）和刘易斯·里德（Louis Rhead）等人的美国杂志的封面的影响"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "霍华德1896年年历与克劳奇1898年年历显出影响，使出版商开始关注本国插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这种影响在A.H.霍华德（A.H.Howard,1854—1916年）设计的1896年年历的封面和封底上显而易见，其图案由风格化的叶饰组成"
+      },
+      {
+       "block": "S0054",
+       "quote": "这在罗伯特·维尔·克劳奇（Robert Weir Crouch,1865—1943年）设计的1898年年历封面上也有所显现"
+      },
+      {
+       "block": "S0054",
+       "quote": "使得加拿大的出版商们开始关注本国的插画家，而不像以前那样只依赖英美画家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记年历这一渠道及其风格来源，不记联盟的组织史",
+     "state": "inferred",
+     "basis": "来源只作影响路径说明",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "这些日历设计得优雅大方"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章唯一一条把\"风格传播\"落到具体印刷品上的证据链：年历—联盟—出版商。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-canadian-poster-backwardness-ch14",
+   "title": "加拿大海报的平淡与例外",
+   "description": "19世纪加拿大海报很少显现欧洲新潮流与美国90年代杂志海报的影响，多为宽幅套色平版并把产品图像插入其中；1896年查利纳的作品在展览上一枝独秀。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "加拿大海报发展很少受欧洲新潮流与美国杂志海报影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "加拿大海报在19世纪的发展没有或很少显现出欧洲新潮流的影响"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "艺术联盟成员对海报画很感兴趣，多伦多平版印刷公司是重要广告海报生产商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "艺术联盟的成员也对海报画很感兴趣"
+      },
+      {
+       "block": "S0055",
+       "quote": "它也是一个重要的广告海报生产商"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "大多数海报是宽幅套色平版印刷，以产品图像插入其中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "大多数海报是宽幅的套色平版印刷，以产品图像插入其中"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "查利纳1896年在安大略艺术家社团展览上以一幅色粉画一枝独秀",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "但出生在英国的画家弗雷德里克·斯普劳斯顿·查利纳（Frederick Sproston Challener, 1869—1959年）的作品却在1896年安大略艺术家社团的展览上一枝独秀"
+      },
+      {
+       "block": "S0055",
+       "quote": "他用软性色粉颜料描绘了一位半裸的女性斜倚在湖畔的草丛中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记总体平淡与个别例外，不记各厂商的海报名录",
+     "state": "inferred",
+     "basis": "来源只作品评",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "19世纪的海报创作平淡无奇"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-challener-ch14",
+   "title": "弗雷德里克·斯普劳斯顿·查利纳",
+   "description": "生于英国的加拿大画家，1896年以一幅软性色粉画的半裸女性斜倚湖畔，在安大略艺术家社团展览上一枝独秀，其感性气息为当时加拿大平面设计所缺乏。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederick Sproston Challener（1869—1959年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "弗雷德里克·斯普劳斯顿·查利纳（Frederick Sproston Challener, 1869—1959年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；海报与商业美术作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "出生在英国的画家弗雷德里克·斯普劳斯顿·查利纳"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1896年安大略艺术家社团展览上的色粉画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "的作品却在1896年安大略艺术家社团的展览上一枝独秀"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一件展览作品，不记其壁画与插图书目",
+     "state": "inferred",
+     "basis": "来源只作风格评价",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "这使人想到欧洲印象主义图像"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-van-horne-ch14",
+   "title": "威廉·科尼利厄斯·范·霍恩",
+   "description": "美国人，1882年任加拿大太平洋铁路公司总经理、1888年任总裁；把铁路设想为加拿大旅游业庞大计划的核心，并亲自领导最初的广告宣传。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Cornelius Van Horne（1843—1915年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "铁路经理人；公司总裁；宣传策划者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这个美国人在1882年成为公司的总经理，而后在1888年成为其总裁"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "CPR 宣传计划；弗兰特纳克饭店与班芙温泉酒店；国家公园系统建议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "CPR在范·霍恩的领导下承接了两座大型饭店的建造"
+      },
+      {
+       "block": "S0058",
+       "quote": "范·霍恩还建议政府建立一个国家公园系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其铁路经营与宣传，不记其工程背景",
+     "state": "inferred",
+     "basis": "来源只作职务与举措",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "范·霍恩本人领导了铁路公司最初的广告宣传，以招揽乘客"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "范·霍恩是本章\"设计由运输企业统筹\"的核心人物：画家、摄影师、印刷商都由铁路公司的宣传部调度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cpr-tourism-system-ch14",
+   "title": "CPR 的旅游系统构想",
+   "description": "范·霍恩很早就把铁路预想为发展加拿大旅游业庞大计划的核心，把铁路旅行、海上旅行、饭店与西部国家公园联结成系统工程。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "铁路被预想为旅游业庞大计划的核心，铁路、海运、饭店与国家公园被联成系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "范·霍恩很早就将这条铁路预想为发展加拿大旅游业的庞大计划的核心内容"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "宣传计划在铁路1885年竣工之前就已开始培植",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "在铁路还没有在1885年竣工之前就已开始培植其宣传计划"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1884年三艘苏格兰造船只投入使用；1887年提供横渡太平洋旅行，1891年提供环球旅行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "1884年，加拿大太平洋铁路公司将建造于苏格兰造船厂的三艘船投入使用"
+      },
+      {
+       "block": "S0058",
+       "quote": "但是到了1887年，公司开始提供横渡太平洋的旅行；1891年，又提供环球旅行"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "公司承接弗兰特纳克饭店与班芙温泉酒店，并推动国家公园系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "位于魁北克市的富于历史感的弗兰特纳克饭店以及西部的班 芙温泉酒店"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记系统构想与设施，不记票价与客流",
+     "state": "inferred",
+     "basis": "来源只作构想说明",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "这是一个系统工程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-cpr-advertising-production-ch14",
+   "title": "CPR 广告宣传的生产方式",
+   "description": "范·霍恩投资报刊广告、海报与宣传手册，雇用以排字、插图与平版印刷见长的商业艺术家，并请画家画车窗外的风景；早期招贴以垂直格式排金属与木质字体。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "宣传以报刊广告、海报与手册并行，并雇商业艺术家完成排字与插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他投资报刊广告、海报以及宣传手册"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "所雇商业艺术家对排字、插图和包括平版印刷在内的复制技术都得心应手",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他雇用了商业艺术家，这些人对于排字、插图和包括平版印刷在内的复制技术都得心应手"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "请画家画火车车窗外的风景；首批资料含《新公路向东》一文与精雅黑白插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他还聘请画家画出火车车窗外的风景"
+      },
+      {
+       "block": "S0059",
+       "quote": "妙笔生花地记述了加拿大风光的绮丽壮美，精雅的黑白插图与之相得益彰"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "早期招贴提供列车时刻表，以垂直格式排金属与木质字体，凸版与铜钢版结合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "早期的招贴提供列车时刻表并遵循传统，以垂直格式将金属和木质字体一行接一行地排好"
+      },
+      {
+       "block": "S0059",
+       "quote": "印刷技术往往是凸版印刷和铜版或钢版的结合"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记生产组织与版式惯例，不记各幅招贴的图像",
+     "state": "inferred",
+     "basis": "来源只作方式描述",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "范·霍恩本人领导了铁路公司最初的广告宣传"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-new-highway-to-the-east-ch14",
+   "title": "《新公路向东：越过加拿大的高山、草原与河流》",
+   "description": "CPR 首批宣传资料中的一篇文章（后作宣传册），记述加拿大风光的绮丽壮美，配精雅黑白插图；范·霍恩本打算亲自撰写。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The New Highway to the East: Across the Mountains, Prairies and Rivers of Canada",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "名为《新公路向东：越过加拿大的高山，草原与河流》（The New Highway to the East: Across the Mountains, Prairies and Rivers of Canada）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "宣传册",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "第一批宣传推广资料中有一篇文章"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "CPR 首批宣传资料时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "第一批宣传推广资料中有一篇文章"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "加拿大太平洋铁路公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他投资报刊广告、海报以及宣传手册"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该文的性质与配图，不记其作者",
+     "state": "inferred",
+     "basis": "来源只作资料说明",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "范·霍恩本打算亲自写这篇文章的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-notman-son-ch14",
+   "title": "威廉·诺特曼父子公司",
+   "description": "蒙特利尔的摄影公司，受范·霍恩委托拍摄西部草原与穿越落基山脉的铁路建设场面；部分照片成为版画来源，进入公司宣传资料。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "William Notman and Son（威廉·诺特曼父子公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "威廉·诺特曼父子公司（William Notman and Son）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "蒙特利尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "范·霍恩也委托了蒙特利尔的一家摄影公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "摄影；供版画用的底片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "去拍摄西部草原以及穿越落基山脉的铁路线的建设场面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其受托拍摄，不记其摄影技术",
+     "state": "inferred",
+     "basis": "来源只作委托关系",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "这些照片的一部分成为版画的来源"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-cpr-publicity-department-ch14",
+   "title": "CPR 宣传部",
+   "description": "由乔治·汉姆建立的铁路公司宣传部门，职能是策划实施促销计划以吸引乘客，持续生产手册、宣传册与海报，需刻版、照片与平版印刷图像。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "CPR 宣传部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "汉姆后来建立了CPR的宣传部"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1893年范·霍恩移交宣传工作之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "1893年，在成为CPR总裁的数年之后，范·霍恩将宣传工作交给前任旅客代理人戴维·麦克尼克尔"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "乔治·汉姆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "汉姆后来建立了CPR的宣传部"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "手册；宣传册；海报；刻版与平版印刷图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "包括手册、宣传册、海报，如此等等，这就需要刻版、照片和平版印刷图像"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记部门职能与产出，不记其预算与人员编制",
+     "state": "inferred",
+     "basis": "来源只作职能说明",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "其职能为策划和实施促销计划， 以吸引乘客"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-george-ham-ch14",
+   "title": "乔治·汉姆",
+   "description": "新闻记者，1893年起协助麦克尼克尔主持CPR宣传，后建立CPR宣传部；该部门持续生产广告材料，并间接促成加拿大第一次全国性绘画运动。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Ham（1847—1926年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "一位名叫乔治·汉姆（George Ham, 1847—1926年）的新闻记者"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "新闻记者；铁路宣传主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "汉姆后来建立了CPR的宣传部"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "CPR 宣传部及其宣传材料体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "汉姆后来建立了CPR的宣传部，其职能为策划和实施促销计划"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其宣传职能，不记其记者生涯",
+     "state": "inferred",
+     "basis": "来源只作任职交代",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "协助他工作的是一位名叫乔治·汉姆（George Ham, 1847—1926年）的新闻记者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cpr-national-painting-ch14",
+   "title": "CPR 无意间促成的全国性画派",
+   "description": "CPR 在持续生产宣传材料的过程中，不经意间开创了加拿大第一次全国性绘画运动，其主要特征是加拿大风光的描绘。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "CPR 不经意间开创了以加拿大风光为特征的第一次全国性绘画运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "加拿大太平洋铁路公司不经意间开创了加拿大的第一次全国性绘画运动或画派，其主要特征为加拿大风光的描绘"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "宣传部不断生产广告材料，需要刻版、照片与平版印刷图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "这包含不断生产广告材料的工作"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "宣传材料以多种语言出版，由国外几百家代理分发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "为吸引国际旅客，那些宣传材料以多种语言出版，并且由国外的几百家代理广泛分发"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1899年范·霍恩退休时宣传计划已完备，调动各地画家、插画家、商业艺术家与摄影师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "到了1899年范·霍恩以总裁身份退休时，加拿大太平洋铁路公司的复杂的宣传计划已经准备停当，这份计划调动了加拿大各地的画家、插画家、商业艺术家，以及摄影师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记宣传与画派的关系，不记画家个人成就",
+     "state": "inferred",
+     "basis": "来源只作因果判断",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "加拿大太平洋铁路公司不经意间开创了加拿大的第一次全国性绘画运动或画派"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条把\"企业宣传\"抬到艺术史层面：一个铁路公司的宣传部成了国家风景图像的生产装置。",
+   "questions": ""
+  }
+ ]
+}

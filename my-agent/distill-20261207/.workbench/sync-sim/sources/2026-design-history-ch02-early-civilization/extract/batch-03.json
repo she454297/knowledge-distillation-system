@@ -1,0 +1,976 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-03",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "metalware",
+      "role": "subject",
+      "id": "work-lydian-gold-coin-ch02",
+      "title": "图 2.04 吕底亚金币",
+      "description": "图 2.04 所示的吕底亚金币，年代为公元前 560—公元前 546 年，正文称其描绘一头牛和一头狮子面对面的情景，并推测狮子可能代表克利萨斯王本人。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0031–S0038；图注只给中文「吕底亚金币」与年代，未给币名或藏品号"
+        },
+        {
+          "key": "object_type",
+          "value": "金币（标准重量硬币）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "图2.04：吕底亚金币"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "金。",
+          "state": "inferred",
+          "basis": "图注与正文都称其为「金币」，来源未单列材质，金由币名推得",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "图2.04：吕底亚金币，公元前560—公元前546年"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "公元前 560 年至公元前 546 年（克利萨斯王统治时期）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "公元前560—公元前546年"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "以标准重量充当价值象征，便于交换；图案取牛与狮面对面，狮子可能代表克利萨斯王本人。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0031",
+              "quote": "它描绘了一头牛和一头狮子面对面的情景"
+            },
+            {
+              "block": "S0031",
+              "quote": "但狮子可能是代表克利萨斯王自己"
+            }
+          ]
+        },
+        {
+          "key": "markings",
+          "value": "一面为牛与狮子面对面的图案；两只动物同处的含义来源称尚未明确。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0031",
+              "quote": "这两只动物在一起的含义还未明确"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.04 所示即此枚；来源未给收藏机构（版权署名为大都会博物馆的萨迪斯发掘赠品）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0038",
+              "quote": "Gift of the American Society for the Excavation of Sardis"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述图 2.04 所示这一枚金币；不含吕底亚铸币的其他类型，也不含重量、直径与成色。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0037",
+              "quote": "吕底亚金币，公元前560—公元前546年"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、图案与功能判断；币制、成色标准与流通范围不在本卡范围内，也不涉及图 2.04 是否为该王在位期间的原铸。",
+          "state": "inferred",
+          "basis": "本批关于此枚只有一条图注与两句正文",
+          "evidence": [
+            {
+              "block": "S0031",
+              "quote": "波斯大流士一世统治伊始，硬币上便刻有国王的肖像"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明铸币从一开始就是「图像＋重量」的双重信用装置：图案认人，重量认值。",
+      "questions": "图注年代与正文「最早的硬币之一」的表述是否同一枚无法确定；版权署名提到萨迪斯发掘，但图注未标出土地。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "manufacturing",
+      "role": "subject",
+      "id": "procedure-iron-smithing-ch02",
+      "title": "铁的加热锻打成形",
+      "description": "铁器时代出现的加工方式：先把铁加热软化，再打造出形状，冷却后材料硬度提升。来源称由此出现一种精于加工硬金属的新型工匠。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "铁的加热锻打（热锻）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "这种金属需要先加热软化，然后再打造出形状"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "打造武器、战车与盔甲等耐久物品。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "他们还为士兵装备上武器、战车和耐久材料 制成的盔甲"
+            }
+          ]
+        },
+        {
+          "key": "period_developed",
+          "value": "铁器时代；来源以赫梯人与亚述人的军事用铁为标志。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "铁器时代又出现了一种新型的工匠"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "铁（来源未给矿石与冶炼环节）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "他们精于加工铁这种硬金属"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "加热软化 → 打造出形状 → 冷却，冷却后硬度提升。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "这种金属需要先加热软化，然后再打造出形状，冷却之后的材料硬度提升"
+            }
+          ]
+        },
+        {
+          "key": "division_of_labour",
+          "value": "出现专事铁加工的新型工匠（铁匠）；来源把他们与陶瓷艺人相提并论，同属把材料知识、应用方式与成形能力结合的人。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "铁匠和陶瓷艺人一样，将有关材料的知识、应用方式和将其打造成可用形态的能力结合在一起"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "武器、战车、盔甲等。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "亚述人是最有效地将铁用于军事用途的种族"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记加热—锻造—冷却三步与工匠分化；渗碳、淬火等具体热处理工艺来源未涉及，不得据常识补入。",
+          "state": "inferred",
+          "basis": "S0039 只给三步与材料硬度变化，未提任何热处理名词",
+          "evidence": [
+            {
+              "block": "S0039",
+              "quote": "冷却之后的材料硬度提升"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明新材料的出现会同时造出新工种：工艺变化首先改变的是人的分工。",
+      "questions": "来源未说明加热温度与锻打次数，也未给出铁器与青铜器在硬度上的具体比较数据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "tradition",
+      "role": "context",
+      "id": "culture-phoenician-ch02",
+      "title": "腓尼基人（Phoenicians）",
+      "aliases": [
+        "Phoenicians",
+        "腓尼基"
+      ],
+      "description": "定居于新月沃地西部（今黎巴嫩及叙利亚、以色列部分地区）的航海贸易族群，约公元前 1550 年起活跃，文化高峰在公元前 1200 年至公元前 800 年；以造船、紫色印染、金属与象牙加工、字母文字著称。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "族群及其海运贸易传统（来源以职业特征与工艺专长界定，未给族属证据）。",
+          "state": "inferred",
+          "basis": "来源以「船员、贸易商和殖民者」及工艺专长界定该群体，未讨论其族源",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "腓尼基人作为船员、贸易商和殖民者而为人熟知"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "公元前 1550 年前后起活跃，至波斯人统治时期；文化高峰为公元前 1200 年至公元前 800 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "他们从公元前1550年左右开始活跃"
+            },
+            {
+              "block": "S0042",
+              "quote": "腓尼基文化的高峰出现于公元前1200年到公元前800年间"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "地中海东岸西部：今黎巴嫩以及叙利亚和以色列部分地区；另有北非殖民地，迦太基为主要商业力量。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "即如今的黎巴嫩以及叙利亚和以色列部分地区"
+            },
+            {
+              "block": "S0042",
+              "quote": "其中迦太基人（Carthage）成为主要的商业力量"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "航海、贸易与殖民；出口雪松、松木与自海螺提取染料的紫色印染布匹（叙利亚紫）；工艺专长含金属加工、象牙与木雕、黄金加工；擅长造船；发明音标字母系统。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "被称之为叙利亚紫"
+            },
+            {
+              "block": "S0042",
+              "quote": "这里的工艺专长包括金属加工、 象牙和木雕以及黄金加工"
+            },
+            {
+              "block": "S0045",
+              "quote": "腓尼基人擅长造船，发明了多种船舶"
+            }
+          ]
+        },
+        {
+          "key": "key_participants",
+          "value": "主要城市：比布鲁斯、西顿、泰尔；北非殖民地中以迦太基为主要商业力量。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "主要的腓尼基城市有比布鲁斯（Byblos）、西顿（Sidon）、泰尔（Tyre）"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "双排桨快艇与三排桨座战船；阿希雷姆石棺（图 2.06）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "希腊人称这种船为双排桨快艇（biremes）"
+            }
+          ]
+        },
+        {
+          "key": "spread_channels",
+          "value": "腓尼基商人把字母传播至整个地中海地区，使其成为该时期应用最广泛的文字系统。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "由于腓尼基商人将腓尼基字母传播至整个地中海地区"
+            }
+          ]
+        },
+        {
+          "key": "relation_to_prior",
+          "value": "字母系统建立在叙利亚北闪米特字母的基础上。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "在叙利亚北闪米特（North Semitic）字母的基础上"
+            }
+          ]
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源以职业与工艺界定这个群体，未给族属或政体边界；「腓尼基文化」与「腓尼基人」在文中交替使用，两者关系未加说明。",
+          "state": "inferred",
+          "basis": "S0042 同时使用「腓尼基人」与「腓尼基文化」，未界定区别",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "腓尼基文化的高峰出现于"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、分布、职业与工艺特征；政治制度、殖民地治理与语言谱系不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0042、S0045、S0046、S0047、S0054 都只作特征与产物陈述",
+          "evidence": [
+            {
+              "block": "S0042",
+              "quote": "腓尼基人作为船员、贸易商和殖民者而为人熟知"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把腓尼基人当作「以运输与传播立身」的文明类型：他们的设计成就集中在船与字母这两件可移动、可复制的东西上。",
+      "questions": "来源未说明「公元前 50 年左右发明吹制玻璃」一说的依据，此说与常见年代差距较大；也未给腓尼基城市的政治关系。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "vehicle",
+      "role": "subject",
+      "id": "work-bireme-ch02",
+      "title": "双排桨快艇（biremes）",
+      "description": "取代单排桨船只的双层桨战船：每边两排桨手，配桅杆与船帆，无风时以桨推进。来源称该设计在有限空间内把桨手数增为原先二倍，从而大大提高航速。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "biremes",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "希腊人称这种船为双排桨快艇（biremes）"
+            }
+          ]
+        },
+        {
+          "key": "object_type",
+          "value": "双层桨战船",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "这种双排桨船只取代了原先的单排桨船只"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0045–S0046；来源只述桨位、帆桅与性能，未给船体材料"
+        },
+        {
+          "key": "designers",
+          "value": "腓尼基人（来源未指认个人）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "腓尼基人擅长造船，发明了多种船舶"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "公元前 6 世纪结束前被三排桨座战船取代。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0046",
+              "quote": "在公元前6世纪结束前，有三层桨手位的三排桨座战船取代了双排桨快艇"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "在有限空间内把划船桨手数量增加为原先的二倍，从而大大提高航行速度；配桅杆与船帆，平时靠帆航行，无风时再命桨手划船。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "该设计能在有限的空间内把划船桨手数量增加为原先的二倍"
+            },
+            {
+              "block": "S0046",
+              "quote": "双排桨快艇还配有桅杆和船帆，船长主要依靠它们来航行"
+            }
+          ]
+        },
+        {
+          "key": "variants",
+          "value": "前身为无甲板长艇（每边设 15 到 25 个桨手，船首配锋利金属尖钉）；后继为三排桨座战船。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "他们的第一艘战船是无甲板长艇，每边设有15到25个桨手"
+            },
+            {
+              "block": "S0045",
+              "quote": "其船首配有锋利的金属尖钉"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡记的是双排桨快艇这一船型，不指某一件实物或图像；来源未给任何图版实例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "这种双排桨船只取代了原先的单排桨船只"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记桨位安排、推进方式与性能判断；船体尺度、木材与建造工序来源均未给出。",
+          "state": "inferred",
+          "basis": "S0045、S0046 只作布置与性能陈述",
+          "evidence": [
+            {
+              "block": "S0045",
+              "quote": "在有限的空间内把划船桨手数量增加为原先的二倍"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "这是本章第一个明确的「同一体积内提高密度」的设计问题：解法不是加大船体，而是叠层。",
+      "questions": "来源未说明双层桨位如何避免上层桨与下层桨互撞，也未给航速数据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "vehicle",
+      "role": "subject",
+      "id": "work-trireme-ch02",
+      "title": "三排桨座战船",
+      "description": "三层桨手位的战船，取代双排桨快艇。来源称它结合船帆与桨手两种推进方式作整体构思，单层甲板采用错层设计以承载最多桨手；船轻、易操纵，但补给空间小，多用于短途航行。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0043–S0050；来源只给中文「三排桨座战船」，未附原语言词形"
+        },
+        {
+          "key": "object_type",
+          "value": "三层桨位战船",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0046",
+              "quote": "有三层桨手位的三排桨座战船"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0046–S0050；来源只称其「非常轻」，未给木材或构件材料"
+        },
+        {
+          "key": "design_date",
+          "value": "公元前 6 世纪结束前取代双排桨快艇；图 2.05 所示的浅浮雕为公元前 400 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0046",
+              "quote": "在公元前6世纪结束前"
+            },
+            {
+              "block": "S0043",
+              "quote": "图2.05：雅典三排桨座战船，浅浮雕，希腊，公元前400年"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "结合船帆与桨手两种推进方式作整体的系统构思；单层甲板采用错层设计以承载最大数量的桨手。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "因为它结合了船帆与桨手这两种推进方式进行整体的系统构思"
+            },
+            {
+              "block": "S0049",
+              "quote": "其单层甲板采用了错层设计，从而能承载最大数量的桨手"
+            }
+          ]
+        },
+        {
+          "key": "target_user",
+          "value": "桨手：坐在捆住臀部的皮垫上，身体可在座上来回滑动，以充分利用腹部与大腿力量。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "他们坐在捆住臀部的皮垫上，身体能够在座位上来回滑动"
+            }
+          ]
+        },
+        {
+          "key": "variants",
+          "value": "其后出现四排桨与五排桨座帆船（迦太基人、雅典人）；公元前 4 世纪末至公元前 3 世纪初战船桨位增至 18 排、船员达 1,800 人，埃及人增至 30 排。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0046",
+              "quote": "其他民族如迦太基人和雅典人发明了更大的四排桨和五排桨座帆船"
+            },
+            {
+              "block": "S0049",
+              "quote": "导致战船上有多达18排桨手，组成达1,800人的船员队伍"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "岛屿与海岬之间的短途航行（因补给空间很小）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0046",
+              "quote": "故这种船多用于在岛屿和海岬间进行短途航行"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.05：雅典三排桨座战船的浅浮雕（希腊，公元前 400 年）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "图2.05：雅典三排桨座战船，浅浮雕，希腊，公元前400年"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "图 2.05 是雅典的浅浮雕，不是腓尼基船的实物；本卡记船型，图像只作形制参照。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0043",
+              "quote": "浅浮雕，希腊，公元前400年"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记桨位、推进方式、乘员姿势与使用限制；船体尺寸、龙骨结构与战术运用不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0046、S0049、S0043 只给布置、性能与一条图注",
+          "evidence": [
+            {
+              "block": "S0049",
+              "quote": "其单层甲板采用了错层设计"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以它为例说明「系统构思」：帆与桨不是两套装置，而是一套动力方案的两个工况。",
+      "questions": "18 排桨与 30 排桨的记载来源未给出处；「每排桨配更多桨手而非叠加船体层数」一句也未说明技术上限。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "id": "idea-ship-design-as-systems-work-ch02",
+      "title": "船舶设计介于工匠与建筑师之间",
+      "description": "本章的判断：船舶设计所处理的理念更接近建筑而非工艺品，造船者的身份介于工匠与建筑师之间；其难点在于协调零件生产、船壳建造与总装，并把设计意图传达给大量不同技能的工人。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "船舶设计所依据的理念比工艺品更接近建筑物，因此船舶设计师与建造者的身份介于工匠与建筑师之间；设计的难点是协调零件生产、船壳建造与总装，并把构想传达给大量不同技能的工人。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "应用于船舶设计和建造的理念和工艺品相比更接近于建筑物"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "建造这些船舶需要对设计的理解力达到一个极高的水平，这包括复杂物体的构想能力，将设计思路传达给大量不同技能工人的沟通能力，之后确保各部分能进行正确的生产和组装。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "这包括复杂物体的构想能力，将设计思路传达给大量不同技能工人的沟通能力"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "造船需要与制陶、制工具不同的设计方式，还需要机械知识；当时艺术家尚未广泛理解这些活动中的概念与计划的相互关联。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0050",
+              "quote": "造船的发展需要一种与制作陶壶或手工工具工匠不同的设计方式"
+            },
+            {
+              "block": "S0050",
+              "quote": "随着首个造船师和制作小件物体工匠之间的区分出现"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "三类工匠都要处理形式与材料，造船师还须处理力学；由此出现造船师与小件工匠的区分；直到很多世纪以后，人们才认识到设计师可以参与各种不同项目，而不只是创造单一物体。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0050",
+              "quote": "无论是造船工人、工具匠人还是陶艺工人，每个人都必须处理形式和材料的问题，造船师则还要处理力学问题"
+            },
+            {
+              "block": "S0050",
+              "quote": "人们才认识到设计师可以参与到各种不同的项目中"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "系统构思；沟通；总装",
+          "state": "inferred",
+          "basis": "主张的三个支点是构想、传达与协调装配",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "设计的挑战之处在于如何协调好组成最终产品中各部分零件的生产过程"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一身份判断与它的论证；不对「设计」是否等同于工程作评价，也不涉及后世设计职业化的历史。",
+          "state": "inferred",
+          "basis": "S0047、S0050 两块给出判断与对比，无其他例证",
+          "evidence": [
+            {
+              "block": "S0047",
+              "quote": "船舶设计师和建造者的身份介于工匠和建筑师之间"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此把「设计」从手艺里分出来：当一件东西大到需要多人分工才能做成，设计就变成了沟通与协调的工作。",
+      "questions": "「艺术家们还没有广泛理解」一句中的「艺术家」所指不明；来源也未给造船的分工名册。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-phoenician-alphabet-ch02",
+      "title": "腓尼基字母（音标字母系统）",
+      "aliases": [
+        "音标字母系统",
+        "腓尼基字母"
+      ],
+      "description": "在叙利亚北闪米特字母基础上发明的、来源称为首个字母文字系统的音标字母体系；现存最早实例刻于比布鲁斯国王阿希雷姆石棺，可追溯至公元前 11 世纪。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0054；来源只给中文「腓尼基字母」「音标字母系统」，未附原语言名称"
+        },
+        {
+          "key": "term_zh",
+          "value": "腓尼基字母",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "在叙利亚北闪米特字母基础上发明的音标字母系统；来源称其为首个字母文字系统，并由腓尼基商人传播至整个地中海地区。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "发明了一种被认为是首个字母文字系统的音标字母系统"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源称它是「被认为」的首个字母系统，属学界判断而非定论；同段又把它列为多种字母文字系统的直接或间接源头，并承认婆罗米字母一条仍有争议。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "而人们对于后者还存在相当大的争议"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "公元前 11 世纪，比布鲁斯国王阿希雷姆石棺上的铭刻。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "它可以追溯到公元前11世纪"
+            }
+          ]
+        },
+        {
+          "key": "narrower_terms",
+          "value": "希腊字母、罗马字母、阿拉伯字母、希伯来字母，以及可能的印度婆罗米字母。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "它直接促进了希腊和罗马字母的形成"
+            },
+            {
+              "block": "S0054",
+              "quote": "形成了阿拉伯和希伯来字母以及可能的印度婆罗米（Brahmi）字母"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一套文字符号体系，不是材料、工艺或器物类型",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "音标字母系统"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该系统的来源、最早实例与传播；字母表字符数、书写方向与各支系的演变细节不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批只有 S0054 一块讨论字母，且为概述",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "腓尼基字母是相当多形式不同的字母文字系统直接或间接的源头"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它与楔形文字、埃及象形文字并列，构成文字设计的三条路线：抽象表音、图像表意、字母组合。",
+      "questions": "来源未给字母表的确切字符数与书写方向，也未说明「首个字母文字系统」与更早的原始西奈铭刻之间的关系。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "product",
+      "role": "subject",
+      "id": "work-ahiram-sarcophagus-ch02",
+      "title": "图 2.06 阿希雷姆石棺",
+      "description": "比布鲁斯国王阿希雷姆的石棺，石灰岩制，刻有腓尼基铭文，年代为公元前 10 世纪（正文另称现存最早的腓尼基字母可追溯至公元前 11 世纪）。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0052–S0054；图注只给中文名与年代，未给藏品名或编号"
+        },
+        {
+          "key": "object_type",
+          "value": "石棺（刻铭）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0052",
+              "quote": "比布鲁斯国王阿希雷姆石棺"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "石灰岩。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0052",
+              "quote": "石灰岩制，刻有腓尼基铭文"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "图注作公元前 10 世纪；正文称棺上铭刻可追溯至公元前 11 世纪。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0052",
+              "quote": "公元前 10 世纪"
+            },
+            {
+              "block": "S0054",
+              "quote": "它可以追溯到公元前11世纪"
+            }
+          ]
+        },
+        {
+          "key": "client",
+          "value": "比布鲁斯国王阿希雷姆（来源仅称此棺属其所有）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0052",
+              "quote": "比布鲁斯国王阿希雷姆石棺"
+            }
+          ]
+        },
+        {
+          "key": "markings",
+          "value": "刻有腓尼基铭文，为现存最早的腓尼基字母实例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.06 所示即此棺。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0052",
+              "quote": "图 2.06：比布鲁斯国王阿希雷姆石棺"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述图 2.06 所示这一具石棺；不含棺体尺寸、形制细部与铭文释读，这些来源均未给出。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0052",
+              "quote": "石棺，石灰岩制，刻有腓尼基铭文"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记材质、年代与铭文意义；石棺的形制谱系、雕刻工匠与出土情况不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批关于此棺只有一条图注与一句正文",
+          "evidence": [
+            {
+              "block": "S0054",
+              "quote": "现存最早的腓尼基字母雕刻"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把字母的「最早实例」落在一件可指认的器物上：文字史在这里是可移动实物史。",
+      "questions": "图注的公元前 10 世纪与正文的公元前 11 世纪不一致，来源未解释；两者或指棺体与铭刻的不同年代，但无法确认。"
+    }
+  ],
+  "mentions": []
+}

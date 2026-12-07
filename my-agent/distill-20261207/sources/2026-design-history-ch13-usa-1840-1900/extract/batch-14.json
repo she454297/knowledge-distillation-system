@@ -1,0 +1,2117 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-14",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bruce-rogers-ch13",
+   "title": "布鲁斯·罗杰斯",
+   "description": "美国书籍设计师与字体设计师，先在《现代艺术》做兼职版式设计师，1896年入河畔印刷所开始书籍设计生涯；不建立重复版式，每本书分别决定字体、尺寸、纸张与装订。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bruce Rogers（1870—1957年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0386",
+       "quote": "布鲁斯·罗杰斯（Bruce Rogers, 1870—1957年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师；版式设计师；字体设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他在那儿开始了书籍设计师的生涯"
+      },
+      {
+       "block": "S0388",
+       "quote": "为J.M.鲍尔斯（J.M.Bowles）的杂志《现代艺术》（Modern Art）做兼职版式设计师"
+      },
+      {
+       "block": "S0398",
+       "quote": "他最终涉及字体设计"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "为《现代艺术》杂志做兼职版式设计；赴波士顿前已见凯姆斯科特印书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0388",
+       "quote": "罗杰斯在去波士顿之前就已经看到了凯姆斯科特印书，这完全改变了他对于书籍设计的观念"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "河畔印刷所（霍顿·米夫林公司子公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "1896年，罗杰斯来到河畔印刷所，它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "蒙台涅字体；杉多尔字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他的第一种字体是蒙台涅（1901年）"
+      },
+      {
+       "block": "S0399",
+       "quote": "这种超越在他的第二种字体杉多尔中表现出来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其书籍设计方法，不记其为各社所做的具体书目",
+     "state": "inferred",
+     "basis": "来源只作方法概述",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "罗杰斯并没有建立某种重复的特有版式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "罗杰斯把\"书是整体\"的观念带入美国书籍设计，是本章\"从装饰回到版式秩序\"的主要人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-rogers-montaigne-font-ch13",
+   "title": "蒙台涅字体",
+   "description": "罗杰斯的第一种字体，为16世纪法国散文家蒙台涅的散文集所设计，依据15世纪尼古拉斯·詹森的字体。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "蒙台涅（Montaigne）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "是为16世纪法国散文家米歇尔·德·蒙台涅（Michel de Montaigne）的散文集所设计"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他的第一种字体是蒙台涅（1901年）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "布鲁斯·罗杰斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "1896年，罗杰斯来到河畔印刷所"
+      },
+      {
+       "block": "S0398",
+       "quote": "他最终涉及字体设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他的第一种字体是蒙台涅（1901年）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "活字；字样依据15世纪尼古拉斯·詹森的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "其依据是15世纪尼古拉斯·詹森（Nicolas Jenson）的一种字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记蒙台涅这一种字体，不记罗杰斯其他字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他的第一种字体是蒙台涅（1901年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其依据与用途，不记铸刻与销售",
+     "state": "inferred",
+     "basis": "来源只作字体来源说明",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "其依据是15世纪尼古拉斯·詹森（Nicolas Jenson）的一种字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-rogers-centaur-font-ch13",
+   "title": "杉多尔字体",
+   "description": "罗杰斯的第二种字体，在蒙台涅之后12年设计，仍依靠詹森先例但青出于蓝；用于排印莫里斯·德·盖兰的散文集《杉多尔》。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "杉多尔（The Centaur）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "罗杰斯设计了莫里斯·德·盖兰（Maurice de Guérin）的散文集《杉多尔》（The Centaur）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "杉多尔字体正是由此命名"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "布鲁斯·罗杰斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "罗杰斯还是创造出一种精美的字体，青出于蓝而胜于蓝"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "蒙台涅字体之后12年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "这是在蒙台涅12年之后设计的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "活字；字样仍依靠詹森先例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "尽管又一次依靠了詹森的先例"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "用于排印《杉多尔》一书，考量文字与行距、页边、装饰的关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "罗杰斯对于源字体的拓展说明了他是如何考虑文字和行距、页边以及装饰之间的微妙关系的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记杉多尔字体与《杉多尔》一书，不记其他应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "罗杰斯设计了莫里斯·德·盖兰（Maurice de Guérin）的散文集《杉多尔》（The Centaur）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记字体来源与页面构想，不记铸字厂发行",
+     "state": "inferred",
+     "basis": "来源只作字体评价",
+     "evidence": [
+      {
+       "block": "S0399",
+       "quote": "尽管又一次依靠了詹森的先例"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-riverside-press-ch13",
+   "title": "河畔印刷所",
+   "description": "霍顿·米夫林公司子公司，罗杰斯1896年到此开始书籍设计生涯；给予设计师很大自由，专攻有限版次。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "河畔印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "1896年，罗杰斯来到河畔印刷所，它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "有限版次的高品质书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他专攻有限的版次"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其与罗杰斯的雇佣关系与出版取向，不记厂房与设备",
+     "state": "inferred",
+     "basis": "来源只作雇佣背景交代",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "在印刷公司，他们给予他很大的自由，去发挥他自己的想法"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-daniel-berkeley-updike-ch13",
+   "title": "丹尼尔·伯克利·阿普迪克",
+   "description": "美国印刷商与书籍设计师，先在河畔印刷所工作，1893年离开并创建乐山印刷所；晚年著《印刷字体拾遗》为印刷业树碑立传。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Daniel Berkeley Updike（1860—1941年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "丹尼尔·伯克利·阿普迪克（Daniel Berkeley Updike, 1860—1941年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷商；书籍设计师；字体史作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "创建了乐山印刷所，成为美国历史上首屈一指的印刷厂"
+      },
+      {
+       "block": "S0407",
+       "quote": "为印刷业树碑立传"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "河畔印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "在罗杰斯到河畔印刷所之前，丹尼尔·伯克利·阿普迪克（Daniel Berkeley Updike, 1860—1941年）在那里工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "乐山印刷所；《圣坛之书》；《印刷字体拾遗》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "他在1893年离开，并创建了乐山印刷所"
+      },
+      {
+       "block": "S0407",
+       "quote": "阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其印刷事业与字体史著作，不记其宗教出版的全部书目",
+     "state": "inferred",
+     "basis": "来源只作事业概述",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "受英国圣公会之托，他做了第一本出版物《圣坛之书》（The Altar Book）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "阿普迪克代表本章书籍设计的另一极：从工艺美术的装饰回到文艺复兴的理性秩序，并以字体史写作把判断固定下来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-merrymount-press-ch13",
+   "title": "乐山印刷所",
+   "description": "阿普迪克1893年离开河畔印刷所后创建，成为美国历史上首屈一指的印刷厂；首本出版物为受英国圣公会之托的《圣坛之书》。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "乐山印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "他在1893年离开，并创建了乐山印刷所，成为美国历史上首屈一指的印刷厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1893年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "他在1893年离开，并创建了乐山印刷所"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "丹尼尔·伯克利·阿普迪克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "他在1893年离开，并创建了乐山印刷所"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "高品质书籍印刷；宗教典籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "受英国圣公会之托，他做了第一本出版物《圣坛之书》（The Altar Book）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创立与首本出版物，不记其后的书目与停业",
+     "state": "inferred",
+     "basis": "来源只作品质评价",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "成为美国历史上首屈一指的印刷厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-altar-book-ch13",
+   "title": "《圣坛之书》",
+   "description": "乐山印刷所的第一本出版物，受英国圣公会之托；由波士顿建筑师古德休设计，历时三年，专用\"乐山\"字体，文字与插图周围满布藤蔓装饰。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《圣坛之书》（The Altar Book）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "他做了第一本出版物《圣坛之书》（The Altar Book）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "宗教典籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "受英国圣公会之托，他做了第一本出版物《圣坛之书》（The Altar Book）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伯特伦·格罗夫纳·古德休",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "该书由波士顿建筑师伯特伦·格罗夫纳·古德休（Bertram"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "用三年时间完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0405",
+       "quote": "Grosvenor Goodhue, 1869—1924 年）设计，用三年时间完成"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "\"乐山\"字体；藤蔓装饰；盘根错节的首字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0405",
+       "quote": "古德休为这本书设计了一种特殊的字体——“乐山”"
+      },
+      {
+       "block": "S0405",
+       "quote": "古德休画了文字和插图周围的藤蔓装饰，并创作出与野生植物盘根错节的首字母"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "由凯姆斯科特印刷出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0405",
+       "quote": "《圣坛之书》由凯姆斯科特印刷出版"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "凯姆斯科特印刷所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0405",
+       "quote": "《圣坛之书》由凯姆斯科特印刷出版"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记《圣坛之书》这一部书，不记乐山印刷所其他出版物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0404",
+       "quote": "他做了第一本出版物《圣坛之书》（The Altar Book）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记设计者、字体与装饰，不记印数与售价",
+     "state": "inferred",
+     "basis": "来源只记设计特征",
+     "evidence": [
+      {
+       "block": "S0405",
+       "quote": "古德休为这本书设计了一种特殊的字体——“乐山”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《圣坛之书》是工艺美术装饰与建筑式整体设计交汇的样本，也暴露出阿普迪克后来要反叛的\"厚重装饰\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-printing-types-1922-ch13",
+   "title": "《印刷字体拾遗：历史、形式和应用》",
+   "description": "阿普迪克1922年出版的两卷本字体史著作，为印刷业树碑立传；书中重估古德休的乐山字体等\"艺术\"字体，肯定其教学价值但批评其识别度。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《印刷字体拾遗：历史、形式和应用》（Printing Types: Their History, Forms and Use）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0407",
+       "quote": "阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》（Printing Types: Their History, Forms and Use）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "专著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0407",
+       "quote": "阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》（Printing Types: Their History, Forms and Use），为印刷业树碑立传"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1922年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0407",
+       "quote": "阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该书的出版与主要论点，不记其版本流变",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0407",
+       "quote": "为印刷业树碑立传"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-book-as-organism-ch13",
+   "title": "书作为有机体",
+   "description": "一本书由纸张、字体、装饰、布局等不同成分构成，它们共同形成书籍的美感；罗杰斯据此不设重复版式，每本书分别配比。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "一本书是一个有机体，各成分共同形成书籍的美感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0397",
+       "quote": "一本书是一个有机体，由不同的成分构成，如纸张、字体、装饰、布局等，它们共同形成了书籍的美感。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "罗杰斯在河畔印刷所的做法：每本书分别决定字体、尺寸、纸张、装饰与装订",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "他每本书的设计都有所不同"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "不建立重复的特有版式，逐册考虑适配",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "罗杰斯并没有建立某种重复的特有版式"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "平衡、比例与秩序超乎历史风格的界限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0398",
+       "quote": "但他书籍设计中的平衡、比例和秩序是超乎于历史风格的界限的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一原则及其在罗杰斯实践中的体现，不记其他设计师的同类主张",
+     "state": "inferred",
+     "basis": "来源只作原则陈述",
+     "evidence": [
+      {
+       "block": "S0397",
+       "quote": "它们共同形成了书籍的美感"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-rogers-beyond-arts-crafts-ch13",
+   "title": "超越凯姆斯科特：回到更早的欧陆源泉",
+   "description": "凯姆斯科特书籍激发了罗杰斯对高品质书籍的兴趣，但他很快超越工艺美术运动，转去探索被英美遗忘已久的欧陆设计源泉。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "罗杰斯迅速超越工艺美术运动的影响，转向更早的欧陆设计源泉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0403",
+       "quote": "尽管是凯姆斯科特书籍激发了罗杰斯对于高品质书籍的兴趣，但他很快就超越了工艺美术运动的影响。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "法兰西与威尼斯字体版式有精致高雅的美学传统，罗杰斯是第一位与之建立关系的美国书籍设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0400",
+       "quote": "法兰西和威尼斯字体与版式有着精致高雅的美学传统，而罗杰斯是第一位与这种美学建立关系的美国书籍设计师。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "莫里斯已回到这些源头，但以维多利亚式的清明梳理，形成厚重字体与稠密页面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0403",
+       "quote": "但他又以一种维多利亚式的清明对它们进行了梳理，以至于形成了一种厚重的字体和稠密的页面"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "罗杰斯不断吸纳法兰西和威尼斯的样本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0408",
+       "quote": "罗杰斯不断吸纳法兰西和威尼斯的样本，而阿普迪克则回到了早期不列颠风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一转向的判断，不记其具体版式做法",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0403",
+       "quote": "他转而去探索更早的欧陆设计源泉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-updike-rational-order-ch13",
+   "title": "从工艺美术装饰转向文艺复兴的理性秩序",
+   "description": "《圣坛之书》显出阿普迪克对工艺美术的痴迷，但他很快改换厚重装饰，代之以文艺复兴书籍的理性秩序，并请霍恩为指定卷册设计字体。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "阿普迪克很快改换厚重的装饰风格，代之以文艺复兴时代书籍的理性秩序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "请英国设计师赫伯特·霍恩为指定的卷册设计字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "最后，他还请来了英国设计师赫伯特·霍恩（Herbert Horne）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "霍恩设计蒙塔莱格罗字体，依据佛罗伦萨字样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "并设计了一种名为蒙塔莱格罗（Montallegro）的字体，依据的是佛罗伦萨字样"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "晚年批评唯美印刷辨识度差，违反书籍的根本目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0407",
+       "quote": "但他也批评了它们较差的识别度，这违反了书籍的根本目的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一转向及其依据，不记乐山印刷所全部书目",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "而他很快就改换了这种厚重的装饰风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-herbert-horne-ch13",
+   "title": "赫伯特·霍恩",
+   "description": "英国设计师，曾与马克穆多、塞尔温·伊梅奇参与《霍比马》创作；为阿普迪克设计四本书，并设计依据佛罗伦萨字样的蒙塔莱格罗字体。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Herbert Horne",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "他还请来了英国设计师赫伯特·霍恩（Herbert Horne）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；字体设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "由霍恩为指定的卷册设计字体"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "与马克穆多、塞尔温·伊梅奇一起参加《霍比马》的创作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "此人曾与马克穆多（Mackmurdo）和塞尔温·伊梅奇（Selwyn Image）一起参加过《霍比马》（The Hobby Horse）的创作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "蒙塔莱格罗字体；为阿普迪克设计四本书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "设计过四 本书"
+      },
+      {
+       "block": "S0406",
+       "quote": "并设计了一种名为蒙塔莱格罗（Montallegro）的字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其与阿普迪克的合作与字体，不记其意大利研究",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0406",
+       "quote": "霍恩在热衷工艺美术运动之后也对文艺复兴产生了兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-way-and-williams-ch13",
+   "title": "韦和威廉姆斯公司",
+   "description": "短命的美国书籍出版与装饰公司，信奉凯姆斯科特精神但比斯通和金博尔更受英国印刷所影响；布拉德利与罗杰斯为其做设计与装饰。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "韦和威廉姆斯公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0386",
+       "quote": "布拉德利和罗杰斯同时也为韦和威廉姆斯公司做设计和装饰"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "原创的高品质书籍；书装与装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0386",
+       "quote": "韦和威廉姆斯也生产出了一些原创的高品质的书籍"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "威尔·布拉德利；布鲁斯·罗杰斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0386",
+       "quote": "书装是委托威尔·布拉德利（Will Bradley）和布鲁斯·罗杰斯（Bruce Rogers, 1870—1957年）之类的设计师去做的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其取向与人员，不记其存续年限与书目",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0386",
+       "quote": "这个公司比较短命，也没有斯通和金博尔那么成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-advertising-agency-evolution-ch13",
+   "title": "广告代理商从中介到全案服务",
+   "description": "第一代广告代理商只接受客户广告并置于不同刊物，此后逐步提供协调文案人才、艺术家与艺术指导的服务，形成\"全套服务\"代理。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "广告代理商从中介起步，逐步提供协调文案、艺术家与艺术指导的服务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "从中介做起，广告代理商们逐步开始提供其他服务，如协调文案人才、艺术家和艺术指导，一起筹划广告。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "帕尔默与胡坡在19世纪40年代早期开始运作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "最老牌全套服务代理商为N.W.艾耶父子广告公司，1869年创建",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "由弗朗西斯·W.艾耶（Francis Wayland Ayer, 1848—1923年）和他的儿子在1869年创建"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "直到1898年广告公司才雇佣艺术指导，并专设广告设计部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "广告公司还是觉得雇佣艺术指导太过奢侈，以至于到了1898年才开始雇佣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记代理商职能的扩展，不记各代理商的全部客户名单",
+     "state": "inferred",
+     "basis": "来源只作职能叙述",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "从中介做起，广告代理商们逐步开始提供其他服务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-nw-ayer-son-ch13",
+   "title": "N.W.艾耶父子广告公司",
+   "description": "最老牌的\"全套服务广告代理商\"，由弗朗西斯·W.艾耶与其子在1869年创建；早期客户多为成药广告主，后获蒙哥马利·沃德、费里·西兹与辛格等客户。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "N.W.Ayer & Son（N.W.艾耶父子广告公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "最老牌的“全套服务广告代理商”是N.W.艾耶父子广告公司（N.W.Ayer & Son）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1869年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "和他的儿子在1869年创建"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗朗西斯·W.艾耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "由弗朗西斯·W.艾耶（Francis Wayland Ayer, 1848—1923年）和他的儿子在1869年创建"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "全套服务广告；广告设计部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "他们也专门建立了一个进行广告设计的部门"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其成立、客户与部门设置，不记其后的合并与更名",
+     "state": "inferred",
+     "basis": "来源只作行业地位说明",
+     "evidence": [
+      {
+       "block": "S0410",
+       "quote": "最老牌的“全套服务广告代理商”是N.W.艾耶父子广告公司（N.W.Ayer & Son）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ad-image-ambivalence-ch13",
+   "title": "广告用图的两难",
+   "description": "19世纪后期制造商不太愿用图像，偏好以文字为主的广告；但仍有人利用套色印刷，在色彩丰富的叙事语境中呈现产品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "制造商不愿使用图像、偏好文字广告，同时又利用套色印刷在叙事语境中呈现产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0411",
+       "quote": "制造商们开始不太愿意使用图像，并且偏好主要由文字构成的广告"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "广告在19世纪后期变得更为复杂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0411",
+       "quote": "广告在19世纪后期变得更为复杂。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "图像尺寸从商业名片到覆盖公共广告牌的大型招贴，居中者是罐装食品标签",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0411",
+       "quote": "小到制造商们赠予潜在客户的小巧的商业名片，大到可以覆盖美国城镇公共广告牌的大型招贴海报"
+      },
+      {
+       "block": "S0411",
+       "quote": "不大不小的是罐装食品的产品标签"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记对图像的态度与用法，不记具体广告作品",
+     "state": "inferred",
+     "basis": "来源只作倾向叙述",
+     "evidence": [
+      {
+       "block": "S0411",
+       "quote": "在色彩丰富的叙事语境下呈现他们的产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-poster-golden-age-ch13",
+   "title": "平版印刷海报的黄金时代",
+   "description": "约1860至1900年：1860年套色印刷术地位确立，1900年彩色摄影的竞争使广告客户转向期刊广告；其间美国平版印刷公司从60家增至700家。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "平版印刷海报的黄金时代大约在1860年至1900年之间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0413",
+       "quote": "平版印刷海报的黄金时代大约是在1860年至1900年之间。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1860年套色印刷术地位确立，1900年彩色摄影竞争使海报失宠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0413",
+       "quote": "在1860年，套色印刷术的地位得以确立，而在1900年，来自彩色摄影的竞争使得广告客户们对海报失去了兴趣"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1860至1890年间美国平版印刷公司由60家增至700家；制作者多为德捷工匠，被视为\"刚愎的保守主义者\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0413",
+       "quote": "在1860年至1890年之间，美国 平版印刷公司的数量增长了10倍，从60家增长到700家"
+      },
+      {
+       "block": "S0413",
+       "quote": "德国人和捷克人居多"
+      },
+      {
+       "block": "S0413",
+       "quote": "这使得当时的一位批评家称他们为“刚愎的保守主义者”"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "主要厂商为波士顿L.普朗、纽约萨里纳·纳普和梅杰、辛辛那提斯桥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0413",
+       "quote": "当时主要的厂商包括波士顿的L.普朗公司、纽约的萨里纳·纳普和梅杰公司（Sarony, Knapp & Major）以及辛辛那提的斯桥平版印刷海报公司（Strobridge Lithographing Company）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记时段、产量与厂商格局，不记单幅海报的图像分析",
+     "state": "inferred",
+     "basis": "来源只作行业概述",
+     "evidence": [
+      {
+       "block": "S0413",
+       "quote": "平版印刷海报的黄金时代大约是在1860年至1900年之间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-poster-narrative-shift-ch13",
+   "title": "海报构图从产品转向叙事",
+   "description": "广告海报的一次重大转变，是把产品或事件从海报主打元素变为纳入一则叙事，由叙事赋予额外意义并增加卖点。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把产品纳入叙事、由叙事赋予额外意义并增加卖点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "广告海报构图方面的一次重大转变是从将产品或事件的作为海报中的主打元素到将其纳入一则叙事或故事之中，而叙事或故事又赋予它额外的意义并为它增加了卖点。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "叙事绘画本是平版印刷海报的雏形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "在一开始这很可能更是因为叙事绘画是平版印刷海报的雏形"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "梅尔斯兄弟委托南北士兵递烟草的和解海报，人物画得呆板、僵在戏剧性一刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "他们委托别人制作了一幅海报，上面画着一名南军士兵将一撮烟草递给一名北军士兵，作为一种和解的标志"
+      },
+      {
+       "block": "S0414",
+       "quote": "人物画得极为呆板，在戏剧性的一刻僵在那里"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "海报复制无名匠人的图样，技巧娴熟多于心灵敏感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "这些匠人在技巧上的娴熟多于心灵的敏感"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记构图转变及其成因，不记各厂商的完整海报序列",
+     "state": "inferred",
+     "basis": "来源只作构图判断",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "广告海报构图方面的一次重大转变"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-poster-reverse-lettering-ch13",
+   "title": "石版海报的文字反刻",
+   "description": "在平版海报图像上附加文字，须把文字直接反刻于石板；因反刻的限度，平版文字往往格外具装饰性。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "将文字直接反刻于石板再行印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "可以将文字直接刻在石板之上，但必须是反刻"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "在已成图的海报上附加文字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "附加文字于海报图像之上需要艺术具有特殊的才能"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "石板；待附加的文字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "可以将文字直接刻在石板之上"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "在石板上反刻文字；平版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "平版印刷的文字，在艺术 家想象的范围内可以尽情发挥"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "装饰性极强的平版文字，反过来激发木刻与金属字体制造者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "而其华丽激发了木刻和金属字体的制造者，使字体更显著靡"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记文字反刻这一环节，不记图像转写石板的全过程",
+     "state": "inferred",
+     "basis": "来源只记这一工序特征",
+     "evidence": [
+      {
+       "block": "S0414",
+       "quote": "可以将文字直接刻在石板之上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-poster-white-middle-class-ch13",
+   "title": "海报描绘的白人中产生活",
+   "description": "平版海报从起居室画到纺织品店，描绘白人中产生活的一个侧面；黑人仆役有时在背景里，成为这种生活方式的\"隐形\"支撑者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "海报描绘白人中产阶级生活，黑人仆役是其\"隐形\"支撑者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0415",
+       "quote": "平版印刷海报描绘了白人中产阶级生活的一个侧面"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "场景从起居室延伸到纺织品店",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0415",
+       "quote": "从起居室到纺织品店"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "\"山姆大叔牧场\"海报由阿本德罗思兄弟绘制，纪念1876年百年博览会，画中黑人仆役从烤炉取火鸡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0415",
+       "quote": "由纽约的阿本德罗思（Abendroth）兄弟绘制，用来纪念1876年百年博览会"
+      },
+      {
+       "block": "S0415",
+       "quote": "画中有一位黑人仆役正从烤炉里取出火鸡，供家宴之用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记海报的阶层与族群构图，不记具体画家的风格",
+     "state": "inferred",
+     "basis": "来源只作图像分析",
+     "evidence": [
+      {
+       "block": "S0415",
+       "quote": "黑人仆役有时会出现在背景里，或是成为这种生活方式的一种“隐形的”支撑者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-edward-penfield-ch13",
+   "title": "爱德华·潘菲尔德",
+   "description": "美国海报设计师，曾在艺术学生联盟学画，1881至1901年间任几种哈珀刊物的艺术总监；为《哈珀月刊》作月度海报，画风松弛、女性形象保守。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edward Penfield（1866—1925年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0417",
+       "quote": "爱德华·潘菲尔德（Edward Penfield, 1866—1925年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；刊物艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0417",
+       "quote": "而后在1881至1901年之间成为几种哈珀刊物的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在艺术学生联盟学习绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0417",
+       "quote": "此人曾在艺术学生联盟学习绘画"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "哈珀刊物（1881至1901年任艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0417",
+       "quote": "而后在1881至1901年之间成为几种哈珀刊物的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《哈珀月刊》月度海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0418",
+       "quote": "在哈珀的引领之下，其他一些月刊也纷纷开始按规律定制招贴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊物海报与风格，不记其油画与插图书目",
+     "state": "inferred",
+     "basis": "来源只作风格比较",
+     "evidence": [
+      {
+       "block": "S0418",
+       "quote": "较之于谢雷刻画的那些无忧无虑的妇女，潘菲尔德为哈珀描绘的女性是保守的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "潘菲尔德把\"每月一位设计师\"的制度做成美国杂志海报的标准样式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-magazine-poster-commission-ch13",
+   "title": "杂志定制月度海报的制度",
+   "description": "1893年《哈珀月刊》编辑决定每月一张海报推广杂志，交潘菲尔德经办；哈珀首创每月聘用同一位设计师的观念，其他月刊随即跟进。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "哈珀首创每月聘用同一位设计师做海报的观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0418",
+       "quote": "当然，哈珀首创了每月都聘用同一位设计师的观念。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1893年《哈珀月刊》编辑决定以每月一张海报推广杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0417",
+       "quote": "在这种形势下，《哈珀月刊》的编辑们在1893年决定以每月一张海报的方式推广他们的杂志"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "《斯克里布纳》《利平科特》《世纪》相继按规律定制招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0418",
+       "quote": "其他一些月刊也纷纷开始按规律定制招贴，如《斯克里布纳》《利平科特》（Lippincott）以及《世纪》"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "期刊海报尺幅较小、印于锌板，大大缩减制作时间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "它们尺幅较小，因 为它们是为书店和报摊设计的"
+      },
+      {
+       "block": "S0422",
+       "quote": "而是锌板上，大大缩减了制作时间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一制度的确立与扩散，不记各刊海报的图像细读",
+     "state": "inferred",
+     "basis": "来源只作制度说明",
+     "evidence": [
+      {
+       "block": "S0418",
+       "quote": "哈珀首创了每月都聘用同一位设计师的观念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-penfield-harpers-poster-ch13",
+   "title": "潘菲尔德为《哈珀杂志》所作招贴",
+   "description": "《哈珀杂志》的月度宣传招贴，1897年作品，由潘菲尔德设计，属期刊为书店与报摊定制的小幅海报。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "哈珀杂志招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0420",
+       "quote": "图 13.25: 爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "杂志宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0420",
+       "quote": "爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "爱德华·潘菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0420",
+       "quote": "爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1897年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0420",
+       "quote": "招贴，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "平版或锌版印刷",
+     "state": "inferred",
+     "basis": "来源只记同期期刊海报的印版",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "而是锌板上，大大缩减了制作时间"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记1897年这一幅，不记该系列其余各月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0420",
+       "quote": "图 13.25: 爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记作者、年代与用途，不记画面细读",
+     "state": "inferred",
+     "basis": "来源只提供图注",
+     "evidence": [
+      {
+       "block": "S0420",
+       "quote": "爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-zinc-plate-poster-ch13",
+   "title": "期刊海报的锌板印刷",
+   "description": "期刊海报改印于锌板而非石板，因尺幅小、为书店与报摊设计，锌板大大缩减了制作时间。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "以锌板代替石板印制期刊海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "它们不是印在石板上，而是锌板上，大大缩减了制作时间"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "缩减制作时间，配合书店与报摊的小幅张贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "因为 它们是为书店和报摊设计的"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "锌板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "而是锌板上，大大缩减了制作时间"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "锌板制版；印刷",
+     "state": "inferred",
+     "basis": "来源只提印版材料与结果",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "它们不是印在石板上，而是锌板上，大大缩减了制作时间"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "尺幅较小的期刊海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "它们尺幅较小"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记印版更换与工期，不记锌版制版的技术细节",
+     "state": "inferred",
+     "basis": "来源只记结果",
+     "evidence": [
+      {
+       "block": "S0422",
+       "quote": "而是锌板上，大大缩减了制作时间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-little-magazine-posters-ch13",
+   "title": "小杂志的海报系列",
+   "description": "斯通和金博尔等小型印刷所跟随大发行量期刊，开创由不同艺术家绘制、以促销《小伙子》的海报系列；其他小杂志也相继发表海报。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "小型印刷所跟随大发行量期刊开创海报系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0423",
+       "quote": "斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "斯通和金博尔为促销《小伙子》开创海报系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0423",
+       "quote": "斯通和金博尔开创一个海报系列，由不同的艺术家绘制，以促销《小伙子》杂志"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "《回声》《猫头鹰》《心情》《红字》《云雀》等小杂志也发表海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0423",
+       "quote": "如《回声》（The Echo）、《猫头鹰》（The Owl）、《心情》（Moods）、《红字》（Red Letter）、《云雀》（The Lark）等等，也都发表了他们的海报"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "艺术海报促进书籍销售，埃塞尔·雷德为波士顿几家文学出版商画海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0423",
+       "quote": "艺术海报还促进了书籍的销售"
+      },
+      {
+       "block": "S0423",
+       "quote": "有波士顿画家和插画家埃塞尔·雷德（Ethel Reed, 1874—卒年不详）为该城几个文学出版商画的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记海报系列的机制与参与者，不记各幅作品的形式分析",
+     "state": "inferred",
+     "basis": "来源只作机制叙述",
+     "evidence": [
+      {
+       "block": "S0423",
+       "quote": "由不同的艺术家绘制，以促销《小伙子》杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-circus-poster-advertising-ch13",
+   "title": "马戏团与游吟剧团的海报广告",
+   "description": "平版海报是马戏团、牛仔戏与巡回黑脸游吟剧团的主要广告手段；宣传员先到城镇张贴，多张拼贴后格外巨大，成为大型广告牌的前身。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "平版海报是马戏团、牛仔戏与黑脸游吟剧团的主要广告手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0416",
+       "quote": "平版印刷海报也是为马戏团、牛仔戏和进行巡回演出的黑脸游吟剧团做广告的主要手段。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "剧团宣传员先行到达城镇，把海报张贴在墙上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0416",
+       "quote": "剧团的广告宣传员会先行到达某个城镇，然后将海报张贴在墙上，广而告之"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "裁成几块的海报拼贴后格外巨大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0416",
+       "quote": "那些裁成几块的海报画在拼贴到一起之后会显得格外巨大"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "多张海报画是大型广告牌的前身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0416",
+       "quote": "这类多张的海报画是大型广告牌的前身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这类海报的投放方式与形制，不记各剧团的具体剧目",
+     "state": "inferred",
+     "basis": "来源只作用途说明",
+     "evidence": [
+      {
+       "block": "S0416",
+       "quote": "平版印刷海报也是为马戏团、牛仔戏和进行巡回演出的黑脸游吟剧团做广告的主要手段"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-19",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-joseph-stalin-ch27",
+   "title": "约瑟夫·斯大林",
+   "description": "列宁去世后成为党内最有权势人物，拥护「单一国家的社会主义」，推行五年计划、农业集体化、社会主义现实主义与大清洗，制造个人崇拜。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "约瑟夫·斯大林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "包括约瑟夫·斯大林在内的执政“三驾马车”，斯大林后来担任了共产党的总书记"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "共产党总书记；国家领导人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "斯大林后来担任了共产党的总书记"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "推行第一个五年计划；农业集体化；确立社会主义现实主义为官方美学；制造个人崇拜；大清洗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1928 年第一个五年计划开始"
+      },
+      {
+       "block": "S0264",
+       "quote": "1934年的作协会议上，社会主义现实主义被确定为文学和其他艺术的官方美学"
+      },
+      {
+       "block": "S0264",
+       "quote": "斯大林也制造个人崇拜，要求艺术家和作家在从教育、工业化到文化、农业的所有领域，将他描绘为国家救星"
+      },
+      {
+       "block": "S0265",
+       "quote": "20世纪30年代末，毁灭了许多苏联公民的“大清洗运动”开始"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "与托洛茨基不同，拥护「单一国家的社会主义」信条，呼吁俄罗斯人民做出巨大牺牲来实现英雄主义的目标；缺乏安全感，通过处死上百万无辜者行使权力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "斯大林则和他不同，拥护“单一国家的社会主义”信条"
+      },
+      {
+       "block": "S0265",
+       "quote": "他也是一个缺乏安全感的领导，通过处死了上百万怀疑不忠或破坏国家的无辜者，行使他的权力"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "包括约瑟夫·斯大林在内的执政“三驾马车”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是苏联五年计划与宣传体系的决策核心。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-soviet-first-five-year-plan-ch27",
+   "title": "苏联第一个五年计划（1928）",
+   "description": "1928 年开始，以大型国家农业合作社取代私人农场以及巨大工业单位的建立；农业集体化残酷，1933 年百万农民死于大饥荒。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1928 年第一个五年计划开始"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1928年开始",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1928 年第一个五年计划开始"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以大型国家农业合作社取代私人农场以及巨大的工业单位的建立；将农民私有土地并入大型国有合作农场，强迫所有农民首先为国家工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "它的主要特点是，以大型国家农业合作社取代私人农场以及巨大的工业单位的建立"
+      },
+      {
+       "block": "S0263",
+       "quote": "斯大林将他们的私有土地并入大型国有合作农场，并且强迫所有农民首先为国家工作"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "这种农业集体化是个残酷的过程，导致农民巨大的个人消耗，1933年百万农民死于一场大饥荒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "这种农业集体化是个残酷的过程，导致农民巨大的个人消耗，1933 年百万农民死于一场大饥荒"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记计划的完整指标体系",
+     "state": "not_found",
+     "scope": "完整指标体系未见于本章",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1928 年第一个五年计划开始"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它终结新经济政策并重塑苏联设计与工业。",
+   "questions": "指标体系需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-socialist-realism-ch27",
+   "title": "社会主义现实主义",
+   "description": "1934 年作协会议确定为文学和其他艺术的官方美学，目的是通过塑造英雄主义行为和成就的神话故事，歌颂国家和领导者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "通过塑造英雄主义行为和成就的神话故事，歌颂国家和它的领导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "它的目的是通过塑造英雄主义行为和成就的神话故事，歌颂国家和它的领导者"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1934年作协会议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "1934年的作协会议上，社会主义现实主义被确定为文学和其他艺术的官方美学"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "斯大林逐渐的中央集权统治影响到了艺术；1932年政府法令取消所有独立艺术团体，改为按专业组织的协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "斯大林逐渐的中央集权统治也影响到了艺术"
+      },
+      {
+       "block": "S0264",
+       "quote": "1932年，一项政府法令规定取消所有独立艺术团体，改为按照视觉艺术、建筑、音乐或文学等专业组织的协会"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "要求艺术家和作家在教育、工业化、文化和农业所有领域将斯大林描绘为国家救星",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "要求艺术家和作家在从教育、工业化到文化、农业的所有领域，将他描绘为国家救星"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其理论文本的完整引文",
+     "state": "not_found",
+     "scope": "理论文本引文未见于本章",
+     "evidence": [
+      {
+       "block": "S0264",
+       "quote": "社会主义现实主义被确定为文学和其他艺术的官方美学"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联官方艺术与设计的美学准则。",
+   "questions": "理论文本需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-soviet-press-exhibition-cologne-1928-ch27",
+   "title": "1928 年科隆「出版国际展」苏联馆",
+   "description": "李茨斯基领导的苏联馆展览，20 个展区、220 多个独立展位，为大型国家展览建立新标准；核心是巨大红星与悬浮球体的环形造型。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "为1928年德国政府在科隆组织的印刷、广告和出版方面的“出版国际展”上的苏联馆创作一个大型展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1928年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "为1928年德国政府在科隆组织的印刷、广告和出版方面的“出版国际展”"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德国科隆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "1928年德国政府在科隆组织的印刷、广告和出版方面的“出版国际展”"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "苏联政府；埃尔·李茨斯基（展览设计领导）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "展示的主要媒介是苏联政府1928年到1930年之间在国外参加的一些大型展览"
+      },
+      {
+       "block": "S0268",
+       "quote": "EI.李茨斯基成为了这些展览设计的领导人物"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "埃尔·李茨斯基；谢尔盖·森金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "展览的一部分是李茨斯基与谢尔盖·森金（Sergei Senkin）一起创作的伸展的照片壁画墙"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "包括20个展区、220多个独立展位；核心是一颗巨大的红星，政治文本围绕着它，带有一系列悬浮球体的环形造型悬挂其上；移动垂直传送带呈现信息和拼成「U.S.S.R」的巨大图形；人形展台给出出版成就统计数据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "这次展览包括20个展区，220多个独立展位，规模比李茨斯基以往设计的任何一场都大，为大型国家展览建立了新标准"
+      },
+      {
+       "block": "S0270",
+       "quote": "展览的核心是一颗巨大的红星，政治文本围绕着它，并且一个带有一系列悬浮的球体的惊人环形造型悬挂在它的上面"
+      },
+      {
+       "block": "S0270",
+       "quote": "移动的垂直传送带上呈现着信息和拼成“U.S.S.R”的巨大图形，人形展台给出了苏联在各种出版物上取得的成就的统计数据"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "为大型国家展览建立了新标准；李茨斯基在个人美学理念与政府需求之间寻求妥协，实际上成为国家设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "为大型国家展览建立了新标准"
+      },
+      {
+       "block": "S0269",
+       "quote": "正是因为李茨斯基在他个人的美学理念和政府的需求之间寻求了某种妥协，才使他实际上成为了国家设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其观众人数",
+     "state": "not_found",
+     "scope": "观众人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "这次展览包括20个展区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联国家展览设计的里程碑。",
+   "questions": "观众人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-isogiz-ch27",
+   "title": "ISOGIZ（国家艺术出版社）",
+   "description": "苏联海报制作的协调机构，负责各种主题海报的制作，随着艺术家组织合并而集中化制作海报。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "ISOGIZ（国家艺术出版社）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "海报的协调机构是ISOGIZ，即“国家艺术出版社”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "负责各种主题的海报的制作；海报最初主要描绘苏联工人，到20世纪30年代末斯大林形象开始更经常地出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "它负责各种主题的海报的制作"
+      },
+      {
+       "block": "S0276",
+       "quote": "这些海报最初主要描绘苏联工人，但是到了20世纪30年代末，斯大林的形象开始更经常地出现，作为个人崇拜的一部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份与完整出版目录",
+     "state": "not_found",
+     "scope": "成立年份与出版目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "海报的协调机构是ISOGIZ，即“国家艺术出版社”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是苏联宣传海报生产的 centralized 机构。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gustav-klucis-ch27",
+   "title": "古斯塔夫·克卡西斯（Gustav Klucis）",
+   "description": "20 世纪 30 年代初设计系列照片拼贴海报，把苏联工人和农民与劳动工具组合在一起，以军旅手法描绘矿工方阵和集体农场的拖拉机手。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustav Klucis",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "古斯塔夫·克卡西斯（Gustav Klucis）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家；照片蒙太奇设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "20世纪30年代初期古斯塔夫·克卡西斯（Gustav Klucis）设计了一系列照片拼贴海报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "三名矿工照片拼贴海报；一队开拖拉机的集体农场农民海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "他的海报上的三名矿工，年龄从年轻到年老，他们扛着钻头和大锤，排成方阵向前，就像奔赴战场（图27.32）"
+      },
+      {
+       "block": "S0277",
+       "quote": "克卡西斯采用了相似的军旅手法描绘了一队开着拖拉机的集体农场的农民，每辆拖拉机都插着红旗"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "将苏联工人和农民与劳动工具组合在一起；采用军旅手法把劳动者描绘为奔赴战场的方阵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "将苏联工人和农民与劳动工具组合在一起"
+      },
+      {
+       "block": "S0277",
+       "quote": "他们扛着钻头和大锤，排成方阵向前，就像奔赴战场"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整海报目录",
+     "state": "not_found",
+     "scope": "生卒年与海报目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "古斯塔夫·克卡西斯（Gustav Klucis）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把构成主义照片蒙太奇用于五年计划宣传。",
+   "questions": "海报目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-natalia-pinus-ch27",
+   "title": "娜塔莉亚·皮纽斯（Natalia Pinus）",
+   "description": "克卡西斯的学生，1933 年设计《集体农场的妇女有力量》三联张海报，画面上斯大林两侧是开拖拉机和给麦子脱粒的两名妇女。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Natalia Pinus",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1980",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "设计者是克卡西斯的学生娜塔莉亚·皮纽斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1933年《集体农场的妇女有力量》三联张海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "1933年一套的题为《集体农场的妇女有力量》的三联张海报，设计者是克卡西斯的学生娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "画面上斯大林两侧是两名妇女，一位开着拖拉机，另一位正在给麦子脱粒；其海报中工人形象更个性化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "画面上斯大林两侧是两名妇女，一位开着拖拉机，另一位正在给麦子脱粒（图27.33）"
+      },
+      {
+       "block": "S0277",
+       "quote": "这种形象在社会主义现实主义绘画以及皮纽斯等人的海报中逐渐增多"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整海报目录",
+     "state": "not_found",
+     "scope": "海报目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0277",
+       "quote": "娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她代表五年计划海报中女性劳动者主题与个人化转向。",
+   "questions": "海报目录需另查。"
+  }
+ ]
+}

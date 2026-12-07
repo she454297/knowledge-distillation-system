@@ -1,0 +1,55 @@
+---
+id: person-harald-aars-ch26
+title: "哈拉尔德·阿尔斯（Harald Aars）"
+type: person
+sub_type: designer
+role: subject
+sources:
+  - doc_id: 2026-design-history-ch26-scandinavia
+    citation: "维克多·马格林. 《世界设计史》第 2 卷：一战至二战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 313–344."
+    location: "块 S0086（第 188 行）"
+    original_quote: "协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任"
+evidence_status: partially_verified
+confidence: low
+created: "2026-12-05"
+updated: "2026-12-05"
+---
+
+## 描述
+
+建筑师（1875—1945），挪威工艺和设计协会最初几年的主席。
+
+## 核心内容
+
+| 字段 | 值 | 值状态 | 证据 |
+|---|---|---|---|
+| `name_original` | Harald Aars | stated | [S0086]「协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任」 |
+| `birth_death` | 1875—1945 | stated | [S0086]「协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任」 |
+| `professional_roles` | 建筑师；协会主席 | stated | [S0086]「最初的几年，协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任」 |
+| `major_works` | 担任挪威工艺和设计协会最初几年的主席 | stated | [S0086]「最初的几年，协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任」 |
+| `research_boundary` | 本章未记其建筑作品 | not_found | scope: 建筑作品未见于本章；[S0086]「协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任」 |
+
+## 外部补足
+
+本批次无外部补足：卡内一切陈述均来自所引块，未引入块外知识。
+
+## 历史意义
+
+他是协会初创期的领导者。
+
+## 比较与研究问题
+
+本章未记其建筑作品。
+
+## 关系
+
+| 谓词 | 目标 | 语境 | 证据 |
+|---|---|---|---|
+
+## 验证状态
+
+- 证据状态：partially_verified（由 must 字段派生，非自评）
+- 引用块：块 S0086（第 188 行）；逐字引文 5 条，均通过块内比对
+- 必填落实：3/4（仅计 verified/stated，推定不计）
+- 未解决：research_boundary
+- 核对范围：仅本批次所引块内文字；未做外部核对，未核对外部数据库

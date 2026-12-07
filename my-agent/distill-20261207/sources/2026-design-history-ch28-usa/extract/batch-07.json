@@ -1,0 +1,1083 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-modernistic-vs-international-ch28",
+   "title": "“现代主义”与“国际主义风格”的区分",
+   "description": "现代艺术博物馆策展人轻蔑地用“现代主义”指未体现国际主义风格纯粹性的物品，以上个10年欧洲新运动为正当标准。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "现代艺术博物馆策展人轻蔑地用“现代主义”（modernistic）一词描述任何没有体现“国际主义风格”（International Style）纯粹性的物品或建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "他们轻蔑地用这个词语描述任何没有体现“国际主义风格”（International Style）的纯粹性的物品或建筑"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "“国际主义风格”被用来描述上个10年中在欧洲出现的建筑和设计的新运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "而用“国际主义风格”描述上个10年中在欧洲出现的建筑和设计的新运动"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "这种态度也被用于在AUDAC展览和大都会博物馆的设计展览中展现的东西上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "他们的态度也被用于在AUDAC展览和大都会博物馆的设计展览中展现的东西上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出两词的确切定义边界",
+     "state": "not_found",
+     "scope": "确切定义边界未见于本章",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "它可能应该被定义为“现代主义”（modernistic）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示博物馆以纯粹主义美学建构设计正统的做法。",
+   "questions": "确切定义边界需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "museum",
+   "role": "actor",
+   "id": "institution-moma-ch28",
+   "title": "现代艺术博物馆（MoMA）",
+   "description": "1929年创建于纽约，最初展示现代艺术和雕塑，后由巴瑞将展示功能扩展到建筑和设计。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "现代艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "现代艺术博物馆创建于1929年，用来展示现代艺术和雕塑"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "展示现代艺术和雕塑，后扩展到建筑和设计；举办“国际主义风格展”“机器艺术展”“包豪斯展”等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "但它的经理小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）是一位前艺术史教授，很快将博物馆的展示功能扩展到建筑和设计"
+      },
+      {
+       "block": "S0074",
+       "quote": "1932年博物馆举办的“国际主义风格展”"
+      },
+      {
+       "block": "S0074",
+       "quote": "约翰逊和巴瑞1934年举办的“机器艺术展”"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "小阿尔弗雷德·H.巴瑞（经理）、菲利普·约翰逊、艾略特·诺伊斯（工业设计部领导者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "它的经理小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）是一位前艺术史教授"
+      },
+      {
+       "block": "S0081",
+       "quote": "它的领导者是建筑师艾略特·诺伊斯（Eliot Noyes, 1910—1977）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创建人",
+     "state": "not_found",
+     "scope": "创建人未见于本章",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "现代艺术博物馆创建于1929年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它通过展览与收藏深刻塑造了美国对现代设计的判断标准。",
+   "questions": "创建人需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-alfred-barr-ch28",
+   "title": "小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）",
+   "description": "现代艺术博物馆经理，前艺术史教授，将博物馆展示扩展到建筑与设计，提出艺术家—设计师职责是精炼简化完善。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alfred H. Barr Jr.",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "博物馆经理、前艺术史教授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "它的经理小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）是一位前艺术史教授"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "策划“国际主义风格展”“机器艺术展”；撰写“机器艺术展”目录前言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "1932年博物馆举办的“国际主义风格展”由历史学家亨利·卢赛尔·希区柯克（Henry Russell Hitchcock）和建筑师菲利普·约翰逊（Philip Johnson）策展"
+      },
+      {
+       "block": "S0075",
+       "quote": "巴瑞在这本目录的前言中明确提出"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "提出艺术家—设计师的职责不是装饰或精工细作，而是精炼、简化和完善；几何是美的基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "巴瑞在这本目录的前言中明确提出：艺术家—设计师的职责不是装饰或精工细作，而是精炼、简化和完善"
+      },
+      {
+       "block": "S0075",
+       "quote": "他写道：几何是美的基础，它可以在平底锅质朴的设计或机器的功能性形式中找到"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是博物馆纯粹主义设计观的核心阐释者。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-international-style-show-ch28",
+   "title": "“国际主义风格展”（1932年）",
+   "description": "1932年现代艺术博物馆举办的展览，由希区柯克与约翰逊策展，展出欧美建筑，体现清晰体量与减少装饰的统一原则。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "1932年博物馆举办的“国际主义风格展”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "1932年博物馆举办的“国际主义风格展”"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "由历史学家亨利·卢赛尔·希区柯克和建筑师菲利普·约翰逊策展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "由历史学家亨利·卢赛尔·希区柯克（Henry Russell Hitchcock）和建筑师菲利普·约翰逊（Philip Johnson）策展"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展出了大量近期设计的欧洲和美国建筑，代表了一套基于清晰的体量和减少装饰的统一原则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "展出了大量近期设计的欧洲和美国建筑，代表了一套基于清晰的体量和减少装饰的统一原则"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参展建筑完整清单",
+     "state": "not_found",
+     "scope": "参展建筑完整清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "展出了大量近期设计的欧洲和美国建筑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把欧洲现代主义建筑正统引入美国博物馆体系。",
+   "questions": "参展清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-machine-art-show-ch28",
+   "title": "“机器艺术展”（1934年）",
+   "description": "1934年约翰逊和巴瑞举办的展览，将弹簧、实验室烧杯、螺旋桨等工业产品与家具、办公室日用品并置，强化机器美学。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "约翰逊和巴瑞1934年举办的“机器艺术展”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "约翰逊和巴瑞1934年举办的“机器艺术展”"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "菲利普·约翰逊和巴瑞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "约翰逊和巴瑞1934年举办的“机器艺术展”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "将弹簧、实验室烧杯和螺旋桨等工业产品与代表相似美学的家具或办公室的日用产品一起展出；展览目录封面为滚珠轴承特写照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "这次展览将弹簧、实验室烧杯和螺旋桨等工业产品与代表相似美学的家具或办公室的日用 产品一起展出"
+      },
+      {
+       "block": "S0074",
+       "quote": "展览目录的封面上有一张滚珠轴承的特写照片，这个图像试图说明策展人所提倡的“机器美学”"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "强化了策展人所提倡的“机器美学”理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "这个图像试图说明策展人所提倡的“机器美学”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展品完整清单",
+     "state": "not_found",
+     "scope": "展品完整清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "这次展览将弹簧、实验室烧杯和螺旋桨等工业产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它确立了以工业产品为美学范本的纯粹主义立场。",
+   "questions": "展品清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-philip-johnson-ch28",
+   "title": "菲利普·约翰逊（Philip Johnson）",
+   "description": "建筑师与策展人，与希区柯克策展“国际主义风格展”，提出博物馆纯粹主义设计介于法国装饰艺术与流线型之间。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Philip Johnson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "建筑师菲利普·约翰逊（Philip Johnson）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师、策展人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "建筑师菲利普·约翰逊（Philip Johnson）策展"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "策展“国际主义风格展”；撰写“机器艺术展”目录评论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "由历史学家亨利·卢赛尔·希区柯克（Henry Russell Hitchcock）和建筑师菲利普·约翰逊（Philip Johnson）策展"
+      },
+      {
+       "block": "S0075",
+       "quote": "菲利普·约翰逊在其目录评论中提出"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "提出博物馆提倡的纯粹主义设计介于“法国装饰艺术运动”和“流线型”之间；很可能借鉴盖迪斯1932年《地平线》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "菲利普·约翰逊在其目录评论中提出：现代艺术博物馆提倡的纯粹主义设计介于“法国装饰艺术运动”和“流线型”之间"
+      },
+      {
+       "block": "S0075",
+       "quote": "他认为，并且很可能借鉴了诺曼·贝尔·盖迪斯1932年的著作《地平线》中的观点"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "菲利普·约翰逊（Philip Johnson）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是把国际主义风格理论引入美国的关键人物。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-moma-bauhaus-1938-ch28",
+   "title": "现代艺术博物馆“包豪斯展”（1938年）",
+   "description": "1938年开幕的包豪斯展览，由前包豪斯教师赫伯特·拜耶设计，开幕时批评家和公众并不太关注。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1938年展览开幕时，批评家和公众并不太关注"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1938年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1938年展览开幕时，批评家和公众并不太关注"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "由前包豪斯教师赫伯特·拜耶设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "现代艺术博物馆的包豪斯展由前包豪斯教师 赫伯特·拜耶设计"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "格罗皮乌斯1937年移民美国任哈佛建筑系主任后，博物馆决定举办包豪斯展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "1937年移民到美国担任了哈佛大学建筑系系主任后，现代艺术博物馆决定举办一次包豪斯展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "包豪斯展曾经由格罗皮乌斯和他的妻子艾丝策展，1928年格罗皮乌斯离开学校后停止，1933年后由汉斯·迈耶和密斯·凡·德·罗先后担任校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "包豪斯展曾经由格罗皮乌斯和他的妻子艾丝策展，但1928年格罗皮乌斯离开学校后停止"
+      },
+      {
+       "block": "S0078",
+       "quote": "直到1933年先后由左翼建筑师汉斯·迈耶和建筑师密斯·凡·德·罗担任包豪斯校长的这一段时期"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "学生习作与教师实验艺术及摄影作品外表古怪，不太吸引大众，也可能脱离了某些实用的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "也许是因为学生的习作和教师们的实验艺术与摄影作品外表古怪，不太吸引大众，但它们可能也同样脱离了某些实用的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展览的观众数据",
+     "state": "not_found",
+     "scope": "观众数据未见于本章",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "批评家和公众并不太关注"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志包豪斯遗产正式进入美国机构视野。",
+   "questions": "观众数据需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "context",
+   "id": "person-harold-van-doren-ch28",
+   "title": "哈罗德·凡·杜伦（Harold Van Doren）",
+   "description": "经验丰富的工业设计师，1940年教科书《工业设计：实用手册》作者，批评包豪斯缺乏美国产业要求的现实品质。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Harold Van Doren",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "哈罗德·凡·杜伦（Harold Van Doren）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、教科书作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "在经验丰富的工业设计师哈罗德·凡·杜伦（Harold Van Doren）看来"
+      },
+      {
+       "block": "S0079",
+       "quote": "他在1940年撰写的经典教科书《工业设计：实用手册》中说到"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《工业设计：实用手册》（1940年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在1940年撰写的经典教科书《工业设计：实用手册》中说到"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "认为“包豪斯的方式缺乏我们美国人无论对错都要求的现实品质”，很难使包豪斯深奥的观念适应美国产业的讲求实际的氛围",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "“包豪斯的方式缺乏我们美国人无论对错都要求的现实品质”"
+      },
+      {
+       "block": "S0079",
+       "quote": "“我相信很难使包豪斯深奥的观念适应美国产业的讲求实际的氛围。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "哈罗德·凡·杜伦（Harold Van Doren）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表美国产业界对包豪斯理念的实用主义质疑。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-moma-cheap-useful-homegoods-ch28",
+   "title": "“5美元以下的有用的家居产品”展",
+   "description": "现代艺术博物馆在包豪斯展期间尝试影响大众趣味的年展，展出低价家居产品，价格每年提高一点。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "展出“5美元以下的有用的家居产品”，这是第1届年展"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "这是第1届年展，这种年展持续多年，物品的价格每年提高一点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这是第1届年展，这种年展持续多年，物品的价格每年提高一点"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "由于博物馆严格的美学观念和策展人对流线型的反感，这些展览的影响力很难与理查德·巴赫在大都会博物馆日常举办的包容性更强的设计展相媲美",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "由于博物馆严格的美学观念和策展人对流线型的反感，这些展览的影响力很难与理查德·巴赫在大都会博物馆日常举办的包容性更强的设计展相媲美"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "本章未记该展的具体年份",
+     "state": "not_found",
+     "scope": "具体年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "包豪斯展览期间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该展展出的具体产品清单",
+     "state": "not_found",
+     "scope": "具体产品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "展出“5美元以下的有用的家居产品”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示博物馆以低价产品介入日常趣味的尝试及其局限。",
+   "questions": "具体年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-bach-met-1940-ch28",
+   "title": "巴赫1940年大都会博物馆展览",
+   "description": "1940年理查德·巴赫举办的最大展览，参观者超过13.9万人，展出238名设计师的1000多件作品。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "1940年，巴赫举办了他最大的一场展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "1940年，巴赫举办了他最大的一场展览"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "理查德·巴赫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "1940年，巴赫举办了他最大的一场展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展出来自238名设计师的1000多件设计作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "展出了来自238名设计师的1000多件设计作品"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "参观者超过13.9万人，展出了来自238名设计师的1000多件设计作品，其中包括拉塞尔·赖特、唐纳德·戴斯凯和其他行业顶级设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "参观者超过13.9万人，展出了来自238名设计师的1000多件设计作品"
+      },
+      {
+       "block": "S0080",
+       "quote": "其中包括拉塞尔·赖特、唐纳德·戴斯凯和其他一些行业内的顶级设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展品完整清单",
+     "state": "not_found",
+     "scope": "展品完整清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "1000多件设计作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示包容性设计展比纯粹主义展览更具公众影响力。",
+   "questions": "展品清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-eliot-noyes-ch28",
+   "title": "艾略特·诺伊斯（Eliot Noyes）",
+   "description": "建筑师、格罗皮乌斯在哈佛的学生，领导现代艺术博物馆新成立的工业设计部，负责“家居有机设计展”。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eliot Noyes",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "建筑师艾略特·诺伊斯（Eliot Noyes, 1910—1977）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师、工业设计部领导者、策展人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "现代艺术博物馆成立了工业设计部。它的领导者是建筑师艾略特·诺伊斯"
+      },
+      {
+       "block": "S0081",
+       "quote": "诺伊斯负责的第一场重要展览是1941年的“家居有机设计展”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "负责“家居有机设计展”；推荐伊娃·蔡塞尔为卡斯尔顿瓷器公司设计餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "诺伊斯负责的第一场重要展览是1941年的“家居有机设计展”"
+      },
+      {
+       "block": "S0085",
+       "quote": "诺伊斯推荐了在欧洲享有盛誉，曾在苏联工作，1938年移民到纽约的匈牙利陶瓷艺术家伊娃·蔡塞尔"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "作为沃尔特·格罗皮乌斯在哈佛的学生，被他推荐就职于现代艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "作为沃尔特·格罗皮乌斯在哈佛的学生，被他推荐就职于现代艺术博物馆"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1910—1977",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "艾略特·诺伊斯（Eliot Noyes, 1910—1977）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计作品",
+     "state": "not_found",
+     "scope": "更多设计作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "建筑师艾略特·诺伊斯（Eliot Noyes, 1910—1977）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他通过博物馆工业设计部塑造美国设计的机构评价体系。",
+   "questions": "更多设计作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "competition",
+   "role": "subject",
+   "id": "event-organic-home-furnishings-1941-ch28",
+   "title": "“家居有机设计展”（1941年）",
+   "description": "1941年现代艺术博物馆的家具设计比赛与展览，获奖者查尔斯·伊姆斯与埃罗·沙里宁，采用夹板外壳与橡胶基座。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "competition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "展览展出了一场按照博物馆提倡的纯粹主义现代设计风格举办的家具设计比赛的优胜作品"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1941年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "诺伊斯负责的第一场重要展览是1941年的“家居有机设计展”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "“有机设计”被定义为整体中部件的和谐组织，并且限定不能有“徒劳的装饰或丰富性”；获胜者为查尔斯·伊姆斯和埃罗·沙里宁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“有机设计”被定义为整体中部件的和谐组织，并且限定不能有“徒劳的装饰或 丰富性”"
+      },
+      {
+       "block": "S0081",
+       "quote": "获胜者为查尔斯·伊姆斯（Charles Eames, 1907—1978）和埃罗·沙里宁（Eero Saarinen, 1910—1961）"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "两人设计的座椅有几个版本，采用轻巧的夹板外壳，没有精巧的装饰，在橡胶基座上覆上纺织面料；也都设计了标准化的不同尺寸的木质存储单元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他们设计的座椅有几个版本，采用了轻巧的夹板外壳，没有精巧的装饰，并都在橡胶基座上覆上纺织面料"
+      },
+      {
+       "block": "S0081",
+       "quote": "他们两人也都设计了许多标准化的、不同尺寸的木质存储单元"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参赛作品总数",
+     "state": "not_found",
+     "scope": "参赛作品总数未见于本章",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "家具设计比赛的优胜作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把有机设计确立为美国战后家具的重要方向。",
+   "questions": "参赛总数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-eva-zeisel-ch28",
+   "title": "伊娃·蔡塞尔（Eva Zeisel）",
+   "description": "匈牙利陶瓷艺术家，1938年移民纽约，为卡斯尔顿瓷器公司设计由现代艺术博物馆审核的晚宴餐具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eva Zeisel",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "匈牙利陶瓷艺术家伊娃·蔡塞尔（Eva Zeisel）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "匈牙利陶瓷艺术家伊娃·蔡塞尔（Eva Zeisel）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为卡斯尔顿瓷器公司设计的晚宴餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "请他们为一套新的晚宴餐具推荐一名设计师"
+      },
+      {
+       "block": "S0086",
+       "quote": "卡斯尔顿的餐具采用瓷器"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在欧洲享有盛誉，曾在苏联工作，1938年移民到纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在欧洲享有盛誉，曾在苏联工作，1938年移民到纽约的匈牙利陶瓷艺术家伊娃·蔡塞尔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年（第20章有更多记述）",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "匈牙利陶瓷艺术家伊娃·蔡塞尔（Eva Zeisel）（见第20章）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她通过博物馆与企业的合作把欧洲现代陶瓷带入美国。",
+   "questions": "生卒年与第20章内容需另查。"
+  }
+ ]
+}

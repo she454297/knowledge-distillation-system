@@ -1,0 +1,547 @@
+{
+ "doc_id": "2026-design-history-ch37-wwii",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-germany-snorkel-computers-ch37",
+   "title": "浮潜技术与计算机的错失",
+   "description": "德国海军未优先开发俘获的浮潜技术，官方也未认真对待楚泽等人的计算机先驱工作。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德国多次在战争中错失了良机，德国海军对浮潜技术的不重视也是例证之一。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "德国多次在战争中错失了良机，德国海军对浮潜技术的不重视也是例证之一。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "德国官方的另一个失误是未能认真对待计算机技术，而德国的几个科学家正是该领域的先驱。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "德国官方的另一个失误是未能认真对待计算机技术，而德国的几个科学家正是该领域的先驱。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "德国多次在战争中错失了良机，德国海军对浮潜技术的不重视也是例证之一。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-konrad-zuse-ch37",
+   "title": "康拉德·楚泽",
+   "description": "发明首台可自动编程序列计算机，Z1于1941年问世，Z3因存储不足失败，Z4毁于1944年轰炸。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "其中最主要人物是康拉德·楚泽（Konrad Zuse, 1910—1995），他因发明了第一台可以自动编程做序列的计算机而被学术界公认。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最主要人物是康拉德·楚泽（Konrad Zuse, 1910—1995），他因发明了第一台可以自动编程做序列的计算机而被学术界公认。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "楚泽建议德国航空研究中心制造一个更大的计算机，并得到了支持，新机型Z3就此问世。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "楚泽建议德国航空研究中心制造一个更大的计算机，并得到了支持，新机型Z3就此问世。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最主要人物是康拉德·楚泽（Konrad Zuse, 1910—1995），他因发明了第一台可以自动编程做序列的计算机而被学术界公认。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最主要人物是康拉德·楚泽（Konrad Zuse, 1910—1995），他因发明了第一台可以自动编程做序列的计算机而被学术界公认。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-fat-gustav-ch37",
+   "title": "克虏伯胖子古斯塔夫巨炮",
+   "description": "有史以来最大枪支，由缪勒主持设计，1942年用于塞瓦斯托波尔，1945年被盟军销毁。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "民间制造此时仍然隶属于经济部，它也因计 划不周而造成种种失败事例。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "民间制造此时仍然隶属于经济部，它也因计 划不周而造成种种失败事例。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这项工作开始于1935年，由克虏伯的首席枪支设计师埃里希·缪勒博士（Dr. Erich Mueller, 1892—1963）主持。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "这项工作开始于1935年，由克虏伯的首席枪支设计师埃里希·缪勒博士（Dr. Erich Mueller, 1892—1963）主持。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "民间制造此时仍然隶属于经济部，它也因计 划不周而造成种种失败事例。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-opel-gm-ch37",
+   "title": "欧宝与通用汽车的战时生产",
+   "description": "通用汽车子公司欧宝为德国生产Ju88配件与机身面板等，1940年底移交给德国人。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国企业的一些子公司也为德国的侵略战争贡献过力量。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "美国企业的一些子公司也为德国的侵略战争贡献过力量。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "美国企业的一些子公司也为德国的侵略战争贡献过力量。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-ibm-dehomag-ch37",
+   "title": "IBM、德霍玛与纳粹统计",
+   "description": "德霍玛向纳粹出租制表设备，打孔卡用于人口普查、追踪犹太人血统、管理奴工与集中营运输。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "IBM通过其子公司德霍玛（Dehomag）直接参与纳粹的军需备战努力，德霍玛是以德国霍勒里斯机器学会（Deutsche Hollerith-Maschinen Gesellschaft）的首字母缩写命名的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "IBM通过其子公司德霍玛（Dehomag）直接参与纳粹的军需备战努力，德霍玛是以德国霍勒里斯机器学会（Deutsche Hollerith-Maschinen Gesellschaft）的首字母缩写命名的。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "霍勒瑞斯机器也被用于管理被占领国家的事务。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "霍勒瑞斯机器也被用于管理被占领国家的事务。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "IBM通过其子公司德霍玛（Dehomag）直接参与纳粹的军需备战努力，德霍玛是以德国霍勒里斯机器学会（Deutsche Hollerith-Maschinen Gesellschaft）的首字母缩写命名的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-volkswagen-war-cars-ch37",
+   "title": "大众底盘与保时捷军用车辆",
+   "description": "大众民用车计划转向军用，酷贝尔瓦根82型、166型游车与康曼道根指挥车均基于大众底盘。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "除欧宝之外，其他汽车制造商也加入战争。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "除欧宝之外，其他汽车制造商也加入战争。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "南·保时捷（Austrian Ferdinand Porsche）在1936年设计了第一辆民用汽车的样车，并于1938年开始投入生产（见第27章）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "南·保时捷（Austrian Ferdinand Porsche）在1936年设计了第一辆民用汽车的样车，并于1938年开始投入生产（见第27章）。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "保时捷还专为军方设计了另一款车型，如酷贝尔瓦根一样，这款车也是在大众底盘基础上制造的，被称为166型游车（Schwimmwagen Type 166），这一设计响应纳粹提出的车辆能取代摩托车和三轮摩托车的要求。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "保时捷还专为军方设计了另一款车型，如酷贝尔瓦根一样，这款车也是在大众底盘基础上制造的，被称为166型游车（Schwimmwagen Type 166），这一设计响应纳粹提出的车辆能取代摩托车和三轮摩托车的要求。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "除欧宝之外，其他汽车制造商也加入战争。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-v1-v2-rockets-ch37",
+   "title": "V1与V2复仇武器",
+   "description": "佩纳明德科学家开发V1与V2火箭，戈培尔寄予厚望但未改变战局，战后美国招募纳粹科学家。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德国最雄心勃勃的武器发展计划是V1和V2型火箭的设计，该计划由一组位于佩纳明德的科学家开发，佩纳明德是一个位于波罗的海附近的偏远岛屿。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "德国最雄心勃勃的武器发展计划是V1和V2型火箭的设计，该计划由一组位于佩纳明德的科学家开发，佩纳明德是一个位于波罗的海附近的偏远岛屿。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "德国最雄心勃勃的武器发展计划是V1和V2型火箭的设计，该计划由一组位于佩纳明德的科学家开发，佩纳明德是一个位于波罗的海附近的偏远岛屿。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-italy-war-capacity-ch37",
+   "title": "意大利的战争能力不足",
+   "description": "钢铁条约后意大利承认无法支撑战争，工业弱、汽车生产落后，军队装备多为过时型号。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1939年5月，意大利与德国签署了所谓钢铁条约的军事同盟条约。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "1939年5月，意大利与德国签署了所谓钢铁条约的军事同盟条约。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "意大利皇家陆军在二战开始时就显得能量枯竭。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "意大利皇家陆军在二战开始时就显得能量枯竭。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "1939年5月，意大利与德国签署了所谓钢铁条约的军事同盟条约。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-italy-armored-vehicles-ch37",
+   "title": "意大利装甲车与自行火炮",
+   "description": "自转速41型装甲车用于北非侦察，P40延迟生产，梦幻75/18s自行火炮在北非与西西里表现突出。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "尽管意大利的战时物资陈旧不堪，但是它的武器是可以与其他参战国比肩的，甚至还有一两项较为优越。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "尽管意大利的战时物资陈旧不堪，但是它的武器是可以与其他参战国比肩的，甚至还有一两项较为优越。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "P40坦克的设计开始于1940年，意大利语称之为P40装甲车（Carro Armato）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "P40坦克的设计开始于1940年，意大利语称之为P40装甲车（Carro Armato）。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "意大利最强大的武器是它的自行火炮——一种被安装在坦克机架上的大型火炮。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "意大利最强大的武器是它的自行火炮——一种被安装在坦克机架上的大型火炮。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "尽管意大利的战时物资陈旧不堪，但是它的武器是可以与其他参战国比肩的，甚至还有一两项较为优越。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-italy-aircraft-ch37",
+   "title": "意大利飞机制造与Ba.88",
+   "description": "卡普罗尼、萨瓦·马尔凯蒂等厂商仍依赖手工制造，Ba.88曾创记录但加装装备后性能失效。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "领先的军用飞机制造商包括意大利卡普罗尼（Società Italiana Caproni）及其子公司米卡尼克雷吉（Officine Meccaniche Reggiane）、萨瓦·马尔凯蒂（Savoia-Marchetti）、马基航空公司（Macchi Aeronautica）、菲亚特（Fiat）和意大 利埃内斯托（Società Italiana Ernesto Breda）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "领先的军用飞机制造商包括意大利卡普罗尼（Società Italiana Caproni）及其子公司米卡尼克雷吉（Officine Meccaniche Reggiane）、萨瓦·马尔凯蒂（Savoia-Marchetti）、马基航空公司（Macchi Aeronautica）、菲亚特（Fiat）和意大 利埃内斯托（Società Italiana Ernesto Breda）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "领先的军用飞机制造商包括意大利卡普罗尼（Società Italiana Caproni）及其子公司米卡尼克雷吉（Officine Meccaniche Reggiane）、萨瓦·马尔凯蒂（Savoia-Marchetti）、马基航空公司（Macchi Aeronautica）、菲亚特（Fiat）和意大 利埃内斯托（Società Italiana Ernesto Breda）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-02"
+  }
+ ]
+}

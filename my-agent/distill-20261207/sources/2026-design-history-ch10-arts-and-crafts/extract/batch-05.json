@@ -1,0 +1,1502 @@
+{
+ "doc_id": "2026-design-history-ch10-arts-and-crafts",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-hobby-horse-ch10",
+   "title": "《木马》",
+   "description": "世纪行会1884年开始发行的文学与艺术季刊，英国19世纪后期第一本自觉设计的小杂志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《木马》（Hobby Horse）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "文学与艺术季刊《木马》（Hobby Horse）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与艺术季刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "文学与艺术季刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1884年开始发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "世纪行会于1884年开始发行文学与艺术季刊"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "马克穆多；赫伯特·霍恩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "该杂志的编辑是马克穆多和赫伯特·霍恩（Herbert Horne, 1864—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "目的是提升人们对世纪行会的兴趣，并出版优秀年轻作家和艺术家的作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "目的是提升人们对世纪行会的兴趣，并出版优秀年轻作 家和艺术家的作品。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期、编辑与目的，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作地位说明",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "《木马》是英国19世纪后期自觉设计的第一本小杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其为英国19世纪后期自觉设计的第一本小杂志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-emery-walker-ch10",
+   "title": "艾莫瑞·沃克",
+   "description": "奇西威克印刷厂的印刷和字体排印大师，马克穆多的设计顾问，后引导莫里斯建厂。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Emery Walker",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "艾莫瑞·沃克（Emery Walker, 1851—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1851—1933年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "艾莫瑞·沃克（Emery Walker, 1851—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "奇西威克印刷厂的印刷和字体排印大师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "奇西威克印刷厂（Chiswick Press）的印刷和字体排印大师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《木马》设计顾问；1888年艺术与手工艺展览协会印刷讲座；丹弗印刷厂字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "马克穆多在设计和字体排印方面的顾问是艾莫瑞·沃克"
+      },
+      {
+       "block": "S0139",
+       "quote": "1888年，对印刷史有着广泛知识和许多实践经验的沃克，受邀为“艺术与手工艺展览协会”举办了一次关于印刷的讲座。"
+      },
+      {
+       "block": "S0160",
+       "quote": "沃克为印刷厂设计的罗马字体源于尼古拉斯·詹森（Nicolas Jenson）16世纪的原型“普林尼”（Pliny）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其印刷与字体排印角色，不记私人生活",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把莫里斯建厂决心归于与沃克的讲座和交流。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-hobby-horse-design-ch10",
+   "title": "《木马》的整体设计",
+   "description": "来源所述《木马》在版面和插图上的整体设计及其对欧洲小杂志的影响。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "印刷在手工纸上的《木马》有着以宽页边距和雅致字体排印所形成的得体版面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "印刷在手工纸上的《木马》有着以宽页边距和雅致字体排印所形成的得体版面设计。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "马克穆 多、赫伯特·豪恩（Herbert Horne）和希文·伊米奇为文章设计木版插图、首字母和相关配饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "马克穆 多、赫伯特·豪恩（Herbert Horne）和希文·伊米奇为文章设计木版插图、首字母和相关配饰。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "它同样成为欧洲大陆其他小杂志的样板，如比利时的《当下及以后》，可能还有维也纳的《圣春》和德国的《潘》和《青年》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "它同样成为欧洲大陆其他小杂志的样板，如比利时的《当下及以后》（Van Nu en Straks），可能还有维也纳的《圣春》（Ver Sacrum）和德国的《潘》（Pan）和《青年》（Jugend）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述设计与影响，不把“可能”写成确定因果",
+     "state": "inferred",
+     "basis": "来源用“可能”限定",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "可能还有维也纳的《圣春》（Ver Sacrum）和德国的《潘》（Pan）和《青年》（Jugend）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其已成为向欧洲大陆介绍英国设计的杂志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-kelmscott-press-ch10",
+   "title": "凯尔姆斯哥特印刷厂",
+   "description": "莫里斯决心成立、设计自己字体的私人印刷企业，1892至1898年间出版53种书刊。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "凯尔姆斯哥特印刷厂（Kelmscott Press）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "凯尔姆斯哥特印刷厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未给成立年，只记已有1892年版本页",
+     "state": "not_found",
+     "scope": "来源本段以1892年版本页与1894年印刷为据",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "版本页，1892 年"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "威廉·莫里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "使莫里斯决心成立自己的印刷企业凯尔姆斯哥特印刷厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "书刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "出版了53种不同的书刊。"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "53种不同的书刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "出版了53种不同的书刊。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立缘由与出版规模，不记各书目录",
+     "state": "inferred",
+     "basis": "来源只作时期说明",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "莫里斯在世时及去世后的两年是凯尔姆斯哥特印刷厂兴旺发展的六年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调其经营动机是生产有美感的书而非政治宣传。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-golden-typeface-ch10",
+   "title": "金色字体",
+   "description": "莫里斯第一种字体，源于15世纪威尼斯字体与鲁伯斯字母。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "作为莫里斯第一种字体的典范"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "GOLDEN",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他称其为“金色”（GOLDEN）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "威廉·莫里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他称其为“金色”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "他想用它印制《贾科布·德·沃罗根的金色传说》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "他称其为“金色”（GOLDEN）是因为他想用它印制《贾科布·德·沃罗根的金色传说》（The Golden Legend by Jacobus de Voragine）。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "获得金色的基本形式源自于描画照相放大版的鲁伯斯字母，减少了粗体和细体之间的反差",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "莫里斯获得金色的基本形式源自于描画照 相放大版的鲁伯斯字母，减少了粗体和细体之间的反差"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该字体设计，不推及莫里斯其他字体",
+     "state": "inferred",
+     "basis": "来源用“第一种”限定",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "作为莫里斯第一种字体的典范"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记命名与形式来源，不记全部字模",
+     "state": "inferred",
+     "basis": "来源只作偏好说明",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "对反差的偏见致使他特别不喜欢波多尼字体"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以鲁伯斯字母和威尼斯字体说明其形式来源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-troy-chaucer-typefaces-ch10",
+   "title": "特洛伊体与乔叟体",
+   "description": "莫里斯设计的两种附属字体，分别用于《特洛伊史》与《杰弗雷·乔叟作品集》。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "莫里斯还设计了两种附属字体：“特洛伊”和“乔叟”。"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Troy / Chaucer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "“特洛伊”和“乔叟”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "威廉·莫里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "莫里斯还设计了两种附属字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "前者的命名是因为他将这种字体用于再版的威廉·卡克斯顿翻译的《特洛伊史》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "前者的命名是因为他将这种字体用于再版的威廉·卡克斯顿（William Caxton）翻译的《特洛伊史》（The Recuyell of the Histories of Troy）"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "他创造的第三种字体“乔叟”，是特洛伊体的简化版，用于他的中世纪诗作《杰弗雷·乔叟作品集》的出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "他创造的第三种字体“乔叟”，是特洛伊体的简化版，用于他的中世纪诗作《杰弗雷·乔叟作品集》（The Works of Geoffrey Chaucer）的出版。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指两款附属字体设计，不推及金色字体",
+     "state": "inferred",
+     "basis": "来源用“附属”限定",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "两种附属字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记命名、用途与关系，不记字形细节",
+     "state": "inferred",
+     "basis": "来源只作来源说明",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "对于特洛伊字体，莫里斯被德国第一位印刷工人的早期德文黑体字（Fraktur font）所吸引"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源把乔叟体作为特洛伊体的简化版。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-chaucer-kelmscott-ch10",
+   "title": "凯尔姆斯哥特版《杰弗雷·乔叟作品集》",
+   "description": "莫里斯版556页著作，花四年完成，有87套伯恩－琼斯木刻插图。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《杰弗雷·乔叟作品集》（The Works of Geoffrey Chaucer）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "莫里斯版的《杰弗雷·乔叟作品集》（The Works of Geoffrey Chaucer）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "这本556页的书花了四年时间才完成"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "在他去世前四个月才完工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "在他去世前四个月才完工"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "威廉·莫里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "87套由伯恩-琼斯绘画的木刻插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "有87套由伯恩-琼斯绘画的木刻插图。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "一部14世纪后期的书，其中包含了一群英国朝圣者在去坎特伯雷托马斯·贝克特圣陵参观的路上所讲的一系列故事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "这是一部14世纪后期的书， 其中包含了一群英国朝圣者在去坎特伯雷托马斯·贝克特圣陵（Thomas Becket in Canterbury）参观的路上所讲的一系列故事"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记页数、工期、插图与装饰数量，不记全部故事",
+     "state": "inferred",
+     "basis": "来源只作数量说明",
+     "evidence": [
+      {
+       "block": "S0148",
+       "quote": "莫里斯为插图设计了14个大的和18个较小的框边"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其为凯尔姆斯哥特印刷厂的至高无上荣耀。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-kelmscott-page-design-ch10",
+   "title": "凯尔姆斯哥特的跨页设计方法",
+   "description": "莫里斯把跨页而非单页视作设计基本单元，并将建筑学方法带入书籍设计。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "莫里斯将一种建筑学方法带入到书籍设计中，他相信从纸和墨的选择到边缘空白尺寸和字母空间的所有元素共同构成了书籍的美",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "莫里斯将一种建筑学方法带入到书籍设计中，他相信从纸和墨的选择到边缘空白尺寸和字母空间的所有元素共同构成了书籍的美。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "二人倡导对一种早期方式的回归，即将跨页而不是许多现代印刷人所认为的单页视作 设计的基本单元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "二人倡导对一种早期方式的回归，即将跨页而不是许多现代印刷人所认为的单页视作 设计的基本单元。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "《闪亮平原的故事》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "这是一部名为《闪亮平原的故事》（The Story of the Glittering Plain, 1894 年）（图 10.13）的神话小说。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该方法在来源中的表述，不记全部版面实例",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0146",
+       "quote": "莫里斯对于文本和插图在跨页幅面中平衡的深思熟虑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以《闪亮平原的故事》作为该方法实例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "context",
+   "id": "institution-doves-press-ch10",
+   "title": "丹弗印刷厂",
+   "description": "1900年由科布登-桑德森与艾莫瑞·沃克创办，出版约50部书。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "丹弗印刷厂（Doves Press）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "那些在产品质量上最能够与凯尔姆斯哥特印刷厂相比的印刷厂是艾什德尼印刷厂（Ashendene Press）和丹弗印刷厂（Doves Press）。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "和私人印刷厂运动的“灰衣主教”（éminence grise）艾莫瑞·沃克于1900年创办。"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "库布顿·桑德森；艾莫瑞·沃克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "该印刷厂由书籍装订商库布顿·桑德森（T. J. Cobden-Sanderson, 1840—1922年）和私人印刷厂运动的“灰衣主教”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "丹弗印刷厂出版了约50部书。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创办年、创办人与产量，不记全部书目",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "丹弗印刷厂对于莫里斯在装饰性页面爱好的追随最少"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其追随莫里斯装饰性页面最少。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-doves-bible-ch10",
+   "title": "《丹弗圣经》",
+   "description": "五卷本，1903至1905年发行，指明通向现代字体排印风格的道路。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《丹弗圣经》（Doves Bible）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "五卷本《丹弗圣经》（Doves"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "其最大成果是五卷本"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "发行于1903至1905年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "Bible），发行于1903至1905年。"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "因为其严格的布局和对字体的依赖而不是传达文本观念的装饰，《丹弗圣经》指明了通向现代字体排印风格的道路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "因为其严格的布局和对字体的依赖而不是传达文本观念的装饰，《丹弗圣经》指明了通向现代字体排印风格的道路。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "爱德华·约翰斯顿所设计的首字母为该书增色很多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "爱德华·约翰斯顿（Edward Johnston）所设计的首字母为该书增色很多"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记卷数、发行年与风格判断，不记全部经文",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "这位书法大家在中心学校（Central School）时曾在莱斯比指导下学习和工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它视为通向现代字体排印风格的标志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "context",
+   "id": "institution-ashendene-press-ch10",
+   "title": "艾什德尼印刷厂",
+   "description": "霍恩斯比创办，产品质量最能与凯尔姆斯哥特相比的私人印刷厂之一。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艾什德尼印刷厂（Ashendene Press）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "艾什德尼印刷厂（Ashendene Press）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "查尔斯·亨利·圣约翰·霍恩斯比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "艾什德尼印刷厂由查尔斯·亨利·圣约翰·霍恩斯比（Charles Henry St. John Hornsby, 1867—1946年）创办"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1895年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "他1895年在这里印制了自己的第一本小书。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创办人、首印年与质量定位，不记全部书目",
+     "state": "inferred",
+     "basis": "来源只作取向说明",
+     "evidence": [
+      {
+       "block": "S0150",
+       "quote": "像莫里斯一样，霍恩斯对于能够提供激动人心可能性的字体处理的书籍更感兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与丹弗印刷厂并列为质量最接近凯尔姆斯哥特的印刷厂。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "context",
+   "id": "institution-essex-house-press-ch10",
+   "title": "艾塞克斯府印刷厂",
+   "description": "阿什比在成立手工艺行会与学校两年后于伦敦创办。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艾塞克斯府印刷厂（Essex House Press）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "艾塞克斯府印刷厂（Essex House Press）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源记为成立手工艺行会与学校两年后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "查尔斯·罗伯特·阿什比在他成立手工艺行会和学校的两年后在伦敦创办了"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "查尔斯·罗伯特·阿什比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "阿什比在他成立手工艺行会和学校的两年后在伦敦创办了"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "文学书籍；《圣诗集》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "艾塞克斯大厦印刷厂印刷了一些文学书籍"
+      },
+      {
+       "block": "S0163",
+       "quote": "艾塞克斯大厦印刷厂所出的主要作品是1902年印刷的用16世纪白话英语写作的《圣诗集》（Psalter）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创办缘由与产品，不记全部书目",
+     "state": "inferred",
+     "basis": "来源只作设备说明",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他购买的两台莫里斯曾经在凯尔姆斯哥特用过的阿尔宾印刷机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源说他购得莫里斯用过的阿尔宾印刷机并雇佣其团队关键成员。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-central-school-of-arts-crafts-ch10",
+   "title": "中央工艺美术学校的建立",
+   "description": "1896年伦敦市议会选定莱斯比为新学校联合校长，意在发展装饰艺术的工业化应用。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "新学校的建立与校长任命",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "他被伦敦市议会选定为一个新学校——中央工艺美术学校的联合校长"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1896年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "1896年，他被伦敦市议会选定为一个新学校"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "威廉·理查德·莱斯比；伦敦市议会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "他被伦敦市议会选定为一个新学校"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "该校意图发展装饰艺术的工业化应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "该校意图发展装饰艺术的工业化应用。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "莱斯比继续将自己定位为一个教育家而不是建筑师或家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "莱斯比继续将自己定位为一个教育家而不是建筑师或家具设计师。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记建校与任命，不记全部课程",
+     "state": "inferred",
+     "basis": "来源另段述课程",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "制图和绘画是工匠教育的一部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该校作为莱斯比教育转向的标志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-lethaby-practical-training-ch10",
+   "title": "莱斯比的实践训练教育",
+   "description": "中央工艺美术学校以制图和绘画为工匠教育一部分，坚持教职人员为从业设计师。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "莱斯比坚持让他的所有员工都要像教师一样是从业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "莱斯比坚持让他的所有员工都要像教师一样是从业设计师。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "莱斯比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "在中央工艺美术学校里"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "制图和绘画是工匠教育的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "在中央工艺美术学校里，制图和绘画是工匠教育的一部分"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这种聚焦于实践经验的方式是英国设计教育的重大改变，为欧洲大陆上艺术学校改革中类似的强调工艺技术的做法指 出了道路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "这种聚焦于实践经验的方式是英国设计教育的重大改变，为欧洲大陆上艺术学校改革中类似的强调工艺技术的做法指 出了道路。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该教育方式及其影响，不记全部课程表",
+     "state": "inferred",
+     "basis": "来源只作思想背景",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "虽然莱斯比不是拉斯金或者莫里斯的绝对追随者，但他分享了他们关于技艺重要性的信念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一方式视为英国设计教育的重大改变。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-crane-educator-ch10",
+   "title": "瓦尔特·克兰（教育家）",
+   "description": "艺术工作者协会创办人之一，1893年任曼彻斯特艺术学校设计教学负责人，后任皇家艺术学院院长。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Crane",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "瓦尔特·克兰（Walter Crane）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "艺术工作者协会的另一位创办人瓦尔特·克兰（Walter Crane）成为曼彻斯特艺术学校设计教学的负责人。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《装饰艺术的主张》；《设计的基础》；《线与形》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "1892年，他出版了《装饰艺术的主张》（The Claims of Decorative Art）"
+      },
+      {
+       "block": "S0173",
+       "quote": "1898年，他关于设计的演讲集以《设计的基础》（The Bases of Design）面世。"
+      },
+      {
+       "block": "S0173",
+       "quote": "《线与形》（Line and Form）出版于1900年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其教育职务与著作，不记其插画作品",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "这使他成为当时英国最重要的设计教育家。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他为当时英国最重要的设计教育家。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-studio-ch10",
+   "title": "《工作室》",
+   "description": "英国第一份艺术期刊，由霍尔姆与怀特推动，向欧洲大陆传播英国艺术与手工艺运动。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《工作室》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "《工作室》，英国的第一份艺术期刊"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "艺术期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "英国的第一份艺术期刊"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "查尔斯·霍尔姆；格里森·怀特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "查尔斯·霍尔姆（Charles Holme, 1848—1923年）和艺术作家格里森·怀特（Gleeson White, 1851—1898年）"
+      },
+      {
+       "block": "S0177",
+       "quote": "他成为杂志的第一位编辑。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "比亚兹莱设计了杂志第一期的封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "如奥博利·比亚兹莱，他设计了杂志第一期的封面。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "文章是有关于所有当时主要艺术与手工艺设计师和新插图师的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "《工作室》的特色是，文章是有关于所有当时主要艺术与手工艺设计师和新插图师的，如奥博利·比亚兹莱，他设计了杂志第一期的封面。"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "这份杂志在欧洲大陆被热切地阅读着，这无疑使他们对莫里斯、马克穆多、阿什比和其他人的作品产生了极大的兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "这份杂志在欧洲大陆被热切地阅读着，这无疑使他们对莫里斯、马克穆多、阿什比和其他人的作品产生了极大的兴趣。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未给创刊年",
+     "state": "not_found",
+     "scope": "来源本段未记创刊年与刊期",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、推动者与传播作用，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作内容概述",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "文章是有关于所有当时主要艺术与手工艺设计师和新插图师的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为运动向国外传播的三个渠道之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-arts-crafts-overseas-ch10",
+   "title": "艺术与手工艺展览协会的海外展览",
+   "description": "1891年布鲁塞尔首次海外展览及1902年都灵博览会意大利展出。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "海外展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "第三个推动艺术与手工艺的渠道是英国设计师作品的展览。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1891年；1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "第一次海外展览是在1891年的布鲁塞尔"
+      },
+      {
+       "block": "S0178",
+       "quote": "还在1902年都灵博览会上 一个由瓦尔特·克兰组织的展览中在意大利展出。"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "布鲁塞尔；都灵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "第一次海外展览是在1891年的布鲁塞尔"
+      },
+      {
+       "block": "S0178",
+       "quote": "在1902年都灵博览会上"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "在布鲁塞尔激发了一个类似的组织“艺术协会”，并强烈影响了艺术家组织“自由美学”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "在那里它激发了一个类似的组织“艺术协会”（L’Association pour l’Art），并强烈影响了艺术家组织“自由美学”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两次海外展览，不记全部巡展",
+     "state": "inferred",
+     "basis": "来源只作组织说明",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "其成员专注于所有艺术形式的联合。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以布鲁塞尔展览说明该运动在欧洲大陆的组织扩散。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-muthesius-ch10",
+   "title": "赫曼·穆特修斯",
+   "description": "受普鲁士贸易局派遣赴英学习，回国后著《英国的房子》并在德意志制造联盟建立中起作用。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hermann Muthesius",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "赫曼·穆特修斯（Hermann Muthesius（1861—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1861—1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "赫曼·穆特修斯（Hermann Muthesius（1861—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德国建筑与设计研究者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "写作了大量关于英国建筑和设计的文章"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《英国的房子》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "其中的大部分收录在他1904至1905年间的庞大三卷本研究著作《英国的房子》中。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其英国考察与著述，不记德意志制造联盟全部活动",
+     "state": "inferred",
+     "basis": "来源跨块叙述",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "在致力于将德国艺术与产业联合起来的“德意志制造联盟”在1907年的建立中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他作为德国接受英国艺术与手工艺影响的关键人物。",
+   "questions": ""
+  }
+ ]
+}

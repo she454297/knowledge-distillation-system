@@ -1,0 +1,612 @@
+{
+ "doc_id": "2026-design-history-ch05-asia-africa-americas",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-nok-culture-ch05",
+   "title": "诺克文化的铁器与陶俑",
+   "description": "非洲陶瓷生产历史悠久，罐与黏土制品很可能是全大陆物质文化主要产物；最早铁制工艺品证据来自西非诺克文化（公元前1000—公元500年），诺克雕塑家亦精于陶瓦，被认为是撒哈拉以南第一批陶俑生产者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "最早铁制工艺品证据来自西非诺克文化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "诺克雕塑家精于陶瓦，被视为撒哈拉以南第一批陶俑生产者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "诺克的雕塑家也是使用陶瓦方面的专家，而且他们被认为是撒哈拉以南地区的第一批陶俑生产者。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "陶瓷很可能是全大陆物质文化的主要产物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "陶瓷生产在非洲历史悠久，罐以及其他黏土制造的物品很可能是整个大陆物质文化的主要产物。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以考古证据校正\"非洲无工艺传统\"的旧判断。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-igbo-ukwu-bronzes-ch05",
+   "title": "伊博乌科渥青铜器",
+   "description": "尼日利亚东南部伊博乌科渥及附近遗址出土的九世纪青铜铸造品，包括黄铜、青铜与铁制工艺品；当地铁匠率先在西非使用铜及其合金，产品有盆、碗、刀、剑及统治者墓葬随葬品。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "青铜与黄铜铸造器物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）和其他附近的遗址考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛繁荣起来， 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "黄铜、青铜与铁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）和其他附近的遗址考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛繁荣起来， 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "9世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）和其他附近的遗址考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛繁荣起来， 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）。"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "日用金属器与统治者墓葬随葬品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他们生产的日用金属物品包括盆、碗、刀、剑以及统治者坟墓中的随葬品。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该遗址群出土的铸造品，不含其他西非青铜中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）和其他附近的遗址考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛繁荣起来， 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只述其年代、材质与器类，不涉纹饰分析",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "伊博乌科渥的铁匠率先在西非使用了铜及其合金。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "证明西非在九世纪已独立掌握铜合金铸造。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-african-scripts-ch05",
+   "title": "非洲的本土文字传统",
+   "description": "除极少数语言外，非洲多数语言在殖民列强到来前维持口述传统；本土准文字柏柏尔语是例外，见于史前岩刻与岩画，年代不定，被认为是提非纳文起源；提非纳文见于公元前3世纪，今图瓦雷克人以改良形式沿用；另有麦罗埃文与吉兹语铭文。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "柏柏尔语为准文字，被认为是提非纳文的起源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "古老的本土准文字柏柏尔语（Berber）则是一个例外，人们在雕刻或画于石头的史前艺术上发现了它，其具体年代尚不能确定。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "提非纳文见于公元前3世纪，今图瓦雷克人仍以改良形式使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "提非纳文被发现于公元前3世纪，现在以一种改良后的形式在北非的图瓦雷克（Taureg）被继续使用。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "另有麦罗埃文与埃塞俄比亚吉兹语铭文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "其他的文字还包括最早出现在公元前2世纪纳巴塔/梅罗伊王朝（Napata/Meroitic Kingdom）南方首都麦罗埃（Meroë）的麦罗埃文，与可以追溯到公元前9世纪埃塞俄比亚和厄立特里亚地区的伊索闪米特（Ethio-Semitic）铭文上的吉兹语（Geez）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "古老的本土准文字柏柏尔语（Berber）则是一个例外，人们在雕刻或画于石头的史前艺术上发现了它，其具体年代尚不能确定。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "口述传统为主不等于无文字，本土书写系统需单独考察。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-islam-north-africa-ch05",
+   "title": "伊斯兰教在北非西非的传播",
+   "description": "7世纪初伊斯兰教在非洲北部与西部迅速传播；倭马亚王朝641年征服埃及后将伊斯兰教引入北非；埃及先随希腊人用拉丁文但未普及，阿拉伯语成为继托勒密象形文字后埃及第三种语言；10世纪北非大部分人口接受该教，并沿撒哈拉商路传入西非。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "7世纪初伊斯兰教在非洲北部与西部迅速传播",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "641年穆斯林征服埃及后，倭马亚军队将伊斯兰教引进北非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "641年，穆斯林征服埃及之后，倭马亚王朝的军队负责将伊斯兰教引进北非。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "10世纪北非大部分人口接受该教，并沿撒哈拉商路传入西非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "10世纪北非的大部分人口都接受了该教。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宗教传播同时带来文字、历法与建筑技术。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-kairouan-mosque-ch05",
+   "title": "凯鲁万大清真寺",
+   "description": "凯鲁万大清真寺是阿拉伯建筑技术与设计的代表，约670年建于倭马亚王朝时期，位于今突尼斯；北非最大最令人印象深刻的遗迹之一是今称奥卡巴的清真寺，建造汇集无数工匠与技术工人，同规模欧洲大教堂出现于六个多世纪以后。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "凯鲁万大清真寺是阿拉伯建筑技术与设计的代表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "约670年建于倭马亚王朝，位于今突尼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "同规模欧洲大教堂出现在六个多世纪以后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "北非最大、给人印象最为深刻的遗迹之一是现在被称为奥卡巴（Uqba）的清真寺，建造工程中汇集了无数工匠和技术建造工人，相同规模的欧洲大教堂则出现在6个多世纪以后。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "凯鲁万（Kairouan）的大清真寺（Great Mosque）是阿拉伯建筑技术和设计的代表，它建造于670年左右的倭马亚王朝，位于如今的突尼斯。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以建造规模与工期对比，重估中世纪非洲的建筑组织能力。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-ghana-empire-trade-ch05",
+   "title": "加纳帝国的贸易财富",
+   "description": "11世纪穆拉比特王朝强盛，击败西部加纳帝国；加纳由索宁克人先民建立，首都昆比撒勒城，靠贸易与农业积累财富，以奴隶与铜交换纺织品珠子等制成品，黄金是财富主要来源；支撑加纳与其他非洲经济体的是贸易而非制造业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "加纳以贸易与农业积累财富，黄金是财富主要来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "这个王国通过贸易和农业积攒了财富，虽然其统治者也用奴隶和铜交换纺织品、珠子和其他制成品，但黄金是其财富的主要来源。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "以奴隶和铜交换纺织品、珠子与其他制成品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "这个王国通过贸易和农业积攒了财富，虽然其统治者也用奴隶和铜交换纺织品、珠子和其他制成品，但黄金是其财富的主要来源。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "支撑加纳与非洲其他经济体的是贸易而不是制造业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "这里需要注意的是，支撑起加纳和非洲其他经济体的是贸易而不是制造业。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "这个王国通过贸易和农业积攒了财富，虽然其统治者也用奴隶和铜交换纺织品、珠子和其他制成品，但黄金是其财富的主要来源。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"贸易而非制造\"是本章对非洲经济结构的核心判断。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-ghana-urbanism-ch05",
+   "title": "加纳的建筑与城市分区",
+   "description": "加纳建筑与城市规划高度发达，都城分两个独立城区：穆斯林城区有不少于十二个清真寺，国王城区围绕城墙、内有宫殿与其他穹顶建筑；国王依靠穆斯林学者提供财务管理与文职技能。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "都城分穆斯林城区与国王城区两个独立城区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "加纳的建筑和城市规划高度发达，穆斯林居住在都城两个独立城区中的一个城区里。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "穆斯林城区有不少于十二个清真寺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "穆斯林城区有不少于12个清真寺，而国王的城区围绕有城墙，里面是宫殿和其他穹顶建筑。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "国王依靠穆斯林学者提供财务管理与文职技能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "国王依靠穆斯林学者来提供财务管理和其他治理这片疆域所必需的文职技能。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "加纳的建筑和城市规划高度发达，穆斯林居住在都城两个独立城区中的一个城区里。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "城市分区显示宗教群体与技术官僚的空间分工。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-kanem-kingdom-ch05",
+   "title": "加涅姆王国",
+   "description": "北非中部的加涅姆王国约在公元前6世纪亚述帝国瓦解后建立，穆斯林商人于11世纪引入伊斯兰教，14世纪末衰败；与欧洲或阿拉伯文化不同，该地区未表现出以机器提供动力、节省劳力的兴趣；伊斯兰教传播的重要影响是提升当地识字率。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "加涅姆王国约在公元前6世纪亚述瓦解后建立，11世纪引入伊斯兰教",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "在北非中部，即今天的乍得、尼日利亚、利比亚地区，加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来，而穆斯林商人在11世纪引入了伊斯兰教。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "该地区未表现出用机器提供动力与节省劳力的兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这些地区也和欧洲或者非洲之外的阿拉伯文化不 同，没有表现出需要用机器提供动力和节省劳力方面的任何兴趣。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "伊斯兰教传播提升当地识字率，否则文字使用极其稀少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "伊斯兰教传播的一个重要影响是当地识字率的提升，伊斯兰教有书面文本的支撑，否则这段时期内非洲大陆上文字的使用就会极其稀少。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "在北非中部，即今天的乍得、尼日利亚、利比亚地区，加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来，而穆斯林商人在11世纪引入了伊斯兰教。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术选择的缺席与技术的存在同样需要解释。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-bantu-iron-ch05",
+   "title": "班图部落的铁器文化",
+   "description": "南部非洲班图部落继承铁器时代技术，自大陆中部缓慢南迁，定居今赞比亚、津巴布韦与南非；在夸祖鲁-纳塔尔地区于公元500年引入铁器时代文化，1050年左右建立早期钢铁厂；部分部落即使能制铁工具仍继续狩猎采集。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "班图部落继承铁器时代技术并缓慢南迁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "公元500年引入铁器时代文化，1050年左右建立早期钢铁厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在现今南非夸祖鲁-纳塔尔省（KwaZulu-Natal）地区，班图人在公元500年引入了铁器时代的文化，1050年左右建立了早期的钢铁厂。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "部分部落能制铁工具但仍继续狩猎采集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "一些班图人部落并没有像其他地区一样发展出农业文化，相反的，即使制造出了满足日常生活所需的铁制工具，他们还是继续狩猎和采集活动。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术采纳与生计方式可以脱钩，否定线性进步假设。",
+   "questions": "",
+   "batch": "batch-08"
+  }
+ ]
+}

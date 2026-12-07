@@ -1,0 +1,860 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-22",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-stout-airplane-ch28",
+   "title": "威廉姆·斯托特与早期全金属飞机",
+   "description": "斯托特在帕卡德航空部门设计了第一架全金属机身载人飞机\"空中普尔曼\"，1924年将公司卖给福特。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Stout",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "亨利·福特和工程师威廉姆·斯托特被福克的成功所震撼"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "斯托特曾在帕卡德汽车公司的航空部门工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一架全金属机身载人飞机\"空中普尔曼\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "设计了第一架全金属机身的载人飞机“空中普尔曼”，所使用的是一种叫作“硬铝”的铝合金材料"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1924年将公司卖给亨利·福特，三年后福特推出金属机身三引擎飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "1924年，斯托特将他的公司卖给亨利·福特，三年后，福特汽车公司推出了自己的金属机身的三引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "工程师威廉姆·斯托特"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把全金属机身技术引入美国民用航空。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-ford-tin-goose-ch28",
+   "title": "福特\"锡鹅\"三引擎飞机",
+   "description": "福特1927年推出的金属机身三引擎飞机，绰号\"锡鹅\"，能载12名乘客，是第一架载客而非运邮件的美国飞机。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "福特汽车公司推出了自己的金属机身的三引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属机身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "福特汽车公司推出了自己的金属机身的三引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指福特汽车公司推出的三引擎金属飞机\"锡鹅\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "三年后，福特汽车公司推出了自己的金属机身的三引擎飞机"
+      },
+      {
+       "block": "S0292",
+       "quote": "这架飞机绰号“锡鹅”，能承载12名乘客"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "金属机身、三引擎，能承载12名乘客，是第一架载人而非运送邮件的美国飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "这架飞机绰号“锡鹅”，能承载12名乘客，是第一架载人而不是运送邮件的美国飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "1933年脱离了飞机业务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志美国客机从运邮向载客的转向。",
+   "questions": "产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-juan-trippe-ch28",
+   "title": "胡安·特里普（Juan Trippe）",
+   "description": "泛美航空野心勃勃的总裁，购买大量经营不佳的航空公司使泛美成为垄断者，开发跨大西洋与太平洋航线。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Juan Trippe",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "泛美航空野心勃勃的总裁胡安·特里普（Juan Trippe）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空公司总裁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "泛美航空野心勃勃的总裁胡安·特里普（Juan Trippe）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "收购美国中部和南部航空公司；开发跨大西洋和太平洋航线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "在美国中部和南部购买了大量景况不佳的航空公司，使泛美航空成为了这个领域当之无愧的垄断者"
+      },
+      {
+       "block": "S0293",
+       "quote": "泛美还开发了到欧洲的跨大西洋航线，后来还有太平洋线路"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "胡安·特里普（Juan Trippe）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他推动美国国际航空业的形成。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-igor-sikorsky-ch28",
+   "title": "埃格·西科斯基（Igor Sikorsky）",
+   "description": "1919年移民美国的俄国飞机设计师，制造水陆两用飞行器，S-36、S-38、S-42飞艇供泛美航空使用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Igor Sikorsky",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "埃格·西科斯基（Igor Sikorsky, 1889—1972）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "飞机设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "俄国飞机设计师埃格·西科斯基（Igor Sikorsky, 1889—1972）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "S-36（第一架实际生产的水陆两用飞行器8座）、S-38（9座）、S-42飞艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "1928年将第一架实际生产的水陆两用飞行器——8座的S-36卖给了泛美航空"
+      },
+      {
+       "block": "S0294",
+       "quote": "更大的9座S-38飞机吸引了来自10家航空公司以及美国海军的订单"
+      },
+      {
+       "block": "S0294",
+       "quote": "泛美航空1934年购买了另一款大型高效的飞艇S-42"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "埃格·西科斯基（Igor Sikorsky, 1889—1972）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其直升机设计",
+     "state": "not_found",
+     "scope": "直升机设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "西科斯基制造公司擅长制造水上飞机或飞艇"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他为泛美跨洋航线提供关键飞行器。",
+   "questions": "直升机设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-china-clipper-ch28",
+   "title": "“中国快艇”（M-130）",
+   "description": "格伦·L.马丁公司制造的飞艇，1935年首航穿越太平洋，泛美聘请盖迪斯设计内饰。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "飞艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "更大型的飞艇是由格伦·L.马丁公司（Glenn L. Martin）制造的M-130，它也被称为“中国快艇”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "更大型的飞艇是由格伦·L.马丁公司（Glenn L. Martin）制造的M-130"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指格伦·L.马丁公司制造、1935年首航穿越太平洋的M-130\"中国快艇\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "更大型的飞艇是由格伦·L.马丁公司（Glenn L. Martin）制造的M-130"
+      },
+      {
+       "block": "S0294",
+       "quote": "1935年它的首航是穿越太平洋，从阿拉米达出发，经加利福尼亚，在火奴鲁鲁和多个太平洋岛屿停留后抵达马尼拉"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "\"第一国家影像\"公司出品电影《中国快艇》讲述其机长亨弗莱·鲍嘉早期职责",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "后一年，“第一国家影像”公司出品了一部电影《中国快艇》，讲述了这艘飞机的机长亨弗莱·鲍嘉（Humphrey Bogart）早期的职责"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其载客量",
+     "state": "not_found",
+     "scope": "载客量未见于本章",
+     "evidence": [
+      {
+       "block": "S0294",
+       "quote": "更大型的飞艇"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它开启泛美跨太平洋客运的时代。",
+   "questions": "载客量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frances-geddes-ch28",
+   "title": "弗朗西斯·怀特·盖迪斯（Frances Waite Geddes）",
+   "description": "诺曼·贝尔·盖迪斯的妻子，为泛美\"中国快艇\"设计内饰，把机舱分成可变床的隔间并增加厨房、分开洗手间等革新。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frances Waite Geddes",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "弗 朗西斯·怀特·盖迪斯（Frances Waite Geddes，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "飞机内饰设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "泛美航空聘请了诺曼·贝尔·盖迪斯设计“中国快艇”的内饰，而他将设计交给了他的妻子"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"中国快艇\"客机内饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "这使她能将机舱分成带沙发和座椅的隔间，沙发和座椅晚上可以变成床"
+      },
+      {
+       "block": "S0295",
+       "quote": "飞机包括一间带有炉灶和冰箱的厨房，为男士和女士设置了分开的洗手间"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "泛美允许把顾客容量减少1/3以提升太平洋飞行舒适度；增加可拆洗拉链坐垫与锥形灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "泛美航空允许盖迪斯将顾客容量减少1/3"
+      },
+      {
+       "block": "S0295",
+       "quote": "提供冷热水和锥形灯。此外，蓝色的坐垫和奶油色的墙面上有拉链，可以拆洗"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "弗 朗西斯·怀特·盖迪斯（Frances Waite Geddes，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她把家庭式舒适带入长途航空旅行。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-boeing-314-307-ch28",
+   "title": "波音314\"洋基快艇\"与307客机",
+   "description": "波音1938年推出当时最大的民用飞机314（日载90人/夜载40人），同年完成世界首架增压舱客机307。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "客机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "1938年，波音航空公司推出了波音314，这是当时最大的民用飞机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "1938年，波音航空公司推出了波音314"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指波音1938年推出的314\"洋基快艇\"与307客机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "1938年，波音航空公司推出了波音314，这是当时最大的民用飞机"
+      },
+      {
+       "block": "S0296",
+       "quote": "它也被叫作“洋基快艇”（Yankee Clipper），白天飞行能容纳90名乘客，夜航容纳40名乘客"
+      },
+      {
+       "block": "S0297",
+       "quote": "波音公司完成了307客机"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "307是世界第一架有增压舱的飞机、第一架高空商业运输工具和第一架飞国内航线的四引擎飞机，有\"彩虹\"\"彗星\"\"阿皮奇\"等名字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "这是世界上第一架有增压舱的飞机，也是第一架高空商业运输工具和第一架飞国内航线的四引擎飞机"
+      },
+      {
+       "block": "S0297",
+       "quote": "就像那时候的流线型火车一样，307客机也有各自的名字，如“彩虹”“彗星”和“阿皮奇”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记314的生产数量",
+     "state": "not_found",
+     "scope": "生产数量未见于本章",
+     "evidence": [
+      {
+       "block": "S0296",
+       "quote": "在很短的一段时期内，这种314快艇飞往了世界各地"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它代表客机大型化与增压技术的突破。",
+   "questions": "生产数量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-douglas-dc3-ch28",
+   "title": "道格拉斯DC-3客机",
+   "description": "1936年道格拉斯在亚瑟·雷蒙德领导下设计的客机，被认为是第一架仅靠载客使航空公司盈利的飞机，彻底改变航空业。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "客机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "最终得到了DC-3（图28.21）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "硬铝外壳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "它的硬铝外壳和整体的空气动力学造型使它与众不同"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指道格拉斯1936年推出的DC-3（图28.21），最初三个型号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "图28.21：道格拉斯DC-3飞机，1936年"
+      },
+      {
+       "block": "S0304",
+       "quote": "DC-3最初生产了三个型号：21座的日间飞机、14座的更舒适的“空中卧车”（Skysleeper）和搭乘同样数量乘客的豪华“空中客车”（Skylounge）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "400多名工程师绘图师在亚瑟·雷蒙德领导下设计；比DC-2更大、飞得更高更快更安全舒适；圆润流线造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "道格拉斯公司组织了400多名工程师和绘图师，由航空工程师亚瑟·雷蒙德（Arthur Raymond, 1899—1999）领导"
+      },
+      {
+       "block": "S0304",
+       "quote": "DC-3不仅比DC-2大，而且比它的前辈飞得更高更快，同时还使乘客更加舒适安全"
+      },
+      {
+       "block": "S0304",
+       "quote": "它比波音247棱角分明的机身更圆润"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其总产量",
+     "state": "not_found",
+     "scope": "总产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "这是第一架仅靠载客能使航空公司盈利的飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它使航空客运首次实现商业盈利。",
+   "questions": "总产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-arthur-raymond-ch28",
+   "title": "亚瑟·雷蒙德（Arthur Raymond）",
+   "description": "航空工程师，领导400多名工程师和绘图师设计道格拉斯DC-3。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Arthur Raymond",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "亚瑟·雷蒙德（Arthur Raymond, 1899—1999）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "由航空工程师亚瑟·雷蒙德（Arthur Raymond, 1899—1999）领导"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "领导DC-3设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "道格拉斯公司组织了400多名工程师和绘图师，由航空工程师亚瑟·雷蒙德（Arthur Raymond, 1899—1999）领导"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1999",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "亚瑟·雷蒙德（Arthur Raymond, 1899—1999）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多项目",
+     "state": "not_found",
+     "scope": "更多项目未见于本章",
+     "evidence": [
+      {
+       "block": "S0303",
+       "quote": "亚瑟·雷蒙德（Arthur Raymond, 1899—1999）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他领导设计了改变航空业的DC-3。",
+   "questions": "更多项目需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-american-airlines-service-ch28",
+   "title": "美国航空的服务与系统创新",
+   "description": "美国航空以DC-3机队推出海军上将俱乐部休息室、集中订票程序，并制定美国第一套飞行交通控制系统。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "美国航空",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0306",
+       "quote": "美国航空公司还在其他一些与飞机设计不直接相关，但在航空系统发展中非常重要的领域上领先"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "开放海军上将俱乐部休息室给一般乘客（首间1939年拉瓜迪亚机场）；推出集中订票程序；制定美国第一套飞行交通控制系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0306",
+       "quote": "将它的海军上将俱乐部休息室开放给一般乘客，第一间建在1939年新开放的拉瓜迪亚机场"
+      },
+      {
+       "block": "S0306",
+       "quote": "它还推出了一套集中程序用来订票，并制定了美国第一套飞行交通控制系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0306",
+       "quote": "美国航空公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示航空系统设计超越飞机本身。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-air-commerce-act-ch28",
+   "title": "《美国航空商务法案》（1926年）与航站楼",
+   "description": "1926年法案提出地方政府建机场、联邦保留导航与航线设计权；首批航站楼有航站飞机库与\"简单航站楼\"两种模式。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0307",
+       "quote": "1926年，《美国航空商务法案》通过"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1926年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0307",
+       "quote": "1926年，《美国航空商务法案》通过"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "提出由地方政府建设机场，联邦政府保留导航援助和航线设计权；第一批航站楼有航站飞机库与模仿火车站的\"简单航站楼\"两种模式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0307",
+       "quote": "提出由地方政府建设机场，而联邦政府保留导航援助和航线的设计权"
+      },
+      {
+       "block": "S0307",
+       "quote": "一种是将候机室和办公室与飞机库结合起来的航站飞机库；另一种是模仿火车站的“简单航站楼”"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "20世纪30年代随着空中交通快速扩张，航站楼在规模和设计上发生巨大改变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0307",
+       "quote": "20世纪30年代，随着空中交通的快速扩张，这些航站楼无论在规模和设计上都发生了巨大的改变"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体航站楼名称",
+     "state": "not_found",
+     "scope": "具体航站楼名称未见于本章",
+     "evidence": [
+      {
+       "block": "S0307",
+       "quote": "第一批航站楼的设计采纳了两种模式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它确立了美国机场建设的制度框架。",
+   "questions": "具体航站楼名称需另查。"
+  }
+ ]
+}

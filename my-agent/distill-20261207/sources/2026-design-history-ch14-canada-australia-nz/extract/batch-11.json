@@ -1,0 +1,829 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-treaty-of-waitangi-ch14",
+   "title": "《怀唐伊条约》",
+   "description": "1840年英国王室与部分毛利酋长签署，被视为新西兰的建国文献：使新西兰成为英国殖民地并给予英国名义主权，毛利人获不列颠臣民权利，其土地、森林、渔场受保护。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "条约使新西兰成为英国殖民地，同时承认毛利人的财产与土地所有权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "1840年，英国王室和一些毛利酋长签署了《怀唐伊条约》（Treaty of Waitangi），这被看作是新西兰的建国文献"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "库克1769至1770年的航行之后，以英国人为主的欧洲人开始登陆新西兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "在英国海军军官和探险家詹姆斯·库克（James Cook）中尉在1769年至1770年之间的那次航行之后，以英国人为主的欧洲人就开始登陆新西兰"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "条约给英国名义主权，毛利人获臣民权利，土地森林渔场受保护",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "它使新西兰成为英国殖民地，并且给予英国名义上的主权"
+      },
+      {
+       "block": "S0151",
+       "quote": "毛利人获得了不列颠臣民的权利，他们的土地、森林、渔场和其他宝贵财产受到保护"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "英毛两种版本对共识的解读不同，分歧延续至今",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "条约有英语和毛利语两种版本，而对于他们所达成的共识的解读也有所不同，这种分歧一直持续到今天"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记条约内容与解释分歧，不记其后的土地战争",
+     "state": "inferred",
+     "basis": "来源只作条款说明",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "毛利人土地所有权得到承认"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与加拿大、澳大利亚对照：三地都有原住民，只有新西兰把原住民权利写进建国文献，也因此留下了至今未决的解释之争。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-resource-extraction-ch14",
+   "title": "资源攫取与土地转移",
+   "description": "欧洲开拓者攫取海豹皮、木材与亚麻，并带来专用轮船猎鲸；其工业技术与装备使毛利人处于劣势，土地通过各种有利于开拓者的安排逐渐转入欧洲人名下。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "土地通过各种对开拓者有利的安排逐渐转入欧洲人名下",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "尽管毛利人拥有土地，但通过各种对开拓者有利和对原主有损的编排，这些土地逐渐地转到了欧洲人名下"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "开拓者攫取海豹皮、木材和亚麻，并带来专用轮船猎鲸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "欧洲开拓者们从这片土地上攫取着资源——海豹皮、木材和亚麻"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "毛利人自19世纪20年代起已卷入商业行为，包括供应城镇、沿海航运与面粉生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "尽管后者自19世纪20年代起就已经被卷入商业行为之中"
+      },
+      {
+       "block": "S0152",
+       "quote": "这些行为包括向早期的城镇居民点提供物产，沿海航运，以及面粉生产"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "工业技术与装备使毛利人处于劣势",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "他们的工业技术和装备使毛利人处于劣势"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记资源与土地转移机制，不记各地区的具体交易",
+     "state": "inferred",
+     "basis": "来源只作机制说明",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "这些土地逐渐地转到了欧洲人名下"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-william-davidson-ch14",
+   "title": "威廉·戴维森",
+   "description": "加拿大人，冷冻肉远洋运输事业的先驱；定居新西兰前在苏格兰长大，与雇员布赖登一起把贝尔科尔曼压缩式制冷机装上帆船达尼丁号。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Davidson（1826—1924年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "加拿大人威廉·戴维森（William Davidson, 1826—1924年）是这项事业的先驱"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家；冷冻肉出口先驱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "是这项事业的先驱"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "与雇员托马斯·布赖登合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "戴维森有一 个名叫托马斯·布赖登（Thomas Brydone, 1837—1904年）的雇员"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "达尼丁号冻肉首航",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "他们一起把一台贝尔科尔曼压缩式制冷机（这台机器已证明可以运送美国冻牛肉）安装在一艘名为达尼丁的远洋帆船上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其冷冻肉事业，不记其牧场经营",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "定居新西兰之前，他在苏格兰长大"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-first-frozen-meat-shipment-ch14",
+   "title": "达尼丁号冻肉首航",
+   "description": "1882年，装有贝尔科尔曼压缩式制冷机的帆船达尼丁号首次把一船新西兰冻肉成功运抵欧洲；此后其他船只纷纷装同样机器，新西兰牛肉产业随之兴旺。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "技术应用与贸易突破",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "肉类出口取得了重大突破，这就是将冷冻技术用于远洋帆船"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1882年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "这艘船于1882年首次将来自新西兰的一船冻肉成功运往欧洲"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "把已证明可运美国冻牛肉的贝尔科尔曼压缩式制冷机装上帆船，驶往欧洲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "他们一起把一台贝尔科尔曼压缩式制冷机（这台机器已证明可以运送美国冻牛肉）安装在一艘名为达尼丁的远洋帆船上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记首航与推广，不记其后的冷藏船队规模",
+     "state": "inferred",
+     "basis": "来源只作后果说明",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "后来，其他船只也纷纷安装了贝尔科尔曼制冷机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这次首航把新西兰从\"羊毛产地\"变成\"肉类出口国\"，也说明关键设备来自北半球、应用场景在南半球。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-bell-coleman-machine-ch14",
+   "title": "贝尔科尔曼压缩式制冷机",
+   "description": "已在美国冻牛肉运输中证明可用的压缩式制冷机，被装到达尼丁号帆船上，成为新西兰冻肉远洋贸易的技术前提。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "贝尔科尔曼压缩式制冷机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "把一台贝尔科尔曼压缩式制冷机（这台机器已证明可以运送美国冻牛肉）安装在一艘名为达尼丁的远洋帆船上"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "船用制冷机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "把一台贝尔科尔曼压缩式制冷机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "压缩式制冷机组",
+     "state": "inferred",
+     "basis": "来源只记机型",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "贝尔科尔曼压缩式制冷机"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以机械压缩制冷维持远洋舱内低温，使鲜肉可跨洋运输",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "使之能够将鲜肉从新西兰运往海外市场，尤其是英国"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记装上达尼丁号的这一型，不记后来的改进机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "后来，其他船只也纷纷安装了贝尔科尔曼制冷机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其应用，不记其制冷循环与专利",
+     "state": "inferred",
+     "basis": "来源只作应用说明",
+     "evidence": [
+      {
+       "block": "S0153",
+       "quote": "这台机器已证明可以运送美国冻牛肉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-dairy-mechanization-nz-ch14",
+   "title": "乳品业的机械化",
+   "description": "冷冻技术使远洋运输牛奶、奶油与奶酪成为可能；生牛奶加工从小农场转到80年代早期开始运营的机械化奶制品工厂，其核心功能是用奶油分离机分离牛奶与奶油。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "加工从小农场转入机械化奶制品工厂，核心设备是奶油分离机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "生牛奶加工也从小农场转移到了80年代早期开始运营的机械化奶制品工厂"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "冷冻技术使远洋运输牛奶、奶油和奶酪成为可能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "乳品业也受益于冷冻技术，这使得远洋运输牛奶、奶油和奶酪成为可能"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "工厂主要功能是用奶油分离机分离牛奶与奶油，有些也做黄油与奶酪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "工厂的一个主要功能是用奶油分离机将牛奶和奶油分离开来"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "奶业技术在国外发明后传入新西兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "奶业技术是在国外发明的，后传入新西兰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记加工组织与关键设备，不记各厂产量",
+     "state": "inferred",
+     "basis": "来源只作产业描述",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "生牛奶加工也从小农场转移到了80年代早期开始运营的机械化奶制品工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-gustaf-de-laval-ch14",
+   "title": "古斯塔夫·德·拉瓦尔",
+   "description": "瑞典发明家与工程师，发明最著名的一种奶油分离机；90年代早期创造出离心奶油分离机，改进早先的分离机，但直到一战以后才广泛上市。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustaf de Laval（1845—1913年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "古斯塔夫·德·拉瓦尔（Gustaf de Laval, 1845—1913年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家；工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "是由瑞典发明家和工程师古斯塔夫·德·拉瓦尔（Gustaf de Laval, 1845—1913年）发明的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "离心奶油分离机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "此人在90年代早期创造出一种离心奶油分离机，从而改进了早先的分离机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其分离机，不记其其他机械发明",
+     "state": "inferred",
+     "basis": "来源只作发明交代",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "奶油分离机中最为著名的一种"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-shearing-mechanization-nz-ch14",
+   "title": "新西兰剪羊毛的机械化",
+   "description": "剪羊毛在80年代后期实现机械化，剪毛机免除了二次剪毛并节省时间；机器初由蒸汽驱动，后为内燃机取代，新西兰原本从澳大利亚进口剪毛机。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "剪毛机免二次剪毛、省时间，动力由蒸汽转为内燃机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "剪羊毛也在80年代后期实现了机械化"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "剪毛机免除了二次剪毛，节省了时间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "剪毛机免除了二次剪毛，节省了时间"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "机器初由蒸汽驱动，后为内燃机取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "这种机器最初是由蒸汽驱动的，但后来为内燃机所取代"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "新西兰原本从澳大利亚进口剪毛机，尤其是沃尔斯利的剪毛机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "新西兰人原本是从近邻澳大利亚进口剪毛机的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记机械化时点与动力更替，不记剪毛产量",
+     "state": "inferred",
+     "basis": "来源只作技术交代",
+     "evidence": [
+      {
+       "block": "S0155",
+       "quote": "剪羊毛也在80年代后期实现了机械化"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-no-manufacturing-culture-nz-ch14",
+   "title": "新西兰不愿培养制造文化",
+   "description": "尽管农业举足轻重，改进农业生产与销售的技术多从国外进口；实业家与政治家对培养制造文化兴趣不大，更愿维系田园牧歌式社会，保持传统的男女分工。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "实业家与政治家更愿维系农牧社会，对制造文化兴趣不大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "新西兰的实业家和政治家对培养一种制造文化并没有表现出多大兴趣"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "大多数改进农业生产和销售的技术革新与发明都从国外进口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "大多数改进了农业生产和销售的技术革新和发明都是从国外进口的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "他们更愿维系田园牧歌式的社会，依赖农牧业并保持传统的男女社会职能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "他们似乎更愿意维系一种田园牧歌式的社会，依赖农牧业，保持传统的男女社会职能"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "男人做农牧或体力活，女人料理家务，构成对工业化的社会阻力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "男人去做农牧或其他体力活儿，女人料理家务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记社会取向对工业的抑制，不记各行业的实际产量",
+     "state": "inferred",
+     "basis": "来源只作社会判断",
+     "evidence": [
+      {
+       "block": "S0156",
+       "quote": "新西兰的实业家和政治家对培养一种制造文化并没有表现出多大兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条解释了为什么新西兰的展览与教育都做了，工业却没有起来：阻力不在设备，而在社会构想。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-canterbury-industrial-association-ch14",
+   "title": "本土工业和生产发展协会",
+   "description": "1880年在克莱斯特彻奇成立，讨论新西兰未来的工业化问题；它认识到本地产品在出口市场收效甚微，且移民增多须创造就业。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "本土工业和生产发展协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "在克莱斯特彻奇成立的本土工业和生产发展协会"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1880年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "1880年是具有开创性的一年，人们创建了许多社团和委员会"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "克莱斯特彻奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "在克莱斯特彻奇成立的本土工业和生产发展协会"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "讨论工业化；推动本土产品出口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "以讨论新西兰未来的工业化问题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其成立与判断，不记其具体活动",
+     "state": "inferred",
+     "basis": "来源只作组织交代",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "本地的产品在出口市场中没有获得多少成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-colonial-industries-commission-ch14",
+   "title": "殖民地工业委员会的否定结论",
+   "description": "据汤姆普森，殖民地工业委员会由被地产利益左右的政府任命，形似皇家委员会，却要探寻政府资助新兴产业是否正当；结论是否定的，转而青睐农业与矿业占主导的现状。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "委员会结论否定政府资助新兴产业，转而认可农矿主导的现状",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "委员会的结论是否定的，反之，它对于农业和矿业占主导地位的现状青睐有加"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "该协会注重工业发展的尝试收效甚微，委员会的努力亦不甚成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "该协会注重工业发展的尝试收效甚微，殖民地工业委员会所做的类似的努力也不甚成功"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "委员会由被地产利益左右的政府任命，形似皇家委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "后者是由一个被地产利益所左右的政府所任命的，颇似一个皇家委员会"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "其任务是探寻政府资助新兴产业是否具有正当性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "他们却要去探寻政府对新兴产业的资助是否具有正当性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该委员会的构成与结论，不记其成员名录",
+     "state": "inferred",
+     "basis": "来源转述他人解释",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "委员会的结论是否定的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

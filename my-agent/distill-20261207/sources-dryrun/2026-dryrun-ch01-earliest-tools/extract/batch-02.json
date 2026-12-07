@@ -1,0 +1,90 @@
+{
+  "doc_id": "2026-dryrun-ch01-earliest-tools",
+  "batch": "batch-02",
+  "units": [
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "subject",
+      "id": "culture-jomon-dryrun",
+      "title": "绳文文化（Jomon）",
+      "aliases": ["绳文时代"],
+      "description": "日本以绳纹按压图案陶器为特征的新石器时代文化，本书以它作为早期陶器的代表。本卡只覆盖其陶器特征与有据年代区间，不涉及遗址分期与聚落形态。",
+      "fields": [
+        {"key": "culture_type", "value": "考古学文化", "state": "stated",
+         "evidence": [{"block": "S0029", "quote": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年。"}]},
+        {"key": "period_range", "value": "公元前约 12000 到公元前 300 年", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关"}]},
+        {"key": "defining_traits", "value": "以绳纹按压形成的图案为常见装饰；陶罐器形保持直立，基本功能自发明以来长期未变", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立"}]},
+        {"key": "research_boundary", "value": "本卡只描述绳文文化在陶器上的特征与有据年代区间；不含绳文遗址的分期序列、聚落形态、生业方式与人群归属", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "这些样本被普遍认为是世界上最古老的陶器之一"}]},
+        {"key": "geographic_scope", "value": "日本", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "日本绳文（Jomon）时代"}]}
+      ],
+      "relations": [],
+      "significance": "本书用它作为世界上最早一批陶器的代表，说明陶器在农业定居之前就已出现。",
+      "questions": "绳文陶器的烧成温度、制作工序与遗址分布，本批未载。"
+    },
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "work",
+      "sub_type": "ceramic",
+      "role": "subject",
+      "id": "work-jomon-pot-dryrun",
+      "title": "绳文陶罐（陶制炊具）",
+      "aliases": ["绳文陶器"],
+      "description": "绳文文化以黏土制成的装盛与炊煮器皿，本书视之为不同于工具延伸的新型器物。本卡描述这一器类的形制与功能，不指认某一件藏品。",
+      "fields": [
+        {"key": "object_type", "value": "陶罐（炊煮与贮存器皿）", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "陶罐作为一种满足人类需求的新型器物，在设计上有所突破"}]},
+        {"key": "materials", "value": "黏土", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "这是对黏土这一材料的成功运用"}]},
+        {"key": "instance_boundary", "value": "本卡描述的是绳文陶罐这一器类（形制、功能与装饰），不是某一件具体藏品；图 1.05 所示的陶制炊具是该器类的实物实例，不单独成卡", "state": "stated",
+         "evidence": [{"block": "S0029", "quote": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年。"}]},
+        {"key": "research_boundary", "value": "本卡只描述陶罐的器形、用途与装饰；不含其烧成工艺参数、具体出土地点与年代测定，也不含中国湖南所出陶片", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同"}]},
+        {"key": "design_date", "value": "约公元前 5000 年", "state": "stated",
+         "evidence": [{"block": "S0029", "quote": "图1.05：陶制炊具，早期绳文文化时期，约公元前5000年。"}]},
+        {"key": "intended_use", "value": "做饭与贮存东西", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "陶器主要用来做饭和贮存东西"}]},
+        {"key": "design_rationale", "value": "它是装盛器皿而非人体行动的延伸，其用途在找到泥土制造技术之前就已构想好；基本功能自发明以来长期未变", "state": "stated",
+         "evidence": [{"block": "S0031", "quote": "而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了"}]}
+      ],
+      "relations": [],
+      "significance": "本书用它说明设计史上的一次转折：器物第一次不是身体机能的延伸，而是一个预设了用途的容器。",
+      "questions": "绳文陶罐的成型方式（泥条盘筑或捏塑）、烧成方式，本批未载。"
+    },
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "place",
+      "sub_type": "site",
+      "role": "subject",
+      "id": "place-langdale-dryrun",
+      "title": "兰代尔派克（Langdale Pike）",
+      "aliases": [],
+      "description": "英国湖区内的硬石产地，新石器时代为绿岩斧头工场提供原料。本卡只定位其作为原料产地与工场的位置，不涉及遗址布局与产量。",
+      "fields": [
+        {"key": "modern_name", "value": "兰代尔派克（Langdale Pike）", "state": "stated",
+         "evidence": [{"block": "S0023", "quote": "兰代尔派克（Langdale Pike）斧头工场产品"}]},
+        {"key": "place_type", "value": "硬石开采与斧头生产场地", "state": "stated",
+         "evidence": [{"block": "S0023", "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品"}]},
+        {"key": "research_boundary", "value": "本卡只定位兰代尔派克作为绿岩原料产地与斧头工场的位置；不含工场遗址布局、开采技术、产量估计与产品流通路线", "state": "stated",
+         "evidence": [{"block": "S0026", "quote": "在英国湖区，绿岩为兰代尔斧子制造提供原材料"}]},
+        {"key": "administrative_context", "value": "英国湖区，为提取硬石生产抛光斧头和扁斧的诸多地区之一", "state": "stated",
+         "evidence": [{"block": "S0026", "quote": "因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一"}]}
+      ],
+      "relations": [],
+      "significance": "来源用它说明新石器时代的石斧生产已有固定的原料产地，而非随处取材。",
+      "questions": "工场遗存的具体范围与开采年代，本批未载。"
+    }
+  ],
+  "mentions": [
+    {"surface": "托姆森（Jurgensen Thomsen）", "block": "S0020", "reason": "a2 为假：三时代系统已单独成卡，其人为该系统的提出者，本批不重复建人物卡（正式库已有同类卡）"},
+    {"surface": "丹尼尔·威尔逊（Daniel Wilson）", "block": "S0020", "reason": "a2 为假：同上，其贡献已记入三时代系统与“史前”术语两卡"},
+    {"surface": "湖南省", "block": "S0031", "reason": "a1 为假：仅作为 18,000 年前陶片的出土地被提及，来源未对该地作实质陈述"},
+    {"surface": "巴勒斯坦与约旦", "block": "S0027", "reason": "a1 为假：仅作为镰刀残余的出土地被提及，无独立陈述"},
+    {"surface": "图 1.04 / 图 1.05", "block": "S0023", "reason": "载体信息：图注与版权行不作文字证据；图 1.04 所指绿岩斧见 place-langdale-dryrun 与后续 work 卡"}
+  ]
+}

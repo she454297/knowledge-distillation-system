@@ -1,0 +1,91 @@
+# 值状态契约 value-states.yaml
+# 作用：把「不知道」合法化，把「编造」变成校验错误。
+# 任何内容字段的每一个值，都必须带且只带一个值状态。
+version: 1
+
+meta:
+  principle: >
+    知识元的可信度不来自字段填满，而来自「每个值都能说清它凭什么在这里」。
+    因此本系统禁止用空值、套话或估算值冒充事实，只允许用显式状态表达未知。
+  rule_1: 没有值状态的值视为无效值，校验器必须报错。
+  rule_2: 值状态不是自评，必须与「证据」列的可核查内容一致。
+  rule_3: not_found 只表示「在声明范围内没找到」，不得读作「历史上不存在」。
+
+states:
+  - key: verified
+    zh: 已核对
+    meaning: 已对照来源原文，或对照实物与权威记录，确认过该值本身。
+    token: null
+    evidence_rule: 证据列须有一个可回访定位（页码/馆藏号/URL+日期）
+    forbid: 仅凭模型内部知识或搜索摘要填写。
+  - key: stated
+    zh: 来源陈述
+    meaning: 来源如此陈述，本系统尚未独立核对。
+    token: null
+    evidence_rule: 证据列须有一个可回访定位
+    forbid: 把「来源说」写成「事实是」。
+  - key: inferred
+    zh: 推定
+    meaning: 由已列证据推出，来源本身没有直说该值。
+    token: "basis"
+    evidence_rule: "证据列须写 basis: 推定依据"
+    forbid: 用推定值填补精确数字而不标注。
+  - key: disputed
+    zh: 有争议
+    meaning: 两个及以上来源冲突，尚未裁决。
+    token: "conflict"
+    evidence_rule: "证据列须写 conflict: 冲突摘要"
+    forbid: 择一填写并把另一来源删掉。
+  - key: not_found
+    zh: 检索未见
+    meaning: 已在声明范围内检索，未见记载。
+    token: "scope"
+    evidence_rule: "证据列须写 scope: 检索范围"
+    forbid: 据此断言该属性不存在。
+  - key: not_applicable
+    zh: 不适用
+    meaning: 该类对象在定义上不存在此属性。
+    token: "reason"
+    evidence_rule: "证据列须写 reason: 不适用理由"
+    forbid: 用不适用掩盖没查。
+  - key: pending
+    zh: 待补
+    meaning: 尚未检索，或需等下游来源（如后续章节）。
+    token: "trigger"
+    evidence_rule: "证据列须写 trigger: 何时由什么触发补全"
+    forbid: 长期以 pending 充当完成。
+
+derive_evidence_status:
+  unverified: 全部 must 字段均为 pending 或空
+  source_backed: 至少 1 个 must 字段为 verified/stated，其余为 pending 或断言型状态
+  partially_verified: 多数 must 字段为 verified/stated，但仍有 pending/disputed
+  externally_verified: 关键字段 verified，且证据来自 2 个以上独立性分组（同书不同章节只算 1 组）
+
+fabrication_signals:
+  # 校验器命中即处理：error 阻止入库，warn 仅提示
+  - {pattern: "^(暂无|不详|未知|待定|无资料|无|—|-|\\?)$", severity: error, message: "用套话代替显式状态（请改用 not_found/pending 并说明范围）"}
+  - {pattern: "<[^>]+>", severity: error, message: "占位符未被替换（仅 pending 状态允许）"}
+  - {pattern: "^(约|大约|约在|ca\\.|c\\.|circa)", severity: warn, message: "概数写法——请确认是否应改标 inferred 并写 basis",
+     exempt_if_evidence_contains: ["约", "大约", "ca.", "c.", "circa"]}
+
+evidence_placeholders:
+  # 证据列出现这些词等于没写证据
+  - 暂无
+  - 无
+  - 待查
+  - "-"
+  - "—"
+  - "?"
+
+# ── 无值时的合法写法 ──────────────────────────────────────────
+# 为什么需要这一节：值为空时，填卡的人最容易写「暂无」「—」「无」，
+# 而这些恰好是编造的伪装。这里给每个状态指定唯一的合法空值写法，
+# 校验器据此拒绝「用套话冒充状态」。
+value_when_empty:
+  verified: null          # 必填实值
+  stated: null            # 必填实值
+  inferred: null          # 必填实值（并写 basis:）
+  disputed: null          # 必填实值（并写 conflict:）
+  not_found: "（无值）"     # 查过没有 → 写这个，并在证据列写 scope:
+  not_applicable: "（无值）" # 定义上不存在 → 写这个，并在证据列写 reason:
+  pending: "<待补>"        # 还没查 → 写这个，并在证据列写 trigger:

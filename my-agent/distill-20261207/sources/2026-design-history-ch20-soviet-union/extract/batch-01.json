@@ -1,0 +1,2949 @@
+{
+ "doc_id": "2026-design-history-ch20-soviet-union",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-bloody-sunday-1905-ch20",
+   "title": "血腥周日与1905年革命",
+   "description": "1905年1月，抗议的工人与农民成群结队游行至沙皇住所，遭沙皇士兵扫射，史称\"血腥周日\"。此事件直接引爆大规模反沙皇运动，成为俄国革命宣传图像的发端。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这就是著名的“血腥周日”（Bloody Sunday）事件"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1905 年 1 月（单一事件；由此引发1905年全年运动）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1905年1月，抗议的人们成群结队游行到沙皇的住所"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "沙皇住所（圣彼得堡冬宫前，本章未点明具体广场）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "成群结队游行到沙皇的住所"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "俄国工人与农民；沙皇尼古拉斯二世的士兵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "沙皇拒绝放弃对国家的独裁统治",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "因为沙皇不愿意放弃对国家的独裁统治"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "和平请愿游行至沙皇住所，遭军队开枪扫射，由此演成全国性反抗运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "遭到了沙皇士兵的扫射"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "一场大规模的反沙皇运动暴发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "由此一场大规模的反沙皇运动暴发了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记伤亡人数与具体日期",
+     "state": "not_found",
+     "scope": "伤亡与确切日期本章无据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1905年1月"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次开枪，把几十种讽刺杂志送上了报摊。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "scene",
+   "role": "subject",
+   "id": "culture-satirical-press-1905-ch20",
+   "title": "1905年俄国讽刺期刊潮",
+   "description": "1905年运动期间，编辑与画家创办了近400种讽刺期刊，年底出现名字激进的刊物如《机关枪》《弓箭》《圈套》《鞭子》《地狱邮局》《牛虻》。此前历代沙皇严厉封锁敌对新闻媒介，少数刊物只能秘密出版；到1905年，大批作家与画家公开加入反沙皇阵营。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "scene",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "一些编辑和画家创办了近400个讽刺期刊来支持这项运动"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1905 年（激进刊名于年底集中出现）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "到了1905年，一大批作家和画家加入了反对沙皇政权的队伍中"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "俄国（圣彼得堡、莫斯科为中心，本章未逐刊标注地点）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "在整个19世纪期间，历代沙皇一直严厉封锁敌对性的新闻媒介"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "刊名带武器与刑罚意象；手写刊头；红色主色用于表现血迹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "年底开始出现一些名字激进的杂志"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "编辑与画家群体；\"艺术世界\"团体成员；列平与谢罗夫门下学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "很多漫画家为了俄国期刊发展到艺术学院接受训练"
+      }
+     ]
+    },
+    {
+     "key": "formations",
+     "value": "由艺术学院训练出的漫画家供稿，取代此前秘密出版的地下刊物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "少数已经发行的期刊都不得不秘密操作出版"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "报摊与订阅发行（本章未记具体渠道）",
+     "state": "not_found",
+     "scope": "发行渠道本章无据",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "一些编辑和画家创办了近400个讽刺期刊"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "1907 年大部分期刊被禁或被政府控制，争议性随之消退",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "到了1907年，大部分期刊不是被禁止发行就是受到政府控制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各刊印数与存续时间",
+     "state": "not_found",
+     "scope": "印数与刊期本章无据",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "近400个讽刺期刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "四百种刊名里全是刀、枪、鞭子和地狱——这是一场用词汇发动的政变。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-repin-ch20",
+   "title": "伊利娅·列平（Ilya Repin, 1844—1930）",
+   "description": "圣彼得堡的画家与美术教师，1905年前后俄国漫画家多在其门下受训。本章把他列为讽刺期刊画家的训练来源之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ilya Repin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1844—1930",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "伊利娅·列平（Ilya Repin, 1844—1930）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "本章未记（执业地：圣彼得堡）",
+     "state": "not_found",
+     "scope": "出生地本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "圣彼得堡的伊利娅·列平"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；美术教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "本章未记其学历",
+     "state": "not_found",
+     "scope": "学历本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "师从已有成就的画家"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "在圣彼得堡的美术学院授业，门下有大量为讽刺期刊作画的漫画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列具体作品",
+     "state": "not_found",
+     "scope": "本章仅提其教学身份，未列作品",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只把列平作为\"训练来源\"提及，未论其创作",
+     "state": "inferred",
+     "basis": "原文仅作师承举名",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "师从已有成就的画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章里他不是画家，是一所学校。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-serov-ch20",
+   "title": "瓦伦汀·谢罗夫（Valentin Serov, 1865—1911）",
+   "description": "莫斯科画家，1905年讽刺期刊漫画家的另一训练来源，本身也是\"艺术世界\"团体成员。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Valentin Serov",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "莫斯科的瓦伦汀·谢罗夫（Valentin Serov, 1865—1911）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1865—1911",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "瓦伦汀·谢罗夫（Valentin Serov, 1865—1911）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "本章未记（执业地：莫斯科）",
+     "state": "not_found",
+     "scope": "出生地本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "莫斯科的瓦伦汀·谢罗夫"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；美术教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "\"艺术世界\"团体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "一些漫画家像谢罗夫一样，成为“艺术世界”（World of Art）的成员"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "在莫斯科授业，门下有讽刺期刊漫画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "瓦伦汀·谢罗夫（Valentin Serov, 1865—1911）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅提其师承与团体归属",
+     "state": "inferred",
+     "basis": "原文仅作举名",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "成为“艺术世界”（World of Art）的成员"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与列平并置，构成了1905年讽刺画的两条师资脉。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-simplicissimus-ch20",
+   "title": "《傻大哥》（Simplicissimus）",
+   "description": "慕尼黑幽默杂志，1905年前后成为俄国讽刺漫画家的外国范本。其编辑漫画家奥拉夫·古尔布兰森与布鲁诺·保罗抨击德皇威廉二世与德国资产阶级的缺点。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Simplicissimus",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "慕尼黑的幽默杂志《傻大哥》（Simplicissimus）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "journal（幽默讽刺杂志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "慕尼黑的幽默杂志"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "奥拉夫·古尔布兰森（1873—1958）；布鲁诺·保罗（1874—1968）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "参与此杂志编辑的漫画家有奥拉夫·古尔布兰森（Olaf Gulbrannson, 1873—1958）和布鲁诺·保罗（Bruno Paul, 1874—1968）"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "慕尼黑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "慕尼黑的幽默杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记创刊年（仅记为其时已有的外国范本）",
+     "state": "not_found",
+     "scope": "创刊与停刊年本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "漫画家们受到一些外国期刊的启发"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "抨击德皇威廉二世与德国资产阶级的缺点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "杂志抨击了德皇威廉二世（Kaiser Wilhelm）和德国资产阶级的缺点"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "德国城市读者；并被俄国漫画家当作范本阅读",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "漫画家们受到一些外国期刊的启发"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其印数与具体期号",
+     "state": "not_found",
+     "scope": "印数本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "慕尼黑的幽默杂志《傻大哥》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "俄国讽刺画的老师不在彼得堡，在慕尼黑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-fable-and-satire-ch20",
+   "title": "寓言与讽刺：1905年讽刺画的两大手段",
+   "description": "俄国漫画家主要用寓言与讽刺两种手段：把俄国人画成悬挂在套索上的女性或阳刚的农民，作为沙皇军队的受害者；把军队画成蝙蝠、怪物等令人反感的生物。刊头手写以唤起情绪共鸣而非版面美观，封面多用红色表现受害者血迹。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以寓言置换现实、以讽刺指认加害者，是这一时期讽刺画的基本语法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "俄国漫画家运用的两个主要表现手段就是寓言和讽刺"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "受害者＝被悬于套索的女性或农民；加害者＝蝙蝠与怪物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "他们把俄国人刻画成一个悬挂在套索上的女性或者是一个充满阳刚气的农民"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "讽刺期刊的漫画家群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "俄国漫画家运用的两个主要表现手段就是寓言和讽刺"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1905—1907 年讽刺期刊时期",
+     "state": "inferred",
+     "basis": "原文以该刊潮时期为该手法的实践区间",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "到了1905年，一大批作家和画家加入了反对沙皇政权的队伍中"
+      },
+      {
+       "block": "S0007",
+       "quote": "到了1907年，大部分期刊不是被禁止发行就是受到政府控制"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "寓言；讽刺；受害者；套索；刊头手写",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "军队则被刻画成蝙蝠、怪物或者是其他令人反感的生物"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "沙皇审查制度下不能直陈，只能以动物与身体隐喻代指",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "同很多讽刺期 刊一样，刊头都是手写的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "图像承担识别功能，情绪由手写刊头与红色（血迹）唤起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "是为了唤起读者情绪上的共鸣而不仅仅是为版面看起来美观"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "封面与内页漫画；刊头设计；红色作为血迹的固定用法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "在很多封面上，红色为主色，往往都为了描绘受害者的血迹"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1907 年期刊被禁后该手法衰减；其后布尔什维克海报改用写实的社会人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "到了1907年，大部分期刊不是被禁止发行就是受到政府控制"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "寓言的可读性依赖读者对固定符号的共识，一旦刊名与形象被查禁即失效",
+     "state": "inferred",
+     "basis": "由查禁后争议衰减反推",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "大部分期刊不是被禁止发行就是受到政府控制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体刊物的寓言形象谱系",
+     "state": "not_found",
+     "scope": "形象谱系本章无据",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "俄国漫画家运用的两个主要表现手段"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "审查越严，隐喻越固定——最后连隐喻本身也成了可查禁的对象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-gadfly-cover-ch20",
+   "title": "《牛虻》（Gadfly），1906 年",
+   "description": "匿名作者的讽刺期刊《牛虻》，1906 年出版，图 20.01 为其封面，原件藏于南加州大学现代俄国文化研究所与数字图书馆。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Gadfly（俄文刊名本章未给）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "《牛虻》（Gadfly，图20.01）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（讽刺期刊封面）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "图 20.01：匿名，《牛虻》，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "匿名（图注作\"匿名\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "图 20.01：匿名，《牛虻》，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1906 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "图 20.01：匿名，《牛虻》，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "期刊编辑部（本章未记具体出版者）",
+     "state": "not_found",
+     "scope": "出版者本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "匿名，《牛虻》，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "刊名取自武器与刑罚意象的命名系列，封面以手写刊头唤起情绪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》（Sting）、《鞭子》（Whip）、《地狱邮局》（Hell-Post）以及《牛虻》（Gadfly"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印墨",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "图 20.01：匿名，《牛虻》，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "在反沙皇运动中支持该运动的政治讽刺读物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "一些编辑和画家创办了近400个讽刺期刊来支持这项运动"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "原件藏于南加州大学现代俄国文化研究所与数字图书馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "Institute of Modern Russian Culture and Digital Library, University of Southern California"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅给出封面图版，未记该刊期号与总期数",
+     "state": "not_found",
+     "scope": "期号与总期数本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "图 20.01：匿名，《牛虻》，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其印数与查禁记录",
+     "state": "not_found",
+     "scope": "印数本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "匿名，《牛虻》，1906 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份用昆虫命名的刊物——叮人的东西，正是审查者最想拍死的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-world-of-art-ch20",
+   "title": "\"艺术世界\"（World of Art）团体",
+   "description": "俄国艺术团体，1905年前后其成员大量为讽刺期刊供稿；1917年后成员分化，部分人转向布尔什维克政权，如库斯妥基耶夫成为著名海报设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艺术世界（World of Art）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "成为“艺术世界”（World of Art）的成员"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年",
+     "state": "not_found",
+     "scope": "成立年本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家有"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "俄国（圣彼得堡与莫斯科，本章未逐人标注）",
+     "state": "inferred",
+     "basis": "成员执业地分属两城",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "讽刺期刊漫画、舞台与书籍插图（本章未系统列出）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "为讽刺期刊创作漫画的画家"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "安斯菲尔德（1879—1973）；比利平（1876—1942）；多布金斯基（1875—1957）；兰瑟（1875—1946）；库斯妥基耶夫（1878—1927）；谢罗夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin, 1876—1942）、姆斯季斯拉夫·多布金斯基（Mstislav Dobuzhinsky, 1875—1957）、叶夫根尼·兰瑟（Yevgeny Lancere, 1875—1946）和鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1917 年后分化：并非所有成员响应革命，但部分人积极参与",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "尽管不是所有的画家都积极响应1917年的布尔什维克革命，但是有些人积极参与了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其组织章程与展出记录",
+     "state": "not_found",
+     "scope": "章程与展览本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一个团体，先画反沙皇的讽刺画，再画拥护革命的宣传画——中间只隔了十二年。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-kustodiev-ch20",
+   "title": "鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）",
+   "description": "\"艺术世界\"成员，1905年为讽刺期刊作画；革命后成为著名海报设计师，并在为苏联红军设计头巾与大衣的设计竞赛中获胜。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Boris Kustodiev",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1878—1927",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "\"艺术世界\"团体；革命后为苏维埃国家机构承接宣传设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "讽刺漫画家；海报设计师；服装（头巾与大衣）设计参赛者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "库斯妥基耶夫成为一位著名的海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "awards",
+     "value": "在为苏联红军设计头巾和大衣的设计比赛中获胜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "他还在一场为苏联红军设计头巾和大衣的设计比赛中获胜"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列具体作品名（仅记海报与红军头巾、大衣设计）",
+     "state": "not_found",
+     "scope": "作品名本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "成为一位著名的海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被本章举为\"艺术世界\"成员转向革命宣传的例证",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "但是有些人积极参与了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与晚年状况",
+     "state": "not_found",
+     "scope": "师承与晚年本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他从讽刺沙皇走到给红军设计头巾，转型得比多数同代人彻底。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-october-revolution-1917-ch20",
+   "title": "1917 年二月退位与十月革命",
+   "description": "1905年运动后沙皇尼古拉斯二世继续在位，多场起义促其于1917年2月退位；同年10月临时政府垮台，列宁领导的布尔什维克掌权。至1921年春，经过红军与效忠沙皇及外国政府军队的血腥内战，布尔什维克建立共产党组织并完全掌控国家。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "10月，临时政府垮台了"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1917 年 2 月（退位）至 1917 年 10 月（夺权）；内战延至 1921 年春",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "导致他最终于1917年2月退位"
+      },
+      {
+       "block": "S0013",
+       "quote": "直到1921年春，经过一场布尔什维克红军与大批部队"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "俄国（彼得格勒为中心，本章未点明具体地点）",
+     "state": "inferred",
+     "basis": "由临时政府与列宁领导判断为首都",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "10月，临时政府垮台了"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "弗拉基米尔·伊里奇·列宁领导的布尔什维克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "随后由弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）领导的布尔什维克掌握了政权"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "布尔什维克红军；效忠沙皇的司令官与士兵；外国政府军队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "一场布尔什维克红军与大批部队（其中包括曾效忠于沙皇还有外国政府军队的司令官和士兵）对垒的血腥内战"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "沙皇拒绝放弃独裁统治，退位前起义不断",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "尽管沙皇尼古拉斯二世继续在位，但多场起义引起了他的不安"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "二月退位 → 十月临时政府垮台 → 布尔什维克掌权 → 至1921年春的内战",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "直到1921年春，经过一场布尔什维克红军与大批部队"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "布尔什维克建立行使权力的共产党组织，完全掌控国家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "布尔什维克人建立了行使权力的共产党组织，最终得以完全掌控国家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记伤亡与各阶段军事细节",
+     "state": "not_found",
+     "scope": "战损与战事本章无据",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "布尔什维克人建立了行使权力的共产党组织，最终得以完全掌控国家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从退位到掌权只隔八个月，收尾却用了三年半。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-narkompros-ch20",
+   "title": "人民教育委员会（Narkompros）",
+   "description": "1918 年初布尔什维克设立的政府部门之一，即教育部。为完成广泛的教育任务，委员会下设艺术部等部门，负责把艺术家导向工业设计与新国家的视觉形象建设。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "人民教育委员会（People's Commissariat of Enlightenment，Narkompros）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "包括人民教育委员会（People's Commissariat of Enlightenment，即教育部）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1918 年初（布尔什维克设部之初）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "到1918年年初，布尔什维克开始设立大 量政府部门"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "布尔什维克政权（共产党）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "布尔什维克开始设立大 量政府部门"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "俄国／苏联（本章未记具体驻地）",
+     "state": "not_found",
+     "scope": "驻地本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "人民教育委员会（People's Commissariat of Enlightenment，即教育部）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "教育行政；下设艺术部；另设\"公众政治教育中央委员会\"宣传委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "为了完成广泛的教育任务，委员会设立了艺术部"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "本章未记具体任职者（艺术部人员另见艺术文化学院诸条）",
+     "state": "not_found",
+     "scope": "人事本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "委员会设立了艺术部"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "艺术部后续经历重组（本章未记具体年份）",
+     "state": "not_found",
+     "scope": "改组细节本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "为了完成广泛的教育任务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其编制与预算",
+     "state": "not_found",
+     "scope": "编制与预算本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "人民教育委员会（People's Commissariat of Enlightenment，即教育部）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "革命后的第一个部不是工业部，是教育部——因为要造新人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-vesenkha-ch20",
+   "title": "国民经济最高委员会（VSNKh / Vesenkha）",
+   "description": "1918 年初与人民教育委员会同时设立的政府经济部门。新经济政策期间它建立了一系列名为\"格拉奇\"（Glavki）即\"托拉斯\"的机构，负责工业的协调与管理。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "国民经济最高委员会（VSNKh 或 Vesenkha）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "国民经济最高委员会（VSNKh 或 Vesenkha）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1918 年初",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "到1918年年初，布尔什维克开始设立大 量政府部门"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "布尔什维克政权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "国民经济最高委员会（VSNKh 或 Vesenkha）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "国有化工厂的管理；新经济政策时期设\"格拉奇\"（托拉斯）分管各工业部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "新经济政策时期以托拉斯形式下放管理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "苏联（本章未记驻地）",
+     "state": "not_found",
+     "scope": "驻地本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "国民经济最高委员会（VSNKh 或 Vesenkha）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与各托拉斯的权责划分",
+     "state": "not_found",
+     "scope": "权责划分本章无据",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "建立了一系列名为“格拉奇”（Glavki）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把\"国家\"变成了一个巨大的持股公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-war-communism-ch20",
+   "title": "战时共产主义",
+   "description": "内战时期布尔什维克实行的经济与新闻体制：国有化工厂因缺原料与运输而面临倒闭，文盲与饥饿普遍；为维持政权，列宁废除所有非布尔什维克报纸，以大规模宣传战为政权和红军赢得支持。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以国有化＋新闻垄断＋宣传战维持政权，是内战时期的应急体制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "内战时的战时共产主义时期对布尔什维克来说是艰难的阶段"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "废除非布尔什维克报纸，用大规模宣传战争取支持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "为了维持政权，列宁废除了所有非布尔什维克的报纸，用大规模宣传战来为布尔什维克政权和红军赢得支持"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "列宁与布尔什维克领导层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "列宁废除了所有非布尔什维克的报纸"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "内战时期（原文未给起止年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "内战时的战时共产主义时期"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "战时共产主义；国有化；宣传战",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "一些被共产党实行国有化的工厂"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "缺原料、缺运输、文盲普遍、饥饿难解",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "一些被共产党实行国有化的工厂由于没有原材料和便利的运输系统而面临倒闭"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "政权存续优先于经济效率与新闻多元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "为了维持政权"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "工厂国有化；报刊查禁；宣传战与红军动员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "国人中的文盲现象很普遍，饥饿现象难以应对"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "内战结束后转入新经济政策，宣传任务改称\"政治教育\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "内战结束之后，布尔什维克制定了两项重要宣传任务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该政策的终止时点与具体法令",
+     "state": "not_found",
+     "scope": "法令与终止时点本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "内战时的战时共产主义时期"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先关掉别人的报纸，再印自己的三百万张海报。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-hammer-sickle-emblem-ch20",
+   "title": "锤子与镰刀（1918 年宪法公布的国家标志）",
+   "description": "1918 年 7 月俄罗斯苏维埃联邦社会主义共和国（RSFSR）第一部苏维埃宪法公布的锤子与镰刀图案，象征工人与农民组成的工农联盟，即工业与农业。1924 年苏联第一部宪法在图案中加入红色五角星。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "锤子与镰刀（серп и молот；本章未给俄文）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "公布了锤子与镰刀图案"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（国家标志）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "作为新的国家标志"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "本章未记设计者",
+     "state": "not_found",
+     "scope": "设计者本章无据",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "布尔什维克的首批宣传活动之一就是为新政权设计了一套官方标志"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1918 年 7 月公布（设计过程本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "1918年7月，俄罗斯苏维埃联邦社会主义共和国"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "俄罗斯苏维埃联邦社会主义共和国（RSFSR）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "俄罗斯苏维埃联邦社会主义共和国（Russian Soviet Federal Socialist Republic，简称RSFSR）的第一部苏维埃宪法"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "锤与镰代表工人与农民组成的工农联盟——工业与农业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "代表着工人和农民组成的工农联盟——工业和农业"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "作为新国家的国家标志，用于政权识别与宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "作为新的国家标志"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "1924 年苏联宪法加入红色五角星，与锤镰叠加",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "1924年USSR的第一部宪法把一个红色五角星加到了锤子与镰刀图案中"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "锤子和镰刀位于红星之上，表示工人与农民是红军主要支持来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "锤子和镰刀在红星上面代表着工人和农民是红军主要的支持来源"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记图案载体（印刷或实物）",
+     "state": "not_found",
+     "scope": "载体材料本章无据",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "公布了锤子与镰刀图案"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记的是宪法公布的图案本身，不含旗帜、徽章等具体实物",
+     "state": "inferred",
+     "basis": "原文仅记宪法公布图案，未及实物",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "的第一部苏维埃宪法公布了锤子与镰刀图案"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记载其法定比例与使用规范",
+     "state": "not_found",
+     "scope": "形制规范本章无据",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "作为新的国家标志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把两个工种压进一个符号，这个符号此后七十年不必再解释。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-monumental-propaganda-ch20",
+   "title": "纪念碑宣传计划（1918 年 4 月）",
+   "description": "列宁在1918年4月提出的计划：拆除纪念沙皇及其统治的纪念碑，换成革命英雄雕像，如马克思、恩格斯、丹东、罗伯斯庇尔、安德烈·比洛夫、陀思妥耶夫斯基。其前提是列宁对新生的\"布尔什维克艺术\"没有构想，只能沿用19世纪的资产阶级现实主义传统。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以换像取代砸像：拆沙皇碑，立革命者像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他开展了“纪念碑宣传计划”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "拆除原有纪念沙皇和其统治的纪念碑，换成革命英雄的雕像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "提出将原 有纪念沙皇和他们统治的纪念碑拆掉并且换成革命英雄的雕像"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "列宁（提议者）；布尔什维克政权（执行）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "1918年4月，他开展了“纪念碑宣传计划”"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1918 年 4 月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "1918年4月，他开展了“纪念碑宣传计划”"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "纪念碑宣传；革命英雄；资产阶级现实主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他遵循19世纪已有的资产阶级现实主义传统"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "列宁对\"什么才是新的布尔什维克艺术\"毫无头绪，故沿用19世纪现实主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "列宁对于什么才是一种新的布尔什维克艺术毫无头绪"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "以雕像的替换完成公共记忆的替换，比文字宣传更直接可见",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "提出将原 有纪念沙皇和他们统治的纪念碑拆掉"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "马克思、恩格斯、丹东、罗伯斯庇尔、安德烈·比洛夫、陀思妥耶夫斯基的雕像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "像是《共产党宣言》（Communist Manifesto）的作者卡尔·马克思（Karl Marx）和弗里德里希·恩格斯（Friedrich Engels）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与海报宣传并行，构成布尔什维克两种公共宣传方式（本章未记具体存留情况）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "海报宣传活动比竖立新的纪念碑宣传效果更直接，范围更广泛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记计划完成率与雕像存留",
+     "state": "not_found",
+     "scope": "完成情况本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "他开展了“纪念碑宣传计划”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "革命先换掉广场上的人，再换掉纸上的人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-lenin-ch20",
+   "title": "弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）",
+   "description": "布尔什维克领袖，1917年10月夺权；内战中废除非布尔什维克报纸、以宣传战维持政权；1918年4月发起纪念碑宣传计划；1920年11月29日签署建立莫斯科高等艺术暨技术学院的法令。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vladimir Ilyich Lenin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "本章未记生卒年",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "布尔什维克领袖；国家领导人；宣传体制的设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "为了维持政权，列宁废除了所有非布尔什维克的报纸"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "纪念碑宣传计划；签署建立莫斯科高等艺术暨技术学院的法令",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "布尔什维克中央委员会与人民教育委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "共产党中央委员会（Central Committee of the Communist Party）设立了一个部门来负责宣传和鼓动"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其把所有先锋派艺术家统称为\"未来主义者\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其与设计、宣传相关的决策，未及其政治生涯全貌",
+     "state": "inferred",
+     "basis": "本章为设计史叙述，仅取相关片段",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "列宁对于什么才是一种新的布尔什维克艺术毫无头绪"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他对\"新艺术该长什么样\"没有答案，但他知道宣传必须马上开始。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-poster-campaign-ch20",
+   "title": "1918—1921 年的海报宣传运动",
+   "description": "海报宣传比竖立纪念碑更直接、范围更广，1918至1921年间出现3600多种不同海报设计。设计者多为革命前在沙俄艺术学校受训者，也有自学成才者与书籍杂志插图画家。机构各自生产、缺乏全面协调，但最终形成共同意象：新社会人物——工人、农民与红军士兵。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "海报是内战期最有效的宣传载体：快、广、无需识字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "海报宣传活动比竖立新的纪念碑宣传效果更直接，范围更广泛"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "1918—1921 年间出现 3600 多种不同海报设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "结果导致了1918年到1921年期间出现了3600多种不同的海报设计"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "革命前受训的画家、自学成才者、书籍杂志插图画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "大部分设计海报的画家革命前在一些沙俄的艺术学校接受训练"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1918—1921 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "1918年到1921年期间"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "海报宣传；社会人物；工人与农民；红军士兵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "中心意象是新的社会人物——工人和农民，还有红军士兵"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "多数机构各自生产海报，没有全面协调",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "尽管并没有全面的协调，但是最终还是出现了一批共同的意象"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "共同意象取代统一机构：刺刀刺入资本家、铁匠捶打铁砧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "士兵看起来正在把刺刀刺入敌人或者肥胖资本家的身体"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "招募、动员、纪念日宣传；女工形象作为罕见例外出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "然而有一张海报罕见地刻画了一位女工人手拿重锤指向一个建筑群"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "意象高度性别化：人物大部分为男性，女工仅见一例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "这些人物大部分是男性"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "奠定了此后苏联宣传图像的固定人物谱系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "最终还是出现了一批共同的意象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各机构产量与海报存留数",
+     "state": "not_found",
+     "scope": "产量与存留本章无据",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "大量的机构开始生产海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三千六百种海报，最后只剩下三张脸：工人、农民、士兵。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-moor-proletarians-unite-ch20",
+   "title": "德米特里·莫尔《全世界无产者联合起来！》，1919 年",
+   "description": "德米特里·莫尔 1919 年的海报，图 20.02 即此图，本章以它配合锤子、镰刀与红星国家标志的叙述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《全世界无产者联合起来！》（外文原题本章未给）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "德米特里·莫尔，《全世界无产者联合起来！》，海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（政治宣传海报）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "德米特里·莫尔（Dmitry Moor）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "德米特里·莫尔"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "布尔什维克政权宣传机构（本章未记具体委托方）",
+     "state": "not_found",
+     "scope": "委托方本章无据",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "德米特里·莫尔，《全世界无产者联合起来！》，海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以国家标志（锤镰与红星）作为新政权的视觉识别，配合国际主义口号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "红星和锤子、镰刀图案叠加在一起"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "公共场所张贴的政治宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印墨",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记原件收藏地",
+     "state": "not_found",
+     "scope": "收藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "版权信息：ITAR-TASS PhotoAgency/Alamy"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅给出图版与版权信息，未记尺寸与印数",
+     "state": "not_found",
+     "scope": "尺寸与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章对该图未作形式分析",
+     "state": "inferred",
+     "basis": "原文仅列图注",
+     "evidence": [
+      {
+       "block": "S0018",
+       "quote": "德米特里·莫尔，《全世界无产者联合起来！》，海报，1919年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "口号是国际的，符号是国家的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-moor-ch20",
+   "title": "德米特里·莫尔（Dmitry Moor, 1883—1946）",
+   "description": "偏爱现实主义风格的海报画家，除海报外还为宣传列车作画、为大量期刊创作讽刺画。与艾普斯特一样使用彩色平版印刷。其《你参加志愿军了吗？》画一名士兵在冒烟的工厂烟囱前手指观众，构图可追溯到英国利特与美国的弗拉格的一战招募海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dmitry Moor",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "德米特里·莫尔（Dmitry Moor, 1883—1946）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1946",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "德米特里·莫尔（Dmitry Moor, 1883—1946）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；宣传列车画师；期刊讽刺画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他除了设计海报之外，还给宣传列车作画，也为不计其数的期刊创作讽刺画作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《你参加志愿军了吗？》（1920）；《全世界无产者联合起来！》（1919）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他的海报《你参加志愿军了吗？》（Have You Enrolledasa Volunteer?）"
+      },
+      {
+       "block": "S0025",
+       "quote": "海报，1920 年"
+      },
+      {
+       "block": "S0018",
+       "quote": "海报，1919年"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以彩色平版印刷制作海报，与艾普斯特同法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "莫尔和艾普斯特一样，在设计中使用彩色平版印刷术"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其招募海报构图被指与利特、弗拉格的一战招募海报同源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "这个图案让人回想起英国画家阿尔弗雷德·利特（Alfred Leete）设计的第一次世界大战的招募海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与师承",
+     "state": "not_found",
+     "scope": "师承本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "德米特里·莫尔（Dmitry Moor, 1883—1946）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "苏联最著名的招募手势，版权其实属于英国人和美国人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-apsit-ch20",
+   "title": "亚历山大·艾普斯特（Alexander Apsit, 1880—1944）",
+   "description": "拉脱维亚出身的插画师与海报画家，现实主义\"英勇事迹\"海报的主要代表人物。为布尔什维克设计工人与农民站在挣脱的锁链和旧帝国手工制品上的海报（彩图01）；另有战斗中的士兵与水兵、沙皇与教士压迫农民、工人对抗多头怪兽等题材；其最著名的海报促成了乡村图书室的设立、帮助农民识字。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alexander Apsit（原文作\"拉脱维亚·亚历山大·艾普斯特\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "拉脱维亚·亚历山大·艾普斯特（Latvian Alexander Apsit, 1880—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "Latvian Alexander Apsit, 1880—1944"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "拉脱维亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "拉脱维亚·亚历山大·艾普斯特"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画师；海报画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他曾经是一位出色的插画师和海报画家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "工人与农民站在挣脱的锁链上（彩图01）；战斗中的士兵与海军；多头怪兽；促成乡村图书室设立的海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他为布尔什维克设计的一幅海报是一位工人和农民站在挣脱的锁链和旧日帝国的手工制品上（彩图01）"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "本章未记其教学活动",
+     "state": "not_found",
+     "scope": "教学本章无据",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "拉脱维亚·亚历山大·艾普斯特（Latvian Alexander Apsit, 1880—1944）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被本章定为现实主义\"英勇事迹\"海报风格的主要代表人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "也许这种风格的主要代表人物就是拉脱维亚·亚历山大·艾普斯特"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与晚年",
+     "state": "not_found",
+     "scope": "师承与晚年本章无据",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他曾经是一位出色的插画师和海报画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张海报办成了一间图书室——宣传直接变成了识字率。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-deni-ch20",
+   "title": "维克多·戴尼（Viktor Deni）",
+   "description": "讽刺海报的重要画家，主要讽刺沙皇拥护者与资本家。其画更近于报纸漫画而非海报图画，但经海报格式再创作后得以广泛传播。代表作以三位肚子像钱包一样臃肿的老人（分指法国、美国、英国）坐在瘦弱群众上方批评国际联盟；另一幅由诗人杰米扬·拜德尼撰文，把资本家画成大腹便便、头戴皇冠礼帽、沉溺金币海洋的人。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Viktor Deni",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "画家维克多·戴尼（Viktor Deni）是讽刺海报的重要画家"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "本章未记生卒年",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "维克多·戴尼（Viktor Deni）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "讽刺海报画家（风格源自报纸漫画）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "他的画更类似于报纸上的漫画而不像是海报上的图画"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "三位老人批评国际联盟的海报；资本家沉溺金币的海报（拜德尼撰文）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "戴尼的海报描绘了三位肥胖的老人，肚子臃肿得像钱包一样，意在批评国际联盟"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "诗人杰米扬·拜德尼（Demyan Bedni）为其海报撰文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "诗人杰米扬·拜德尼（Demyan Bedni）创作了海报上的文字"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "画风源自报刊漫画，经海报格式放大后再创作而获传播",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "但是这些画在海报格式中的再创作使得海报得以广泛地传播"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "三位老人分指法国、美国、英国，被解读为对国际联盟的批评",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "三位老人分别代表法国、美国和英国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历与作品数量",
+     "state": "not_found",
+     "scope": "师承与作品数本章无据",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "画家维克多·戴尼（Viktor Deni）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把报纸漫画的粗鲁直接搬上墙——反而更有效。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "object_type",
+   "role": "subject",
+   "id": "term-lubok-ch20",
+   "title": "\"夹板\"（lubok）",
+   "description": "一种带插图的木版画或单面大报，自17世纪早期在俄国农民阶级中流通。它把图片与文字结合，主题涉及宗教、民间传说与政治问题。因俄国文盲过多，lubok 成为布尔什维克海报图像的重要先例，也是\"罗斯塔之窗\"最清晰的范例来源。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "lubok（лубок；本章中文作\"夹板\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "一个重要的先例就是“夹板”（lubok）海报"
+      }
+     ]
+    },
+    {
+     "key": "term_language",
+     "value": "俄语",
+     "state": "inferred",
+     "basis": "lubok 为俄语词，本章未标语种",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "“夹板”（lubok）海报"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "\"夹板\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "“夹板”（lubok）海报"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "带插图的木版画或单面大报，以图画加文字讲述故事或寓言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这是一种带有插图的木版画或单面大报"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "object_type（图像印刷品类型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这是一种带有插图的木版画或单面大报"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章专指作为宣传图像先例的俄国农民流通读物，不含其他国家的版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "自17世纪早期就在农民阶级中流通"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "17 世纪早期（作为农民流通物）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "自17世纪早期就在农民阶级中流通"
+      }
+     ]
+    },
+    {
+     "key": "broader_terms",
+     "value": "民间版画；单面印刷品",
+     "state": "inferred",
+     "basis": "由定义归纳上位类",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "带有插图的木版画或单面大报"
+      }
+     ]
+    },
+    {
+     "key": "usage_examples",
+     "value": "\"罗斯塔之窗\"沿用其以图叙事的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "这些窗户最清晰的范例来自“夹板”画"
+      }
+     ]
+    },
+    {
+     "key": "distinctions",
+     "value": "与宗教圣像画并列，但承担世俗的宗教、传说与政治题材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "它呈现的故事或寓言的主题涉及宗教、民间传说和政治问题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其制作工艺与流通量",
+     "state": "not_found",
+     "scope": "工艺与流通量本章无据",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "“夹板”（lubok）海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "文盲不是宣传的障碍——只要图先于字存在了三百年。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-icon-precedent-ch20",
+   "title": "宗教圣像画作为宣传图像的先例",
+   "description": "除 lubok 之外，宗教圣像画是俄国宣传图像的另一个重要先例：这些画给很多俄国人的家增添光彩，有时借用神学主题表达政治意图。它与 lubok 一起构成布尔什维克海报可援引的本土图像资源。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "圣像画提供了\"家中悬挂的图像\"这一使用场景与借喻手法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "另一个重要的先例就是宗教圣像画"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "借用神学主题表达政治意图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "有时借用神学主题表达政治意图"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "本章未记具体作者（圣像画多为匿名工匠）",
+     "state": "not_found",
+     "scope": "作者本章无据",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "另一个重要的先例就是宗教圣像画"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "本章未记年代（仅作布尔什维克海报的先例追溯）",
+     "state": "not_found",
+     "scope": "年代本章无据",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "另一个重要的先例就是宗教圣像画"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "圣像画；神学主题；政治意图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这些画给很多俄国人的家增添了光彩"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "东正教圣像在俄国人家中普遍悬挂，形成现成的观看习惯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这些画给很多俄国人的家增添了光彩"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "以既有的神圣观看方式承载新的政治内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "有时借用神学主题表达政治意图"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "海报中的领袖像与殉难构图（本章未逐图指认）",
+     "state": "inferred",
+     "basis": "本章仅作先例陈述，未逐图对应",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "另一个重要的先例就是宗教圣像画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未展开圣像画与具体海报的图式对应",
+     "state": "not_found",
+     "scope": "图式对应本章无据",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "另一个重要的先例就是宗教圣像画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "革命没有发明新的观看方式，它只是换掉了被看的人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-moor-volunteer-poster-ch20",
+   "title": "德米特里·莫尔《你参加志愿军了吗？》，1920 年",
+   "description": "莫尔 1920 年海报，图 20.03。画一名士兵在冒着烟的工厂烟囱前用手指向观众，号召报名加入红军。构图让人回想起英国画家利特的一战招募海报，以及弗拉格援引该图式为美军招募设计的海报。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Have You Enrolled as a Volunteer?",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他的海报《你参加志愿军了吗？》（Have You Enrolledasa Volunteer?）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（招募海报）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "图 20.03：德米特里·莫尔，《你参加志愿军了吗？》，海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "德米特里·莫尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "图 20.03：德米特里·莫尔"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1920 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "红军招募宣传（本章未记具体委托机构）",
+     "state": "not_found",
+     "scope": "委托机构本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "告诉大家去报名加入红军"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以手指观众的直视构图直接发出征召，背景工厂烟囱标示工业俄国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "描绘了一个冒着烟的工厂烟囱前有一名士兵，正用手指向观众"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印墨（工艺为彩色平版印刷）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "莫尔和艾普斯特一样，在设计中使用彩色平版印刷术"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "彩色平版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "莫尔和艾普斯特一样，在设计中使用彩色平版印刷术"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "招募志愿者加入红军",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "告诉大家去报名加入红军"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "图式上承利特的英国招募海报与弗拉格为美军设计的招募海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "这个图案让人回想起英国画家阿尔弗雷德·利特（Alfred Leete）设计的第一次世界大战的招募海报和詹姆斯·蒙哥马利·弗拉格（James Montgomery Flagg）援引它为美军招募设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记原件收藏地",
+     "state": "not_found",
+     "scope": "收藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "版权信息：Heritage Image Partnership Ltd/Alamy"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅存图版与版权信息，未记尺寸与印数",
+     "state": "not_found",
+     "scope": "尺寸与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "海报，1920 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未比较三版招募海报的具体差异",
+     "state": "not_found",
+     "scope": "版本比较本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "这个图案让人回想起英国画家阿尔弗雷德·利特"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一根手指，从伦敦指到华盛顿，再指到莫斯科。",
+   "questions": ""
+  }
+ ]
+}

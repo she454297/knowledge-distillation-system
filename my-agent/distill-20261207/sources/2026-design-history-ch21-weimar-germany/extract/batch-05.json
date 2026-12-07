@@ -1,0 +1,2438 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-sommerfeld-house-ch21",
+   "title": "萨默菲尔德别墅",
+   "description": "格罗皮乌斯 1921 年为柏林木材商萨默菲尔德设计的别墅；综合木刻、彩色玻璃与家具设计，柚木旧料决定其面貌；施密特设计雕花外梁与门窗，亚伯斯设计彩色玻璃，布劳耶设计大厅家具。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "萨默菲尔德别墅（Sommerfeld House）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "住宅建筑（含室内与家具）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·格罗皮乌斯（建筑）；约斯特·施密特（雕花外梁、门窗）；约瑟夫·亚伯斯（彩色玻璃）；马塞尔·布劳耶（大厅家具）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约斯特·施密特（Joost Schmidt, 1893—1948）设计了雕花外梁及室内的门与墙"
+      },
+      {
+       "block": "S0082",
+       "quote": "马塞尔·布劳耶设计的形式端庄的大厅家具"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "柏林木材商阿道夫·萨默菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1921",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1921年，他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "回收柚木（决定别墅原始面貌）；彩色玻璃；木材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "萨默菲尔德回收的柚木木材在很大程度上决定了这座别墅的原始面貌"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以多工作室协作弥补建筑系的缺位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "为了弥补这方面的不足，他运用自己的专业职能来促进各工作室之间的合作"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "木刻、彩色玻璃与家具设计综合运用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "综合运用了木刻、彩色玻璃和家具设计等多种元素"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指这一栋别墅及其室内，不含同期其他住宅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记建筑面积、房间数与现况",
+     "state": "not_found",
+     "scope": "面积与现状本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "萨默菲尔德回收的柚木木材在很大程度上决定了这座别墅的原始面貌"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一栋房子把四个工作室的手艺拼在了一起——因为学校还没有建筑系。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-sommerfeld-ch21",
+   "title": "阿道夫·萨默菲尔德（Adolf Sommerfield）",
+   "description": "柏林木材商；1921 年委托格罗皮乌斯设计别墅，其回收的柚木木材在很大程度上决定了该别墅的原始面貌。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adolf Sommerfield",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "木材商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "柏林木材商阿道夫·萨默菲尔德"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "本章未记其商号",
+     "state": "not_found",
+     "scope": "商号本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "委托建造萨默菲尔德别墅（1921）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1921年，他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与商行规模",
+     "state": "not_found",
+     "scope": "生卒与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他提供的旧柚木，比图纸更能决定这栋房子的样子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bauhaus-no-architecture-dept-ch21",
+   "title": "建筑系缺位与工作室协作",
+   "description": "格罗皮乌斯宣称要在建筑体系下发展手工业，但直到 1927 年迁往德绍之前都无法组建建筑系；于是他用自己的专业职能促成各工作室之间的合作，以项目替代系科。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在系科缺位时，以跨工作室的项目协作承担建筑任务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "为了弥补这方面的不足，他运用自己的专业职能来促进各工作室之间的合作"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "宣称要在建筑的体系下发展手工业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "虽然格罗皮乌斯宣称要在建筑的体系下发展手工业"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃尔特·格罗皮乌斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他运用自己的专业职能来促进各工作室之间的合作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "直到 1927 年迁校德绍前，建筑系始终未能成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "但直到1927年学校搬至德绍之前，他都无法组建成立一个建筑系"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "宣言以建筑为纲，建制却先有工作室、后无建筑系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他都无法组建成立一个建筑系"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "萨默菲尔德别墅即由多个工作室分工完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "综合运用了木刻、彩色玻璃和家具设计等多种元素"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记建筑系迟设的原因",
+     "state": "not_found",
+     "scope": "原因本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "无法组建成立一个建筑系"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言里建筑是纲，编制上却连系都没有。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-schmidt-joost-ch21",
+   "title": "约斯特·施密特（Joost Schmidt）",
+   "description": "1893—1948，包豪斯设计师；为萨默菲尔德别墅设计雕花外梁及室内门与墙；1923 年包豪斯展览海报的作者，其折中主义手绘字母被称“施密特式结构”。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joost Schmidt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约斯特·施密特（Joost Schmidt, 1893—1948）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1948",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约斯特·施密特（Joost Schmidt, 1893—1948）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；包豪斯教员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约斯特·施密特（Joost Schmidt, 1893—1948）设计了雕花外梁及室内的门与墙"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "萨默菲尔德别墅雕花外梁与门窗；1923 年展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "设计了雕花外梁及室内的门与墙"
+      },
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学与任教年份",
+     "state": "not_found",
+     "scope": "学籍与任教本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约斯特·施密特（Joost Schmidt, 1893—1948）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一双手，既雕房梁，也排海报。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-albers-ch21",
+   "title": "约瑟夫·亚伯斯（Josef Albers）",
+   "description": "1888—1976，包豪斯设计师；为萨默菲尔德别墅设计细密图案的彩色玻璃画。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josef Albers",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约瑟夫·亚伯斯（Josef Albers, 1888—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约瑟夫·亚伯斯（Josef Albers, 1888—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；玻璃画设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "有着细密图案的彩色玻璃画则由约瑟夫·亚伯斯（Josef Albers, 1888—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约瑟夫·亚伯斯（Josef Albers, 1888—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "萨默菲尔德别墅的彩色玻璃画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "有着细密图案的彩色玻璃画则由约瑟夫·亚伯斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在包豪斯的身份（学生或教员）与年限",
+     "state": "not_found",
+     "scope": "身份与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "约瑟夫·亚伯斯（Josef Albers, 1888—1976）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "细密图案的玻璃，是这栋房子最轻的一块构造。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-schmidt-exhibition-poster-ch21",
+   "title": "1923 年包豪斯展览海报",
+   "description": "约斯特·施密特为 1923 年包豪斯展览所作海报；以手绘折中主义字母紧密环绕，呈现“施密特式结构”，被本章评为具有转折意义的设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "1923 年包豪斯展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约斯特·施密特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报中得到了明确的展示"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以造型、质感、尺寸、色调的协调呈现伊顿的对比理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这是一种在多种组合元素，如造型、质感、尺寸和色调中追求协调感的理念"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "手绘折中主义字母，紧密环绕成“施密特式结构”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这些折中主义字母虽然是手绘而成，然而它们却紧密地环绕着，呈现出了一种极为正式的“施密特式结构（Schmidt's）”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印刷方式",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该展海报一幅（彩图07）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记印数、尺寸与张贴范围",
+     "state": "not_found",
+     "scope": "印数与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "为1923年展览所做的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字母手绘、挤成一团，却成了“转折意义”的样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-craft-meets-graphic-design-ch21",
+   "title": "手工业者与图形设计的碰撞",
+   "description": "施密特的海报被评为一件事具转折意义的设计：它展示了手工业者与图形设计之间碰撞出的火花，也显示了以紧密有序的形式整合各元素的尝试。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "海报成为手工业传统与图形设计相遇的场所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "它展示了手工业者与图形设计之间碰撞出来的火花"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以紧密有序的形式整合造型、质感、尺寸与色调",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "显示了他们在海报设计中为了以紧密有序的形式来整合各元素所做的尝试"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "约斯特·施密特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "迁德绍前包豪斯无商业艺术课程，图像材料都在学校打印店制成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "在搬到德绍之前，包豪斯并没有设置商业艺术课程"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "手绘字母的不协调比例与严格环绕并置，正是两种传统的接缝",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "它所使用的手写字母都有着不协调的比例关系"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此海报预示了包豪斯向图形设计的转向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这张海报都是一件 具有转折意义的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记“转折”具体指向何种制度变化",
+     "state": "not_found",
+     "scope": "转折所指本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "具有转折意义的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "手绘的笨拙与结构的严整，压在同一张纸上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-breuer-ch21",
+   "title": "马塞尔·布劳耶（Marcel Breuer）",
+   "description": "匈牙利籍，家具工作室学生；早期家具带非洲风格与匈牙利民间艺术痕迹，后转向里特维尔德式的线形结构；为萨默菲尔德别墅设计大厅家具，并为霍恩街住宅设计现代家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marcel Breuer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "布劳耶当时还是家具工作室中的一位匈牙利籍学生"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；家具工作室学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "布劳耶当时还是家具工作室中的一位匈牙利籍学生"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯家具工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "布劳耶当时还是家具工作室中的一位匈牙利籍学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "樱桃木座椅（1922）；萨默菲尔德别墅大厅家具；霍恩街住宅家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "图 21.11：马塞尔·布劳耶，椅子，1922 年"
+      },
+      {
+       "block": "S0089",
+       "quote": "来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯（学生）；后为德绍包豪斯教员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "布劳耶当时还是家具工作室中的一位匈牙利籍学生"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "早期作品带非洲风格与匈牙利民间艺术传统，后转向里特维尔德式简约风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "在他早期的家具作品中呈现出十分明显的非洲风格和匈牙利民间艺术传统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与入学年份",
+     "state": "not_found",
+     "scope": "生卒与学籍本章无据",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "布劳耶当时还是家具工作室中的一位匈牙利籍学生"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从非洲纹样到钢管线形，他的转向发生在这间工作室里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-breuer-chair-ch21",
+   "title": "布劳耶樱桃木座椅",
+   "description": "布劳耶 1922 年设计的樱桃木座椅；运用里特维尔德倡导的线形结构，但以织物取代其常用的木板做椅面与靠背。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "樱桃木座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "他1922年设计的一把樱桃木座椅上"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "一把樱桃木座椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·布劳耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "图 21.11：马塞尔·布劳耶，椅子，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1922",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "椅子，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "樱桃木；织物（椅面与靠背）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这把椅子运用了里特维尔德所倡导的线形结构，但布劳耶却以织物取代了里特维尔德常用的木板来制作椅面和靠背部分"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "线形木结构＋织物椅面与靠背",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "以织物取代了里特维尔德常用的木板来制作椅面和靠背部分"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "借里特维尔德的线形结构，换掉其板式座面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这把椅子运用了里特维尔德所倡导的线形结构"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指图 21.11 所示 1922 年一件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "图 21.11：马塞尔·布劳耶，椅子，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、存世数量与现藏",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "椅子，1922 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "结构照抄，座面换了材料——差别就在人坐上去的那一层。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-rietveld-line-structure-ch21",
+   "title": "里特维尔德式线形结构",
+   "description": "以细直线条构成家具骨架的简约做法，由荷兰家具设计师里特维尔德倡导；布劳耶初期追随，但把木板座面改为织物。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "家具骨架可由细直线条构成，无需体块",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）所倡导的简约 型风格"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以线形结构取代板式构件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这把椅子运用了里特维尔德所倡导的线形结构"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "格里特·里特维尔德（倡导）；马塞尔·布劳耶（应用并改写）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "布劳耶的兴趣从非洲风格与匈牙利民间传统转向简约风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "不过，他的兴趣点很快就转移到了荷兰家具设计师格里特·里特维尔德"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "布劳耶 1922 年樱桃木座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这一点很明显地表现在了他1922年设计的一把樱桃木座椅上"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "布劳耶的改动说明线形结构与座面材料可以分离",
+     "state": "inferred",
+     "basis": "由“以织物取代木板”推出结构与材料的可分离性",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "但布劳耶却以织物取代了里特维尔德常用的木板"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记里特维尔德本人的作品与著述",
+     "state": "not_found",
+     "scope": "其作品本章无据",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "所倡导的简约 型风格上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "线条是骨架，座面是可替换的一层。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-furniture-test-sites-ch21",
+   "title": "家具的三个试用场",
+   "description": "家具工作室有大量成功作品，这些家具被放置于三处实际建筑中试用：萨默菲尔德别墅、儿童之家试验基地，以及 1923 年为包豪斯展会建造的霍恩街住宅。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工作室家具须在真实住宅中试用，而非停留于图纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "家具工作室拥有大量成功的设计作品，这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以三处建筑作为家具的检验场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "这些家具被放置于萨默菲尔德别墅、儿童之家试验基地"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "包豪斯家具工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "家具工作室拥有大量成功的设计作品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "学校以实际项目检验工作室产出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "以及1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn）"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "萨默菲尔德别墅；儿童之家试验基地；霍恩街住宅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "萨默菲尔德别墅、儿童之家试验基地"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各处的家具件数与存留情况",
+     "state": "not_found",
+     "scope": "件数本章无据",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "家具工作室拥有大量成功的设计作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三栋房子，就是三个试验台。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-bauhaus-exhibition-1923-ch21",
+   "title": "1923 年包豪斯展览",
+   "description": "在图林根政府不断施压之下，格罗皮乌斯展示学校开办四年的成果，汇集各工作室学生作品；展览成为公众关系案例中的成功典范，他并在展中演讲阐述结合艺术与技术的新理念。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "学校成果展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "他发起的这个汇集了各工作室学生作品的展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "1923 年，在办校资金支持者图林根政府不断施加的压力下"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "魏玛（包豪斯校内，另有霍恩街住宅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "格罗皮乌斯展示了学校开办四年以来的工作成果"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "沃尔特·格罗皮乌斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "他发起的这个汇集了各工作室学生作品的展览"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "图林根政府作为办校资金支持者不断施压",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在办校资金支持者图林根政府不断施加的压力下"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "汇集各工作室学生作品公开展出，格罗皮乌斯发表演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在展览中，格罗皮乌斯发表了一场演讲以阐述他在结合艺术与技术时所追求的新理念"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "霍恩街住宅作为大批量产品设计范本展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "这一观点事实上更为突出地表现在了廉价型大批量产品设计范本“霍恩街住宅”中"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "成为公众关系案例中的成功典范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "后来成为公众关系案例中的成功典范"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展期、观众人数与展品件数",
+     "state": "not_found",
+     "scope": "展期与观众本章无据",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "1923 年，在办校资金支持者图林根政府不断施加的压力下"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次被逼出来的汇报展，成了公共关系教科书案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-haus-am-horn-ch21",
+   "title": "霍恩街住宅（Haus am Horn）",
+   "description": "1923 年为包豪斯展览建造的试验住宅，穆赫设计、格罗皮乌斯与迈耶协助；使用当时最新的材料与厨房设备，陈列家具、地毯、瓷砖、暖气与厨房陶瓷容器，被定位为“廉价型大批量产品设计范本”。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Haus am Horn（霍恩街住宅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "试验住宅（含室内与家具陈设）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "设计的这所屋舍"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "乔格·穆赫（设计）；沃尔特·格罗皮乌斯与阿道夫·迈耶（协助）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "1923年为包豪斯展会而设计建造的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "德国当时最新的材料；瓷砖；厨房陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "运用了德国当时最新的材料和厨房设备"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "作为廉价型大批量产品的设计范本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "廉价型大批量产品设计范本“霍恩街住宅”"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "展览中的示范住宅，展示新生活方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "这里还摆放了其他一些独特的设计，如地毯、瓷砖、暖气以及厨房陶瓷容器"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "布劳耶与迪克曼的家具；莫霍利的荧光灯管照明；布赫的儿童房",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指这一栋示范住宅及其内部陈设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "“霍恩街住宅”（Haus am Horn）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记建筑面积、造价与现况",
+     "state": "not_found",
+     "scope": "面积与造价本章无据",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "运用了德国当时最新的材料和厨房设备"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一栋为展览造的房子，被当作“大批量”的样板。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-dieckmann-ch21",
+   "title": "埃里希·迪克曼（Erich Dieckmann）",
+   "description": "1896—1944，家具工作室设计师；与布劳耶一起为霍恩街住宅设计现代风格的家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Erich Dieckmann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "埃里希·迪克曼（Erich Dieckmann, 1896—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "埃里希·迪克曼（Erich Dieckmann, 1896—1944）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "为住宅设计了现代风格的家具作品"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "包豪斯家具工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "霍恩街住宅家具（与布劳耶合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "为住宅设计了现代风格的家具作品"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "马塞尔·布劳耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在包豪斯的身份与年限",
+     "state": "not_found",
+     "scope": "身份与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "埃里希·迪克曼（Erich Dieckmann, 1896—1944）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与布劳耶并列署名，本章只有一句。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-buscher-ch21",
+   "title": "阿尔玛·布赫（Alma Buscher）",
+   "description": "1899—1944，家具工作室唯一的女学生；专注儿童实木家具与玩具，为霍恩街住宅儿童房所作的模块化设计并非成人家具的缩小版。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alma Buscher",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "阿尔玛·布赫（Alma Buscher, 1899—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "阿尔玛·布赫（Alma Buscher, 1899—1944）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；家具工作室学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "家具工作室唯一的女学生阿尔玛·布赫"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯家具工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "家具工作室唯一的女学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "霍恩街住宅儿童房家具与玩具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "她为“霍恩街住宅”儿童房所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学年份与毕业后去向",
+     "state": "not_found",
+     "scope": "学籍与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "阿尔玛·布赫（Alma Buscher, 1899—1944）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“唯一的女学生”——她做的是儿童家具，不是缩小的成人椅。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-modular-children-furniture-ch21",
+   "title": "模块化儿童家具系统",
+   "description": "布赫为霍恩街住宅儿童房所做的设计不是把成人家具缩小，而是用模块化设计系统释放儿童自由玩耍与想象的天性；该系统后来被包豪斯投放市场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "儿童家具应自成系统，而非成人家具的等比缩小",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "并非简单地将成人家具缩小，而是使用模块化的设计系统来充分释放儿童自由玩耍和想象的天性"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以模块化系统组织儿童房",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "使用模块化的设计系统"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "阿尔玛·布赫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "家具工作室唯一的女学生阿尔玛·布赫（Alma Buscher, 1899—1944）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "霍恩街住宅儿童房是其试验场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "她为“霍恩街住宅”儿童房所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "尺度与组合方式须服从儿童的使用方式",
+     "state": "inferred",
+     "basis": "由“不是缩小”与“释放天性”的对立推出",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "来充分释放儿童自由玩耍和想象的天性"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "霍恩街住宅儿童房；该系统后由包豪斯投放市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "这一系统后来也被包豪斯投放到了市场上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记系统的组件数与售价",
+     "state": "not_found",
+     "scope": "组件与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "使用模块化的设计系统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "不是把椅子锯短，是另造一套系统。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bayer-ch21",
+   "title": "赫伯特·拜耳（Herbert Bayer）",
+   "description": "1900—1985，包豪斯学生；1923 年展览图册封面的设计者，以巨大的无衬线字体标题、交替涂以蓝红两色，创造出鲜明的现代风格。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Herbert Bayer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "学生赫伯特·拜耳（Herbert Bayer, 1900—1985）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1985",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "赫伯特·拜耳（Herbert Bayer, 1900—1985）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "图形设计师；包豪斯学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "学生赫伯特·拜耳"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "学生赫伯特·拜耳"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "包豪斯展览图册封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图册封面"
+      },
+      {
+       "block": "S0092",
+       "quote": "拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学年份与后续任教",
+     "state": "not_found",
+     "scope": "学籍本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "学生赫伯特·拜耳（Herbert Bayer, 1900—1985）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个学生做的封面，比老师的海报更像后来的平面设计。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bayer-catalogue-cover-ch21",
+   "title": "1923 年展览图册封面",
+   "description": "拜耳设计的展览图册封面，以巨大的无衬线字体标题、字母交替涂以蓝红两色，形成鲜明的现代风格（彩图08）；内页版式由莫霍利·纳吉设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "包豪斯展览图册封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图册封面"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览图册封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "设计的展览图册封面"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赫伯特·拜耳（封面）；拉兹洛·莫霍利·纳吉（内页）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式"
+      },
+      {
+       "block": "S0092",
+       "quote": "莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923",
+     "state": "inferred",
+     "basis": "图册为 1923 年展览而作，本章未单标图册年份",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "约斯特·施密特为1923年展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "巨大无衬线标题，字母交替涂蓝与红",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这些字母都被交替地涂上了蓝色与红色"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以无衬线大字与双色交替制造现代感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印刷方式",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "设计的展览图册封面"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指图册封面，不含内页版式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "设计的展览图册封面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记图册页数、印数与语言",
+     "state": "not_found",
+     "scope": "页数与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "设计的展览图册封面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "封面用无衬线，内页用理性网格——一本册子两种主张。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-new-typography-ch21",
+   "title": "《新版式》（The New Typography）",
+   "description": "莫霍利·纳吉在 1923 年展览图册中发表的随笔，主张“一切版式都应无碍于交流”，并把摄影称为新海报艺术的核心；本章称之为现代图形设计吹响的第一声号角。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "版式的首要标准是无碍于交流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "文中写到“一切版式都应无碍于交流”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“讲述文明的新故事”为名提出新排版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "在讲到“讲述文明的新故事”时"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉兹洛·莫霍利·纳吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式，他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "包豪斯展览图册中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "交流效率优先于装饰与手绘技艺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这是对德国商业艺术行业的直接挑战，在这之前，人们都是以手绘图像和文字的艺术能力作为其衡量标准"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "被称为现代图形设计的第一声号角，并影响奇肖尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这也是现代图形设计吹响的第一声号角"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该随笔的篇幅与后续成书情况",
+     "state": "not_found",
+     "scope": "篇幅与成书本章无据",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "发表了一篇名为《新版式》（The New Typography）的随笔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“无碍于交流”——一句话把装饰判成了障碍。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-photography-core-of-poster-ch21",
+   "title": "“摄影是新海报艺术的核心”",
+   "description": "莫霍利在《新版式》中的断言：摄影取代手绘，成为新海报艺术的核心；这是对以手绘图像与文字能力为衡量标准的德国商业艺术行业的直接挑战。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "摄影而非手绘，应成为海报的核心手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "他还宣称“摄影是新海报艺术的核心”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "在《新版式》中公开宣称",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉兹洛·莫霍利·纳吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "他还宣称“摄影是新海报艺术的核心”"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此前德国商业艺术以手绘图像与文字的艺术能力为衡量标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "在这之前，人们都是以手绘图像和文字的艺术能力作为其衡量标准"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "摄影可复制、可拼贴，比手绘更适应大批量印品",
+     "state": "inferred",
+     "basis": "由“直接挑战”与“核心”推出，本章未展开技术论证",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这是对德国商业艺术行业的直接挑战"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与《新版式》一并构成对商业美术的挑战",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这是对德国商业艺术行业的直接挑战"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记莫霍利本人的摄影实践细节",
+     "state": "not_found",
+     "scope": "其摄影实践本章无据",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "摄影是新海报艺术的核心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一句话把海报的“画”换成了“拍”。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-tschichold-ch21",
+   "title": "扬·奇肖尔德（Jan Tschichold）",
+   "description": "年轻的版式设计师；参观包豪斯 1923 年展览后受到极大启发，很快回应了《新版式》的号召。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jan Tschichold",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "年轻的版式设计师扬·奇肖尔德（Jan Tschichold）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "版式设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "年轻的版式设计师扬·奇肖尔德"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列其作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "年轻的版式设计师扬·奇肖尔德（Jan Tschichold）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "参观包豪斯展览后大受启发，并回应《新版式》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "在参观了包豪斯的展览之后，他受到了极大的启发"
+      },
+      {
+       "block": "S0092",
+       "quote": "这很快在年轻的版式设计师扬·奇肖尔德（Jan Tschichold）那里得到了回应"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与国籍",
+     "state": "not_found",
+     "scope": "生卒与国籍本章无据",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "年轻的版式设计师扬·奇肖尔德（Jan Tschichold）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个来看展的年轻人，把口号接了过去。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-bauhaus-closure-1924-ch21",
+   "title": "1924 年魏玛包豪斯被关闭",
+   "description": "1924 年入选图林根议会的右翼分子视包豪斯过于全球化、教师与学生来自世界各地，且格罗皮乌斯推动的新技术激怒当地手工艺人；议会缩减经费并于 1924 年关闭学校。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "学校被裁撤关闭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "议会缩减了学校的经费并于1924年关闭了它"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1924",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "并于1924年关闭了它"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "魏玛（图林根议会决定）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "尤其是在1924年时入选图林根议会的一些右翼分子"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "右翼议员视其过于全球化；新技术激怒当地手工艺人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "对于他们而言，包豪斯过于全球化了"
+      },
+      {
+       "block": "S0093",
+       "quote": "格罗皮乌斯全力推动的那些新式技术也惹怒了当地的手工艺人"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "议会缩减经费，随后关闭学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "议会缩减了学校的经费并于1924年关闭了它"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "学校关闭；一年后在德绍复校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "仅仅一年之后，包豪斯在德绍复校"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "德绍市长赫西视其为建设现代工业城市的助力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "因为弗里茨·赫西（Fritz Hesse）市长清楚地意识到，包豪斯的出现能够为他实现创建现代化工业城市的梦想起到重要的辅助作用"
+      }
+     ]
+    },
+    {
+     "key": "documented_in",
+     "value": "图林根议会决议（本章未引原文）",
+     "state": "not_found",
+     "scope": "决议文本本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "议会缩减了学校的经费并于1924年关闭了它"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记表决票数与具体削减额度",
+     "state": "not_found",
+     "scope": "票数与额度本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "议会缩减了学校的经费"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "不是学术失败，是预算与选票。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-bauhaus-too-global-ch21",
+   "title": "“过于全球化”的指控",
+   "description": "右翼议员的批评集中于三点：包豪斯过于全球化、师生来自世界各地、格罗皮乌斯推动的新技术冲击本地手工业；这一指控把一所学校变成了政治议题。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "包豪斯被指为过于国际化而威胁本土秩序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "对于他们而言，包豪斯过于全球化了"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "师生来源的国际性被当作问题本身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "它的教师也和学生一样来自世界各地"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "1924 年入选图林根议会的右翼分子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "尤其是在1924年时入选图林根议会的一些右翼分子"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "格罗皮乌斯推动的新技术激怒当地手工艺人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "格罗皮乌斯全力推动的那些新式技术也惹怒了当地的手工艺人"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "国际化＋新技术＝对本地生计与身份的双重威胁",
+     "state": "inferred",
+     "basis": "由三条批评并列推出，本章未给出议员的完整论证",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "在种种原因的影响之下，议会缩减了学校的经费"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章将此列为“敌对势力”，未采其立场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "但它依然还有许多敌对的势力"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未引议员原话与议会辩论记录",
+     "state": "not_found",
+     "scope": "原始言论本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "包豪斯过于全球化了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“太国际化”在 1924 年是一句能砍预算的话。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-hesse-ch21",
+   "title": "弗里茨·赫西（Fritz Hesse）",
+   "description": "德绍市长；清楚意识到包豪斯能辅助其创建现代化工业城市的梦想，因而在魏玛闭校一年后促成包豪斯在德绍复校。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fritz Hesse",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "弗里茨·赫西（Fritz Hesse）市长"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德绍市长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "弗里茨·赫西（Fritz Hesse）市长"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德绍市政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "弗里茨·赫西（Fritz Hesse）市长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "促成包豪斯迁校德绍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "仅仅一年之后，包豪斯在德绍复校"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其动机是借包豪斯实现“创建现代化工业城市”的市政目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "包豪斯的出现能够为他实现创建现代化工业城市的梦想起到重要的辅助作用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任期与生卒年",
+     "state": "not_found",
+     "scope": "任期与生卒本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "弗里茨·赫西（Fritz Hesse）市长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所学校被一个市长当成城市工业化的工具接走了。",
+   "questions": ""
+  }
+ ]
+}

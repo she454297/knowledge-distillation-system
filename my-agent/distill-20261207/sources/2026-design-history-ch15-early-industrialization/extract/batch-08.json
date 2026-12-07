@@ -1,0 +1,1668 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-self-sufficient-ch15",
+   "title": "\"中国人什么都不缺\"：清廷对国外产品的拒绝",
+   "description": "1793年一支英国贸易代表团访问中国，清朝皇帝告诉代表团成员：中国人什么都不缺，当然也不缺英国产品；19世纪上半叶中国一直这样拒绝国外产品与国外市场。大清户部仍监管丝绸与瓷器出口，但皇帝不像西方国家那样鼓励发展生产、开拓国际市场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "清廷以\"什么都不缺\"为由拒绝国外产品与市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "中国人什么都不缺，当然也不缺英国产品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪上半叶中国一直这样拒绝国外产品和国外市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "19世纪上半叶，中国一直就是这样拒绝国外产品和国外市场的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "户部仍监管丝绸与瓷器出口，但皇帝不鼓励发展生产与开拓国际市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "尽管大清户部仍旧监管着丝绸和瓷器的出口，但皇帝并不像西方国家那样鼓励发展生产，开拓国际市场"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记清廷的态度，不评价其经济后果",
+     "state": "inferred",
+     "basis": "来源只作态度交代",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "中国人什么都不缺"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条与日本的\"求知识于世界\"正相反，构成本章最直接的对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-household-production-ch15",
+   "title": "中国的小作坊与家庭生产",
+   "description": "大多数生产在小作坊里进行；有些在城市里进行的也大多是居家生产，劳动力就是家庭成员；也有较大的手工工坊，会雇用家庭之外的工人。最初这些生产往往不需要机器，随时间推移有些也采用了机器。最突出的手工产品是纺织棉布，已成为主要服饰面料；多数棉产品家用，也有一些出口到英国和美国，其他小型产业包括陶瓷和米面加工。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "中国工业生产以家庭与小作坊为主，机器并非必要条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "大多数生产是在小作坊里进行的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "城市中的生产也多为居家，劳动力即家庭成员；较大的手工工坊才雇家庭之外的工人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "有些在城市里进行的也大多是居家生产，而劳动力就是家庭成员"
+      },
+      {
+       "block": "S0129",
+       "quote": "也有较大的手工工坊，会雇用家庭之外 的工人"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "最突出的手工产品是纺织棉布，多数家用，部分出口英美；其他小型产业有陶瓷与米面加工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "最突出的手工产品是纺织棉布，这已成为主要的服饰面料"
+      },
+      {
+       "block": "S0129",
+       "quote": "但也有一些出口到了英国和美国"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "最初不需要机器，后来有些生产也采用了机器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "最初，这些生产往往不需要机器，尽管随着时间的推移，有些也采用了机器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记生产单位与产品，不估算产值",
+     "state": "inferred",
+     "basis": "来源只作结构描述",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "大多数生产是在小作坊里进行的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "家庭生产意味着\"设计\"无处安放：器形与纹样由习惯决定，不由某个设计者决定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-shanghai-weaving-mill-ch15",
+   "title": "上海机械织造局（1890年开工，三年后毁于火灾）",
+   "description": "19世纪后期中国大型企业的雏形很少，其中之一是1890年开工的上海市机械织造局，用于抗衡外国进口；可叹它三年之后就毁于火灾。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "官办机器织造厂的开工与焚毁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "其中有1890年开工的上海市机械织造局，用于抗衡外国进口"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1890年开工，三年后毁于火灾",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "其中有1890年开工的上海市机械织造局"
+      },
+      {
+       "block": "S0129",
+       "quote": "可叹，它三年之后就毁于火灾"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "上海",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "上海市机械织造局"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "用于抗衡外国进口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "用于抗衡外国进口"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "开工三年后毁于火灾，未能延续",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "它三年之后就毁于火灾"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "中国大型企业的雏形极少，该厂未能成为持续的生产基地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在19世纪后期，中国大型企业的雏形很少"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其开工与焚毁，不记其设备与产量",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "用于抗衡外国进口"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家以\"抗衡进口\"为目的的官办厂三年即毁，说明此时中国的工业投资缺乏制度支撑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-opium-war-ch15",
+   "title": "鸦片战争与《南京条约》（1840—1842）",
+   "description": "19世纪初英国商人活动范围仅限于广州，20至30年代在那里进口鸦片并销往中国各地，由此引发1840至1842年的鸦片战争，导致1842年《南京条约》签订；条约两个主要条款是香港成为英国殖民地，以及中国设立上海、宁波、福州、厦门、广州五个\"通商口岸\"开放对外贸易。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "战争与条约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这一行为引发了1840年至1842年之间的鸦片战争"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1840—1842年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这一行为引发了1840年至1842年之间的鸦片战争"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "广州；条约涉及香港与五口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "19世纪初期，英国商人的活动范围仅限于广州"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "英商在广州进口鸦片并销往中国各地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "他们在那里进口鸦片，并销往中国各地"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "战争后签订《南京条约》，规定香港归英与五口通商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "条约的两个主要条款是香港成为英国殖民地以及中国设立五个“通商口岸”"
+      },
+      {
+       "block": "S0130",
+       "quote": "上海、宁波、福州、厦门以及广州"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "《南京条约》（1842年）与五个通商口岸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "并导致《南京条约》（1842年）的签订"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "口岸开放对外贸易",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "它们将开放对外贸易"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记条约的通商条款，不记赔款等其余条款",
+     "state": "inferred",
+     "basis": "来源只列两项条款",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "条约的两个主要条款"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "五口通商是本章中国部分的制度起点：此后的印刷、广告与商标都沿这条口岸线展开。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-treaty-ports-showcase-ch15",
+   "title": "通商口岸作为西方产品的展演场",
+   "description": "国外产品与西洋技术经由通商口岸进入中国，这些口岸沿海岸连成一线并连接主要河流；到1900年口岸已多达50个，到1930年已有100多个。据历史学家卡尔·格特，随时间推移它们已成为西方产品的展演场，并在1911年清亡后起到向中国人介绍西方时尚和设计的作用。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "通商口岸由通商节点变为西方产品与时尚的展演场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "它们已成为西方产品的展演场"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "口岸沿海岸连成一线并连接中国主要河流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "这些口岸沿中国海岸连成一线，并将中国的主要河流连接起来"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "口岸数量由1900年的50个增至1930年的100多个",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "到了1900年，口岸已多达50个，而到1930年已有100多个"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "清亡后口岸起到向中国人介绍西方时尚和设计的作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "并且在1911年清亡后起到了向中国人介绍西方时尚和设计的作用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记口岸的功能演变，不记各口贸易额",
+     "state": "inferred",
+     "basis": "来源只作功能判断",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "它们已成为西方产品的展演场"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"展演场\"一词点明：口岸不只是货物通道，也是观看方式与生活样式的输入口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-selective-tech-ch15",
+   "title": "中国择用外国技术而小产业消亡",
+   "description": "中国对国外技术择而用之，以图成为工业发达国家，但洋货泛滥仍使一些小产业消亡；国外产品实际上并没有对广泛的棉布织造形成剧烈影响，因为这些布主要在小作坊生产并经繁复的贸易网络上市，而这些网络在某种程度上抵制外货。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "中国择用外国技术，但洋货仍使部分小产业消亡，棉织业则因贸易网络而受冲击较小",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "中国对国外技术择而用之，以图成为工业发达的国家，但洋货的泛滥还是使一些小的产业消亡了"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "棉布多在小作坊生产并经繁复贸易网络销售，这些网络在一定程度上抵制外货",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "由于这些布主要是在小作坊里生产的，并通过繁复的贸易网络上市销售"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术采择与产业存亡的关系，不记各类进口品数量",
+     "state": "inferred",
+     "basis": "来源只作总体判断",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "国外产品实际上并没有对广泛的棉布织造形成剧烈影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-qing-resists-innovation-ch15",
+   "title": "清廷抵制技术革新以维持稳定",
+   "description": "尽管各通商口岸贸易活动如火如荼，清政府仍旧抵制技术革新，拒绝成为现代工业国家；其目的在于维护经济稳定而非变革，这导致对铁路、银行、大规模生产以及其他工业基础设施的排斥。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "清廷以维护经济稳定为目标，因而排斥铁路、银行与大生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "清政府仍旧抵制技术革新，拒绝成为一个现代工业国家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "各通商口岸贸易活动如火如荼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "尽管各 通商口岸的贸易活动如火如荼"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "目的在于维护经济稳定而非变革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "他们目的在于维护经济稳定而非变革"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "由此排斥铁路、银行、大规模生产与其他工业基础设施",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这导致了对于铁路、银行、大规模生产以及其他工业基础设施的排斥"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记清廷的政策取向，不评价其财政后果",
+     "state": "inferred",
+     "basis": "来源只作取向判断",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "拒绝成为一个现代工业国家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把\"稳定\"置于\"变革\"之上，是理解中国设计近代化迟缓的制度性原因。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-self-strengthening-ch15",
+   "title": "洋务运动（1861—1895）",
+   "description": "对清廷态度的反对来自洋务运动，其领袖盛赞西方技术，试图转变中国的财政、教育与军事政策；当时教育体制受制于科举考试，不承认西方技术的价值。运动首位领袖为冯桂芬，他主张师夷长技以制夷；继之者曾国藩试图调和儒家价值观与中国现代化的需求，这实际是60年代清政府的主要矛盾。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "以引进西方技术为纲领的官方改革运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "对于清廷态度的反对来自于洋务运动（1861—1895年）"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1861—1895年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "对于清廷态度的反对来自于洋务运动（1861—1895年）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "中国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "其领袖盛赞西方技术，并试图转变中国的财政、教育和军事政策"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "冯桂芬为首位领袖；曾国藩、李鸿章继之",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "洋务运动的首位领袖是冯桂芬（1809—1874年）"
+      },
+      {
+       "block": "S0134",
+       "quote": "步冯氏后尘，曾国藩（1811—1872年）"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "清廷抵制技术革新，拒绝成为现代工业国家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "对于清廷态度的反对来自于洋务运动"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "盛赞西方技术，试图转变财政、教育与军事政策；但科举体制不承认西方技术的价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "当时的教育体制是受制于科举考试的，并且不承认西方技术的价值"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "江南制造局等一批制造局与船厂；翻译西方科技文本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "同时还在上海建立起江南制造局"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记运动的主张与举措，不评价其成败",
+     "state": "inferred",
+     "basis": "来源只作纲领交代",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "并试图转变中国的财政、教育和军事政策"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "科举不承认西方技术，意味着洋务运动要同时与教育和财政两套制度搏斗。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-feng-guifen-ch15",
+   "title": "冯桂芬",
+   "description": "中国官僚，1809—1874年；洋务运动的首位领袖，极力主张\"师夷长技以制夷\"；鉴于中国在《南京条约》后不断对英法妥协，他警示国人儒家世界有别于新的西方技术世界。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "冯桂芬",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "洋务运动的首位领袖是冯桂芬（1809—1874年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1809—1874年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "冯桂芬（1809—1874年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "官僚；洋务运动领袖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这位官僚极力主张师夷长技以制夷"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "主张师夷长技以制夷的议论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这位官僚极力主张师夷长技以制夷"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "警示国人儒家世界有别于新的西方技术世界",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "冯桂芬警示国人儒家世界有别于新的西方技术世界"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "来源未列具体著作名",
+     "state": "not_found",
+     "scope": "来源只记主张，未列书名",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "这位官僚极力主张师夷长技以制夷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其主张与警示，不记其官职履历",
+     "state": "inferred",
+     "basis": "来源只作主张交代",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "洋务运动的首位领袖是冯桂芬"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-jiangnan-arsenal-ch15",
+   "title": "江南制造局",
+   "description": "1864至1865年间由曾国藩在李鸿章协助下于上海建立，同时另建一所印刷儒家经典的政府机构；60至70年代一直是现代武器的制造中心，也是研究西方技术文本与西方语言的中心，其最重要功能之一是为中国学子翻译和编纂西方科技与工程文本；1868年完成第一艘现代国产蒸汽船，但19世纪后期产量下降，多因领导不善。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "江南制造局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "同时还在上海建立起江南制造局"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1864至1865年间建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在1864年至1865年之间，在另一位大员李鸿章（1823—1901年）的协助下，曾国藩建立起一所印刷儒家经典的政府机构，同时还在上海建立起江南制造局"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "曾国藩建立，李鸿章协助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "曾国藩建立起一所印刷儒家经典的政府机构"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "上海",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "同时还在上海建立起江南制造局"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "现代武器；西方科技与工程文本的翻译编纂；蒸汽船建造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在60年代和70年代，制造局一直是现代武器的制造中心，也是研究西方技术文本和西方语言的中心"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1868年完成第一艘现代国产蒸汽船；19世纪后期产量下降，多因领导不善",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "1868年，制造局完成了第一艘现代国产蒸汽船的建造"
+      },
+      {
+       "block": "S0134",
+       "quote": "在19世纪后期，制造局的产量下降，这大多是由于领导不善"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与职能，不记其经费与人员",
+     "state": "inferred",
+     "basis": "来源只作职能交代",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "制造局一直是现代武器的制造中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "制造局既造枪炮也译技术书：在中国，技术引进与文本翻译是同一件事。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-li-hongzhang-ch15",
+   "title": "李鸿章",
+   "description": "中国官员，1823—1901年；1864至1865年间协助曾国藩建立印刷儒家经典的政府机构与江南制造局；70年代早期又提携招商局轮船股份有限公司等企业。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "李鸿章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在另一位大员李鸿章（1823—1901年）的协助下"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1823—1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "李鸿章（1823—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "官员；洋务企业提携者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在另一位大员李鸿章（1823—1901年）的协助下"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "清廷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在另一位大员李鸿章（1823—1901年）的协助下"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "协助建立江南制造局；提携招商局轮船股份有限公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "后者受到了李鸿章的提携"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "来源未记其著述",
+     "state": "not_found",
+     "scope": "来源只记其办厂办局，未记著述",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在另一位大员李鸿章（1823—1901年）的协助下"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其洋务活动，不记其外交与军事生涯",
+     "state": "inferred",
+     "basis": "来源只作一事交代",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "后者受到了李鸿章的提携"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-first-stage-armaments-ch15",
+   "title": "中国工业化第一阶段以军备造船为重点",
+   "description": "在中国工业化进程的第一阶段（1861—1872年），重点是军备和造船，而非建立面向广义消费市场的工厂，而广义消费市场在中国尚未存在；除江南制造局外还有上海制造局、宁波制造局、天津机械厂与福州船政学堂，后者也成为学习西方科技和语言的中心。清政府鲜有鼓励技术学习，禀赋最高的学生仍研习传统儒学，但制造局与船厂仍培养出一小群能设计船只、武器与机械的中国工程师与技师。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "第一阶段（1861—1872）以军备与造船为重点，消费市场尚未存在",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "在中国工业化进程的第一阶段（1861—1872年），重点是在军备和造船上"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "消费市场在中国尚未存在，故不建面向广义消费市场的工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "而非建立面向广义消费市场的工厂，而广义消费市场在中国尚未存在"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "除江南制造局外，还有上海制造局、宁波制造局、天津机械厂与福州船政学堂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "包括上海制造局、宁波制造局、天津机械厂以及福州船政学堂"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "福州船政学堂成为学习西方科技和语言的中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "后者也成为学习西方科技和语言的中心"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "政府鲜有鼓励技术学习，但制造局与船厂仍培养出一小群中国工程师与技师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "尽管缺少政府支持，制造局和船厂还是培养了一小群中国工程师和技师的骨干"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记第一阶段的重点，不记各局的具体产品",
+     "state": "inferred",
+     "basis": "来源只作阶段判断",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "重点是在军备和造船上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"消费市场尚未存在\"是本章对中国的核心诊断：没有买主，就没有日用品设计的空间。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-five-obstacles-ch15",
+   "title": "中国工业落后的五条原因",
+   "description": "全国不到二十家制造局和造船厂对中国工业发展的落后局面仍属例外，原因有五：清廷态度矛盾，不愿动摇儒学地位，因这是其教育体制与政令的核心；大多数中国人是农村人口且相对贫困，对消费品不感兴趣也无钱购买；清廷限制通商口岸的对外贸易，进入内地的国外产品不多；工业生产主要都是小规模的；清廷控制新工厂的发展，所有民办企业都须在政府督导下进行并向官员输送好处以换取支持，民办企业鲜有成功者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "制度、贫困、口岸限制、小规模与官府控制五项共同造成工业落后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "全国这不到二十家制造局和造船厂对于中国工业发展的落后局面来讲仍属例外"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "清廷不愿动摇儒学地位；农村人口贫困；限制口岸对外贸易；生产规模小；官府控制新厂并要求民办企业输送好处",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "朝廷不愿动摇儒学的地位，因为这是其教育体制以及政令的核心"
+      },
+      {
+       "block": "S0136",
+       "quote": "大多数中国人是农村人口并且相对贫困"
+      },
+      {
+       "block": "S0136",
+       "quote": "再者，清朝统治者限制了通商口岸的对外贸易，因而没有多少国外产品能够进入内地"
+      },
+      {
+       "block": "S0136",
+       "quote": "再次，中国的工业生产主要都是小规模的"
+      },
+      {
+       "block": "S0136",
+       "quote": "所有民办企业都得在政府督导下进行，而且还得给官员们一些好处"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "体制所限，大清的民办企业鲜有成功者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "体制所限，大清的民办企业鲜有成功者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所列五项，不补充其他解释",
+     "state": "inferred",
+     "basis": "来源只作五项列举",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "对于中国工业发展的落后局面来讲仍属例外"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第五条最关键：民办企业须向官员输送好处，等于把创新成本制度化地抬高。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-china-railway-hesitation-ch15",
+   "title": "清廷对铁路的迟疑与外资筑路",
+   "description": "80年代末局面开始改变：此前清廷对推进铁路系统建设不感兴趣，甚至洋务运动成员对铁路需求也持怀疑，尽管铁路交通短缺已严重迟滞国民工业发展；到1889年清廷开始邀请外国政府协助建设长度有限的铁道，1896年至19世纪末俄、比、德、日等国在中国建造不同铁路，最重要线路在1902至1912年间形成，到1913年约6000英里铁路已铺成，促进了华北与东北（满洲）的经济发展。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "清廷与洋务派长期怀疑铁路，此后才借外资筑路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "在此之前，清政府对于推进铁路系统的建设不感兴趣"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "铁路交通的短缺已严重迟滞了国民工业的发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "尽管铁路交通的短缺已严重迟滞了国民工业的发展"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "甚至洋务运动成员对铁路需求也持怀疑态度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "甚至洋务运动的成员对于铁路的需求都是持怀疑态度"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1889年清廷开始邀请外国政府协助建设长度有限的铁道；1896年至19世纪末俄、比、德、日等国在华筑路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "到了1889年，清廷也开始邀请外国政府协助建设长度有限的铁道了"
+      },
+      {
+       "block": "S0137",
+       "quote": "自1896年至19世纪末，俄国、比利时、德国、日本等 国在中国建造了不同的铁路"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "最重要线路在1902至1912年形成，到1913年约6000英里铺成，促进华北与东北经济发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "一些最重要的铁路线在1902年至1912年之间形成"
+      },
+      {
+       "block": "S0137",
+       "quote": "到了1913年，大约6000英里的铁路已铺设完成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记铁路的政策与里程，不记各路股权",
+     "state": "inferred",
+     "basis": "来源只作政策与里程交代",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "清政府对于推进铁路系统的建设不感兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-kang-youwei-ch15",
+   "title": "康有为",
+   "description": "中国改革者，1858—1927年；甲午战争后呼吁中国效法明治时代的日本，组织商品交易会、创办商务学校、鼓励民办企业；创立民族自强研究会，试图激励民办企业的有限度发展，但朝臣暗中破坏其提倡的改革。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "康有为",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "这一革新运动的领导者康有为（1858—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1858—1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "康有为（1858—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "改革运动领导者；学会创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "这一革新运动的领导者康有为（1858—1927年）"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "呼吁效法明治日本、办交易会与商务学校的改革主张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "呼吁中国效法明治时代的日本，组织商品交易会，创办商务学校，鼓励民办企业"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "民族自强研究会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "康有为创立民族自强研究会"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "朝臣暗中破坏其提倡的改革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "尽管朝臣们暗中破坏了他所提倡的改革"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其工业与教育主张，不记其政治活动全貌",
+     "state": "inferred",
+     "basis": "来源只作主张交代",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "这一革新运动的领导者康有为"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "康有为的药方直接照抄日本：交易会、商务学校、民办企业——正是上一节日本走过的三步。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-treaty-shimonoseki-ch15",
+   "title": "《马关条约》（1895）与外资工厂合法化",
+   "description": "中日战争的后果之一是签订于1895年的《马关条约》，它使外国工厂在各通商口岸的建设合法化，尽管此前一些工厂已经建立；对外国工业的限制一旦取消，生产消费品的工厂便开始增多，产品包括化妆品、肥皂以及食品和家具；最初这些工厂把货物卖给住在口岸城市的外国人，后来开始向新兴的中国市场供货，这种商品流通对1911年清亡后消费文化的培养十分重要。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "条约与外资设厂合法化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "中日战争的后果之一是签订于1895年的《马关条约》"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1895年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "签订于1895年的《马关条约》"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "日本在甲午战争中击败中国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "日本在1894年至1895年之间的甲午战争中击败中国"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "条约使外资工厂在通商口岸设立合法化，此前已有工厂建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "它使得外国工厂在各通商口岸的建设合法化了，尽管此前一些工厂已经建立起来"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "消费品工厂增多，产品含化妆品、肥皂、食品与家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "生产消费品的工厂便开始增多了，这些产品包括化妆品、肥皂以及食品和家具"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "先售于口岸城市的外国人，后向中国市场供货",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "最初，这些工厂将货物销售给住在口岸城市的外国人，后来则开始向新兴的中国市场供货了"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "商品流通对1911年清亡后消费文化的培养十分重要",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "这种商品的流通对于1911清亡后消费文化的培养是十分重要的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记设厂与商品流通，不记各国在华厂数",
+     "state": "inferred",
+     "basis": "来源只作条款后果交代",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "它使得外国工厂在各通商口岸的建设合法化了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "外资厂先服务侨民、再服务本地市场，这条路径在拉美与奥斯曼也都出现过。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-nanyang-expo-1910-ch15",
+   "title": "南京南洋劝业会（1910）",
+   "description": "外国工厂让中国人了解西方生产方式，也促使少数中国企业家自办企业，并促使清廷更重视工业化：1903年清朝创立贸易局，三年后更名\"农工商部\"；因不满普遍存在，清廷在南京发起中国首届世博会以粉饰太平，1910年举办，名为\"南京南洋劝业会\"，吸引14个国家的展品，与中国展品一起摆在建筑风格各异的房子里；组织者无意炫耀中国产品，却有心向国外参展者学习以提高产品质量；展出传统艺术与工艺，以及现代军事装备与机械，\"航空周\"还展出了中国飞艇。这是清廷昭告其现代化能力的最后一次努力，翌年清朝覆灭。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "全国性博览会（劝业会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "名为“南京南洋劝业会”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1910年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "这次会展举办于1910年"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "南京",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "于是清廷在南京发起了中国首届世博会"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "清廷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "于是清廷在南京发起了中国首届世博会，以粉饰太平"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "对清政府的不满普遍存在，清廷借博览会粉饰太平",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "由于对清政府的不满普遍存在"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "14个国家的展品与中国展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "它吸引了14个国家的展品"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展品分置于建筑风格各异的房子；组织者意在向国外参展者学习以提高产品质量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "这些东西与中国的展品一起摆在建筑风格各异的房子里"
+      },
+      {
+       "block": "S0140",
+       "quote": "但却有心向国外参展者学习"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "展出传统艺术与工艺，以及现代军事装备与机械；\"航空周\"展出中国飞艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "展出的还有传统的艺术和工艺，以及现代军事装备和机械"
+      },
+      {
+       "block": "S0140",
+       "quote": "在“航空周”，甚至还展出了中国飞艇"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "清廷昭告现代化能力的最后一次努力；翌年清朝覆灭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "南京的这次会展是清廷昭告其现代化能力所做的最后一次努力，但它无力回天"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记会展的组织与展品，不记参观人数与成交额",
+     "state": "inferred",
+     "basis": "来源只作会展交代",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "名为“南京南洋劝业会”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"有心向国外参展者学习\"一句，把这次博览会从炫耀改写成求学——与日本1873年维也纳之行同一逻辑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-board-industry-ch15",
+   "title": "贸易局与农工商部",
+   "description": "1903年清朝创立贸易局，三年后更名为\"农工商部\"；其设立的外因是外国工厂促使清廷更加重视工业化。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "贸易局，后更名农工商部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "1903年，清朝创立了贸易局，三年后又更名为“农工商部”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1903年创立贸易局，三年后更名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "1903年，清朝创立了贸易局"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "三年后更名为农工商部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "三年后又更名为“农工商部”"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "清廷官署",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "清朝创立了贸易局"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "来源未记其具体职掌",
+     "state": "not_found",
+     "scope": "来源只记设立与更名，未记职掌",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "1903年，清朝创立了贸易局"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与更名，不记其实际施政",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "三年后又更名为“农工商部”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

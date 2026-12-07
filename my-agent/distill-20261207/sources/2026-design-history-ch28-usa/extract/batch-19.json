@@ -1,0 +1,770 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-19",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gordon-buehrig-ch28",
+   "title": "戈登·布厄瑞格（Gordon Buehrig）",
+   "description": "为多家豪华车制造商工作的设计师，曾短暂为厄尔工作，设计科德810等独特车型。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gordon Buehrig",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "戈登·布厄瑞格（Gordon Buehrig, 1904—1990）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "在他任职于几家车身制造企业时学习了汽车设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "科德810；为施图茨和达森伯格设计车型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "尤其是施图茨（Stutz）和后来的达森伯格（Duesenberg）"
+      },
+      {
+       "block": "S0252",
+       "quote": "布厄瑞格设计了“科德810”，这是一款引人注目的汽车"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "20年代后期曾短暂在通用为厄尔工作，在那里形成现代汽车设计美学观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "并且20世纪20年代后期曾经短暂地在通用汽车公司为厄尔工作过"
+      },
+      {
+       "block": "S0252",
+       "quote": "他在那里形成了现代汽车设计的美学观念"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1990",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "戈登·布厄瑞格（Gordon Buehrig, 1904—1990）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多车型",
+     "state": "not_found",
+     "scope": "更多车型未见于本章",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "为这个市场设计了一些非常独特的车型"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表豪华车市场独特造型的设计路径。",
+   "questions": "更多车型需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-cord-810-ch28",
+   "title": "科德810（Cord 810）",
+   "description": "布厄瑞格为奥本汽车公司设计的豪华车，凸出独立前挡泥板、棺材头式百叶窗引擎盖与包裹两侧的水平金属条格栅。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "布厄瑞格设计了“科德810”，这是一款引人注目的汽车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "它的格栅包括从前面延伸出来，包裹两侧的水平金属条"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指布厄瑞格为奥本汽车公司设计的科德810",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "当转到另一家豪华车制造商奥本汽车公司后，布厄瑞格设计了“科德810”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "凸出的独立前挡泥板，向内收敛（棺材头一般）的百叶窗式引擎盖，格栅含从前面延伸包裹两侧的水平金属条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "具有凸出的独立前挡泥板，向内收敛（“棺材头一般”）的百叶窗式的引擎盖"
+      },
+      {
+       "block": "S0252",
+       "quote": "它的格栅包括从前面延伸出来，包裹两侧的水平金属条"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其销量",
+     "state": "not_found",
+     "scope": "销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "但技术上的小问题导致这款汽车在短暂地引起大众关注后并没有持续获得成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国豪华车大胆造型的代表。",
+   "questions": "销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-nash-motors-ch28",
+   "title": "纳什汽车公司",
+   "description": "进入中档汽车市场，1937年并入开尔文公司，率先采用空气加热通风系统与\"车上之床\"，并雇佣女设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "纳什汽车公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "进入中档汽车市场的其他公司还有斯图特贝克、哈德森（Hudson）和纳什（Nash）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "1937年并入厨房家电公司开尔文；领先的可选空气加热通风系统、1939年空调系统增恒温器；1936年\"车上之床\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "它的一部分来自1937年并入的一家厨房家电公司开尔文（Kelvinator）"
+      },
+      {
+       "block": "S0253",
+       "quote": "1939年它的空调系统又增加了一个恒温器"
+      },
+      {
+       "block": "S0253",
+       "quote": "1936年，与开尔文公司合并之前，纳什发布了另一项意义深远的成果“车上之床”"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "海伦·屈莱登（女设计师，设计内饰）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "纳什公司也是20世纪30年代少数几家雇佣女设计师的汽车公司之一，聘请了海伦·屈莱登（Helen Dryden, 1887—1981）设计内饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "纳什（Nash）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以技术创新与女性设计师雇佣在中档市场立足。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-helen-dryden-ch28",
+   "title": "海伦·屈莱登（Helen Dryden）",
+   "description": "服装插画师出身，1935年创办自己的工业设计公司，为纳什、斯图特贝克设计汽车内饰。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Helen Dryden",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "海伦·屈莱登（Helen Dryden, 1887—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、内饰设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "屈莱登最初是一名服装插画师"
+      },
+      {
+       "block": "S0253",
+       "quote": "1935年创办了自己的工业设计公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "纳什汽车内饰；斯图特贝克1936年产品线内饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "聘请了海伦·屈莱登（Helen Dryden, 1887—1981）设计内饰"
+      },
+      {
+       "block": "S0253",
+       "quote": "斯图特贝克公司聘用她为1936年的产品线设计内饰"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "曾为汽车配件公司杜拉工作；主要为顾问设计师，30年代末被罗维再次雇用为斯图特贝克工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "后来为一家汽车配件公司杜拉公司（Dura）工作"
+      },
+      {
+       "block": "S0253",
+       "quote": "屈莱登主要是作为一名顾问设计师，而哈德森公司可能是第一家全职雇"
+      },
+      {
+       "block": "S0253",
+       "quote": "接着30年代末，雷蒙德·罗维雇用她再次为这家公司工作"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "海伦·屈莱登（Helen Dryden, 1887—1981）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计",
+     "state": "not_found",
+     "scope": "更多设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "1935年创办了自己的工业设计公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是少数进入汽车内饰设计领域的女性设计师。",
+   "questions": "更多设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-stout-scarab-ch28",
+   "title": "史陶特（Scarab）实验车",
+   "description": "威廉姆·斯托特1932年原型、1935年改进的实验车型，流线型、发动机后置、飞机机身式车架，被认为是第一台迷你厢式货车。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "实验汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "其中之一是史陶特（Scarab），它的原型完成于1932年，其后的改进版完成于1935年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "车架按照飞机机身的构造设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指斯托特1932年原型、1935年改进的史陶特实验车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "它的原型完成于1932年，其后的改进版完成于1935年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "按加尔达原型开发，流线型、发动机后置、飞机机身式车架、短鼻锥形后车身；取消踏板与固定座位以获得灵活内部空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "它具有流线型的造型，按照约翰·加尔达的原型开发而成"
+      },
+      {
+       "block": "S0254",
+       "quote": "车架按照飞机机身的构造设计"
+      },
+      {
+       "block": "S0254",
+       "quote": "斯托特取消了踏板来得到更大的内部空间，并且除了驾驶员之外，没有固定任何座位，以提供灵活的座位排列"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其量产情况",
+     "state": "not_found",
+     "scope": "量产情况未见于本章",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "但它价格昂贵，是克莱斯勒的豪华车“帝王”价格的4倍"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它按飞机造型逻辑探索汽车内部空间。",
+   "questions": "量产情况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-william-stout-ch28",
+   "title": "威廉姆·巴斯海尔·斯托特（William Busnhell Stout）",
+   "description": "航空业先驱转入汽车设计，设计史陶特实验车并由其制造公司完成。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Busnhell Stout",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "威廉姆·巴斯海尔·斯托特（William Busnhell Stout, 1880—1956）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空先驱、汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "他最初是航空业的先驱，后来进入汽车设计行业"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "史陶特（Scarab）实验车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "“史陶特”车也是由他的制造公司完成的"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "威廉姆·巴斯海尔·斯托特（William Busnhell Stout, 1880—1956）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其航空事业细节",
+     "state": "not_found",
+     "scope": "航空事业细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "他最初是航空业的先驱"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把航空工程思维带入汽车实验设计。",
+   "questions": "航空事业细节需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-gas-station-design-ch28",
+   "title": "加油站作为品牌形象设计",
+   "description": "30年代石油公司意识到加油站应提供整套服务，聘请工业设计师设计既有识别性又现代的加油站形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "到了20世纪30年代，石油公司意识到加油站除汽油之外，还应该提供整套服务，如石油、轮胎和电池等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "到了20世纪30年代，如菲尔·巴顿所提到的那样，石油公司意识到加油站除汽油之外，还应该提供整套服务，如石油、轮胎和电池等"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "盖迪斯为美孚石油前身设计加油站原型；提革事务所1934—1937年为德古士公司设计多种方案，最流行的是平屋顶盒子式C款，配巨大三维\"Texaco\"标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "诺曼·贝尔·盖迪斯为“Socony-Vacuum”（美孚石油公司的前身）设计了加油站原型"
+      },
+      {
+       "block": "S0255",
+       "quote": "沃尔特·道文·提革事务所1934年到1937年为德古士公司（Texaco）工作"
+      },
+      {
+       "block": "S0255",
+       "quote": "最流行的方案是C款，是一种盒子式样的结构，一个平屋顶覆盖着油泵与两个用于清洗和润滑汽车的停车区"
+      },
+      {
+       "block": "S0255",
+       "quote": "平屋顶的每一侧都有巨大的三维字母拼出的“Texaco”标志"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这个设计既有效又视觉吸引人，从而将加油站形象从乡村建筑转变为一家石油公司形象的标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "这个设计既有效，视觉上也很吸引人，从而将加油站的形象从乡村建筑转变为一家石油公司形象的标识"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其他石油公司的加油站设计",
+     "state": "not_found",
+     "scope": "其他公司设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "几家大型石油公司找到工业设计师设计加油站"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把工业设计引入商业建筑与品牌识别。",
+   "questions": "其他公司设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-wally-byam-ch28",
+   "title": "沃利·拜厄姆（Wally Byam）",
+   "description": "律师和出版商出身，创办蒸汽拖车公司，20年代设计下沉地板拖车，1936年推出铆接铝板的\"蒸汽帆船\"拖车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wally Byam",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "沃利·拜厄姆（Wally Byam, 1896—1962）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "拖车设计师、企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "这家公司由律师和出版商沃利·拜厄姆（Wally Byam, 1896—1962）创办"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"蒸汽帆船\"（Airstream Clipper）拖车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1936年年初，推出了“蒸汽帆船”（Airstream Clipper）拖车"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "20年代设计下沉地板上升天花板的拖车，在后院建造并销售自组装便宜款式；与鲍鲁斯合作采纳飞机构造方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "20年代他设计了一款拖车，具有下沉的地板和 上升的天花板，能让人站在里面"
+      },
+      {
+       "block": "S0256",
+       "quote": "他在自家的后院建造这个拖车，也销售可以让顾客自己组装拖车的便宜的款式"
+      },
+      {
+       "block": "S0259",
+       "quote": "拜厄姆采纳了鲍鲁斯的飞机构造方法"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1962",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "沃利·拜厄姆（Wally Byam, 1896—1962）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多拖车型号",
+     "state": "not_found",
+     "scope": "更多型号未见于本章",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "蒸汽拖车虽然昂贵却还是非常成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把航空制造方法用于旅行拖车设计。",
+   "questions": "更多型号需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-airstream-clipper-ch28",
+   "title": "“蒸汽帆船”（Airstream Clipper）拖车",
+   "description": "拜厄姆1936年推出的拖车，铆接铝板按空气动力学原理设计，能睡四人、自行供水、有分隔厨房与电灯。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "拖车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1936年年初，推出了“蒸汽帆船”（Airstream Clipper）拖车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铆接铝板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "这款拖车使用了铆接的铝板制成，车身按照空气动力学原理设计以减少风阻"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指拜厄姆1936年推出的\"蒸汽帆船\"拖车（图28.17）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1936年年初，推出了“蒸汽帆船”（Airstream Clipper）拖车"
+      },
+      {
+       "block": "S0258",
+       "quote": "图 28.17: 沃利·拜厄姆，蒸汽拖车，日期不详"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "名字来自泛美飞机；铆接铝板按空气动力学减少风阻；能睡四人、自供水、分隔厨房、电灯，舒适性革命",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "这个名字来自著名的泛美飞机（Pan Am airplane）"
+      },
+      {
+       "block": "S0259",
+       "quote": "这款拖车使用了铆接的铝板制成，车身按照空气动力学原理设计以减少风阻"
+      },
+      {
+       "block": "S0259",
+       "quote": "它能睡四个人，能自行供应水，有分隔的厨房，并且装有电灯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其销量",
+     "state": "not_found",
+     "scope": "销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "蒸汽拖车虽然昂贵却还是非常成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把流线型空气动力学引入旅行生活器物。",
+   "questions": "销量需另查。"
+  }
+ ]
+}

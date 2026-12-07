@@ -1,0 +1,511 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-28",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-black-mountain-college-ch28",
+   "title": "黑山学院",
+   "description": "1933年成立的实验性学校，包含视觉、文化、戏剧和音乐艺术等专业，亚伯斯夫妇在此保留包豪斯精神。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "黑山学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "也在黑山学院保留了包豪斯精神"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "1933年来到美国，同年黑山学院成立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "设视觉、文化、戏剧和音乐艺术等专业；约瑟夫·亚伯斯教授设计课程；1940年左右开设建筑和家具设计课程但从未有正式教学项目；安妮·亚伯斯负责编织和纺织品设计车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "这是一所实验性的学校，包含视觉、文化、 戏剧和音乐艺术等专业"
+      },
+      {
+       "block": "S0331",
+       "quote": "他教授了一门设计课程，让学生学习以新的方式看待周围环境"
+      },
+      {
+       "block": "S0331",
+       "quote": "1940年左右，学校开设了一些建筑和家具设计的课程，尽管黑山学院从未在这些领域有过正式的教学项目"
+      },
+      {
+       "block": "S0331",
+       "quote": "安妮·亚伯斯负责编织和纺织品设计车间，培养学生为工业生产设计"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "约瑟夫·亚伯斯；安妮·亚伯斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "约瑟夫和他的妻子"
+      },
+      {
+       "block": "S0331",
+       "quote": "安妮·亚伯斯负责编织和纺织品设计车间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其招生规模",
+     "state": "not_found",
+     "scope": "招生规模未见于本章",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "也在黑山学院保留了包豪斯精神"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是包豪斯精神在美国实验文理学院中的延续。",
+   "questions": "招生规模需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-josef-albers-ch28",
+   "title": "约瑟夫·亚伯斯（Josef Albers）",
+   "description": "前包豪斯教师、画家与印刷技师，1933年赴美，在黑山学院教授以新方式看待周围环境的设计课程。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josef Albers",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "约瑟夫·亚伯斯(Josef Albers, 1888—1976)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "前包豪斯教师；画家和印刷技师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "另一位前包豪斯的教师约瑟夫·亚伯斯"
+      },
+      {
+       "block": "S0331",
+       "quote": "亚伯斯最初是一名画家和印刷技师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在黑山学院教授一门设计课程，让学生学习以新的方式看待周围环境",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "他教授了一门设计课程，让学生学习以新的方式看待周围环境"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "1933年来到美国，同年黑山学院成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "1933年来到美国，同年黑山学院成立"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "约瑟夫·亚伯斯(Josef Albers, 1888—1976)"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品",
+     "state": "not_found",
+     "scope": "完整作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "亚伯斯最初是一名画家和印刷技师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把包豪斯基础训练转化为知觉教育。",
+   "questions": "完整作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-anni-albers-ch28",
+   "title": "安妮·亚伯斯（Anni Albers）",
+   "description": "曾在包豪斯岗塔·斯托兹手下学习编织，负责黑山学院编织和纺织品设计车间，培养学生为工业生产设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Anni Albers",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "学习编织的安妮（Anni, 1899—1994）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "编织与纺织品设计车间负责人；曾在包豪斯岗塔·斯托兹手下学习编织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "曾在包豪斯的岗塔·斯托兹（Gunta Stözl）手下学习编织的安妮"
+      },
+      {
+       "block": "S0331",
+       "quote": "安妮·亚伯斯负责编织和纺织品设计车间，培养学生为工业生产设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "负责黑山学院编织和纺织品设计车间；与她的学生创作图案为几何形、以线为材料、色彩限定为黑白和自然纤维色的纺织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "安妮·亚伯斯负责编织和纺织品设计车间，培养学生为工业生产设计"
+      },
+      {
+       "block": "S0331",
+       "quote": "亚伯斯和她的学生在黑山学院创作的纺织品具有与众不同的品质"
+      },
+      {
+       "block": "S0331",
+       "quote": "这些图案是几何形的，它们以线为材料，色彩被限定为最基本的黑、白和自然纤维色"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1994",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "学习编织的安妮（Anni, 1899—1994）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "完整作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "安妮·亚伯斯负责编织和纺织品设计车间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她把包豪斯编织训练导向工业生产设计。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "textile",
+   "role": "subject",
+   "id": "work-black-mountain-textiles-ch28",
+   "title": "黑山学院亚伯斯师生纺织品",
+   "description": "安妮·亚伯斯与其学生在黑山学院创作的几何图案纺织品，以线为材料、色彩限定为黑白与自然纤维色。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "纺织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "亚伯斯和她的学生在黑山学院创作的纺织品具有与众不同的品质"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "以线为材料，色彩限定为最基本的黑、白和自然纤维色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "这些图案是几何形的，它们以线为材料，色彩被限定为最基本的黑、白和自然纤维色"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指安妮·亚伯斯与她在黑山学院的学生创作的纺织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "亚伯斯和她的学生在黑山学院创作的纺织品具有与众不同的品质"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "图案为几何形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "这些图案是几何形的"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "培养学生为工业生产设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "培养学生为工业生产设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体作品名称",
+     "state": "not_found",
+     "scope": "具体作品名称未见于本章",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "具有与众不同的品质"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是包豪斯编织语言在美国教学中的实物成果。",
+   "questions": "具体作品名称需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-wright-industrial-arts-centers-ch28",
+   "title": "赖特的\"工业造型中心\"构想",
+   "description": "在全国边远地区建立公司资助的分散中心，由熟练工艺师带少量学生学习工艺并使用最现代机器，以销售设计维持收入。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "赖特提出在全国边远地区建立公司资助的分散\"工业造型中心\"，由熟练工艺师指导少量学生学习玻璃工艺、陶瓷、纺织品、金属工艺、景观和艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "他提出在全国的边远地区，建立公司资助的分散的“工业造型中心”"
+      },
+      {
+       "block": "S0332",
+       "quote": "根据赖特的理念，每个中心的熟练的工艺师指导少量学生学习玻璃工艺、陶瓷、纺织品、金属工艺、景观和艺术"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "反对包豪斯教育方式因它不源自美国，但不反对格罗皮乌斯在魏玛包豪斯加入的学徒制度；高度赞扬1901年赫尔大厦讲演厅建设中使用的机器，设想学生学习最新技术并使用最现代机器；学生每天花几小时劳作并通过销售设计为中心带来收入",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "弗兰克·劳埃德·赖特反对包豪斯的教育方式，因为它并不源自美国，但是他并不反对沃尔特·格罗皮乌斯在魏玛包豪斯加入教学设计中的学徒制度"
+      },
+      {
+       "block": "S0332",
+       "quote": "赖特高度赞扬1901年在意义深远的赫尔大厦讲演厅建设中使用的机器，他设想他的中心的学生应该学习最新的技术，应该学会使用最现代的机器"
+      },
+      {
+       "block": "S0332",
+       "quote": "赖特另一个方面的观点是学生每天要花几个小时劳作，并且通过销售他们设计的东西可以为中心带来收入"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "赖特没有找到经费支持他的理念，但两年后仍创办了自己的学徒制学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "虽然赖特没有找到经费支持他的理念，但两年后他还是创办了自己的学徒制的学院"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该构想的实现案例",
+     "state": "not_found",
+     "scope": "实现案例未见于本章",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "建立公司资助的分散的“工业造型中心”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是以分散手工工坊对接工业生产的另类教育蓝图。",
+   "questions": "实现案例需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-taliesin-fellowship-ch28",
+   "title": "塔利埃森团",
+   "description": "赖特在威斯康辛的家和工作室因靠近塔利埃森而得名，侧重建筑，学生主要协助赖特的设计实践。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "塔利埃森团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "所以被称为“塔利埃森团”"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "威斯康辛，靠近塔利埃森的赖特家和工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "赖特在威斯康辛的家和工作室由于靠近塔利埃森"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "赖特提出理念两年后创办的学徒制学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "但两年后他还是创办了自己的学徒制的学院"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "侧重建筑而不是设计；学生主要协助赖特的设计实践，而不是做自己的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "然而这个学院侧重建筑而不是设计，并且学生主要协助赖特的设计实践，而不是做自己的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其招生规模",
+     "state": "not_found",
+     "scope": "招生规模未见于本章",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "所以被称为“塔利埃森团”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是赖特以师徒制落实自身教育理念的场所。",
+   "questions": "招生规模需另查。"
+  }
+ ]
+}

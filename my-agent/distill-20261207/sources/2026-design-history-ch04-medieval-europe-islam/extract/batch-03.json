@@ -1,0 +1,2665 @@
+{
+ "doc_id": "2026-design-history-ch04-medieval-europe-islam",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-viking-longship-ch04",
+   "title": "维京战船",
+   "aliases": [
+    "维京长船"
+   ],
+   "description": "维京人用于袭击与远航的带桅方帆战船。本卡只记来源所述形制与用途，不指某一条出土船。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "战船（带桅杆与方形帆，桨手驱动）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "他们的战船带有桅杆及方形帆，这类似于罗马三排桨座战船，也是由桨手驱动"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0008 只述桅杆、方帆、船首弯曲与船身雕刻，未写木材种类"
+    },
+    {
+     "key": "design_rationale",
+     "value": "以征服而非贸易为目的，故帆船的设计、建造及装饰成为手工艺人的首要任务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "维京人寻求的是征服而非贸易，因此帆船的设计、建造及装饰可能是维京手工艺人的首要任务"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "袭击欧洲沿海，并远航至君士坦丁堡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "这些北欧族群成功创建了拥有2,000艘舰船的船队，并于10世纪早期驶入君士坦丁堡"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指「维京战船」这一船型，不指任何一条具体船；来源未给尺寸与存世实例",
+     "state": "inferred",
+     "basis": "来源只述形制与船队规模，未提具体船只或藏品",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "船首处弯曲度极大，而船身则精心雕刻着复杂的抽象装饰图案"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记战船，不记维京人的其他手工品；造船业与维京经济的关系见同段叙述",
+     "state": "inferred",
+     "basis": "来源在同段把造船业单列，称其成为维京经济的中心，与农业相对",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "造船业而非农业成为维京经济的中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把维京战船列为北方入侵时期手工业的首要任务，并以两千艘船的船队说明其规模。",
+   "questions": "「2,000 艘」是文献记载还是估算，来源未交代。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-cistercian-order-ch04",
+   "title": "西多会",
+   "aliases": [
+    "Cistercian order"
+   ],
+   "description": "12 世纪以采用机械装置组合而闻名的修道会。本卡只记来源对其技术态度的叙述，不涉及教义与组织沿革。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "西多会（Cistercian order）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "12世纪具有远见卓识的西多会（Cistercian order）却因采用机械装置组合而声名远播"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "",
+     "state": "pending",
+     "evidence": [],
+     "trigger": "本章未给成立年份，待查修道会史",
+     "scope": "S0010 只记 12 世纪采用机械装置，未给成立年份"
+    },
+    {
+     "key": "key_persons",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0010 只提修会整体，未点名人物"
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记西多会对体力劳动与机械装置的态度，不记其建筑与产业经营；本笃会同段对照",
+     "state": "inferred",
+     "basis": "来源把本笃会与西多会并置，只就劳作与技术的兼容性作比较",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "虽然本笃会（Benedictine order）强调人类劳作同冥想及礼拜仪式诵读之间的兼容性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明修道院也可以是机械装置的使用者，与「宗教机构保守」的成见相反。",
+   "questions": "「机械装置组合」具体指水磨、风箱还是其他，来源未列举。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-henri-pirenne-ch04",
+   "title": "亨利·皮雷纳",
+   "aliases": [
+    "Henri Pirenne"
+   ],
+   "description": "研究欧洲中世纪城市与经济史的史学家。本卡只记来源对其观点的引用，不评价其学说。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henri Pirenne",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "亨利·皮雷纳（Henri Pirenne）认为"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "历史学家；中世纪经济史学者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "研究中世纪生活的法国伟大学者亨利·皮雷纳"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《中世纪城市》（Medieval Cities）；《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "撰写的两本书《中世纪城市》（Medieval Cities）和《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章未给生卒年"
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源引用他关于商人阶层与城镇兴起的判断，不展开其全部学说",
+     "state": "inferred",
+     "basis": "来源两次引用他，均围绕商人阶层与中世纪日常生活",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "相比土地所有权的保障，这一阶层的存在具有很大的不确定性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明商人阶层的脆弱处境，并在文献综述中列为中世纪日常生活描述的主要依据。",
+   "questions": "他关于商人阶层的判断出自哪本著作，来源未注。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-horseshoe-ch04",
+   "title": "马蹄铁",
+   "aliases": [],
+   "description": "钉于马蹄上的承重铁片，用于防止马蹄受伤。本卡描述这一器物类型，不指某一件出土马蹄铁。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "马蹄铁（承重铁片）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "马蹄铁是指钉于马蹄上的承重铁片"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "钉于马蹄上的承重铁片"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "10 世纪左右广泛应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "但在10世纪左右得到广泛应用"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "防止马蹄受伤导致役畜无法工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "用于防止因马蹄受伤而无法正常工作"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指马蹄铁这一器物类型，不指任何一件实物；来源未给尺寸与年代序列",
+     "state": "inferred",
+     "basis": "来源只给用途与普及时间，未提具体出土件",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "这一发明在中世纪之前并未获得重视"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记马蹄铁，不记马镫与颈圈；后两者在本章另段或另卡",
+     "state": "inferred",
+     "basis": "来源把马蹄铁、马镫、颈圈分述为三项不同的马具改良",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "马镫和马具可能也是从中国传入欧洲的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把马蹄铁列为改善马匹役使效率的两项发明之一。",
+   "questions": "「10 世纪左右」的普及范围是欧洲全域还是某几地，来源未细分。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-chain-mail-ch04",
+   "title": "锁子甲",
+   "aliases": [],
+   "description": "由小铁环相连成网格曲面的盔甲。本卡只记其结构与更替，不指某一件存世甲胄。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "盔甲（锁子甲）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "这是一种由小铁环相连形成网格曲面所组成的盔甲"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁（小铁环）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "由小铁环相连形成网格曲面"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "保护中世纪士兵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "中世纪士兵最初受锁子甲的保护"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "13 世纪晚期或 14 世纪早期被胸部、腿部的板甲及头盔取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在13世纪晚期或14世纪早期，锁子甲被胸部、腿部的板甲及头盔所取代"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指锁子甲这一甲式，不指任何一件实物；来源未给编缀方式与尺寸",
+     "state": "inferred",
+     "basis": "来源只述结构原理与更替时间",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "锁子甲的发明归功于巴比伦人，随后被传至世界各地"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记锁子甲，不记板甲与火器；后者在本章同段另述",
+     "state": "inferred",
+     "basis": "来源按锁子甲、板甲、火器三段递进叙述",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "15世纪中，枪支取代刀剑成为主要作战武器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以锁子甲到板甲再到火器的更替，说明军事技术与防护设计的连锁变化。",
+   "questions": "「发明归功于巴比伦人」的依据，来源未注。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-plate-armour-ch04",
+   "title": "板甲",
+   "aliases": [
+    "整套金属板盔甲"
+   ],
+   "description": "由多块金属板连接而成的骑士与战马装甲。本卡只记其构成与失效原因，不指某套存世甲。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "盔甲（板甲：胸甲、腿甲、头盔）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "锁子甲被胸部、腿部的板甲及头盔所取代"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "一整套盔甲由链接在一起的各式各样的金属板组成"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源只称由技艺精湛的铁匠制成，未指名作坊或机构"
+    },
+    {
+     "key": "design_rationale",
+     "value": "为骑士与战马提供可活动的整体防护",
+     "state": "inferred",
+     "basis": "来源称盔甲按骑士与战马分别配制装甲板，并强调铁匠技艺",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他们擅长制作适合装备骑士以及战 马的特殊装甲板"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指板甲这一甲式，不指任何一套实物；来源未给部件数与重量",
+     "state": "inferred",
+     "basis": "来源只述构成与制作分工",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "盔甲由技艺精湛的铁匠制成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记板甲，不记锁子甲与火器；火器使板甲失效一事在同段",
+     "state": "inferred",
+     "basis": "来源以火器取代刀剑说明板甲退出实战",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "装甲板便失去效力，此后主要被用于仪式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用板甲的兴衰说明军事需求如何反向决定手工艺的品类。",
+   "questions": "「主要被用于仪式」之后板甲工艺是否转为其他用途，来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "manual",
+   "role": "subject",
+   "id": "publication-bellifortis-ch04",
+   "title": "《战争防御工事》",
+   "aliases": [
+    "Bellifortis"
+   ],
+   "description": "15 世纪康拉德·凯泽所著军事技术手册。本卡只记来源所述内容与标准化主张。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Bellifortis（《战争防御工事》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "手册（军事技术论著）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "15世纪出版了一些早期关于枪支结构的手册"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "15 世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "15世纪出版了一些早期关于枪支结构的手册"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "新旧技术并论，述攻城锤、大炮、战车、火箭、战舰及刑具，并强调枪支生产的标准方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这一论著讨论了新旧技术，并详细描述了战争武器，包括攻城锤、大炮、战车、火箭、战舰及刑具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书内容与标准化主张，不评价其技术准确性",
+     "state": "inferred",
+     "basis": "来源只作内容概述，未给版本与插图情况",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "此外，它还强调了枪支生产的标准方法"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "authored_by",
+     "target_title": "康拉德·凯泽（Konrad Keyser，本章未建卡）",
+     "scope": "15 世纪著",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）"
+      }
+     ]
+    }
+   ],
+   "significance": "来源把它作为枪支标准化生产的早期文献证据。",
+   "questions": "书成于哪一年、是否有印本，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-standardization-ch04",
+   "title": "标准化",
+   "aliases": [
+    "标准方法"
+   ],
+   "description": "按统一内径与弹数对枪支分类、并把同类做法推广到演习与部件的生产原则。本卡只记本章所指。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章只出现中文「标准化」「标准方法」，未给西文词形"
+    },
+    {
+     "key": "term_zh",
+     "value": "标准化；标准方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "标准化在战争其他领域被应用开来"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以标准内径及手枪膛内子弹数量为分类依据，并延伸到演习组织、制服与可替换部件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这一系统根据标准内径及慕黎斯王子（Prince Maurice）手枪膛内的子弹数量为标准对枪支进行分类"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章的标准化起于军事，随后扩至组织、制服与机器部件，不含工业革命时期的互换性生产",
+     "state": "inferred",
+     "basis": "来源列举的应用范围止于演习、制服与可替换部件",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "如组织演习、制服及批量生产可替换的机器部件"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念",
+     "state": "inferred",
+     "basis": "该词指生产与组织原则，不是材料、工艺或器物名",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "随着战争的机械化发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不把标准化等同于互换性生产，也不追溯其在古典时代的雏形",
+     "state": "inferred",
+     "basis": "来源只给 15—16 世纪的军事用例",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "1540年设计的一套系统补充完善了《战争防御工事》中提出的标准化概念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把标准化视为战争机械化的产物，并说明它如何外溢到其他生产领域。",
+   "questions": "「慕黎斯王子」的系统与《战争防御工事》的承继关系，来源只说「补充完善」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-trebuchet-ch04",
+   "title": "抛石机",
+   "aliases": [
+    "重型投石机"
+   ],
+   "description": "以配重投掷重石摧毁城墙的围攻器械。本卡只记来源所述原理与谱系，不指某台存世器械。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "围攻器械（抛石机，含重型投石机变种）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "抛石机可能是最为出名的了，它类似于弹射弹弓，通过投掷重石来摧毁城堡或城墙"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0036–S0037 只述原理与弹种，未写木构、绳索等用料"
+    },
+    {
+     "key": "design_date",
+     "value": "法国公元 500 年起使用；概念可溯至中国周朝",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "法国早在公元500年就开始使用抛石机"
+      },
+      {
+       "block": "S0037",
+       "quote": "抛石机的概念最早可追溯至中国周朝时期"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以配重替代人力拉绳，投掷重石或尖锐木杆摧毁城墙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "之前负责拉动绳索的战士被固定的大型重物所取代"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "重型投石机在低轨道投掷高速弹丸，旨在摧毁城墙而非越过城墙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸，旨在摧毁城墙而非越过城墙"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指抛石机这一器械类型，不指任何一台实物；来源未给尺寸与射程",
+     "state": "inferred",
+     "basis": "来源只述原理、弹种与变种",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "在石头供给减少时则投掷尖锐的木杆或飞镖"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记抛石机，不记弩炮；弩炮一次投多枚小弹丸，在同段另述",
+     "state": "inferred",
+     "basis": "来源明确区分抛石机与弩炮的弹丸方式",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "与投石机不同，弩炮将弹丸置于一个碗形容器内"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把抛石机列为工程师（可能出身木匠）建造的大型围攻机器之一。",
+   "questions": "「概念可溯至周朝」是技术传播还是独立发明，来源未判。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-watermill-ch04",
+   "title": "水磨",
+   "aliases": [
+    "水力磨坊"
+   ],
+   "description": "以水力驱动的磨坊，中世纪被用于多种日用消费品生产。本卡只记来源所述用途与技术改良。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "水力磨坊（动力装置）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "中世纪工程师还建造了水磨作为动力来源"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0038–S0040 述用途与机械部件，未写建材"
+    },
+    {
+     "key": "procedures",
+     "value": "漂洗布料、挤压树皮与大麻、锻铁与鼓风等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "从清洗布料或毛织品（这一过程被称作漂洗）到挤压树皮和大麻，再到锻铁和鼓风"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "在水磨操作中加入凸轮、曲柄及杵锤",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指水磨这一装置类型，不指某座磨坊；来源未给具体地点与数量",
+     "state": "inferred",
+     "basis": "来源只作类型与技术层面的叙述",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "西欧将水磨用于生产17种不同产品的生产"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不把水磨当作工业革命的早期形式；来源引卢卡斯对此说的质疑",
+     "state": "inferred",
+     "basis": "来源明确说卢卡斯质疑「中世纪水磨即工业革命早期形式」的观点",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以水磨的用途扩张说明中世纪已出现面向交换经济的动力生产。",
+   "questions": "「17 种产品」的清单依据，来源未注。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-adam-lucas-ch04",
+   "title": "亚当·卢卡斯",
+   "aliases": [
+    "Adam Lucas",
+    "亚当·罗伯特·卢卡斯"
+   ],
+   "description": "研究古代与中世纪工业磨坊的科技史学者。本卡只记来源对其论证的引用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adam Robert Lucas",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "亚当·罗伯特·卢卡斯（Adam Robert Lucas）在他的文章"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "科技史学者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》（Industrial Milling in the Ancient and Medieval Worlds: A Survey of the Evidence for an Industrial Revolution in Medieval Europe）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记他关于水磨数量与用途的判断，不展开其工业革命起点论",
+     "state": "inferred",
+     "basis": "来源两次引他，均围绕水磨的使用范围与数量",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "卢卡斯认为，水 磨在这些行业的使用解放了一批工人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他纠正「中世纪水磨稀少」的印象，并说明水磨在日用生产中的实际范围。",
+   "questions": "他对水磨数量的统计口径，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "context",
+   "id": "person-jean-gimpel-ch04",
+   "title": "吉姆·佩尔",
+   "aliases": [
+    "Jean Gimpel"
+   ],
+   "description": "提出「中世纪工业革命」之说的历史学家。本卡只记来源对其论述的引用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jean Gimpel",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "吉姆·佩尔（Jean Gimpel）曾明确指出"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "历史学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "历史学家吉姆·佩 尔称"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《中世纪机器：中世纪工业革命》（The Medieval Machine）；《大教堂建设者》（The Cathedral Builders）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记他关于环境破坏与「中世纪工业革命」的两项论断，不评其分期主张",
+     "state": "inferred",
+     "basis": "来源引他两次，分别用于环境后果与工业革命类比",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "事实上中世纪拥有自己的工业革命"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源借他说明中世纪工业化对环境的影响，并提出与 18 世纪工业革命的异同。",
+   "questions": "「中世纪工业革命」的判定标准，来源只给差异描述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-treadle-loom-ch04",
+   "title": "踏板梭织机",
+   "aliases": [],
+   "description": "以踏板驱动、取代简单织机的织造设备。本卡只记来源所述替代关系与传播。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "织机（踏板梭织机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "这些地区用踏板梭织机取代简单的纺织机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0026 只述替代与传播，未写机架用料"
+    },
+    {
+     "key": "design_rationale",
+     "value": "以机械化取代简单织机，提高织造效率",
+     "state": "inferred",
+     "basis": "来源把踏板梭织机与纺轮并列，称「这些新工艺」迅速传播，属省力设备",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "制造商还应用水力磨坊来收紧和增厚布料"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "12 世纪在整个欧洲迅速传播",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "这些新工艺在12世纪的整个欧洲迅速传播"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指踏板梭织机这一机种，不指某台实物；来源未给结构图与尺寸",
+     "state": "inferred",
+     "basis": "来源只给替代关系与传播时间",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "这在弗兰德斯及英格兰地区的纺织业表现得尤为明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记织机，不记纺轮与水力漂洗；后两者在同段另述",
+     "state": "inferred",
+     "basis": "来源把织机、纺轮、水力磨坊列为三项并行的纺织新工艺",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "并且用纺轮取代了圈线杆或纺纱杆"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以织机与纺轮的替代说明中世纪纺织业已出现省力设备的扩散。",
+   "questions": "踏板梭织机与行会的冲突细节，来源只说工人搬离市区。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-board-chest-ch04",
+   "title": "床头柜",
+   "aliases": [
+    "可移动木柜"
+   ],
+   "description": "中世纪以运输与储存为目的的可移动木柜。本卡只记来源所述形制与用材，不指某件藏品。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家具（可移动床头柜）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "床头柜是可移动家具的经典之作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "橡木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "大部分床头柜由橡木制成，这种材料特别耐用"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "便于运输与储存物品；以移动为目的者无柜脚、盖作曲面防水",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "能够用于运输和储存物品"
+      },
+      {
+       "block": "S0033",
+       "quote": "而那些以移动为目的的床头柜则没有柜脚，盖设计成曲面用来防水"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "通常带锁，锁由行会里的金属匠制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "床头柜通常带锁，这由行会里的金属匠制作"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指床头柜这一家具类型，不指某一件存世柜；来源未给尺寸",
+     "state": "inferred",
+     "basis": "来源按类型叙述形制差异，未提具体藏品",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "大多数床头柜不加装饰，而有些则拥有精巧的雕刻图案"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记床头柜，不记橱柜、椅子与床；后几类在同段另述",
+     "state": "inferred",
+     "basis": "来源把床头柜、橱柜、椅子、床分述，社会属性各不相同",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明中世纪家具已按「可移动／固定」分化，且并非所有家具都承担身份标识。",
+   "questions": "图 4.02 那件橡木床头柜的出土地与藏地，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-dagobert-chair-ch04",
+   "title": "达戈贝特折叠椅",
+   "aliases": [
+    "墨洛温王朝铁质折叠椅"
+   ],
+   "description": "传为墨洛温王朝国王达戈贝特所用的铁质折叠椅。本卡只记来源所述形制与年代。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家具（铁质折叠椅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "国王达戈贝特（Dagobert）的铁质折叠椅"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "可追溯至 7 世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "这种物件可追溯至7世纪"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "墨洛温王朝国王达戈贝特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "由 X 形凳演变而来，以动物造型作椅腿、椅背扶手饰复杂纹饰，象征权力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指这一件折叠椅（来源以其为唯一实例），不推及同类",
+     "state": "inferred",
+     "basis": "来源以单件叙述，并称其「容易让人回想起罗马的克尔利斯椅」",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "容易让人回想起罗马的克尔利斯椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记折叠椅，不记 X 形凳；后者是同段所述的原型",
+     "state": "inferred",
+     "basis": "来源把 X 形凳与折叠椅分述为原型与衍生",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "其中包括X形凳子，它还启发了法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明中世纪早期金属匠人的技艺，以及家具作为权力象征的连续性。",
+   "questions": "该椅是否存世、藏于何处，来源未交代。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-guild-conservatism-ch04",
+   "title": "行会抑制创新说",
+   "aliases": [
+    "行会导致经济停滞"
+   ],
+   "description": "认为行会以维持有序生活为首要目的、倾向保存技术而非鼓励创新，从而拖慢市场经济的解释。本卡只记来源转述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "行会的首要目的是维持有序的生活方式而非让经济更有活力，故愿把技术整理成章法保存，不愿在生产技术与产品上求新",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "而行会也和庄园一样，首要目的是保持一种有序的生活方式，而不是为了帮助经济更有活力地发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这一解释，不判定其成立与否；行会的正面作用另见行会卡。「来源以也可以认为的口气提出，属一种解释而非定论」",
+     "state": "inferred",
+     "basis": "来源在同一段落并列正反两面，未作裁定",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "这是行会成立最为积极的影响，但是其僵化性以及对设计和生产方面新思想的干预则是其消极因素"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以此解释中世纪市场经济为何发展缓慢，同时保留反例。",
+   "questions": "该说是否为作者本人立场，来源语气含混。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-villard-de-honnecourt-ch04",
+   "title": "维拉尔·德·奥内库尔",
+   "aliases": [
+    "Villard de Honnecourt"
+   ],
+   "description": "13 世纪以绘画集记录建筑、机械与动物观察的艺术家。本卡只记来源所述其兴趣范围。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Villard de Honnecourt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；绘图者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "这位兴趣广泛的画家通过绘画和素描来发展和表达其所好"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《绘画集》（素描集）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 1200—1250 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "（Villard de Honnecourt，约1200—1250年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其人与兴趣范围；绘画集本身另立档案卡",
+     "state": "inferred",
+     "basis": "来源既以人叙述，也以「绘画集」为物件叙述，二者可分",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "维拉尔的绘画集让我们认识到他是一位从建筑、机械装置到艺术，对万物都充满好奇心的艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他与几个世纪后的达·芬奇并提，作为中世纪少见的跨领域设计者。",
+   "questions": "他是否有实际建成作品，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "archive",
+   "sub_type": "manuscript",
+   "role": "subject",
+   "id": "archive-tres-riches-heures-ch04",
+   "title": "《贝里公爵的豪华时祷书》",
+   "aliases": [
+    "Les Très Riches Heures du Duc de Berry"
+   ],
+   "description": "15 世纪初林堡三兄弟为贝里公爵绘制的泥金时祷书。本卡只记来源所述内容与影响。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Les Très Riches Heures du Duc de Berry",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "他们创作了《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作"
+      }
+     ]
+    },
+    {
+     "key": "doc_type",
+     "value": "泥金手抄本（时祷书）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "从体量及重要性方面讲，这本书中插画的比重远超文本"
+      }
+     ]
+    },
+    {
+     "key": "creators",
+     "value": "林堡家三兄弟（受贝里公爵招募）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1412—1416 年间创作，未及完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "1412 至 1416 年间他们创作了"
+      },
+      {
+       "block": "S0062",
+       "quote": "他们没能在去世前完成该著作"
+      }
+     ]
+    },
+    {
+     "key": "content_summary",
+     "value": "每月插画配天文图表，述星座与月相；植物图占大量版面，文字与插图交错",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "每个月份的插画中都有一个天文图表，描述星座和月相"
+      }
+     ]
+    },
+    {
+     "key": "provenance",
+     "value": "先由林堡兄弟在贝里公爵书写室绘制，后成为首批印制书的模板之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "也像古腾堡版本的《圣经》一样成为首批印制书的模板"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书的内容与后世影响，不涉及具体藏地与图版编号",
+     "state": "inferred",
+     "basis": "来源只述委托、内容与影响，未给出藏地与编号",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "摘自《贝里公爵的豪华时祷书》的福利奥（十月），泥金手抄本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它视为泥金手稿的最终形态，并说明其装饰美学如何经印刷复制影响后世书籍设计。",
+   "questions": "现存页数与散佚情况，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "family",
+   "sub_type": "craft_lineage",
+   "role": "actor",
+   "id": "family-limbourg-ch04",
+   "title": "林堡家",
+   "aliases": [
+    "Limbourgs"
+   ],
+   "description": "来自荷兰、为贝里公爵绘制时祷书的三兄弟。本卡只记来源所述其行迹与作品。",
+   "fields": [
+    {
+     "key": "family_name",
+     "value": "林堡家（Limbourgs）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "来自荷兰林堡家（Limbourgs）的三兄弟"
+      }
+     ]
+    },
+    {
+     "key": "lineage_basis",
+     "value": "同胞三兄弟，同在贝里公爵书写室工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作"
+      }
+     ]
+    },
+    {
+     "key": "members",
+     "value": "三兄弟（来源未给各自姓名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "来自荷兰林堡家（Limbourgs）的三兄弟"
+      }
+     ]
+    },
+    {
+     "key": "origin_place",
+     "value": "荷兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "来自荷兰林堡家"
+      }
+     ]
+    },
+    {
+     "key": "notable_works",
+     "value": "《贝里公爵的豪华时祷书》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "他们创作了《贝里公爵的豪华时祷书》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这一家族在本书中的行迹，不记其后续成员与谱系",
+     "state": "inferred",
+     "basis": "来源只提三兄弟一次，未给谱系与生卒",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "但不幸的是，他们没能在去世前完成该著作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以这一家族说明中世纪晚期手稿生产仍以家族作坊为单位。",
+   "questions": "三兄弟各自分工（谁画图、谁饰稿）来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-carolingian-minuscule-ch04",
+   "title": "卡洛林小草书体",
+   "aliases": [
+    "Carolingian minuscule",
+    "小草书体"
+   ],
+   "description": "查理曼支持创制、被视为现今小写字母鼻祖的书写字体。本卡只记来源所述来源与特征。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Carolingian minuscule（来源写作 miniscule）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "卡洛林王朝（Carolingian）的小草书体（miniscule）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "卡洛林小草书体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "字母彼此分开、连写减少、重要段落开头用罗马大写体的易读字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "字母分离开来而不是合在一起，连写字母的数 量也有所减少"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章把它与安色尔体、半安色尔体并列为三种早期字体，并称其最终仍受区域特点影响",
+     "state": "inferred",
+     "basis": "来源在同一段落依次叙述安色尔体、半安色尔体与卡洛林小草书体",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "最终书写还是受到了区域特点的影响"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "字体名（风格名）",
+     "state": "inferred",
+     "basis": "该词指一种书写体式，不是材料、工艺或器物",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体"
+      }
+     ]
+    },
+    {
+     "key": "coined_by",
+     "value": "在法兰克国王查理曼大帝支持下创造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记字体本身，不记查理曼的政治统一；后者另立人物卡",
+     "state": "inferred",
+     "basis": "来源把政治统一与字体改革分述为两件事",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "查理曼大帝推动了一种易读新型字体的发展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它视为欧洲书写规范化的起点，并指出规范化之后仍回落到地域差异。",
+   "questions": "「约 3 世纪」的两种新样式与卡洛林小草书体的年代关系，来源叙述略跳。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "manufacturing",
+   "role": "subject",
+   "id": "procedure-manuscript-copying-ch04",
+   "title": "缮写室抄写与饰稿",
+   "aliases": [
+    "手抄本制作"
+   ],
+   "description": "修道院缮写室内按抄写、饰稿、排版分工制作手抄本的工序。本卡只记来源所述分工。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "缮写室抄写与饰稿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "满足日益增长的图书需求，制作圣经、福音书与时祷书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "为了满足人们日益增长的图书需求，修道院的缮写室开始雇佣大批非专业工匠"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "待抄文本、装饰与配图；后期用纸与皮纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "饰稿员或插图师负责绘制装饰和文本配图"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "抄写员按预定格式抄写；饰稿员绘制装饰与配图；作家（scrittore）排版并标出配图位置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "作家的另一项任务则是排版及指出哪些地方需要添加配图"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "福音书、时祷书等泥金手抄本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记缮写室内的分工与产出，不记纸张西传与印刷术取代；后者另段",
+     "state": "inferred",
+     "basis": "来源把缮写室工序、纸张与印刷分置不同段落",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他们中某些人辗转于各修道院之间，这主要取决于在哪能找到工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以三工种分工说明手抄本生产已具编辑与生产管理的雏形。",
+   "questions": "「作家」一职是否等同后世编辑，来源只作类比。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-heraldry-ch04",
+   "title": "纹章",
+   "aliases": [
+    "徽章",
+    "家徽"
+   ],
+   "description": "标识封建家族、机构与商号的图记。本卡只记来源所述用法与扩散范围。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章只出现中文「纹章」「徽章」，未给西文或拉丁文词形"
+    },
+    {
+     "key": "term_zh",
+     "value": "纹章；徽章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "中世纪时期，人们用纹章和徽章来代表封建等级制度中地位较高的家族"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "印在盔甲或所有物上、标识家族与机构的图记，后扩至行会、辖区、教堂与学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "其使用范围也从私人或家族扩大到了机构和协会"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章把纹章与商业招牌分述：纹章表身份，招牌表买卖，但客栈借用了家徽样式",
+     "state": "inferred",
+     "basis": "来源在相邻两段分别叙述纹章与客栈招牌，并明说后者参考前者",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "客栈老板参考了名门贵族开设的客栈带有家徽标志的做法"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念（标识制度）",
+     "state": "inferred",
+     "basis": "该词指一套标识与认证的做法，不是具体器物",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "对徽章的新应用促进了公司公章和其他认证方式的发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记纹章的社会用法，不涉及纹章学的配色与图记规则",
+     "state": "inferred",
+     "basis": "来源只述用途与扩散，未讲纹章学规则",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "佩戴徽章是绅士或淑女的标志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以纹章说明标识如何从身份符号转化为机构与商业的认证工具。",
+   "questions": "纹章与印章的先后关系，来源只说「就像早期的印章一样」。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-quran-ch04",
+   "title": "《古兰经》",
+   "aliases": [
+    "Koran"
+   ],
+   "description": "610 年由穆罕默德昭示、以阿拉伯语记载的伊斯兰教经典。本卡只记来源所述成书与语言。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Koran（《古兰经》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他于610年昭示了宗教经典《古兰经》(Koran)"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "宗教经典",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他于610年昭示了宗教经典《古兰经》(Koran)"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "610 年昭示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他于610年昭示了宗教经典《古兰经》(Koran)"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以阿拉伯语记载；早期抄于动物毛皮制成的皮纸，8 世纪中期后渐用纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其成书、语言与载体，不涉及经文内容与教义",
+     "state": "inferred",
+     "basis": "来源只述昭示年代、语言与抄写材料",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "穆罕默德启示录以阿拉伯语记载，随后阿拉伯语成为伊斯兰教的正式语言"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它为起点说明阿拉伯语的正统地位与书法职业的神圣性。",
+   "questions": "成书过程（口传与整理）来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "technique_name",
+   "role": "subject",
+   "id": "term-arabic-calligraphy-ch04",
+   "title": "阿拉伯书法",
+   "aliases": [
+    "书法"
+   ],
+   "description": "兼有装饰与文字记录功能、在伊斯兰社会被视为神圣职业的书写技艺。本卡只记来源所述地位与训练。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章只出现中文「书法」，未给阿拉伯语词形"
+    },
+    {
+     "key": "term_zh",
+     "value": "书法（阿拉伯书法）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "而书法则兼有装饰和文字记录的功能"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以阿拉伯字母书写宗教与世俗文本的技艺，兼作建筑与器物装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "许多书法家也精通建筑物铭文设计"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章的书法既指抄经，也指建筑铭文、器物铭文与袖珍画题记",
+     "state": "inferred",
+     "basis": "来源在书法段落之后列举瓷砖、灯具、笔盒、墓门与剑刃上的铭文",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "书法铭文还出现在各种物件上，如瓷砖、清真寺灯具、铜笔盒、木质墓门甚至钢剑刃上"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "技艺名",
+     "state": "inferred",
+     "basis": "该词指一门书写技艺，不是材料或器物",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "学徒书写员会被传授关于墨和颜料的神秘配比"
+      }
+     ]
+    },
+    {
+     "key": "usage_examples",
+     "value": "库法体写经与建筑碑文；六种笔法确立比例规范；书法家被称为「苏丹」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "书法家对穆斯林来说是一种神圣的职业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记书法的地位、训练与用途，不逐一列举字体；库法体与伊本·穆格莱另立卡",
+     "state": "inferred",
+     "basis": "来源把字体谱系放在相邻段落，可单独成卡",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "阿拉伯书法拥有悠久的历史，成百上千的字体因其名称或范例而被熟知"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以书法说明伊斯兰艺术如何在不用肖像的前提下建立象征语汇。",
+   "questions": "书法家的行会或师徒制度，来源只提学徒受艺。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-ibn-al-bawwab-ch04",
+   "title": "伊本·巴瓦卜",
+   "aliases": [
+    "Ibn al-Bawwab"
+   ],
+   "description": "10 世纪至 11 世纪初的书法家，以学者体与雷哈尼体闻名。本卡只记来源所述其贡献。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ibn al-Bawwab",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "伊本·巴瓦卜（Ibn al-Bawwab）的挑战"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书法家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "学者体（muhaqqaq）与雷哈尼体（rayhan）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这要归功于学者体（muhaqqaq）和雷 哈尼体（rayhan）的发明"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "10 世纪—1022 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "（10世纪—1022年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体创新与对伊本·穆格莱规则的挑战，不评其书法成就高低",
+     "state": "inferred",
+     "basis": "来源只说他「将高贵和典雅的笔触融入」，未作排名",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜（Ibn al-Bawwab）的挑战"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他列为阿拉伯书法现代风格形成的第二个关键人物。",
+   "questions": "学者体与雷哈尼体的具体用途差异，来源只提前者用于抄经。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-yaqut-al-mustasimi-ch04",
+   "title": "雅古特·穆斯泰阿绥米",
+   "aliases": [
+    "Yaqut al-Mustasimi"
+   ],
+   "description": "13 世纪书法家，改良笔尖并被称为书法家「苏丹」。本卡只记来源所述其师承与改良。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Yaqut al-Mustasimi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi，13世纪早期—1298年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书法家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "雅古特·穆斯泰阿绥米通常被称为书法家“苏丹”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "改良盖兰笔尖后的书写风格，被奉为书写模版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "对书写工具进行了改良，如缩短了盖兰（qalam"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "本特·艾巴瑞（Bint Al-‘Ibari）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他师从本特·艾巴瑞（Bint Al-‘Ibari，？—1178年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "13 世纪早期—1298 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "（Yaqut al-Mustasimi，13世纪早期—1298年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其师承、工具改良与声誉，不记具体作品清单",
+     "state": "inferred",
+     "basis": "来源只说他作品被当作模版，未列具体抄本",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "直到今天，他的书法作品也被认为是重要的书写风格模版"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "trained_under",
+     "target_title": "本特·艾巴瑞（Bint Al-‘Ibari，本章未建卡）",
+     "scope": "13 世纪习书",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他师从本特·艾巴瑞（Bint Al-‘Ibari，？—1178年），这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以他的师承链说明书法技艺经由女性书法家传递。",
+   "questions": "「缩短笔尖」如何改变线条，来源只给效果描述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-kamal-behzad-ch04",
+   "title": "卡马尔·博扎德",
+   "aliases": [
+    "Kamal ud-Din Behzad"
+   ],
+   "description": "赫拉特学院最著名的袖珍画家，在袖珍画中加入现实主义元素。本卡只记来源所述影响。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Kamal ud-Din Behzad",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "赫拉特学院最著名的艺术家是卡马尔·博扎德（Kamal ud-Din"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "袖珍画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "他在袖珍画中加入现实主义元素，并对后世袖珍画家产生了重要影响"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1450—1535 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "Behzad, 1450—1535 年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "来源只说他在袖珍画中加入现实主义元素，未列具体作品"
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其风格贡献与后世影响，不记赫拉特学院的建制",
+     "state": "inferred",
+     "basis": "来源把学院与个人分述，学院只给地点与时期",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "一所著名的书法和袖珍画学院在呼罗珊（Khurasan，在现今伊朗）的赫拉特建立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明伊斯兰袖珍画从宗教手稿转向诗歌集与日常生活场景后的写实倾向。",
+   "questions": "他的现实主义元素具体指透视还是人物姿态，来源未细说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-metal-pen-box-ch04",
+   "title": "伊斯兰金属笔盒",
+   "aliases": [
+    "化妆盒",
+    "13 世纪波斯或阿富汗笔盒"
+   ],
+   "description": "13 世纪波斯或阿富汗出产、内绘库法体赞词的金属笔盒，兼作化妆盒。本卡只记这一件。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "金属器（笔盒，兼作女性化妆盒）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "装饰精致的小盒子可作女性的化妆盒，也可以当作男性的笔盒"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "青铜或黄铜，镶嵌铜、银或金装饰线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "大多数的容器都镶嵌着由铜、银或金制成的复杂装饰线"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "内部以库法体书写统一的赞颂所有者短句，兼作署名与纪年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "艺术家沙兹签名并注有日期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指 13 世纪出自波斯或阿富汗的那一件笔盒，不推及同类金属盒",
+     "state": "inferred",
+     "basis": "来源以「例如」引出单件，并给出签名者",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "例如13世纪出自波斯或阿富汗的金属笔盒"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这一件，不记塞尔柱时期金属器的整体风格",
+     "state": "inferred",
+     "basis": "来源在述完该件后转入塞尔柱时期的镶嵌工艺概述",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "从11世纪到13世纪的塞尔柱（Seljuk）统治时期，也被称为伊斯兰艺术的黄金时代"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "attributed_to",
+     "target_title": "沙兹（Shazi，本章未建卡）",
+     "scope": "13 世纪签名并纪年",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期，从而成为伊斯兰装饰艺术署名的第一人"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以它为例说明伊斯兰金属器上「铭文赞主 + 署名」的做法，并称沙兹是装饰艺术署名第一人。",
+   "questions": "该盒现藏何处，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "object_type",
+   "role": "subject",
+   "id": "term-lustreware-ch04",
+   "title": "光瓷",
+   "aliases": [
+    "虹彩釉瓷"
+   ],
+   "description": "表面带金属光泽、产生虹彩效果的釉瓷。本卡只记来源所述效果与流行时段。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "本章只给中文「光瓷」，未给波斯语或英语词形"
+    },
+    {
+     "key": "term_zh",
+     "value": "光瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "表面有金属光泽、可产生虹彩效果的釉瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”，它在9世纪后十分流行"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "9 世纪后流行；与 9—11 世纪的「铭文器」并列为两种装饰风格",
+     "state": "inferred",
+     "basis": "来源在相邻句并列光瓷与铭文器，作为两种不同的装饰取向",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在9世纪到11世纪，用阿拉伯铭文进行装饰的陶器风格特征鲜明，史称“铭文器”（epigraphic ware）"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "器物类型（釉瓷品类）",
+     "state": "inferred",
+     "basis": "该词指一类陶瓷制品，不是材料或工艺名",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "8世纪，釉彩开始盛行，并延续了几个世纪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记光瓷这一品类，不记彩釉与铭文器；后者另段",
+     "state": "inferred",
+     "basis": "来源把光瓷、铭文器、彩釉分置不同段落",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他们继续生产光瓷，并引入一种被称为“彩釉”的新型釉料"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以光瓷说明伊斯兰陶器在釉面效果上的独立发展。",
+   "questions": "光瓷的金属釉配方，来源未述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-islamic-glass-ch04",
+   "title": "伊斯兰玻璃器",
+   "aliases": [
+    "宽底瓶"
+   ],
+   "description": "受罗马元素启发、以抽象图案与阿拉伯铭文装饰的伊斯兰玻璃器皿。本卡只记类型与装饰特征。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "玻璃器皿（代表器型为宽底瓶）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "其中代表器型是宽底瓶，瓶身呈圆形、瓶颈细长"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "伊斯兰手工艺人还精通玻璃和陶瓷器具制作"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "形制承罗马元素，装饰改用小型抽象图案与阿拉伯铭文组合，并施金彩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "大多数玻璃器皿受罗马元素的启发"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指伊斯兰玻璃器这一品类，不指某件藏品；来源未给年代序列",
+     "state": "inferred",
+     "basis": "来源只作品类与装饰特征的概述",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "然而其不同之处在于装饰，通常由小型抽象图案和阿拉伯铭文组合在一起"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记玻璃器，不记陶器与金属器；后两者另卡",
+     "state": "inferred",
+     "basis": "来源把玻璃、陶器、金属器分述为不同门类",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "伊斯兰手工艺人还精通玻璃和陶瓷器具制作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明伊斯兰工艺在继承罗马形制的同时另立装饰语汇。",
+   "questions": "玻璃器的吹制或模制工艺，来源未提。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-water-clock-ch04",
+   "title": "艾尔·加扎利水钟",
+   "aliases": [
+    "城堡时钟"
+   ],
+   "description": "《精巧机械装置知识》所记、可显示星象并自动奏乐的城堡水钟。本卡只记该书所述功能。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "水钟（城堡时钟，自动装置）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "水钟是最实用的装置之一，尤其是城堡时钟"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "evidence": [],
+     "scope": "S0105 只述功能与结构，未写铜、木等用料"
+    },
+    {
+     "key": "design_rationale",
+     "value": "除计时外显示十二宫与日月轨道，暗门每小时开合，五名乐师自动奏乐",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "它显示了十二宫、太阳及月亮的运行轨道"
+      },
+      {
+       "block": "S0105",
+       "quote": "当凸轮轴移动杠杆时，五个乐师自动会演奏音乐"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾尔·加扎利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "与其说艾尔·加扎利是工程师，不如说他是手工艺人"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指书中所述的那座城堡水钟，不指某件存世实物",
+     "state": "inferred",
+     "basis": "来源据《精巧机械装置知识》的记载叙述，未提存世件",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "艾尔·加扎利，水钟，《精巧机械装置知识》，1206 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记水钟功能，不记该书其他五类装置；书本身另卡",
+     "state": "inferred",
+     "basis": "来源把全书六类装置与水钟单列叙述",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "主要分为六大类水钟和蜡烛钟、饮水器和类似物品"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "designed_by",
+     "target": "person-al-jazari-ch04",
+     "scope": "12 世纪末—13 世纪初设计",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "与其说艾尔·加扎利是工程师，不如说他是手工艺人"
+      }
+     ]
+    }
+   ],
+   "significance": "来源以它说明伊斯兰自动装置在计时之外还承担星象显示与仪式性奏乐。",
+   "questions": "水钟的尺寸与复原情况，来源未给。"
+  }
+ ],
+ "mentions": []
+}

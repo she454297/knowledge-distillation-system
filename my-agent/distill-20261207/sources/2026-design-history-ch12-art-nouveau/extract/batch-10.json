@@ -1,0 +1,1108 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-ver-sacrum-ch12",
+   "title": "《圣春》（Ver Sacrum）",
+   "description": "分离派于1897至1903年出版的艺术杂志，试图推广分离派的理想和计划。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Ver Sacrum",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "“分离派”于1897至1903年出版的艺术杂志《圣春》（Ver Sacrum）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "艺术杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "“分离派”于1897至1903年出版的艺术杂志《圣春》（Ver Sacrum）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1897至1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "“分离派”于1897至1903年出版的艺术杂志《圣春》（Ver Sacrum）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "正文大部分是诗和散文，以一种浓重的衬线体予以排版，被从花到螺旋线以及方块组成的几何图案所包围",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "正文，大部分是诗和散文，以一种浓重的衬线体予以排版，尽管它们被从花到螺旋线以及方块组成的几何图案所包围（图12.26）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "试图推广“分离派”的理想和计划",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "《圣春》试图推广“分离派”的理想和计划"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、刊期与版面特色，不记各期目录",
+     "state": "inferred",
+     "basis": "来源另列供稿人",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "主要的“分离派”艺术家和设计师——克里姆特、奥布里兹、霍夫曼和穆萨"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳平面艺术的主要载体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-klimt-first-secession-poster-ch12",
+   "title": "克里姆特第一届分离派展览海报",
+   "description": "以特修斯与米诺陶罗斯之战隐喻分离派与老一代艺术家之争的海报。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报描绘了"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "古斯塔夫·克里姆特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报描绘了"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "描绘分离派艺术家与艺术家之家老一代艺术家之间像特修斯和米诺陶罗斯之间的战斗一样的斗争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "描绘了“分离派”艺术家与他们“艺术家之家”（Künstlerhaus）里的老一代艺术家之间所发生的像特修斯（Teseus）和米诺陶罗斯（Minotaur）之间的战斗一样的斗争"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记第一届分离派展览的该张海报",
+     "state": "inferred",
+     "basis": "来源只记该张海报",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述题材与构图，不记后期分离派海报",
+     "state": "inferred",
+     "basis": "来源另记构图",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "在上部正在搏斗的特修斯和底部的字母之间，是克里姆特所留下来的前所未有的大块白色空间"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明早期分离派海报的大块白色空间。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-rudolf-von-larisch-ch12",
+   "title": "鲁道夫·凡·拉里奇",
+   "description": "在应用艺术学校教授字体排印学和纹章学、提出正负空间理论的学者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Rudolf von Larisch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1856—1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "在应用艺术学校教授字体排印学和纹章学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他在应用艺术学校（School of Applied Arts）教授字体排印学和纹章学"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《艺术字体范例》；《装饰字体指导》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他将自己的理论出版在一个多卷本研究专著《艺术字体范例》（Beispiele künstlerischer Schrift）之中"
+      },
+      {
+       "block": "S0230",
+       "quote": "他1905年的手稿《装饰字体指导》（Unterricht in Ornamentaler Schrift）包含他学生的很多原创字母表样本"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述教学与著述，不记全部字体理论",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳装饰字母的理论来源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-larisch-positive-negative-space-ch12",
+   "title": "凡·拉里奇的正负空间理论",
+   "description": "来源所述使前景和背景图画价值相等、表现为字母稠密纹理区域的理论。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "凡·拉里奇想出一种正负空间的理论，使前景和背景的图画价值相等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "凡·拉里奇想出一种正负空间的理论，使前景和背景的图画价值相等"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "鲁道夫·凡·拉里奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "表现为字母所形成的稠密纹理区域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "因此表 现为字母所形成的稠密纹理区域"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显（彩图44）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述理论及其影响，不写成普遍字体学法则",
+     "state": "inferred",
+     "basis": "来源另记执教关系",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "霍夫曼和穆萨也曾在这里执教"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其解释维也纳装饰字母的视觉逻辑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-beispiele-kunstlerischer-schrift-ch12",
+   "title": "《艺术字体范例》",
+   "description": "凡·拉里奇出版其正负空间理论的多卷本研究专著。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Beispiele künstlerischer Schrift",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "《艺术字体范例》（Beispiele künstlerischer Schrift）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "多卷本研究专著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他将自己的理论出版在一个多卷本研究专著《艺术字体范例》（Beispiele künstlerischer Schrift）之中"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "第一卷面世于1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "第一卷面世于1900年"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "鲁道夫·凡·拉里奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他将自己的理论出版在一个多卷本研究专著《艺术字体范例》（Beispiele künstlerischer Schrift）之中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记书名、性质与首卷年份，不记各卷内容",
+     "state": "inferred",
+     "basis": "来源另记另一手稿",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他1905年的手稿《装饰字体指导》（Unterricht in Ornamentaler Schrift）包含他学生的很多原创字母表样本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为装饰字体理论的出版载体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-hungarian-folk-national-style-ch12",
+   "title": "匈牙利现代民族风格取向",
+   "description": "来源所述匈牙利把民间传统塑造成现代民族风格、而非完全新奇设计的方法。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "匈牙利工匠和设计师试图 把他们的民间传统塑造成一种现代民族风格而不是完全新奇的设计的方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "匈牙利工匠和设计师试图 把他们的民间传统塑造成一种现代民族风格而不是完全新奇的设计的方法"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "匈牙利在奥匈帝国中只有省的地位，将对新艺术的兴趣与蓬勃发展的国家认同感结合起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "匈牙利在奥匈帝国中只有省的地位，于是将它对一种新艺术的兴趣与蓬勃发展的国家认同感结合起来"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "维也纳分离派艺术家对艺术与手工艺运动中的民间或乡村方面不太感兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "在维也纳，“分离派”艺术家对于“艺术与手工艺运动”中的民间或乡村方面的内容不太感兴趣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述取向，不写成完整匈牙利设计史",
+     "state": "inferred",
+     "basis": "来源另记维也纳取向",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "相反，他们寻求发展一种受城市富有的中产阶级所喜欢的精致城市风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分匈牙利与维也纳的新艺术路径。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-godollo-colony-ch12",
+   "title": "葛德乐艺术家聚居地",
+   "description": "大约成立于1901年、受拉斯金与莫里斯及托尔斯泰启发的匈牙利艺术家聚居地。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "葛德乐（Gödöllő）艺术家聚居地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "一个位于离布达佩斯不远的葛德乐（Gödöllő）市，大约成立于1901年的艺术家聚居地"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "大约成立于1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "大约成立于1901年的艺术家聚居地"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "阿拉达·克洛索夫-克里奇、桑多·纳齐、伊斯特凡·麦德亚兹、艾德·塔罗兹凯－魏干德、马里斯卡·伍迪、里奥·贝尔芒特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "该聚居地的其他成员包括平面艺术家及设计师桑多·纳齐（Sándor Nagy, 1868—1950年）"
+      },
+      {
+       "block": "S0237",
+       "quote": "这里一名主要工匠是纺织工人里奥·贝尔芒特（Leo Belmonte, 1875—1956 年）"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "到1906年，编织工作室已经雇用了40到50名当地女孩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "到1906年，它已经雇用了40到50名当地女孩生产墙帷"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "挂毯、地毯、陶瓷、玻璃、金属制品、书籍装帧和工人公寓用的标准化家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "他们所生产出来的作品有挂毯、地毯、陶瓷、玻璃、金属制品、书籍装帧和工人公寓用的标准化家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述宗旨、规模与产品，不记全部成员作品",
+     "state": "inferred",
+     "basis": "来源只作宗旨说明",
+     "evidence": [
+      {
+       "block": "S0238",
+       "quote": "葛德乐的艺术家寻求雇佣手工艺人，将其作为一种创造融洽的精神社区的方式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为匈牙利民间传统与现代设计结合的机构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-aladar-korosfoi-kriesch-ch12",
+   "title": "阿拉达·克洛索夫-克里奇",
+   "description": "拉斯金和莫里斯最强有力的匈牙利追随者，葛德乐艺术家聚居地的创办人和领导者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Aladár Körösföi-Kriesch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "阿拉达·克洛索夫-克里奇（Aladár Körösföi-Kriesch, 1863—1920年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1863—1920年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "阿拉达·克洛索夫-克里奇（Aladár Körösföi-Kriesch, 1863—1920年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；葛德乐艺术家聚居地创办人和领导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "拉斯金和莫里斯最强有力的追随者是艺术家阿拉达·克洛索夫-克里奇（Aladár Körösföi-Kriesch, 1863—1920年）"
+      },
+      {
+       "block": "S0237",
+       "quote": "艺术家聚居地创办人和领导者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创办并领导葛德乐艺术家聚居地；以匈牙利民间艺术为基础创造公共生活方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0237",
+       "quote": "艺术家聚居地创办人和领导者"
+      },
+      {
+       "block": "S0239",
+       "quote": "克洛索夫－克里奇和其他的葛德乐艺术家以他们对匈牙利民间艺术的热爱为基础努力创造一种公共生活方式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述办聚居地与主张，不记全部绘画作品",
+     "state": "inferred",
+     "basis": "来源另记聚居地衰落",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "由于克洛索夫-克里奇的去世"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为匈牙利艺术与手工艺运动的核心人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-magyar-nep-muveszete-ch12",
+   "title": "《匈牙利人民艺术》",
+   "description": "葛德乐艺术家为其绘制图画、由丹索·马拉亚编辑的五卷本民间艺术学术作品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "A magyar nép művészete",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "《匈牙利人民艺术》（A magyar nép művészete）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "五卷本学术作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "该书是一部五卷本学术作品"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未给刊行年",
+     "state": "not_found",
+     "scope": "来源本段只记卷数、编者与内容",
+     "evidence": []
+    },
+    {
+     "key": "authors_editors",
+     "value": "编辑及主要写作人是艺术作家丹索·马拉亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "编辑及主要写作人是艺术作家丹索·马拉亚（Dezső Malonyay）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "民间服装、刺绣及木刻用图案、家具设计和关于乡村建筑的广泛信息",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "内容包括民间服装、刺绣及木刻用图案、家具设计和关于乡村建筑的广泛信息"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记书名、性质与内容，不记各卷细目",
+     "state": "inferred",
+     "basis": "来源另记绘图关系",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "葛德乐艺术家为《匈牙利人民艺术》（A magyar nép művészete）绘制了很多图画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为葛德乐民间传统研究的文本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-zsolnay-ceramics-ch12",
+   "title": "乔纳伊陶瓷公司",
+   "description": "1853年由米克洛斯·乔纳伊创办、生产现代陶瓷器物并以伊红釉著称的匈牙利公司。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "乔纳伊陶瓷公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "米克洛斯·乔纳伊（Miklós Zsolnay, 1800—1880年）1853年创办的乔纳伊陶瓷公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1853年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "米克洛斯·乔纳伊（Miklós Zsolnay, 1800—1880年）1853年创办的乔纳伊陶瓷公司"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "米克洛斯·乔纳伊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "米克洛斯·乔纳伊（Miklós Zsolnay, 1800—1880年）1853年创办的乔纳伊陶瓷公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "从建筑嵌板和瓷砖到花瓶、碗、盘子和更适应于国际市场的茶托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "生产了一系列现代陶瓷器物，从建筑嵌板和瓷砖到花瓶、碗、盘子和更适应于国际市场的茶托"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述创办与产品，不记全部国际合作",
+     "state": "inferred",
+     "basis": "来源另记合作",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "公司还与著名的匈牙利艺术家约瑟夫·里坡－罗奈（Jószef Rippl-Rónai, 1861—1927年）合作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为匈牙利新艺术陶瓷的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "context",
+   "id": "work-zsolnay-eosin-ceramics-ch12",
+   "title": "乔纳伊伊红釉陶瓷器物",
+   "description": "以明显对比颜色和伊红虹彩釉为特色的乔纳伊公司现代陶瓷器物。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "陶瓷器物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "生产了一系列现代陶瓷器物"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "茱莉亚·乔纳伊；约瑟夫·里坡－罗奈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "为公司设计了很多图案的公司创办人的女儿茱莉亚·乔纳伊"
+      },
+      {
+       "block": "S0240",
+       "quote": "公司还与著名的匈牙利艺术家约瑟夫·里坡－罗奈（Jószef Rippl-Rónai, 1861—1927年）合作"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "被称作“伊红”（eosin）的丰富虹彩釉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "被称作“伊红”（eosin）的丰富虹彩釉"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记乔纳伊公司生产的该类现代陶瓷器物",
+     "state": "inferred",
+     "basis": "来源只记该类产品",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "生产了一系列现代陶瓷器物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该类器物的材料与设计者，不记全部器型",
+     "state": "inferred",
+     "basis": "来源另记博览会",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "在1878年的巴黎博览会上获得巨大成功之后"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为匈牙利新艺术陶瓷的材料特色。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-julia-zsolnay-ch12",
+   "title": "茱莉亚·乔纳伊",
+   "description": "乔纳伊公司创办人的女儿，为公司设计很多图案并以兰花图案设计咖啡及茶器具。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Júlia Zsolnay",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "茱莉亚·乔纳伊（Júlia Zsolnay, 1856—1950年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1856—1950年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "茱莉亚·乔纳伊（Júlia Zsolnay, 1856—1950年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "为乔纳伊陶瓷公司设计图案的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "为公司设计了很多图案的公司创办人的女儿茱莉亚·乔纳伊"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "用兰花图案设计的一套咖啡及茶的器具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "用兰花图案设计了一套咖啡及茶的器具（图12.27）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述图案设计，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另记其丈夫",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "她的丈夫泰德·斯库斯基（Tide Sikorski, 1852—1940年）是为乔纳伊公司工作的人中最著名的 艺术家之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为乔纳伊公司图案设计的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "technique_name",
+   "role": "context",
+   "id": "term-eosin-glaze-ch12",
+   "title": "伊红（eosin）釉",
+   "description": "乔纳伊公司瓷器所用的丰富虹彩釉。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "eosin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "被称作“伊红”（eosin）的丰富虹彩釉"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "伊红",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "被称作“伊红”（eosin）的丰富虹彩釉"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "丰富的虹彩釉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "被称作“伊红”（eosin）的丰富虹彩釉"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "乔纳伊公司的瓷器以明显的对比颜色和伊红釉为特色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "公司的瓷器以明显的对比颜色和被称作“伊红”（eosin）的丰富虹彩釉为特色"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "工艺名",
+     "state": "inferred",
+     "basis": "来源以釉色命名",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "被称作“伊红”（eosin）的丰富虹彩釉"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述釉名与特色，不记全部陶瓷釉料",
+     "state": "inferred",
+     "basis": "来源另记客户",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "乔纳伊陶瓷公司继续为国际客户包括维也纳罗斯柴尔德家族（Viennese Rothschild family）生产瓷器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为乔纳伊瓷器的辨识特征。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-godollo-folk-art-interest-ch12",
+   "title": "葛德乐对民间传统的探索与宣传",
+   "description": "来源所述葛德乐聚居地不同于英国同类组织之处在于探索与宣传民间传统。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "葛德乐聚居地和它在英国同类组织的一个不同之处是其成员对于探索和宣传民间传统的兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "葛德乐聚居地和它在英国同类组织的一个不同之处是其成员对于探索和宣传民间传统的兴趣"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "为《匈牙利人民艺术》绘制了很多图画；把民间材料运用到巨大壁画、彩绘玻璃、挂毯和建筑中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "葛德乐艺术家为《匈牙利人民艺术》（A magyar nép művészete）绘制了很多图画"
+      },
+      {
+       "block": "S0239",
+       "quote": "他们还把这些材料运用到自己的作品中，以巨大壁画、彩绘玻璃、挂毯 和建筑为特色"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "塔罗兹凯－魏甘德在一次适用于工人阶级家庭的家具竞赛中获得了头奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "塔罗兹凯－魏甘德在一次适用于工人阶级家庭的家具竞赛中获得了头奖"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述民间传统取向，不写成全部葛德乐活动",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0239",
+       "quote": "他们想要融合艺术与生活的意图与当时欧洲其他艺术团体的想法相似"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分匈牙利聚居地与英国艺术与手工艺组织。",
+   "questions": ""
+  }
+ ]
+}

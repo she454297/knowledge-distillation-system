@@ -1,0 +1,2108 @@
+{
+ "doc_id": "2026-design-history-ch08-industrial-revolution",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-sevres-ch08",
+   "title": "塞佛尔陶瓷工厂",
+   "description": "1753年路易十五收归所有的法国皇家陶瓷工厂。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "塞佛尔（Sèvres）陶瓷工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "距凡尔赛不远的塞佛尔（Sèvres）陶瓷工厂是法国产业的支柱之一。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1753年路易十五收为己有",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "1753年，路易十五将其收为己有，这家工厂也成为最后一家皇家制造工厂。"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "皇家制造工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "这家工厂也成为最后一家皇家制造工厂。"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "德累斯顿细瓷器复制品、人物雕塑、西餐具、花瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "最初生产德累斯顿细瓷器（Dresden china）的复制品。"
+      },
+      {
+       "block": "S0241",
+       "quote": "许多塞佛尔的作品是小型丘比特陶瓷雕塑、牧羊女、宁芙仙女或异域奇鸟。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其归属与产品，不记全部器物",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "塞佛尔作为欧洲龙头瓷器厂的领先地位很大程度上要归功于路易十五的情人蓬巴杜侯爵夫人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "subject",
+   "id": "person-pompadour-ch08",
+   "title": "蓬巴杜侯爵夫人",
+   "description": "塞佛尔工厂的赞助人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mme. de Pompadour",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "蓬巴杜侯爵夫人（Mme. de Pompadour）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "赞助人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "她是这家工厂的赞助人。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "促成法国重要艺术家加入塞佛尔工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "通过她的关系，一些法国举足轻重的艺术家，如洛可可派画师弗朗索瓦·布歇（François Boucher, 1703—1770 年）和 1757 年至 1766 年间的雕塑指导师艾蒂安－莫里斯·法尔科内"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其对塞佛尔的赞助，不记其全部活动",
+     "state": "inferred",
+     "basis": "来源只作此评",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "塞佛尔作为欧洲龙头瓷器厂的领先地位很大程度上要归功于路易十五的情人蓬巴杜侯爵夫人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-boucher-ch08",
+   "title": "弗朗索瓦·布歇",
+   "description": "受邀加入塞佛尔工厂的洛可可派画师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "François Boucher",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "弗朗索瓦·布歇（François Boucher, 1703—1770 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "洛可可派画师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "如洛可可派画师弗朗索瓦·布歇"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "受邀加入塞佛尔工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "通过她的关系，一些法国举足轻重的艺术家，如洛可可派画师弗朗索瓦·布歇（François Boucher, 1703—1770 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1703—1770年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "（François Boucher, 1703—1770 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其与塞佛尔的关系，不记其全部画作",
+     "state": "inferred",
+     "basis": "来源只作列举",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "一些法国举足轻重的艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-falconet-ch08",
+   "title": "艾蒂安－莫里斯·法尔科内",
+   "description": "1757至1766年间塞佛尔工厂的雕塑指导师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Étienne-Maurice Falconet",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "艾蒂安－莫里斯·法尔科内（Étienne-Maurice Falconet, 1716—1791 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕塑指导师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "1757 年至 1766 年间的雕塑指导师艾蒂安－莫里斯·法尔科内"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1716—1791年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "（Étienne-Maurice Falconet, 1716—1791 年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1757至1766年间任塞佛尔雕塑指导师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "1757 年至 1766 年间的雕塑指导师艾蒂安－莫里斯·法尔科内"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其塞佛尔职务，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作此述",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "都曾受邀加入这家企业。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-french-rococo-furniture-ch08",
+   "title": "法国洛可可家具",
+   "description": "路易十五时期华丽装饰技艺的家具风格。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "路易十五时期的家具是法国洛可可风格的典型。"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "路易十五时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "路易十五时期的家具是法国洛可可风格的典型。"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "展示世间绝无仅有的华丽装饰技艺；选用郁金香、柠檬木和紫罗兰等异域材料，将珍珠母和象牙应用于镶嵌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0242",
+       "quote": "它们展示了世间绝无仅有的华丽装饰技艺（图8.14）。"
+      },
+      {
+       "block": "S0242",
+       "quote": "工匠们选用郁金香、柠檬木和紫罗兰等异域材料，并将珍珠母和象牙应用于镶嵌。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记材料与装饰，不记全部器类",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "图案设计体现了各种奇思妙想，古怪的动物和外域植物占据了装饰表面。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-neoclassicism-france-ch08",
+   "title": "新古典主义取代洛可可",
+   "description": "路易十五末期法国风格由洛可可转向新古典主义。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "风格转变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "洛可可风格逐渐被新古典主义风格所取代"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "路易十五统治末期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "到了路易十五统治末期，洛可可风格逐渐被新古典主义风格所取代"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "一部分受赫库兰尼姆和庞贝古城发掘影响，另一部分是法国启蒙运动中伏尔泰、狄德罗等提倡的理性和淳朴思想",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "其原因一部分是受赫库兰尼姆（Herculaneum）和庞贝（Pompeii）古城发掘的影响，另一部分 是法国启蒙运动中伏尔泰（Voltaire）、德尼·狄德罗（Denis Diderot）等哲学家所提倡的理性和淳朴思想的影响。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所列原因，不记全部社会背景",
+     "state": "inferred",
+     "basis": "来源只作对照",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "图案设计体现了各种奇思妙想"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "洛可可风格逐渐被新古典主义风格所取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "到了路易十五统治末期，洛可可风格逐渐被新古典主义风格所取代"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-weisweiler-ch08",
+   "title": "亚当·维斯维勒",
+   "description": "法国路易十六时期知名细木工匠。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adam Weisweiler",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "亚当·维斯维勒（Adam Weisweiler, 1744—1820年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "细木工匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "亚当·维斯维勒（Adam Weisweiler, 1744—1820年）是法国路易十六时期的知名细木工匠"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在作品中使用精致的贴面板和涂漆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "维斯维勒在自己的作品中使用了精致的贴面板和涂漆。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1744—1820年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "（Adam Weisweiler, 1744—1820年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其工艺取向，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "与奢华的洛可可风格相比，他的家具设计理念更看重强烈的铰接形式而非装饰元素。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-french-industrial-exhibition-ch08",
+   "title": "1798年法国工业博览会",
+   "description": "法国1798年举办的第一届官方工业博览会。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "工业博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "并于1798年举办了第一届官方工业博览会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1798年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "并于1798年举办了第一届官方工业博览会"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "法国大革命期间工业实力迅速恢复后举办，并设计建造工业圣殿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "尽管法国工业在大革命时期受到冲击，但是其工业实力得以迅速恢复，并于1798年举办了第一届官方工业博览会，还为此设计建造了一座“工业圣殿”（Temple of Industry）。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "设置设计和工艺的评审团奖项，为随后一系列国家会展树立典范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "此次博览会设置了设计和工艺的评审团奖项，为随后一系列的国家会展树立了典范。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该届博览会，不记后续各届",
+     "state": "inferred",
+     "basis": "来源只作对照",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "1849年，法国放弃了将博览会规模扩大到世界规模的建议"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-cugnot-ch08",
+   "title": "尼古拉斯·约瑟夫·古诺",
+   "description": "制造被认为是第一辆真正机动车的法国军事工程师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nicolas-Joseph Cugnot",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot, 1725—1804 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "法国军事工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot, 1725—1804 年）是一位法国军事工程师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1769和1770年设计制造两台用于牵引火炮的蒸汽牵引机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "古诺在 1769 年和 1770 年设计制造的两台用于牵引火炮的蒸汽牵引机内含纽克曼和瓦特独立设计的双缸蒸汽机。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1725—1804年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "（Nicolas-Joseph Cugnot, 1725—1804 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其蒸汽牵引机，不记其全部工程",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "尽管其缺点不少，古诺的三轮车还是展现了使用蒸汽驱动交通工具的可行性。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-cugnot-tricycle-ch08",
+   "title": "古诺蒸汽三轮车",
+   "description": "被认为第一辆真正机动车的蒸汽三轮车。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "蒸汽三轮车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "他制造了被认为是第一辆真正机动车的蒸汽三轮车（图 8.15）。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "尼古拉斯·约瑟夫·古诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "他制造了被认为是第一辆真正机动车的蒸汽三轮车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1769和1770年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "古诺在 1769 年和 1770 年设计制造的两台用于牵引火炮的蒸汽牵引机"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "炮架置于三轮车上，单独的前轮可用于控制转向和驾驶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "炮架置于三轮车上，单独的前轮可以用来控制转向和驾驶功能。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0249 只述结构与动力，未写车身材质",
+     "evidence": [],
+     "scope": "S0249 只述结构与动力，未写车身材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指古诺的蒸汽三轮车这一类，不指单台",
+     "state": "inferred",
+     "basis": "来源作类别叙述",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "他制造了被认为是第一辆真正机动车的蒸汽三轮车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记动力与转向，不记全部机械构造",
+     "state": "inferred",
+     "basis": "来源只作简述",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "内含纽克曼和瓦特独立设计的双缸蒸汽机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-seguin-ch08",
+   "title": "马克·赛甘",
+   "description": "发明悬索桥并设计更高效锅炉的工程师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marc Seguin Sr.",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "马克·赛甘（Marc Seguin Sr., 1786—1875年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "另一位发明了悬索桥的工程师马克·赛甘"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计比英国人效率更高的锅炉；1824至1833年与兄弟建造法国第一条铁路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "设计了一 种比英国人用在火车头上效率更高的锅炉。"
+      },
+      {
+       "block": "S0250",
+       "quote": "赛甘和其兄弟卡米尔（Camille）在1824年到1833年间共同负责建造了从圣埃蒂安（Saint-Étienne）到里昂（Lyon）的法国第一条铁路。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1786—1875年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "（Marc Seguin Sr., 1786—1875年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其锅炉与铁路，不记全部工程",
+     "state": "inferred",
+     "basis": "来源只作衔接",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "乔治·史蒂芬孙将其用到了自己的“火箭号”火车头上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-luce-ch08",
+   "title": "路易斯·勒内·吕斯",
+   "description": "研究皇家罗马体铅字的皇家凸模雕刻工。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis René Luce",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "路易斯·勒内·吕斯（Louis René Luce, 1695—1774年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "皇家凸模雕刻工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "三名研究菲利普·格朗让的皇家罗马体铅字的皇家凸模雕刻工中，路易斯·勒内·吕斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "引入法国第一种长体罗马铅字；1771年将字体和装饰记录成《论新式排版》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "另外据说他引入了法国第一种长体罗马铅字。"
+      },
+      {
+       "block": "S0256",
+       "quote": "1771年，他将这些资料作为字体和装饰设计师的成就记录成册，命名为《论新式排版》"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1695—1774年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "（Louis René Luce, 1695—1774年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体与装饰，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作风格描述",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他的设计简单而精致，字形修长而有张力，迅速流行于诗歌排版中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-types-poetiques-ch08",
+   "title": "诗歌体",
+   "description": "吕斯设计的修长张力字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Types Poétiques",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "并在法国得名“诗歌体”（Types Poétiques）。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "并在法国得名“诗歌体”（Types Poétiques）。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯·勒内·吕斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他的字体设计相比格朗让的皇家罗马字体更为细长"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "设计简单精致，字形修长而有张力，流行于诗歌排版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他的设计简单而精致，字形修长而有张力，迅速流行于诗歌排版中"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0256 只述字体风格，未写字模材质",
+     "evidence": [],
+     "scope": "S0256 只述字体风格，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指诗歌体这一字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "并在法国得名“诗歌体”（Types Poétiques）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记风格与得名，不记各字号",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他的字体设计相比格朗让的皇家罗马字体更为细长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-fournier-ch08",
+   "title": "皮埃尔·西蒙·富尼尔·勒·热纳",
+   "description": "发明洛可可装饰字体并统一字号标准的排版设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pierre Simon Fournier le Jeune",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune, 1712—1768 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "排版设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "生于一个排版设计师家庭"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "发明洛可可风格装饰性字体；统一字号大小标准；1764年出版《排版指南》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "他不仅发明了一系列洛可可风格的装饰性字体，还前瞻性地统一了字号的大小标准"
+      },
+      {
+       "block": "S0259",
+       "quote": "其巅峰代表作是1764年出版的《排版指南》（Manuel Typographique，图8.16）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1712—1768年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "（Pierre Simon Fournier le Jeune, 1712—1768 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体与字号标准，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作补述",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "作为一名装饰设计师，他的作品常用于做精细的花边，尤其是用在扉页的设计上。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "manual",
+   "role": "subject",
+   "id": "publication-manuel-typographique-fournier-ch08",
+   "title": "《排版指南》（富尼尔）",
+   "description": "富尼尔1764年出版的排版著作。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Manuel Typographique",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1764年出版的《排版指南》（Manuel Typographique，图8.16）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "排版著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "其巅峰代表作是1764年出版的《排版指南》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1764年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "1764年出版的《排版指南》（Manuel Typographique，图8.16）"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "皮埃尔·西蒙·富尼尔·勒·热纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "其巅峰代表作是1764年出版的《排版指南》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其出版与地位，不记各卷内容",
+     "state": "inferred",
+     "basis": "来源只作书目说明",
+     "evidence": [
+      {
+       "block": "S0259",
+       "quote": "原本是一套四本，然而作者只完成了前两本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "family",
+   "sub_type": "family_firm",
+   "role": "subject",
+   "id": "family-didot-ch08",
+   "title": "迪多家族",
+   "description": "对法国排版和图书设计施加深远影响的印刷家族。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "family_name",
+     "value": "迪多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "迪多家族的字体和书籍设计与富尼尔·勒·热纳的洛可可风格倾向相反。"
+      }
+     ]
+    },
+    {
+     "key": "lineage_basis",
+     "value": "弗朗西斯·迪多1713年建立巴黎印刷和图书销售生意",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "该家族在弗朗西斯·迪多（François Didot, 1689—1757年）1713年建立巴黎印刷和图书销售生意后"
+      }
+     ]
+    },
+    {
+     "key": "members",
+     "value": "弗朗西斯·迪多、弗朗西斯·安布鲁瓦兹、皮埃尔·莱内、费明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "其子弗朗西斯·安布鲁瓦兹（François-Ambroise, 1730—1804年）也取得了一系列成就。"
+      },
+      {
+       "block": "S0264",
+       "quote": "弗朗西斯·安布罗西有两个儿子。一个儿子皮埃尔·莱内"
+      },
+      {
+       "block": "S0268",
+       "quote": "接管其父铸字厂的费明在印刷业中更为活跃。"
+      }
+     ]
+    },
+    {
+     "key": "notable_works",
+     "value": "引入光滑编织纸张；改良版式测量与点制系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "他为法国印刷业引入了一种光滑的编织纸张"
+      },
+      {
+       "block": "S0263",
+       "quote": "他还改良了富尼尔·勒·热纳的版式测量系统和点制系统（point system）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述家族成员与贡献，不记全部谱系",
+     "state": "inferred",
+     "basis": "来源只作影响",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "点制系统最终被世界各地的铸字工人所采用并进一步完善。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-point-system-ch08",
+   "title": "点制系统",
+   "description": "用点测量确认字体的系统。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "point system",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "点制系统（point system）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "点制系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "点制系统（point system）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "改良自富尼尔的版式测量系统，用点来测量确认字体而非用传统大小区分字号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "他还改良了富尼尔·勒·热纳的版式测量系统和点制系统（point system），这样就可以用点来测量确认字体，而非用传统上的“大、小”（petit-romain，小罗马体；gros-romain，大罗马体）来区分字号。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本条指迪多改良的点制系统，不推及其他度量体系",
+     "state": "inferred",
+     "basis": "来源特指此系统",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "点制系统最终被世界各地的铸字工人所采用并进一步完善。"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "点制系统（point system）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记测量功能，不记具体点数",
+     "state": "inferred",
+     "basis": "来源未给点数",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "点制系统最终被世界各地的铸字工人所采用并进一步完善。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-braille-ch08",
+   "title": "路易斯·布莱叶",
+   "description": "1824年发明盲人文字系统的国立盲童学校学生。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis Braille",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "路易斯·布莱叶（Louis Braille, 1809—1852年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "盲人文字系统发明者",
+     "state": "inferred",
+     "basis": "来源述其发明",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "路易斯·布莱叶（Louis Braille, 1809—1852年）在1824年就读于国立盲童学校时发明了这套体系。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1824年发明盲人文字系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "路易斯·布莱叶（Louis Braille, 1809—1852年）在1824年就读于国立盲童学校时发明了这套体系。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1809—1852年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "（Louis Braille, 1809—1852年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其文字系统，不记其生平",
+     "state": "inferred",
+     "basis": "来源只作传播补述",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "面向 英语读者的通用布莱叶文直到1932年才开始使用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-braille-ch08",
+   "title": "布莱叶文",
+   "description": "由一到六个点构成的盲人文字系统。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "盲人文字系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "布莱叶发明的一套被普遍采用的盲人文字系统也是法国对于读写方面所做出的重要贡献。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯·布莱叶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "在1824年就读于国立盲童学校时发明了这套体系。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1824年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "在1824年就读于国立盲童学校时发明了这套体系。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "包含63个字符，每一字符由一到六个点构成，凸起点印制在纸张横线上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "这一文字系统包含了63个字符，每一字符由一到六个点来构成。"
+      },
+      {
+       "block": "S0269",
+       "quote": "这些凸起点印制在纸张横线上，并依靠手指在布莱叶文本上的滑动触摸来阅读文字（图8.17）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0269 只述字符结构，未写纸张之外的材质",
+     "evidence": [],
+     "scope": "S0269 只述字符结构，未写纸张之外的材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指布莱叶文字系统，不指某本图书",
+     "state": "inferred",
+     "basis": "来源作系统叙述",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "一套被普遍采用的盲人文字系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记字符结构与阅读方式，不记全部语言版本",
+     "state": "inferred",
+     "basis": "来源只作补述",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "而布莱叶文发展到今天已经兼容了英法双语之外的很多语言。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "subject",
+   "id": "culture-biedermeier-ch08",
+   "title": "比德迈厄风格",
+   "description": "1815至1848年间本土家具风格，体现日耳曼节制克己品格。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "在面向中产阶级的家具中有一种比德迈厄风格"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1815年至1848年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "这种风格多见于1815年至1848年间生产的本土家具。"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "第一阶段1815至1830式样最为朴素，第二阶段1830至1848装饰性元素更丰富；体现日耳曼民族节制克己的品格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "1815年至1830年第一阶段生产的式样最为朴素；1830年至1848年第二阶段的式样设计中装饰性元素则更为丰富。"
+      },
+      {
+       "block": "S0273",
+       "quote": "它体现了日耳曼民族节制克己的品格。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记阶段与品格，不记全部器类",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "虽然第一阶段的朴素还是让人想起了希腊家具结构的精干，但并未受到希腊装饰的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-danhauser-ch08",
+   "title": "丹豪瑟家具厂",
+   "description": "维也纳产量最高的比德迈厄家具制造商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "丹豪瑟家具厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "约瑟夫·丹豪瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "约瑟夫·丹豪瑟（Joseph Danhauser, 1780—1829年）是厂主。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "维也纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "衣柜、书架、柜台、书桌、沙发、扶手椅、脚凳、镜子、台球桌、床、摇篮和枝形吊灯等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "丹豪瑟工厂生产的家具种类很多，如衣柜、书架、柜台、书桌、床头柜、沙发、扶手椅、无扶手单人椅、残疾人专用椅、脚凳、镜子、台球桌、床、摇篮和枝形吊灯等。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其家具生产线与设计图稿，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只给图稿数",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "其非凡的多样性体现于现存的2500余张设计图稿中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-danhauser-ch08",
+   "title": "约瑟夫·丹豪瑟",
+   "description": "19世纪早期移民维也纳的德国雕塑家和家具工匠，丹豪瑟家具厂厂主。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Danhauser",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "约瑟夫·丹豪瑟（Joseph Danhauser, 1780—1829年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕塑家；家具工匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "他是19世纪早期移民维也纳的德国雕塑家和家具工匠。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计一条完整的、具有独特视觉风格的家具生产线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "丹豪瑟设计了一条完整的、具有独特视觉风格的家具生产线"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1780—1829年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "（Joseph Danhauser, 1780—1829年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其生产线，不记其全部设计",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "他的工厂仅生产自己设计的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-walbaum-ch08",
+   "title": "瓦尔鲍姆字体",
+   "description": "19世纪德国主流字体之一，借鉴古典主义。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Walbaum",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "略早的瓦尔鲍姆（Walbaum）字体设计跟比德迈厄风格一样都借鉴了古典主义"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "该字体可能是19世纪德国的主流字体。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "贾斯特斯·埃里希·瓦尔鲍姆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "它是铸字工贾斯特斯·埃里希·瓦尔鲍姆（Justus Erich Walbaum, 1768—1837年）设计的"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "1803年左右受迪多和博多尼影响的罗马体；1828年前投产的德文尖角体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "一是1803年左右受迪多和博多尼字体影响而创造的罗马体；二是1828年前投产的德文尖角体。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0276 只述字体风格与版本，未写字模材质",
+     "evidence": [],
+     "scope": "S0276 只述字体风格与版本，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指瓦尔鲍姆字体这一类，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "略早的瓦尔鲍姆（Walbaum）字体设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记版本与风格，不记各字号",
+     "state": "inferred",
+     "basis": "来源只作风格描述",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "瓦尔鲍姆罗马体是一种庄重的字体，其粗细笔画间差异分明且曲线转笔平缓。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-bodoni-ch08",
+   "title": "贾巴蒂斯塔·博多尼",
+   "description": "18世纪意大利最著名印刷匠，发展出摒除装饰的简明设计风格。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giambattista Bodoni",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "贾巴蒂斯塔·博多尼（Giambattista Bodoni, 1740—1813年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "18世纪意大利最著名的印刷匠贾巴蒂斯塔·博多尼"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计约300种字体；1790年左右以名字命名的罗马字体；1818年出版《排版指南》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "博多尼设计了约300种字体，其中最出名的是1790年左右以其名字命名的罗马字体。"
+      },
+      {
+       "block": "S0280",
+       "quote": "博多尼的遗孀和员工在其去世后于1818年将其遗作以两卷本形式出版，命名为《排版指南》（图8.18）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1740—1813年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "（Giambattista Bodoni, 1740—1813年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体与印刷风格，不记全部委托",
+     "state": "inferred",
+     "basis": "来源只作风格定位",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "博多尼当时对洛可可式传统风格持反对态度，并且发展出了一种摒除所有装饰元素、布局简明的设计风格。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-bodoni-ch08",
+   "title": "博多尼字体",
+   "description": "1790年左右以博多尼名字命名的罗马字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Bodoni",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "其中最出名的是1790年左右以其名字命名的罗马字体。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "1790年左右以其名字命名的罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "贾巴蒂斯塔·博多尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "博多尼设计了约300种字体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1790年左右",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "其中最出名的是1790年左右以其名字命名的罗马字体。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "采用极为明显的粗细笔画反差，衬线细如发丝；压缩字体呈现立体感，拉伸字母上下行部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "跟随 巴斯克维尔的脚步，他也在字体中采用了极为明显的粗细笔画反差设计，较细的笔画形如字体的衬线细如发丝。"
+      },
+      {
+       "block": "S0280",
+       "quote": "他还压缩字体以呈现出一种立体感，并且拉伸了字母的上下行部分"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0280 只述字体形态，未写字模材质",
+     "evidence": [],
+     "scope": "S0280 只述字体形态，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指博多尼罗马字体这一类，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "1790年左右以其名字命名的罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记形态特征，不记各字号",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "以博多尼命名的字体预示着现代字体发展的新纪元。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-peter-the-great-ch08",
+   "title": "彼得大帝",
+   "description": "1689年开始统治俄罗斯、推动国家工业化的沙皇。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Peter the Great",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "彼得大帝（Peter the Great, 1672—1725年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "俄罗斯沙皇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "1689年彼得大帝（Peter the Great, 1672—1725年）开始了对俄罗斯的统治"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1697年游历西欧学习造船；发展冶金工业建立军工厂；1700年引入简化国民字母表；1703年创办《新闻》报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "1697年游历西欧期间，他熟悉了更为先进的西欧国家情况。"
+      },
+      {
+       "block": "S0285",
+       "quote": "为了供应军备，他集中力量发展冶金工业。"
+      },
+      {
+       "block": "S0293",
+       "quote": "1700年，彼得大帝引入一种简化的“国民字母表”替代古教会斯拉夫语的早期宗教文字"
+      },
+      {
+       "block": "S0294",
+       "quote": "彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸《新闻》（Vedomosti）。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1672—1725年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0284",
+       "quote": "（Peter the Great, 1672—1725年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其工业化与出版举措，不记全部军政",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0295",
+       "quote": "他在第一个目标上相当成功，而对于第二个目标，尽管他试图将政府控制的制造业逐渐还给私人企业，但这在他逝世之前并无太大进展。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

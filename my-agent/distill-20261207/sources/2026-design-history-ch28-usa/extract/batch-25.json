@@ -1,0 +1,641 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-25",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-cranbrook-academy-ch28",
+   "title": "克兰布鲁克学院",
+   "description": "1932年创办于密歇根布卢姆菲尔德山，植根艺术与工艺美术运动及斯堪的纳维亚民族浪漫主义。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克兰布鲁克学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "Hills）创办的克兰布鲁克学院，植根于艺术和工艺美术运动和斯堪的纳维亚民族浪漫主义的理念"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1932年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "1932年在密歇根布卢姆菲尔德山(Bloomfield"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "密歇根布卢姆菲尔德山（Bloomfield Hills）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "1932年在密歇根布卢姆菲尔德山(Bloomfield"
+      },
+      {
+       "block": "S0321",
+       "quote": "Hills）创办的克兰布鲁克学院"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "埃利尔·沙里宁（首任院长）；乔治·布斯（提供土地和资金）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "克兰布鲁克学院的第一任院长是芬兰建筑师埃利尔·沙里宁（Eliel Saarinen, 1873—1950）"
+      },
+      {
+       "block": "S0321",
+       "quote": "他为克兰布鲁克学院提供了土地和资金"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "设克兰布鲁克艺术学院、金斯伍德女子学院、克兰布鲁克男子学院、博物馆和图书馆；设编织、陶瓷、雕塑、银与金属工作车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "除了克兰布鲁克艺术学院、金斯伍德女子学院和克兰布鲁克男子学院以外，还有克兰布鲁克的博物馆和图书馆"
+      },
+      {
+       "block": "S0322",
+       "quote": "沙里宁从斯堪的纳维亚聘请了一些教师担任克兰布鲁克工作车间的领导"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其招生规模",
+     "state": "not_found",
+     "scope": "招生规模未见于本章",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "Hills）创办的克兰布鲁克学院"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国把艺术、手工艺与建筑合校的理想主义实验。",
+   "questions": "招生规模需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-eliel-saarinen-ch28",
+   "title": "埃利尔·沙里宁（Eliel Saarinen）",
+   "description": "芬兰建筑师，1923年赴美在密歇根大学教授建筑，克兰布鲁克学院首任院长并设计其教学区建筑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eliel Saarinen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "芬兰建筑师埃利尔·沙里宁（Eliel Saarinen, 1873—1950）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "芬兰建筑师；克兰布鲁克学院首任院长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "克兰布鲁克学院的第一任院长是芬兰建筑师埃利尔·沙里宁"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计克兰布鲁克学院教学区许多建筑；为院长住宅设计定制家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "沙里宁也设计了许多克兰布鲁克学院教学区的建筑"
+      },
+      {
+       "block": "S0322",
+       "quote": "沙里宁为院长住宅设计了定制家具"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "1923年来到美国，在密歇根大学教授建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "他1923年来到美国，在密歇根大学教授建筑"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1950",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "芬兰建筑师埃利尔·沙里宁（Eliel Saarinen, 1873—1950）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其芬兰时期建筑作品",
+     "state": "not_found",
+     "scope": "芬兰时期作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "他长期想建立一所建筑教育学院"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把斯堪的纳维亚民族浪漫主义带入美国设计教育。",
+   "questions": "芬兰时期作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-george-booth-ch28",
+   "title": "乔治·布斯",
+   "description": "底特律报纸出版商、艺术与手工艺的迷恋者，为克兰布鲁克学院提供土地和资金。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "乔治·布斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "沙里宁找到了搭档乔治·布斯"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "底特律报纸出版商；艺术与手工艺的迷恋者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "他是一名底特律的报纸出版商，也是艺术与手工艺的迷恋者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为克兰布鲁克学院提供土地和资金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "他为克兰布鲁克学院提供了土地和资金"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与报纸名称",
+     "state": "not_found",
+     "scope": "生卒年与报纸名称未见于本章",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "沙里宁找到了搭档乔治·布斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是以私人资本支撑设计教育建制的赞助人。",
+   "questions": "生卒年与报纸名称需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-cranbrook-community-model-ch28",
+   "title": "克兰布鲁克的\"教师—学生社区\"理念",
+   "description": "沙里宁提出学院不是传统趣味的学校，而是有经验的教师指导学生工作的社区。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "克兰布鲁克学院不是一所传统趣味的学校，而是有经验的教师指导学生工作的社区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "按照沙里宁提出的克兰布鲁克学院的目标，它不是一所传统趣味的学校，而是有经验的教师指导学生工作的社区"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "植根于艺术和工艺美术运动和斯堪的纳维亚民族浪漫主义的理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "植根于艺术和工艺美术运动和斯堪的纳维亚民族浪漫主义的理念"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "沙里宁设计教学区建筑并装上工作车间；从斯堪的纳维亚聘请教师担任工作车间领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "就像沃尔特·格罗皮乌斯设计了德绍包豪斯校舍，并在里面装上包豪斯车间生产家具和灯具那样，沙里宁也设计了许多克兰布鲁克学院教学区的建筑"
+      },
+      {
+       "block": "S0322",
+       "quote": "沙里宁从斯堪的纳维亚聘请了一些教师担任克兰布鲁克工作车间的领导"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该理念的正式文献来源",
+     "state": "not_found",
+     "scope": "正式文献未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "按照沙里宁提出的克兰布鲁克学院的目标"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以师徒式工作车间对抗包豪斯式的课程体系。",
+   "questions": "正式文献需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-loja-saarinen-ch28",
+   "title": "洛哈·沙里宁（Loja）",
+   "description": "沙里宁的妻子、编织工艺师，领导克兰布鲁克编织车间并为校内建筑编织地毯与挂毯。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Loja",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "他的妻子洛哈（Loja, 1879—1968）是一位编织工艺师"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "编织工艺师；编织车间领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "他的妻子洛哈（Loja, 1879—1968）是一位编织工艺师，有自己的工作室"
+      },
+      {
+       "block": "S0322",
+       "quote": "她除了领导编织车间"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为包括院长住宅在内的许多克兰布鲁克学院建筑物设计和编织灵感来自斯堪的纳维亚民族主题的地毯和挂毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "还为包括院长住宅在内的许多克兰布鲁克学院的建筑物设计和编织灵感来自斯堪的纳维亚民族主题的地毯和挂毯"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1879—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "他的妻子洛哈（Loja, 1879—1968）是一位编织工艺师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "完整作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "是一位编织工艺师，有自己的工作室"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她把斯堪的纳维亚编织传统植入学院空间。",
+   "questions": "完整作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-marianne-strengell-ch28",
+   "title": "玛丽安·斯特伦格尔（Marianne Strengell）",
+   "description": "芬兰编织工艺家，1937年从赫尔辛基到克兰布鲁克任编织导师，设计大量商业成功的纺织品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marianne Strengell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "另一位芬兰编织工艺家玛丽安·斯特伦格尔（Marianne Strengell, 1909—1998）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "芬兰编织工艺家；克兰布鲁克编织导师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "1937年从赫尔辛基来到克兰布鲁克担任编织导师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计许多商业成功的纺织品，被诺尔家具、联合航空、拉塞尔·赖特和通用汽车等客户采用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "她在学校的几年中，设计了许多商业成功的纺织品，被诺尔家具、联合航空、拉塞尔·赖特和通用汽车等客户采用"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "1937年从赫尔辛基来到克兰布鲁克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "1937年从赫尔辛基来到克兰布鲁克担任编织导师"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1909—1998",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "另一位芬兰编织工艺家玛丽安·斯特伦格尔（Marianne Strengell, 1909—1998）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整纺织品目录",
+     "state": "not_found",
+     "scope": "完整纺织品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "设计了许多商业成功的纺织品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她把手工艺训练与产业客户直接接通。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-maija-grotell-ch28",
+   "title": "麦加·格罗泰尔（Maija Grotell）",
+   "description": "芬兰工艺家，在克兰布鲁克教授陶瓷。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Maija Grotell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "麦加·格罗泰尔（Maija Grotell, 1899—1973）教授陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "芬兰工艺家；陶瓷教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "另一位芬兰工艺家麦加·格罗泰尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在克兰布鲁克教授陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "麦加·格罗泰尔（Maija Grotell, 1899—1973）教授陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "麦加·格罗泰尔（Maija Grotell, 1899—1973）教授陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体陶瓷作品",
+     "state": "not_found",
+     "scope": "具体陶瓷作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "另一位芬兰工艺家麦加·格罗泰尔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是克兰布鲁克陶瓷车间的核心教师。",
+   "questions": "具体陶瓷作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-carl-milles-ch28",
+   "title": "卡尔·米勒斯（Carl Milles）",
+   "description": "瑞典雕塑家，领导克兰布鲁克雕塑车间，为校园与当地制作大量人物与群体雕塑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Carl Milles",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "而瑞典雕塑家卡尔·米勒斯（Carl Milles, 1875—1955）领导了雕塑车间"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "瑞典雕塑家；雕塑车间领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "而瑞典雕塑家卡尔·米勒斯（Carl Milles, 1875—1955）领导了雕塑车间"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为克兰布鲁克校园和当地其他一些地方制作大量单一人物和群体雕塑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "并为克兰布鲁克校园和当地其他一些地方制作了大量单一人物和群体雕塑"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1955",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "而瑞典雕塑家卡尔·米勒斯（Carl Milles, 1875—1955）领导了雕塑车间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体雕塑作品名称",
+     "state": "not_found",
+     "scope": "具体雕塑作品名称未见于本章",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "瑞典雕塑家卡尔·米勒斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把雕塑纳入克兰布鲁克的整体艺术环境。",
+   "questions": "具体作品名称需另查。"
+  }
+ ]
+}

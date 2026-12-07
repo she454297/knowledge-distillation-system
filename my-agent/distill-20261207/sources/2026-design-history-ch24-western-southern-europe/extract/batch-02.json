@@ -1,0 +1,2143 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-hague-school-ch24",
+   "title": "新海牙学派（de Nieuwe Haagse School）",
+   "description": "受贝尔拉格理性主义影响的一群建筑师与家具设计师，被阿姆斯特丹学派建筑师称为「新海牙学派」。他们反对老一辈建筑师的古板却接受贝尔拉格训练，长期承袭赖特的草原风格家具设计；1925 年后开始像巴黎设计师那样在家具上添加铬合金条与手柄，海牙成为受法国装饰风格影响最大的荷兰地区。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "建筑与家具设计群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "一群被阿姆斯特丹派建筑师称为“新海牙学派”（de Nieuwe Haagse School）的建筑师和家具设计师"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "一战前后至 1930 年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "然而到了1930年，恶劣的经济环境导致对高档家具的需求下降"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "海牙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "海牙是受法国装饰（Deco）风格影响最大的荷兰地区"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "贝尔拉格的理性主义训练；赖特式草原风格；后期加入铬合金条与手柄",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "尽管反对老一辈建筑师的古板，却接受了贝尔拉格的训练"
+      },
+      {
+       "block": "S0036",
+       "quote": "很长一段时间里都承袭了弗兰克·劳埃德·赖特的草原风格（Prairie Style）家具设计"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "其源头是贝尔拉格的理性主义，而阿姆斯特丹学派正是反贝尔拉格而起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "虽然建筑大师贝尔拉格的理性主义为阿姆斯特丹学派所反对"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "亨克·沃达；科尔·艾伦斯；弗里茨·史班嘉德；布鲁诺特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "其中一些人，如亨克·沃达（Henk Wouda, 1885—1946）"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "后期转向法国装饰风格；经济环境恶化后解体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0036",
+       "quote": "1925年后，海牙学派的设计师开始像巴黎的设计师一样，在他们设计的家具里添加铬合金条和手柄"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出该学派的成员名册与成文纲领",
+     "state": "not_found",
+     "scope": "成员名册与纲领本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "沃达比较喜欢为个人客户工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与阿姆斯特丹学派同城对峙：一个走向表现主义装饰，一个守着理性主义骨架再加法式表面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-pander-ch24",
+   "title": "潘德尔（Pander）公司",
+   "description": "荷兰最大的室内设计公司之一，专注造价昂贵的工程并提供全套服务：为大型私人住宅、公司和机构做一次性室内设计，也生产销售单件及整套家具，其中大部分属于复古风格，另有一小部分现代风格。1911 年起成为荷兰第一家聘请现代风格设计师的家具公司，1925 年请沃达领导现代室内设计部，1933 年改聘比利时设计师塞米。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "潘德尔公司（Pander）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "沃达于1917 年加入潘德尔（Pander）公司，它是荷兰最大的室内设计公司之一"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营家具与室内设计公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "潘德尔专注于造价昂贵的工程，并提供全套服务"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "海牙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "回到海牙后，沃达于1917 年加入潘德尔（Pander）公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "大型住宅、公司与机构的一次性室内设计；单件与整套家具；经济型版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "但潘德尔公司亦为公众生产经济型版本，并在展厅进行展示"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "自有展厅与企业杂志《居家》（Thuis）宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "并在他们的展厅和企业杂志《居家》（Thuis）上进行展示"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "亨克·沃达（现代室内设计部负责人）；塞米（后接任）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "并且在加入公司不久后就成为现代室内设计部的负责人"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1930 年沃达离职，1933 年改聘比利时设计师塞米",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "1933年，潘德尔公司聘请了比利时设计师塞米（J.F.Semey,1891—1973）"
+      },
+      {
+       "block": "S0037",
+       "quote": "1930年，沃达辞去了潘德尔公司的职位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该公司成立年份与规模",
+     "state": "not_found",
+     "scope": "成立年份与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "潘德尔专注于造价昂贵的工程，并提供全套服务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "潘德尔是荷兰「高端定制＋经济型副本」双轨经营的样本，也是海牙学派的就业容器。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-henk-wouda-ch24",
+   "title": "亨克·沃达",
+   "description": "1885—1946。海牙学派核心家具与室内设计师。受贝尔拉格训练，后赴慕尼黑为博森巴切尔工作室负责人菲佛工作，接触奥地利与德国分离派风格；1917 年加入潘德尔公司并领导现代室内设计部。风格基于赖特的简单朴实、未经装饰的家具设计，但常用异域木材并施强烈色彩。1930 年离职成为自由室内设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henk Wouda",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "亨克·沃达（Henk Wouda, 1885—1946）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1946",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "（Henk Wouda, 1885—1946）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "成为一名自由室内设计师，主要致力于建筑和室内委托设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "森文斯坦别墅椅子；潘德尔现代室内设计部；经济型家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他于1921年为森文斯坦（Sevensteijn）别墅设计的椅子"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "贝尔拉格工作室；慕尼黑博森巴切尔工作室（师从菲佛）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "继在贝尔拉格工作室工作后，沃达去了慕尼黑，为博森巴切尔（Pössenbacher）工作室的负责人爱德华·菲佛（Eduard Pfeiffer，生卒不详）工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "潘德尔公司（1917—1930 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "沃达于1917 年加入潘德尔（Pander）公司，它是荷兰最大的室内设计公司之一"
+      },
+      {
+       "block": "S0037",
+       "quote": "1930年，沃达辞去了潘德尔公司的职位"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "1930 年因高档家具需求下降而离职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "1930年，沃达辞去了潘德尔公司的职位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其独立开业后的作品清单",
+     "state": "not_found",
+     "scope": "后期作品本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "成为一名自由室内设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "沃达把赖特的草原风格、分离派装饰与荷属东印度的异域木材合成海牙学派的定型语汇。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-wouda-sevensteijn-chair-ch24",
+   "title": "沃达为森文斯坦别墅设计的椅子",
+   "description": "1921 年设计，直背座椅的形态让人想起赖特几年前为罗比住宅设计的直背座椅。与赖特不同的是，沃达常用带异域风格的木材（应来自荷属东印度）并用强烈色彩装饰家具。本章以它说明海牙学派与赖特之间的直接借用关系。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "森文斯坦（Sevensteijn）别墅椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他于1921年为森文斯坦（Sevensteijn）别墅设计的椅子"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "别墅用直背椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "就让人不禁想起赖特几年前为罗比住宅（Robie House）设计的直背座椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨克·沃达",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他于1921年为森文斯坦（Sevensteijn）别墅设计的椅子"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1921 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他于1921年为森文斯坦（Sevensteijn）别墅设计的椅子"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "森文斯坦别墅业主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "为森文斯坦（Sevensteijn）别墅设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "异域风格木材（应来自荷属东印度）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "然而，与赖特不同的是，沃达常常使用带有异域风格的木材"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以赖特的直背形式为原型，改用异域木材与强烈色彩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "毫无疑问，这些木材是从荷属东印度公司带来的，而且他会用强烈的色彩装饰家具"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收这一把别墅椅，不含沃达为潘德尔设计的其他家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他于1921年为森文斯坦（Sevensteijn）别墅设计的椅子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该椅的材质检验结果与存世情况",
+     "state": "not_found",
+     "scope": "材质鉴定与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "沃达常常使用带有异域风格的木材"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「赖特的形式＋殖民地的木材」是荷兰现代家具在全球原料网络中的具体位置。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-cor-alons-ch24",
+   "title": "科尔·艾伦斯",
+   "description": "1892—1967。在沃达领导的潘德尔部门工作的设计师，1921 年离职自立，1923 年与弗里茨·史班嘉德共同创立一家室内设计公司。沿用沃达的直角与喷漆处理，除家具外也设计彩色玻璃、陶瓷和搪瓷厨具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Cor Alons",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "科尔·艾伦斯(Cor Alons, 1892—1967)"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "科尔·艾伦斯(Cor Alons, 1892—1967)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具与室内设计师；彩色玻璃、陶瓷与搪瓷厨具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "除了家具，艾伦斯也设计彩色玻璃、陶瓷和搪瓷厨具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与史班嘉德合办的室内设计公司；直角喷漆家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "并于1923年与弗里茨·史班嘉德（Frits Spanjaard, 1889—1978）共同创立了一家室内设计公司"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "潘德尔公司；后自营室内设计公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "1921年艾伦斯离开了潘德尔公司，开始自己的事业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体作品名与客户名单",
+     "state": "not_found",
+     "scope": "作品名与客户本章无据",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "将橱柜、 椅子、桌子和扶手椅一律设计成直角并对其进行喷漆处理"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "艾伦斯代表潘德尔培养出的一代「可自立」设计师，其去向说明海牙学派的技能如何扩散。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frits-spanjaard-ch24",
+   "title": "弗里茨·史班嘉德",
+   "description": "1889—1978。先在理想主义的 LOV 家具厂任设计师，后在潘德尔工作，1923 年与艾伦斯合办室内设计公司。其项目沿用沃达的直角与喷漆处理。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frits Spanjaard",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "弗里茨·史班嘉德（Frits Spanjaard, 1889—1978）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1978",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "（Frits Spanjaard, 1889—1978）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具与室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在加入艾伦斯前，史班嘉德在海牙附近富有理想主义的LOV家具厂担任设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与艾伦斯合办的室内设计公司及其直角喷漆家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "共同创立了一家室内设计公司"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "LOV 家具厂；潘德尔公司；后自营",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "史班嘉德在海牙附近富有理想主义的LOV家具厂担任设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在潘德尔的具体任职时间",
+     "state": "not_found",
+     "scope": "任职时间本章无据",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "在室内设计的一些项目中，他们沿用了沃达的设计风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从 LOV 到潘德尔再到自营，史班嘉德的路径勾出荷兰家具业的三类雇主。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-lov-ch24",
+   "title": "LOV 家具厂",
+   "description": "1910 年由杰瑞特·佩尔特创立于海牙附近，目标是不诉诸革命而改革社会：提高工人阶级生活水平，为工人生产家具并建立住房系统。为赚取利润主要生产高档手工家具，最初是时代风格，1915 年后转为现代风格，同时生产经济版。因无法为手工家具开发足够市场，1935 年在大萧条中倒闭。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "LOV 家具厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "史班嘉德在海牙附近富有理想主义的LOV家具厂担任设计师"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营家具厂（利润分享制）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "他的目标是不用诉诸革命的方式来改革社会"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1910 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "这个家具厂是1910年由杰瑞特·佩尔特（Gerrit Pelt, 1864—1956）创立的"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "1935年，因无法在大萧条时期的残酷经济环境下生存，该公司倒闭"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "杰瑞特·佩尔特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "由杰瑞特·佩尔特（Gerrit Pelt, 1864—1956）创立的"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "海牙附近",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "在海牙附近富有理想主义的LOV家具厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "高档手工家具（1915 年后转为现代风格）及其经济版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "最初是时代风格，1915年后转变为现代风格"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "杰瑞特·佩尔特（创办者）；弗里茨·史班嘉德（设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "史班嘉德在海牙附近富有理想主义的LOV家具厂担任设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该厂产量与工人数",
+     "state": "not_found",
+     "scope": "产量与人数本章无据",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "但管理人员始终无法为手工家具开发出足够的市场"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "LOV 的倒闭是本章对「工艺美术式生产＋工人福利」模式的成本判决。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-pelt-labour-reform-ch24",
+   "title": "佩尔特的工厂改革原则",
+   "description": "LOV 的创办者佩尔特在工作条件上进行重大创新：允许工人在公司管理方面拥有发言权并分享公司利润；支付高额工资；是荷兰第一家引入八小时工作制的家具厂，也是第一家为工人提供带薪休假的家具厂。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以管理参与、利润分享、八小时工作制与带薪休假替代革命式的社会改造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "但佩尔特的确在工作条件方面进行了重大创新：允许工人在公司管理方面拥有发言权，并分享公司利润"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "杰瑞特·佩尔特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "他的目标是不用诉诸革命的方式来改革社会"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "LOV 家具厂的工资、工时与休假制度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "LOV是荷兰第一家引入八小时工作制的家具厂，也是第一家为工人提供带薪休假的家具厂"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "制度创新成立，但经济上未能存活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "虽然LOV没有成功创造出低成本家具生产线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该制度的成文规章与持续时间",
+     "state": "not_found",
+     "scope": "成文规章本章无据",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "除了支付工人高额的工资"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章少见的把「设计改革」与「劳动关系改革」写在同一处的段落。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-semey-ch24",
+   "title": "塞米（J. F. Semey）",
+   "description": "1891—1973，比利时设计师。1933 年受潘德尔公司聘请，为承接的室内设计项目带来法国装饰风格；也从事船舶内饰，1936 至 1938 年完成荷美邮轮「新阿姆斯特丹」号的室内设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "J. F. Semey",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "塞米（J.F.Semey,1891—1973）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1891—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "（J.F.Semey,1891—1973）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "室内设计师；船舶内舱设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "塞米也从事船舶内饰工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "潘德尔公司室内项目；荷美邮轮「新阿姆斯特丹」号室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "他于1936年至1938年完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "潘德尔公司（1933 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "1933年，潘德尔公司聘请了比利时设计师塞米"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在比利时的早期经历与作品",
+     "state": "not_found",
+     "scope": "早期经历本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "他为承接的室内设计项目带来了法国装饰风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "比利时设计师进入荷兰最大室内公司，说明 1930 年代装饰风格的市场重心仍在法式奢华。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "interior",
+   "role": "subject",
+   "id": "building-nieuw-amsterdam-interior-ch24",
+   "title": "荷美邮轮「新阿姆斯特丹」号室内",
+   "description": "1936 至 1938 年由塞米完成的邮轮室内设计，为承接的室内项目带来法国装饰风格。本章未记该船的吨位、舱室数与建造厂。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "「新阿姆斯特丹」号（Nieuw Amsterdam）室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "远洋邮轮内舱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "塞米也从事船舶内饰工作"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "荷美邮轮（航线本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1936—1938 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "他于1936年至1938年完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "塞米",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "1933年，潘德尔公司聘请了比利时设计师塞米"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "荷美邮轮公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "船舶内饰，采用法国装饰风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "他为承接的室内设计项目带来了法国装饰风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记吨位、舱室数与建造厂",
+     "state": "not_found",
+     "scope": "船舶技术参数本章无据",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "塞米也从事船舶内饰工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "船舶内饰是荷兰装饰风格设计师最后的几个大额委托之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-de-stijl-ch24",
+   "title": "风格派（De Stijl）",
+   "description": "1917 年由特奥·凡·杜斯伯格创立的荷兰先锋运动。1918 年签署第一个宣言的画家、雕刻家、建筑家和诗人相信一种全球通用的形式语言可以克服战争带来的破坏，预示新的精神意识。其理念对家具、室内、印刷品与建筑设计均产生极大影响；到 1925 年阿姆斯特丹学派影响衰落，风格派原则却在德国新客观主义中广泛传播。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "先锋艺术运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "风格派（De Stijl）是由荷兰人特奥·凡·杜斯伯格（Theo van Doesburg, 1888—1931）于1917年创立的先锋运动"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1917 年起，至 1925 年后影响转移",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "于1917年创立的先锋运动"
+      },
+      {
+       "block": "S0052",
+       "quote": "到1925年，阿姆斯特丹学派的影响已经衰落"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "荷兰（后国际化，凡·杜斯伯格 1920 年代居于德国）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "凡·杜斯伯格曾在1920年至1923年期间居住于此"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "以直线、平面与原色构成通用形式语言；艺术融入建筑与室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "他们相信一种全球通用的形式语言可以克服战争所带来的破坏"
+      },
+      {
+       "block": "S0040",
+       "quote": "舍恩马克尔斯宣扬水平线、垂直线和三原色的精神意义"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "特奥·凡·杜斯伯格；皮特·蒙德里安；维尔莫什·哈查尔；罗伯特·范特霍夫；扬·维尔斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "还包括艺术家皮特·蒙德里安（Piet Mondrian, 1872—1944）、维尔莫什·哈查尔 (Vilmos Huszár, 1884—1960)"
+      }
+     ]
+    },
+    {
+     "key": "formations",
+     "value": "1917 年创刊《风格》；1918 年第一份宣言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "于1917年创立的先锋运动"
+      },
+      {
+       "block": "S0039",
+       "quote": "1918年签署第一个风格派宣言的画家、雕刻家、建筑家和诗人"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "期刊《风格》；凡·杜斯伯格在德国期间的活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "凡·杜斯伯格创办的期刊《风格》(De Stijl)也传达了他的理念"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "荷兰影响衰退后，其原则转入德国新客观主义，在荷兰称「新客观性」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "而风格派的原则却在德国出现的新客观主义（Neue Sachlichkeit）中产生了广泛的影响"
+      },
+      {
+       "block": "S0052",
+       "quote": "新客观主义在荷兰以“新客观性”（Nieuwe Zakelijkheid）之名而广为人知"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该运动的成员更替与宣言全文",
+     "state": "not_found",
+     "scope": "成员更替与宣言全文本章无据",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "事实上，风格派运动的理念对家具设计、室内设计、印刷品和建筑设计都产生了极大的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章把风格派界定为「荷兰自己的先锋运动」，与装饰性的曲折线风格构成对立的两极。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-de-stijl-manifesto-ch24",
+   "title": "风格派第一份宣言（1918）",
+   "description": "1918 年签署，签署者是被共同信仰吸引到一起的画家、雕刻家、建筑家和诗人：他们相信一种全球通用的形式语言可以克服战争带来的破坏，并预示一种新的精神意识的到来。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以全球通用的形式语言克服战争破坏，预示新的精神意识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "他们相信一种全球通用的形式语言可以克服战争所带来的破坏，这预示着一种新的精神意识的到来"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "特奥·凡·杜斯伯格；皮特·蒙德里安；维尔莫什·哈查尔；罗伯特·范特霍夫；扬·维尔斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1918年签署这一宣言的人除了凡·杜斯伯格，还包括艺术家皮特·蒙德里安（Piet Mondrian, 1872—1944）"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1918年签署第一个风格派宣言的画家、雕刻家、建筑家和诗人"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "家具设计、室内设计、印刷品与建筑设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "事实上，风格派运动的理念对家具设计、室内设计、印刷品和建筑设计都产生了极大的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未录宣言条款原文",
+     "state": "not_found",
+     "scope": "宣言条款本章无据",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "1918年签署第一个风格派宣言的画家、雕刻家、建筑家和诗人是被他们的共同信仰吸引到一起的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言的措辞是精神性的而非功能性的，这一点与后来德国新客观主义的读法存在落差。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-van-doesburg-ch24",
+   "title": "特奥·凡·杜斯伯格",
+   "description": "1888—1931。画家、诗人、散文家、室内设计师和建筑师，1917 年创立风格派并创办期刊《风格》，坚持出版至去世。他不认为绘画和雕塑属于独立的美学领域，而希望将艺术融入建筑与室内设计；1919 年与范特霍夫完成第一个表达风格派原则的室内作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Theo van Doesburg",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "特奥·凡·杜斯伯格（Theo van Doesburg, 1888—1931）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1931",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "（Theo van Doesburg, 1888—1931）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；诗人；散文家；室内设计师；建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "杜斯伯格是位多才多艺的艺术家、诗人、散文家、室内设计师和建筑师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "风格派运动与期刊《风格》；德·里赫特住宅暖房；直线字母表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "凡·杜斯伯格创办的期刊《风格》(De Stijl)也传达了他的理念"
+      },
+      {
+       "block": "S0042",
+       "quote": "1919年凡·杜斯伯格与建筑师范特霍夫创造出了第一个表达风格派原则的室内设计作品"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "罗伯特·范特霍夫；皮特·蒙德里安；维尔莫什·哈查尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "凡·杜斯伯格和哈查尔主动与多个建筑师如范特霍夫（van t'Hoff）和欧德（J.J.P.Oud）共同合作进行室内设计"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《风格》杂志各期；《古典主义、巴洛克风格、现代主义》封面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "但曾用于他的著作《古典主义、巴洛克风格、现代主义》（Klassiek Barok Modern）的封面设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑作品与在德国的任教机构",
+     "state": "not_found",
+     "scope": "建筑作品与任教本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "凡·杜斯伯格曾在1920年至1923年期间居住于此"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "凡·杜斯伯格的功能是把绘画的原则推入三维空间与印刷版面，他是风格派的组织者而非单纯画家。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mondrian-ch24",
+   "title": "皮特·蒙德里安",
+   "description": "1872—1944。风格派宣言签署者之一，为该运动提供视觉与哲学灵感。受荷兰哲学家舍恩马克尔斯影响，后者宣扬水平线、垂直线与三原色的精神意义；这种哲学鼓励他与自然世界完全决裂，创造基于形状与色彩的形式体系绘画，以表现所追寻的纯粹状态。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Piet Mondrian",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "艺术家皮特·蒙德里安（Piet Mondrian, 1872—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "（Piet Mondrian, 1872—1944）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；风格派理论提供者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "蒙德里安为风格派提供了许多视觉和哲学上的灵感"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《风格》创刊号上的「新鲜血液」（新造型主义）长篇理论文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "《风格》创刊号登载了皮特·蒙德里安有关“新鲜血液”（在绘画领域则被称作“新造型主义”）的长篇理论文章"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "思想来源为荷兰哲学家舍恩马克尔斯（非师承）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "其实他是受荷兰哲学家M.H.J.舍恩马克尔斯（M.H.J.Schoenmaekers）作品的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体画作与著述书目",
+     "state": "not_found",
+     "scope": "画作与书目本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "创造基于形状和色彩的形式体系绘画，来表现他所追寻的纯粹状态"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "蒙德里安在风格派中的角色是提供形而上依据，而非家具或建筑的具体方案。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-neoplasticism-ch24",
+   "title": "新造型主义（Nieuwe Beelding）",
+   "description": "蒙德里安在《风格》创刊号上以「新鲜血液」为名提出的绘画理论，在绘画领域被称作「新造型主义」。其哲学依据来自舍恩马克尔斯对水平线、垂直线与三原色精神意义的宣扬，主张与自然世界完全决裂，以形状与色彩的形式体系表现纯粹状态。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Nieuwe Beelding（新造型主义）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "有关“新鲜血液”（在绘画领域则被称作“新造型主义”）的长篇理论文章"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "新造型主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "在绘画领域则被称作“新造型主义”"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "绘画与设计理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "创造基于形状和色彩的形式体系绘画"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以水平线、垂直线和三原色构成形式体系，与自然世界完全决裂，表现纯粹状态",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "舍恩马克尔斯宣扬水平线、垂直线和三原色的精神意义"
+      },
+      {
+       "block": "S0040",
+       "quote": "他的哲学理念鼓励蒙德里安与自然世界完全决裂"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章将其限定在绘画领域，与「新鲜血液」并称",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "（在绘画领域则被称作“新造型主义”）"
+      }
+     ]
+    },
+    {
+     "key": "coined_by",
+     "value": "皮特·蒙德里安",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "《风格》创刊号登载了皮特·蒙德里安有关“新鲜血液”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词在荷兰语中的最早用例",
+     "state": "not_found",
+     "scope": "词源本章无据",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "《风格》创刊号登载了皮特·蒙德里安有关“新鲜血液”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "该术语把风格派的绘画主张固定为一个可引用的理论名，后来被用于家具、室内与版面的判据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "interior",
+   "role": "subject",
+   "id": "building-de-ligt-house-ch24",
+   "title": "德·里赫特住宅暖房",
+   "description": "1919 年凡·杜斯伯格与建筑师范特霍夫改造的住宅项目，业主巴特·德·里赫特是荷兰和平主义领导者之一、左翼知识分子。暖房以黑、绿、橙三色的方形图案布置四面墙与天花板；凡·杜斯伯格后来以此阐述「绘画色彩分布在三维空间上是如何实现的」。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "巴特·德·里赫特住宅（暖房改造）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "这是一个为巴特·德·里赫特（Bart de Ligt）改造住宅的项目"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "住宅暖房（室内改造）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "暖房设 计中，采用了黑、绿、橙三色的方形图案布置四面墙和天花板"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "荷兰（城市本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "这是一个为巴特·德·里赫特（Bart de Ligt）改造住宅的项目"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "1919年凡·杜斯伯格与建筑师范特霍夫创造出了第一个表达风格派原则的室内设计作品"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "特奥·凡·杜斯伯格；罗伯特·范特霍夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "1919年凡·杜斯伯格与建筑师范特霍夫创造出了第一个表达风格派原则的室内设计作品"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "巴特·德·里赫特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "巴特·德·里赫特是荷兰和平主义领导者之一，也是一名左翼知识分子"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "四面墙与天花板以三色方形图案覆盖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "采用了黑、绿、橙三色的方形图案布置四面墙和天花板"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该住宅的地址与现存状态",
+     "state": "not_found",
+     "scope": "地址与现状本章无据",
+     "evidence": [
+      {
+       "block": "S0042",
+       "quote": "这是一个为巴特·德·里赫特（Bart de Ligt）改造住宅的项目"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是风格派第一次把绘画色彩落实为三维空间的墙面处理，早于施罗德住宅。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-rietveld-ch24",
+   "title": "赫里特·里特维德",
+   "description": "1888—1964。家具制造商出身，1917 年在乌德勒支开设自己的家具厂，约 1919 年加入风格派。曾上克拉哈默尔的家具设计夜课；贝尔拉格、赖特与马金托什的作品都是其设计源泉。代表作红蓝椅、榉木餐具柜、施罗德住宅。其简洁的线与面使现代家具具备中产阶级可负担的价格，线性结构成为数代建筑师的设计理念。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gerrit Rietveld",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "家具制造商里特维德（Gerrit Rietveld, 1888—1964）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "（Gerrit Rietveld, 1888—1964）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；家具厂主；建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "1917年里特维德在乌德勒支开了自己的家具厂"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "红蓝椅；榉木餐具柜；施罗德住宅；Krat 系列家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他于1918年设计了后来被称作“红蓝椅”（Red and Blue Chair）的扶手椅"
+      },
+      {
+       "block": "S0050",
+       "quote": "里特维德在1924年至1925年与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "皮特·克拉哈默尔（家具设计夜课）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "他曾经上过建筑师皮特·克拉哈默尔（Piet Klaarhamer, 1874—1954）的家具设计夜课"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自营家具厂（1917 年起，乌德勒支）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "1917年里特维德在乌德勒支开了自己的家具厂"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其线与面的简洁使现代家具价格适中，线性结构成为数代建筑师的设计理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "但这也使他打造出了价格适中的中产阶级消费者负担得起的现代家具"
+      },
+      {
+       "block": "S0049",
+       "quote": "线与面构成的简洁形式与线性结构也成为数代建筑师和设计师的设计理念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育年限与学徒经历",
+     "state": "not_found",
+     "scope": "学徒经历本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "他曾经上过建筑师皮特·克拉哈默尔（Piet Klaarhamer, 1874—1954）的家具设计夜课"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "里特维德是风格派中唯一把原则直接兑现为可负担家具的人，这一点与阿姆斯特丹学派形成对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-red-blue-chair-ch24",
+   "title": "红蓝椅（Red and Blue Chair）",
+   "description": "1918 年设计（当时尚未知风格派），雕塑性质的作品：以木板制作的椅背、座位与侧部构成，加一系列直木支撑。里特维德从未标准化生产，而是不断改进并在工坊制作许多样品；最初版本颜色是染上的，1923 年才创造原色与黑色的版本。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "红蓝椅（Red and Blue Chair）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他于1918年设计了后来被称作“红蓝椅”（Red and Blue Chair）的扶手椅"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "扶手椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他于1918年设计了后来被称作“红蓝椅”（Red and Blue Chair）的扶手椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赫里特·里特维德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "里特维德从未标准化这款座椅的生产，而是不断改进"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1918 年（原色版本 1923 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他于1918年设计了后来被称作“红蓝椅”（Red and Blue Chair）的扶手椅"
+      },
+      {
+       "block": "S0048",
+       "quote": "直到1923年里特维德才创造了原色和黑色的版本"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木板（椅背、座位与侧部）与直木支撑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "由用木板制作的椅背、座位和侧部构成"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "板片与直木支撑的线性组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "系列直木支撑"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "工坊手工制作，从未标准化量产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "里特维德从未标准化这款座椅的生产，而是不断改进，并且在他的工坊生产了很多样品"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "最初为染色版本；1923 年出现原色与黑色版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "这款椅子最初版本的颜色是染上的，而不是涂上的"
+      },
+      {
+       "block": "S0048",
+       "quote": "直到1923年里特维德才创造了原色和黑色的版本"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收这一款扶手椅，不含其后续改版与再制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "而是不断改进，并且在他的工坊生产了很多样品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该椅尺寸与存世件数",
+     "state": "not_found",
+     "scope": "尺寸与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这是一件雕塑性质的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「从未标准化」一句推翻了「红蓝椅是现代主义量产原型」的常见说法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-rietveld-sideboard-ch24",
+   "title": "里特维德榉木餐具柜",
+   "description": "1919 年设计，分为板、线性支架和方形抽屉三部分。设计显露柜子的结构、强调功能，其开放式构架让人想起哥德温 1867 年设计的日式餐具柜；但里特维德更进一步，把餐具柜构想为有显著特性的各独立组件的组合。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "榉木餐具柜（赫里特·里特维德）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "餐具柜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赫里特·里特维德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "榉木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "板、线性支架与方形抽屉三部分；开放式构架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "他将其分为板、线性支架和方形抽屉三部分"
+      },
+      {
+       "block": "S0049",
+       "quote": "其开放式构架让人想起英国建筑师爱德华·哥德温（E.W.Godwin）在1867年设计的日式餐具柜"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "显露结构、强调功能，并把柜子构想为各独立组件的组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "他的设计显露出柜子的结构，强调其功能"
+      },
+      {
+       "block": "S0049",
+       "quote": "他将餐具柜构想为有显著特性的各独立组件的组合"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收这一件餐具柜，不含里特维德同期其他家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该柜尺寸与收藏地",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "以里特维德1919年设计的榉木餐具柜为例"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「组件组合」的构想是风格派家具与工艺美术家具的分水岭：结构被暴露而不是被遮蔽。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-schroder-house-ch24",
+   "title": "施罗德住宅（Schröder House）",
+   "description": "1924 至 1925 年由里特维德与客户特鲁斯·施罗德夫人共同设计，位于乌德勒支一排传统住宅区的一端。由基本框架、水平面、垂直面和线性梁柱构成；外观加入红、黄、黑三色。二楼引入可移动板以改变房间构造；地板分为灰、红、黑、白四色互嵌方形区域，并使用悬挂的水平与垂直荧光灯管。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "施罗德住宅（Schröder House）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "图 24.04：里特维德，施罗德住宅，外观，1924—1925年。"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "联排住宅（一端户型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "施罗德住宅位于乌德勒支一排传统住宅区的一端"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "乌德勒支",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "施罗德住宅位于乌德勒支一排传统住宅区的一端"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1924—1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "里特维德在1924年至1925年与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赫里特·里特维德；特鲁斯·施罗德（共同设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "特鲁斯·施罗德夫人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "基本框架、水平面、垂直面与线性梁柱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "房屋由基本的框架、水平面、垂直面和线性梁柱构成"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "二楼以可移动板改变房间构造；地板为四色互嵌方形；悬挂式水平与垂直荧光灯管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "特鲁斯·施罗德在二楼引入了可移动板的设计，这样房间的构造就可以改变"
+      },
+      {
+       "block": "S0051",
+       "quote": "他将地板分为灰、红、黑、 白四色互嵌方形区域"
+      }
+     ]
+    },
+    {
+     "key": "heritage_status",
+     "value": "本章未记其保护身份（该宅后为博物馆，本章未言）",
+     "state": "not_found",
+     "scope": "保护身份本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "图 24.04：里特维德，施罗德住宅，外观，1924—1925年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记建筑面积与结构材料做法",
+     "state": "not_found",
+     "scope": "面积与做法本章无据",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "虽然里特维德在20世纪20年代也建造了其他住宅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本案是风格派形式与色彩原则最完整的建筑实现，也是「客户参与设计」的早期样本。",
+   "questions": ""
+  }
+ ]
+}

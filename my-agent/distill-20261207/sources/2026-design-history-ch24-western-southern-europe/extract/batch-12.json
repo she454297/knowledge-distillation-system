@@ -1,0 +1,2327 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-12",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-grasset-ch24",
+   "title": "尤金·格拉赛",
+   "description": "瑞士法属区洛桑出身的插画家、海报艺术家，与史丹林同为巴黎 20 世纪初首屈一指的商业海报作者；另设计了一种广泛用于书籍印刷的字体（第 12 章另述）。本章把他列为瑞士商业设计「外流巴黎」的例证。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eugène Grasset",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "尤金·格拉赛（Eugène Grasset）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "瑞士法属区洛桑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "来自瑞士法属区洛桑的尤金·格拉赛（Eugène Grasset）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；海报艺术家；字体设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "尤金·格拉赛（Eugène Grasset）和狄奥斐卢斯·史丹林（Théophile Steinlen）成为巴黎20世纪初首屈一指的插画家和海报艺术家"
+      },
+      {
+       "block": "S0218",
+       "quote": "格拉赛还设计了一种广泛用于印刷书籍的字体（见第12章）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "广泛用于书籍印刷的字体（第 12 章另述）；巴黎商业海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "格拉赛还设计了一种广泛用于印刷书籍的字体（见第12章）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年、师承与具体海报作品",
+     "state": "not_found",
+     "scope": "生卒年、师承与作品清单本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "尤金·格拉赛（Eugène Grasset）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "格拉赛是本章「瑞士人在巴黎」叙事的起点：商业海报的能力先在法国成形，一战后才回流瑞士。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-steinlen-ch24",
+   "title": "狄奥斐卢斯·史丹林",
+   "description": "瑞士出身的插画家、海报艺术家，与格拉赛同在巴黎执业，为 20 世纪初巴黎首屈一指的商业海报作者之一。本章仅以他与格拉赛并列，说明瑞士商业设计人才的外流。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Théophile Steinlen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "狄奥斐卢斯·史丹林（Théophile Steinlen）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；海报艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "尤金·格拉赛（Eugène Grasset）和狄奥斐卢斯·史丹林（Théophile Steinlen）成为巴黎20世纪初首屈一指的插画家和海报艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴黎商业海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "成为巴黎20世纪初首屈一指的插画家和海报艺术家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年、出生地与具体作品",
+     "state": "not_found",
+     "scope": "生平与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "狄奥斐卢斯·史丹林（Théophile Steinlen）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "史丹林与格拉赛并列出现，本章以此说明瑞士海报的起点在巴黎而非本土。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-hodler-secession-poster-ch24",
+   "title": "霍德勒维也纳分离派画展海报",
+   "description": "费迪南德·霍德勒 1904 年为其在维也纳分离派展览馆大厅举办的画展所作的醒目海报。本章把它记为触发瑞士本国第一批海报设计师的关键作品。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "维也纳分离派展览馆画展海报（费迪南德·霍德勒）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "1904年为其在维也纳分离派展览馆大厅举办的画展创作了一幅醒目的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "画展宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "为其在维也纳分离派展览馆大厅举办的画展创作了一幅醒目的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "费迪南德·霍德勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "费迪南德·霍德勒（Ferdinand Hodler, 1853—1918）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1904 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "1904年为其在维也纳分离派展览馆大厅举办的画展创作了一幅醒目的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记印刷方式与版数",
+     "state": "not_found",
+     "scope": "印刷与版数本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "创作了一幅醒目的海报"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "维也纳分离派展览馆的画展宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "为其在维也纳分离派展览馆大厅举办的画展"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展海报，不含霍德勒绘画作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "1904年为其在维也纳分离派展览馆大厅举办的画展创作了一幅醒目的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报尺寸、印量与图像内容",
+     "state": "not_found",
+     "scope": "尺寸与图像本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "创作了一幅醒目的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张在维也纳展出的海报反向催生了瑞士本土的海报作者群，本章以它作为「外来刺激」的开端。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-cuno-amiet-ch24",
+   "title": "库诺·艾米特",
+   "description": "1868—1961。瑞士艺术家，受霍德勒海报触动而投身海报的第一批本国作者之一；其海报以文化主题为主，形制是「添加文案的绘画」。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Cuno Amiet",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "库诺·艾米特（Cuno Amiet, 1868—1961）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1868—1961",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "库诺·艾米特（Cuno Amiet, 1868—1961）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "这幅海报引起了本国第一批海报设计师的兴趣。这其中有库诺·艾米特（Cuno Amiet, 1868—1961）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "文化主题海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "这些艺术家的海报主要是添加文案的绘画，它们的主题主要是文化而非商业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体海报作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "库诺·艾米特（Cuno Amiet, 1868—1961）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "艾米特代表「画家转做海报」的第一代，其局限（绘画加文案）正是下一代的突破口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-augusto-giacometti-ch24",
+   "title": "奥古斯托·贾科梅蒂",
+   "description": "1877—1947。瑞士艺术家，第一批海报设计师之一，与艾米特、卡蒂诺克斯同属受霍德勒影响的一代；海报以文化主题为主。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Augusto Giacometti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1947",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）以及埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "文化主题海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "这些艺术家的海报主要是添加文案的绘画，它们的主题主要是文化而非商业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体海报作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "贾科梅蒂与艾米特、卡蒂诺克斯构成第一代三人组，本章只在霍德勒影响的框架内提及他们。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-cardinaux-ch24",
+   "title": "埃米尔·卡蒂诺克斯",
+   "description": "1877—1936。瑞士第一批海报设计师之一，作品以绘画性叙事为主，受霍德勒艺术与慕尼黑蓝骑士画派表现主义双重影响；其 1914 年伯尔尼国家展览会海报因「绿马」引起公众困惑而被替换。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Émile Cardinaux",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1936",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "以及埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1914 年伯尔尼瑞士国家展览会海报（后被替换）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报描绘了一位身着地域服饰的农民横跨在一匹巨大的绿色马背上"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "「绿马」引起公众困惑，原稿被风景画海报取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "但是画中那匹奇怪的绿马引起了公众的困惑，一幅更不会引起争议的风景画海报取代了卡蒂诺克斯最初的作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与海报之外的作品",
+     "state": "not_found",
+     "scope": "教育与绘画作品本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "卡蒂诺克斯的「绿马事件」是本章唯一记录公众否决设计方案的案例，说明早期海报的争议点在图像而非版式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-cardinaux-1914-poster-ch24",
+   "title": "卡蒂诺克斯 1914 年瑞士国家展览会海报",
+   "description": "为 1914 年伯尔尼瑞士国家展览会设计，画中一位身着地域服饰的农民横跨在一匹巨大的绿色马背上，手举装饰有国家象征的横幅，与马一道表达瑞士传统及价值观的力量。因绿马引起公众困惑，最终被一幅更少争议的风景画海报取代。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "瑞士国家展览会海报（埃米尔·卡蒂诺克斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览会宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃米尔·卡蒂诺克斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "1914 年伯尔尼瑞士国家展览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1914 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记印刷方式",
+     "state": "not_found",
+     "scope": "印刷方式本章无据",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "一幅更不会引起争议的风景画海报取代了卡蒂诺克斯最初的作品"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以农民、绿马与国家象征横幅表达瑞士传统与价值观的力量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "画中的人手举着装饰有国家象征的横幅，这与那匹马一道，好像在表达瑞士传统及价值观的力量"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "被风景画海报取代，原方案未采用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "一幅更不会引起争议的风景画海报取代了卡蒂诺克斯最初的作品"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展览会海报方案，不含卡蒂诺克斯其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸、印量与最终采用版本作者",
+     "state": "not_found",
+     "scope": "尺寸与替代版本作者本章无据",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "一幅更不会引起争议的风景画海报取代了卡蒂诺克斯最初的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次被公众否决的国家形象设计：图像的多义性（绿马）压倒了叙事意图。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-painterly-poster-ch24",
+   "title": "「添加文案的绘画」——文化优先于商业的海报观",
+   "description": "瑞士第一批海报作者的共同立场：海报是「添加文案的绘画」，主题以文化而非商业为主。这一立场使他们坚持传统叙事形式，未采用新广告艺术简洁有力的背景，直到 30 年代仍有部分人延续。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "海报是添加了文案的绘画，主题以文化而非商业为主；叙事形式优先于简洁有力的背景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "这些艺术家的海报主要是添加文案的绘画，它们的主题主要是文化而非商业"
+      },
+      {
+       "block": "S0220",
+       "quote": "他们坚持传统的叙事形式而没有采用新广告艺术简洁有力的背景"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "库诺·艾米特；奥古斯托·贾科梅蒂；埃米尔·卡蒂诺克斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "这其中有库诺·艾米特（Cuno Amiet, 1868—1961）、奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）以及埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "一战后瑞士商业设计起步，本国作者以画家为主体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "但是直到第一次世界大战结束之后，商业设计方面的一些重大事件才开始萌芽"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章的评判：未采用新广告艺术的简洁背景，因而落后于国际趋势",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "然而，他们坚持传统的叙事形式而没有采用新广告艺术简洁有力的背景"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "部分人继续创作海报直到 20 世纪 30 年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "其中部分人继续创作海报直到20世纪30年代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出该取向的组织形式与宣言文本",
+     "state": "not_found",
+     "scope": "组织与宣言本章无据",
+     "evidence": [
+      {
+       "block": "S0218",
+       "quote": "这些艺术家的海报主要是添加文案的绘画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一取向的对手不是「商业」，而是「简洁」：鲍姆贝格尔 1919 年的帽商海报正是对它的一次背离。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mangold-ch24",
+   "title": "伯克哈特·曼戈尔德",
+   "description": "1873—1950。瑞士第一批现代海报艺术家之一，巴塞尔；叙事场景是其作品特色，但与商业目的紧密联系，本章把他与美国海报设计师爱德华·潘菲尔德相比。施特克林曾为其学生。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Burkhard Mangold",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "伯克哈特·曼戈尔德（Burkhard Mangold, 1873—1950）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1950",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "伯克哈特·曼戈尔德（Burkhard Mangold, 1873—1950）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；教师（施特克林之师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "伯克哈特·曼戈尔德（Burkhard Mangold, 1873—1950）是瑞士第一批现代海报艺术家之一"
+      },
+      {
+       "block": "S0225",
+       "quote": "之后成为巴塞尔伯克哈特·曼戈尔德的一名学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "叙事性商业海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "叙事场景虽然是其作品特色，但又与商业目的紧密联系"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "爱德华·潘菲尔德（可比对象，非合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "这与19世纪末的美国海报设计师爱德华·潘菲尔德（Edward Penfield）相似"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "在巴塞尔授徒，尼克劳斯·施特克林出其门下",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "之后成为巴塞尔伯克哈特·曼戈尔德的一名学生"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体海报作品",
+     "state": "not_found",
+     "scope": "教育与作品清单本章无据",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "伯克哈特·曼戈尔德（Burkhard Mangold, 1873—1950）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "曼戈尔德处在「叙事」与「商业」的交点上，本章用他证明瑞士现代海报不是从纯艺术直接跳出的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-baumberger-ch24",
+   "title": "奥托·鲍姆贝格尔",
+   "description": "1889—1961。瑞士海报设计师，关注巴黎、柏林、慕尼黑的广告新趋势。1919 年为帽商鲍曼所作海报构图简洁，被视为对本土绘画传统的背离；1923 年为 PKZ 所作外套海报获国际认可。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Otto Baumberger",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·鲍姆贝格尔（Otto Baumberge, 1889—1961）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1961",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·鲍姆贝格尔（Otto Baumberge, 1889—1961）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "他们更关注起源于巴黎、柏林和慕尼黑的艺术及广告方面的新趋势"
+      },
+      {
+       "block": "S0230",
+       "quote": "鲍姆贝格尔和施特克林都是这家公司的优秀海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "鲍曼帽商海报（1919）；PKZ 外套海报（1923）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报"
+      },
+      {
+       "block": "S0230",
+       "quote": "鲍姆贝格尔极具意义的1923年的海报描绘了外套的一部分"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "PKZ 外套海报作为唯一瑞士案例登上奇肖尔德《基本排版》特刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "这一海报获得了国际认可，作为唯一一个瑞士案例刊登在了德国扬·奇肖尔德 Typographische"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·鲍姆贝格尔（Otto Baumberge, 1889—1961）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "鲍姆贝格尔是本章「背离绘画传统」的转折人物，其价值由国际刊物的一次转载确认。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-stoecklin-ch24",
+   "title": "尼克劳斯·施特克林",
+   "description": "1896—1982。曾在慕尼黑学习应用艺术，后为曼戈尔德的学生。擅长单一图像附加制造商名字的海报；1927 年《加巴止咳药》是德国 sachplakat 风格在瑞士的最佳作品之一，同时也能作更传统的海报，画作时带超现实主义意蕴。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Niklaus Stoecklin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "尼克劳斯·施特克林（Niklaus Stoecklin, 1896—1982）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1982",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "尼克劳斯·施特克林（Niklaus Stoecklin, 1896—1982）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "慕尼黑应用艺术学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "尼克劳斯·施特克林曾在慕尼黑学习应用艺术"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "伯克哈特·曼戈尔德（巴塞尔）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "之后成为巴塞尔伯克哈特·曼戈尔德的一名学生"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他也创作了许多单一图像附加制造商名字的海报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《加巴止咳药》海报（1927）；PKZ 背身男子海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他于1927年设计的加巴（Gaba）止咳药海报是德国“sachplakat”海报风格在瑞士最好的作品之一"
+      },
+      {
+       "block": "S0232",
+       "quote": "公司其他三幅与众不同的海报是尼克劳斯·施特克林创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "技术多样，亦能作传统海报，画作带超现实主义意蕴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "但是施特克林的技术多种多样，他也能创作更加传统的海报，有时候他的画作还会传达出超现实主义的意蕴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒地、执业机构与作品总数",
+     "state": "not_found",
+     "scope": "执业机构与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "尼克劳斯·施特克林曾在慕尼黑学习应用艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "施特克林把 sachplakat 的「物—名」结构带到瑞士，同时保留绘画能力，是本章少见的双向型作者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-morach-ch24",
+   "title": "奥托·莫拉克",
+   "description": "1887—1973。瑞士海报设计师，与鲍姆贝格尔、施特克林同属关注巴黎、柏林、慕尼黑广告新趋势的一代，本章仅并列提及，未记具体作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Otto Morach",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·莫拉克（Otto Morach, 1887—1973）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·莫拉克（Otto Morach, 1887—1973）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "他们更关注起源于巴黎、柏林和慕尼黑的艺术及广告方面的新趋势"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "广告海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·莫拉克（Otto Morach, 1887—1973）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景、执业地与具体作品",
+     "state": "not_found",
+     "scope": "生平与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·莫拉克（Otto Morach, 1887—1973）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莫拉克在本章只作为「新一代」的一个名字出现，其价值在于标记瑞士海报的代际更替。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "actor",
+   "id": "institution-wolfensberger-ch24",
+   "title": "J.E.沃尔芬博格（J.E. Wolfensberger）",
+   "description": "苏黎世的平版印刷商，20 世纪二三十年代期间发布了许多新颖的瑞士广告海报。本章以它说明瑞士海报的新样式由印刷商一侧推动，而非仅由设计师发起。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "J.E.沃尔芬博格（J.E. Wolfensberger）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "苏黎世的平版印刷商J.E.沃尔芬博格（J.E.Wolfensberger）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营平版印刷企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "苏黎世的平版印刷商J.E.沃尔芬博格（J.E.Wolfensberger）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "苏黎世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "苏黎世的平版印刷商J.E.沃尔芬博格（J.E.Wolfensberger）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "平版印刷；广告海报出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "在20世纪二三十年代期间发布了许多新颖的瑞士广告海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份、规模与存续时间",
+     "state": "not_found",
+     "scope": "创立与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "苏黎世的平版印刷商J.E.沃尔芬博格（J.E.Wolfensberger）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "印刷商在瑞士承担了「出版者」角色，这一点与荷兰、德国的海报生产组织方式不同。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-baumberger-baumann-1919-ch24",
+   "title": "鲍姆贝格尔鲍曼帽商海报",
+   "description": "奥托·鲍姆贝格尔 1919 年为帽商鲍曼设计，构图简洁：一顶黑色高顶礼帽置于简单背景中，下方配以文字。本章判定它「相较于国际舞台没有多大新意」，但显示了对卡蒂诺克斯等本土绘画传统的背离。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "帽商鲍曼海报（奥托·鲍姆贝格尔）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "商业广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥托·鲍姆贝格尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "帽商鲍曼（Baumann）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "其1919年为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记印刷方式与纸张",
+     "state": "not_found",
+     "scope": "印刷与纸张本章无据",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "这幅海报构图简洁，一顶黑色高顶礼帽置于简单的背景中"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以单件商品加文字替代叙事场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "这幅海报构图简洁，一顶黑色高顶礼帽置于简单的背景中，下方配以文字"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "帽子购买者（本章未记具体市场定位）",
+     "state": "not_found",
+     "scope": "市场定位本章无据",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该帽商海报，不含鲍姆贝格尔其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "其1919年为帽商鲍曼（Baumann）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报尺寸、印量与国际反响",
+     "state": "not_found",
+     "scope": "尺寸与反响本章无据",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "虽然这相较于国际舞台没有多大新意"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章对它的评价是双重的：本土意义大（背离绘画传统），国际意义小（无新意）——这种分层判断在本章并不多见。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-stoecklin-gaba-1927-ch24",
+   "title": "《加巴止咳药》海报",
+   "description": "尼克劳斯·施特克林 1927 年设计，被本章评为德国 sachplakat 海报风格在瑞士最好的作品之一。画面描绘一粒黑色菱形药片正掉入一个蓝色剪影人的嘴巴里。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《加巴止咳药》（Gaba）海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "尼克劳斯·施特克林，《加巴止咳药》，海报，1927 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "药品广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他于1927年设计的加巴（Gaba）止咳药海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "尼克劳斯·施特克林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他于1927年设计的加巴（Gaba）止咳药海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1927 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "尼克劳斯·施特克林，《加巴止咳药》，海报，1927 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记具体版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "《加巴止咳药》，海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以单一物件（药片）加剪影人构成因果动作，去除叙事场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "海报描绘一粒黑色菱形药片正掉入一个蓝色剪影人的嘴巴里"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "药片呈黑色菱形，为加巴药片的形状标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "海报描绘一粒黑色菱形药片正掉入一个蓝色剪影人的嘴巴里"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.19（《加巴止咳药》，1927 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "图 24.19：尼克劳斯·施特克林，《加巴止咳药》，海报，1927 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该药品海报，不含施特克林其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他于1927年设计的加巴（Gaba）止咳药海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记委托药厂、印量与张贴范围",
+     "state": "not_found",
+     "scope": "委托方与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "海报描绘一粒黑色菱形药片正掉入一个蓝色剪影人的嘴巴里"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「药片落入嘴中」是一个可被瞬间读解的因果图像，正是 sachplakat 的核心手法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "context",
+   "id": "term-sachplakat-ch24",
+   "title": "sachplakat（实物海报）",
+   "description": "德文海报样式名，本章以「单一图像附加制造商名字」界定其手法，并指其为德国样式。施特克林 1927 年的《加巴止咳药》被列为该风格在瑞士的最佳作品之一。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "sachplakat",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "是德国“sachplakat”海报风格在瑞士最好的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "term_language",
+     "value": "德语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "是德国“sachplakat”海报风格在瑞士最好的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "实物海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他也创作了许多单一图像附加制造商名字的海报"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以单一物件图像为主体、附加制造商名字，代替叙事场景的广告海报样式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他也创作了许多单一图像附加制造商名字的海报"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章记其为德国样式，在瑞士由施特克林等人采用；不等同于瑞士本土的绘画性海报传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "是德国“sachplakat”海报风格在瑞士最好的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "style_name",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "是德国“sachplakat”海报风格在瑞士最好的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "usage_examples",
+     "value": "施特克林《加巴止咳药》海报（1927）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他于1927年设计的加巴（Gaba）止咳药海报是德国“sachplakat”海报风格在瑞士最好的作品之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词的首见时间与提出者",
+     "state": "not_found",
+     "scope": "词源与首见本章无据",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "是德国“sachplakat”海报风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章把一个德文样式名直接用于瑞士作品评价，说明 1920 年代瑞士海报的坐标仍以德国为参照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-laubi-ch24",
+   "title": "雨果·劳比",
+   "description": "1888—1959。瑞士海报设计师，本章列为「不太出名」但采纳了鲍姆贝格尔与施特克林所开创现代风格的一批作者之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hugo Laubi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "雨果·劳比（Hugo Laubi, 1888—1959）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1959",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "雨果·劳比（Hugo Laubi, 1888—1959）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "一些不太出名的设计师如雨果·劳比（Hugo Laubi, 1888—1959）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "现代风格广告海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "亦采纳了鲍姆贝格尔和施特克林所开创的现代风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "一些不太出名的设计师如雨果·劳比（Hugo Laubi, 1888—1959）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "劳比代表「现代风格的接受面」：本章以三人组说明新样式在瑞士已扩散到二线作者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-boeckli-ch24",
+   "title": "卡尔·伯克利",
+   "description": "1889—1970。瑞士海报设计师，与劳比、库恩同属采纳鲍姆贝格尔与施特克林现代风格的一批「不太出名」的作者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Carl Böckli",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卡尔·伯克利（Carl Böckli, 1889—1970）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1970",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卡尔·伯克利（Carl Böckli, 1889—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卡尔·伯克利（Carl Böckli, 1889—1970）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "现代风格广告海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "亦采纳了鲍姆贝格尔和施特克林所开创的现代风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卡尔·伯克利（Carl Böckli, 1889—1970）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "伯克利与劳比、库恩并列，本章以三人标示瑞士现代海报的「底部扩散」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-kuhn-ch24",
+   "title": "查尔斯·库恩",
+   "description": "1903—1999。瑞士海报设计师，本章列为采纳鲍姆贝格尔与施特克林现代风格的较不知名作者之一（原文其名与生卒年跨块分列）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Kuhn",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "查尔斯·库恩（Charles"
+      },
+      {
+       "block": "S0229",
+       "quote": "Kuhn, 1903—1999）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1999",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "Kuhn, 1903—1999）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "亦采纳了鲍姆贝格尔和施特克林所开创的现代风格"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "现代风格广告海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "亦采纳了鲍姆贝格尔和施特克林所开创的现代风格"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "原文姓名止于块末「Charles」，生卒年另起一块「Kuhn, 1903—1999）」，系排版跨块断行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "查尔斯·库恩（Charles"
+      },
+      {
+       "block": "S0229",
+       "quote": "Kuhn, 1903—1999）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与具体作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "Kuhn, 1903—1999）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "库恩一条正好落在断行处，本章对他仅有并列提及，故只作低置信度登记。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "actor",
+   "id": "institution-pkz-ch24",
+   "title": "「汉堡-凯尔」（Burger-Kehl & Co.）／PKZ",
+   "description": "男士服装连锁店，以「PKZ」商标推广时尚男装。1908 年起委托慕尼黑霍尔维恩公司以新德国式平面广告风格作海报，不久改请瑞士艺术家，二三十年代聘请鲍姆贝格尔、施特克林等创作大量风格多样的海报。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "「汉堡-凯尔」（Burger-Kehl & Co.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "“汉堡-凯尔”（Burger-Kehl & Co.）是一家男士服装连锁店"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "男士服装连锁企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "是一家男士服装连锁店"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1908 年前已营业（1908 年已委托海报）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "早在1908年，“汉堡-凯尔”就委托慕尼黑的路德维希·霍尔维恩（Ludwig Hohlwein）公司创作海报"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "PKZ",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "以“PKZ”的商标推广自己的时尚男装"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "时尚男装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "以“PKZ”的商标推广自己的时尚男装"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "奥托·鲍姆贝格尔；尼克劳斯·施特克林；亚历克斯·狄格曼；彼得·波克哈瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "鲍姆贝格尔和施特克林都是这家公司的优秀海报设计师"
+      },
+      {
+       "block": "S0232",
+       "quote": "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）的海报描绘的是一个“PKZ”的盒子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模、门店数与存续时间",
+     "state": "not_found",
+     "scope": "规模与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "“汉堡-凯尔”（Burger-Kehl & Co.）是一家男士服装连锁店"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "PKZ 是本章唯一被完整追踪「委托方如何换设计策略」的商业客户：从德国样式到瑞士作者，再到多风格并置。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-baumberger-pkz-1923-ch24",
+   "title": "鲍姆贝格尔 PKZ 外套海报",
+   "description": "1923 年为「汉堡-凯尔」所作，画面描绘外套的一部分，外套上缝有「PKZ」商标标签——把商标本身变成构图主体。本章记其获国际认可，是唯一被收入奇肖尔德《基本排版》特刊的瑞士案例。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "PKZ 海报（奥托·鲍姆贝格尔）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "图24.20：奥托·鲍姆贝格尔，PKZ，海报，1923年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "服装广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "鲍姆贝格尔极具意义的1923年的海报描绘了外套的一部分"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥托·鲍姆贝格尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "图24.20：奥托·鲍姆贝格尔，PKZ，海报，1923年。"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "「汉堡-凯尔」（Burger-Kehl & Co.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "“汉堡-凯尔”（Burger-Kehl & Co.）是一家男士服装连锁店"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "图24.20：奥托·鲍姆贝格尔，PKZ，海报，1923年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "海报，1923年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以局部外套加缝制商标替代整体人像与叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "海报描绘了外套的一部分，而外套上缝制有明显的“PKZ”商标标签"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "外套上缝有明显的「PKZ」商标标签",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "外套上缝制有明显的“PKZ”商标标签"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.20（PKZ 海报，1923 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "图24.20：奥托·鲍姆贝格尔，PKZ，海报，1923年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该 PKZ 外套海报，不含同客户其他海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "鲍姆贝格尔极具意义的1923年的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报尺寸、印量与保存机构",
+     "state": "not_found",
+     "scope": "尺寸与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "描绘了外套的一部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把「标签」放大为图像主体，是本章所见最接近现代品牌广告的手法，也是它被德国刊物收录的原因。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "series",
+   "role": "subject",
+   "id": "work-pkz-poster-series-ch24",
+   "title": "PKZ 服装广告海报系列",
+   "description": "20 世纪二三十年代「汉堡-凯尔」聘请瑞士杰出海报设计师创作的大量风格多样海报。与其他制造商不同，PKZ 广告给观者很大想象空间，依托对服装质量的自信，用各种新颖图片展现形象。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "PKZ 服装广告海报系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "“汉堡-凯尔”聘请瑞士杰出海报设计师创作了大量风格多样的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "系列广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "创作了大量风格多样的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "「汉堡-凯尔」（Burger-Kehl & Co.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "20世纪二三十年代，“汉堡-凯尔”聘请瑞士杰出海报设计师创作了大量风格多样的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥托·鲍姆贝格尔；尼克劳斯·施特克林；亚历克斯·狄格曼；彼得·波克哈瑟；约翰·阿尔纳；赫尔曼·布莱瑟尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "鲍姆贝格尔用几种不同的幽默方式呈现“PKZ”的商标"
+      },
+      {
+       "block": "S0232",
+       "quote": "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）的海报描绘的是一个“PKZ”的盒子"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "20 世纪二三十年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "20世纪二三十年代，“汉堡-凯尔”聘请瑞士杰出海报设计师创作了大量风格多样的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与印量）",
+     "state": "not_found",
+     "scope": "版式与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "创作了大量风格多样的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以多样图片与幽默手法呈现商标，制造想象空间而非直接展示商品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "“PKZ”服装的广告给人们很大的想象空间，依托对“PKZ”服装质量的自信，使用各种新颖图片展现其形象"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "大量（本章未记具体件数）",
+     "state": "inferred",
+     "basis": "本章仅言「大量」，未给件数",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "创作了大量风格多样的海报"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "施特克林背身男子；狄格曼鞋盒；波克哈瑟大纽扣；鲍姆贝格尔男士大衣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "还有彼得·波克哈瑟（Peter Birkhauser, 1911—1976）创作的海报，描绘了一个大大的纽扣，底部配以“PKZ”商标字样"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述系列整体，单幅另建卡（鲍姆贝格尔外套海报已单列）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "公司其他三幅与众不同的海报是尼克劳斯·施特克林创作的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的总件数、投放年份分布与代理机构",
+     "state": "not_found",
+     "scope": "件数与投放本章无据",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "创作了大量风格多样的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "PKZ 的做法接近「品牌形象」而非「产品广告」，本章用它说明瑞士商业客户对多风格并置的容忍度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-diggelman-ch24",
+   "title": "亚历克斯·狄格曼",
+   "description": "1902—1987。瑞士海报设计师，为 PKZ 所作海报描绘一个「PKZ」盒子，盒中只露出衬衫的一小部分。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alex Diggelman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1987",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）的海报描绘的是一个“PKZ”的盒子"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "PKZ 鞋盒露衬衫海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "描绘的是一个“PKZ”的盒子，盒子只露出了衬衫的一小部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与 PKZ 之外的作品",
+     "state": "not_found",
+     "scope": "教育与其余作品本章无据",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「盒子只露出一小截衬衫」与鲍姆贝格尔的「外套局部」同属省略法，是 PKZ 系列的共同语法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-birkhauser-ch24",
+   "title": "彼得·波克哈瑟",
+   "description": "1911—1976。瑞士海报设计师，为 PKZ 所作海报描绘一个大大的纽扣，底部配以「PKZ」商标字样。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Peter Birkhauser",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "彼得·波克哈瑟（Peter Birkhauser, 1911—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1911—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "彼得·波克哈瑟（Peter Birkhauser, 1911—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "彼得·波克哈瑟（Peter Birkhauser, 1911—1976）创作的海报，描绘了一个大大的纽扣"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "PKZ 大纽扣海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "描绘了一个大大的纽扣，底部配以“PKZ”商标字样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与 PKZ 之外的作品",
+     "state": "not_found",
+     "scope": "教育与其余作品本章无据",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "彼得·波克哈瑟（Peter Birkhauser, 1911—1976）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "波克哈瑟把尺度推到「纽扣占满画面」，与狄格曼的「盒子」构成同一系列的两极。",
+   "questions": ""
+  }
+ ]
+}

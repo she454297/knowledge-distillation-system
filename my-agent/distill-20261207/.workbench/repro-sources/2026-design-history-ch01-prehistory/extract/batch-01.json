@@ -1,0 +1,510 @@
+{
+  "doc_id": "2026-design-history-ch01-prehistory",
+  "batch": "batch-01",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-prehistoric-ch01",
+      "title": "史前（prehistoric）",
+      "aliases": [
+        "prehistoric",
+        "史前史（prehistory）"
+      ],
+      "description": "指与“原始”概念相关联的人类早期阶段，在本章被作为设计史叙述起点的时期术语使用。卡片只处理该词的含义与适用范围，不含具体分期年代。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "prehistoric",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "术语 “史前”（prehistoric）曾经是与原始的概念相关"
+            }
+          ]
+        },
+        {
+          "key": "term_language",
+          "value": "en",
+          "state": "inferred",
+          "basis": "原文括注的词形为英文拼写，来源未标注语种",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "术语 “史前”（prehistoric）曾经是与原始的概念相关"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "史前",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "术语 “史前”（prehistoric）曾经是与原始的概念相关"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "与“原始”概念相关联的人类早期阶段；近数十年学界已修正此前对该阶段创造力与适应能力的低估。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "学者们发现早期人类和其祖先的创造力与适应能力要比人们先前认为的强大许多"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "适用范围随“历史”的定义而变：广义定义可上溯至宇宙或银河系产生时期，狭义定义自人类留下可解释其生活方式的语言痕迹起算；本章取狭义，并以新石器时期定居生活为叙述起点。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "其他学者更愿意从人类最先留下有迹可循的、能够以此解释其生活方式的语言痕迹开始理解历史"
+            },
+            {
+              "block": "S0007",
+              "quote": "笔者拥护后者的理论，所以开始用一个章节展开以新石器时期定居生活为起点的史前史叙述"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词指一个时期范畴，不是材料名、工艺名、器物类型名或职务名",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "术语 “史前”（prehistoric）曾经是与原始的概念相关"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与“史前史”（prehistory）、“历史”（history）的界分不是人类进化史的界线，而是取决于学者对历史起点的取舍。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "对 “史前史”（prehistory）和 “历史”（history）的不同理解超越了人类的进化史范畴"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录该时期术语的含义、与“历史”的分界以及本章采用的叙述起点；旧石器、中石器、新石器的具体年代界线不在本卡范围内。",
+          "state": "inferred",
+          "basis": "依本批块 S0007 的论述范围界定，年代界线留待分期体系相关卡片承接",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "笔者拥护后者的理论，所以开始用一个章节展开以新石器时期定居生活为起点的史前史叙述"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以该词划定全书叙述的时间起点，并把“史前”从“原始”的价值判断中剥离出来。",
+      "questions": "本章只交代了取狭义的立场，未讨论该立场与考古学分期实践之间的具体差异。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-civilization-ch01",
+      "title": "文明（civilization）",
+      "description": "指被看作城市居民的定居群体及其成就，本章将其出现与石器时代的结束相联系。卡片只处理该词在史前史分期中的用法与歧义。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0001–S0010；来源只给中文“文明”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "文明",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "历史上用来描述被看作城市居民的定居群体，这些群体在农业、贸易、交通、技术、科学、法律、艺术与文字书写等方面取得过很大成就。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "历史上这个词曾被用来描述那些被看作是城市居民的定居群体"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "该词含义有歧义；芒福德把与早期文明相关的活动视作文明的表现，同时把文化定义为与组织化生活方式的分离，所指为狩猎者和采集者组成的小社会。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现"
+            },
+            {
+              "block": "S0008",
+              "quote": "将文化定义为与组织化生活方式的分离"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词指一种社会状态范畴，不属于材料、工艺、器物类型或职务名",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "尽管“文明”一词可能会有歧义"
+            }
+          ]
+        },
+        {
+          "key": "broader_terms",
+          "value": "史前史分期",
+          "state": "inferred",
+          "basis": "来源把文明社会的出现当作石器时代结束的时间标志，故其上位语境是史前史分期",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与“文化”的用法相区分：本章转述的芒福德用法把文化界定为与组织化生活方式的分离，而非文明的同义词。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "将文化定义为与组织化生活方式的分离"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该词在史前史分期中的用法、歧义及本章转述的芒福德界定，不含判断文明形成的考古学标准。",
+          "state": "inferred",
+          "basis": "依本批块 S0008 的论述范围界定，考古学标准来源未涉及",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "尽管“文明”一词可能会有歧义"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它给石器时代的终点提供判据，同时借芒福德的界定把“文明”与“文化”分开使用。",
+      "questions": "来源只说该词“可能会有歧义”，未列举歧义的具体分歧点。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-three-period-system-ch01",
+      "title": "石器、青铜、铁器三时期系统",
+      "description": "以石头、青铜、铁三种原材料的使用划分三个时期的史前史分期系统，本章把它放在史前史划分争论的中心。卡片只记录本章给出的划分依据，不含该体系的形成史。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0001–S0010；来源只描述该系统，未给原语言名称"
+        },
+        {
+          "key": "term_zh",
+          "value": "石器、青铜、铁器三时期系统",
+          "state": "inferred",
+          "basis": "来源未给固定名称，此处按其划分依据（石头、青铜、铁三种原材料）概括命名",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "这个系统以石头、青铜、铁三种原材料的使用进行划分"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "把“能人”与人类工具制造分离为三个时期的系统，划分依据是石头、青铜、铁三种原材料的使用。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "该系统处在史前史划分争论的中心；其第一个时期（石器时代）的结束在时间上大致与“文明”社会的出现一致。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该系统是一个分期框架，不是材料名、工艺名或器物类型名",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "这个系统以石头、青铜、铁三种原材料的使用进行划分"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章对该系统划分依据与所处争论位置的陈述；该体系由谁在何时提出、三时期内部分期，均不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块只出现划分依据与争论位置，提出者与内部分期在其他块中出现，留待相应批次承接",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把该体系作为史前史分期的争论焦点，并用它给石器时代的终点定位。",
+      "questions": "来源称其为“争论中心”，但本批块未交代争论双方的具体主张。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-homo-habilis-ch01",
+      "title": "能人（Homo habilis）",
+      "description": "本章所称的第一个工具制造者，被视为人类的祖先物种。卡片只记录来源给出的学名、生存年代与工具制造者身份。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "Homo habilis",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "被称为“能人”（Homo habilis）"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "能人",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "被称为“能人”（Homo habilis）"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "人类的祖先物种，生存在 260 万年至 170 万年前的旧石器时代早期，被本章视为第一个工具制造者。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "这一物种生存在260万年到170万年前的旧石器时代早期"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "该物种的生存年代落在旧石器时代早期；本章用它把工具制造的起点推到人类起源之前。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "制造人类生活所必需的工具、设备、仪器和图像是一项要追溯到人类起源之前的基本活动"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词是物种名而非材料、工艺、器物类型或职务名，在现有受控子类中归入一般概念",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "被称为“能人”（Homo habilis）"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录来源所述的学名、生存年代与工具制造者身份；该物种的体质特征、化石产地与分类争议不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0004 只给出学名、年代与工具制造者身份",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "他是我们人类的祖先，被称为“能人”（Homo habilis）"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以该物种为全书叙述的起点，并据此主张工具制造早于人类起源。",
+      "questions": "来源未说明该物种与后续人种之间的谱系关系。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-toolmaking-as-design-origin-ch01",
+      "title": "工具制造作为设计的发端",
+      "description": "本章的核心主张：把工具制造视为设计的一种载体形式，并把智人学会制作工具认定为设计的发端。卡片只记录本章给出的论证，不含器物谱系。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "工具制造与后来的设计共享相似的目的性，因此把工具制造视为设计的载体形式、把智人学会制作工具认定为设计的发端是成立的。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "我们可以将其认定为设计的发端"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "将工具制造和其后引发了工业革命的活动视为设计的载体形式是有益的",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0006",
+              "quote": "将工具制造和其后引发了工业革命的活动视为设计的载体形式是有益的"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "针对把设计等同于 16 世纪以来、尤其是工业革命时期活动的狭义用法而提出。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "以及它与16世纪开始的尤其是工业革命期间称作的设计有很大的不同"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "工具制造与几千年后的批量生产货物设计有相似的目的性；部分早期工具制造已存续几个世纪，工业化社会亦采用大规模生产技术；智人学会创造和制作工具这一活动可认定为设计的发端。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "其理由来源于蓬勃的工具制造活动和几千年后的批量生产货物的设计，这两者之间有着相似的目的性"
+            },
+            {
+              "block": "S0006",
+              "quote": "一些早期的工具制造已经存续了几个世纪，甚至工业化社会亦采用了大规模生产的技术"
+            },
+            {
+              "block": "S0009",
+              "quote": "人类祖先逐渐进化成智人，他们学会了创造和制作工具"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "设计；史前；能人",
+          "state": "inferred",
+          "basis": "主张以“设计”与“史前”为界定对象，以“能人”为叙述起点",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "我们怎样才能证明使用术语“设计”（design）来归纳这项活动是正确的呢"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章关于工具制造与设计同源性的论证；具体器物的形制、年代与工艺序列不在本卡范围内。",
+          "state": "inferred",
+          "basis": "依本批块 S0005、S0006、S0009 的论证范围界定",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "其理由来源于蓬勃的工具制造活动和几千年后的批量生产货物的设计"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此主张把设计史的起点从 16 世纪前移到工具制造，从而给整章确立合法性。",
+      "questions": "来源承认该活动并非起源于人类，却仍用“设计”统摄，二者之间的张力未在本批块内解决。"
+    }
+  ],
+  "mentions": [
+    {
+      "surface": "刘易斯·芒福德",
+      "block": "S0008",
+      "reason": "a3 为假：来源只转述其一个界定，未述其身份、生卒与执业，建 person 卡会三缺其二"
+    },
+    {
+      "surface": "人类进化过程",
+      "block": "S0008",
+      "reason": "仅出现书名与原作者，无出版项，不单独建 publication 卡"
+    }
+  ]
+}

@@ -1,0 +1,1987 @@
+{
+ "doc_id": "2026-design-history-ch16-asia-africa-preindustrial",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-africa-partition-ch16",
+   "title": "非洲次大陆的瓜分（1870—1900）",
+   "description": "1870至1900年间，英国、法国、比利时、德国等欧洲国家把非洲次大陆瓜分为20多个殖民地，埃塞俄比亚与利比亚是少数保持独立者。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民瓜分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "这些国家将非洲次大陆瓜分成20多个殖民地"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1870至1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "在1870至1900年间，这些国家将非洲次大陆瓜分成20多个殖民地"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "非洲次大陆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "这些国家将非洲次大陆瓜分成20多个殖民地"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "英国、法国、比利时、德国及几个其他欧洲国家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "英国，同法国、比利时、德国以及几个其他欧洲国家一样，都是活跃的非洲殖民统治者"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "至1870年非洲奴隶交易大体消失，殖民大国把兴趣转向木材、橡胶、棕榈油等原材料的进口",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "至1870年，非洲奴隶交易大体消失，殖民大国将兴趣点转移至原材料的进口上，如木材、橡胶和棕榈油"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "列强以武力与外交划界的方式把次大陆分割为20多个殖民地，埃塞俄比亚与利比亚未被划入",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "都是活跃的非洲殖民统治者"
+      },
+      {
+       "block": "S0084",
+       "quote": "埃塞俄比亚和利比亚是例外，它们在这一时期仍保持独立"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "非洲被划为20多个殖民地；埃塞俄比亚和利比亚在这一时期仍保持独立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "埃塞俄比亚和利比亚是例外，它们在这一时期仍保持独立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记瓜分的结果与动因，未记柏林会议等外交过程",
+     "state": "inferred",
+     "basis": "瓜分的外交程序与划界依据本章未记",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "这些国家将非洲次大陆瓜分成20多个殖民地"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瓜分的经济动因在此被点明为原料进口的转向：奴隶贸易终止并未终止掠夺，只是换了对象。",
+   "questions": "埃塞俄比亚与利比亚何以例外？本章只标为例外，未作解释。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-gatling-gun-ch16",
+   "title": "加特林机枪",
+   "description": "美国人理查德·乔丹·加特林1862年取得专利的转管机枪，早期在转动支架上装6支枪管，后期为10支，可在一分钟内发射320发子弹。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "转管机枪（火器）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "他们使用的主要武器包括加特林机枪"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "理查德·乔丹·加特林（Richard Jordan Gatling）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "美国人理查德·乔丹·加特林（Richard Jordan Gatling, 1818—1903年）在1862年获得其专利权"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1862年取得专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在1862年获得其专利权"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属枪管与转动支架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "最初的加特林机枪在转动支架上安装了6支枪管"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "转动支架上并联多支枪管，早期6支、后期10支",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "后期的机枪则由10支枪管组成"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "以手摇转动多枪管实现连续供弹与连发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "可使枪手在1分钟发射320发子弹"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "欧洲列强控制大量非洲人口的主要武器之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "先进的武器推动了欧洲人对大量非洲人口的"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "早期6管型与后期10管型；马克沁机枪示范后销量下滑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "这支枪的销售量下滑了"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记具体型号、口径与存世实物，仅据图16.09的连带记述",
+     "state": "not_found",
+     "scope": "型号与实物边界本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "最初的加特林机枪在转动支架上安装了6支枪管"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记管数、射速与销量变化，未记口径、重量与产量",
+     "state": "inferred",
+     "basis": "口径、重量与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在1862年获得其专利权"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章技术—权力关系的第一个实物证据：射速差直接换算为殖民控制能力。",
+   "questions": "一份 1862 年的美国专利，如何成为 1890 年代非洲战场上的决定性装备？本章未追这一扩散链。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-gatling-richard-ch16",
+   "title": "理查德·乔丹·加特林",
+   "description": "1818—1903年的美国发明家，1862年获得加特林机枪专利，该枪成为欧洲列强在非洲的重要武器。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Jordan Gatling（理查德·乔丹·加特林）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "理查德·乔丹·加特林（Richard Jordan Gatling, 1818—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1818—1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "理查德·乔丹·加特林（Richard Jordan Gatling, 1818—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "美国发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "美国人理查德·乔丹·加特林"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "1862年取得加特林机枪专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在1862年获得其专利权"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "加特林机枪（早期6管、后期10管）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "最初的加特林机枪在转动支架上安装了6支枪管"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其国籍、生卒年与专利，未记其他发明",
+     "state": "inferred",
+     "basis": "其他发明与生产经历本章未记",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "美国人理查德·乔丹·加特林"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的发明经欧洲军队采购进入非洲战场，是\"技术中立\"说法最直接的反例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-maxim-gun-ch16",
+   "title": "马克沁机枪",
+   "description": "海勒姆·马克沁1885年向英国军队示范的自动便携式机枪，依靠每发子弹的反冲力退壳并装填下一发，每分钟可发射500发，相当于100支来复枪的火力。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自动机枪（火器）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "向英国军队示范了其发明的自动便携式机枪"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "海勒姆·马克沁（Hiram Maxim）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885年向英国军队示范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在1885年美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）向英国军队示范了其发明的自动便携式机枪"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属枪身与弹链供弹机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "马克沁机枪依靠每一发子弹的反冲力来弹出弹壳并填充下一发子弹"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "以反冲作用完成退壳与再装填的自动机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "马克沁机枪依靠每一发子弹的反冲力来弹出弹壳并填充下一发子弹"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "自动连发，每分钟500发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "它可以每分钟发射500发子弹，相当于100支来复枪的火力"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "英国及其他欧洲国家军队的制式武器，用于殖民战争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "不仅英国的军队使用马克沁机枪，其他欧洲国家的军队也使用该武器"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "使加特林机枪销量下滑的替代型武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "这支枪的销售量下滑了"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记具体型号、口径与存世实物；图16.09仅见其与斯坦利同框",
+     "state": "not_found",
+     "scope": "型号与实物边界本章无据",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "图 16.09: 亨利·莫顿·斯坦利与马克沁机枪，非洲，1887 年。"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章图16.09为\"亨利·莫顿·斯坦利与马克沁机枪\"，1887年，非洲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "图 16.09: 亨利·莫顿·斯坦利与马克沁机枪，非洲，1887 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记原理与射速，未记口径、重量与产量",
+     "state": "inferred",
+     "basis": "口径、重量与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "它可以每分钟发射500发子弹"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一把枪被拆解成\"反冲—退壳—装填\"三个动作来说明，这正是本章把武器当作设计物来写的做法。",
+   "questions": "射速优势在1898年苏丹战役中被实际检验，武器差距如何转化为战术结果？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-maxim-hiram-ch16",
+   "title": "海勒姆·马克沁",
+   "description": "1840—1916年的美国发明家，1885年向英国军队示范其自动便携式机枪，该枪为多国军队采用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hiram Maxim（海勒姆·马克沁）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "海勒姆·马克沁（Hiram Maxim, 1840—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1840—1916年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "海勒姆·马克沁（Hiram Maxim, 1840—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "美国发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "美国发明家海勒姆·马克沁"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "马克沁机枪（向英国军队示范的自动便携式机枪）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "向英国军队示范了其发明的自动便携式机枪"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "本章未记其专利号与年份",
+     "state": "not_found",
+     "scope": "专利信息本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "其发明的自动便携式机枪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其国籍、生卒年与机枪示范",
+     "state": "inferred",
+     "basis": "其他发明与商业经历本章未记",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与加特林同为美国人，武器却由欧洲军队采用——技术供给与殖民使用之间的国别错位值得注意。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-sudan-campaign-ch16",
+   "title": "英军占领苏丹的战役（1898）",
+   "description": "1898年英国军队占领苏丹的战役，英军仅44门大炮与20支马克沁机枪，击败人数远多的50,000人托钵僧军，数千名托钵僧士兵阵亡。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民征服战役",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "在1898年英国军队占领苏丹的战役中"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "苏丹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "英国军队占领苏丹的战役"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "英国军队；托钵僧军（约50,000人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "却打败了人数远远多于他们、拥有50,000人的托钵僧军"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "英军以44门大炮与20支马克沁机枪对付人数占绝对优势的托钵僧军，机枪火力成为胜负关键",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "当时，英军只有44门大炮和20支马克沁机枪"
+      },
+      {
+       "block": "S0086",
+       "quote": "几千名托钵僧士兵在这场战争中丧生"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "英军获胜并占领苏丹；数千名托钵僧士兵阵亡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "几千名托钵僧士兵在这场战争中丧生"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "被用来说明欧洲部队在与非洲其他地区当地部队作战中获胜的技术原因",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "欧洲部队在与非洲其他地区的当地部队作战中 获胜"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记双方装备数量与伤亡，未记战役地名、日期与指挥官",
+     "state": "inferred",
+     "basis": "战役具体地点与指挥序列本章未记",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "在1898年英国军队占领苏丹的战役中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "44门炮与20挺机枪对50,000人，这一组数字是本章对\"技术差即权力差\"最凝练的量化。",
+   "questions": "托钵僧军的组织与装备状况如何？本章只记人数。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-african-arms-gap-ch16",
+   "title": "非洲军队与欧洲自动武器之间的技术落差",
+   "description": "部分非洲人通过售奴换取欧洲来复枪，也有人自制枪支，但都无法与加特林、马克沁机枪匹敌；标枪、矛与后膛装填步枪在战役中不能抵御优势武器。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "非洲人虽以售奴换取或自制枪支，其武器无法与加特林和马克沁的自动机枪相匹敌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "一些非洲人通过向欧洲人出售奴隶交换并囤积欧洲来复枪，也有一些非洲人制作他们原创的枪支"
+      },
+      {
+       "block": "S0086",
+       "quote": "但是这些武器无法与加特林和马克沁发明的自动机枪相匹敌"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "非洲军队持有的标枪、矛、后膛装填步枪在任意一场战役中都不能帮助其抵御外敌的优越武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "非洲军队所持有的标枪、矛、后膛装填步枪在任意一场战役中都不能帮助他们抵御外敌优越的武器"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "武器获取本身受制于殖民贸易结构：来复枪以售奴为代价换得",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "一些非洲人通过向欧洲人出售奴隶交换并囤积欧洲来复枪"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "结论被推广到非洲其他地区的战事：欧洲部队在当地作战中获胜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "欧洲部队在与非洲其他地区的当地部队作战中 获胜"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章给出的是结果判断，未比较具体战役的战术与地形因素",
+     "state": "inferred",
+     "basis": "未作战役层面的战术分析",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "但是这些武器无法与加特林和马克沁发明的自动机枪相匹敌"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这把\"设计史\"写成了军事史的一部分：器物性能的差距被直接读作政治命运的差距。",
+   "questions": "若把武器差距换算为组织与后勤差距，结论是否仍然成立？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-africa-railways-ch16",
+   "title": "铁路作为殖民统治的技术象征与资源出口通道",
+   "description": "铁路缓解了非洲原料出口的运输困难，既巩固欧洲统治，也加强列强收集与出口非洲资源的能力；铁路由多国多公司零敲碎打建成，缺乏整体规划。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "铁路作为先进科技的象征巩固了欧洲的统治，同时加强了列强收集和出口非洲广阔资源的能力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "铁路作为先进科技的象征巩固了欧洲的统治"
+      },
+      {
+       "block": "S0089",
+       "quote": "同时加强了列强收集和出口非洲广阔资源的能力"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "西方列强开发非洲原材料以供出口时面临的最大问题是极不便利的运输条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "西方列强在开发非洲的原材料用以出口时所面临的最大问题就是极不便利的运输条件"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "修建铁路为英国、德国、法国与比利时的企业家打开新市场，客户大多是殖民政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "修建铁路同时为英国、德国、法国和比利时的企业家打开了新市场"
+      },
+      {
+       "block": "S0089",
+       "quote": "大多数情况下，他们的客户是殖民政府"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "因参与公司众多，洲际铁路系统以零敲碎打的模式建成，缺少整体规划",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "所以洲际铁路系统是以零敲碎打的模式创建起来的，缺少整体的规划"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体线路、里程与投资额",
+     "state": "inferred",
+     "basis": "线路与里程本章无据",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "这个问题通过引入铁路得以缓解"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "铁路在此不是现代化礼物，而是资源抽取的管道：轨道走向由出口需要决定。",
+   "questions": "与第 15 章印度铁路的\"里程与机车自造\"相比，非洲铁路几乎全为进口设备，差异何在？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-africa-machinery-export-ch16",
+   "title": "以成品出口替代在非建厂的殖民商品政策",
+   "description": "欧洲人更愿外销自己制造的成品而非在非洲建厂；对铁路机车、汽车、铁轨及配套设施的大规模出口即此政策的体现，商品主要卖给在非洲的殖民管理者、冒险家与企业家。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "相对于进口成品，欧洲人对外销自己制造的商品更感兴趣；机车、汽车、铁轨及配套设施的大规模出口就是这种政策的体现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "相对于进口成品欧洲人对外销他们自己制造的商品更感兴趣"
+      },
+      {
+       "block": "S0090",
+       "quote": "对铁路机车、汽车、铁轨及相配套设施的大规模出口就是这种政策的体现"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "这类出口实质是对国内使用成品的分配；客户为居住在非洲的欧洲殖民管理者、冒险家与企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "因为这就是对国内使用的成品的分配"
+      },
+      {
+       "block": "S0090",
+       "quote": "这些商品被推销出售给逐渐增长的居住在非洲的欧洲殖民地管理者、冒险家和企业家"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "非洲人是否也消费这些商品，本章明言所知甚少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "非洲人可能也消费这些商品，尽管对于这部分新增的市场我们所知甚少"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章对非洲本地消费只有一句保留，未给贸易统计",
+     "state": "inferred",
+     "basis": "无进出口额与关税数据",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "尽管对于这部分新增的市场我们所知甚少"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条政策解释了非洲为何长期没有本地制造业：机器被卖进来，产品被卖出去，工厂不落地。",
+   "questions": "同一逻辑在第 15 章各殖民地反复出现，非洲的特殊性在于本地消费几乎无从统计。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "tradition",
+   "role": "subject",
+   "id": "culture-african-household-craft-ch16",
+   "title": "殖民时期非洲家庭手工艺的延续",
+   "description": "非洲人对家庭用品的设计并未因殖民而显著变化，传统形式、材料与技术仍被使用；技艺以学徒方式在家庭内传授，手工艺有明确的性别划分。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "家庭手工艺传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "非洲人对家庭用品的设计并未因为殖民而出现显著变化"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "19世纪（本章以19世纪30年代的旅行家记述为据）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "一位欧洲旅行家记述了19世纪30年代津巴布韦的Marawe居民情况"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "非洲各地，本章举证津巴布韦与尼日利亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "一位欧洲旅行家记述了19世纪30年代津巴布韦的Marawe居民情况"
+      },
+      {
+       "block": "S0093",
+       "quote": "在非洲的一些地方，如尼日利亚"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "生活必需品与奢侈品皆自行生产；农耕技术有效，余粮可供出售；铁匠与雕木工为主要手艺人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "无论是生活必需品或奢侈品，都是自己生产的"
+      },
+      {
+       "block": "S0091",
+       "quote": "其他旅行家的报告中提到铁匠和雕木工，他们作为主要的手艺人生产家庭用品"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "铁匠、雕木工、制陶工与编织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "而女人则主要负责制陶和编织"
+      }
+     ]
+    },
+    {
+     "key": "formations",
+     "value": "技艺以学徒方式传授，父传子或叔传侄；打铁与雕木通常为男性，制陶与编织主要为女性，篮编男女皆可",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "技艺传授通常是通过学徒的方式进行，手艺在家庭中由父亲"
+      },
+      {
+       "block": "S0091",
+       "quote": "打铁和雕木通常被认为是男人的活计"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "某些情况下殖民政权会引入制作当地手工艺品的训练，因担心廉价进口产品威胁本地产品市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "在某些情况下，殖民政权会引入制作当地手工艺品的训练"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章所据为欧洲旅行家记述，非本地文献；未记具体部落的技术细节",
+     "state": "inferred",
+     "basis": "证据全为外部旅行者记述，缺本地文本",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "一位欧洲旅行家记述了19世纪30年代津巴布韦的Marawe居民情况"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一节把\"未变\"本身当作设计史的发现：殖民并未立刻改写日常器物的形式与分工。",
+   "questions": "旅行家记述的可信度如何？本章未作史料批判。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-african-household-furniture-ch16",
+   "title": "非洲家庭用具：高脚凳、椅子、头枕与床架",
+   "description": "殖民时期非洲家庭用具的一类：包括农具（锄头、斧子）、陶器（烹饪与贮藏）、捕鱼器具、高脚凳、椅子、头枕与床架，制造工艺、款式与图案因部落而异。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "家庭用具与坐卧家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "产品种类包括农业生产工具如锄头和斧子，陶器器皿如食物烹饪和贮藏工具，以及捕鱼的器具、高脚凳、椅子、头枕和床架"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木、陶、金属（按品类分）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "陶器器皿如食物烹饪和贮藏工具"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "打铁、雕木、制陶与编织，按性别分工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "打铁和雕木通常被认为是男人的活计，而女人则主要负责制陶和编织"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "制造工艺、款式与图案在各部落之间不同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "制造工艺、款式和图案在各部落之间不同"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "欧洲人初到非洲后，部分当地雕木工借鉴欧洲椅子款式，但通常以自己的设计装饰椅子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "一些当地雕木工借鉴了欧洲的椅子款式"
+      },
+      {
+       "block": "S0092",
+       "quote": "尽管他们通常采用自己的设计来装饰椅子"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "烹饪、贮藏、捕鱼、坐卧等日常用途",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "以及捕鱼的器具、高脚凳、椅子、头枕和床架"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记具体某件器物的收藏与尺寸，仅作品类描述",
+     "state": "inferred",
+     "basis": "无单件器物的实物记录",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "产品种类包括农业生产工具如锄头和斧子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章按品类概述，未给出各部落的具体形制",
+     "state": "inferred",
+     "basis": "部落间的形制差异未展开",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "制造工艺、款式和图案在各部落之间不同"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"借鉴款式而自定装饰\"这一句，是本章对殖民地物质文化互动最克制也最准确的描述。",
+   "questions": "欧洲椅子款式通过什么渠道进入非洲木工视野？本章未记。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-dane-gun-ch16",
+   "title": "戴恩枪",
+   "description": "起源于欧洲的长枪管燧石火枪，被尼日利亚当地人称作\"戴恩枪\"，由铁匠制造，与短剑、锄头、斧子、刀具同属有大量需求的铁制品，用于农耕、狩猎与战争。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "长枪管燧石火枪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "一种起源于欧洲的长枪管燧石火枪，被当地人称作戴恩枪的武器"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "尼日利亚当地铁匠（仿制欧洲型式）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "由铁匠制造的产品，如短剑、锄头、斧子、刀具和一种起源于欧洲的长枪管燧石火枪"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁（枪管）与木质枪身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "由铁匠制造的产品"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "由铁匠锻造制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "由铁匠制造的产品"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "国内使用、农业生产与战场；亦用于打猎与战争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "它们在国内使用、农业生产和战场上有大量的需求"
+      },
+      {
+       "block": "S0093",
+       "quote": "而戴恩枪和箭通常被用于打猎和战争"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "农民与猎人；需求延伸至周边城镇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "农民为农业器械提供了现成的市场需求"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "需求不限于当地社区，延伸至周边城镇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "对制陶工和铁匠所产家庭用品的需求不仅局限于当地社区，而且延伸到周边的城镇"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记具体形制、尺寸与存世实物，仅记其型式来源与用途",
+     "state": "not_found",
+     "scope": "型号与实物边界本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "一种起源于欧洲的长枪管燧石火枪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸、点火机构细节与产量",
+     "state": "inferred",
+     "basis": "形制细节与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "被当地人称作戴恩枪的武器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一支欧洲型制的火枪被本地铁匠复制并改名，说明\"引进\"未必等于\"依赖\"：型式可以移植，生产仍在本地铁砧上。",
+   "questions": "戴恩枪与第 15 章日本\"复制战略\"、第 14 章加拿大\"衍生于美国专利\"可否并论？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "scene",
+   "role": "context",
+   "id": "culture-trekboers-ch16",
+   "title": "跋涉的波尔人（trekboers）",
+   "description": "1657年起定居南非的荷兰殖民者后裔，渐次向内陆迁移，以烟草等廉价商品与当地部落交换牲畜，掠夺土地、屠杀当地人并强迫部分当地人成为农场苦力。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "殖民移民群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "他们被称作“跋涉的波尔人”（trekboers）"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1657年起，本章主要记19世纪上半叶的迁移",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "荷兰殖民者早在1657年就居住在南非"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "南非内陆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "荷兰人开始渐渐向内陆迁移"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "以烟草及其他便宜商品与当地部落交换牲畜；从当地人手里掠夺土地、屠杀当地人并强迫部分当地人成为农场苦力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "使用烟草和其他便宜的商品与当地部落交换牲畜"
+      },
+      {
+       "block": "S0095",
+       "quote": "他们从当地人手里掠夺土地，屠杀当地人并强迫一些当地人成为农场苦力"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "由沿海向内陆的持续迁移；1834年前后因英国统治而出现新一轮移民浪潮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "这刺激了荷兰人在1834年左右的新 一轮移民浪潮"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其人口规模、语言与内部组织",
+     "state": "inferred",
+     "basis": "人口与组织形态本章未记",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "他们被称作“跋涉的波尔人”（trekboers）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"用烟草换牲畜\"是本章唯一具体的交换比例描述：廉价商品成为土地占有的前置手段。",
+   "questions": "交换、掠夺与奴役三种获取方式在同一群体身上并存，其比例如何？本章未分。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-british-cape-1806-ch16",
+   "title": "英国占领开普敦殖民地（1806）",
+   "description": "1806年英国占领南非最南端的开普敦殖民地，开始英国在南非的殖民统治，并刺激荷兰人在1834年前后的新一轮移民浪潮。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民地易主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "1806年，英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1806年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "1806年，英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "南非最南端的开普敦殖民地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "英国接管开普敦殖民地，开始在南非的殖民统治",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "开始了英国在南非的殖民统治"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "刺激荷兰人在1834年左右的新一轮移民浪潮，迁往不受英国法律管辖的区域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "这刺激了荷兰人在1834年左右的新 一轮移民浪潮"
+      },
+      {
+       "block": "S0095",
+       "quote": "他们迁移到不受英国法律管辖的区域"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记占领年与后果，未记战争过程与条约",
+     "state": "inferred",
+     "basis": "占领的军事与外交过程本章未记",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "1806年，英国占领了南非最南端的开普敦殖民地"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次殖民地易主改写了内陆的人口分布：移民浪潮的方向由法律管辖边界决定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-south-africa-no-industry-ch16",
+   "title": "南非殖民地未发展工业经济的原因",
+   "description": "南非殖民者虽已具备生产工具与建造木制马车的工艺能力，但因所需商品均可从欧洲获得而不必发展制造工业；对原材料的持续掠夺使工业发展成为难以达成的目标。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "南非殖民者发展了足够的工艺技术来生产工具和建造木制马车，但由于其他需要的商品均可从欧洲获得，因而不需要发展制造工业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "尽管殖民者发展了足够的工艺技术来生产工具和建造木制马车"
+      },
+      {
+       "block": "S0095",
+       "quote": "但是由于其他需要的商品均可以从欧洲获得，所以他们不需要发展制造工业"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "南非殖民者与几年前的美国殖民者不同：前者没有发展工业经济，对原材料的持续掠夺使工业经济发展成为晦暗不明而无法达成的目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "南非殖民者与几年前的美国殖民者的不同就在于前者没有发展工业经济"
+      },
+      {
+       "block": "S0096",
+       "quote": "对原材料的持续掠夺让工业经济的发展成为晦暗不明而无法达成的目标"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "南非经济以农业为主，羊毛与葡萄酒是主要出口物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "南非的经济以农业为主，羊毛和葡萄酒是主要的出口物"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以美国殖民地作对照，指出\"有工艺能力\"与\"有工业经济\"并非同一件事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "南非殖民者与几年前的美国殖民者的不同"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章给出的是结构性判断，未给制造业产值或关税数据",
+     "state": "inferred",
+     "basis": "无制造业统计与关税资料",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "前者没有发展工业经济"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章用这一对照回答了全书的隐含问题：工艺技术为何没有自动长成工业？答案是市场结构而非能力。",
+   "questions": "若英国商品不如此便利地进入南非，本地制造是否会起步？这是本章留下的反事实。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-south-africa-mineral-rush-ch16",
+   "title": "南非的象牙、钻石与黄金开采浪潮（1860年起）",
+   "description": "自1860年起猎人开始出口象牙，探矿者发现钻石与黄金；1870年以后开采钻石与黄金矿的浪潮推动铁路建设，并催生为资本经济所必需的金融机构。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "矿产发现与开采浪潮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "探矿者发现了钻石和黄金"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "自1860年起；1870年以后进入开采浪潮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "自1860年起，猎人开始出口象牙"
+      },
+      {
+       "block": "S0096",
+       "quote": "1870年以后开采钻石和黄金矿的浪潮推动了铁路的建设"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "南非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "1870年以后开采钻石和黄金矿的浪潮推动了铁路的建设"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "猎人出口象牙、探矿者发现钻石与黄金，随后进入大规模开采",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "探矿者发现了钻石和黄金"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "推动铁路建设，并催生为资本经济所必需的金融机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "并催生了为资本经济所必需的金融机构的诞生"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "加速英国政府建立联邦制的自治南非政权；直至1910年英国国会建立作为独立州的南非联邦才真正达成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "新资源的发现同时加速了英国政府建立联邦制的自治的南非政权"
+      },
+      {
+       "block": "S0096",
+       "quote": "直到1910年英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记矿区位置、产量与劳工制度细节",
+     "state": "inferred",
+     "basis": "矿区与产量数据本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "1870年以后开采钻石和黄金矿的浪潮"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "矿产把南非从农业殖民地直接推入资本经济，但跳过的正是制造业这一步。",
+   "questions": "铁路因矿而建，与非洲其他地区\"为出口原料而建\"的铁路在功能上有何差别？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "merger",
+   "role": "context",
+   "id": "event-south-africa-union-ch16",
+   "title": "南非联邦的建立（1910）",
+   "description": "1910年英国国会建立作为独立州的南非联邦，此前新资源的发现加速了英国政府建立联邦制自治政权的进程。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "政治统合（联邦建立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1910年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "直到1910年英国国会建立作为独立州的南非联邦，这点才算真正达成"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "南非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "新资源的发现加速了英国政府建立联邦制自治的南非政权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "新资源的发现同时加速了英国政府建立联邦制的自治的南非政权"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "英国国会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "直到1910年英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "由英国国会立法建立，以独立州的形式统合南非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记联邦的构成单位、宪法条款与自治权限",
+     "state": "inferred",
+     "basis": "联邦结构与宪法本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "英国国会建立作为独立州的南非联邦"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "矿业资本需要统一的市场与劳工制度，联邦正是这一需要的政治形式。",
+   "questions": "\"独立州\"与\"自治\"在原文中并列，其法律含义本章未界定。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-rhodes-cecil-ch16",
+   "title": "塞西尔·罗兹",
+   "description": "1853—1902年的英国企业家，戴比尔斯联合矿业有限公司的联合创始人，该公司1891年的钻石产量占世界总产量的九成。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Cecil Rhodes（塞西尔·罗兹）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "英国人塞西尔·罗兹（Cecil Rhodes, 1853—1902年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1853—1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "英国人塞西尔·罗兹（Cecil Rhodes, 1853—1902年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家、矿业公司联合创始人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "他是戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）的联合创始人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "联合创办戴比尔斯联合矿业有限公司，掌握钻石与黄金特许经营权而致富",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "很多人因掌握钻石和黄金的特许经营权发家致富，如罗兹"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "作者评价：这类致富对在南非建立拥有受过良好教育并极具生产力的中产阶级的创新性经济没有帮助",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "但这对在南非建立拥有受过良好教育并极具生产力的中产阶级的创新性经济并没有帮助"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其公司与财富，未记其政治生涯与在罗得西亚的活动",
+     "state": "inferred",
+     "basis": "政治活动与殖民扩张事迹本章未记",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "很多人因掌握钻石和黄金的特许经营权发家致富，如罗兹"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章\"矿业致富未带来中产阶级经济\"这一判断的人格化对照：个人暴富与社会结构停滞同时成立。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-de-beers-ch16",
+   "title": "戴比尔斯联合矿业有限公司",
+   "description": "塞西尔·罗兹参与联合创办的钻石矿业公司，1891年的钻石产量占世界总产量的九成。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "De Beers Consolidated Mines Ltd.（戴比尔斯联合矿业有限公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "联合股份矿业公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "他是戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）的联合创始人"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "塞西尔·罗兹为联合创始人之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "他是戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）的联合创始人"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "1891年钻石产量占世界总产量的九成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "该公司在1891年的钻石产量占世界总产量的"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "南非",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "戴比尔斯联合矿业有限公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司成立年、矿区与股权结构",
+     "state": "inferred",
+     "basis": "成立年与股权本章无据",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "戴比尔斯联合矿业有限公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家公司占世界产量九成，这一集中度正是本章所说\"小部分企业家致富\"的制度基础。",
+   "questions": "产量占比九成意味着怎样的定价能力？本章未讨论。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-south-africa-mining-inequality-ch16",
+   "title": "南非矿业财富与社会结构的分化",
+   "description": "钻石与黄金的财富愿景吸引企业家，但只有小部分人致富；更多人仍从事农业生产或在银行等支持性机构工作，大量黑人则在钻石矿业与其他开采性产业被当作低薪劳动力剥削。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "钻石和黄金带来的财富愿景吸引了潜在的企业家；小部分企业家通过钻石和黄金致富，更大一部分人仍从事农业生产或在银行等支持性机构工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "钻石和黄金带来的财富愿景吸引了潜在的企业家"
+      },
+      {
+       "block": "S0097",
+       "quote": "小部分企业家通过钻石和黄金致富，更大一部分人仍从事农业生产或在银行等支持性机构工作"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "大量人口、主要包括当地黑人，仍生存在社会最底层，在钻石矿业与其他开采性产业被当作低薪劳动力剥削",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "而大量人口，主要包括当地的黑人，都仍生存在社会最底层"
+      },
+      {
+       "block": "S0097",
+       "quote": "在钻石矿业和其他开采性产业被当作低薪劳动力剥削"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "矿业致富并未在南非建立拥有受过良好教育并极具生产力的中产阶级的创新性经济",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "但这对在南非建立拥有受过良好教育并极具生产力的中产阶级的创新性经济并没有帮助"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "南非殖民者未发展工业经济，对原材料的持续掠夺使工业发展难以达成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "对原材料的持续掠夺让工业经济的发展成为晦暗不明而无法达成的目标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章给出的是结构性描述，未给工资、人口与阶层统计",
+     "state": "inferred",
+     "basis": "无工资与人口数据",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "都仍生存在社会最底层"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "矿业的繁荣与制造业的缺席同时成立，这是本章对\"资源诅咒\"最早的一次具体描述。",
+   "questions": "低薪劳工制度如何被法律固定？本章未涉及。"
+  }
+ ]
+}

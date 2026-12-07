@@ -1,0 +1,301 @@
+{
+ "doc_id": "2026-design-history-ch18-avant-garde",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-marinetti-twenty-typefaces-ch18",
+   "title": "马里内蒂\"用二十种不同字体\"的排版主张",
+   "description": "马里内蒂主张在一件作品中混用约二十种不同字体，认为字体与字号两重要素会增强语言的表现力；他同时批评马拉美寻找稀有词，声明自己的目的是把一个想法或感觉以\"鱼雷似的词汇\"直接扔向读者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "字体混用的数量本身就是表现力，词汇应如投射物而非修辞装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "用二十种不同字体”，他认为这两个元素会增强语言的表现力"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "用二十种不同字体”，他认为这两个元素会增强语言的表现力"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与马拉美\"寻找稀有词\"的路线相反",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "他特别指出要批评马拉美寻找稀有词"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "以\"鱼雷似的词汇\"直接投向读者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "以他自己的意图使用鱼雷似的词汇，并扔向他们的读者"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《Zang Tumb Tumb》等自由之词作品",
+     "state": "inferred",
+     "basis": "本章未逐页标注字体数量",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "他认为这两个元素会增强语言的表现力"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这二十种字体的具体字名",
+     "state": "not_found",
+     "scope": "字体名目本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "用二十种不同字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字体数量被当作强度指标——这是把排版当武器而不是当语法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-futurist-postcard-march-ch18",
+   "title": "未来主义宣传卡：\"三月，不腐烂\"",
+   "description": "马里内蒂设计的未来主义宣传卡：图片一侧是马里内蒂撰写的冗长文本，另一侧是一句口号\"三月，不腐烂\"（March, Don't Rot）；以文本与口号的对峙构成版面。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "宣传卡（图文双栏）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "图片的一侧是马里内蒂撰写的冗长的文本，另一侧则是一句口号，“三月，不腐烂”（March, Don't Rot）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "菲利波·托马索·马里内蒂（文本）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "图片的一侧是马里内蒂撰写的冗长的文本"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "另一侧则是一句口号"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷卡纸（本章未记工艺与开本）",
+     "state": "inferred",
+     "basis": "工艺与开本本章未记",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "图片的一侧是马里内蒂撰写的冗长的文本"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以长文与短句并置，使口号成为视觉落点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "另一侧则是一句口号，“三月，不腐烂”"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "口号：\"三月，不腐烂\"（March, Don't Rot）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "“三月，不腐烂”（March, Don't Rot）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记印数与散发场合",
+     "state": "not_found",
+     "scope": "印数与场合本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "图片的一侧是马里内蒂撰写的冗长的文本"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记图像作者",
+     "state": "not_found",
+     "scope": "图像作者本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "图片的一侧是马里内蒂撰写的冗长的文本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "长文负责论证，口号负责传播——这张卡把两者的分工做在了版面上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-caffe-concerto-ch18",
+   "title": "《咖啡协奏曲：惊喜字母表》（1919）",
+   "description": "坎吉洛 1919 年出版的书，其中创作了更多\"动画的自由文字式\"图像：以字母组合成活动的人物与场景，延续其\"自由词图像\"的路线。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Caffè Concerto: Alfabeto a Sorpresa（《咖啡协奏曲：惊喜字母表》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "Concert: Alfabeto a Sorpresa）中，他创作了更多的动画的自由文字式的图片"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "自由词图像集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "图 18.15: 弗朗切斯科·坎吉洛，《咖啡协奏曲：惊喜字母表》，第 1919 页。"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "弗朗切斯科·坎吉洛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "他创作了更多的动画的自由文字式的图片"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "《咖啡协奏曲：惊喜字母表》，第 1919 页"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以字母构成的\"动画\"图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "他创作了更多的动画的自由文字式的图片。（图 18.15）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "字母组合成活动人物与场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0185",
+       "quote": "更多的动画的自由文字式的图片"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版者与印数",
+     "state": "not_found",
+     "scope": "出版者与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "《咖啡协奏曲：惊喜字母表》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把字母表做成动画，是\"字即图\"这条路线上最彻底的一本书。",
+   "questions": ""
+  }
+ ]
+}

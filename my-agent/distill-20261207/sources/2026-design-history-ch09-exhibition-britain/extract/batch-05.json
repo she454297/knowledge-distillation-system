@@ -1,0 +1,609 @@
+{
+ "doc_id": "2026-design-history-ch09-exhibition-britain",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-exhibition-display-ch09",
+   "title": "水晶宫展览的展品构成",
+   "description": "来源所述展览规模与展品来源范围，与博览会总条分工记录。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "水晶宫展览的展品构成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "展出的产品种类繁杂"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "来源本段未给日期，见博览会总条",
+     "state": "not_found",
+     "scope": "本条只记展品构成，日期见 event-great-exhibition-1851-ch09",
+     "evidence": []
+    },
+    {
+     "key": "participants",
+     "value": "约有14,000名参展商，半数来自 外国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "本次展览约有14,000名参展商，半数来自 外国"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "长达八英里的会场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "在长达八英里的会场上展出了十万多件独立展品（彩图26）。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "十万多件独立展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "在长达八英里的会场上展出了十万多件独立展品（彩图26）。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "从机械院提供的大型机械装置到来自法国的装饰家居，从印度和其他殖民地运来的各种工艺品以及原材料，到A.W.N.普金组织的中世纪教廷哥特风格产品展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "从机械院（Machine Court）提供的大型机械装置到来自法国的装饰家居，从印度和其他殖民地运来的各种工艺品以及原材料，到A.W.N.普金组织的中世纪教廷哥特风格产品展示。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记规模与展品来源，不记评奖结果或销售数据",
+     "state": "inferred",
+     "basis": "来源本段只作范围陈述",
+     "evidence": [
+      {
+       "block": "S0039",
+       "quote": "展出的产品种类繁杂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以展品来源之广说明展览的世界性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-exhibition-aftermath-ch09",
+   "title": "水晶宫展览的会后评价",
+   "description": "来源所述参观人数、盈利与科尔对设计教育不足的判断。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "水晶宫展览的会后评价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "水晶宫是英国政府的一项重大成就。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "来源本段未给会期，只记会后判断",
+     "state": "not_found",
+     "scope": "本条记录会后评价，日期见博览会总条",
+     "evidence": []
+    },
+    {
+     "key": "participants",
+     "value": "亨利·科尔和组织委员会的其他成员们",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "亨利·科尔和组织委员会的其他成员们清楚地认识到"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "水晶宫是英国政府的一项重大成就，超过600万人从这座庞大的展会建筑中穿行而过，而且这次盛会盈利颇丰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "水晶宫是英国政府的一项重大成就。超过600万人从这座庞大的展会建筑中穿行而过，而且这次盛会盈利颇丰。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "超过600万人从这座庞大的展会建筑中穿行而过，而且这次盛会盈利颇丰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "超过600万人从这座庞大的展会建筑中穿行而过，而且这次盛会盈利颇丰。"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "这次展会巩固了科尔作为一名设计改革者的声望，也加强了制造商群体加大设计投入的观念和意识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "这次展会巩固了科尔作为一名设计改革者的声望，也加强了制造商群体加大设计投入的观念和意识。"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "英国的设计并未受到强有力的刺激和推动，还需要在相关教育上进行大量投入",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "英国的设计并未受到强有力的刺激和推动，还需要在相关教育上进行大量投入，更深入地向公众普及产品设计质量意识。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所作的会后评价，不记博物馆建设细节",
+     "state": "inferred",
+     "basis": "来源只作判断",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "更深入地向公众普及产品设计质量意识。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把盈利与设计教育不足并列，说明改革者的后续任务。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-dresser-small-firms-ch09",
+   "title": "德雷瑟的小型制造商客户群与风格简化",
+   "description": "来源所述德雷瑟的客户群体及设计图样由繁到简的变化。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他的客户群体是广大的小型制造商，他们为中产阶层提供富有美学价值的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他的客户群体是广大的小型制造商，他们为中产阶层提供富有美学价值的产品。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "德雷瑟在植物学领域的知识和对自然的兴趣为其艺术设计生涯打下了坚实的基础"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "最终通过陶器、铁艺以及表现力极强的玻璃花瓶和电镀茶具的设计体现出来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "并最终通过陶器、铁艺以及表现力极强的玻璃花瓶和电镀茶具的设计体现出来。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "在1860年左右的早期工作中，他的设计图样丰富而复杂，到后来设计形式则变得更为简洁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "在1860年左右的早期工作中，他的设计图样丰富而复杂，到后来设计形式则变得更为简洁。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记客户群体与风格变化，不记逐件作品",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "德雷瑟在植物学领域的知识和对自然的兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把植物学知识与其产品门类和风格变化并列陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-british-shipbuilding-dominance-ch09",
+   "title": "英国造船业的优势与海上力量",
+   "description": "来源所述英国造船业增长数据及其殖民帝国背景。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英国在19世纪发展出了当时世界上最大的造船工业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "英国在19世纪发展出了当时世界上最大的造船工业。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "工程师伊桑巴德·金德姆·布鲁内尔成功设计了蒸汽船之后，英国造船行业受到巨大鼓舞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "工程师伊桑巴德·金德姆·布鲁内尔成功设计了蒸汽船之后，英国造船行业受到巨大鼓舞"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "在1850年到1880年间，英国蒸汽船舶的吨位数增加了16倍，世界其他地区同时期的增量仅为英国的四分之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "在1850年到1880年间，英国蒸汽船舶的吨位数增加了16倍，世界其他地区同时期的增量仅为英国的四分之一。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "商船为世界范围的帝国殖民地运输成品、原材料和人口，皇家海军则负责保护海上航线的安全",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "商船为世界范围的帝国殖民地运输成品、原材料和人口，皇家海军则负责保护海上航线的安全。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "高水平的护卫要求拉高了造船工程师的行业门槛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "高水平的护卫要求拉高了造船工程师的行业门槛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的增长数据与海上力量用途，不记全部船舶技术",
+     "state": "inferred",
+     "basis": "来源只作门槛说明",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "所有设计英国海上军舰的人员不得不跟上最新的技术发展。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把造船增长与维持殖民帝国的海上投入相连。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-novel-typefaces-ch09",
+   "title": "19世纪中期新奇字体设计取向",
+   "description": "来源所述英国字体铸造师在1850年后追求新奇字体的取向及其印刷代价。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英国的字体铸造师在1850年之后的一段时期内将精力集中投入到了对新奇字体的设计上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "英国的字体铸造师在1850年之后的一段时期内将精力集中投入到了对新奇字体的设计上"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "在19世纪初发明了粗黑体、埃及体和无衬线体等字体之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在19世纪初发明了粗黑体、埃及体和无衬线体等字体之后"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "海报、传单甚至期刊标题的字型因而有了更多的选择",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "海报、传单甚至期刊标题的字型因而有了更多的选择。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "在追求标新立异的同时，字体铸造师甚至牺牲字母的原有属性，制作出的字型虽然装饰效果更好，但却难以被印刷出来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "在追求标新立异的同时，字体铸造师甚至牺牲字母的原有属性，制作出的字型虽然装饰效果更好，但却难以被印刷出来。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的取向与代价，不记各款字型谱系",
+     "state": "inferred",
+     "basis": "来源另段作补充",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "这些设计不仅在字体上加入过度的花体字或复杂的装饰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出装饰效果更好的字型反而难以印刷。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-advertising-picture-demand-ch09",
+   "title": "广告业迎合图片阅读需求",
+   "description": "来源所述广告业借图片阅读需求成为消费文化组成部分。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "快速膨胀的广告业也抓住机会迎合公众对图片阅读的需求，并在19世纪末期成为消费文化的组成部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "快速膨胀的广告业也抓住机会迎合公众对图片阅读的需求，并在19世纪末期成为消费文化的组成部分。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "除了《伦敦新闻画报》和其他插图报刊之外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "除了《伦敦新闻画报》和其他插图报刊之外"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "在英国新闻报纸继续抵制图片合成广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "在英国新闻报纸继续抵制图片合成广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的广告业取向，来源在本块末句截断，不补写后文",
+     "state": "inferred",
+     "basis": "来源本块截断",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "在英国新闻报纸继续抵制图片合成广告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把广告业与插图报刊并列为图片需求的承接者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-royal-puppet-theatre-poster-ch09",
+   "title": "皇家木偶剧院海报",
+   "description": "1854年剧场海报，来源以它说明剧场海报使用多种字型。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "剧场海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "图 9.08：皇家木偶剧院，海报，1854 年。"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "皇家木偶剧院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "图 9.08：皇家木偶剧院，海报，1854 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1854 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "海报，1854 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "为了宣传一部新剧，剧场常会列举出剧中角色和演员名单，接着在海报中的不同部分用不同的字体描述剧中场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "为了宣传一部新剧，剧场常会列举出剧中角色和演员名单，接着在海报中的不同部分用不同的字体描述剧中场景（图9.08）。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "来源未记设计者，只记海报大都由印刷工设计",
+     "state": "inferred",
+     "basis": "依来源所述通则",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "除了标语部分，海报大都是由印刷工设计的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记排版通则与图注",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅剧院海报，不推及其他剧场海报",
+     "state": "inferred",
+     "basis": "来源指单幅",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "皇家木偶剧院，海报，1854 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份与来源所述排版通则，不记画面细节",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "展示性的排版和传统木刻雕版海报设计更加灵活多变。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它作为剧场海报多种字型排版的具体例证。",
+   "questions": ""
+  }
+ ]
+}

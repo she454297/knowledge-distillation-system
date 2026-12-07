@@ -1,0 +1,973 @@
+{
+  "doc_id": "2026-design-history-ch01-prehistory",
+  "batch": "batch-02",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "subject",
+      "id": "culture-oldowan-ch01",
+      "title": "奥杜韦文化（Oldowan）",
+      "aliases": [
+        "Oldowan",
+        "Mode 1",
+        "奥杜韦"
+      ],
+      "description": "以坦桑尼亚奥杜韦峡谷命名的旧石器时代早期石器文化，在东非繁盛后传播到南非，南亚、西南亚与欧洲多地亦有发现。由本章 2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档：本章给足了命名、分布与器物组合三条，年代只给一端，逐条见 `reports/type-migration-ch01.md`。卡片只记录本章给出的陈述。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以石器组合、命名遗址与分布范围界定。",
+          "state": "inferred",
+          "basis": "本章以石器组合与命名遗址界定它，未给族属或政体",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan）"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "170 万年前仍在制造，此后逐步衰落；起始年代本章未给。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "东非为繁盛地，向南传至南非；南亚、西南亚地区与欧洲多地亦有此类工具发现。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "奥杜韦文化在东非繁盛起来之后传播到了南非"
+            },
+            {
+              "block": "S0020",
+              "quote": "在南亚、西南亚地区和欧洲多地也发现了这种工具"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "以溪流、河流中的光滑岩心（亦称鹅卵石或圆石）为原料；用球面石锤击打岩心以剥取薄鳞片石；鳞片石锋利边缘用于切割，岩心用于砍砸；另一名称为「Mode 1」。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石"
+            },
+            {
+              "block": "S0020",
+              "quote": "工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石"
+            },
+            {
+              "block": "S0020",
+              "quote": "鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西（图1.01）"
+            }
+          ]
+        },
+        {
+          "key": "key_participants",
+          "value": "路易斯·利基（Louis Leakey）：20 世纪 30 年代在奥杜韦峡谷发现第一批此类工具，本卡只记其发现者身份，不记其学术主张。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "玛卡龚杜雷（Melka Kunrure，原文拼写如此）出土的奥杜韦文化砍斫器，埃塞俄比亚（图 1.01）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "学名「奥杜韦文化（Oldowan）」，得名于坦桑尼亚的奥杜韦峡谷；又名「Mode 1」，为与阿舍利石器「Mode 2」及后续文化「Modes」相区分而设。两个名称都由后来研究者给出，来源未记当时用语。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "该文化得名于坦桑尼亚的奥杜韦峡谷"
+            },
+            {
+              "block": "S0020",
+              "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"
+            }
+          ]
+        },
+        {
+          "key": "relation_to_prior",
+          "value": "来源称奥杜韦之前很可能已开始应用工具，但未给那些更早遗存的名称与地点；本卡不据一句话推定线性演进。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具"
+            }
+          ]
+        },
+        {
+          "key": "transformation",
+          "value": "在 170 万年前后逐步衰落，让位于阿舍利工具；来源未给衰落的原因与终止年代。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期"
+            }
+          ]
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源同时在该名的「文化」义（奥杜韦文化）与「工具类型」义（这种类型的工具）之间滑动，未说明二者关系；族属未给，不得据文化名推断「某民族」。",
+          "state": "inferred",
+          "basis": "S0019 一段内两义并用，S0020 又称「奥杜韦工具」",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "发现第一批这种类型的工具"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "只记命名、分布、器物组合与关联人种；不记年代测定、石器类型学细分与遗址序列。与 `procedure-oldowan-knapping-ch01` 分工：本卡记对象形态与分布，工序卡记操作步骤；与 `work-oldowan-chopper-melka-ch01` 分工：本卡记整体，器物卡记单件。",
+          "state": "inferred",
+          "basis": "所引 S0019–S0021、S0026 四块只给命名、分布、工具描述与图注，未给年代测定与类型学细分",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "但是奥杜韦的样品是现存最早可辨识的工具"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以它作为现存最早可辨识的工具传统，并把它与能人及东非直立人、直立猿人相关联。",
+      "questions": "来源未给奥杜韦文化的起始年代与遗址数量，也未说明「Mode」编号体系的由来。与阿舍利的关系只称「衰落」，未称取代；与莫斯特类型无直接交代。",
+      "anchor_quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan）"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-writing-system-ch01",
+      "title": "书写系统",
+      "description": "把意义分解为独立元素并可灵活重组、从而形成比单幅图片更广表达形式的记号系统。卡片只记录本章给出的定义与首批例证的地点年代。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0011–S0020；来源只给中文“书写系统”，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "书写系统",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "书写系统的第一批例证在石器时代之后独立地出现在世界各地"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "将意义分解为独立的元素，并把这些元素灵活地组织起来，进而形成一种涵盖更广的表达形式，这是单独的图片所不能实现的。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0012",
+              "quote": "后者将意义分解为独立的元素，并把这些元素灵活地组织起来进而形成一种涵盖更广的表达形式，这是单独的图片所不能实现的"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "第一批例证在石器时代之后独立地出现在世界各地：约公元前 3200 年出现在美索不达米亚，约公元前 1800 年出现在中国，约公元前 600 年出现在中美洲。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "书写系统的第一批例证在石器时代之后独立地出现在世界各地，公元前3200年左右出现在美索不达米亚，大约公元前1800年出现在中国，约公元前600年出现在中美洲"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "该词指一类记号系统而非材料、工艺或器物类型",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "书写系统的第一批例证在石器时代之后独立地出现在世界各地"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "公元前 3200 年左右，美索不达米亚。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "公元前3200年左右出现在美索不达米亚"
+            }
+          ]
+        },
+        {
+          "key": "broader_terms",
+          "value": "视觉再现",
+          "state": "inferred",
+          "basis": "来源把传达意义的图片视为书写系统的前身，二者同属视觉再现",
+          "evidence": [
+            {
+              "block": "S0012",
+              "quote": "用来传达意义的图片为书写系统铺平了道路"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与单幅图片的区别在于可分解、可重组：图片不能实现这种涵盖更广的表达形式。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0012",
+              "quote": "这是单独的图片所不能实现的"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章给出的定义与三处首批例证的地点年代；各书写系统的具体字符、语言归属与释读史不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0012、S0013 只给定义与地点年代",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "书写系统的第一批例证在石器时代之后独立地出现在世界各地"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它标出视觉再现从图像走向可组合记号的那一步，并强调几处起源是独立发生的。",
+      "questions": "来源只给三处年代，未说明这三处之间是否存在传播关系。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "person",
+      "sub_type": "scholar",
+      "role": "actor",
+      "id": "person-louis-leakey-ch01",
+      "title": "路易斯·利基（Louis Leakey）",
+      "aliases": [
+        "Louis Leakey"
+      ],
+      "description": "考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化工具。卡片只记录来源所述的职业身份与这项发现。",
+      "fields": [
+        {
+          "key": "name_original",
+          "value": "Louis Leakey",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"
+            }
+          ]
+        },
+        {
+          "key": "name_variants",
+          "value": "路易斯·利基",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "考古学家路易斯·利基（Louis Leakey）"
+            }
+          ]
+        },
+        {
+          "key": "professional_roles",
+          "value": "考古学家",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"
+            }
+          ]
+        },
+        {
+          "key": "major_works",
+          "value": "在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化类型的工具（20 世纪 30 年代）；本卡以此一项为限，不称全集。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "于20世纪30年代发现第一批这种类型的工具"
+            }
+          ]
+        },
+        {
+          "key": "birth_death",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0011–S0020；来源未给生卒年"
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录来源所述的考古学家身份与奥杜韦工具发现；其生平、所属机构、其他发掘与学术主张不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块仅 S0019 一处提及，信息限于身份与发现",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以他的发现给奥杜韦文化提供命名与断代的实证起点。",
+      "questions": "本章未交代他就职于哪一机构，也未说明这批工具的具体件数。若后续章节出现其机构，可补 employers。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-out-of-africa-ch01",
+      "title": "“走出非洲”理论（Out of Africa）",
+      "description": "认为现代人类起源于非洲、再迁移到其他大陆的人类起源理论。卡片只记录本章对其主张、支持度与证据的转述。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "现代人类起源于 100,000 多年前的非洲，并在 100,000 至 50,000 年期间迁移到非洲以外的大陆。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "该理论推定，现代人类起源于100,000多年前的非洲，然后在100,000至50,000年期间迁移至大陆内外"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "克里斯托弗·斯特林格的“走出非洲”（Out of Africa）理论推定，现代人类起源于非洲而后向外迁移。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论得到了最广泛的支持"
+            }
+          ]
+        },
+        {
+          "key": "proponents",
+          "value": "克里斯托弗·斯特林格（提出）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "克里斯托弗·斯特林格（Christopher Stringer）的“走出非洲”（Out of Africa）理论"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "用于解释世界不同地区早期人类的出现，与“人类在世界各地相互独立进化”的理论相竞争。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "直到最近，两种理论竞相解释在世界不同地区早期人类的出现"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "研究人员以澳大利亚和美拉尼西亚土著人的 DNA 样本，比较 50,000 年前从非洲移民来的早期人类遗传特征，据此称该理论具有真实性。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "最近，研究人员用澳大利亚和美拉尼西亚土著人的DNA样本比较50,000年前从非洲移民来的早期人类遗传特征后称：“走出非洲”理论具有真实性"
+            }
+          ]
+        },
+        {
+          "key": "influence",
+          "value": "在两种竞争理论中得到了最广泛的支持。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "的“走出非洲”（Out of Africa）理论得到了最广泛的支持"
+            }
+          ]
+        },
+        {
+          "key": "critiques",
+          "value": "米尔福德·沃尔波夫发表与之对抗的理论，宣称人类在世界各地相互独立地由早期物种进化而来；DNA 比较的结论则称智人未与各地早期物种发生基因混合。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论宣称，人类在世界各地相互独立地由早期物种进化而来"
+            },
+            {
+              "block": "S0015",
+              "quote": "没有与居住在这些地方的早期物种有基因的混合"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章转述的理论主张、支持度与 DNA 证据；该理论提出时的原始文献、年代学细节与后续修订不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0015 只作转述，未给原始文献与具体年代学细节",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "直到最近，两种理论竞相解释在世界不同地区早期人类的出现"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把人类起源问题作为单一起源与多地独立进化之争来处理，并给出该理论目前占优的判断。",
+      "questions": "来源未给出 DNA 研究的具体发表时间与样本量。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-multiregional-origin-ch01",
+      "title": "人类多地独立进化说",
+      "description": "认为人类在世界各地由早期物种相互独立进化而来的主张，与“走出非洲”理论相对。卡片只记录本章对其主张与所受反驳的转述。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "人类在世界各地相互独立地由早期物种进化而来。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "宣称，人类在世界各地相互独立地由早期物种进化而来"
+            }
+          ]
+        },
+        {
+          "key": "proponents",
+          "value": "米尔福德·沃尔波夫（提出）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "米尔福德·沃尔波夫（Milford Wolpoff）发表的与之对抗的理论"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "作为与“走出非洲”理论对抗的另一种解释，针对世界不同地区早期人类的出现。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "两种理论竞相解释在世界不同地区早期人类的出现"
+            }
+          ]
+        },
+        {
+          "key": "critiques",
+          "value": "DNA 样本比较的结论称智人从非洲迁移到世界各地，且未与当地早期物种发生基因混合，与该主张相反。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "并总结说智人是从非洲移民出来到世界各地居住的物种，没有与居住在这些地方的早期物种有基因的混合"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章对该主张的一句话转述与随之而来的 DNA 反驳；该主张的论证细节、提出文献与后续争论不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0015 对该主张只有一句转述，无独立论证",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "发表的与之对抗的理论宣称，人类在世界各地相互独立地由早期物种进化而来"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它作为与“走出非洲”理论并列的竞争解释，并记录其在该书写作时已被 DNA 证据反驳。",
+      "questions": "来源只用一句话概括该主张，未说明其对基因交流的处理方式。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-tool-as-body-extension-ch01",
+      "title": "工具作为身体的延伸",
+      "description": "把工具理解为对人类身体的延伸或弥补，并据此推断最早工具起源于扩展身体机能的需要。卡片只记录本章给出的这一推断链。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "工具是对人类身体的延伸或弥补，最早的工具源于人们认识到打猎、准备食物等活动需要工具协助，继而设想以外部工具扩展身体机能。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "它们是对人类身体的延伸或弥补，有利于新行动和活动的施行"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "工具是人类社会发展不可或缺的一部分。它们是对人类身体的延伸或弥补，有利于新行动和活动的施行。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "工具是人类社会发展不可或缺的一部分"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "在尚无解释人类发明起源的最终理论的情况下，本章主张从人类身体与能力这些已知实体着手推断工具发展。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "尽管尚无能够解释人类发明起源的最终理论，但是从人类身体和能力这些已知实体着手是推断工具发展的一种方法"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "发明的内因不清楚，但可推测最早的工具源于对打猎或准备食物需要工具协助的认识，继而设想通过创建外部工具扩展身体机能；制作工具的经验又帮助工具制造者设想如何改进工具。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "可以推测最早的工具源于人们认识到如打猎或准备食物等活动需要工具协助，继而设想通过创建外部工具扩展身体机能"
+            },
+            {
+              "block": "S0018",
+              "quote": "制作这些工具的经验也开始帮助工具制造者设想如何改进和完善工具"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "工具；设计",
+          "state": "inferred",
+          "basis": "该主张以工具与设计的关系为论述对象",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "工具是人类社会发展不可或缺的一部分"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章以身体延伸解释工具起源的推断；该推断不是考古学实证结论，具体工具的形制与年代不在本卡范围内。",
+          "state": "inferred",
+          "basis": "来源明言发明内因不清楚，此处为推测，本卡不将其升为已证结论",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "虽然发明的内因还不清楚"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把工具制造与人体机能联系起来，为“工具制造即设计”的主张提供机制上的说明。",
+      "questions": "来源只说这是“推测”，未给出支持该推测的考古学或比较行为学证据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "manufacturing",
+      "role": "subject",
+      "id": "procedure-oldowan-knapping-ch01",
+      "title": "奥杜韦工具的打制",
+      "description": "以溪流中的光滑岩心为原料、用球面石锤击打剥取薄鳞片石的石器打制方法。卡片只记录本章所述的动作与产物。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "用球面石锤击打岩心，剥取薄鳞片石",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "取得可切割的锋利鳞片石边缘，并留下可用来砍砸的岩心。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "溪流或河流中找到的光滑岩心（亦称鹅卵石或圆石）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石"
+            }
+          ]
+        },
+        {
+          "key": "tools",
+          "value": "球面的石锤",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "工具制造者用球面的石锤击打岩心"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "以球面石锤击打岩心；击打处断裂，剥下薄鳞片石；鳞片石留作切割用，岩心留作砍砸用。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "击打岩心以去除其断裂处的碎片，即薄鳞片石"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "薄鳞片石（边缘锋利，可切割）；岩心（可砍砸）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "去除其断裂处的碎片，即薄鳞片石"
+            }
+          ]
+        },
+        {
+          "key": "mechanization",
+          "value": "手工",
+          "state": "inferred",
+          "basis": "来源所述仅为手持石锤击打，未涉及任何机械装置",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "工具制造者用球面的石锤击打岩心"
+            }
+          ]
+        },
+        {
+          "key": "example_works",
+          "value": "奥杜韦文化工具（Mode 1）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章所述奥杜韦工具打制的动作、原料与产物；石器类型学分类、打击角度等技术参数与实验考古复原不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0020 未给打击角度、力度等技术参数",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "工具制造者用球面的石锤击打岩心以去除其断裂处的碎片"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以这套动作说明奥杜韦工具如何同时产出切割与砍砸两类功能件。",
+      "questions": "来源未说明石锤本身是否经过修整，也未给剥片数量的经验值。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-phonetic-sign-as-tool-ch01",
+      "title": "音标符号作为公共交流工具",
+      "description": "本章主张：最早的音标符号应置入与工具制造相同的思考模式，既视为符号系统的先驱，也视为创造公共交流工具的初始尝试。卡片只记录这一主张及其语境。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "最早的音标符号可以置入与工具制造相同的思考模式：既是后来符号系统的先驱，也是创造公共交流工具的初始尝试。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0011",
+              "quote": "我们也可以将最早的音标符号置入相同的思考模式"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "如同我们将工具制造视作最初的设计活动形式一样，我们也可以将最早的音标符号置入相同的思考模式。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0011",
+              "quote": "如同我们将工具制造视作最初的设计活动形式一样"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "口语起源并不明确：一些学者认为语言起源于肢体动作，另一些认为交谈是语言的基础；声音须在意义上与所指情境一致，经多次重复固定词义后与视觉符号对等。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0011",
+              "quote": "口语的起源并不明确"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "声音先与所指情境在意义上保持一致，随时间组成文字，经重复固定词义，最终与视觉符号对等，且声音与视觉元素具有同等意义；因此音标符号与工具制造同属对外的创造活动。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0011",
+              "quote": "本质上，声音必须在意义上与其所指的特定情境一致"
+            },
+            {
+              "block": "S0011",
+              "quote": "这种对等形式中的声音和视觉元素有着同等的意义"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "设计；音标符号；符号系统",
+          "state": "inferred",
+          "basis": "主张以工具制造为类比对象，以音标符号为被类比对象",
+          "evidence": [
+            {
+              "block": "S0011",
+              "quote": "不仅将其视作后来出现的符号系统的先驱，亦作为创造公共交流工具的初始尝试"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章以工具制造类比音标符号的论述；语言起源诸说的具体证据、音标符号的年代与地点不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0011 只给类比论述与两说并存的语境",
+          "evidence": [
+            {
+              "block": "S0011",
+              "quote": "口语的起源并不明确"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把语言符号纳入与工具同一条设计史线索，而不只当作传播手段。",
+      "questions": "来源未说明“最早的音标符号”指哪些实物或记号，也未给年代。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-nonlinear-culture-ch01",
+      "title": "文化演进非线性",
+      "description": "本章主张：人类实践依当地地理条件创造，不应把任何文化现象视为线性演变；各地进展快慢不同，并与交易系统和权力主张伴生。卡片只记录这一方法论主张。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "工具制造、语言、艺术与写作等人类实践都是根据当地地理条件创造的，因此不应把任何文化现象视为线性演变；各地进展速度不同，并与交易系统的发展和权力主张伴生。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "很明显这些人类实践都是根据当地的地理条件所创造的"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "我们必须要小心那些认为任何文化现象都是线性演变的叙事。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "因此，我们必须要小心那些认为任何文化现象都是线性演变的叙事"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "针对以文化发展理论系统解释工具制造、语言、艺术与写作之出现的做法：有些发现确实通过相互接触的迁移人群传播，但不能据此推出线性演进。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "虽然有些发现通过相互接触的迁移人群传播"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "各地语言、艺术与技术的进展速度不同；这些进展与使各方获益的交易系统发展伴生，同时伴随对权力的主张，导致一些族群通过征服他者追求霸权。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "在世界上的一些地方，语言、艺术和技术的进展比其他地方更为迅速"
+            },
+            {
+              "block": "S0016",
+              "quote": "这导致一些族群通过征服他者追求霸权"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "文化发展；迁移",
+          "state": "inferred",
+          "basis": "主张针对文化发展理论的解释方式与迁移传播的关系",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "在用文化发展理论来系统解释如工具制造、语言、艺术和写作的出现时"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章关于文化演进非线性的方法论主张；各地区的具体发展序列与交易系统的实证材料不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批块 S0016 只给方法论警告与三项伴生因素",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "因此，我们必须要小心那些认为任何文化现象都是线性演变的叙事"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此约束全章的叙述方式，避免把各地平行发展写成单线进步。",
+      "questions": "来源提醒要小心线性叙事，但本章自身的章节顺序仍按时期推进，二者的张力未在来源内处理。"
+    }
+  ],
+  "mentions": [
+    {
+      "surface": "阿舍利",
+      "block": "S0020",
+      "reason": "本批仅出现名称并作为“Mode 2”的对照，实体信息在后续块，留待对应批次建卡"
+    },
+    {
+      "surface": "米尔福德·沃尔波夫",
+      "block": "S0015",
+      "reason": "a3 为假：来源仅记其提出对抗理论，未述身份与生平，主张已由 idea 卡承接"
+    },
+    {
+      "surface": "奥杜韦峡谷",
+      "block": "S0019",
+      "reason": "仅作为文化得名地出现，无地理位置、地貌与遗址描述"
+    },
+    {
+      "surface": "智人",
+      "block": "S0015",
+      "reason": "本批只在 DNA 结论中作为物种名出现，定义与年代在后续块，留待对应批次"
+    }
+  ]
+}

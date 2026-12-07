@@ -1,0 +1,1971 @@
+{
+ "doc_id": "2026-design-history-ch09-exhibition-britain",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-pugin-ch09",
+   "title": "A. W. N. 普金",
+   "description": "提倡哥特风格整体回归的建筑师，强调结构与装饰的整体关系。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Augustus Welby Northmore Pugin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—1852年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1812—1852年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—1852年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《对照》；《尖顶或基督教建筑的真正原理》；议会大厦的内外装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts）"
+      },
+      {
+       "block": "S0028",
+       "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+      },
+      {
+       "block": "S0030",
+       "quote": "查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "来源未记师承，只记其加入天主教",
+     "state": "not_found",
+     "scope": "来源本段未给教育经历",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其哥特复兴主张与代表作品，不记全部作品目录",
+     "state": "inferred",
+     "basis": "来源只作时间说明",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "即普金辞世之后。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调其影响更在装饰与结构整体关系，而非复兴哥特风格本身。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "revival",
+   "role": "subject",
+   "id": "culture-gothic-revival-ch09",
+   "title": "哥特风格复兴",
+   "description": "普金提倡的哥特风格整体回归，强调从中世纪教堂形式中提炼精神内涵。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "哥特风格的整体回归",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "却提倡哥特风格的整体回归"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "来源未给运动起止，只记普金1835年加入天主教后穷尽职业生涯",
+     "state": "inferred",
+     "basis": "来源按其职业生涯陈述，未给运动起止",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "1835年，普金加入天主教，他穷尽其职业生涯致力于创造出能够表达出中世纪般强烈信念的设计"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵；强调建筑结构的重要性，装饰应被用来丰富结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "原因是他认为从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵"
+      },
+      {
+       "block": "S0027",
+       "quote": "普金强调的是建筑结构的重要性，并且主张装饰应被用来丰富结构而不是简单充当装饰的功能。"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "普金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "英国",
+     "state": "inferred",
+     "basis": "来源以英国制造商为对照",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "制造商们倾向于以装饰的手法使用复兴风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的普金主张，不推及其他哥特复兴实践",
+     "state": "inferred",
+     "basis": "来源只作观点对照",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "这与贺瑞斯·沃普尔（Horace Walpole）早期的观点相左"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与 Manufacturer 们仅把复兴风格当作装饰的手法相对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-walpole-ch09",
+   "title": "贺瑞斯·沃普尔",
+   "description": "其宅邸草莓山庄充斥着对哥特样式的仿制，被来源作为普金早期观点的对照。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Horace Walpole",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "贺瑞斯·沃普尔（Horace Walpole）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "来源未明记职业，只记其宅邸的哥特样式仿制",
+     "state": "not_found",
+     "scope": "来源本段只作观点对照",
+     "evidence": []
+    },
+    {
+     "key": "major_works",
+     "value": "草莓山庄",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "后者的宅邸草莓山庄（Strawberry Hill）就充斥着对哥特样式的仿制。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其宅邸与早期观点，不记其著作",
+     "state": "inferred",
+     "basis": "来源只作对照",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "这与贺瑞斯·沃普尔（Horace Walpole）早期的观点相左"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以草莓山庄说明早期哥特样式仿制与普金主张的差异。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-contrasts-ch09",
+   "title": "《对照》",
+   "description": "普金1836年出版的蚀刻版画合集，对比中世纪城镇与现代工业城市。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《对 照》（Contrasts）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "蚀刻版画合集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "普金出版了一本蚀刻版画合集"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1836年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "普金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "普金出版了一本蚀刻版画合集"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "对中世纪城镇与现代工业城市的优点进行了对比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "对中世纪城镇与现代工业城市的优点进行了对比。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "将现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年、形式与对比主题，不记各图细节",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "在一系列的图片展示中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为普金建筑观的早期出版。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-true-principles-ch09",
+   "title": "《尖顶或基督教建筑的真正原理》",
+   "description": "普金1841年出版，主张以中世纪形式为当代建筑与装饰艺术源泉。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1841年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "在普金1841年出版的《尖顶或基督教建筑的真正原理》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "普金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "将中世纪的形式作为当代建筑和装饰艺术源泉的主张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "提倡的几点原则得到了其他维多利亚时代的设计评论家的支持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他在书中提倡的几点原则也得到了其他维多利亚时代的设计评论家的支持"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年与主张，不记全书章节",
+     "state": "inferred",
+     "basis": "来源只作观点补充",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "事实上，普金认为，通过哥特式的建筑和物品才能充分体现设计的完整性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出该书并未明确提倡哥特式建筑的回归。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-pugin-structural-ornament-ch09",
+   "title": "普金的结构装饰观",
+   "description": "装饰应丰富结构而非充作表面装饰，建筑内外形态应与目的相一致。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "装饰应被用来丰富结构而不是简单充当装饰的功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "并且主张装饰应被用来丰富结构而不是简单充当装饰的功能。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "普金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "普金强调的是建筑结构的重要性"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "建筑室内设计和外观形态应该与建筑的目的相一致",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他相信，建筑室内设计和外观形态应该与建筑的目的相一致。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "这种理念除了被应用到教堂设计中，还被应用到了普通建筑和内饰设计上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "这种理念除了被应用到教堂设计中，还被应用到了普通建筑和内饰设计上。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该观念在来源中的表述，不记其神学根据",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "这种形式与内涵之间的联系很早就存在，且至今不变。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以议会大厦内饰作为这一观念的应用例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "context",
+   "id": "person-hardman-ch09",
+   "title": "约翰·哈德曼",
+   "description": "与普金合伙开办面向普通大众销售的金属工艺品加工厂。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Hardman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "约翰·哈德曼（John Hardman）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金属工艺品加工厂的合伙人",
+     "state": "inferred",
+     "basis": "依来源所述合伙事业",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "他与约翰·哈德曼（John Hardman）合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "面向普通大众销售的金属工艺品加工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该合伙事业，不记其个人其他作品",
+     "state": "inferred",
+     "basis": "来源只作合伙陈述",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "合伙开办了一家面向普通大众销售的金属工艺品加工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该厂说明普金把设计推广到普通大众的产品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-crace-ch09",
+   "title": "J. G. 克瑞斯",
+   "description": "与普金共同设计墙纸、纺织品和家具并合作装潢设计生意。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "J.G.Crace",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "J.G.克瑞斯（J.G.Crace）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "与普金合作的设计者",
+     "state": "inferred",
+     "basis": "依来源所述合作",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "与J.G.克瑞斯（J.G.Crace）共同设计墙纸、纺织品和家具等产品"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "墙纸、纺织品和家具；合作完成装潢设计生意",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "与J.G.克瑞斯（J.G.Crace）共同设计墙纸、纺织品和家具等产品，并且合作完成装潢设计生意。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记与普金的合作，不记其独立作品",
+     "state": "inferred",
+     "basis": "来源只作合作陈述",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "与J.G.克瑞斯（J.G.Crace）共同设计墙纸、纺织品和家具等产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他列为普金跨媒介合作的伙伴。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "office",
+   "role": "subject",
+   "id": "building-houses-of-parliament-ch09",
+   "title": "议会大厦",
+   "description": "巴里与普金合作设计的哥特复兴风格建筑，1837年始建、1860年完工。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "哥特复兴风格的议会大厦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "来源未给地点",
+     "state": "not_found",
+     "scope": "来源本段未记所在城市",
+     "evidence": []
+    },
+    {
+     "key": "original_name",
+     "value": "Houses of Parliament",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "议会大厦（Houses of Parliament）"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "始建于1837年，但直到1860年才完工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "议会大厦始建于1837年，但直到1860年才完工，即普金辞世之后。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "查尔斯·巴里爵士与普金",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "建筑正面的哥特式装潢，以及上议院的室内装修部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "当年普金所负责的部分很可能是建筑正面的哥特式装潢，以及上议院的室内装修部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记始建完工年、设计者与普金负责部分，不记全部建筑史",
+     "state": "inferred",
+     "basis": "来源只作内饰描述",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称它充分展示普金如何把设计理念应用到建筑内外装饰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-barry-ch09",
+   "title": "查尔斯·巴里爵士",
+   "description": "与普金合作设计议会大厦的建筑师，也是世博会展览委员会成员。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sir Charles Barry",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "查尔斯·巴里爵士（Sir Charles Barry）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "展览委员会的成员包括有：设计了议会大厦的建筑师查尔斯·巴里"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "议会大厦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记议会大厦合作与世博会委员会身份，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另段记委员会身份",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "展览委员会的成员包括有：设计了议会大厦的建筑师查尔斯·巴里"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他同时列在议会大厦与世博会委员会两处。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-journal-of-design-manufactures-ch09",
+   "title": "《设计与制造学报》",
+   "description": "科尔1849年创办的设计杂志，瑞德格瑞福主编，发行三年。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《设计与制造学报》（Journal of Design and Manufactures）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "《设计与制造学报》（Journal of Design and Manufactures）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "设计杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他在1849年创办了一份设计杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1849年创办，发行三年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他在1849年创办了一份设计杂志"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "理查德·瑞德格瑞福",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "艺术家理查德·瑞德格瑞福作为杂志主编"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "倡导了一种美学，目的是扭转当时英国大多数产品呈现出的历史折中主义以及视觉夸张混乱的状态",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "在其有力领导下，杂志发行了三年，在此期间倡导了一种美学，目的是扭转当时英国大多数产品呈现出的历史折中主义以及视觉夸张混乱的状态。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "普金和约翰·拉斯金等作者为英国刚刚萌芽的设计评论传统做出了贡献",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "普金和约翰·拉斯金等作者为英国刚刚萌芽的设计评论传统做出了贡献。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创办、主编与美学取向，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作性质说明",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "《设计与制造学报》实际上是一份艺术评论期刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它视为英国设计评论传统的早期阵地。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-ornament-subordinate-ch09",
+   "title": "装饰次于被装饰对象",
+   "description": "《设计与制造学报》主张装饰的重要性仅次于被装饰对象，并提倡平面图案。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "装饰的重要性应当排在仅次于被装饰对象的地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "作者们表示装饰的重要性应当排在仅次于被装饰对象的地位。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "《设计与制造学报》的作者们",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这份杂志关注的核心是装饰品方面的问题，作者们表示"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在挂毯或墙纸上应用平面化的图案来替换当时流行的浮雕样式或者立体图形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "杂志还主张在挂毯或墙纸上应用平面化的图案来替换当时流行的浮雕样式或者立体图形。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "普金追求的哥特风格却遭到《设计与制造学报》的批评",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "但是普金追求的哥特风格却遭到《设计与制造学报》的批评"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该刊主张，不记批评的全部理由",
+     "state": "inferred",
+     "basis": "来源理由跨块",
+     "evidence": [
+      {
+       "block": "S0037",
+       "quote": "不适合于现代产品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出编辑们一方面遵从普金对视觉完整性的呼吁，一方面批评其哥特风格。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "context",
+   "id": "culture-victorian-design-ch09",
+   "title": "维多利亚式设计特点",
+   "description": "来源概括的展品与目录册中的典型维多利亚式设计特征。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "维多利亚式设计特点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "展览和目录册中的很多展品带有典型维多利亚式设计的特点"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "来源未给明确起止",
+     "state": "not_found",
+     "scope": "来源只作特征概括，未给年代区间",
+     "evidence": []
+    },
+    {
+     "key": "defining_traits",
+     "value": "过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节的手法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节的手法。"
+      }
+     ]
+    },
+    {
+     "key": "key_objects",
+     "value": "燃气水晶吊灯；仿伊丽莎白时代风格的立式钢琴；“空想家”扶手椅；加拉德敞口水壶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "科尼利厄斯（Cornelius）的燃气水晶吊灯"
+      },
+      {
+       "block": "S0040",
+       "quote": "他们将伊丽莎白时代的装饰风格运用在一架立式钢琴上"
+      },
+      {
+       "block": "S0040",
+       "quote": "“空想家”（Daydreamer）扶手椅"
+      },
+      {
+       "block": "S0040",
+       "quote": "加拉德公司（Garrard，译者注：英国著名的王室珠宝商）为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源列出的展品特征，不推及全部维多利亚设计",
+     "state": "inferred",
+     "basis": "来源另作评价",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "而维多利亚风格则缺乏想象力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它放在水晶宫展品与目录册的观察中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "context",
+   "id": "work-gas-chandelier-ch09",
+   "title": "燃气水晶吊灯",
+   "description": "科尼利厄斯设计的吊灯，展示外部装饰细节融入基本结构的方式。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "燃气水晶吊灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "科尼利厄斯（Cornelius）的燃气水晶吊灯（Gas Chandelier）"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Gas Chandelier",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "燃气水晶吊灯（Gas Chandelier）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "科尼利厄斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "科尼利厄斯（Cornelius）的燃气水晶吊灯"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "承重柱和基座向外延伸出很多装饰性部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "承重柱和基座向外延伸出很多装饰性部分"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "展示了一种将产品的外部装饰细节融入其基本结构的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "展示了一种将产品的外部装饰细节融入其基本结构的方式"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记结构与装饰方式",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该吊灯设计，不推及同类灯具",
+     "state": "inferred",
+     "basis": "来源指单件展品",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "科尼利厄斯（Cornelius）的燃气水晶吊灯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记结构与装饰方式，不记照明性能",
+     "state": "inferred",
+     "basis": "来源只作评价对照",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "而这种方式曾遭到普金和《设计与制造学报》的反对。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它作为装饰融入结构方式的实例，虽然此方式曾受批评。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "context",
+   "id": "work-daydreamer-armchair-ch09",
+   "title": "“空想家”扶手椅",
+   "description": "H.菲茨·库克为詹宁和贝特里奇公司设计的纸浆混凝纸扶手椅。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "扶手椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "“空想家”（Daydreamer）扶手椅"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Daydreamer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "“空想家”（Daydreamer）扶手椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "H.菲茨·库克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "H.菲茨·库克（H.Fitz Cook）为詹宁和贝特里奇（Jennens & Bettridge）公司设计的"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "詹宁和贝特里奇公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "H.菲茨·库克（H.Fitz Cook）为詹宁和贝特里奇（Jennens & Bettridge）公司设计的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "按压成模的纸浆混凝纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "它采用一种按压成模的纸浆混凝纸制作而成"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "这种材料曾被用于制作小纸盒等小型产品，但是被用于诸如椅子这类大型产品的制作中，这还是第一次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "这种材料曾被用于制作小纸盒等小型产品，但是被用于诸如椅子这类大型产品的制作中，这还是第一次。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该扶手椅设计，不推及该公司其他产品",
+     "state": "inferred",
+     "basis": "来源指单件展品",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "“空想家”（Daydreamer）扶手椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计者、材料与首次用于大型产品，不记量产数量",
+     "state": "inferred",
+     "basis": "来源只作对比",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "扶手椅则完全不同，它采用一种按压成模的纸浆混凝纸制作而成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源强调该材料首次用于椅子这类大型产品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "context",
+   "id": "work-garrard-hercules-jug-ch09",
+   "title": "加拉德敞口水壶",
+   "description": "加拉德公司为俄国沙皇制作、刻绘赫拉克勒斯第八项任务故事的水壶。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "敞口水壶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "加拉德公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "加拉德公司（Garrard，译者注：英国著名的王室珠宝商）为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "俄国沙皇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "上面刻绘着大力神赫拉克勒斯（Hercules）的第八项任务的故事，包括大量微型人物和动物形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "上面刻绘着大力神赫拉克勒斯（Hercules）的第八项任务的故事，包括大量微型人物和动物形象。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记委托方与题材",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该件为俄国沙皇制作的水壶，不推及公司其他产品",
+     "state": "inferred",
+     "basis": "来源指单件",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "为俄国沙皇制作的敞口水壶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记委托、题材与装饰手法，不记尺寸与重量",
+     "state": "inferred",
+     "basis": "来源只作举例",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "例如，加拉德公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明维多利亚风格在描述场景或故事的装饰物品上的运用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "context",
+   "id": "work-goodyear-rubber-ch09",
+   "title": "固特异橡胶产品",
+   "description": "水晶宫展览上赢得英国公众关注的美国橡胶产品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "橡胶产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "固特异（Goodyear）公司的橡胶产品"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "固特异公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "固特异（Goodyear）公司的橡胶产品"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "橡胶",
+     "state": "inferred",
+     "basis": "依来源所述品类",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "固特异（Goodyear）公司的橡胶产品"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "水晶宫展览上脱颖而出且赢得英国公众关注",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "其中脱颖而出且赢得英国公众关注的产品有：固特异（Goodyear）公司的橡胶产品"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指来源点名的该公司产品类别，不推及其全部产品",
+     "state": "inferred",
+     "basis": "来源只列品类",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "固特异（Goodyear）公司的橡胶产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记品类与参展关注，不记制造工艺",
+     "state": "inferred",
+     "basis": "来源只作总述",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "水晶宫展览也使得欧洲第一次关注到来自美国制造体系的一系列产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为欧洲第一次关注美国制造体系的产品之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "context",
+   "id": "work-colt-revolver-ch09",
+   "title": "柯尔特左轮手枪",
+   "description": "水晶宫展览上赢得英国公众关注的美国产品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "左轮手枪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "萨缪尔·柯尔特的左轮手枪"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "萨缪尔·柯尔特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "萨缪尔·柯尔特的左轮手枪"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "水晶宫展览上脱颖而出且赢得英国公众关注",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "其中脱颖而出且赢得英国公众关注的产品有："
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只列产品名",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指来源点名的左轮手枪产品，不推及公司其他枪械",
+     "state": "inferred",
+     "basis": "来源只列品类",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "萨缪尔·柯尔特的左轮手枪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记名称与参展情况，不记机械结构",
+     "state": "inferred",
+     "basis": "来源只作列举",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "其中脱颖而出且赢得英国公众关注的产品有："
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为赢得英国公众关注的三项美国产品之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "context",
+   "id": "work-mccormick-reaper-ch09",
+   "title": "麦克尔米克收割机",
+   "description": "水晶宫展品，起初被《泰晤士报》嘲弄后改称为了不起的产品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "收割机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "赛勒斯·麦克尔米克的收割机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赛勒斯·麦克尔米克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "赛勒斯·麦克尔米克的收割机"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "起初它被《泰晤士报》嘲弄为“一个装在旋转机器上的叉子，一架有轮子的搬运车和一辆阿斯特里古董车”，但是随后这份报纸改称这架收割机是一件了不起的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "起初它被《泰晤士报》嘲弄为“一个装在旋转机器上的叉子，一架有轮子的搬运车和一辆阿斯特里古董车”，但是随后这份报纸改称这架收割机是一件了不起的产品。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只列产品与评价",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指来源点名的收割机展品，不推及后续型号",
+     "state": "inferred",
+     "basis": "来源只列展品",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "赛勒斯·麦克尔米克的收割机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记参展评价，不记机械构造",
+     "state": "inferred",
+     "basis": "来源只作总述",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "其中脱颖而出且赢得英国公众关注的产品有："
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以《泰晤士报》前后评价的变化说明美国产品的接受过程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-american-manufacturing-system-ch09",
+   "title": "美国制造体系的观念",
+   "description": "来源所述美国与英国在接纳工业技术上的差异。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美国接纳所有工业技术，包括机械化的产品制造；相对于欧洲，美国更少地受到传统工艺的束缚，因而在制造领域中具有更高的效率，在新机械产品的发明上取得了更高的成就",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "美国接纳所有工业技术，包括机械化的产品制造。相对于欧洲，美国更少地受到传统工艺的束缚，因而在制造领域中具有更高的效率，在新机械产品的发明上取得了更高的成就。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "水晶宫展览使得欧洲第一次关注到来自美国制造体系的一系列产品；如展会目录中所提到的那样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "水晶宫展览也使得欧洲第一次关注到来自美国制造体系的一系列产品"
+      },
+      {
+       "block": "S0041",
+       "quote": "如展会目录中所提到的那样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的美德差异，不把这一判断推广为普遍规律",
+     "state": "inferred",
+     "basis": "来源只作比较陈述",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "美国和英国之间的一个不同之处在于"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一差异归于美国较少受传统工艺束缚。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "museum",
+   "role": "subject",
+   "id": "institution-south-kensington-museum-ch09",
+   "title": "南肯辛顿博物馆",
+   "description": "科尔在世博会后建成、1857年改名的产品博物馆。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "南肯辛顿博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "1857年改称为南肯辛顿博物馆"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1857年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在那里，科尔建成了产品博物馆，1857年改称为南肯辛顿博物馆"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "亨利·科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在那里，科尔建成了产品博物馆"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "南肯辛顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "购入南肯辛顿（SouthKensington）的一块土地"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "历史上各个时期的优秀产品设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "博物馆希望通过展示历史上各个时期的优秀产品设计来改善英国的“装饰艺术制造业”。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创立、改名与展示宗旨，不记藏品目录",
+     "state": "inferred",
+     "basis": "来源只作译注",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "后改称“维多利亚和阿尔伯特博物馆”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与设计学校改建计划并列为科尔的三项规划。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-museum-public-taste-ch09",
+   "title": "博物馆双向提升制造商与公众品位",
+   "description": "科尔对博物馆价值的辩护：既说服制造商改进产品，也激发公众需求。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "一方面，博物馆展览意在说服制造商们改进其产品以扩大英国的出口份额；另一方面，科尔也希望激发英国公众对于优秀设计产品的需求，希望公众品位的提高能够反过来向制造商施加压力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "一方面，博物馆展览意在说服制造商们改进其产品以扩大英国的出口份额；另一方面，科尔也希望激发英国公众对于优秀设计产品的需求，希望公众品位的提高能够反过来向制造商施加压力。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "科尔从两个方面阐述了它的意义"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "面对政府委员会对博物馆实际价值的质疑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "面对政府委员会对博物馆实际价值的质疑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记科尔的两点辩护，不记委员会质疑的具体内容",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "面对政府委员会对博物馆实际价值的质疑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一双向机制作为博物馆公共价值的论据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-art-schools-1864-ch09",
+   "title": "1864年时的艺术学校",
+   "description": "来源记科尔出席1864年特选委员会时艺术学校的规模与课程。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艺术学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "艺术学校的规模已经达到90所"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未给创办年份",
+     "state": "not_found",
+     "scope": "来源本段只记1864年时的规模",
+     "evidence": []
+    },
+    {
+     "key": "workforce",
+     "value": "90所，培养约16,000名学生，同时专为贫困人群提供艺术教育的学校也接收了70,000名儿童",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "艺术学校的规模已经达到90所，培养约16,000名学生，同时专为贫困人群提供艺术教育的学校也接收了70,000名儿童。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "来源未给校址",
+     "state": "not_found",
+     "scope": "来源本段只记规模",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记1864年时的规模与课程，不记各校沿革",
+     "state": "inferred",
+     "basis": "来源以该时点陈述",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "当他出席1864年的特选委员会时"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把规模数据放在科尔连任至1873年的叙述中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-industrial-technical-curriculum-ch09",
+   "title": "工业技术进入设计课程",
+   "description": "来源所述 geometrical 与装饰图案取代人物绘画、并尝试教授工业化技术的课程改革。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "课程设置上，几何学与装饰图案的学习取代了人物绘画，而通过尝试教授工业化技术、图形创造和机械应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "课程设置上，几何学与装饰图案的学习取代了人物绘画，而通过尝试教授工业化技术、图形创造和机械应用"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "科尔对于工业制造工作环境的认识更加深入。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "他在与英国制造商的交涉中陷入困境，因为他们拒绝接受设计教育的创新，坚持认为所有的科技培训都必须在他们自己的工厂中完成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他在与英国制造商的交涉中陷入困境，因为他们拒绝接受设计教育的创新，坚持认为所有的科技培训都必须在他们自己的工厂中完成。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这导致了课程设置单一闭塞，学生们整天花费大量精力却只学到如何精确仿制产品，在工艺和工业技术上则一无所获",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这导致了课程设置单一闭塞，学生们整天花费大量精力却只学到如何精确仿制产品，在工艺和工业技术上则一无所获。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该课程改革及制造商的反对，不记全部课程表",
+     "state": "inferred",
+     "basis": "来源只作课程概述",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "几何学与装饰图案的学习取代了人物绘画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把课程单一闭塞归因于制造商拒绝创新。",
+   "questions": ""
+  }
+ ]
+}

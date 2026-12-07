@@ -1,0 +1,2866 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-17",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-hispano-suiza-ch24",
+   "title": "希斯巴诺-苏莎（Hispano-Suiza）",
+   "description": "1902 年由生产 La Cuadra 的公司更名而来，马克·毕吉特仍任首席工程师。定位高端汽车市场，早期产品为体量颇大的跑车；1911 年在法国建新厂，一战期间成为飞机引擎领域的领先制造商，战后转向高端汽车。也生产公共汽车、卡车与急救车。全盛期为 20 世纪 30 年代，J-12 成为世界最知名与最昂贵的汽车之一；汽车业务随二战到来而停止，战后专注航空制造。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "希斯巴诺-苏莎（Hispano-Suiza）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "并更名为希斯巴诺-苏莎（Hispano-Suiza）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营汽车与航空制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "生产过La Cuadra汽车的公司发生了所有权变更"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1902 年（由原公司更名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "1902年，生产过La Cuadra汽车的公司发生了所有权变更，并更名为希斯巴诺-苏莎（Hispano-Suiza）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "巴塞罗那；法国（一战前建新厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "这一年，希斯巴诺-苏莎在法国建立了新工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "高端汽车；公共汽车；卡车；急救车；飞机引擎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "但他们也生产公共汽车、卡车和急救车"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "马克·毕吉特（首席工程师）；埃米利奥·巴萨高迪（车身设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "但马克依然是公司的首席工程师"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "汽车业务随二战停止，战后专注航空制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "希斯巴诺-苏莎公司的汽车业务随着二战的到来而停止，二战之后则专注于航空制造业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模、产量与财务",
+     "state": "not_found",
+     "scope": "规模与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "希斯巴诺-苏莎因生产高端汽车闻名"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家从电动车起步、经飞机引擎、到高端轿车与航空的转型企业，本章用它示范西班牙工业的「窄而高」路径。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-hispano-suiza-j12-ch24",
+   "title": "希斯巴诺-苏莎 J-12 汽车",
+   "description": "希斯巴诺-苏莎 1933 年的高端车型（图 24.29），装备强大发动机、圆形挡泥板与拱形车背，成为世界最知名和最昂贵的汽车之一。本章视其为该公司全盛期的代表。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "J-12",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "图 24.29：希斯巴诺 - 苏莎公司，J-12 汽车，1933 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "高端轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "装备有强大发动机、圆形挡泥板和拱形车背的J-12汽车成为世界最知名和昂贵的汽车之一"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "希斯巴诺-苏莎（Hispano-Suiza）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "图 24.29：希斯巴诺 - 苏莎公司，J-12 汽车，1933 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "本章未记具体设计师（车身多由巴萨高迪主持的巴塞罗那工作室完成）",
+     "state": "inferred",
+     "basis": "本章只记高端车型由巴萨高迪设计，未明言 J-12 归属",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "许多高端车型都是由巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）设计的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933 年（图注）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "J-12 汽车，1933 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料与工艺",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "装备有强大发动机、圆形挡泥板和拱形车背"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以强大发动机、圆形挡泥板与拱形车背构成高端形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "装备有强大发动机、圆形挡泥板和拱形车背的J-12汽车"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.29（J-12 汽车，1933 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "图 24.29：希斯巴诺 - 苏莎公司，J-12 汽车，1933 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 J-12 车型，不含该公司其他车型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "J-12汽车成为世界最知名和昂贵的汽车之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记产量、售价与技术参数",
+     "state": "not_found",
+     "scope": "产量与参数本章无据",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "成为世界最知名和昂贵的汽车之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "J-12 是本章唯一被点名为「世界最昂贵」的西班牙产品，其声誉来自工程而非造型。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-emilio-basagoiti-ch24",
+   "title": "埃米利奥·巴萨高迪",
+   "description": "意大利设计师，在巴塞罗那工作室为希斯巴诺-苏莎设计了许多高端车型的车身。生卒不详。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Emilio Basagoiti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "意大利设计师埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒不详（本章原注）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "意大利（本章只记其为意大利设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车车身设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "许多高端车型都是由巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）设计的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "希斯巴诺-苏莎多款高端车型车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "许多高端车型都是由巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）设计的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年、教育背景与在西班牙的任职年限",
+     "state": "not_found",
+     "scope": "生平本章无据",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一位「生卒不详」的意大利车身设计师，本章只用他来标记西班牙高端车制造中的外来技术输入。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-marc-birkigt-ch24",
+   "title": "马克·毕吉特",
+   "description": "1878—1953。瑞士工程师，为西班牙第一款汽车 La Cuadra 设计引擎；1902 年公司更名希斯巴诺-苏莎后仍任首席工程师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marc Birkigt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1878—1953",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "马克·毕吉特（Marc Birkigt, 1878—1953）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "瑞士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "它的引擎由瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）设计"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师（汽车与飞机引擎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "但马克依然是公司的首席工程师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "希斯巴诺-苏莎（首席工程师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "但马克依然是公司的首席工程师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "La Cuadra 电动车引擎；希斯巴诺-苏莎引擎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "它的引擎由瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与技术专利",
+     "state": "not_found",
+     "scope": "教育与专利本章无据",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "马克·毕吉特（Marc Birkigt, 1878—1953）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "毕吉特把瑞士的精密机械能力带进西班牙汽车业，与本章荷兰一章的「技术外溢」逻辑一致。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-la-cuadra-ch24",
+   "title": "La Cuadra 汽车",
+   "description": "西班牙第一款汽车，1898 年生产，鲜为人知。为电动汽车，引擎由瑞士工程师马克·毕吉特设计。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "La Cuadra",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "西班牙的第一款汽车 La Cuadra 生产于 1898 年，但是鲜为人知"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "电动汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "这是一款电动汽车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1898 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "西班牙的第一款汽车 La Cuadra 生产于 1898 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马克·毕吉特（引擎设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "它的引擎由瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）设计"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "La Cuadra（后更名为希斯巴诺-苏莎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "生产过La Cuadra汽车的公司发生了所有权变更"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "这是一款电动汽车"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以电力驱动，为西班牙最早的汽车尝试",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "这是一款电动汽车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 La Cuadra 车型，不含更名后公司的产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "西班牙的第一款汽车 La Cuadra"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记产量、技术参数与存世情况",
+     "state": "not_found",
+     "scope": "产量与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "但是鲜为人知"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "西班牙的第一辆车是电动的——这一细节在本章被特别标出，却「鲜为人知」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-elizalde-ch24",
+   "title": "Elizalde 汽车",
+   "description": "西班牙另一款汽车，豪华型，存在时间相对短暂：1914 年开始生产，1928 年停产。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Elizalde",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "另一款西班牙汽车是 Elizalde"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "豪华型汽车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "这款豪华型汽车的存在时间相对短暂"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1914—1928 年（生产起止）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "1914 年开始生产，1928 年停产"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记车身材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "这款豪华型汽车"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 Elizalde 车型，不含同厂其他产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "另一款西班牙汽车是 Elizalde"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记产量、设计者与技术参数",
+     "state": "not_found",
+     "scope": "产量与设计者本章无据",
+     "evidence": [
+      {
+       "block": "S0320",
+       "quote": "1914 年开始生产，1928 年停产"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "Elizalde 的 14 年产期说明西班牙豪华车市场的脆弱：没有持续需求，就没有车型延续。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-solac-ch24",
+   "title": "Solac 家用电器公司（Electrodomésticos Solac）",
+   "description": "1925 年建立，专注制造烤面包机、熨斗等小家电。本章以它为例说明：西班牙虽非电气设备主要制造国，但新兴中产阶级的需求刺激了本地公司建立，其产品可与进口货竞争。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Electrodomésticos Solac",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "例如 Solac 家用电器公司（Electrodomésticos Solac）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "民营家电制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "专注于制造烤面包机和熨斗等小家电"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "它建立于 1925 年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "西班牙（本章未记城市）",
+     "state": "not_found",
+     "scope": "城市本章无据",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "新兴中产阶级的需求刺激了当地公司的建立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "烤面包机；熨斗；小家电",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "专注于制造烤面包机和熨斗等小家电"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记规模、产量与存续时间",
+     "state": "not_found",
+     "scope": "规模与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "它建立于 1925 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "Solac 的出现把「设计」的前提讲清楚了：先有中产购买力，才有本地小家电。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-solac-toaster-1930-ch24",
+   "title": "Solac 烤面包机（1930）",
+   "description": "1930 年的烤面包机，外壳装饰有镶板，由四个金属支柱支撑壳体。本章举其为「设计师更像艺术家、从传统家具借鉴装饰元素用于金属家电」的典型例子。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Solac 烤面包机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "一个典型例子就是 1930 年的烤面包机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "小家电（烤面包机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "一个典型例子就是 1930 年的烤面包机"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "Solac 家用电器公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "例如 Solac 家用电器公司（Electrodomésticos Solac）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "一个典型例子就是 1930 年的烤面包机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属（本章未记具体金属）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "它的外壳装饰有镶板，由四个金属支柱支撑壳体"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "四个金属支柱支撑壳体；外壳带镶板装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "它的外壳装饰有镶板，由四个金属支柱支撑壳体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把传统家具的装饰元素移用于金属家电表面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "他们从传统的家具上借鉴装饰元素应用于新的金属家电"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该 1930 年烤面包机，不含 Solac 其他产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "一个典型例子就是 1930 年的烤面包机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记设计者、尺寸、产量与售价",
+     "state": "not_found",
+     "scope": "设计者与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "它的外壳装饰有镶板"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「以家具装饰包裹金属家电」是本章对西班牙家电设计水平的判词：形式语言尚未独立。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-iberia-radio-ch24",
+   "title": "Iberia 收音机",
+   "description": "另一家公司十年后的产品，美国流线型设计体现得十分明显，具有流线型的现代化设计，但使用木制而非金属外壳。本章判定：这证明该公司仍未意识到现代家电不必沿用传统家具的形式与材料。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Iberia radio",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "在另一个公司的产品 Iberia 收音机（Iberia radio）上"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "收音机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "Iberia 收音机（Iberia radio）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章以「10 年后」表述，未给确切年份",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "10 年后，在另一个公司的产品 Iberia 收音机（Iberia radio）上"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木制外壳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "但是它使用了木制而不是金属外壳"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "采用美国流线型的现代化外形，但保留木制家具式外壳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "美国流线型设计体现得十分明显"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该机型，不含该公司其他产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "Iberia 收音机 具有流线型的现代化设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记设计者、型号与产量",
+     "state": "not_found",
+     "scope": "型号与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0319",
+       "quote": "美国流线型设计体现得十分明显"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「外形流线型、外壳还是木头」——本章用这一矛盾判断西班牙家电业对现代性的理解仍停留在表面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-rolaco-mac-ch24",
+   "title": "罗拉科-马克（Rolaco-MAC）公司",
+   "description": "马德里现代家具首屈一指的生产商，1932 年由两家金属家具公司合并而成，专注钢管家具，并拥有密斯·凡·德·罗与马谢·布鲁尔产品在西班牙的独家生产权。与马德里设计师加西亚·梅卡达、路易斯·费杜奇·鲁伊斯合作；1931—1933 年生产鲁伊斯与易塞德为卡里翁大楼设计的全部家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "罗拉科-马克（Rolaco-MAC）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "罗拉科-马克（Rolaco-MAC）公司"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "合并而成的金属家具制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "是当时两家金属家具公司合并的产物"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "它成立于1932年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马德里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "在马德里，现代家具首屈一指的生产商是Rolaco-MAC公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "钢管家具；授权生产密斯与布鲁尔产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "该公司专注于生产钢管构成的家具"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "密斯·凡·德·罗、马谢·布鲁尔产品在西班牙的独家生产权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "并拥有密斯·凡·德·罗和马谢·布鲁尔的产品在西班牙的独家生产权"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "路易斯·费杜奇·鲁伊斯（艺术总监）；加西亚·梅卡达（合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "公司的合作为鲁伊斯获得了该公司艺术总监的职位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记产量、工厂规模与授权条款",
+     "state": "not_found",
+     "scope": "产量与授权本章无据",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "它成立于1932年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「买下外国设计的独家生产权」是西班牙现代家具得以流通的关键机制，本章把它记在这家合并企业名下。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-luis-feduchi-ch24",
+   "title": "路易斯·费杜奇·鲁伊斯",
+   "description": "1901—1975。马德里设计师，Rolaco-MAC 公司艺术总监。1931—1933 年与易塞德为卡里翁大楼设计家具（全部由 Rolaco-MAC 生产），并参与奇科特酒吧的家具设计。其家具灵感来自法国装饰设计师的类似作品而非德国功能主义，但坐垫与靠背以金属架构支撑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Luiz Feduchi Ruiz",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "路易斯·费杜奇·鲁伊斯（Luiz Feduchi Ruiz, 1901—1975）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1975",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "路易斯·费杜奇·鲁伊斯（Luiz Feduchi Ruiz, 1901—1975）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "Rolaco-MAC 公司（艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "公司的合作为鲁伊斯获得了该公司艺术总监的职位"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "鲁伊斯设计了诸多家具，从桌子到酒吧凳及至餐厅椅子"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "卡里翁大楼家具（1931—1933）；奇科特酒吧家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "1931至1933年，鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具"
+      },
+      {
+       "block": "S0318",
+       "quote": "他参与了马德里“奇科特酒吧”（Bar Chicote）的家具设计"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "文森特·易塞德（共同设计）；加西亚·梅卡达（同公司合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）为马德里市区的装饰艺术大楼"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其灵感来自法国装饰设计师而非德国功能主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他的设计灵感来源于法国装饰设计师的类似作品，而不是德国的功能主义设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "路易斯·费杜奇·鲁伊斯（Luiz Feduchi Ruiz, 1901—1975）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "鲁伊斯把「法国装饰」与「金属架构」合在一起，正是本章西班牙现代家具的典型配方。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-vicente-eced-ch24",
+   "title": "文森特·易塞德",
+   "description": "1902—1978。马德里设计师，1931—1933 年与鲁伊斯合作为卡里翁大楼设计家具，全部由 Rolaco-MAC 生产。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vicente Eced",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "文森特·易塞德（Vicente Eced, 1902—1978）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1978",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "文森特·易塞德（Vicente Eced, 1902—1978）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "卡里翁大楼家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "这些家具全部由Rolaco-MAC公司生产"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "路易斯·费杜奇·鲁伊斯（共同设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与独立作品",
+     "state": "not_found",
+     "scope": "教育与独立作品本章无据",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "文森特·易塞德（Vicente Eced, 1902—1978）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "易塞德与鲁伊斯的合作是本章西班牙家具唯一的「双人署名」案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "interior",
+   "role": "subject",
+   "id": "building-carrion-ch24",
+   "title": "装饰艺术大楼（Art Deco Carrión）",
+   "description": "马德里市区的多功能大楼，16 层，内有酒店、餐厅、美国酒吧与首都电影院（Capitol Cinema）。1931—1933 年由鲁伊斯与易塞德设计室内家具，全部由 Rolaco-MAC 生产。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "装饰艺术大楼（Art Deco Carrión）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "马德里市区的装饰艺术大楼（Art Deco Carrión）"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "多功能商业大楼（含酒店、餐厅、酒吧、电影院）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "这栋多功能大楼有16层，包括一家酒店、一家餐厅、一个美国酒吧以及著名的首都电影院（Capitol Cinema）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "马德里市区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "卡里翁大楼业主（本章未记姓名）",
+     "state": "not_found",
+     "scope": "业主本章无据",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "这栋多功能大楼有16层"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1931—1933 年（家具设计期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "1931至1933年，鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "16 层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "这栋多功能大楼有16层"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "酒店、餐厅、美国酒吧、首都电影院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "包括一家酒店、一家餐厅、一个美国酒吧以及著名的首都电影院（Capitol Cinema）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记建筑结构与饰面材料",
+     "state": "not_found",
+     "scope": "结构材料本章无据",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "这栋多功能大楼有16层"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只记其室内家具与功能配置，未记建筑设计与现状",
+     "state": "not_found",
+     "scope": "建筑设计者本章无据",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "马德里市区的装饰艺术大楼（Art Deco Carrión）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章借这栋楼把「装饰艺术」从一个风格词落到一栋 16 层的商业综合体上：风格靠室内家具实现。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-feduchi-furniture-ch24",
+   "title": "鲁伊斯家具（桌、酒吧凳、餐厅椅）",
+   "description": "鲁伊斯设计的诸多家具，从桌子到酒吧凳及至餐厅椅。灵感来自法国装饰设计师的类似作品而非德国功能主义；椅子的软垫坐垫与靠背均有金属架构支撑。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "鲁伊斯家具系列（桌、酒吧凳、餐厅椅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "鲁伊斯设计了诸多家具，从桌子到酒吧凳及至餐厅椅子"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "桌、酒吧凳、餐厅椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "从桌子到酒吧凳及至餐厅椅子"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯·费杜奇·鲁伊斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "鲁伊斯设计了诸多家具"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "罗拉科-马克（Rolaco-MAC）公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "这些家具全部由Rolaco-MAC公司生产"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "软垫；金属架构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "不过，椅子的软垫坐垫和靠背都有金属架构支撑"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "软垫坐垫与靠背由金属架构支撑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "椅子的软垫坐垫和靠背都有金属架构支撑"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "借鉴法国装饰设计师的处理而非德国功能主义，以金属骨架支撑软垫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他的设计灵感来源于法国装饰设计师的类似作品，而不是德国的功能主义设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述鲁伊斯的家具整体，单件未另建卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "鲁伊斯设计了诸多家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记单件名称、尺寸、产量与售价",
+     "state": "not_found",
+     "scope": "尺寸与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "从桌子到酒吧凳及至餐厅椅子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「法国外观＋金属骨架」是本章对西班牙装饰家具的核心描述，也是它区别于德国功能主义的地方。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "interior",
+   "role": "subject",
+   "id": "building-bar-chicote-ch24",
+   "title": "奇科特酒吧（Bar Chicote）",
+   "description": "马德里的酒吧，由马德里设计师路易斯·萨托设计，家具设计由鲁伊斯参与，为舒适坐垫与钢管支撑架的结合。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "奇科特酒吧（Bar Chicote）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "他参与了马德里“奇科特酒吧”（Bar Chicote）的家具设计"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "酒吧室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "他参与了马德里“奇科特酒吧”（Bar Chicote）的家具设计"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "马德里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "他参与了马德里“奇科特酒吧”（Bar Chicote）的家具设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "路易斯·萨托（酒吧设计）；鲁伊斯（家具设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "这家酒吧由另一个马德里设计师路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）设计"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "以舒适坐垫与钢管支撑架构成的座具系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "而家具设计则来自舒适的坐垫和钢管支撑架的结合"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢管；软垫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "而家具设计则来自舒适的坐垫和钢管支撑架的结合"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记开业年、面积与现状",
+     "state": "not_found",
+     "scope": "开业与面积本章无据",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "他参与了马德里“奇科特酒吧”（Bar Chicote）的家具设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "钢管＋软垫的组合在马德里酒吧里落地，说明现代家具在西班牙先进入公共消费空间而非住宅。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gutierrez-soto-ch24",
+   "title": "路易斯·萨托",
+   "description": "1890—1977。马德里设计师，设计奇科特酒吧。原文名拼作 Luiz Gutiérrez Soto。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Luis Gutiérrez Soto（原文拼作 Luiz Gutiérrez Soto）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "马德里设计师路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1977",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师／室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "这家酒吧由另一个马德里设计师路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "奇科特酒吧（Bar Chicote）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "这家酒吧由另一个马德里设计师路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）设计"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "本章原文作 Luiz Gutiérrez Soto，通行拼法为 Luis Gutiérrez Soto",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0318",
+       "quote": "路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "萨托在本章只出现一次，却把「西班牙设计师」的范围从家具扩到建筑与室内。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-francesc-gali-ch24",
+   "title": "弗朗西斯·阿西斯·加里",
+   "description": "1880—1956。1906 年在巴塞罗那创办「艺术学校」（Escola d'Art），米罗曾在此学习。教学上讲授从希腊、佛罗伦萨艺术到立体主义形式与野兽派色彩的传统风格，1920 年代把方法传播到加泰罗尼亚其他艺术学校。亦活跃于商业与文化海报设计，作品以强有力的中心图像与对比鲜明的背景视角为特征；为巴塞罗那万国博览会设计的海报获奖。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francesc d'Assis Galí",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "弗朗西斯·阿西斯·加里（Francesc d'Assis Galí, 1880—1956）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "弗朗西斯·阿西斯·加里（Francesc d'Assis Galí, 1880—1956）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "艺术学校（Escola d'Art，自办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在巴塞罗那成立了一所重要的艺术学院——名为“艺术学校”（Escola d'Art）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "教师；海报设计师；艺术学院创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "作为老师，阿西斯讲授传统的艺术风格"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "讲授从希腊、佛罗伦萨艺术到立体主义与野兽派的传统风格，其后推广至加泰罗尼亚其他学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "从温和友善的希腊和佛罗伦萨艺术到立体主义形式和野兽派色彩"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴塞罗那万国博览会获奖海报（图 24.30）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "这在他为巴塞罗那万国博览会设计的获奖海报中体现得尤为明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其本人师承与作品总数",
+     "state": "not_found",
+     "scope": "师承与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "弗朗西斯·阿西斯·加里（Francesc d'Assis Galí, 1880—1956）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "加里同时是教育者与海报作者，本章用他说明西班牙的商业艺术能力是从艺术学院里长出来的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-gali-barcelona-poster-ch24",
+   "title": "加里巴塞罗那国际展览海报",
+   "description": "加里为巴塞罗那万国博览会设计的获奖海报（图 24.30，1929 年）：一个优雅的女人一只手握着和平鸽，另一只手拿着加泰罗尼亚旗，飘浮在工厂与轮船烟囱上空。本章指这些元素象征加泰罗尼亚的工业，也是现代性的标志性图景。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "巴塞罗那国际展览海报（弗朗西斯·阿西斯·加里）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "图24.30: 弗朗西斯·阿西斯·加里, 巴塞罗那国际展览, 海报, 1929年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "为巴塞罗那万国博览会设计的获奖海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗朗西斯·阿西斯·加里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "图24.30: 弗朗西斯·阿西斯·加里"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "巴塞罗那万国博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "这在他为巴塞罗那万国博览会设计的获奖海报中体现得尤为明显"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "海报, 1929年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（本章未记版式与尺寸）",
+     "state": "not_found",
+     "scope": "版式与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "海报, 1929年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以女性、和平鸽与加泰罗尼亚旗悬于工厂烟囱之上，把工业与现代性合成国家形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "海报中一个优雅的女人一只手握着和平鸽，另一只手拿着加泰罗尼亚旗，飘浮在一片工厂和轮船烟囱上空"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.30（1929 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "图24.30: 弗朗西斯·阿西斯·加里, 巴塞罗那国际展览, 海报, 1929年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展览海报，不含加里其他商业海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "为巴塞罗那万国博览会设计的获奖海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记获奖名目、尺寸与印量",
+     "state": "not_found",
+     "scope": "获奖名目与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "这些元素象征着加泰罗尼亚的工业，也是现代性的标志性图景"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把烟囱画成背景、把旗帜交到女性手里——这张海报是本章「工业即民族形象」的最直白表述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "actor",
+   "id": "institution-escola-dart-ch24",
+   "title": "「艺术学校」（Escola d'Art）",
+   "description": "1906 年由加里在巴塞罗那创办的重要艺术学院，米罗曾在此学习。以讲授从希腊、佛罗伦萨艺术到立体主义形式、野兽派色彩的传统风格为教学路径。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Escola d'Art",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "名为“艺术学校”（Escola d'Art）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私立艺术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在巴塞罗那成立了一所重要的艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1906 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "1906年，弗朗西斯·阿西斯·加里（Francesc d'Assis Galí, 1880—1956）在巴塞罗那成立了一所重要的艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "巴塞罗那",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在巴塞罗那成立了一所重要的艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗朗西斯·阿西斯·加里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "在巴塞罗那成立了一所重要的艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "艺术教学；商业与文化海报训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "作为老师，阿西斯讲授传统的艺术风格"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "学生含琼·米罗（本章只记此一例）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "艺术家米罗曾在这里学习"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记学制、学生规模与存续时间",
+     "state": "not_found",
+     "scope": "学制与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "名为“艺术学校”（Escola d'Art）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所 1906 年的私立艺校，把「传统风格训练」与「商业海报」接在一起——这是西班牙平面设计的教育源头。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-federico-ribas-ch24",
+   "title": "费德里科·里巴斯",
+   "description": "1890—1952。马德里三大顶尖设计师之一，以艺术家身份转入设计。一战爆发前在插画、漫画领域取得成功，曾任布宜诺斯艾利斯与巴黎时尚杂志艺术总监；后任「芬芳少女」艺术总监多年。包装、广告与海报的装饰风格参考厄特的时装插图与谢雷特的海报，亦为 Calber、Myrurgia、Floralia 等香水与洗浴品牌设计包装与广告。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Federico Ribas",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "费德里科·里巴斯（Federico Ribas, 1890—1952）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1952",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "费德里科·里巴斯（Federico Ribas, 1890—1952）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "「芬芳少女」（Perfumería Gal，艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "他担任“芬芳少女”（Perfumería Gal）的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；漫画家；艺术总监；包装与海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "他在插画、漫画领域取得了成功，并担任布宜诺斯艾利斯和巴黎的时尚杂志的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「芬芳少女」包装、广告与海报；Calber、Myrurgia、Floralia 等品牌包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "他为公司设计包装、广告和海报时所采用的装饰风格"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "以艺术家身份转入设计领域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "这些设计师都是以艺术家身份转入设计领域的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "费德里科·里巴斯（Federico Ribas, 1890—1952）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "里巴斯是「香水与化妆品包装」这条支线的核心人物，其风格坐标是巴黎而非柏林。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-bartolozzi-ch24",
+   "title": "塞尔瓦多·巴尔托洛齐",
+   "description": "1882—1950。马德里三大设计师之一。1906 年返马德里前为巴黎各类图片杂志绘制插画；1917 年任加耶哈（Calleja）出版社艺术总监。海报大量获奖，兼具设计感与说明性；为 1929 年塞维利亚拉丁美洲展所作海报上，女人们身着美洲各地生产的裙子。亦为「Perfumería Floralia」设计广告与海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Salvador Bartolozzi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1950",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "加耶哈（Calleja）出版社（艺术总监，1917 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1917年，他成为加耶哈（Calleja）出版社的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；海报设计师；出版社艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "他设计的海报大量获奖"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1929 年塞维利亚拉丁美洲展海报；Floralia 广告与海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "例如他为1929年塞利维亚的拉丁美洲展（Exposición Ibero-America）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "海报大量获奖，作品兼具设计感与说明性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "他设计的海报大量获奖，他的作品不仅具有设计感，还颇具说明性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "巴尔托洛齐的「设计感＋说明性」正是本章对西班牙商业海报的基本判断：装饰仍在为叙事服务。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-penagos-ch24",
+   "title": "拉斐尔·佩纳戈斯",
+   "description": "1889—1954。马德里三大设计师之一，在巴黎师从戈斯（波烈的助手）。1914 年回西班牙，以插画师身份广泛执业，为杂志、出版社工作并设计大量海报。其广告中的女性比传统妖艳风格更自信、更具攻击性，被评论家称为「现代的夏娃」；内战后为共和党设计诸多海报，是老一代中唯一仍活跃者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Rafael de Penagos",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "拉斐尔·佩纳戈斯（Rafael de Penagos, 1889—1954）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1954",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "拉斐尔·佩纳戈斯（Rafael de Penagos, 1889—1954）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "哈维尔·戈斯（巴黎）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "他的导师是哈维尔·戈斯（Javier Gosé, 1876—1915）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "巴黎学习（从戈斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "和里巴斯和巴尔托洛齐一样，拉斐尔·佩纳戈斯也在巴黎学习过"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画师；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "以插画师的身份开始了广泛的艺术实践"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "杂志与出版社插画；「Suderal」除臭剂海报；内战期间共和党海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "这可以从“Suderal”除臭剂的海报中看出"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其广告女性被评论家称为「现代的夏娃」——坚持自我、不屈从男人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "一些评论家将这些形象比作“现代的夏娃”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在巴黎的学习年限与作品总数",
+     "state": "not_found",
+     "scope": "学习年限本章无据",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "拉斐尔·佩纳戈斯也在巴黎学习过"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "佩纳戈斯把「现代女性」形象带进广告，本章对这种形象的评价集中在性别表征而非版式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-perfumeria-gal-ch24",
+   "title": "「芬芳少女」（Perfumería Gal）",
+   "description": "为女性制作香水与化妆品的公司，里巴斯任艺术总监多年，负责包装、广告与海报。本章以它作为西班牙商业艺术的主要委托方之一。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Perfumería Gal（「芬芳少女」）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "“芬芳少女”（Perfumería Gal）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "香水与化妆品制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "“芬芳少女”是一家为女性制作香水和化妆品的公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马德里（本章记里巴斯在马德里任职）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "在马德里，他担任“芬芳少女”（Perfumería Gal）的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "香水；化妆品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "是一家为女性制作香水和化妆品的公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "费德里科·里巴斯（艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "并在那里工作了很多年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年、规模与存续时间",
+     "state": "not_found",
+     "scope": "创立与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "“芬芳少女”是一家为女性制作香水和化妆品的公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "香水与化妆品是西班牙最早形成「艺术总监—包装—广告」完整链条的行业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "style",
+   "role": "context",
+   "id": "culture-deco-style-spain-ch24",
+   "title": "装饰风格（Deco style）",
+   "description": "20 世纪 30 年代取代时尚法国插画的商业海报风格，特征为更突出的容量、不同寻常的角度与富有表现力的字体。以法国为典范，当时的商业海报主流由卡桑德尔、科林、卡卢引领；但本章也指出法国并非唯一来源地。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "商业海报风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "被更加具有流线型及程式化的装饰风格（Deco style）取代"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "20 世纪 30 年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "20世纪30年代，时尚的法国风格插画被更加具有流线型及程式化的装饰风格（Deco style）取代"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "法国起源，西班牙（巴塞罗那、马德里）广泛采用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "法国是这一风格的典范"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "更突出的容量、不同寻常的角度、富有表现力的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "装饰风格有以下特征：更突出的容量、不同寻常的角度和富有表现力的字体"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "卡桑德尔、科林、卡卢（法国主流）；约瑟夫·莫雷尔（巴塞罗那）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "由卡桑德尔（Cassandre）、科林（Colin）、卡卢（Carlu）引领的"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "取代此前流行的法国时尚插画风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "时尚的法国风格插画被更加具有流线型及程式化的装饰风格（Deco style）取代"
+      }
+     ]
+    },
+    {
+     "key": "contested_boundaries",
+     "value": "本章指出「装饰美学虽从法国传播，但法国并非唯一来源地」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "也有人认为虽然装饰美学是从法国传播开来，但法国并非唯一的来源地"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该风格的组织形态与理论文本",
+     "state": "not_found",
+     "scope": "理论与组织本章无据",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "装饰风格有以下特征"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "本章对这个风格的判断带有修正意味：承认法国中心，同时否认单一起源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josep-morell-ch24",
+   "title": "约瑟夫·莫雷尔",
+   "description": "1899—1949。巴塞罗那装饰海报的主要代表人物，对其他西班牙设计师有很大影响。技法多元：为「莫芙特」丝袜海报诙谐描绘穿浴袍的男人穿丝袜；为 20 世纪福克斯所作电影海报情感更严肃；「莫诺普尔汽油」海报以虫子视角刻画被夸张放大的气泵。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josep Morrell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "约瑟夫·莫雷尔（Josep Morrell, 1899—1949）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1949",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "约瑟夫·莫雷尔（Josep Morrell, 1899—1949）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "也是装饰海报的主要代表人物"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「莫芙特」丝袜海报；20 世纪福克斯电影海报；「莫诺普尔汽油」海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "在“莫芙特”（Molfort）丝袜的海报上，他诙谐地描绘了一个穿着浴袍的男人在穿丝袜的场景"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "对其他西班牙设计师有很大影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "他对其他西班牙设计师有很大影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "约瑟夫·莫雷尔（Josep Morrell, 1899—1949）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莫雷尔的三种手法（诙谐、严肃、夸张视角）说明装饰风格在西班牙并非单一配方。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-antoni-clave-ch24",
+   "title": "安东尼·克拉夫",
+   "description": "1913—2005。研究绘画与雕塑，20 世纪 30 年代初专攻电影海报，为米高梅等公司设计。灵感主要来自立体主义构成与纯粹主义的干净外形；与同期西班牙设计师相比可能最具创新性：只描绘带阴沉戏剧色彩的形象，选取单一或少数图像代表影片，再以戏剧性方式组合。为电影海报带来浓烈艺术文化气息与更严肃、更复杂的视觉表现。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Antoni Clavé",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "安东尼·克拉夫（Antoni Clavé, 1913—2005）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1913—2005",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "安东尼·克拉夫（Antoni Clavé, 1913—2005）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；雕塑家；电影海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "研究绘画和雕塑，在20世纪30年代初期专门从事电影海报设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "米高梅等公司电影海报；《化身博士》海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "为米高梅（Metro-Goldwyn-Mayer）以及其他的电影公司设计海报"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章评其可能是同期西班牙设计师中最具创新性者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "与这个时期其他西班牙设计师的作品相比，他的作品可能是最具有创新性的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与海报作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0332",
+       "quote": "安东尼·克拉夫（Antoni Clavé, 1913—2005）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "克拉夫把「艺术文化」带进电影海报，本章据此把他放在西班牙商业艺术的最高处。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-arturo-ballester-ch24",
+   "title": "阿图罗·巴利斯特",
+   "description": "1892—1981。瓦伦西亚 30 年代初商业海报与其他平面设计的重要人物，后为内战期间共和党一方知名海报设计师。除海报外积极与出版社合作，尤与普罗米修斯（Prometeo）出版社合作 7 年直至其关闭，为杰克·伦敦与布拉斯科本人的小说设计了一系列引人注目的封面。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Arturo Ballester",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "阿图罗·巴利斯特（Arturo Ballester, 1892—1981）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "阿图罗·巴利斯特（Arturo Ballester, 1892—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；书籍封面设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "是瓦伦西亚20世纪30年代初商业海报领域和其他平面设计领域里的重要人物"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "普罗米修斯（Prometeo）出版社（合作 7 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "尤其是普罗米修斯（Prometeo）出版社"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "普罗米修斯出版社书籍封面（杰克·伦敦、布拉斯科小说）；内战共和党海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "特别是为杰克·伦敦（Jack London）的小说和布拉斯科本人的小说，设计了一系列引人注目的封面"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其为瓦伦西亚商业海报的重要人物，后成为内战知名海报作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "两人后来都成为西班牙内战期间共和党一方的知名海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "阿图罗·巴利斯特（Arturo Ballester, 1892—1981）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "巴利斯特的职业生涯横跨商业封面与战时宣传，是本章「商业经验转化为宣传能力」的例证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josep-renau-ch24",
+   "title": "何塞普·雷诺",
+   "description": "1907—1982。瓦伦西亚 30 年代初商业海报与其他平面设计的重要人物，后为内战共和党一方知名海报设计师，也因激进的照片海报与编辑插图备受认可。受哈特菲尔德影响最深，善用喷枪，为《十月》《研究》《新文化》等左派杂志设计摄影蒙太奇封面与版式。内战期间加入共和党政府任美术总干事，负责普拉多博物馆藏画撤离，并委托毕加索创作《格尔尼卡》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josep Renau",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "何塞普·雷诺（Josep Renau, 1907—1982）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1982",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "何塞普·雷诺（Josep Renau, 1907—1982）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "共和党政府（美术总干事）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0355",
+       "quote": "内战开始后，雷诺加入共和党政府担任美术总干事"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；摄影蒙太奇作者；政府美术主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "雷诺后来也因为激进的照片海报和编辑插图而备受认可"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《十月》《研究》《新文化》封面与版式；内战摄影蒙太奇海报；《加泰罗尼亚农民的反抗》系列照片壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "为数个左派杂志如《十月》（Octubre）、《研究》（Estudios）和由他编辑的《新文化》（Nueva Culture）设计了摄影蒙太奇封面和排版"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "受哈特菲尔德影响最深，善用喷枪，为 20 年代与 30 年代初知名商业与电影海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0354",
+       "quote": "翰·霍姆菲尔德（John Heartfield）的作品，深深影响了西班牙与摄影蒙太奇技术最密切的艺术家——雷诺"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与流亡后的经历",
+     "state": "not_found",
+     "scope": "教育与流亡本章无据",
+     "evidence": [
+      {
+       "block": "S0333",
+       "quote": "何塞普·雷诺（Josep Renau, 1907—1982）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "雷诺是本章唯一兼任政府官员的设计师：他的权力不在画面，而在「谁可以被委托画《格尔尼卡》」。",
+   "questions": ""
+  }
+ ]
+}

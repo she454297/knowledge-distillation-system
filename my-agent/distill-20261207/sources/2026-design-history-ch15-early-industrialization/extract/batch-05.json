@@ -1,0 +1,1670 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-japan-only-industrializer-ch15",
+   "title": "日本是欧美之外唯一快速工业化的国家",
+   "description": "19世纪除法国、德国、英国和美国之外，日本是唯一实现快速工业化的国家；转折发生在1853年美国海军准将佩里率舰队驶入江户湾，迫使德川政府与美国建立外交与商务关系。此前日本与外界的接触十分有限，这种状态持续了220年。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "19世纪欧美之外只有日本实现了快速工业化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "在19世纪，除了法国、德国、英国和美国之外，日本是唯一一个实现快速工业化的国家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "此前日本与外界接触十分有限，持续了220年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "在此之前，日本与外界的接触一直十分有限，这种状态持续了220年"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1853年佩里率美国舰队驶入江户湾，迫使德川政府与美国建立外交与商务关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "这发生在1853年，美国海军司令准将马修·佩里（Matthew Perry）率领一支美国舰队驶入江户湾"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记开国与工业化的先后，不评价明治政府的各项政策",
+     "state": "inferred",
+     "basis": "来源只作总体判断",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "日本是唯一一个实现快速工业化的国家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条判断使日本在本章中成为\"成功案例\"，其余地区则成为解释\"为何不成\"的对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-edo-economic-base-ch15",
+   "title": "江户时代的经济与工艺基础",
+   "description": "江户时代科技远逊于欧洲，但日本经济有活跃的市场与促进国内贸易的信贷体系；幕府将军资助并鼓励手工艺生产，包括金工、陶瓷、农具、铸铁与木器（碗、清酒器具），也有人尝试照相机与机械娃娃等现代技术产品；纺织传统丰厚，尤其是和服与袍子丝绸上的图案。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "江户日本的科技落后于欧洲，但市场、信贷与工艺传统为工业化准备了条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "江户时代的科技远逊于欧洲，但日本经济却有着活跃的市场和能够促进国内贸易的信贷体系"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "幕府将军资助手工艺生产：金工、陶瓷、农具、铸铁与木器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "独自为政的幕府将军资助并鼓励手工艺生产，包括金工、陶瓷、农具的生产"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "有人尝试发展照相机与机械娃娃等现代技术产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "还有人做出了一定的努力，去发展现代技术产品，例如照相机和机械娃娃"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "纺织传统丰厚，尤其是和服与袍子丝绸上的图案制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "此外，日本有着丰厚的纺织传统，尤其是图案的制作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记江户时代的技术与工艺条件，不记明治后的产业数据",
+     "state": "inferred",
+     "basis": "来源只作条件交代",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "江户时代的科技远逊于欧洲"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"技术落后而市场活跃\"是日本案例的关键：工业化所需的不是技术存量，而是能把技术变成商品的市场结构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-meiji-restoration-ch15",
+   "title": "明治维新（1867年起）",
+   "description": "1867年明治天皇复位并成为至高无上的统治者，现代化以严正态势开始；新任统治者得到主张西化的知识分子支持，政府决定通过学习欧美一切来快速现代化，聘外国专家入日、派日本专家出国研习工业生产与西方产品，回国后共同建立船厂、兵工厂、铸造厂、机械工厂与制模工厂。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "政权更替与全国性现代化运动的启动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "1867年，明治天皇复位，并成为至高无上的统治者"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1867年起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "1867年，明治天皇复位，并成为至高无上的统治者，而现代化也以一种严正态势开始了"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "日本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "一旦和美国建立了贸易，日本人也就开始与其他国家有生意往来了"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "明治统治者；主张西化的知识分子，如福泽谕吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "新任的明治统治者们在西化运动中得到一些知识分子的支持"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "聘外国专家入日、派日本专家出国研习，回国后与外国人共同建立西式产业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "它邀请外国专家到日本，并派出日本专家到国外研习工业生产和西方产品"
+      },
+      {
+       "block": "S0088",
+       "quote": "建立起整套西方式的产业，包括船厂、兵工厂、铸造厂、机械工厂和制模工厂"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "与美国建立贸易后，日本开始与其他国家通商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "一旦和美国建立了贸易，日本人也就开始与其他国家有生意往来了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记维新的工业化举措，不记其政治制度改革的细节",
+     "state": "inferred",
+     "basis": "来源只作举措概述",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "日本政府就决定通过学习欧美的一切来进行快速现代化"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"请进来、派出去\"是后发国家技术转移的标准动作，日本把它做成了国家政策。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-fukuzawa-ch15",
+   "title": "福泽谕吉（Fukuzawa Yukichi）",
+   "description": "日本思想家与教育家，1835—1901年；西化运动中的知识分子代表，后成为西方文化权威，出版了大量相关书籍与文章；1884年在报纸上撰文，把传统的看板广告与现代印刷传单区别开来。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fukuzawa Yukichi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "例如福泽谕吉（Fukuzawa Yukichi, 1835—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1835—1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "福泽谕吉（Fukuzawa Yukichi, 1835—1901年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "西化派知识分子；西方文化权威；著述者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "此人之后成为西方文化权威，并出版了无数与此相关的书籍和文章"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "关于西方文化的大量书籍与文章；《西洋事情》《西洋衣食住》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《西洋事情》（1866年）；《西洋衣食住》（于次年出版）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大"
+      },
+      {
+       "block": "S0111",
+       "quote": "他的第二本书《西洋衣食住》（Seiyoshokuju）于次年出版"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "1884年在报纸上撰文区分传统看板广告与现代印刷传单",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "1884年，西方现代化专家福泽谕吉（Fukuzawa Yukichi）在报纸上发表了一篇文章"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其著述与广告论述，不记其教育机构创办",
+     "state": "inferred",
+     "basis": "来源只作身份交代",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "此人之后成为西方文化权威"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一位作者既写《西洋事情》也评广告形式，说明日本的\"设计启蒙\"是西化论述的一部分。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-japan-copying-strategy-ch15",
+   "title": "以复制西方产品掌握技术的战略",
+   "description": "日本快速工业化的原因之一，是明治之前就与西方有充分接触：江户时代与荷兰人的往来有助于铸造大炮与建造汽船，火枪、地球仪、印刷机也已少量进口并被学会复制；事实上，通过复制西方产品来掌握技术成为日本工业化的基本战略。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "通过复制西方产品来掌握技术，是日本工业化的基本战略",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "通过复制西方产品来掌握其技术成为日本工业化的基本战略"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "明治之前日本就与西方有充分接触，与西方产品打过交道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "在明治时代之前，日本就一直与西方国家有充分的接触"
+      },
+      {
+       "block": "S0091",
+       "quote": "这样，它就算是与西方产品打过交道了"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "江户时代与荷兰人的往来有助于铸造大炮与建造汽船；火枪、地球仪、印刷机已少量进口并被学会复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "他们与荷兰人的遭遇对于铸造大炮和建造汽船都是有所帮助的"
+      },
+      {
+       "block": "S0091",
+       "quote": "而火枪、地球仪和印刷机也已经从欧洲少量进口过了，而且日本人也学会了复制这些产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记复制战略，不评价其与原创发明的关系",
+     "state": "inferred",
+     "basis": "来源只作战略判断",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "通过复制西方产品来掌握其技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与第 14 章加拿大\"衍生于美国专利\"并读：同样靠复制，日本把复制当作学习手段，加拿大把它当作产业终点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-japan-first-railway-ch15",
+   "title": "日本第一条铁路与自制机车",
+   "description": "第一条铁路于1872年开通，往来东京与横滨之间；日本一直使用英国、德国和美国的铁路车辆，直到1893年在特里维西克指导下建造了自己的火车机车。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "铁路开通与机车自制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "第一条铁路线在1872年开通，它往来于东京与横滨之间"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1872年通车；1893年自制机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "第一条铁路线在1872年开通"
+      },
+      {
+       "block": "S0089",
+       "quote": "直到1893年，他们在理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）的指导下建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "东京—横滨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "它往来于东京与横滨之间"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "特里维西克任指导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）的指导下"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "先长期使用英、德、美铁路车辆，后转为自制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "日本人一直使用英国、德国和美国的铁路车辆"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "日本自制的第一台火车机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记通车与自制机车，不记线路里程与运量",
+     "state": "inferred",
+     "basis": "来源只作两项年份交代",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "第一条铁路线在1872年开通"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从通车到自制机车用了二十一年，这个间隔可以度量技术转移的实际速度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-trevithick-ch15",
+   "title": "理查德·弗朗西斯·特里维西克（Richard Francis Trevithick）",
+   "description": "英国工程师，1845—1913年；1893年指导日本建造其第一台火车机车。其祖父曾以第一辆蒸汽机车的发明开启英国铁路的发展历程。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Francis Trevithick",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1845—1913年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；机车制造指导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "的指导下建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "受聘于日本，指导机车建造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "他们在理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）的指导下建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "日本第一台自制火车机车（指导）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "以指导方式向日本传授机车制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "的指导下建造了自己的火车机车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其在日本的指导工作，不记其在英国的其他工程",
+     "state": "inferred",
+     "basis": "来源只作指导关系交代",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "的指导下建造了自己的火车机车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源特意点出其祖父是英国第一台蒸汽机车的发明者：技术谱系以家族为单位跨国移植，这在19世纪的技术转移中并不罕见。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-japan-heavy-industry-choice-ch15",
+   "title": "日本重工业优先的路线选择",
+   "description": "日本快速工业化的原因之一是各部官员一致追求工业化目标；这一目标并非没有争议，有人认为应集中发展纺织与手工艺等轻工业，另一些人主张重工业；政府最终偏重重工业，一定程度上是由于一种认为重工业可建立强大军事力量的思想流派。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "日本政府在轻工业与重工业之间选择了重工业，理由是军事力量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "政府最终决定偏重重工业"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "各部官员一致追求工业化目标，但路线有争议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "各部官员们一致追求工业化目标"
+      },
+      {
+       "block": "S0090",
+       "quote": "特别是有些人认为日本应该集中搞轻工业，如纺织和手工艺，而其他一些提倡重工业"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "一种思想流派认为通过重工业可以建立起强大的军事力量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "这在一定程度上是由于一个思想流派的作用，这种思想认为通过重工业可以建立起强大的军事力量"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "偏重军工与造船的结果，使日本在不到二十年内于军力上与西方比肩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "在不到20年的密集工业化后，日本人已经开始在军力方面与西方比肩了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记路线选择与理由，不评价其经济后果",
+     "state": "inferred",
+     "basis": "来源只作决策交代",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "政府最终决定偏重重工业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"设计史\"上的意义在于：重工业优先意味着日用品设计长期让位于军工与设备，这条路线决定了后面日本产品设计的方向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-jinrikisha-ch15",
+   "title": "人力车（jinrikisha）",
+   "description": "1869年发明于日本并迅速风靡，又称\"黄包车\"；设计受西式马车启示。三面围闭的座位安装在车轮之上，可载一两名乘客，取代了需两名轿夫扛抬的笨重轿子；因亚洲有众多廉价劳动力而广泛使用于整个亚洲。发明者一说为美国浸礼会传教士乔纳森·戈布尔，一说为东京的和泉要助、铃木笃次郎与高山幸助三人。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "jinrikisha（人力车／黄包车）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "是jinrikisha，意为“人力车”（图15.05）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "人力车（客运车辆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "意为“人力车”"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1869年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "它发明于1869年，随后便风靡日本"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "设计受西式马车启示；用以取代需两名轿夫扛抬的笨重轿子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "它的设计受到西式马车的启示"
+      },
+      {
+       "block": "S0096",
+       "quote": "从而取代了笨重的轿子或日式轿子"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "三面围闭的座位安装在车轮之上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "人力车有着三面围闭的座位，安装在车轮之上"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "载一至两名乘客，服务比轿子更广泛的人群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "它们可以搭载一两名乘客"
+      },
+      {
+       "block": "S0096",
+       "quote": "但人力车却可以为更广泛的人群所使用"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "一说美国传教士乔纳森·戈布尔；一说和泉要助、铃木笃次郎与高山幸助三人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "有些学者认为这要归功于美国浸礼会传教士乔纳森·戈布尔（Jonathan Goble，生卒年不详）"
+      },
+      {
+       "block": "S0095",
+       "quote": "还有人认为它是由三个日本人发明的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记车架与座厢材料",
+     "state": "not_found",
+     "scope": "来源只记结构与装饰，未记材料",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "人力车有着三面围闭的座位，安装在车轮之上"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "许多人力车装饰繁杂，有彩色的漆艺图样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "许多人力车的装饰都十分繁杂，有着彩色的漆艺图样"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条描述的是人力车这一车型，不指某一件存世车辆",
+     "state": "inferred",
+     "basis": "来源只给车型与发明，未给实物",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "它发明于1869年，随后便风靡日本"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记车型与发明归属的异说，不判定何者为真",
+     "state": "disputed",
+     "conflict": "来源并列传教士戈布尔与三名日本发明者两种说法，未作裁决",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "有些学者认为这要归功于美国浸礼会传教士乔纳森·戈布尔"
+      },
+      {
+       "block": "S0095",
+       "quote": "还有人认为它是由三个日本人发明的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "人力车是本章少数\"日本原创并反向输出亚洲\"的产品：它把西方的轮轴与亚洲的劳动力价格结合起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-japan-expositions-learning-ch15",
+   "title": "以国际博览会为学习渠道",
+   "description": "日本学习西方的主要渠道之一是参加国际博览会：把传统工艺品送到伦敦1862年世博会；1867年巴黎国际博览会展出漆器、陶瓷、宝剑、工具、扇子、盔甲与木刻版画；1873年维也纳世博会派大型代表团，回国后撰写长达96卷的报告，成为政府工业化战略的蓝图；1873至1895年间日本官员出国参加20多次工商业展览会。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "日本把参展当作情报收集，把展后报告变成工业化蓝图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "日本人学习西方的主要渠道之一是通过参加国际博览会"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1862年伦敦世博会送传统工艺品；1867年巴黎展出漆器、陶瓷、宝剑、工具、扇子、盔甲与木刻版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "他们将传统工艺品送到伦敦参加1862年世博会"
+      },
+      {
+       "block": "S0097",
+       "quote": "在1867年的巴黎国际博览会上"
+      },
+      {
+       "block": "S0097",
+       "quote": "日本人展出的东西包括漆器、陶瓷、宝剑、工具、扇子、盔甲以及各式各样的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1873年维也纳世博会派大型代表团，回国后撰写长达96卷的报告，成为工业化战略蓝图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "1873年维也纳世博会有着特殊的意义"
+      },
+      {
+       "block": "S0097",
+       "quote": "代表们回来以后，撰写了一篇长达96卷的报告，该报告后来成为政府工业化战略的一份蓝图"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1873至1895年间日本官员共出国参加20多次工商业展览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "在1873年至1895年之间，日本官员们共出国参加了20多次工业和商业展览会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记参展与报告，不评价各次参展的展品质量",
+     "state": "inferred",
+     "basis": "来源只作渠道说明",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "日本人学习西方的主要渠道之一是通过参加国际博览会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "96卷报告把\"看展\"变成\"政策文本\"，这是本章中最完整的\"展览—战略\"转化链。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-kobu-art-school-ch15",
+   "title": "神户美术学校与帝国工程学院",
+   "description": "1876年公共工程部建立神户美术学校，作为帝国工程学院的一部分；帝国工程学院建校目的在于把西方技术引入日本原有生产体系以促进工业，其官办工厂所产机器仍为木制并以水车为动力。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "神户美术学校（帝国工程学院美术学校）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "在1876年，公共工程部建立了神户美术学校，这所学校是帝国工程学院的一部分"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1876年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "在1876年，公共工程部建立了神户美术学校"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "帝国工程学院，隶属公共工程部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "这所学校是帝国工程学院的一部分"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "教学之外，官办工厂生产机器、绘画、雕塑与制图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "这次展览包括与帝国工程学院一体的官办工厂里生产的机器"
+      },
+      {
+       "block": "S0098",
+       "quote": "也有一些设计，以及绘画、雕塑和制图，都来自于帝国工程学院美术学校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与职能，不记其课程与师资",
+     "state": "inferred",
+     "basis": "来源只作设立交代",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "这所学校是帝国工程学院的一部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术学院与美术学校同属一个机构，说明此时\"技术\"与\"美术\"尚未分家——这正是下一段\"美术\"一词创制要处理的问题。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "fair",
+   "role": "subject",
+   "id": "event-japan-1877-expo-ch15",
+   "title": "日本第一届国内博览会（1877）",
+   "description": "1877年日本举办自己的国家博览会以鼓励本国制造业，目的与西方展览相似：展示各类国内工农业产品，与国外同类产品比较以发现相对优势；参展的国外产品是可与国内产品类比者，用以提升国内产品。展品含帝国工程学院官办工厂的木制水车动力机器、设计、绘画、雕塑与制图。一位德国观察家认为其中可称为现代设计的东西极少。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国内工业博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1877年，日本举办了自己的国家博览会，以鼓励本国的制造业"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1877年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1877年，日本举办了自己的国家博览会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "日本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "日本举办了自己的国家博览会"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "日本政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "日本举办了自己的国家博览会，以鼓励本国的制造业"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "目的与西方展览相似：展示国内工农业产品，与国外同类产品比较以发现相对优势",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "它的目的与西方的展览相似，即展示各类国内工农业产品，与国外同类产品做比较，从而发现相对优势"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "帝国工程学院与其美术学校的展品；国外类比产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "参展的国外产品是那些可以和国内产品进行一番类比的东西"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展示国内工农业产品，同时陈列可类比的国外产品；展品含官办工厂机器与美术学校的设计、绘画、雕塑、制图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "即展示各类国内工农业产品，与国外同类产品做比较，从而发现相对优势"
+      },
+      {
+       "block": "S0098",
+       "quote": "也有一些设计，以及绘画、雕塑和制图，都来自于帝国工程学院美术学校"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "展出木制、以水车为动力的机器，以及设计、绘画、雕塑与制图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "尽管这些机器都还是木制的，并且是以水车为动力的"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "一位德国观察家认为，展览中可称为现代设计的东西极少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "按照一位德国观察家的观点，这次展览中，可称之为现代设计的东西极少"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其目的与展品构成，不记参观人数",
+     "state": "inferred",
+     "basis": "来源只作目的与展品交代",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1877年，日本举办了自己的国家博览会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "木制机器加\"现代设计极少\"的评语，构成明治初年工业水平的准确刻度。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bijutsu-kogei-ch15",
+   "title": "\"美术\"与\"工艺\"的分野",
+   "description": "当时艺术与设计的区别有些模棱两可，正如\"美术\"（bijutsu）一词的引入所显示：美术是明治时代创制的术语，意指西方的视觉艺术概念，与固有的\"工艺\"（kogei，技能学习）相对立，后者意思接近实用艺术。纯艺术与实用艺术的区分还被一件事强化：第一所艺术学校建立仅数年之后，就不再以实用艺术教育学生，而回归更严格的纯艺术诠释。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "\"美术\"是明治新造的术语，与固有的\"工艺\"相对立，由此确立了纯艺术与实用艺术的分界",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "美术是明治时代创制的术语，意指西方的视觉艺术这一概念，与固有的工艺（kogei，技能学习）相对立"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "当时艺术与设计的区别有些模棱两可",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "在当时，艺术与设计之间的区别有些模棱两可"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "bijutsu（美术）；kogei（工艺，技能学习，意思接近实用艺术）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "而这一术语的意思接近于实用艺术"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "第一所艺术学校建立数年后即放弃实用艺术教育，回归更严格的纯艺术诠释",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "它就不再以实用艺术教育学生，而是回归到了更为严格的对于纯艺术的诠释上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记术语创制与教育转向，不讨论该词在今日的用法",
+     "state": "inferred",
+     "basis": "来源只作术语交代",
+     "evidence": [
+      {
+       "block": "S0099",
+       "quote": "美术是明治时代创制的术语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次术语创制把\"设计\"从工艺里剥离出去，此后日本的实用美术教育长期处于弱势——这是设计史意义上的关键一步。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-notomi-ch15",
+   "title": "纳富介次郎（Notomi Kaijiro）",
+   "description": "日本设计教育家，1844—1918年；被认为是日本第一代设计教育家之一，建立金沢工业学校，1887年建立一所先驱性技术学校（含绘画、艺术工艺、普通工艺三部分），后又建立1898年的香川县工艺学校。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Notomi Kaijiro",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎（Notomi Kaijiro, 1844—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1844—1918年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎（Notomi Kaijiro, 1844—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育家；技术学校创办者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎则被认为是日本第一代设计教育家之一"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "金沢工业学校；自建先驱性技术学校；香川县工艺学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "1887年所建学校由绘画、艺术工艺与普通工艺三部分组成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "1887年，纳富建立了一所先驱性的技术学校"
+      },
+      {
+       "block": "S0100",
+       "quote": "它由绘画、艺术工艺和普通工艺组成"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "金沢工业学校；自建先驱性技术学校；香川县工艺学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "这就是创建于1898年的香川县工艺学校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其办学与课程主张，不记其个人作品",
+     "state": "inferred",
+     "basis": "来源只作教育业绩交代",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "被认为是日本第一代设计教育家之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-kanazawa-industrial-school-ch15",
+   "title": "金沢工业学校",
+   "description": "纳富介次郎建立的设计学校；据设计史家藤田晴彦，其绘画部专事各类绘画在产品表面上的运用（植物画、风景画）；美术工艺部含蜡雕、陶绘、木雕、石雕、牙雕与刺绣各分部；普通工艺部从事日常用品设计，分部包括印染、铸铜、缝纫、漆艺与制陶。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "金沢工业学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "纳富介次郎建立（年份来源未记）",
+     "state": "not_found",
+     "scope": "来源只记建立者，未记建校年份",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "绘画（器物表面装饰）；美术工艺（蜡雕、陶绘、木雕、石雕、牙雕、刺绣）；普通工艺（印染、铸铜、缝纫、漆艺、制陶）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "该校绘画部专事各类绘画在产品表面上的运用，如植物画和风景画"
+      },
+      {
+       "block": "S0101",
+       "quote": "美术工艺部包括各个分部，如蜡雕、陶绘，木雕、石雕和牙雕以及刺绣"
+      },
+      {
+       "block": "S0101",
+       "quote": "它的分部包括印染、铸铜、缝纫、漆艺以及制陶"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "纳富介次郎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其课程分部，不记其学生人数与办学年限",
+     "state": "inferred",
+     "basis": "来源只作课程说明",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "尽管金沢工业学校在制定设计课程方面比之前的学校走得更远"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把\"绘画用在器物表面\"单设一部，说明此期设计教育的核心仍是装饰，而非造型与功能。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-kagawa-craft-school-ch15",
+   "title": "香川县工艺学校（1898）",
+   "description": "纳富介次郎1898年创建，比金沢工业学校更接近把工艺与设计区分开来的状态；其四个分部之一以机器教授木工课，尽管机器在生产中还不太常用。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "香川县工艺学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "这就是创建于1898年的香川县工艺学校"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "这就是创建于1898年的香川县工艺学校"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "纳富介次郎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "还是纳富后来建立的一所学校更接近于将工艺和设计区分开来的状态"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "四个分部，其一以机器教授木工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "这在学校的四个分部之一是非常明显的，在这里，木工课是用机器来教授的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其课程取向，不记其毕业生去向",
+     "state": "inferred",
+     "basis": "来源只作课程判断",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "更接近于将工艺和设计区分开来的状态"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "机器进入课堂而尚未进入生产，说明设计教育此时是在\"预演\"工业化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-japan-craft-exports-ch15",
+   "title": "工艺品出口资助工业化与\"日本风\"",
+   "description": "国外对日本工业产品需求很少，例外是丝织品，它成为明治时代主要出口物之一；同时国外对日本工艺品一直有兴趣，日本人也极力推销。工艺品对资助国内工业化起了重要作用，这显得十分怪异。异国对日本艺术与工艺的崇尚在英美成为工艺美术运动的一部分，在法国则称\"日本风\"，其代表是齐格弗里德·平——新艺术运动的主要倡导者、日本装饰艺术的经销者、《艺术日本》的出版人。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工艺品出口成为日本工业化的资金来源，西方的\"日本风\"由此被制度化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "工艺品对于资助国内工业化起着重要的作用，这显得十分怪异"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国外对日本工业产品需求很少，例外是丝织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "国外很少有人需求日本的工业产品，尽管也有例外，那就是丝织品"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "国外对日本工艺品一直有兴趣，日本人也极力推销",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "同时，国外对于日本工艺品一直很有兴趣，而日本人也极力推销它们"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "英美把这种崇尚纳入工艺美术运动；法国称日本风，平为其代表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "来自异国的对于日本艺术和工艺的崇尚在英美成为工艺美术运动一个重要组成部分，而在法国则被称为日本风"
+      },
+      {
+       "block": "S0102",
+       "quote": "那里有齐格弗里德·平（Siegfried Bing）"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "到日本的旅行者多追寻古旧与装饰性的东西而非工业化的东西，如德莱赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "明治时代到日本去的一些旅行者也往往会去追寻那些古旧的和富于装饰性的东西，而不是工业化的东西"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记出口与趣味的互动，不记具体贸易额",
+     "state": "inferred",
+     "basis": "来源只作趋势判断",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "工艺品对于资助国内工业化起着重要的作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条把\"日本风\"从趣味史拉回贸易史：西方对日本工艺的迷恋，实际支付了日本工业化的部分账单。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-japan-military-industry-ch15",
+   "title": "军工造船的跃升与两场战争",
+   "description": "日本在造船与武器制造上阔步前进：1894至1895年中日战争中，装备精良的日本陆海军打败中国军队，令西方人意外；不到20年的密集工业化后，日本已在军力上与西方比肩。1903年其兵工厂与造船厂已雇佣50,000名工人并使用复杂的引进技术；政府派一流技术员向英国威克士与德国克虏伯学习，这在1904至1905年的日俄战争中得到回报，第一个亚洲军事强国浮出水面。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "军工与造船的密集投入使日本在二十年内成为亚洲第一个军事强国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "在不到20年的密集工业化后，日本人已经开始在军力方面与西方比肩了"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1894至1895年中日战争中装备精良的日本陆海军打败中国军队，令西方人意外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "在1894年至1895年中日战争中，装备精良的日本陆海军打败中国军队，这让西方人大跌眼镜"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1903年兵工厂与造船厂已雇佣50,000名工人，并使用复杂的引进技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "1903年， 日本的兵工厂和造船厂已在雇佣50,000名工人了，并且在使用着复杂的引进技术"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "政府派一流技术员向英国威克士与德国克虏伯学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "包括英国的威克士和德国的克虏伯"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1904至1905年日俄战争中日本获决定性胜利，第一个亚洲军事强国浮出水面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "这在1904年至1905年之间的日俄战争中终于得到回报"
+      },
+      {
+       "block": "S0103",
+       "quote": "第一个亚洲军事强国浮出水面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记军工与战争的结果，不记战役过程",
+     "state": "inferred",
+     "basis": "来源只作结果判断",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "在不到20年的密集工业化后"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计史把这条记下来的理由很直接：日本的工业能力首先在军工上被验证，民用品设计则长期落后。",
+   "questions": ""
+  }
+ ]
+}

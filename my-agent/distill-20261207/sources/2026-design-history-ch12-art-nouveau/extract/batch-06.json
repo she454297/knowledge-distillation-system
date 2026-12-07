@@ -1,0 +1,1129 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "place",
+   "sub_type": "city",
+   "role": "context",
+   "id": "place-glasgow-ch12",
+   "title": "格拉斯哥",
+   "description": "苏格兰新艺术的中心城市，以煤、纺织品出口与生铁铸造、造船、机车建造、化工制造积累财富。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "modern_name",
+     "value": "格拉斯哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "新艺术在苏格兰的出现是以格拉斯哥为中心"
+      }
+     ]
+    },
+    {
+     "key": "place_type",
+     "value": "工业城市",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "这是一个自18世纪以来在经济影响方面已经稳定发展的喧闹工业城市"
+      }
+     ]
+    },
+    {
+     "key": "economic_context",
+     "value": "商人出口煤、纺织品和其他产品；生铁铸造、造船、机车建造和化工制造在19世纪发展起来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "该城市的商人通过出口煤、纺织品和其他产品到国外以获取财富"
+      },
+      {
+       "block": "S0128",
+       "quote": "同时，生铁铸造、造船、机车建造和化工制造在19世纪发展起来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记与设计生产相关的产业与交通条件，不写成完整城市史",
+     "state": "inferred",
+     "basis": "来源只作财富地位说明",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "到1900年，格拉斯哥成为世界上最富有的城市之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以工业财富解释格拉斯哥成为新艺术中心。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-glasgow-school-of-art-ch12",
+   "title": "格拉斯哥艺术学院",
+   "description": "英国公立设计院校系统的一部分，后从该系统分离，成为获得国际声誉的新艺术中心。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "格拉斯哥艺术学院（Glasgow School of Art）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "该城市的主要文化机构之一是格拉斯哥艺术学院（Glasgow School of Art）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "大约成立于1840年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这所学校大约成立于1840年"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "弗朗西斯·纽伯瑞（1885年任校长）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在1885年任该校校长的弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）的指导和主持下"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记学校制度身份与声誉，不记全部课程与校友",
+     "state": "inferred",
+     "basis": "来源只作声誉评价",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该校说明新艺术在苏格兰的制度化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-francis-newbery-ch12",
+   "title": "弗朗西斯·纽伯瑞",
+   "description": "格拉斯哥艺术学院校长，坚定的社会主义者，坚信艺术和设计的社会角色。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francis Newbery",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1853—1946年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "格拉斯哥艺术学院校长；坚定的社会主义者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在1885年任该校校长的弗朗西斯·纽伯瑞"
+      },
+      {
+       "block": "S0131",
+       "quote": "作为一名坚定的社会主义者，纽伯瑞坚信艺术和设计的社会角色"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在其主持下该校从英国系统中分离出来并获得国际声誉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "该校从英国系统中分离出来，作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其办学主张与职务，不记全部教育著述",
+     "state": "inferred",
+     "basis": "来源只作主张说明",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "对此他认为应该培养大众的品位而不只是迎合流行需求"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其办学主张解释格拉斯哥女性设计师群体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-glasgow-style-ch12",
+   "title": "格拉斯哥风格",
+   "description": "以格拉斯哥为中心的新艺术，被称作“苏格兰-大陆”新艺术，或更通俗地由《工作室》编辑格里森·怀特称作“格拉斯哥风格”。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "格拉斯哥风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "被称作“格拉斯哥风格”。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "格拉斯哥风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "被称作“格拉斯哥风格”。"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以格拉斯哥艺术学院为中心、被称作“苏格兰-大陆”新艺术的一种新艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这种新艺术被称作“苏格兰-大陆”新艺术或者更通俗地"
+      },
+      {
+       "block": "S0130",
+       "quote": "被称作“格拉斯哥风格”。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "名称由《工作室》杂志编辑格里森·怀特作为绰号给出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "就像《工作室》杂志的编辑格里森·怀特（Gleeson"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "风格名",
+     "state": "inferred",
+     "basis": "来源以风格命名",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "被称作“格拉斯哥风格”。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记名称与命名来源，不记该风格全部形式特征",
+     "state": "inferred",
+     "basis": "来源另段记特征",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以命名史区分苏格兰新艺术与大陆新艺术。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-glasgow-four-ch12",
+   "title": "格拉斯哥四人",
+   "description": "格拉斯哥艺术学院在海外最知名的小组，由两对夫妇组成，格里森·怀特在《工作室》中为之起绰号。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "格拉斯哥四人（Glasgow Four）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "给他们起了个“格拉斯哥四人”（Glasgow Four）的绰号。"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "玛格丽特·麦克唐纳、弗朗西斯·麦克唐纳、查尔斯·雷尼·麦金托什、赫伯特·麦克奈尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "包括玛格丽特 （Margaret, 1865—1933年）和弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年），她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "作品在欧洲大陆的展览上展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "“四人”的作品在欧洲大陆上的1895年列日（Liège）的“应用艺术展”（L'Oeuvre Artistique）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记小组身份与绰号，不记成员各自作品目录",
+     "state": "inferred",
+     "basis": "来源只作传播说明",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "格里森·怀特（Gleeson White）在《工作室》中写过几篇赞许他们的文章"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明格拉斯哥新艺术的国际传播。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-charles-rennie-mackintosh-ch12",
+   "title": "查尔斯·雷尼·麦金托什",
+   "description": "以建筑师身份定义自己，设计格拉斯哥艺术学院大楼、希尔住宅与茶馆家具。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Rennie Mackintosh",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1868—1928年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；家具与室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "麦金托什开始把自己定义为一名建筑师"
+      },
+      {
+       "block": "S0139",
+       "quote": "麦金托什与玛格丽特一起，为室内设计了家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "格拉斯哥艺术学院大楼；希尔住宅；柳茶茶馆家具；艺术爱好者之家竞赛方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在成功获得新格拉斯哥艺术学院大楼的设计项目后"
+      },
+      {
+       "block": "S0139",
+       "quote": "麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）"
+      },
+      {
+       "block": "S0144",
+       "quote": "她委托麦金托什设计了四个公共茶馆"
+      },
+      {
+       "block": "S0138",
+       "quote": "在1901年的竞赛项目“艺术爱好者之家”（Haus eines Kunstfreundes）中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑与家具活动，不记晚年绘画",
+     "state": "inferred",
+     "basis": "来源另记离开格拉斯哥后的活动",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "尽管他和玛格丽特继续从事绘画，并为纺织品做过一些设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为格拉斯哥风格最主要的建筑与家具代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-margaret-macdonald-ch12",
+   "title": "玛格丽特·麦克唐纳",
+   "description": "格拉斯哥四人之一，与麦金托什合作室内，作品显示更神秘和折中的情感。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Margaret Macdonald",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "玛格丽特·麦克唐纳（Margaret Macdonald）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1865—1933年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "玛格丽特 （Margaret, 1865—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "在那里，她们设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与麦金托什合作希尔住宅室内；柳茶茶馆石膏板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "麦金托什与玛格丽特一起，为室内设计了家具"
+      },
+      {
+       "block": "S0144",
+       "quote": "包括玛格丽特·麦克唐纳受英国艺术家但丁·迦百利·罗 塞蒂的十四行诗所启发的石膏板"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述合作与作品，不记全部个人创作",
+     "state": "inferred",
+     "basis": "来源只作风格描述",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "在她的作品中显示出了一种更为神秘和折中的情感"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明格拉斯哥风格中的另一种情感取向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-frances-macdonald-ch12",
+   "title": "弗朗西斯·麦克唐纳",
+   "description": "格拉斯哥四人之一，与姊妹玛格丽特在格拉斯哥拥有自己的工作室。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frances Macdonald",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1873—1921年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "与玛格丽特共同拥有工作室，设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "玛格丽特·麦克唐纳（Margaret Macdonald）和她的姊妹弗朗西斯（Frances）于1896年至1899年间在格拉斯哥拥有自己的工作室"
+      },
+      {
+       "block": "S0131",
+       "quote": "在那里，她们设计生产海报、绣花板、铅条镶嵌窗玻璃和浮雕金属工艺制品。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1896年格拉斯哥美术学院展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "格拉斯哥美术学院1896年展览所设计的海报中也很明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述工作室与展览海报，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作成员关系说明",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为格拉斯哥四人中女性设计活动的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "school_building",
+   "role": "context",
+   "id": "building-glasgow-school-of-art-building-ch12",
+   "title": "格拉斯哥艺术学院大楼",
+   "description": "麦金托什获得设计项目的新校舍，正面为不对称石块群与成排高大工作室窗户。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "艺术学院校舍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在成功获得新格拉斯哥艺术学院大楼的设计项目后"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "格拉斯哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "新艺术在苏格兰的出现是以格拉斯哥为中心"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1896年获得项目，阳台设计持续到1909年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "1896 年，在成功获得新格拉斯哥艺术学院大楼的设计项目后"
+      },
+      {
+       "block": "S0134",
+       "quote": "他负责这个项目的阳台设计一直到 1909 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "查尔斯·雷尼·麦金托什",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "麦金托什开始把自己定义为一名建筑师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述的立面与装饰处理，不记完整建筑施工史",
+     "state": "inferred",
+     "basis": "来源只作形式描述",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "建筑正面不对称的石块群，成排的高大工作室窗户"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明麦金托什与大陆新艺术不同的节制装饰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-mackintosh-ornament-ch12",
+   "title": "麦金托什的装饰从属结构主张",
+   "description": "来源所述麦金托什把装饰严格从属于建筑乃至家具结构的设计主张。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "对于麦金托什而言，装饰是有节制的，严格从属于建筑甚至是一件家具的结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "对于麦金托什而言，装饰是有节制的，严格从属于建筑甚至是一件家具的结构。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "麦金托什与纽伯瑞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "在他为格拉斯哥艺术学院所做的设计中，麦金托什和纽伯瑞"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "尝试使有限数量的装饰主题在金属工艺制品、家具，甚至是图书馆照明设施中实现一致",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "尝试使有限数量的装饰主题在金属工艺制品、家具，甚至是图书馆照明设施中实现一致。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记装饰与结构关系的主张，不与格拉斯哥风格的性别融合主张混同",
+     "state": "inferred",
+     "basis": "来源另段记风格特征",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "引入了一种与大陆上的新艺术有着极大不同的情感"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分格拉斯哥与大陆新艺术的装饰观。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "context",
+   "id": "building-hill-house-ch12",
+   "title": "希尔住宅",
+   "description": "麦金托什为出版商瓦尔特·布兰奇设计的住宅，与玛格丽特共同设计室内家具。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "住宅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "来源未给地点",
+     "state": "not_found",
+     "scope": "来源本段只记外观、类型与室内，不记所在地",
+     "evidence": []
+    },
+    {
+     "key": "designers",
+     "value": "麦金托什；玛格丽特·麦克唐纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "麦金托什与玛格丽特一起，为室内设计了家具"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "出版商瓦尔特·布兰奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述外观类型与室内家具，不记完整建造过程",
+     "state": "inferred",
+     "basis": "来源只作类型比较",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "尽管作为一种类型，它与苏格兰贵族密集的传统城堡的惯例有着强烈联系"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明艺术爱好者之家方案元素的转化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "context",
+   "id": "work-hill-house-ladder-back-chair-ch12",
+   "title": "希尔住宅网格梯背椅",
+   "description": "麦金托什为希尔住宅卧室设计的梯背椅。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "梯背椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "包括卧室的网格梯背椅（图12.15）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "查尔斯·雷尼·麦金托什",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "图 12.15：查尔斯·雷尼·麦金托什，梯背椅，希尔住宅，1904 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记希尔住宅卧室的网格梯背椅这一实例",
+     "state": "inferred",
+     "basis": "来源只记该处实例",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "包括卧室的网格梯背椅（图12.15）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记器物身份与归属，不记全部茶馆家具",
+     "state": "inferred",
+     "basis": "来源另列其他室内元素",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "以及装饰性墙壁嵌板、窗帘，甚至包括一个大厅钟"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为希尔住宅室内家具的具体实例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "competition",
+   "role": "context",
+   "id": "event-art-lover-house-competition-ch12",
+   "title": "“艺术爱好者之家”竞赛",
+   "description": "由《室内设计杂志》出版商亚历山大·科赫发起的设计竞赛，麦金托什的方案结合两种情感。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "竞赛项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "在1901年的竞赛项目“艺术爱好者之家”（Haus eines Kunstfreundes）中"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "在1901年的竞赛项目“艺术爱好者之家”（Haus eines Kunstfreundes）中"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "出版商亚历山大·科赫发起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫（Alexander Koch, 186C—1939年）发起。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "麦金托什对于两种情感的结合在竞赛项目中很明显；音乐室的建议平衡直线型垂直元素的强烈理性与拉长的曲线形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "麦金托什对于这两种情感的结合很明显"
+      },
+      {
+       "block": "S0138",
+       "quote": "对于音乐室的建议平衡了直线型垂直元素的强烈理性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记竞赛的发起与麦金托什方案，不写成全部参赛方案史",
+     "state": "inferred",
+     "basis": "来源只作方案细部描述",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "玫瑰图案被嵌入照明灯具中，并以其他形式分布于房间总体设计中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明格拉斯哥风格向德国传播的节点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-catherine-cranston-ch12",
+   "title": "凯瑟琳·克兰斯顿",
+   "description": "格拉斯哥女性赞助人的领头人物，委托麦金托什设计公共茶馆。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Catherine Cranston",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "凯瑟琳·克兰斯顿（Catherine Cranston, 1849—1934年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1849—1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "凯瑟琳·克兰斯顿（Catherine Cranston, 1849—1934年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "委托麦金托什设计公共茶馆的赞助人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "她委托麦金托什设计了四个公共茶馆"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "委托麦金托什设计四个公共茶馆，其中包括柳茶茶馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "在1901至1917年间，她委托麦金托什设计了四个公共茶馆"
+      },
+      {
+       "block": "S0144",
+       "quote": "在柳茶茶馆（Willow Tea Rooms）中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其赞助与委托关系，不记茶馆经营史",
+     "state": "inferred",
+     "basis": "来源只作群体背景说明",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "在格拉斯哥，女性作为赞助人同样对设计产生了影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明女性赞助人格拉斯哥设计的影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-glasgow-style-gender-ch12",
+   "title": "格拉斯哥风格的性别元素统一",
+   "description": "来源所述格拉斯哥风格以男性化与女性化元素的统一为特色，源于艺术学院中更为开放的性别关系。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "格拉斯哥艺术学院中男性与女性之间更为开放关系的结果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "这种结合是格拉斯哥艺术学院中男性与女性之间更为开放关系的结果"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1896年格拉斯哥美术学院展览海报中流畅的性别认同融合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "格拉斯哥美术学院1896年展览所设计的海报中也很明显"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述结合及其制度条件，不写成普遍的女性设计史",
+     "state": "inferred",
+     "basis": "来源只作对比",
+     "evidence": [
+      {
+       "block": "S0143",
+       "quote": "这与欧洲大陆设计师中盛行的男权观念形成了鲜明的对比"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分格拉斯哥风格与大陆新艺术。",
+   "questions": ""
+  }
+ ]
+}

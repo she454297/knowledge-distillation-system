@@ -1,0 +1,844 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-27",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "context",
+   "id": "institution-new-bauhaus-chicago-ch28",
+   "title": "新包豪斯／芝加哥设计学校",
+   "description": "1937年由莫霍利-纳吉在芝加哥创办，历经\"新包豪斯\"→设计学校→设计学院，1949年并入伊利诺伊理工大学。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "新包豪斯／设计学校／设计学院（芝加哥设计学校）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "负责一所最初叫作“新包豪斯”的设计学校"
+      },
+      {
+       "block": "S0325",
+       "quote": "1944年后改为设计学院"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1937年开办，最初叫\"新包豪斯\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "1937年他受民间组织“艺术与工业联合会”的邀请来到芝加哥，负责一所最初叫作“新包豪斯”的设计学校"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "1937年他受民间组织“艺术与工业联合会”的邀请来到芝加哥"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "拉兹洛·莫霍利-纳吉（校长）；玛丽·埃尔曼、黑·布雷登迪克、杰奥杰·凯普斯、亚历山大·阿契本科、玛丽安·维利施、乔治·弗瑞德·凯克（教师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "这家学校的负责人是前包豪斯教师拉兹洛·莫霍利-纳吉"
+      },
+      {
+       "block": "S0326",
+       "quote": "虽然一些美国人在这所学校任教，但许多老师都是欧洲人"
+      },
+      {
+       "block": "S0326",
+       "quote": "玛丽·埃尔曼和黑·布雷登迪克（Hin Bredendieck）是前包豪斯学生，杰奥杰·凯普斯（Gyorgy Kepes）曾和莫霍利一起在柏林和伦敦工作过"
+      },
+      {
+       "block": "S0326",
+       "quote": "亚历山大·阿契本科（Alexander Archipenko, 1887—1964）是一位俄罗斯雕塑家"
+      },
+      {
+       "block": "S0326",
+       "quote": "学校的一名美国教师乔治·弗瑞德·凯克（George Fred Keck）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "以基础课为核心，源自包豪斯基础课；学生完成基础课后进入摄影、产品设计、纺织品、室内设计、建筑及凯普斯领导的特殊照明车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "芝加哥设计学校课程的核心是基础课"
+      },
+      {
+       "block": "S0329",
+       "quote": "这些领域包括摄影、产品设计、纺织品、室内设计和建筑以及杰奥杰·凯普斯领导的特殊照明车间"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1942年改建为一所设计学校，1944年后改为设计学院；1949年并入伊利诺伊理工大学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "1942年改建为一所设计学校，1944年后改为设计学院"
+      },
+      {
+       "block": "S0327",
+       "quote": "直到 1949 年并入伊利诺伊理工大学"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其招生人数",
+     "state": "not_found",
+     "scope": "招生人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "负责一所最初叫作“新包豪斯”的设计学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是包豪斯理念在美国最直接的制度移植。",
+   "questions": "招生人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-laszlo-moholy-nagy-ch28",
+   "title": "拉兹洛·莫霍利-纳吉",
+   "description": "前包豪斯教师，画家、雕塑家、摄影家、工业设计师与平面艺术家，1937年赴芝加哥创办\"新包豪斯\"并任校长十年。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "拉兹洛·莫霍利-纳吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "这家学校的负责人是前包豪斯教师拉兹洛·莫霍利-纳吉"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家、雕塑家、摄影家、工业设计师、平面艺术家；前包豪斯教师；新包豪斯校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "莫霍利是一位画家和雕塑家，也是一位摄影家、工业设计师和平面艺术家"
+      },
+      {
+       "block": "S0325",
+       "quote": "这家学校的负责人是前包豪斯教师拉兹洛·莫霍利-纳吉"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1937年受\"艺术与工业联合会\"邀请到芝加哥创办\"新包豪斯\"并担任校长十年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "1937年他受民间组织“艺术与工业联合会”的邀请来到芝加哥"
+      },
+      {
+       "block": "S0325",
+       "quote": "莫霍利担任校长的十年中"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "1923年曾代替约翰内斯·伊顿在包豪斯教授基础课；聘请哲学家查尔斯·莫里斯和芝加哥大学其他两位教授上课",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1923年莫霍利曾代替约翰内斯·伊顿在包豪斯教授基础课"
+      },
+      {
+       "block": "S0328",
+       "quote": "因此他聘请了哲学家查尔斯·莫里斯和芝加哥大学的其他两位教授在学校上课"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "莫霍利是一位画家和雕塑家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把包豪斯的实验精神整体搬入美国设计教育。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-marli-ehrmann-ch28",
+   "title": "玛丽·埃尔曼（Marli Ehrmann）",
+   "description": "曾在包豪斯学习纺织品设计，芝加哥设计学校纺织品设计专业负责人，获\"有机家居设计展\"纺织品竞赛一等奖。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marli Ehrmann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "“有机家居设计展”的纺织品竞赛一等奖的获奖者是玛丽·埃尔曼（Marli Ehrmann, 1904—1982）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "纺织品设计师；芝加哥设计学校纺织品设计专业负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "她曾在包豪斯学习纺织品设计，那时她在芝加哥设计学校负责纺织品设计专业"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "获\"有机家居设计展\"纺织品竞赛一等奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "“有机家居设计展”的纺织品竞赛一等奖的获奖者是玛丽·埃尔曼"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1982",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "“有机家居设计展”的纺织品竞赛一等奖的获奖者是玛丽·埃尔曼（Marli Ehrmann, 1904—1982）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整纺织品作品",
+     "state": "not_found",
+     "scope": "完整纺织品作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0325",
+       "quote": "她曾在包豪斯学习纺织品设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是包豪斯纺织训练在美国获奖的代表。",
+   "questions": "完整作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-gyorgy-kepes-ch28",
+   "title": "杰奥杰·凯普斯（Gyorgy Kepes）",
+   "description": "曾与莫霍利在柏林和伦敦工作，领导芝加哥设计学校特殊照明车间，著《视觉语言》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gyorgy Kepes",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "杰奥杰·凯普斯（Gyorgy Kepes）曾和莫霍利一起在柏林和伦敦工作过"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育家；特殊照明车间领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "杰奥杰·凯普斯领导的特殊照明车间"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "课程以熟练运用灯光、空间、线条、色彩及蒙太奇等抽象元素为基础；将教学方法描述为《视觉语言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "凯普斯课程的基础是熟练运用各种抽象元素，如灯光、空间、线条、色彩以及蒙太奇等技术"
+      },
+      {
+       "block": "S0329",
+       "quote": "他将他的教学方法描述为《视觉语言》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "杰奥杰·凯普斯（Gyorgy Kepes）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把视觉元素的抽象训练系统化为课程。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-language-of-vision-ch28",
+   "title": "《视觉语言》",
+   "description": "凯普斯1944年在芝加哥移民出版商保罗·西奥博尔德处出版的有影响力的著作，描述其教学方法。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《视觉语言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "他将他的教学方法描述为《视觉语言》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "book",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "这是1944年他在芝加哥移民出版商保罗·西奥博尔德（Paul Theobaldi）那里出版的一本非常有影响力的著作"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1944年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "这是1944年他在芝加哥移民出版商保罗·西奥博尔德（Paul Theobaldi）那里出版的一本非常有影响力的著作"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "杰奥杰·凯普斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "杰奥杰·凯普斯（Gyorgy Kepes）"
+      },
+      {
+       "block": "S0329",
+       "quote": "他将他的教学方法描述为《视觉语言》"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "芝加哥移民出版商保罗·西奥博尔德（Paul Theobaldi）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "这是1944年他在芝加哥移民出版商保罗·西奥博尔德（Paul Theobaldi）那里出版的一本非常有影响力的著作"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "描述凯普斯的教学方法，其课程基础是熟练运用灯光、空间、线条、色彩以及蒙太奇等抽象元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "凯普斯课程的基础是熟练运用各种抽象元素，如灯光、空间、线条、色彩以及蒙太奇等技术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整目录",
+     "state": "not_found",
+     "scope": "完整目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "一本非常有影响力的著作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芝加哥教学体系向平面设计理论输出的关键文本。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-moholy-experimental-education-ch28",
+   "title": "莫霍利的实验主义教育理念",
+   "description": "不强调传统手工艺，突破艺术与设计实践藩篱；相信工业应受更创新视野引导，不为产业传统设计工作培养学生。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "莫霍利并不在课程中强调传统手工艺技艺，作为前先锋艺术家对实验性作品更感兴趣，试图突破不同艺术和设计实践之间的藩篱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "和克兰布鲁克学院的埃利尔·沙里宁不同，他并不在课程中强调传统手工艺技艺"
+      },
+      {
+       "block": "S0327",
+       "quote": "作为一名前先锋艺术家，他对实验性的作品更感兴趣，试图突破不同艺术和设计实践之间的藩篱"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "莫霍利相信工业应该受到更创新的视野的引导，学校侧重鼓励学生以新的方式思考作品；虽多数资金资助来自当地企业（特别是美国集装箱公司），但学校并没有为产业中的传统设计工作培养学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "虽然，莫霍利的大多数资金资助来自当地企业，特别是美国集装箱公司，但学校并没有为产业中的传统设计工作培养学生"
+      },
+      {
+       "block": "S0327",
+       "quote": "莫霍利是一位理想主义者，他相信工业应该受到更创新的视野的引导，因此学校侧重鼓励学生以新的方式思考他们的作品"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "战后其课程在摄影方面影响深远，学生和教师帮助改变美国摄影创作；凯普斯的平面设计教学方法使战后许多毕业生取得卓越成就；许多学生成为设计教师继续传递实验性与怀疑精神",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "第二次世界大战后，克兰布鲁克的学生和教师对美国家具和室内设计产生了重要影响，和他们不同，莫霍利的课程在摄影方面影响深远"
+      },
+      {
+       "block": "S0330",
+       "quote": "在平面设计方面，凯普斯采用了一种美国其他任何地方并不知道的教学方法，战后许多毕业生在这个领域取得了卓越的成就"
+      },
+      {
+       "block": "S0330",
+       "quote": "许多莫霍利的学生成为了设计教师，继续将芝加哥教学体系中的实验性和怀疑精神传递给他们的学生"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该理念的正式宣言",
+     "state": "not_found",
+     "scope": "正式宣言未见于本章",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "莫霍利是一位理想主义者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它与克兰布鲁克的手工艺路径构成美国设计教育的另一极。",
+   "questions": "正式宣言需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-new-bauhaus-foundation-course-ch28",
+   "title": "芝加哥设计学校的基础课",
+   "description": "以源自包豪斯的基础课为核心，打开学生思维、尝试各种材料创作，并配有人文教育。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "芝加哥设计学校课程的核心是基础课，某种程度上源自包豪斯的基础课，目的是打开学生的思维、尝试以各种材料创作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "芝加哥设计学校课程的核心是基础课"
+      },
+      {
+       "block": "S0328",
+       "quote": "这些基础课某种程度上源自包豪斯的基础课"
+      },
+      {
+       "block": "S0328",
+       "quote": "它的目的是打开学生的思维，尝试以各种材料创作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1923年莫霍利曾代替约翰内斯·伊顿在包豪斯教授基础课；20世纪30年代美国没有其他设计学校有类似课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1923年莫霍利曾代替约翰内斯·伊顿在包豪斯教授基础课"
+      },
+      {
+       "block": "S0328",
+       "quote": "20世纪30年代，美国没有其他设计学校有类似课程"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "莫霍利相信艺术家和设计师需要深厚的人文教育，聘请哲学家查尔斯·莫里斯和芝加哥大学其他两位教授上课（仅短期）；学生完成基础课后进入摄影、产品设计、纺织品、室内设计、建筑及特殊照明车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "莫霍利也相信艺术家和设计师需要深厚的人文教育，因此他聘请了哲学家查尔斯·莫里斯和芝加哥大学的其他两位教授在学校上课，但他们只教授了很短一段时期"
+      },
+      {
+       "block": "S0329",
+       "quote": "与德国包豪斯相似，学生完成基础课后进入某一个特定领域"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记基础课完整大纲",
+     "state": "not_found",
+     "scope": "完整大纲未见于本章",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "芝加哥设计学校课程的核心是基础课"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是包豪斯基础课在美国的制度化延续。",
+   "questions": "完整大纲需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-george-fred-keck-ch28",
+   "title": "乔治·弗瑞德·凯克（George Fred Keck）",
+   "description": "芝加哥设计学校的美国教师、\"芝加哥工坊\"活跃分子，1933年为\"世纪进程展\"设计创新住宅。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Fred Keck",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "学校的一名美国教师乔治·弗瑞德·凯克（George Fred Keck）也是“芝加哥工坊”的活跃分子"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "美国教师；建筑师；\"芝加哥工坊\"活跃分子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "学校的一名美国教师乔治·弗瑞德·凯克（George Fred Keck）也是“芝加哥工坊”的活跃分子"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1933年为\"世纪进程展\"设计几所创新住宅（\"明日住宅\"\"水晶住宅\"）；领导建筑系大约5年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "1933年他为“世纪进程展”设计了几所创新的住宅，包括“明日住宅”和“水晶住宅”"
+      },
+      {
+       "block": "S0326",
+       "quote": "凯克领导了建筑系大约5年时间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "乔治·弗瑞德·凯克（George Fred Keck）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把美国本土的现代住宅实验带入包豪斯式学校。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-marianne-willisch-ch28",
+   "title": "玛丽安·维利施（Marianne Willisch）",
+   "description": "曾在维也纳管理奥地利的德意志制造联盟商店的艺术家，1930年参与组建\"芝加哥工作坊\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marianne Willisch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "玛丽安·维利施（Marianne Willisch, ?—1984）是一位艺术家"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；曾在维也纳管理奥地利的德意志制造联盟的商店",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "玛丽安·维利施（Marianne Willisch, ?—1984）是一位艺术家，曾在维也纳管理奥地利的德意志制造联盟的商店"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1930年来到芝加哥，加入艺术家和建筑师团体组建\"芝加哥工作坊\"，合作制作家具和工艺品并在自己的商店销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "1930年，她来到芝加哥，加入了一个艺术家和建筑师的团体，组建了“芝加哥工作坊”，合作制作家具和工艺品，并在自己的商店销售它们"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "?—1984",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "玛丽安·维利施（Marianne Willisch, ?—1984）是一位艺术家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体作品",
+     "state": "not_found",
+     "scope": "具体作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "玛丽安·维利施（Marianne Willisch, ?—1984）是一位艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她把德意志制造联盟的零售与工艺经验带入芝加哥。",
+   "questions": "具体作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-chicago-workshop-ch28",
+   "title": "芝加哥工作坊",
+   "description": "1930年由玛丽安·维利施参与组建的艺术家和建筑师团体，合作制作家具和工艺品并在自己的商店销售。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "芝加哥工作坊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "组建了“芝加哥工作坊”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1930年组建",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "1930年，她来到芝加哥，加入了一个艺术家和建筑师的团体，组建了“芝加哥工作坊”"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "玛丽安·维利施；乔治·弗瑞德·凯克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "1930年，她来到芝加哥，加入了一个艺术家和建筑师的团体，组建了“芝加哥工作坊”"
+      },
+      {
+       "block": "S0326",
+       "quote": "学校的一名美国教师乔治·弗瑞德·凯克（George Fred Keck）也是“芝加哥工坊”的活跃分子"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "合作制作家具和工艺品，并在自己的商店销售它们",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "合作制作家具和工艺品，并在自己的商店销售它们"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成员完整名单",
+     "state": "not_found",
+     "scope": "成员名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "加入了一个艺术家和建筑师的团体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芝加哥本地手工艺协作与销售的网络。",
+   "questions": "成员名单需另查。"
+  }
+ ]
+}

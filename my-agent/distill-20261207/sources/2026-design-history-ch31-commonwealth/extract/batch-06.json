@@ -1,0 +1,531 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-farm-machinery-ch31",
+   "title": "加拿大农具公司与福斯顿冲击",
+   "description": "马西-哈里斯、国际收割机与特克舒特主导农具市场；1917年福斯顿拖拉机以装配线规模生产，使加拿大公司转向进口或引进美国设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在二战之前，主导农具市场的是三家公司：马西-哈里斯（Massey-Harris）、国际收割机（International Harvester）和特克舒特犁公司（Cockshutt Plow Company）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "在二战之前，主导农具市场的是三家公司：马西-哈里斯（Massey-Harris）、国际收割机（International Harvester）和特克舒特犁公司（Cockshutt Plow Company）。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "加拿大的农具公司对亨利·福特（Henry Ford）在1917年推出的福斯顿（Fordson）拖拉机所创造的革命毫无防备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "加拿大的农具公司对亨利·福特（Henry Ford）在1917年推出的福斯顿（Fordson）拖拉机所创造的革命毫无防备。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "在二战之前，主导农具市场的是三家公司：马西-哈里斯（Massey-Harris）、国际收割机（International Harvester）和特克舒特犁公司（Cockshutt Plow Company）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "农业动力由动物蒸汽向汽油机转型。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-massey-harris-harvester-ch31",
+   "title": "马西-哈里斯联合收割机",
+   "description": "1937年汤姆·卡罗尔团队创造第20号自走式联合收割机，一人即可完成收割打谷喷谷；第21号1940年大批量生产应对战时劳力短缺。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20世纪30年代，马西-哈里斯公司还是取得了成功，不过，主要依靠的是另两个产品——一个是带升级版收割脱粒机的拖拉机，该机型的重量比之前型号减少了约3000磅，另一个拖拉机则结合了自走式驱动。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "20世纪30年代，马西-哈里斯公司还是取得了成功，不过，主要依靠的是另两个产品——一个是带升级版收割脱粒机的拖拉机，该机型的重量比之前型号减少了约3000磅，另一个拖拉机则结合了自走式驱动。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号（Number 20）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号（Number 20）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "20世纪30年代，马西-哈里斯公司还是取得了成功，不过，主要依靠的是另两个产品——一个是带升级版收割脱粒机的拖拉机，该机型的重量比之前型号减少了约3000磅，另一个拖拉机则结合了自走式驱动。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "加拿大农具公司不再严重依赖美国设计。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-diesel-locomotive-ch31",
+   "title": "加拿大柴油机车先驱",
+   "description": "CNR 1928年造首台内燃机车9000系，为世界最大内燃电力机车与北美首台柴油客运车头；大萧条使产量有限失去出口机会。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在此背景下，加拿大国家铁路公司于1927年创造设计了6100系列的机车。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "在此背景下，加拿大国家铁路公司于1927年创造设计了6100系列的机车。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "在此背景下，加拿大国家铁路公司于1927年创造设计了6100系列的机车。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "由多家公司联合设计。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-grain-handling-ch31",
+   "title": "加拿大粮食卸货设备",
+   "description": "C.D.豪与纽维尔发明多米宁-豪粮食卸货机，8分钟清空粮车仅需两人，远优于他公司一小时与20人，设计更好效率更高成本更低。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "源于豪对粮食有效运输储存的兴趣。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-early-automobiles-ch31",
+   "title": "加拿大早期汽车与美式主导",
+   "description": "1897年福斯造首辆加拿大汽油车并把引擎置前便于维护；多家早期公司失败率高，1904年加拿大福特成立后美国车渐主导。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "在加拿大成立的第一家美国汽车公司是1904年的加拿大福特公司。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在加拿大成立的第一家美国汽车公司是1904年的加拿大福特公司。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "20年代加拿大汽车购买量仅次于美国。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-joseph-bombardier-ch31",
+   "title": "约瑟夫-阿曼德·庞巴迪",
+   "description": "自学成才的魁北克机械工程师，1937年造B-7机械化雪地车，1941年推B12并创办庞巴迪雪地车公司，为军队改装雪地车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "本章未记执业身份",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "封闭车身前滑雪板后链轮履带。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-aviation-pioneers-ch31",
+   "title": "加拿大航空先驱",
+   "description": "特恩布尔发明变距螺旋桨并授权柯蒂斯-莱特；贝尔组空中实验协会，\"银箭\"为加拿大首架本土飞行飞机。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "加拿大飞机行业的两位先驱是华莱士·鲁珀特·特恩布尔（Wallace Rupert Turnbull, 1870—1954），一名于美国就读机械工程的加拿大人；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "加拿大飞机行业的两位先驱是华莱士·鲁珀特·特恩布尔（Wallace Rupert Turnbull, 1870—1954），一名于美国就读机械工程的加拿大人；"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "特恩布尔被认为是变距螺旋桨的发明者，这种螺旋桨可以通过调整桨距使叶片适应不同的推力水平和空气速度。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "特恩布尔被认为是变距螺旋桨的发明者，这种螺旋桨可以通过调整桨距使叶片适应不同的推力水平和空气速度。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在 AEA 依靠 “银箭”（the Silver Dart）取得巨大成功之前，曾进行过一些飞机实验。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "在 AEA 依靠 “银箭”（the Silver Dart）取得巨大成功之前，曾进行过一些飞机实验。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "加拿大飞机行业的两位先驱是华莱士·鲁珀特·特恩布尔（Wallace Rupert Turnbull, 1870—1954），一名于美国就读机械工程的加拿大人；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "AEA成员创办加拿大机场公司但未能量产。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-canuck-trainer-ch31",
+   "title": "克纳克训练机",
+   "description": "1917年加拿大飞机有限公司受柯蒂斯JN-3启发研发，带金属舵与重设计尾鳍，是美加首架带控制杆飞机，至少产1260架。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "飞机产业的一个重大突破发生在1917年。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "飞机产业的一个重大突破发生在1917年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "飞机产业的一个重大突破发生在1917年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "飞机产业的一个重大突破发生在1917年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "飞机产业的一个重大突破发生在1917年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "加拿大第一架批量生产的飞机。",
+   "questions": "",
+   "batch": "batch-06"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-elsie-mcgill-ch31",
+   "title": "埃尔西·麦吉尔",
+   "description": "1938年加拿大汽车铸造厂聘其为首席航空工程师，是首位任此职的女性；主项目枫叶II高海拔训练机，未被加空军采用却在墨西哥量产。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "本章未记执业身份",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "仅改造几个部件即创造全新设计。",
+   "questions": "",
+   "batch": "batch-06"
+  }
+ ]
+}

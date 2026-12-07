@@ -1,0 +1,91 @@
+{
+ "doc_id": "2026-design-history-ch25-central-eastern-europe",
+ "doc_type": "book-chapter",
+ "title": "第二十五章 中欧和东欧（1900—1939）",
+ "citation": "维克多·马格林. 《世界设计史》第 2 卷：一战至二战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 243–312.",
+ "citation_status": "complete",
+ "citation_note": "章页取自 registry/books.yaml（纸质目录页），与 `pipeline.py cite` 同源。",
+ "source_file": "MinerU_markdown_202612020100016_13a514ec.md",
+ "source_batch": "2026-12-04 upload F/21",
+ "raw_sha1": "9801079c7b51",
+ "chars": 92677,
+ "blocks": 470,
+ "ingested": "2026-12-04",
+ "coverage_notes": [
+  {
+   "block": "S0091",
+   "decision": "不建卡",
+   "reason": "节标题块「先锋平面设计：从德夫采勒到超现实主义」，属结构性标题，非知识元；其下正文（泰格图片诗与诗学主义、字母表实验、书籍封面）已由 idea-poetism-ch25、term-obrazove-basne-ch25、work-abeceda-typofoto-ch25 等卡承接。"
+  },
+  {
+   "block": "S0093",
+   "decision": "不建卡",
+   "reason": "残句「20世纪20年代初，虽然泰格把图片诗视作」，与 S0098 首句「自由的艺术品，但他仍相信书面设计是图片诗与诗学主义的最佳应用形式」构成被 S0094–S0097 字体样本块打断的跨块断句；图片诗与诗学主义主张已由 idea-poetism-ch25、term-obrazove-basne-ch25 承接，不单独建卡。"
+  },
+  {
+   "block": "S0095",
+   "decision": "不建卡",
+   "reason": "字体字母样本块（大写字母表 ÑOÓÓPQRRSSTTUÚÜÜVW / XYYZZ），属插入正文的排版字符样本，非可指认知识元；本章字母表与字体设计已由 work-abeceda-typofoto-ch25、work-preissig-antikva-ch25、work-menhart-antiqua-ch25 等卡承接。"
+  },
+  {
+   "block": "S0097",
+   "decision": "不建卡",
+   "reason": "字体与数字符号样本块（qrfsstfuuúüvwxyyzz / 1234567890!?S†0,⁴*—;..），属排版字符样本，非可指认知识元，与 S0094/S0095/S0096 同组。"
+  },
+  {
+   "block": "S0134",
+   "decision": "不建卡",
+   "reason": "节标题块「独立前，民族主义和艺术与工艺品的影响」，属结构性标题；其下正文（巴兰涅茨基、克拉科夫工业博物馆、扎科帕内风格、波兰应用艺术协会、克拉科夫学校）已由 batch-08 各卡承接。"
+  },
+  {
+   "block": "S0377",
+   "decision": "不建卡",
+   "reason": "文献综述块：中欧前卫通史与捷克现代主义总论（本森《中欧前卫》、杜布里奇《不可能的历史》、曼斯巴赫《东欧现代艺术》、克劳利与本顿的装饰艺术论文、捷克功能主义与现代主义展览目录）。属史学史与书目评述，不作为本章设计知识元；相关运动与人物已由本章 culture / person / work 卡承接。"
+  },
+  {
+   "block": "S0378",
+   "decision": "不建卡",
+   "reason": "文献综述块：《捷克现代主义 1900—1945》《捷克先锋摄影 1918—1948》《布拉格 1891—1941：建筑与设计》《布拉格 1900—1938：前卫的秘密之都》等展览目录。属书目评述，非知识元。"
+  },
+  {
+   "block": "S0379",
+   "decision": "不建卡",
+   "reason": "文献综述块：捷克立体主义、德夫采勒与波西米亚装饰艺术相关书籍与展览目录（凡·维戈萨克、斯维斯迪卡与弗瑟克、牛津德夫采勒展等）。属书目评述；捷克立体主义与德夫采勒已由 culture-czech-cubism-ch25、institution-devetsil-ch25 承接。"
+  },
+  {
+   "block": "S0380",
+   "decision": "不建卡",
+   "reason": "文献综述块：《东边的包豪斯》《斯洛伐克和捷克前卫艺术 1928—1939》、莫斯索娃论布拉迪斯拉发应用艺术学院、捷克前卫书籍设计与《后像》特刊等。属书目评述；相关已由 institution-bratislava-school-ch25、culture-czech-surrealist-book-design-ch25、person-ladislav-sutnar-ch25 承接。"
+  },
+  {
+   "block": "S0381",
+   "decision": "不建卡",
+   "reason": "文献综述块：吉瑞·慕恰《艾尔冯斯·慕恰：他的生活和艺术》单条传记书目，属史学史评述；慕恰在本章的设计实践已由 work-mucha-state-symbols-ch25 承接。"
+  },
+  {
+   "block": "S0382",
+   "decision": "不建卡",
+   "reason": "文献综述块：波兰设计通史（克劳利《民族风格与民族国家》）、波兰产品与设计师、克拉科夫研讨会、建构主义在波兰、波兰海报与电影／剧院海报文献。属书目评述；波兰海报与克拉科夫学校已由 batch-08 与 batch-10/11 各卡承接。"
+  },
+  {
+   "block": "S0383",
+   "decision": "不建卡",
+   "reason": "文献综述块：奥地利设计（卡里尔《维也纳设计师和维纳·维克斯特》、格鲁伯《红色维也纳》、隆《约瑟夫·弗兰克》、沃斯吉安《奥托·纽拉特》）。属书目评述；相关已由 institution-vienna-workshops-new-studio-ch25、idea-red-vienna-collective-facilities-ch25、person-josef-frank-ch25、person-otto-neurath-ch25、idea-isotype-vienna-method-ch25 承接。"
+  },
+  {
+   "block": "S0384",
+   "decision": "不建卡",
+   "reason": "文献综述块：匈牙利工业设计、家具、先锋艺术、包豪斯的匈牙利人、匈牙利印刷与 Kner 相关书目。属书目评述；相关已由 idea-hungarian-emigration-bauhaus-ch25、idea-kner-kozma-printing-ch25、person-imre-kner-ch25 承接。"
+  },
+  {
+   "block": "S0385",
+   "decision": "不建卡",
+   "reason": "文献综述块：普尔克尼克传记、东方的达达、南斯拉夫海报专刊、平面现代主义、路德工厂研究等区域书目。属书目评述；相关已由 person-joze-plecnik-ljubljana-ch25、institution-luther-factory-ch25、institution-luterma-venesta-ch25、idea-bihalji-photomontage-ch25 承接。"
+  },
+  {
+   "block": "S0397",
+   "decision": "不建卡",
+   "reason": "「著作／综合／捷克斯洛伐克」下的参考文献列表残条（1939. Ostfildern-Ruit: Verlag Gerd Hatje, 1997.），属书目条目而非正文知识元，已计入 bibliography 类块，不作为本章卡片来源。"
+  }
+ ]
+}

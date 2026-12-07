@@ -1,0 +1,1032 @@
+{
+ "doc_id": "2026-design-history-ch23-britain",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-keith-murray-ch23",
+   "title": "基思·莫里",
+   "description": "建筑师出身、1930 年代早期因失业转入设计领域的英国自由设计师，设计玻璃、金属与陶瓷；被视为自德雷瑟以来第一个跨领域自由设计师，也是「流畅设计形式」最有力的支持者，但作品中仍保留英国传统痕迹。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Keith Murray",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "基思·莫里（Keith Murray, 1892—1981）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "基思·莫里（Keith Murray, 1892—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；玻璃、金属与陶瓷设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "他设计过玻璃、金属和陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "威治伍德陶瓷啤酒杯与咖啡器具；史蒂文森 & 威廉姆斯玻璃器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自由设计师（客户含威治伍德、史蒂文森 & 威廉姆斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "自19世纪晚期克里斯多佛·德雷瑟（Christopher Dresser）以来，他是一个继其之后的第一代自由设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑训练学校与转行前的执业经历",
+     "state": "not_found",
+     "scope": "训练学校本章无据",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "基思·莫里的身份是一名建筑师，在20世纪30年代早期由于找不到工作，他转向设计领域"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「自由设计师」作为一种职业在英国的确立：一个人同时服务玻璃、金属与陶瓷三类工厂。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-murray-wedgwood-beaker-ch23",
+   "title": "威治伍德啤酒陶杯",
+   "description": "莫里为英国最老的陶瓷制造商威治伍德设计的啤酒陶杯（图 23.06，1934 年）；格林哈尔希认为它虽用了现代主义的明快简洁线条，却仍带都铎王朝风格的强烈怀旧感，像乡村酒馆里粗犷大汉喝大杯啤酒的器具。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "陶瓷啤酒杯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "图 23.06：基思·莫里，威治伍德陶器，啤酒陶杯，1934 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "威治伍德陶器，啤酒陶杯"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "基思·莫里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "基思·莫里，威治伍德陶器，啤酒陶杯"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "威治伍德陶器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "还有为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1934 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "啤酒陶杯，1934 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以现代主义明快简洁线条处理传统啤酒杯型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "尽管莫里所设计的威治伍德陶器杯子利用了现代主义的明快简洁线条"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该啤酒陶杯，不含莫里为威治伍德设计的咖啡器具与壶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "图 23.06：基思·莫里，威治伍德陶器，啤酒陶杯，1934 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该杯容量、釉色与产量",
+     "state": "not_found",
+     "scope": "容量与釉色本章无据",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "但还是有些都铎王朝风格的强烈怀旧感觉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国陶瓷的现代性悖论：线条是新的，联想是旧的——怀旧本身就是卖点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "subject",
+   "id": "work-murray-stevens-williams-glass-ch23",
+   "title": "史蒂文森 & 威廉姆斯玻璃器",
+   "description": "莫里为该厂设计的玻璃水瓶与葡萄酒杯，取简单干净的形状；该厂另有「爵士时代鸡尾酒系列」。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "玻璃水瓶与酒杯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "基思·莫里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "史蒂文森 & 威廉姆斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "史蒂文森 & 威廉姆斯工厂设计了“爵士时代鸡尾酒系列”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "简单干净的形状",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "所采用的是简单干净的形状"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收莫里设计的玻璃水瓶与酒杯，不含该厂「爵士时代鸡尾酒系列」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "史蒂文森 & 威廉姆斯工厂设计了“爵士时代鸡尾酒系列”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的件数与生产年份",
+     "state": "not_found",
+     "scope": "件数与年份本章无据",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "所采用的是简单干净的形状"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "玻璃器皿的「去装饰」：形状成为唯一的装饰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-susie-cooper-ch23",
+   "title": "苏西·库珀",
+   "description": "英国彩色瓷器设计师，1929 年自建陶瓷厂，创立自己的陶瓷设计形式，以平版印刷过度纹饰的彩色表面为特征；后受帝国航空委托设计一套独特的碗碟。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Susie Cooper",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "苏西·库珀（Susie Cooper, 1902—1995）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1995",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "苏西·库珀（Susie Cooper, 1902—1995）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷设计师；陶瓷厂创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1929年，库珀成立了她自己的陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "自建陶瓷厂（1929）；平版印刷纹饰彩瓷；帝国航空餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1929年，库珀成立了她自己的陶瓷厂，创建了自己的陶瓷设计形式"
+      },
+      {
+       "block": "S0139",
+       "quote": "航空公司委托苏西·库珀（Susie Cooper, 1902—1995）设计了一套独特的碗碟"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自营陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1929年，库珀成立了她自己的陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其早期学徒经历与工厂规模",
+     "state": "not_found",
+     "scope": "学徒经历本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "创建了自己的陶瓷设计形式，设计了有着平版印刷过度纹饰的彩色表面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "女性设计师少见的「自建工厂」路径：把设计权与生产权握在同一只手里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-clarice-cliff-ch23",
+   "title": "克拉里斯·克利夫",
+   "description": "在纽波特陶器厂旧仓库中开始法国装饰风格彩绘的英国陶瓷设计师；1928 年起主持「传奇器具」生产线，以角度形状与生动色彩为趣味，1930 年代早期升任威尔金森公司艺术总监，管理纳什、格朗特、贝尔等艺术家参与的设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Clarice Cliff",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "克拉里斯·克利夫（Clarice Cliff, 1899—1972）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "克拉里斯·克利夫（Clarice Cliff, 1899—1972）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶瓷设计师；陶瓷企业艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "克利夫（Cliff）成为威尔金森公司的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「传奇器具」生产线（1928）；「善变」「比亚里茨」「番红花」系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1928年，克利夫开 始她在纽波特的生产线设计，并称这条生产线为“传奇器具”"
+      },
+      {
+       "block": "S0071",
+       "quote": "其他的生产线有“善变”、“比亚里茨”和“番红花”"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "纽波特陶器厂（威尔金森公司子公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "这家仓库属于纽波特陶器厂，这是她老板A.J.威尔金森（A.J. Wilkinson）的一个子公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与「传奇」系列的销量",
+     "state": "not_found",
+     "scope": "教育与销量本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "她的趣味在于角度形状和生动色彩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把法国装饰艺术的鲜艳几何做成英国量产陶器：高端趣味的下沉通道。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-cliff-bizarre-ware-ch23",
+   "title": "克利夫「传奇器具」系列",
+   "description": "1928 年起克利夫在纽波特主持的陶瓷生产线，以角度形状与生动色彩为特征——这种趣味来自她第一次在巴黎装饰艺术展览会上所见。她召集年轻艺术家专事手绘，并雇用被称为「传奇女孩」的女性团队参加英国各地贸易展会以提升陶瓷品质。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "手绘陶瓷器皿系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "并称这条生产线为“传奇器具”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "陶瓷（手绘装饰）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "她召集了一个年轻的艺术家队伍来专为她手绘陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克拉里斯·克利夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1928年，克利夫开 始她在纽波特的生产线设计"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "纽波特陶器厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "这家仓库属于纽波特陶器厂"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928 年起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1928年，克利夫开 始她在纽波特的生产线设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "角度形状与生动色彩，趣味源自巴黎装饰艺术展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "她的趣味在于角度形状和生动色彩，而这是她在巴黎装饰艺术展览会上所第一次见识到的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收「传奇器具」一条生产线，不含「善变」「比亚里茨」「番红花」等后续系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "在“传奇”系列之后，其他的生产线有“善变”、“比亚里茨”和“番红花”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的器型清单与产量",
+     "state": "not_found",
+     "scope": "器型与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "并称这条生产线为“传奇器具”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "生产线命名即品牌：一个系列名把廉价陶器变成了可收藏的对象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-marion-dorn-ch23",
+   "title": "马里恩·多恩",
+   "description": "美国地毯与纺织设计师，与平面设计师丈夫考福尔曾在巴黎工作，其间首次引入带抽象设计的豪华地毯，风格属法国装饰艺术；这些地毯迅速获得大众市场，出现在伦敦克莱瑞芝酒店大厅。后为伦敦交通车辆设计内饰织物。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marion Dorn",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "马里恩·多恩（Marion Dorn）和她的平面设计师丈夫麦克莱特·考福尔都是美国人"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "地毯与纺织设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "马里恩·多恩（Marion Dorn）和她的平面设计师丈夫麦克莱特·考福尔都是美国人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "抽象豪华地毯；克莱瑞芝酒店大厅地毯；伦敦交通车辆内饰织物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "例如出现在伦敦克莱瑞芝酒店（Claridge's Hotel）的大厅中"
+      },
+      {
+       "block": "S0030",
+       "quote": "比如马里恩·多恩（Marion Dorn, 1896—1964）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "比如马里恩·多恩（Marion Dorn, 1896—1964）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自由设计师（与爱丁堡纺织厂等合作）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "麦克莱特·考福尔、马里恩·多恩曾是这家地毯设计的雇员"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在巴黎的具体合作工作室与作品清单",
+     "state": "not_found",
+     "scope": "巴黎工作室本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "在巴黎期间就首次将带有抽象设计的豪华地毯介绍进来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "抽象艺术进入地毯：先锋绘画的语汇被织进酒店大堂与地铁车厢。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "textile",
+   "role": "subject",
+   "id": "work-modern-rugs-ch23",
+   "title": "英国现代抽象地毯",
+   "description": "两次大战间英国厂家委托的几何抽象地毯，设计者既有专业训练者，也有建筑师、艺术家与平面设计师：哈文登（克劳福德广告公司艺术总监）、希玛耶夫、画家培根、雕刻家赫普沃斯、佩普拉等；第一手灵感来自立体派、纯粹派与未来派。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "机织地毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "好几个厂家也委托使用现代设计，尤其是几何形状的地毯设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "羊毛等纺织纤维（本章未记具体材质）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "这两家工厂可以生产有着抽象设计的多节地毯"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾希莉·哈文登；塞吉·希玛耶夫；弗朗西斯·培根；芭芭拉·赫普沃斯；玛丽安·佩普拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "艾希莉·哈文登（Ashley Havinden, 1903—1973）曾是克劳福德（Crawford）广告公司的艺术总监，他也设计现代地毯"
+      },
+      {
+       "block": "S0074",
+       "quote": "雕刻家芭芭拉·赫普沃斯（Barbara Hepworth, 1903—1975）和设计师玛丽安·佩普拉（Marian Peplar, 1904—1997）一样"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "几何抽象，灵感来自立体派、纯粹派与未来派",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "对于现代地毯的所有设计师来说，第一手灵感之源都是几年前的先锋艺术运动——立体派、纯粹派和未来派"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收两次大战间的抽象几何地毯，不含传统纹样地毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "大多数地毯制造商则喜欢继续使用传统的设计形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各厂家的产量、售价与图案编号",
+     "state": "not_found",
+     "scope": "产量与图案编号本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "然而，好几个厂家也委托使用现代设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「谁都能设计地毯」的时代：平面设计师与画家直接进入纺织图案，专业分工被打破。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-wilton-edinburgh-weavers-ch23",
+   "title": "威尔顿皇家地毯厂与爱丁堡纺织厂",
+   "description": "当时英国最有名的两家地毯与纺织工厂，能生产带抽象设计的多节地毯；爱丁堡纺织厂另为客轮提供地毯设计，多恩与考福尔曾是其雇员。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "威尔顿皇家地毯厂（Wilton Royal Carpet Factory）；爱丁堡纺织厂（Edinburgh Weavers）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国（威尔顿、爱丁堡）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "带抽象设计的多节地毯；客轮用地毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "这两家工厂可以生产有着抽象设计的多节地毯"
+      },
+      {
+       "block": "S0133",
+       "quote": "爱丁堡纺织厂为他们提供了地毯设计"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "马里恩·多恩、麦克莱特·考福尔（曾为爱丁堡纺织厂设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "麦克莱特·考福尔、马里恩·多恩曾是这家地毯设计的雇员"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两厂创立年份、规模与设备",
+     "state": "not_found",
+     "scope": "创立年份与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "商业地毯与纺织制造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "这两家工厂可以生产有着抽象设计的多节地毯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先锋图案的落地靠工厂：没有能织出抽象纹样的机器，现代地毯只是纸上的画。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-marianne-straub-ch23",
+   "title": "玛丽安·斯特劳布",
+   "description": "纺织设计师，先为戈登拉塞尔公司设计纤维制品，后成为纺织制造商赫利俄斯的首席设计师；在赫利俄斯期间借助动力织机为现代纤维设计作出重要贡献，并为伦敦交通车辆设计内饰织物。其名在本章中另作「马里恩·斯特劳布（Marion Straub）」。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marianne Straub",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "玛丽安·斯特劳布（Marianne Straub,"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "纺织设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "斯特劳布在成为纺织制造商赫利俄斯（Helios）的首席设计师之前"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "赫利俄斯动力织机织物；伦敦交通车辆内饰织物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "她在动力织机方面为现代纤维设计做出了巨大的贡献"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "戈登拉塞尔有限责任公司；赫利俄斯（首席设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "一直在为戈登拉塞尔有限责任公司设计纤维制品"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "本章另一处作「马里恩·斯特劳布（Marion Straub）」，与「Marianne Straub」不一致",
+     "state": "disputed",
+     "conflict": "同章两处译名与原文拼写不一致（Marion／Marianne）",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "在纺织工业，马里恩·斯特劳布（Marion Straub）和伊妮德·马克思（Enid Marx）设计当代纤维织物"
+      },
+      {
+       "block": "S0030",
+       "quote": "玛丽安·斯特劳布（Marianne Straub,"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其受训学校与赫利俄斯的任职年限",
+     "state": "not_found",
+     "scope": "受训与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "斯特劳布在成为纺织制造商赫利俄斯（Helios）的首席设计师之前"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "动力织机上的现代主义：图案必须服从机织逻辑，这是纺织版的「材料决定形式」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-enid-marx-ch23",
+   "title": "伊妮德·马克思",
+   "description": "英国纺织设计师，作品涵盖纺织设计插图与商标，影响广泛；上述抽象家具装饰织物即由弗兰克·皮克委托她为伦敦交通全部车辆设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Enid Marx",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "伊妮德·马克思（Enid Marx）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "纺织设计师；图案与商标设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "伊妮德·马克思的作品很多，包括纺织设计的插图和商标等"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伦敦交通全部车辆家具装饰织物；纺织图案与商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "是弗兰克·皮克委托她为伦敦交通全部车辆所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1998",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "伊妮德·马克思（Enid Marx, 1902—1998）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自由设计师（受皮克委托）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "是弗兰克·皮克委托她为伦敦交通全部车辆所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其受训背景与作品清单",
+     "state": "not_found",
+     "scope": "受训背景本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "她作为一名纺织设计师，有着广泛的影响力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "公共交通的内饰成为纺织设计师的试验场：每天被数百万人触碰的图案。",
+   "questions": ""
+  }
+ ]
+}

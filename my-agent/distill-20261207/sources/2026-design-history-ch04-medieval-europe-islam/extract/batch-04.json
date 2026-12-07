@@ -1,0 +1,88 @@
+{
+ "doc_id": "2026-design-history-ch04-medieval-europe-islam",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+   "type": "person", "sub_type": "engineer", "role": "subject",
+   "id": "person-konrad-keyser-ch04",
+   "title": "康拉德·凯泽",
+   "aliases": ["Konrad Keyser"],
+   "description": "15 世纪《战争防御工事》的作者，该书述枪支制造与攻城器械。本卡只记来源所述其著作。",
+   "fields": [
+    {"key": "name_original", "value": "Konrad Keyser", "state": "stated",
+     "evidence": [{"block": "S0016", "quote": "康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）"}]},
+    {"key": "professional_roles", "value": "军事技术作者", "state": "inferred",
+     "basis": "来源只以其著作署名出现，未给身份；据书名与内容推为军事技术作者",
+     "evidence": [{"block": "S0016", "quote": "它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题"}]},
+    {"key": "major_works", "value": "《战争防御工事》（Bellifortis）", "state": "stated",
+     "evidence": [{"block": "S0016", "quote": "康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis）"}]},
+    {"key": "birth_death", "value": "", "state": "not_found", "evidence": [],
+     "scope": "本章未给生卒年与国籍"},
+    {"key": "research_boundary", "value": "本卡只记其人与著作归属，不评价该书技术内容；书本身另卡", "state": "inferred",
+     "basis": "来源只在述该书时提及其名一次",
+     "evidence": [{"block": "S0016", "quote": "15世纪出版了一些早期关于枪支结构的手册"}]}
+   ],
+   "relations": [],
+   "significance": "来源以其著作作为枪支标准化生产的早期文献证据。",
+   "questions": "他是否另有身份（匠师、军官），来源未交代。"
+  },
+  {
+   "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+   "type": "person", "sub_type": "craftsman", "role": "subject",
+   "id": "person-shazi-ch04",
+   "title": "沙兹",
+   "aliases": ["Shazi"],
+   "description": "在金属笔盒上签名并注日期的伊斯兰金属工匠，被认为是伊斯兰装饰艺术署名第一人。本卡只记来源所述。",
+   "fields": [
+    {"key": "name_original", "value": "Shazi", "state": "stated",
+     "evidence": [{"block": "S0086", "quote": "艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期"}]},
+    {"key": "professional_roles", "value": "金属工匠（镶嵌匠人）", "state": "inferred",
+     "basis": "来源称其为「艺术家」，其作品为金属笔盒，同段述镶嵌匠人专长",
+     "evidence": [{"block": "S0086", "quote": "金属工匠有时把人或动物图案同铭文结合起来，而这是镶嵌匠人的专长"}]},
+    {"key": "major_works", "value": "13 世纪波斯或阿富汗金属笔盒（内绘库法体赞词）", "state": "stated",
+     "evidence": [{"block": "S0086", "quote": "例如13世纪出自波斯或阿富汗的金属笔盒"}]},
+    {"key": "birth_death", "value": "生卒年不详", "state": "stated",
+     "evidence": [{"block": "S0086", "quote": "艺术家沙兹（Shazi，生卒年不详）"}]},
+    {"key": "reception", "value": "成为伊斯兰装饰艺术署名的第一人", "state": "stated",
+     "evidence": [{"block": "S0086", "quote": "从而成为伊斯兰装饰艺术署名的第一人"}]},
+    {"key": "research_boundary", "value": "本卡只记其署名行为与所属作品，不推及其风格流派", "state": "inferred",
+     "basis": "来源只提签名与纪年，未述其风格特征",
+     "evidence": [{"block": "S0086", "quote": "其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句"}]}
+   ],
+   "relations": [],
+   "significance": "来源以他说明伊斯兰金属器上工匠署名与纪年的开端。",
+   "questions": "除这件笔盒外是否还有署其名的器物，来源未提。"
+  },
+  {
+   "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+   "type": "person", "sub_type": "craftsman", "role": "subject",
+   "id": "person-bint-al-ibari-ch04",
+   "title": "本特·艾巴瑞",
+   "aliases": ["Bint Al-‘Ibari"],
+   "description": "曾随伊本·巴瓦卜习书的女性书法家，雅古特·穆斯泰阿绥米之师。本卡只记来源所述其师承与抄本。",
+   "fields": [
+    {"key": "name_original", "value": "Bint Al-‘Ibari", "state": "stated",
+     "evidence": [{"block": "S0078", "quote": "本特·艾巴瑞（Bint Al-‘Ibari，？—1178年）"}]},
+    {"key": "professional_roles", "value": "书法家", "state": "stated",
+     "evidence": [{"block": "S0078", "quote": "这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家"}]},
+    {"key": "teachers", "value": "伊本·巴瓦卜", "state": "stated",
+     "evidence": [{"block": "S0078", "quote": "这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家"}]},
+    {"key": "major_works", "value": "《古兰经》抄本，据说达数千卷", "state": "stated",
+     "evidence": [{"block": "S0078", "quote": "据说其《古兰经》抄写复本达数千卷"}]},
+    {"key": "birth_death", "value": "？—1178 年", "state": "stated",
+     "evidence": [{"block": "S0078", "quote": "（Bint Al-‘Ibari，？—1178年）"}]},
+    {"key": "research_boundary", "value": "本卡只记其师承与抄本数，不评价其书法风格；「数千卷」为来源转述的传闻", "state": "inferred",
+     "basis": "来源用「据说」引出抄本数量，未给藏地或著录",
+     "evidence": [{"block": "S0078", "quote": "据说其《古兰经》抄写复本达数千卷"}]}
+   ],
+   "relations": [
+    {"predicate": "trained_under", "target": "person-ibn-al-bawwab-ch04", "scope": "10—11 世纪习书",
+     "evidence": [{"block": "S0078", "quote": "这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家"}]}
+   ],
+   "significance": "来源以她说明书法技艺在女性中的传承，并串起伊本·巴瓦卜到雅古特的师承链。",
+   "questions": "「数千卷」是实数还是夸饰，来源未判。"
+  }
+ ],
+ "mentions": []
+}

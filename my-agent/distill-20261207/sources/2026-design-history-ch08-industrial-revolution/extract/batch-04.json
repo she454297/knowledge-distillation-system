@@ -1,0 +1,1806 @@
+{
+ "doc_id": "2026-design-history-ch08-industrial-revolution",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-us-patent-law-ch08",
+   "title": "1790年美国专利法",
+   "description": "美国第一部专利法，保护发明者及其设计。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "立法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "1790年美国第一部专利法的颁布巩固了这种认识"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1790年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "1790年美国第一部专利法的颁布巩固了这种认识"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "新政府重视发明创造作为企业行为的价值，颁布专利法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "发明创造作为一种企业行为，其价值受到新政府的重视。"
+      },
+      {
+       "block": "S0304",
+       "quote": "1790年美国第一部专利法的颁布巩固了这种认识，该法的目的就是为了保护发明者及其设计。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "保护发明者及其设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "该法的目的就是为了保护发明者及其设计。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该法目的与年代，不记条文",
+     "state": "inferred",
+     "basis": "来源只作目的说明",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "该法的目的就是为了保护发明者及其设计。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-whitney-ch08",
+   "title": "伊莱·惠特尼",
+   "description": "代表新发明家群体的美国发明家，发明轧棉机并推行可替换部件。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eli Whitney",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "伊莱·惠特尼（Eli Whitney, 1765—1825年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家；企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "美国第一批发明家中的伊莱·惠特尼（Eli Whitney, 1765—1825年）代表了新的发明家群体"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1793年发明轧棉机；1798年为美国陆军提供一万支步枪并改良生产体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "惠特尼轧棉机发明于1793年"
+      },
+      {
+       "block": "S0310",
+       "quote": "他在1798年收到了一份两年内为美国陆军提供一万支步枪的大合同。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1765—1825年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "（Eli Whitney, 1765—1825年）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "从耶鲁大学毕业后在南方的游历中接触棉花生产技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0304",
+       "quote": "在从耶鲁大学毕业后在南方的游历中，惠特尼接触了棉花生产技术。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其轧棉机与制造系统，不记其全部业务",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "与博尔顿和威治伍德相同，惠特尼的设计理念贯穿了整个生产流程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-cotton-gin-ch08",
+   "title": "轧棉机",
+   "description": "惠特尼1793年发明的分离棉纤维与棉籽的机器。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "轧棉机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "惠特尼轧棉机发明于1793年，外形如同盒子"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊莱·惠特尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "惠特尼轧棉机发明于1793年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1793年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "惠特尼轧棉机发明于1793年"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "内含一个带有数百个金属丝弯钩的旋转圆筒，另有带窄槽的金属板用以剥离棉籽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "内含一个带有数百个金属丝弯钩的旋转圆筒用以分离棉纤维和棉花籽，同时还有一个带有窄槽的金属板用以在棉纤维通过机器时剥离出棉花籽（图8.20）。"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "可依靠人力、水力或蒸汽驱动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "这种轧棉机可以依靠人力、水力或蒸汽驱动"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0305 只述结构与动力，未写机身材质",
+     "evidence": [],
+     "scope": "S0305 只述结构与动力，未写机身材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指轧棉机这一机型，不指某台实物",
+     "state": "inferred",
+     "basis": "来源作机型叙述",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "惠特尼轧棉机发明于1793年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记结构、动力与效率，不记全部机械细节",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "轧棉机还是极大地提升了棉花的生产效率"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-cotton-slavery-ch08",
+   "title": "轧棉机与奴隶制复苏",
+   "description": "轧棉机繁荣的棉花经济刺激奴隶制复苏。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "社会经济后果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "繁荣的棉花经济刺激了奴隶制的复苏"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1793年后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "惠特尼轧棉机发明于1793年"
+      },
+      {
+       "block": "S0305",
+       "quote": "并使之作为合理的制度存活到了1865年"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "轧棉机极大提升棉花生产效率，满足美国本土需求并为英国供应四分之三棉花",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "轧棉机还是极大地提升了棉花的生产效率，最终满足了美国本土的棉花需求，并为英国供应了四分之三的棉花用量。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "棉花经济刺激奴隶制复苏并存活到1865年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "繁荣的棉花经济刺激了奴隶制的复苏，并使之作为合理的制度存活到了1865年，直到美国宪法修正案解放奴隶。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的经济与制度后果，不记全部奴隶制史",
+     "state": "inferred",
+     "basis": "来源只作结尾",
+     "evidence": [
+      {
+       "block": "S0305",
+       "quote": "直到美国宪法修正案解放奴隶。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-interchangeable-parts-ch08",
+   "title": "可替换部件",
+   "description": "惠特尼设计的使非熟练工制造精度可控部件的方法。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "惠特尼设计机械工具使非熟练工制造精度可控的特定部件；某些部件通用于各式步枪，可在生产和更换中任意替换",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0310",
+       "quote": "他设计了一种机械工具可以使非熟练工制造出精度可控的特定部件。"
+      },
+      {
+       "block": "S0310",
+       "quote": "某些部件的设计是为了通用于各式步枪，这就意味着他们可以在生产和更换过程中任意替换。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述方法与其局限，不记全部先驱",
+     "state": "inferred",
+     "basis": "来源标明局限",
+     "evidence": [
+      {
+       "block": "S0310",
+       "quote": "然而，惠特尼应用的可替代部件数量有限，而且其精度并不是完全一致。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-american-system-ch08",
+   "title": "美国制造系统",
+   "description": "使用通用零部件制造的方法，由亨利·克莱命名。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "使用通用零部件制造的方法后来被称为“美国制造系统”；该方法把具有相同公共诉求的国民群体的资本和资源集中在一起，建设自上而下的完整产业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "这种使用通用 零部件制造的方法后来被称为“美国制造系统”（American system of manufacture）"
+      },
+      {
+       "block": "S0311",
+       "quote": "这种方法把具有相同公共诉求的国民群体的资本和资源集中在一起，去建设一个自上而下的完整产业。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述定义与内涵，不记其后续演变",
+     "state": "inferred",
+     "basis": "来源只作命名说明",
+     "evidence": [
+      {
+       "block": "S0311",
+       "quote": "而创造该名词的政治家亨利·克莱（Henry Clay）希望词条包含更为广泛的意义。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-terry-ch08",
+   "title": "伊莱·特里",
+   "description": "利用可更换部件和机械化技术完善木质座钟生产的美国新英格兰人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eli Terry",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0312",
+       "quote": "伊莱·特里（Eli Terry, 1772—1852年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "钟表制造商",
+     "state": "inferred",
+     "basis": "来源述其钟表生产",
+     "evidence": [
+      {
+       "block": "S0312",
+       "quote": "到了1814年，他通过利用可更换部件和机械化技术完善了木质座钟的生产。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1807年成立合伙企业完成4,000件黄铜钟表订单；1814年完善木质座钟生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0312",
+       "quote": "伊莱·特里（Eli Terry, 1772—1852年）在1807年成立了合伙企业来完成一份4,000件黄铜钟表的大订单，并于1810年完成。"
+      },
+      {
+       "block": "S0312",
+       "quote": "到了1814年，他通过利用可更换部件和机械化技术完善了木质座钟的生产。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1772—1852年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0312",
+       "quote": "（Eli Terry, 1772—1852年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其钟表生产，不记其全部业务",
+     "state": "inferred",
+     "basis": "来源只给产量",
+     "evidence": [
+      {
+       "block": "S0312",
+       "quote": "最终，他的产量达到了每年10,000至12,000件。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-colt-ch08",
+   "title": "萨缪尔·柯尔特",
+   "description": "继续改良通用零部件生产系统的武器制造商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Samuel Colt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "萨缪尔·柯尔特（Samuel Colt, 1814—1862年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "武器制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "武器制造商萨缪尔·柯尔特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "改良左轮手枪并建成世界最大私人武器制造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "他的产品是一种左轮手枪，其弹药转轮在击发后自动旋转（图8.21）。"
+      },
+      {
+       "block": "S0313",
+       "quote": "1855年，他因此建成了世界上最大的私人武器制造厂。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1814—1862年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "（Samuel Colt, 1814—1862年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其左轮手枪与制造系统，不记其全部业务",
+     "state": "inferred",
+     "basis": "来源只作规模说明",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "其制造流程包含了超过1,400件机械工具的协同运作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-colt-revolver-ch08",
+   "title": "柯尔特左轮手枪",
+   "description": "弹药转轮在击发后自动旋转的手枪。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "左轮手枪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "他的产品是一种左轮手枪，其弹药转轮在击发后自动旋转（图8.21）。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "萨缪尔·柯尔特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "武器制造商萨缪尔·柯尔特（Samuel Colt, 1814—1862年）继续对通用零部件生产系统进行改良。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "弹药转轮在击发后自动旋转",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "其弹药转轮在击发后自动旋转（图8.21）。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0313 只述转轮结构与生产，未写枪身材质",
+     "evidence": [],
+     "scope": "S0313 只述转轮结构与生产，未写枪身材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指柯尔特左轮手枪这一机型，不指某支实物",
+     "state": "inferred",
+     "basis": "来源作机型叙述",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "他的产品是一种左轮手枪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记结构与应用，不记全部机械细节",
+     "state": "inferred",
+     "basis": "来源只作战例",
+     "evidence": [
+      {
+       "block": "S0313",
+       "quote": "左轮手枪在佛罗里达州（Florida）和德克萨斯州（Texas）对抗土著人的战斗中十分有效"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-wood-ch08",
+   "title": "杰斯罗·伍德",
+   "description": "为使用标准化通用部件制造的铸铁犁申请专利的发明家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jethro Wood",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "杰斯罗·伍德（Jethro Wood,"
+      },
+      {
+       "block": "S0315",
+       "quote": "1774—1834年）为一种使用标准化通用部件制造的铸铁犁申请了专利"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "inferred",
+     "basis": "来源列为发明家",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "美国发明家们在农业机械的设计上做出了诸多改良。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为使用标准化通用部件制造的铸铁犁申请专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "1774—1834年）为一种使用标准化通用部件制造的铸铁犁申请了专利"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1774—1834年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "1774—1834年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其铸铁犁专利，不记其其他发明",
+     "state": "inferred",
+     "basis": "来源只作衔接",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "而谷物收割机是一种更为节省劳动力的机器。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-mccormick-ch08",
+   "title": "赛勒斯·麦克尔米克",
+   "description": "1834年为收割机申请专利、1847年在芝加哥开厂的发明家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Cyrus McCormicj",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家；企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "麦克尔米克同其他早期企业家一样，他在市场销售和生产方面都是创新者。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1834年为收割机申请专利；1847年在芝加哥开设工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "奥贝德·赫西（Obed Hussey, 1792—1860年）和赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年）都分别于1833年和1834年独立生产了相互竞争的收割机产品。"
+      },
+      {
+       "block": "S0315",
+       "quote": "麦克尔米克于次年为自己的收割机型号申请了专利（图8.22）。"
+      },
+      {
+       "block": "S0315",
+       "quote": "1847年，麦克尔米克在芝加哥开设了一间工厂，第一年就卖出了800台收割机。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1809—1884年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "（Cyrus McCormicj, 1809—1884年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其收割机与销售创新，不记其全部业务",
+     "state": "inferred",
+     "basis": "来源只作销售手法",
+     "evidence": [
+      {
+       "block": "S0316",
+       "quote": "他还利用广告、公共展览、产品保单以及信用拓展等方式来促进销售量增长。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hussey-ch08",
+   "title": "奥贝德·赫西",
+   "description": "1833年独立生产竞争收割机的发明家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Obed Hussey",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "奥贝德·赫西（Obed Hussey, 1792—1860年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "inferred",
+     "basis": "来源列为发明家",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "奥贝德·赫西（Obed Hussey, 1792—1860年）和赛勒斯·麦克尔米克"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1833年收割机在俄亥俄州首次试验；发明研磨谷物和压碎甘蔗的机器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "1833年，他的收割机在俄亥俄州（Ohio）进行首次试验"
+      },
+      {
+       "block": "S0315",
+       "quote": "在兴趣转向谷物收割机前，赫西发明了用于研磨谷物和压碎甘蔗的机器。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1792—1860年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "（Obed Hussey, 1792—1860年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其收割机与相关机器，不记其全部发明",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "赫西则固执己见，不愿意改动设计。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "tradition",
+   "role": "subject",
+   "id": "culture-american-carriages-ch08",
+   "title": "美国马车",
+   "description": "19世纪美国西部驿马车、城市公共车辆等多式马车。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "传统",
+     "state": "inferred",
+     "basis": "来源以车辆类型叙述",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "并生产制造出了各式马车：19世纪美国西部的驿马车、城市公共车辆"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "殖民地时期至19世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "殖民地时期运输车辆制造起步缓慢，但是这后来发展形成了一个重要产业"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "驿马车、城市公共车辆、科内斯托加式篷车、私人四轮马车、快速马车和平板车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "并生产制造出了各式马车：19世纪美国西部的驿马车、城市公共车辆、科内斯托加式篷车、私人四轮马车、快速马车和平板车等。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记车辆类型与设计取向，不记制造工艺",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "尽管生产出大量种类不同的标准交通工具，但生产领域相比于机械发明还是更为重视设计。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-john-bull-ch08",
+   "title": "约翰公牛号",
+   "description": "1831年引进的美国首辆全尺寸蒸汽机车之一。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "John Bull",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "于1831年引进的著名“约翰公牛号”（John Bull）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "蒸汽机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "美国首辆全尺寸蒸汽机车进口自英国"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1831年引进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "配备排障器，即架设在火车头前方用于将离群动物从铁轨上推开的设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "该车配备了典型的美国本土化改良——排障器，即架设在火车头前方用于将离群动物从铁轨上推开的设备。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0321 只述引进与排障器，未写车身材质",
+     "evidence": [],
+     "scope": "S0321 只述引进与排障器，未写车身材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指约翰公牛号这台机车，不推及其他机车",
+     "state": "inferred",
+     "basis": "来源指单台",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "于1831年引进的著名“约翰公牛号”（John Bull）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记引进年份与排障器，不记全部机械构造",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "美国首辆全尺寸蒸汽机车进口自英国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-baldwin-ch08",
+   "title": "马蒂亚斯·威廉·鲍德温",
+   "description": "美国机车制造业翘楚，创办成功机车制造企业。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Matthias William Baldwin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "马蒂亚斯·威廉·鲍德温（Matthias William Baldwin, 1795—1866年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机车制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "是美国机车制造业的翘楚"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为皮尔博物馆制造微型机车订单后创办真正机车制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "在为查尔斯·威尔逊·皮尔（Charles Wilson Peale）博物馆制造一种微型机车的订单上，他压上了全部身家，并最终创办了一家制造真正机车的成功企业。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1795—1866年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "（Matthias William Baldwin, 1795—1866年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其机车创业，不记其全部业务",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0321",
+       "quote": "快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-winans-ch08",
+   "title": "罗斯·怀南思",
+   "description": "19世纪30年代双轨延长型客车的设计者和建造者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ross Winans",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "罗斯·怀南思（Ross Winans, 1796—1877年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机车制造领军人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "其设计者和建造者是巴尔的摩（Baltimore）机车制造领军人物罗斯·怀南思"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计建造19世纪30年代显著加长的双轨延长型客车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "19世纪30年代显著加长的双轨延长型客车是美国的另一项发明，它脱胎于以驿马车为主体架设在货车底架上而成的首节火车车厢。"
+      },
+      {
+       "block": "S0322",
+       "quote": "其设计者和建造者是巴尔的摩（Baltimore）机车制造领军人物罗斯·怀南思（Ross Winans, 1796—1877年）。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1796—1877年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "（Ross Winans, 1796—1877年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其客车设计，不记其全部工程",
+     "state": "inferred",
+     "basis": "来源只作源流",
+     "evidence": [
+      {
+       "block": "S0322",
+       "quote": "它脱胎于以驿马车为主体架设在货车底架上而成的首节火车车厢。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fulton-ch08",
+   "title": "罗伯特·富尔顿",
+   "description": "1807年成功设计第一艘商用蒸汽轮船的美国艺术家和发明家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Robert Fulton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "罗伯特·富尔顿（Robert Fulton, 1765—1815年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "美国艺术家和发明家罗伯特·富尔顿"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1807年设计第一艘商用蒸汽轮船“克莱蒙特号”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, 1765—1815年）成功设计出第一艘商用蒸汽轮船"
+      },
+      {
+       "block": "S0323",
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）从纽约出发，用了32个小时抵达奥尔巴尼（Albany）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1765—1815年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "（Robert Fulton, 1765—1815年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其蒸汽轮船，不记其潜水艇设计",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "曾涉足潜水艇 设计的富尔顿在游历英国后对船舶制造产生了兴趣。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-clermont-ch08",
+   "title": "克莱蒙特号",
+   "description": "富尔顿的商用蒸汽轮船，32小时从纽约抵达奥尔巴尼。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Clermont",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）从纽约出发"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "蒸汽轮船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, 1765—1815年）成功设计出第一艘商用蒸汽轮船"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "罗伯特·富尔顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1807年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, 1765—1815年）成功设计出第一艘商用蒸汽轮船"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "船舷一侧安装明轮，后改良为两侧明轮，使用瓦特和博尔顿制造的大型蒸汽机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "他的第一艘船依靠法国制造的蒸汽机驱动，船舷一侧安装明轮，但是他迅速将其改良为两侧明轮，并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源（图8.23）。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "从纽约出发用32小时抵达奥尔巴尼，比单桅帆船快很多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）从纽约出发，用了32个小时抵达奥尔巴尼（Albany），比单桅帆船航行同样的路程需要四天时间明显快很多。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0323 只述轮桨与动力，未写船体材质",
+     "evidence": [],
+     "scope": "S0323 只述轮桨与动力，未写船体材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指克莱蒙特号这艘船，不推及其他蒸汽船",
+     "state": "inferred",
+     "basis": "来源指单艘",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "富尔顿的“克莱蒙特号”（Clermont）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记动力、航程与速度，不记船体全形",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "比单桅帆船航行同样的路程需要四天时间明显快很多。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fitch-ch08",
+   "title": "约翰·菲奇",
+   "description": "1787年建造蒸汽轮船并在费城试航的美国人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Fitch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "约翰·菲奇（John Fitch, 1743—1798年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "inferred",
+     "basis": "来源述其建造",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "同年，美国人约翰·菲奇（John Fitch, 1743—1798年）建造了一艘蒸汽轮船"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1787年建造蒸汽轮船并在费城试航",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "1787年，英国发明家威廉·赛明顿（William Symington, 1763—1831年）利用蒸汽机驱动了一艘船。同年，美国人约翰·菲奇（John Fitch, 1743—1798年）建造了一艘蒸汽轮船，并在费城进行了试航。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1743—1798年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "（John Fitch, 1743—1798年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其蒸汽轮船试航，不记其其他发明",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "然而，没人有足够的资金将其实验船改造为可供商用的运输工具。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-symington-ch08",
+   "title": "威廉·赛明顿",
+   "description": "1787年利用蒸汽机驱动船只的英国发明家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Symington",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "威廉·赛明顿（William Symington, 1763—1831年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "inferred",
+     "basis": "来源述其驱动船只",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "英国发明家威廉·赛明顿（William Symington, 1763—1831年）利用蒸汽机驱动了一艘船。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1787年利用蒸汽机驱动一艘船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "1787年，英国发明家威廉·赛明顿（William Symington, 1763—1831年）利用蒸汽机驱动了一艘船。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1763—1831年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "（William Symington, 1763—1831年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其蒸汽船，不记其其他发明",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "然而，没人有足够的资金将其实验船改造为可供商用的运输工具。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-american-society-domestic-manufacture-ch08",
+   "title": "美国制造商协会",
+   "description": "1816年在纽约成立、促进制造商合作的协会。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "美国制造商协会（American Society of Domestic Manufacture）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1816年，美国制造商协会（American Society of Domestic Manufacture）在纽约成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1816年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1816年，美国制造商协会（American Society of Domestic Manufacture）在纽约成立"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1816年，美国制造商协会（American Society of Domestic Manufacture）在纽约成立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其成立与宗旨，不记其全部活动",
+     "state": "inferred",
+     "basis": "来源只作宗旨说明",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "旨在促进制造商、商人、科学家和其他有益美国工业发展群体之间的合作。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-new-england-mechanic-arts-ch08",
+   "title": "新英格兰制造与机械艺术促进会",
+   "description": "1826年在波士顿成立、为实用发明授奖的协会。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "新英格兰制造与机械艺术促进会（New England Society for the Promotion of Manufactures and the Mechanic Arts）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1826年，新英格兰制造与机械艺术促进会（New England Society for the Promotion of Manufactures and the Mechanic Arts）在波士顿成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1826年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1826年，新英格兰制造与机械艺术促进会"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "波士顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "在波士顿成立"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "来源只记其授奖对象，未列具体成员",
+     "state": "not_found",
+     "basis": "S0328 未列成员",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "并为 新型的实用发明、机械设备和科学实验授奖"
+      }
+     ],
+     "scope": "S0328 未列成员"
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其成立与展览授奖，不记其全部活动",
+     "state": "inferred",
+     "basis": "来源只作活动概述",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "举办了一系列展览，并为 新型的实用发明、机械设备和科学实验授奖"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-dunlap-ch08",
+   "title": "威廉·邓拉普",
+   "description": "1834年著《美国设计艺术的起源与发展史》的作者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Willian Dunlap",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "威廉·邓拉普（Willian Dunlap）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "作者；艺术史家",
+     "state": "inferred",
+     "basis": "来源述其著述",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "在其1834年出版的《美国设计艺术的起源与发展史》"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《美国设计艺术的起源与发展史》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "威廉·邓拉普（Willian Dunlap）在其1834年出版的《美国设计艺术的起源与发展史》（History of the Rise and Progress of the Arts of Design in the United States）一书中所宣称的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其著作与设计定义，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只引此句",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "画师、雕塑师、雕刻师和建筑师将知晓自己在机械艺术发展的义务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

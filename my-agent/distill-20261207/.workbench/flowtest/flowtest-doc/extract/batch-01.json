@@ -1,0 +1,509 @@
+{
+  "doc_id": "selftest-doc",
+  "batch": "batch-01",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "person",
+      "sub_type": "entrepreneur",
+      "role": "actor",
+      "id": "person-august-example",
+      "title": "奥古斯特·示例",
+      "description": "示例弯木工场的工场主。本卡只覆盖来源所述的学徒、开业与首次列出产品三项活动。",
+      "fields": [
+        {
+          "key": "name_original",
+          "value": "奥古斯特·示例",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "工场主奥古斯特·示例早年在本城细木作坊学徒"
+            }
+          ]
+        },
+        {
+          "key": "training",
+          "value": "早年在本城细木作坊学徒",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "早年在本城细木作坊学徒，1855 年取得独立开业资格"
+            }
+          ]
+        },
+        {
+          "key": "professional_roles",
+          "value": "工场主；1855 年取得独立开业资格",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "1855 年取得独立开业资格"
+            }
+          ]
+        },
+        {
+          "key": "major_works",
+          "value": "14 号椅（1861 年产品目录首次列出）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "他在 1861 年的一份产品目录中首次列出 14 号椅"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡不含其设计方法、师承谱系与后续任职",
+          "state": "inferred",
+          "basis": "来源只陈述学徒、开业资格与目录列出三项，未涉及其设计与师承",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "工场主奥古斯特·示例早年在本城细木作坊学徒，1855 年取得独立开业资格。"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "founded",
+          "target_title": "示例弯木工场",
+          "scope": "1859 年设立",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "示例弯木工场于 1859 年在示例城北郊设立"
+            }
+          ]
+        }
+      ],
+      "significance": "",
+      "questions": "来源未说明他是否亲自设计 14 号椅，工场主与设计者的身份是否重合尚未证实。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "institution",
+      "sub_type": "workshop",
+      "role": "subject",
+      "id": "institution-example-bentwood-works",
+      "title": "示例弯木工场",
+      "description": "1859 年设于示例城北郊的椅类家具工场。本卡只覆盖设立时间、地点、人数与产品门类。",
+      "fields": [
+        {
+          "key": "official_name",
+          "value": "示例弯木工场",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "示例弯木工场于 1859 年在示例城北郊设立"
+            }
+          ]
+        },
+        {
+          "key": "founded",
+          "value": "1859 年（设于示例城北郊）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "示例弯木工场于 1859 年在示例城北郊设立"
+            }
+          ]
+        },
+        {
+          "key": "workforce",
+          "value": "12 名工人（设立时）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "最初只有 12 名工人"
+            }
+          ]
+        },
+        {
+          "key": "locations",
+          "value": "示例城北郊",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "在示例城北郊设立"
+            }
+          ]
+        },
+        {
+          "key": "production_lines",
+          "value": "椅类家具；采用蒸汽弯曲技术",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "以蒸汽弯曲技术生产椅类家具"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡不含治理结构、资本构成与后续沿革",
+          "state": "inferred",
+          "basis": "来源只记设立、人数与产品门类，未涉及其组织与资本",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "示例弯木工场于 1859 年在示例城北郊设立，最初只有 12 名工人"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "12 名工人是设立当年的人数还是常态规模，来源未说明。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "furniture",
+      "role": "subject",
+      "id": "work-chair-no14-example",
+      "title": "14 号椅",
+      "description": "示例弯木工场 1861 年产品目录中列出的椅类型号。本卡描述型号，不描述任何具体实物。",
+      "fields": [
+        {
+          "key": "object_type",
+          "value": "椅",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0006",
+              "quote": "14 号椅以弯曲木与藤编为主要材料"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "弯曲木（主要材料）；藤编（主要材料）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0006",
+              "quote": "14 号椅以弯曲木与藤编为主要材料"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "1861 年（产品目录首次列出）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "他在 1861 年的一份产品目录中首次列出 14 号椅"
+            }
+          ]
+        },
+        {
+          "key": "model_number",
+          "value": "14 号",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "首次列出 14 号椅"
+            }
+          ]
+        },
+        {
+          "key": "structure_joint",
+          "value": "螺钉连接：六根弯曲木构件与十枚螺钉",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0006",
+              "quote": "整件由六根弯曲木构件与十枚螺钉连接"
+            }
+          ]
+        },
+        {
+          "key": "mass",
+          "value": "约 3 公斤",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0006",
+              "quote": "整件由六根弯曲木构件与十枚螺钉连接，重约 3 公斤"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述 14 号椅这一型号，不含任何具体存世实物",
+          "state": "inferred",
+          "basis": "来源只陈述型号、材料与结构，未提及任何馆藏、编号或单件实物",
+          "evidence": [
+            {
+              "block": "S0006",
+              "quote": "14 号椅以弯曲木与藤编为主要材料，整件由六根弯曲木构件与十枚螺钉连接"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡不含产量、价格与销售渠道",
+          "state": "inferred",
+          "basis": "来源未给出产量、价格或流通记录，仅说明此后未见新的产品目录",
+          "evidence": [
+            {
+              "block": "S0012",
+              "quote": "工场此后未见新的产品目录记录。"
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "predicate": "designed_by",
+          "target": "person-august-example",
+          "scope": "1861 年前后（来源未明言设计者）",
+          "evidence": [
+            {
+              "block": "S0005",
+              "quote": "他在 1861 年的一份产品目录中首次列出 14 号椅"
+            }
+          ]
+        },
+        {
+          "predicate": "exhibited_at",
+          "target_title": "示例城工业博览会",
+          "scope": "1867 年",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "14 号椅在博览会上展出并获得铜奖"
+            }
+          ]
+        }
+      ],
+      "significance": "",
+      "questions": "目录「首次列出」是否等于设计完成时间，来源无法区分。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "material",
+      "role": "context",
+      "id": "term-bentwood-example",
+      "title": "弯曲木",
+      "description": "经蒸汽软化后在模具中定型的木材。本卡只记录来源给出的定义与影响因素。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "弯曲木",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "弯曲木指经蒸汽软化后在模具中定型的木材"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "弯曲木",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "弯曲木指经蒸汽软化后在模具中定型的木材"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "经蒸汽软化后在模具中定型的木材",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "弯曲木指经蒸汽软化后在模具中定型的木材"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "本来源限定为蒸汽软化与模具定型；回弹程度由含水率与定型时间决定",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "其含水率与定型时间决定回弹程度"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "材料名",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "弯曲木指经蒸汽软化后在模具中定型的木材"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡不含该材料的产地、成本与加工设备",
+          "state": "inferred",
+          "basis": "来源只给定义与两个影响因素，未涉及其供应与成本",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "其含水率与定型时间决定回弹程度。"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "来源未说明该词是否为本厂自用术语，抑或行业通称。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "event",
+      "sub_type": "fair",
+      "role": "context",
+      "id": "event-example-industrial-fair-1867",
+      "title": "示例城工业博览会",
+      "description": "1867 年在示例城北郊展馆举办的工业博览会。本卡只覆盖举办、参展与获奖三项。",
+      "fields": [
+        {
+          "key": "event_type",
+          "value": "博览会",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "示例城工业博览会在北郊展馆举办"
+            }
+          ]
+        },
+        {
+          "key": "date_range",
+          "value": "1867 年",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "1867 年，示例城工业博览会在北郊展馆举办"
+            }
+          ]
+        },
+        {
+          "key": "location",
+          "value": "示例城北郊展馆",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "在北郊展馆举办"
+            }
+          ]
+        },
+        {
+          "key": "process",
+          "value": "1867 年举办；14 号椅参展并获铜奖",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "1867 年，示例城工业博览会在北郊展馆举办"
+            },
+            {
+              "block": "S0009",
+              "quote": "14 号椅在博览会上展出并获得铜奖"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "铜奖（授予 14 号椅）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "14 号椅在博览会上展出并获得铜奖"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡不含组织方、规模与展期细节",
+          "state": "inferred",
+          "basis": "来源只记举办、地点、参展与获奖，未涉及主办与规模",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "1867 年，示例城工业博览会在北郊展馆举办"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "铜奖的评审范围与参评类别，来源未说明。"
+    }
+  ],
+  "mentions": [
+    {
+      "surface": "路过的诗人",
+      "block": "S0010",
+      "reason": "a1 为假：来源只说其在游记中提到会场人多，无实质陈述，不建卡"
+    },
+    {
+      "surface": "示例折叠凳（引文造假测试）",
+      "block": "",
+      "reason": "引文无法在原文中落实，按返工规则降级为 mention，不建卡"
+    },
+    {
+      "surface": "示例贸易公司（数字造假测试）",
+      "block": "",
+      "reason": "引文无法在原文中落实，按返工规则降级为 mention，不建卡"
+    },
+    {
+      "surface": "示例城工业博览会（字段越界测试）",
+      "block": "",
+      "reason": "引文无法在原文中落实，按返工规则降级为 mention，不建卡"
+    }
+  ]
+}

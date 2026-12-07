@@ -1,0 +1,908 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ukiyoe-division-ch15",
+   "title": "浮世绘的三段分工",
+   "description": "在江户时代，木版画是记录日常生活的主要视觉手段，画家描绘艺伎、演员与山川风貌，作品被称作\"浮世绘\"；通常画家制作画稿，刻工将其转至木板之上，印刷工再做出色彩丰富的版画。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "浮世绘由画家、刻工、印刷工三段分工完成，画稿并不等于成品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "通常，画家们制作画稿，刻工们会将其转至木板之上，而后印刷工们会做出色彩丰富的版画"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "木版画是江户时代记录日常生活的主要视觉手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "在江户时代，木版画是记录日常生活的主要视觉手段"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "画家描绘艺伎、演员与山川风貌，作品被称作\"浮世绘\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "画家们描绘着那个时代的艺伎、演员和山川风貌"
+      },
+      {
+       "block": "S0105",
+       "quote": "那些版画被称作“浮世绘”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记生产分工，不评价各画家的个人风格",
+     "state": "inferred",
+     "basis": "来源只作工序交代",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "刻工们会将其转至木板之上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把画稿与成品分开，是理解浮世绘的关键：署名的是画家，决定最终色彩与质感的是刻工与印刷工。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ukiyoe-western-influence-ch15",
+   "title": "浮世绘的形式特征及其对西方艺术的影响",
+   "description": "浮世绘后来对西方艺术家产生很大影响，其特性有四：非对称构图；主体形象周围有充足留白；以坚实的黑色轮廓线勾勒形体；不同木版印出的平面化色彩结合在画面之上。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "浮世绘以非对称、留白、黑轮廓与平面色四项特征影响了西方艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "这种风格后来对西方艺术家产生了很大的影响"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "四项特性：非对称构图、充足留白、坚实黑轮廓、平面化色彩叠加",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "非对称构图，主体形象周围有充足的留白，坚实的黑色轮廓线勾勒形体，不同的木版印出的平面化色彩结合在画面之上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形式特征与影响方向，不评价具体西方画家",
+     "state": "inferred",
+     "basis": "来源只作特征概括",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "这种风格后来对西方艺术家产生了很大的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这四项特征正是后来欧洲海报与装饰艺术借用的形式语汇。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-kawaraban-ch15",
+   "title": "瓦版画与早期新闻印刷",
+   "description": "佩里访问之后，画家们做出名为瓦版画（kawaraban）的宽幅印刷品，以某种喜剧性的方式描绘有新闻价值的事件；日本在明治时代初期才有现代报刊，读卖瓦版实为其前身。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "瓦版画以喜剧方式报道新闻，是明治现代报刊的前身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "画家们做出了名为瓦版画（kawaraban）的宽幅印刷品，以某种喜剧性的方式描绘有新闻价值的事件"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "日本在明治时代初期才有现代报刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "日本在明治时代初期有了现代报刊"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "读卖瓦版是现代报刊的前身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "日本在明治时代初期有了现代报刊，读卖瓦版实为其"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记瓦版画与报刊的接续关系，不记其发行量",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "以某种喜剧性的方式描绘有新闻价值的事件"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-yokohama-prints-ch15",
+   "title": "横滨的西方人题材版画（1860—1861）",
+   "description": "在外国人都要光顾的重要港口城市横滨，1860至1861年间大约发行了800幅描绘西方人的版画；画家们还制作了横滨和其他城市的木版地图。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "版画的集中出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "1860年和1861年期间大约发行了800幅描绘西方人的版画"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1860—1861年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "1860年和1861年期间大约发行了800幅描绘西方人的版画"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "横滨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "在许多外国人都要光顾的重要港口城市横滨"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以西方人为题材成批出版；同时制作横滨等城市的木版地图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "画家们还制作了横滨和其他城市的木版地图"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "约800幅描绘西方人的版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "大约发行了800幅描绘西方人的版画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记数量与题材，不记各画作者",
+     "state": "inferred",
+     "basis": "来源只作数量交代",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "大约发行了800幅描绘西方人的版画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "八百幅是一个可观的数字：它说明\"看西方人\"本身已构成一个出版门类。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-hashimoto-sadahide-ch15",
+   "title": "桥本桢彦（Hashimoto Sadahide）",
+   "description": "日本木版画家，1807—1878年；用详细的鸟瞰全景记录横滨的发展，其画有时长达6英尺。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hashimoto Sadahide",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "画家桥本桢彦（Hashimoto Sadahide, 1807—1878年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1807—1878年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "桥本桢彦（Hashimoto Sadahide, 1807—1878年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "木版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "画家桥本桢彦（Hashimoto Sadahide, 1807—1878年）用详细的鸟瞰全景记录了横滨的发展"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "横滨的鸟瞰全景版画，有的长达6英尺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "他的画有时长达6英尺"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其横滨全景版画，不记其其他题材",
+     "state": "inferred",
+     "basis": "来源只作一项业绩交代",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "用详细的鸟瞰全景记录了横滨的发展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-yoshikazu-sewing-ch15",
+   "title": "歌川芳虎《西人制衣图》（Foreigner Making Clothes）",
+   "description": "活跃于横滨的木版画家歌川芳虎所作版画：一位西方妇女坐在缝纫机旁，一位或许是她丈夫的男子带着两个孩子坐在后面，背景中另一名女子在熨衣服；据艺术史家佩卡里克，此图实为美国《弗兰克·莱斯利新闻画报》上两幅插图的拼合。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Foreigner Making Clothes（《西人制衣图》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "他的《西人制衣图》（Foreigner Making Clothes）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "木版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "活跃于横滨地区的木版画家歌川芳虎（Utagawa Yoshikazu，生卒年不详）专门画这类题材的作品"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "歌川芳虎（Utagawa Yoshikazu）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "活跃于横滨地区的木版画家歌川芳虎（Utagawa Yoshikazu，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "画面为西方家庭日常：妇女踏缝纫机、男子与孩子同坐、背景女子熨衣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "一位西方妇女坐在缝纫机旁，而一位或许是她丈夫的男子带着他们的两个孩子坐在后面"
+      },
+      {
+       "block": "S0109",
+       "quote": "背景中还有另一名女子在熨衣服"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "木版彩印",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "木版画家歌川芳虎"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "图像实为《弗兰克·莱斯利新闻画报》两幅插图的拼合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "这种版画实则是美国刊物《弗兰克·莱斯利新闻画报》（Frank Leslie's Illustrated Newspaper）上面两幅插图的拼合"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记纸张与颜料",
+     "state": "not_found",
+     "scope": "来源只记画面与图像来源，未记材料",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "他的《西人制衣图》（Foreigner Making Clothes）"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "向日本人介绍西方服饰、家庭分工与新技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "作为一种教育类图像，这幅版画向日本人展现了西方社会的许多东西"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条描述的是这幅版画的设计，不指某一件存世印张",
+     "state": "inferred",
+     "basis": "来源只给图像描述",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "他的《西人制衣图》（Foreigner Making Clothes）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其图像构成与来源，不判定其在日本的流通量",
+     "state": "inferred",
+     "basis": "来源只作图像说明",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "专门画这类题材的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一幅日本版画由两幅美国插图拼成：这既是图像的进口，也是\"西方\"被二次编排的过程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-print-educational-image-ch15",
+   "title": "版画作为西方生活的教育图像",
+   "description": "这类版画向日本人展现了西方社会的许多东西：人物身着西式服饰（女人穿拖地长裙，男人打领结、穿马甲、长裤与皮鞋）；呈现妇女工作而男人与孩子玩耍，且父亲与小女孩其乐融融而非板起面孔；描绘新近发明的缝纫机与蒸汽熨斗；以古典圆柱与山墙体现西方住宅特征。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "版画同时传递服饰、性别分工、新技术与建筑四类西方信息",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "作为一种教育类图像，这幅版画向日本人展现了西方社会的许多东西"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "服饰：女人拖地长裙，男人打领结、穿马甲、长裤与皮鞋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "女人穿着拖地长裙，男人打着领结，穿着马甲、长裤和皮鞋"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "新技术：新近发明的缝纫机与蒸汽熨斗；建筑：古典圆柱与山墙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "它还描绘了西方的新技术——新近发明出来的缝纫机和蒸汽熨斗"
+      },
+      {
+       "block": "S0110",
+       "quote": "它用古典的圆柱和山墙体现出西方住宅的特征"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "对多数日本人而言，西方人的形象与服饰仍属异域，属于上层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "对于大多数日本人而言， 西方人的形象和他们的服饰仍然属于异域，属于上层"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记版画所传递的信息类别，不评价其准确性",
+     "state": "inferred",
+     "basis": "来源只作内容分析",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "作为一种教育类图像"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"父亲与孩子其乐融融\"被特意点出，说明图像传播的不只是器物，还有家庭关系的样式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-seiyojijo-ch15",
+   "title": "《西洋事情》（Seiyojijo）",
+   "description": "福泽谕吉的第一本书，1866年出版且销售量巨大，使他成为西方文化的权威。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Seiyojijo（《西洋事情》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1866年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "福泽谕吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "福泽的第一本书《西洋事情》（Seiyojijo）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "木版画插图，描绘西方服饰与器物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他的好几本书都有木版画插图"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "销售量巨大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "在1866年销售量巨大"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其刊行与影响，不记其内容目录",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "并使他成为西方文化的权威"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "畅销书把\"西方\"变成可购买的知识，这是日本设计启蒙的商业前提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-seiyoshokuju-ch15",
+   "title": "《西洋衣食住》（Seiyoshokuju）",
+   "description": "福泽谕吉的第二本书，于《西洋事情》次年出版，恰逢明治复辟开始；向读者展示西洋风俗中如何吃饭、穿衣乃至如厕，含内衣、长裤、长袜、外罩与高顶礼帽，餐具与一系列西洋用具（从酒器到牙刷），并有家具的木版图样：梳妆台、椅子与床。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Seiyoshokuju（《西洋衣食住》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他的第二本书《西洋衣食住》（Seiyoshokuju）于次年出版"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他的第二本书《西洋衣食住》（Seiyoshokuju）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "《西洋事情》次年出版，恰逢明治复辟开始",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "于次年出版，恰逢明治复辟的开始"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "福泽谕吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "他的第二本书《西洋衣食住》（Seiyoshokuju）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "西洋风俗中的吃饭、穿衣乃至如厕；内衣、长裤、长袜、外罩、高顶礼帽；餐具与从酒器到牙刷的用具；家具图样（梳妆台、椅子、床）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "这本书向读者们展示了在西洋风俗中人们是如何吃饭、穿衣的，甚至还有如何上厕所"
+      },
+      {
+       "block": "S0111",
+       "quote": "它还展示了家具的木版图样，包括梳妆台、椅子"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "木版图样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "它还展示了家具的木版图样"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "想接纳西洋风俗的精英；儿童亦经粗劣的黑白木刻英语课本接触其内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "以这类书籍为依据，接纳西洋风俗的精英们可以到当地的裁缝那里，让人给他们做西式服装"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其内容与读者，不记其版次与印数",
+     "state": "inferred",
+     "basis": "来源只作内容说明",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "这本书向读者们展示了在西洋风俗中人们是如何吃饭、穿衣的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"椅子\"被特别提到——此前日本人在家里一直用不惯椅子，家具图样因此是生活方式的移植。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-western-furniture-market-ch15",
+   "title": "西式家具的有限进口市场",
+   "description": "以西式图说书籍为依据，接纳西洋风俗的精英可以找本地裁缝做西式服装；这些人形成了有限的、然而热情的西式家具及其他产品的进口市场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "图说书籍催生了一个狭小但热情的西式家具进口市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "这些人形成了有限的，然而又是热情的西式家具及其他产品的进口市场"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "精英据书籍找本地裁缝制作西式服装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "接纳西洋风俗的精英们可以到当地的裁缝那里，让人给他们做西式服装"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记市场的规模与性质，不记进口额",
+     "state": "inferred",
+     "basis": "来源只作定性描述",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "有限的，然而又是热情的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"有限而热情\"是后发地区消费市场的典型状态：人数少，但示范效应强。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-prints-and-modernization-ch15",
+   "title": "大众木版画对日本现代化的作用",
+   "description": "据艺术史家佩卡里克，大众性木版画对日本现代化起了重要作用：不仅描绘西方风俗、货品与人的行为，还为明治时代后对西方更广泛的接纳作了准备；在与中国和俄国的战争中，描绘日本胜利的木版画助长了爱国主义与扩军备战；此后的木版画已与前工业时代的江户版画大相径庭。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "木版画既传播西方风俗，也在战争中充当动员工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "大众性木版画对于日本的现代化起到了重要的作用"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "艺术史家朱莉娅·米奇·佩卡里克（Julia Meech-Pekarik）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "艺术史家朱莉娅·米奇·佩卡里克（Julia Meech-Pekarik）指出"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "描绘西方风俗、货品与人的行为，为更广泛的接纳作准备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "它们不仅描绘了西方的风俗、货品以及人的行为，而且还为明治时代后对于西方更广泛的接纳做好了准备"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "战争题材版画助长爱国主义与扩军备战；此后版画与江户时代大相径庭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "描绘日本胜利的木版画助长了爱国主义和扩军备战"
+      },
+      {
+       "block": "S0112",
+       "quote": "之后的木版画已与前工业时代的江户时代的版画大相径庭"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条转引佩卡里克的判断，不另作评价",
+     "state": "inferred",
+     "basis": "来源转述他人研究结论",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "大众性木版画对于日本的现代化起到了重要的作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一媒介先传播西方生活、后动员战争，说明大众图像的政治可塑性。",
+   "questions": ""
+  }
+ ]
+}

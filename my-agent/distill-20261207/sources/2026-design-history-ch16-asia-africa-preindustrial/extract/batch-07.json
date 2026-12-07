@@ -1,0 +1,1381 @@
+{
+ "doc_id": "2026-design-history-ch16-asia-africa-preindustrial",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-siam-sovereignty-ch16",
+   "title": "暹罗\"未被殖民\"的代价",
+   "description": "暹罗是东南亚唯一未被欧洲人殖民统治的国家，但接受西方列强建立贸易关系的需求与遵守其他外交协定，仍在某种程度上使其丧失部分主权；直至1939年才成为泰国。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "暹罗是东南亚唯一没有被欧洲人殖民统治的国家，但接受西方列强的贸易关系与外交协定确实会在某种程度上使其丧失部分主权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "它是东南亚唯一没有被欧洲人殖民统治的国家"
+      },
+      {
+       "block": "S0119",
+       "quote": "确实会在某种程度上使暹罗丧失部分主权"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "\"暹罗\"改称\"泰国\"（1939年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "直至 1939 年，暹罗才成为泰国"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "暹罗的独立不是免除压力，而是以条约换空间：贸易关系与外交协定本身即主权让渡的形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "尽管接受西方列强建立贸易关系的需求以及遵守其他外交协定"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "\"未被殖民\"与\"完全主权\"在本章中被明确区分，前者是法律形式，后者是实际能力",
+     "state": "inferred",
+     "basis": "由\"唯一未被殖民\"与\"丧失部分主权\"两句并置推得，作者未使用\"形式/实质\"这组词",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "确实会在某种程度上使暹罗丧失部分主权"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体条约名称与让渡的权利内容",
+     "state": "inferred",
+     "basis": "条约名称与权利清单本章无据",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "遵守其他外交协定"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一条是本章最重要的一处概念校正：非殖民地不等于自主，条约体系同样能完成主权削减。",
+   "questions": "暹罗的\"部分主权\"具体表现在关税、司法还是租界？本章未列。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-bangkok-chinese-settlement-ch16",
+   "title": "华人定居与曼谷的都市成长",
+   "description": "暹罗统治者与中国建立贸易关系并鼓励中国商人与手工艺人定居；至19世纪中叶，曼谷由一个小村庄发展为拥有40多万人口的繁荣都市。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "移民定居与都市成长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "暹罗的统治者与中国建立了贸易关系，并且鼓励中国的商人和手工艺人定居在此"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "至19世纪中叶（曼谷已成40多万人口都市）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "至19世纪中叶，暹罗首都曼谷由一个小村庄发展成一个拥有40多万人口的繁荣都市"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "曼谷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "暹罗首都曼谷由一个小村庄发展成一个拥有40多万人口的繁荣都市"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "中国商人与手工艺人；暹罗统治者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "鼓励中国的商人和手工艺人定居在此"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "大量华人定居，其商业与贸易活动促进当地经济，并助曼谷成为商业贸易中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他们的商业和贸易活动极大地促进了当地经济"
+      },
+      {
+       "block": "S0120",
+       "quote": "并助其成为商业贸易中心"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "曼谷从小村庄成长为40多万人口的都市",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "由一个小村庄发展成一个拥有40多万人口的繁荣都市"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记华人人口比例、行业分布与迁出地",
+     "state": "inferred",
+     "basis": "人口比例与行业分布本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "许多中国人在此定居"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "都市化在此由移民的手艺与商路推动，而非殖民政府规划——这是暹罗与周边殖民城市的差别。",
+   "questions": "华人手工艺人带来了哪些具体技艺？本章只记\"商业和贸易活动\"，未及工艺门类。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-siam-export-economy-ch16",
+   "title": "暹罗的对内贸易与出口型经济",
+   "description": "暹罗对内贸易非常活跃，但并不面向外部市场生产商品；它出口大米等经济作物，这些作物的市场成功促成了运输用运河系统与复杂贸易网络的建成。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "暹罗对内贸易非常活跃，但并不面向外部市场生产商品；它出口大米等经济作物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "尽管对内贸易非常活跃，但暹罗并不面向外部市场生产商品"
+      },
+      {
+       "block": "S0120",
+       "quote": "相反，暹罗出口如大米等经济作物"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "经济作物的市场成功促成了以运输为目的的运河系统以及复杂的贸易网络",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "这些经济作物的市场成功促成了以运输为目的的运河系统以及复杂的贸易网络的建成"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "曼谷因华人商业活动而成为商业贸易中心，为内贸提供集散条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "并助其成为商业贸易中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出口量、关税与运河里程",
+     "state": "inferred",
+     "basis": "出口数据与运河里程本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "暹罗并不面向外部市场生产商品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与印度、印度支那\"为出口而加工\"的结构不同，暹罗的出口停留在农产品，工业品不进入这一循环。",
+   "questions": "没有殖民地行政的强制，为何仍未发展制造业？这一问本章留白。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-thai-grammar-ch16",
+   "title": "《泰式语法》",
+   "description": "1828年由英国人詹姆士·娄发行的第一本以暹罗字母表出版的书，实际在印度加尔各答的浸会出版社出品，使用1816年在缅甸用过的一种字体印刷。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "A Grammar of the Thai（《泰式语法》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "《泰式语法》（A Grammar of the Thai）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "语法书（书籍）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "第一本以暹罗字母表出版的书"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1828年发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "是1828年由英国人詹姆士·娄（James Low）发行的"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "印度加尔各答（实际出品地）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "这本书实际上是在印度加尔各答的浸会出版社出品的"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "加尔各答浸会出版社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "在印度加尔各答的浸会出版社出品的"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "詹姆士·娄（James Low）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "由英国人詹姆士·娄（James Low）发行"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以暹罗字母表排印；所用字体为1816年在缅甸使用过的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "使用一种1816年在缅甸使用过的字体印刷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记印数、页数与编纂过程",
+     "state": "inferred",
+     "basis": "印数与页数本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "第一本以暹罗字母表出版的书"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一本暹罗字母的书不是在暹罗印的：字体从缅甸来，印厂在加尔各答，作者是英国人。",
+   "questions": "这种\"字体先行、印刷后至\"的次序，与印度孟加拉语铅字的形成过程正好相反。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-low-james-ch16",
+   "title": "詹姆士·娄",
+   "description": "英国学者，1828年发行第一本以暹罗字母表出版的书《泰式语法》，该书实际在加尔各答浸会出版社印成。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James Low（詹姆士·娄）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "詹姆士·娄（James Low）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国学者、语法书编纂者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "由英国人詹姆士·娄（James Low）发行的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《泰式语法》（1828）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "《泰式语法》（A Grammar of the Thai）是1828年由英国人詹姆士·娄（James Low）发行的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年、在东南亚的任职与语言学研究",
+     "state": "not_found",
+     "scope": "生卒年与任职本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "由英国人詹姆士·娄（James Low）发行的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的语法书是暹罗印刷史的开端，却由外国人在外国印成——殖民地知识生产的地理分布由此可见。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-bradley-dan-beach-ch16",
+   "title": "丹·比奇·布莱德利",
+   "description": "1804—1873年的美国公理会传教士，1835年把加尔各答出版社与暹罗字体带回暹罗，是把暹罗字母印刷技术引入该国的第一人，并建立出版企业，出版暹罗第一份周报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dr. Dan Beach Bradley（丹·比奇·布莱德利）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1804—1873年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "美国公理会传教士、出版经营者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "由名为丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）的传教士代表公理会"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "美国公理会差会（ABCFM）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "美国公理会差会（ABCFM）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1835年把出版社与暹罗字体带回暹罗；建立出版企业；出版暹罗第一份周报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "于1835年带回暹罗"
+      },
+      {
+       "block": "S0121",
+       "quote": "布莱德利建立了一个充满活力的出版企业"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被视为将使用暹罗字母表印刷出版的技术引入暹罗的第一人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "作为将使用暹罗字母表印刷出版的技术引入暹罗的第一人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其出版事业与引入技术的地位，未记其传教站与医学工作",
+     "state": "inferred",
+     "basis": "传教与医疗活动本章未记",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "作为将使用暹罗字母表印刷出版的技术引入暹罗的第一人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他一人兼传教士、印厂主与报刊创办者三职，正是\"印刷术入场\"在东南亚的具体路径。",
+   "questions": "他的印刷厂与暹罗王室出版社是竞争还是互补？本章未言。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-abcfm-siam-press-ch16",
+   "title": "美国公理会差会（ABCFM）在暹罗的出版社",
+   "description": "购得原属加尔各答的出版社与暹罗字体，1835年由传教士布莱德利带回暹罗，成为暹罗以本地字母印刷的起点。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "美国公理会差会（American Board of Commissioners for Foreign Missions, ABCFM）出版社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "美国公理会差会（ABCFM）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "差会（传教机构）所有",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "加尔各答出版社和暹罗字体随后被卖给美国公理会差会（ABCFM）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1835年设备运抵暹罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "于1835年带回暹罗"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "丹·比奇·布莱德利代表公理会经办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "由名为丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）的传教士代表公理会于1835年带回暹罗"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "原加尔各答出版社的设备与暹罗字母活字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "加尔各答出版社和暹罗字体随后被卖给美国公理会差会（ABCFM）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记差会在暹罗的机构名称、规模与存续",
+     "state": "inferred",
+     "basis": "机构名称与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "美国公理会差会（ABCFM）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "暹罗的印刷起点是一次设备转手：印厂从加尔各答被整体买下、搬走、再落地。",
+   "questions": "传教差会为何成为多国印刷业的最早投资者？本章在印度、暹罗两处给出同一答案。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-bangkok-recorder-ch16",
+   "title": "《曼谷记录者》",
+   "description": "1844年创办的双周刊，取代此前只发行一年的周报，1845年开始刊登广告。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Bangkok Recorder（《曼谷记录者》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "《曼谷记录者》（Bangkok Recorder）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "双周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "后来被双周刊《曼谷记录者》（Bangkok Recorder）替代"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1844年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "该刊物创办于1844年"
+      }
+     ]
+    },
+    {
+     "key": "frequency",
+     "value": "双周刊；1845年开始刊登广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "1845年开始刊登广告"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "取代布莱德利所办、仅持续一年的暹罗第一份周报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "周报持续发行一年，后来被双周刊《曼谷记录者》（Bangkok Recorder）替代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记编者、语言与发行量",
+     "state": "inferred",
+     "basis": "编者和发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "《曼谷记录者》（Bangkok Recorder）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "刊物的寿命从\"一年\"到\"双周持续\"，广告的出现说明暹罗的印刷媒介已进入商业循环。",
+   "questions": "广告主是谁？本章未记，但这是判断本地市场形成的关键。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-mongkut-ch16",
+   "title": "蒙固王（拉玛四世）",
+   "description": "1851至1868年统治暹罗的国王，对西方观念与现代化有特别兴趣；即位前曾为僧侣并为修道院组织平版印刷出版社，登基后在大皇宫设皇室出版社，1858年起出版《皇家公报》，并下令印暹罗第一版纸币。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "King Mongkut（蒙固王，拉玛四世）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "国王拉玛四世，也被称为蒙固王（King Mongkut）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "在位1851—1868年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "自1851年至1868年间统治暹罗"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "暹罗国王；即位前为僧侣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "登上王位前，他曾是一名僧侣"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为修道院组织平版印刷出版社；建皇室出版社；1858年起出版《皇家公报》；下令印第一版纸币",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "为暹罗修道院组织了一个平版印刷出版社"
+      },
+      {
+       "block": "S0122",
+       "quote": "并且于1858年开始出版《皇家公报》（Royal Gazette）"
+      },
+      {
+       "block": "S0122",
+       "quote": "他还下令印刷暹罗第一版纸币"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "对西方的观念和现代化表现出特有的兴趣，任内鼓励书籍与官方文件的出版发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "对西方的观念和现代化表现出特有的兴趣"
+      },
+      {
+       "block": "S0122",
+       "quote": "他鼓励很多书籍和官方文件的出版发行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其印刷举措，未记其外交条约与改革全貌",
+     "state": "inferred",
+     "basis": "外交与行政改革本章未记",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "对西方的观念和现代化表现出特有的兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一位国王先办僧院印厂、再办皇室印厂、再印纸币：印刷术在暹罗自上而下被采纳，与印度自下而上的传教路径不同。",
+   "questions": "\"第一版纸币\"意味着国家信用开始依赖印刷，这是设计史上极重要的一步，本章只留一句。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-royal-gazette-ch16",
+   "title": "《皇家公报》",
+   "description": "1858年由暹罗皇室出版社开始出版的官方刊物，向大众发布官方新闻。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Royal Gazette（《皇家公报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "《皇家公报》（Royal Gazette）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "官方公报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "向大众发布官方新闻"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1858年开始出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "并且于1858年开始出版《皇家公报》（Royal Gazette）"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "大皇宫内的皇室出版社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "他在大皇宫建立了一个皇室出版社"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "面向大众发布官方新闻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "向大众发布官方新闻"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记刊期、印量与内容范围",
+     "state": "inferred",
+     "basis": "刊期与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "《皇家公报》（Royal Gazette）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "官方信息的印刷化是主权的一部分：能自己印公报的政府，才不必依赖外国报刊发言。",
+   "questions": "公报与此前传教士办的报刊在语言与读者上如何分工？本章未记。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-thai-book-design-ch16",
+   "title": "19世纪暹罗书籍的版面与装帧特征",
+   "description": "布莱德利掌握多种罗马印刷体并与暹罗字母结合，配以精选木雕画；但19世纪晚期暹罗书籍在排版上并无创新：扉页简单、文本以中心纵轴对齐、左右均衡；官方文件多盖国玺或纹章徽记，封面字母与图像用金箔印上。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "回顾19世纪晚期不同暹罗书籍的设计，排版上并未有所创新：扉页通常很简单，文本以中心纵轴对齐，左右均衡排列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "通过回顾19世纪晚期不同暹罗书籍的设计，人们会发现在排版上并未有所创新"
+      },
+      {
+       "block": "S0122",
+       "quote": "扉页通常很简单，文本以中心纵轴对齐，左右均衡排列"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "布莱德利已掌握大量罗马印刷体，从最简单到最具装饰性，并把它们与更直接易懂的暹罗字母相结合，还应用精心挑选的木雕画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "各异的文字设计表现出布莱德利已掌握了大量的罗马印刷体"
+      },
+      {
+       "block": "S0122",
+       "quote": "同时，把它们与更直接易懂的暹罗字母相结合"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "官方文件通常盖有国玺或带纹章徽章，多由木雕或金属雕刻印刷；很多书封面上的字母与图像由金箔印上；受限的暹罗字体之外，手绘字母出现在封面与扉页",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "数量庞大的官方文件，通常盖有国玺或带有纹章的徽章"
+      },
+      {
+       "block": "S0122",
+       "quote": "很多书的封面上的字母和图像是由金箔印上的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "至19世纪末教育系统扩张推动教材大量印刷；朱拉隆功时期封面朴实无华、插画多为黑白木版；1907年出现早期漫画，亦用木版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "至19世纪末期，暹罗教育系统的扩张推动教材的大量印刷"
+      },
+      {
+       "block": "S0122",
+       "quote": "一种出现于1907年的早期漫画，也是采用木版印刷术印制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章以\"无创新\"作判断，未给书籍样本量与比较对象",
+     "state": "inferred",
+     "basis": "未说明抽样范围与比较基准",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "人们会发现在排版上并未有所创新"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"排版无创新\"是一个否定性判断，却精确描述了殖民地印刷业的常态：技术进来了，版式没跟着变。",
+   "questions": "金箔封面、手绘字母与木版插画并存，说明\"传统\"工艺并未被印刷取代，而是被其吸收。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-buddhist-lithograph-ch16",
+   "title": "佛像彩色平版印刷画",
+   "description": "19世纪90年代在暹罗广泛流通的佛教图像印刷品：早期由暹罗艺术家绘制后在海外印刷，风格从复杂的佛、菩萨与弟子图示到更现实主义的肖像。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "佛像彩色平版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "描绘佛像的彩色平版印刷画在19世纪90年代广泛流通"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "为佛教这一官方宗教提供可流通的礼拜图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "佛教是暹罗的官方宗教"
+      }
+     ]
+    },
+    {
+     "key": "period_developed",
+     "value": "19世纪90年代广泛流通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "在19世纪90年代广泛流通"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "暹罗艺术家绘制的原稿；石版与彩色油墨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "一些早期的佛像是由暹罗艺术家绘出，然后在海外印刷"
+      }
+     ]
+    },
+    {
+     "key": "division_of_labour",
+     "value": "绘制在暹罗，印刷在海外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "然后在海外印刷"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "先由暹罗艺术家绘制图像，再送海外以平版印刷复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "一些早期的佛像是由暹罗艺术家绘出，然后在海外印刷"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "风格各异的彩色佛像印刷画：既有复杂的佛、菩萨与开示追随者的图示，也有更现实主义的肖像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "有复杂的对佛祖、菩萨及开示的追随者的图示描绘，也有更加现实主义的肖像画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记承印地、印量与流通渠道",
+     "state": "inferred",
+     "basis": "承印地与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "然后在海外印刷"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"绘制在本土、印刷在海外\"这一分工，说明印刷能力仍是暹罗的短板，而图像生产能力已在本地。",
+   "questions": "这类图像的大量流通是否改变了信众的礼拜方式？本章未论。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-poulain-siam-card-ch16",
+   "title": "普兰巧克力公司的暹罗交易卡",
+   "description": "法国普兰巧克力公司（Chocolat Poulain）生产的彩色平版印刷交易卡，用于在暹罗推销产品；与多数以异域刻板方式描绘暹罗人的卡片不同，它把公司产品与朱拉隆功国王及其家人联系在一起。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "商品交易卡（彩色平版印刷）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "外国制造商也会生产彩色的平版印刷交易卡以期在暹罗推销他们的产品"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "法国普兰巧克力公司（Chocolat Poulain）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "即法国的普兰巧克力公司（Chocolat Poulain）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "约1868年（本章图注所记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "图 16.12: 以朱拉隆功国王为主题的巧克力广告，约 1868 年。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纸与彩色石版印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "外国制造商也会生产彩色的平版印刷交易卡"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "不采用异域刻板形象，而把公司产品与朱拉隆功国王及家人联系在一起，被视为更尊重暹罗文化的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "采用了一种更尊重暹罗文化的方式"
+      },
+      {
+       "block": "S0123",
+       "quote": "它将公司产品与朱拉隆功国王及他的家人联系在一起"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "卡面印有\"ROYAUME DE SIAM\"\"La famille royale de Siam\"等法文字样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "ROYAUME DE SIAM"
+      },
+      {
+       "block": "S0127",
+       "quote": "La famille royale de Siam"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "在暹罗推销巧克力产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "以期在暹罗推销他们的产品"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章图16.12为其图版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "图 16.12: 以朱拉隆功国王为主题的巧克力广告，约 1868 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章所据为图16.12，版权为 Look and Learn，原件收藏地未记",
+     "state": "inferred",
+     "basis": "原件收藏地与卡片尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "版权信息：Look and Learn"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记卡片套数、发行方式与在暹罗的实际流通量",
+     "state": "inferred",
+     "basis": "套数与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "以期在暹罗推销他们的产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张法国巧克力卡片以暹罗王室为主题：广告把当地权力当作可信度的担保，而不是嘲笑的对象。",
+   "questions": "图注标\"约1868年\"，而朱拉隆功在位始于1868年，年代是否为此卡的实际发行期？存疑。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-siamese-stereotype-cards-ch16",
+   "title": "交易卡对暹罗人的两种处理",
+   "description": "大部分在暹罗推销商品的彩色交易卡把暹罗人以最异域、最刻板的方式描绘；至少有一家公司（普兰巧克力）采用更尊重暹罗文化的方式，把产品与王室联系起来。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "大部分这样的卡片都将暹罗人以最异域和最刻板的方式来描绘，但至少有一家公司采用了更尊重暹罗文化的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "尽管大部分这样的卡片都将暹罗人以最异域和最刻板的方式来描绘"
+      },
+      {
+       "block": "S0123",
+       "quote": "但是至少有一个公司"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "在暹罗销售商品的外国制造商；普兰巧克力公司为例外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "外国制造商也会生产彩色的平版印刷交易卡"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "普兰的做法是把公司产品与朱拉隆功国王及家人联系在一起，借王室形象取得正当性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "它将公司产品与朱拉隆功国王及他的家人联系在一起"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "所谓\"尊重\"仍是广告策略：以王室替代刻板形象，改变的是取悦对象，不是图像的政治功能",
+     "state": "inferred",
+     "basis": "由\"推销产品\"的目的与\"尊重文化\"的手法并置推得，作者只说\"更尊重\"，未作此评",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "采用了一种更尊重暹罗文化的方式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只举一正一反两类例子，未作卡片样本统计",
+     "state": "inferred",
+     "basis": "无卡片样本量与制造商名单",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "大部分这样的卡片都将暹罗人以最异域和最刻板的方式来描绘"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一市场上并存两种殖民图像策略：丑化与尊崇，后者往往出现在王室形象可被借用之时。",
+   "questions": "这套\"尊重\"是否也出现在英法在印度、非洲的广告中？本章未作跨地区比较。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-chulalongkorn-ch16",
+   "title": "朱拉隆功国王",
+   "description": "暹罗国王，蒙固王之子与继承者；其统治期间布莱德利的出版业务持续兴盛，书籍封面设计朴实无华、插画多为黑白木版，教育系统扩张推动教材大量印刷。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Chulalongkorn（朱拉隆功）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "在朱拉隆功国王（Chulalongkom）统治期间"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "暹罗国王",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "朱拉隆功国王（Chulalongkom）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "其统治期间书籍封面朴实无华、插画多为黑白木版；教育扩张推动教材大量印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "封面通常设计得朴实无华，而插画通常是黑白的，采用木版印刷"
+      },
+      {
+       "block": "S0122",
+       "quote": "至19世纪末期，暹罗教育系统的扩张推动教材的大量印刷"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其形象被用于外国商品的广告交易卡（普兰巧克力）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "它将公司产品与朱拉隆功国王及他的家人联系在一起"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在位起讫年，仅记其为蒙固的继承者与儿子",
+     "state": "not_found",
+     "scope": "在位年代本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "在蒙固和他的继承者及儿子的统治期间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的形象同时出现在国家印刷品与法国商品卡上，说明王室成为暹罗对外形象的核心符号。",
+   "questions": "章节其他部分未展开其改革，本章对他的记述集中在印刷与图像。"
+  }
+ ]
+}

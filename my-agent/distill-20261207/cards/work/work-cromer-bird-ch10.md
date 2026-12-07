@@ -1,0 +1,57 @@
+---
+id: work-cromer-bird-ch10
+title: "“克罗莫的鸟”印花棉布"
+type: work
+sub_type: textile
+role: context
+sources:
+  - doc_id: 2026-design-history-ch10-arts-and-crafts
+    citation: "维克多·马格林. 《世界设计史》第 1 卷：史前时代至一战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 第 10 章."
+    location: "块 S0064–S0070（第 136–150 行）"
+    original_quote: "“克罗莫的鸟”（Cromer Bird）印花棉布设计"
+evidence_status: source_backed
+confidence: low
+created: "2026-12-04"
+updated: "2026-12-04"
+---
+
+## 描述
+
+马克穆多设计，在清淡花卉背景上印有花卉和鸟的花纹。本卡只记来源所述。
+
+## 核心内容
+
+| 字段 | 值 | 值状态 | 证据 |
+|---|---|---|---|
+| `title_original` | Cromer Bird | stated | [S0070]「“克罗莫的鸟”（Cromer Bird）」 |
+| `object_type` | 印花棉布 | stated | [S0070]「“克罗莫的鸟”（Cromer Bird）印花棉布设计」 |
+| `designers` | 阿瑟·赫吉特·马克穆多 | stated | [S0070]「马克穆多在其1883年的雕花椅的花型剪影上重复了他在《雷恩市教堂》中所用的旋转线条」 |
+| `materials` | 来源未给材料 | not_found | scope: 来源本段未记材料 |
+| `markings` | 在清淡的花卉背景上印有花卉和鸟的花纹 | stated | [S0070]「在清淡的花卉背景上印有花卉和鸟的花纹。」 |
+| `instance_boundary` | 本卡指该图案设计，不推及马克穆多其他织物 | inferred | basis: 来源指单款；[S0070]「印花棉布设计」 |
+| `research_boundary` | 本卡只记纹样，不记印制厂商 | inferred | basis: 来源另述通用外包；[S0064]「纺织品是辛普森－古德里公司」 |
+
+## 外部补足
+
+本批次无外部补足：卡内一切陈述均来自所引块，未引入块外知识。
+
+## 历史意义
+
+来源以它与雕花椅并列说明旋转线条的重复使用。
+
+## 比较与研究问题
+
+本批次暂无可比较对象；待后续章节同主题卡建立后再问。
+
+## 关系
+
+| 谓词 | 目标 | 语境 | 证据 |
+|---|---|---|---|
+
+## 验证状态
+
+- 证据状态：source_backed（由 must 字段派生，非自评）
+- 引用块：块 S0064–S0070（第 136–150 行）；逐字引文 6 条，均通过块内比对
+- 必填落实：1/4（仅计 verified/stated，推定不计）
+- 未解决：materials
+- 核对范围：仅本批次所引块内文字；未做外部核对，未核对外部数据库

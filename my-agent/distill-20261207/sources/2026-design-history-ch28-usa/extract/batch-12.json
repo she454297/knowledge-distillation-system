@@ -1,0 +1,1062 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-12",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-gestetner-duplicator-ch28",
+   "title": "盖斯特纳复印机（油印机）",
+   "description": "罗维1929年重新设计的油印机，将暴露部件封入胶木整体外壳，被视为美国工业设计师标准技能的典范。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "油印机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "委托他5天内重新设计他的油印机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "胶木（被认为是第一种合成树脂制成的塑料材料）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "当1933年这款机器投产时，外壳采用被认为是第一种合成树脂制成的塑料材料的胶木"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指罗维1929年为西玛德·盖斯特纳重新设计、1933年投产的油印机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "在雷蒙德·罗维1929年重新设计的盖斯特纳复印机上得到最佳诠释"
+      },
+      {
+       "block": "S0152",
+       "quote": "当1933年这款机器投产时"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "将机器许多暴露部件封入一个整体外壳下，既改进外观又提升机械功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "他分析了这款机器许多暴露的部件，随后将它们封入一个整体外壳下"
+      },
+      {
+       "block": "S0152",
+       "quote": "罗维对这款油印机的再设计既改进了外观，又提升了机械功能"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生产数量",
+     "state": "not_found",
+     "scope": "生产数量未见于本章",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "当1933年这款机器投产时"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它确立了以整体外壳统合机器功能的工业设计范式。",
+   "questions": "生产数量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "context",
+   "id": "person-sigmund-gestetner-ch28",
+   "title": "西玛德·盖斯特纳（Sigmund Gestetner）",
+   "description": "在一次伦敦晚宴上遇到罗维，委托他在5天内重新设计油印机。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sigmund Gestetner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "西玛德·盖斯特纳（Sigmund Gestetner）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家、客户",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "西玛德·盖斯特纳（Sigmund Gestetner）在一次伦敦晚宴上遇到罗维，委托他5天内重新设计他的油印机"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "委托罗维重新设计盖斯特纳复印机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "委托他5天内重新设计他的油印机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0152",
+       "quote": "西玛德·盖斯特纳（Sigmund Gestetner）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是早期委托美国工业设计师的欧洲企业家。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-coldspot-refrigerator-ch28",
+   "title": "冷点冰箱（Coldspot）",
+   "description": "西尔斯·罗巴克1935年推出的罗维设计冰箱，形状略圆、饰垂直棱条与镀铬线条，开启每年改型策略。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "冰箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "西尔斯·罗巴克推出了罗维设计的新款冷点冰箱（图28.12）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "制造了一款新产品，形状略圆，但前面装饰着垂直棱条，门旁边有镀铬的线条"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1935年推出、罗维1932年接手重新设计、克莱尔·霍奇曼任主设计师的冷点冰箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "1935年，西尔斯·罗巴克推出了罗维设计的新款冷点冰箱"
+      },
+      {
+       "block": "S0157",
+       "quote": "罗维1932年从这家公司接到委托，重新设计一个过时的方盒子"
+      },
+      {
+       "block": "S0157",
+       "quote": "这个项目的主设计师其实是曾在通用汽车公司为亨利·厄尔工作过的克莱尔·霍奇曼（Clare Hodgman, 1911—1992）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "将汽车行业经验带入；形状略圆、前面垂直棱条、门旁镀铬线条；内部存储盒安放有序；受汽车业“有计划废止”启发每年修改",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "罗维将他在汽车行业的新经验带入这个项目，制造了一款新产品，形状略圆，但前面装饰着垂直棱条，门旁边有镀铬的线条"
+      },
+      {
+       "block": "S0157",
+       "quote": "冰箱内部，存储盒安放有序，也装饰着镀铬的线条"
+      },
+      {
+       "block": "S0157",
+       "quote": "在接下来的3年中，罗维每年都修改冷点冰箱"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其销售数量",
+     "state": "not_found",
+     "scope": "销售数量未见于本章",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "西尔斯公司管理层受到冷点冰箱的成功鼓舞"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把汽车年度换型策略引入家电设计。",
+   "questions": "销售数量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-clare-hodgman-ch28",
+   "title": "克莱尔·霍奇曼（Clare Hodgman）",
+   "description": "冷点冰箱项目主设计师，曾在通用汽车公司为亨利·厄尔工作，把造型部经验用于消费产品设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Clare Hodgman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "克莱尔·霍奇曼（Clare Hodgman, 1911—1992）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "产品设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "这个项目的主设计师其实是曾在通用汽车公司为亨利·厄尔工作过的克莱尔·霍奇曼"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "冷点冰箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "克莱尔·霍奇曼（Clare Hodgman, 1911—1992），他将在通用汽车公司的造型部学到的东西用在消费产品设计上"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在通用汽车公司为亨利·厄尔工作过",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "曾在通用汽车公司为亨利·厄尔工作过的克莱尔·霍奇曼"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1911—1992",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "克莱尔·霍奇曼（Clare Hodgman, 1911—1992）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "克莱尔·霍奇曼（Clare Hodgman, 1911—1992）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把汽车造型经验转移到家用电器设计。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-loewy-self-promotion-studio-ch28",
+   "title": "罗维的自我宣传与多学科事务所模式",
+   "description": "罗维善于自我宣传，组织起含工程师、建筑师、绘图员和模型师的多学科事务所，为产品制作效果图与模型。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "罗维善于自我宣传，他和舞台设计师李·西蒙森为1934年大都会博物馆“当代美国工业艺术展”设计的设计事务所模型中展示了精心雕琢的设计师形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "罗维善于自我宣传，在他和舞台设计师李·西蒙森（Lee Simonson）一起为1934年大都会博物馆 的“当代美国工业艺术展”设计的设计事务所模型中展示了一个精心雕琢的设计师形象"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "顾问设计师组织起包括工程师、建筑师、绘图员和模型师在内的多学科事务所，为产品制作效果图和模型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "他们组织起包括工程师、建筑师、绘图员和模型师在内的多学科的事务所，为产品制作效果图和模型"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "事务所的形象描绘成身着深色礼服的商人，坐在镀铬框架长凳上，被金属家具环绕；客户需要确保设计赢得某种价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "这个事务所的照片将罗维描绘成身着深色礼服、衣冠楚楚的商人"
+      },
+      {
+       "block": "S0154",
+       "quote": "这对那些不太关注新设计如何产生，却更需要确保设计能赢得某种价值的客户而言是一种有效的展示"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记事务所的员工总数",
+     "state": "not_found",
+     "scope": "员工总数未见于本章",
+     "evidence": [
+      {
+       "block": "S0154",
+       "quote": "多学科的事务所"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它定义顾问设计师事务所的组织与公关范式。",
+   "questions": "员工总数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-international-harvester-ch28",
+   "title": "万国收割机公司",
+   "description": "知名农业机械制造商，1937年成为罗维客户，委托重新设计奶油分离器与法尔默拖拉机。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "万国收割机公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "知名农业机械制造商万国收割机公司成为他的新客户"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "委托罗维重新设计奶油分离器和法尔默拖拉机，将油箱、发动机和散热器包裹在流线型外壳中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "罗维重新设计的万国收割机公司的奶油分离器，最初包含很多暴露部件，既危险又不卫生，他在机架上设计了一个漂亮的外壳"
+      },
+      {
+       "block": "S0158",
+       "quote": "罗维重新设计了万国收割机公司的法尔默拖拉机，将油箱、发动机和散热器包裹在一个流线型的外壳中"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "雷蒙德·罗维（设计顾问）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "1937年，知名农业机械制造商万国收割机公司成为他的新客户"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "万国收割机公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示流线型设计进入农业机械领域。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-loewy-retail-design-ch28",
+   "title": "罗维的零售空间设计业务",
+   "description": "1936年罗维在事务所成立商店规划和设计部门，由威廉姆·T.斯内斯负责，为洛德&泰勒设计郊区百货商场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "罗维最初将零售空间设计作为另一块业务是在1936年，当时他在事务所中成立了一个新部门负责商店规划和设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "罗维最初将零售空间设计作为另一块业务是在1936年，当时他在事务所中成立了一个新部门负责商店规划和设计"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "这个部门由建筑师、舞台和室内设计师威廉姆·T.斯内斯负责；早期成果是为洛德&泰勒百货公司设计的长岛郊区百货商场，被认为是美国第一家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "这个部门由建筑师、舞台和室内设计师威廉姆·T.斯内斯（William T. Snaith, 1907—1978）负责"
+      },
+      {
+       "block": "S0159",
+       "quote": "为洛德&泰勒百货公司（Lord & Taylor）设计的位于长岛的一家郊区百货商场，它被认为是美国的第一家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "部门雇佣绘图员戈登·邦斯恰夫特和山崎实，他们后来成为知名建筑师；客户还包括大西洋两岸著名百货公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "雇佣了许多绘图员，如戈登·邦斯恰夫特（Gordon Bunschaft, 1909—1990）和山崎实（Minoru Yamasaki, 1912—1986），他们后来成为了知名的建筑师"
+      },
+      {
+       "block": "S0159",
+       "quote": "后来，这个部门的客户还包括大西洋两岸的许多家著名百货公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该部门的完整客户清单",
+     "state": "not_found",
+     "scope": "完整客户清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "这个部门的客户还包括大西洋两岸的许多家著名百货公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它扩展了工业设计师的业务边界至零售空间。",
+   "questions": "完整客户清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-art-and-machine-ch28",
+   "title": "《艺术与机器》",
+   "description": "谢尔顿和玛莎·切尼1936年著作，将提革定义为“典型的现代商人”，对比其基于事实的设计方法与盖迪斯的宏大计划。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《艺术与机器》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "谢尔顿和玛莎·切尼1936年的著作《艺术与机器》中将提革定义为“典型的现代商人”"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "谢尔顿和玛莎·切尼1936年的著作《艺术与机器》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1936年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "谢尔顿和玛莎·切尼1936年的著作《艺术与机器》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "谢尔顿·切尼、玛莎·切尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "谢尔顿和玛莎·切尼1936年的著作《艺术与机器》"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "将提革定义为“典型的现代商人”，将他基于事实的设计方法与盖迪斯“涵盖大量复杂因素”的宏大计划对比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "将提革定义为“典型的现代商人”，将他基于事实的设计方法与盖迪斯“涵盖大量复杂因素”的宏大计划进行对比"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版社",
+     "state": "not_found",
+     "scope": "出版社未见于本章",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "谢尔顿和玛莎·切尼1936年的著作《艺术与机器》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它确立了提革作为务实 designers 代表的历史定位。",
+   "questions": "出版社需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-teague-kodak-ch28",
+   "title": "提革为伊士曼·柯达的设计委托",
+   "description": "1927年提革开始为柯达工作，帮助把照相机从朴素黑盒子转变为时尚商品，并重新设计标志、包装、展厅与展览。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "1927年开始为他的第一位制造商客户"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "1927年开始为他的第一位制造商客户"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "柯达从大都会博物馆的理查德·巴赫处得到提革的名字；提革帮助柯达把照相机从朴素黑盒子转变为时尚商品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "柯达公司从大都会博物馆的理查德·巴赫那里得到了他的名字"
+      },
+      {
+       "block": "S0162",
+       "quote": "提革帮助柯达将他们的照相机从朴素的黑盒子转变为时尚的商品"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "柯达还邀请提革重新设计标志、包装、展厅和展览；他后来为暖气、散热器、办公机器等许多制造商工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "柯达公司还邀请提革重新设计标志、包装、展厅和展览"
+      },
+      {
+       "block": "S0162",
+       "quote": "他后来还为许多制造商工作过，包括暖气、散热器、办公机器以及其他一些机器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体相机型号",
+     "state": "not_found",
+     "scope": "具体相机型号未见于本章",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "将他们的照相机从朴素的黑盒子转变为时尚的商品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志工业设计师参与企业整体形象塑造。",
+   "questions": "具体相机型号需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-teague-exhibition-design-ch28",
+   "title": "提革的展览设计与“视觉戏剧”",
+   "description": "提革是主要设计师中第一位在展示领域出名者，1933年设计芝加哥“世纪进程展”福特展厅，把展览称为“视觉戏剧”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "提革是主要设计师中第一位在展示领域出名的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "提革是主要设计师中第一位在展示领域出名的设计师"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1933年设计了芝加哥“世纪进程展”上的福特展厅；客户包括德士古、美国钢铁、伊士曼·柯达和国家现金出纳机公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "1933年设计了芝加哥“世纪进程展”上的福特展厅"
+      },
+      {
+       "block": "S0164",
+       "quote": "他们吸引了其他一些客户，包括德士古公司、美国钢铁公司、伊士曼·柯达和国家现金出纳机公司"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "提革公司把展览作品描述为“视觉戏剧”或“工业表演”；作为1939年纽约世博会设计委员会成员，帮助将主题从“美国的过去”变为“明日的世界”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "提革的公司向他们的客户描述他们的展览作品是“视觉戏剧”或“工业表演”"
+      },
+      {
+       "block": "S0164",
+       "quote": "作为1939年纽约世博会设计委员会的成员，无疑他帮助将世博会的主题从庆祝“美国的过去”变为歌颂“明日的世界”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展览的完整清单",
+     "state": "not_found",
+     "scope": "展览完整清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "在福特展览的基础上，他们吸引了其他一些客户"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把展览设计确立为工业设计师的重要业务。",
+   "questions": "展览完整清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-william-lescaze-ch28",
+   "title": "威廉·莱斯凯泽（William Lescaze）",
+   "description": "1920年从瑞士移民的建筑师，1934年起与哥伦比亚广播公司长期合作，设计播音大厅、麦克风外壳与视觉识别体系。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Lescaze",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "威廉·莱斯凯泽（William Lescaze, 1896—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师、设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "是少数像顾问设计师那样，承建多领域委托项目的建筑师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "CBS纽约剧院改造为播音大厅、麦克风外壳与视觉识别体系；CBS好莱坞播音大厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "1934年莱斯凯泽开始与哥伦比亚广播公司进行了长期合作，那一年他被聘请将现有的纽约剧院改造为播音大厅"
+      },
+      {
+       "block": "S0165",
+       "quote": "这个项目还涉及麦克风外壳设计以及一套完整的视觉识别体系"
+      },
+      {
+       "block": "S0165",
+       "quote": "随后莱斯凯泽为CBS在好莱坞设计了新的播音大厅"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "主要遵循欧洲现代主义风格，吸引CBS总裁威廉·佩利希望广播网络具有现代“外表”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "莱斯凯泽主要遵循欧洲现代主义风格，正是这种方式吸引了哥伦比亚广播公司（CBS）的总裁威廉·佩利（William Paley"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "威廉·莱斯凯泽（William Lescaze, 1896—1969）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计的CBS新办公大楼（未建造）的细节",
+     "state": "not_found",
+     "scope": "未建大楼细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "虽然这座大楼并没有建造"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把建筑与视觉识别整合为机构形象设计。",
+   "questions": "未建大楼细节需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-lurelle-guild-ch28",
+   "title": "卢瑞利·吉尔德（Lurelle Guild）",
+   "description": "第一代工业设计师，早期为时尚杂志绘室内插画，为蔡斯黄铜和美国铝业设计金属配件与铝制器皿。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lurelle Guild",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "卢瑞利·吉尔德（Lurelle Guild, 1898—1985）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、插画家、金属工艺师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "他早期学习纯艺术，开始为时尚杂志绘制室内插画"
+      },
+      {
+       "block": "S0166",
+       "quote": "他也是一名熟练的金属工艺师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为蔡斯黄铜和青铜公司设计配件；为美国铝业设计铝质锅、水壶、碗、水罐和花瓶；1936年美国铝业纽约展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "为蔡斯黄铜和青铜公司设计了大量配件，还为美国铝业（Alcoa）设计了许多广泛销售的铝质锅、水壶、碗、水罐和花瓶"
+      },
+      {
+       "block": "S0166",
+       "quote": "在1936年吉尔德为美国铝业设计的纽约展厅中，通过将铝用于展厅本身，制作为灯具、家具和展架等"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "一度声称一年重新设计了1000件产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "他一度声称一年重新设计了1000件产品"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1898—1985",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "卢瑞利·吉尔德（Lurelle Guild, 1898—1985）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部设计作品",
+     "state": "not_found",
+     "scope": "全部设计作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "他为许多客户绘制草图"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以铝材应用与高产设计著称。",
+   "questions": "全部作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-john-vassos-ch28",
+   "title": "约翰·瓦索（John Vassos）",
+   "description": "游移于插画、包装、产品和室内设计的设计师，1932年为佩西公司设计旋转栅门并成为标准模式。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Vassos",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "约翰·瓦索（John Vassos, 1898—1985）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家、包装与产品设计师、室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "约翰·瓦索（John Vassos, 1898—1985）游移在插画、包装、产品和室内设计等领域"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "旋转栅门；装饰艺术风格著作《当代和登月：在地球下生活的富有想象力的叙事》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "1932年，他为纽约的佩西公司（Perey Company）设计了一款旋转栅门"
+      },
+      {
+       "block": "S0168",
+       "quote": "他撰写并绘制了一些装饰艺术风格的著作，如《当代和登月：在地球下生活的富有想象力的叙事》"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "旋转栅门首先用于布鲁克林博物馆，接着用于1933年芝加哥“世纪进程展”；降低制造成本并显著提升销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这款产品首先用于布鲁克林博物馆，接着用在1933年芝加哥“世纪进程展”上"
+      },
+      {
+       "block": "S0168",
+       "quote": "这款产品成为了旋转栅门的标准模式，不仅降低了佩西公司的制造成本而且显著提升了销售业绩"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1898—1985",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "约翰·瓦索（John Vassos, 1898—1985）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多产品",
+     "state": "not_found",
+     "scope": "更多产品未见于本章",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "游移在插画、包装、产品和室内设计等领域"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他跨越插画与工业设计多个领域。",
+   "questions": "更多产品需另查。"
+  }
+ ]
+}

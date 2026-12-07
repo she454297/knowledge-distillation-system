@@ -1,0 +1,730 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-18",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-hindenburg-airship-ch27",
+   "title": "LZ 129 兴登堡号飞艇",
+   "description": "1936 年完工的巨型飞艇，专为北大西洋航线设计，室内由布罗豪斯·德·格鲁特设计，家具多用铝材和钢管；1937 年首航登陆前起火，严重影响飞艇可靠性。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "LZ 129兴登堡号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "接着是更大的“LZ 129兴登堡号”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "飞艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "纳粹在交通工具的另一方面，主要是促进巨型飞艇的商用飞行"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗里茨·奥古斯特·布罗豪斯·德·格鲁特（室内设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "飞艇室内由建筑师弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936年完工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "1936年完工的“兴登堡号”专门为北大西洋航线设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "家具主要采用铝材制作，包括钢琴，它的金属构架上覆盖着黄色的皮革；一些家具采用钢管制作而成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "因为飞艇需要减轻重量，家具主要采用铝材制作，包括钢琴，它的金属构架上覆盖着黄色的皮革"
+      },
+      {
+       "block": "S0246",
+       "quote": "而一些家具采用钢管制作而成。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "专门为北大西洋航线设计，几乎和当时最大的远洋客轮「玛丽皇后号」一样长；沿腹部乘客区两侧甲板分布着餐厅、公共区、25对客舱、厨房和船员房间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "1936年完工的“兴登堡号”专门为北大西洋航线设计，几乎和当时最大的远洋客轮“玛丽皇后号”一样长"
+      },
+      {
+       "block": "S0246",
+       "quote": "这艘巨型飞艇沿位于腹部的乘客区两侧甲板分布着优雅的餐厅、用于写作和吸烟的公共区、25对客舱、厨房和船员的房间（图27.29）"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1936年1000多名乘客乘坐飞艇穿越大西洋；1937年首航在登陆新泽西州莱克赫斯特前短暂起火",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "1936年，1000多名乘客乘坐“兴登堡号”穿越大西洋，但在1937年的首航中，这艘飞艇在登陆新泽西州的莱克赫斯特（Lakehurst）前短暂起火"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是图27.29所示兴登堡号内舱",
+     "state": "inferred",
+     "basis": "图注所指即为该飞艇内舱",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "图 27.29：弗里茨·奥古斯特·布罗豪斯·德·格鲁特，兴登堡飞艇内仓，1936 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其总航次",
+     "state": "not_found",
+     "scope": "总航次未见于本章",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "“LZ 129兴登堡号”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是纳粹交通技术的旗舰形象，也是其可靠性神话的破灭点。",
+   "questions": "总航次需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-breuhaus-de-groot-ch27",
+   "title": "弗里茨·奥古斯特·布罗豪斯·德·格鲁特",
+   "description": "以设计豪华别墅和客轮、火车、飞机内饰闻名的建筑师，设计兴登堡号飞艇室内，曾为托内特设计钢管家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fritz August Breuhaus de Groot",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；室内设计师；家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "飞艇室内由建筑师弗里茨·奥古斯特·布罗豪斯·德·格鲁特"
+      },
+      {
+       "block": "S0246",
+       "quote": "曾为托内特设计钢管家具的布罗豪斯·德·格鲁特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "兴登堡号飞艇室内；为托内特设计钢管家具；根据现有样式为飞艇设计带衬垫座椅和靠背的钢管椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "飞艇室内由建筑师弗里茨·奥古斯特·布罗豪斯·德·格鲁特"
+      },
+      {
+       "block": "S0246",
+       "quote": "曾为托内特设计钢管家具的布罗豪斯·德·格鲁特"
+      },
+      {
+       "block": "S0247",
+       "quote": "根据现有的样式设计了这些椅子，采用带衬垫的座椅和靠背增加了舒适性"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以设计豪华别墅和客轮、火车、飞机内饰闻名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "他以设计豪华别墅和客轮、火车、飞机内饰闻名"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0246",
+       "quote": "弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把魏玛钢管家具传统带入纳粹飞艇内饰。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-ve301-volksempfaenger-ch27",
+   "title": "VE301 国民收音机",
+   "description": "1928 年科斯汀开始设计的便宜大众收音机原型，1933 年希特勒成为元首后被定为「国民收音机」，胶木外壳，纳粹标志织在扬声器格子布上。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "VE301",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "纳粹将这款VE301收音机定为“国民收音机”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "收音机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "这款收音机由几家公司分别制造标准零件，便宜地卖给公众"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·玛丽亚·科斯汀（Walter Maria Kersting）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "德意志联盟的活跃分子沃尔特·玛丽亚·科斯汀（Walter Maria Kersting, 1889—1970）也是如此，1928年就开始设计便宜的大众收音机的原型"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928年开始设计；1933年定为国民收音机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "1928年就开始设计便宜的大众收音机的原型"
+      },
+      {
+       "block": "S0254",
+       "quote": "1933年希特勒成为元首后不久，纳粹将这款VE301收音机定为“国民收音机”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "胶木材质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "收音机外壳采用简约的现代主义造型，胶木材质"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "由几家公司分别制造标准零件，便宜地卖给公众，以确保每个人能听到元首的演讲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "这款收音机由几家公司分别制造标准零件，便宜地卖给公众，以确保每个人能听到元首的演讲"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "纳粹标志与字符巧妙地织在盖扬声器的格子布上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "纳粹 标志与字符巧妙地织在盖扬声器的格子布上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是VE301国民收音机这一型号",
+     "state": "inferred",
+     "basis": "原文明确指认该型号",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "纳粹将这款VE301收音机定为“国民收音机”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "这款VE301收音机定为“国民收音机”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是纳粹国内宣传最重要的技术媒介。",
+   "questions": "产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-volksempfaenger-poster-ch27",
+   "title": "「国民收音机」宣传海报",
+   "description": "1936 年海报，描绘德国大众聚集在收音机旁，就像它就是元首本人一般，表现国民收音机对传播国内宣传的重要性。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Ganz Deutschland hört den Führer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "# Ganz Deutschland hört den Führer"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "图27.30：“国民收音机”旁的德国人收听元首演讲，海报，1936年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1936年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "图27.30：“国民收音机”旁的德国人收听元首演讲，海报，1936年。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "它描绘了德国大众聚集在收音机旁，就像它就是元首本人一般",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "它描绘了德国大众聚集在收音机旁，就像它就是元首本人一般（图27.30）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其印刷材料",
+     "state": "not_found",
+     "scope": "印刷材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "图27.30：“国民收音机”旁的德国人收听元首演讲，海报，1936年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章讨论的是图27.30所示海报",
+     "state": "inferred",
+     "basis": "图注所指即为该图版",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "图27.30：“国民收音机”旁的德国人收听元首演讲，海报，1936年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计师",
+     "state": "not_found",
+     "scope": "设计师未见于本章",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "图27.30：“国民收音机”旁的德国人收听元首演讲，海报，1936年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把收音机塑造为元首在场的象征。",
+   "questions": "设计师需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-nazi-furniture-debate-ch27",
+   "title": "纳粹德国家具形式之争",
+   "description": "纳粹政权没有正式规定现代还是传统家具形式，斯派耐格尔主张机器制造须能生产精良舒适产品才可接受，其他人仍支持钢管家具，但钢被严格限制用于军事。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "一般而言，纳粹政权没有正式的政策规定，现代还是传统形式的家具或者其他家居用品能更好地代表政权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "一般而言，纳粹政权没有正式的政策规定，现代还是传统形式的家具或者其他家居用品能更好地代表政权"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "传统手工艺倡导者斯派耐格尔认为只有能够生产出舒适的、适合居家的制造精良的产品时机器制造才是可接受的；其他人仍旧支持米斯·凡·德·罗为托纳特设计的悬臂钢管椅那样的钢管家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "传统手工艺的倡导者弗里茨·斯派耐格尔（Fritz Spannagel）在1937年出版的著作《我们的国产家具》中提出，只有能够生产出舒适的、适合居家的制造精良的产品时，机器制造才是可接受的"
+      },
+      {
+       "block": "S0255",
+       "quote": "而其他人仍旧支持如同米斯·凡·德·罗为托纳特公司设计的悬臂钢管椅那样的钢管家具"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "钢用于制造家居用品被严格限制，因为需要用于军事装备的制造；不同于建筑领域平屋顶被视为劣等地中海民族的住宅形式，家具形式的争议较少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "然而，钢用于制造家居用品被严格限制，因为需要用于军事装备的制造"
+      },
+      {
+       "block": "S0256",
+       "quote": "不同于建筑领域平屋顶被视为劣等地中海民族的住宅形式，家具形式的争议较少"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "现代主义运动为德国家具设计做出的贡献在于消除了装饰的需要，而这种需要在「青春风格」之前似乎是不可或缺的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "现代主义运动为德国家具设计做出的贡献在于消除了装饰的需要，而这种需要在“青春风格”之前似乎是不可或缺的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记争论的参与者全集",
+     "state": "not_found",
+     "scope": "参与者全集未见于本章",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "纳粹政权没有正式的政策规定"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示纳粹在现代与传统之间的实用主义摇摆。",
+   "questions": "参与者全集需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-karl-nothelfer-ch27",
+   "title": "卡尔·诺瑟夫（Karl Nothelfer）",
+   "description": "德国劳工总会「工作之美」办公室主设计师，指导设计和制作家具及工作环境与家庭项目中的标准产品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Karl Nothelfer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "卡尔·诺瑟夫（Karl Nothelfer，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "在其主设计师卡尔·诺瑟夫（Karl Nothelfer，生卒不详）的指导下"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德国劳工总会「工作之美」办公室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "这在德国劳工总会的“工作之美”办公室设计的家具上中可以看到"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "温莎椅式木质座椅与长条木桌（为赫尔曼·吉斯勒的党员教育中心）；办公家具——基本款座椅与带干净平面板和充足储物空间的实用木质书桌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "工作室的设计师为建筑师赫尔曼·吉斯勒的“党员教育中心”，创作了像“温莎椅”那样，靠背稍带弧线的木质座椅以及长条木桌"
+      },
+      {
+       "block": "S0256",
+       "quote": "而他们制作的办公家具则是基本款座椅和带有干净的平面板和充足的储物空间的实用的木质书桌"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "办公室设计和制作家具以及工作环境和家庭项目中的其他标准产品；家具尽管通常采用木材质，但一般比较简单",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "这个办公室设计和制作了家具以及工作环境和家庭项目中的其他标准产品"
+      },
+      {
+       "block": "S0256",
+       "quote": "尽管通常采用木材质，但一般比较简单"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整作品目录",
+     "state": "not_found",
+     "scope": "生卒年与作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "卡尔·诺瑟夫（Karl Nothelfer，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是纳粹组织家具标准化的主要执行者。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-hugo-boss-ch27",
+   "title": "雨果·波士（Hugo Boss）",
+   "description": "1924 年创建服装公司，1931 年重建并加入纳粹党，成为冲锋队、党卫军、希特勒青年团等许多纳粹组织制服的官方供应商。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hugo Boss",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "雨果·波士（Hugo Boss, 1885—1948）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1948",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "雨果·波士（Hugo Boss, 1885—1948）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "服装企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "1924年创建了一家服装公司的雨果·波士"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1924年创建服装公司；1931年重建公司并加入纳粹党；成为冲锋队、党卫军、希特勒青年团和国家社会主义运动队的官方制服供应商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "1924年创建了一家服装公司的雨果·波士（Hugo Boss, 1885—1948）"
+      },
+      {
+       "block": "S0258",
+       "quote": "接着1931年重建了公司，同年他加入了纳粹党"
+      },
+      {
+       "block": "S0258",
+       "quote": "他成为了许多纳粹组织制服的官方供应商，其中包括冲锋队、党卫军、希特勒青年团和国家社会主义运动队"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "曾由于严酷的经济形势而破产；为了满足战争最后几年对更多制服的需求，使用战犯和强征的劳工工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "他曾由于严酷的经济形势而破产"
+      },
+      {
+       "block": "S0258",
+       "quote": "为了满足战争最后几年对更多制服的需求，波士使用战犯和强征的劳工工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其公司完整产品线",
+     "state": "not_found",
+     "scope": "产品线未见于本章",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "雨果·波士（Hugo Boss, 1885—1948）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是纳粹制服产业化的代表。",
+   "questions": "产品线需另查。"
+  }
+ ]
+}

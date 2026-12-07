@@ -1,0 +1,941 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-postwar-recession-underconsumption-ch28",
+   "title": "战后经济衰退与消费不足论",
+   "description": "一战后美国经济衰退、生产过剩与失业，广告策略转向说服大众问题不是过度生产而是消费低迷。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "第一次世界大战后，美国遭受了严重的经济衰退，10万公司破产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "第一次世界大战后，美国遭受了严重的经济衰退，10万公司破产"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "许多公司投巨资扩充生产能力却面临难以运出的大量存货；超过45万农民失去土地，5百万人民失业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "许多公司投巨资扩充生产能力，却面临难以运出的大量存货"
+      },
+      {
+       "block": "S0127",
+       "quote": "超过45万农民失去土地，5百万人民失业"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "广告策略倾向于说服大众，国家面临的问题不是过度生产，而是消费低迷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "这部分上导致广告策略倾向于说服大众，国家面临的问题不是过度生产，而是消费低迷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记经济复苏的具体年份",
+     "state": "not_found",
+     "scope": "复苏具体年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "随着下一个十年的到来，经济复苏"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它构成消费工程与工业设计兴起的经济背景。",
+   "questions": "复苏具体年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-calkins-advertising-ch28",
+   "title": "恩斯特·艾莫·卡尔金斯（Earnest Elmo Calkins）",
+   "description": "卡尔金斯&霍尔登广告公司联合创始人，宣传消费不足理念，最早认识到设计能使产品更诱人并推动广告公司设立工业造型部门。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Earnest Elmo Calkins",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "恩斯特·艾莫·卡尔金斯（Earnest Elmo Calkins, 1868—1964）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告人、广告公司联合创始人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "是1902年成立的卡尔金斯&霍尔登广告公司（Calkins & Holden）的联合创始人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《现代广告》（1905年）；推动公司1929年设立工业造型部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在 1905 年出版的教科书《现代广告》中，卡尔金斯提出"
+      },
+      {
+       "block": "S0129",
+       "quote": "1929 年，卡尔金斯 & 霍尔登广告公司事实上成为了第一家设立工业造型部门的广告公司"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "将广告目的看作说服大众花更多的钱；最早认识到设计能使产品更诱人、更吸引消费者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "他将广告的目的看作说服大众花更多的钱"
+      },
+      {
+       "block": "S0128",
+       "quote": "卡尔金斯是最早认识到设计能使产品更诱人、更吸引消费者的人之一"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1868—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "恩斯特·艾莫·卡尔金斯（Earnest Elmo Calkins, 1868—1964）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多著作",
+     "state": "not_found",
+     "scope": "更多著作未见于本章",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "《现代广告》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是广告业介入产品设计的关键推动者。",
+   "questions": "更多著作需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-beauty-new-business-tool-ch28",
+   "title": "《美丽，新商业工具》",
+   "description": "卡尔金斯1927年发表于《大西洋周刊》的文章，提出“好品位如何从广告到包装，从包装到产品上得到传达”。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《美丽，新商业工具》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "1927年刊登在发行甚广的《大西洋周刊》上的一篇文章《美丽，新商业工具》中"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "一篇文章《美丽，新商业工具》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "1927年刊登在发行甚广的《大西洋周刊》上的一篇文章《美丽，新商业工具》中"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "恩斯特·艾莫·卡尔金斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "卡尔金斯描述“好品位如何从广告到包装，从包装到产品上得到传达，随着发展的文化和复杂性，要与公众的审美趣味保持一致”"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "基于“视觉吸引力”提升销售；赞成现代产品造型，反对采用历史风格的普遍惯例；“美是原创，它应存在于物品本身”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "尽管基于“视觉吸引力”提升销售是卡尔金斯的底线，但他赞成现代产品造型，反对采用历史风格的普遍惯例"
+      },
+      {
+       "block": "S0130",
+       "quote": "“美是原创，”他写道，“它应存在于物品本身。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该文完整篇幅",
+     "state": "not_found",
+     "scope": "完整篇幅未见于本章",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "《美丽，新商业工具》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把“美”确立为可销售的商业品质。",
+   "questions": "完整篇幅需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-joseph-sinel-ch28",
+   "title": "约瑟夫·西奈尔（Joseph Sinel）",
+   "description": "1918年从新西兰移民的插画家，可能是第一位将自己的服务定义为“工业设计”的设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Sinel",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "约瑟夫·西奈尔（Joseph Sinel, 1889—1975）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家、工业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "1918年从新西兰移民到美国的插画家约瑟夫·西奈尔（Joseph Sinel, 1889—1975）"
+      },
+      {
+       "block": "S0131",
+       "quote": "可能是第一位将自己的服务定义为“工业设计”的设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为许多制造商设计产品；曾为国际票务机公司设计票务机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "然而，西奈尔确实为许多制造商设计产品，从而有助于将美国工业设计植根于艺术和插画"
+      },
+      {
+       "block": "S0058",
+       "quote": "约瑟夫·西奈尔（Joseph Sinel）1929年为国际票务机公司设计的票务机"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1975",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "约瑟夫·西奈尔（Joseph Sinel, 1889—1975）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部产品",
+     "state": "not_found",
+     "scope": "全部产品未见于本章",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "为许多制造商设计产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把工业设计植根于艺术与插画传统。",
+   "questions": "全部产品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-bel-geddes-ch28",
+   "title": "诺曼·贝尔·盖迪斯（Norman Bel Geddes）",
+   "description": "舞台设计师出身的工业设计师，1927年创办事务所，以宏大远景构想著称，也有“不实际”的名声。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Norman Bel Geddes",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "贝尔·盖迪斯（Bel Geddes, 1893—1958）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "舞台设计师、工业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "贝尔·盖迪斯（Bel Geddes, 1893—1958）开始是一位舞台设计师"
+      },
+      {
+       "block": "S0135",
+       "quote": "1927年他创办了自己的事务所"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为西蒙公司设计现代风格家具、为托莱多量器公司重新设计量器、1933年为标准燃气设备公司设计金属电炉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "从设计西蒙公司的现代风格的家具到为托莱多量器公司的重新设计量器和绘制新工厂大楼的草图"
+      },
+      {
+       "block": "S0135",
+       "quote": "1933年为标准燃气设备公司设计的金属电炉"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "曾与德国戏剧导演马克斯·雷恩哈德合作；研究100多个戏剧电影及表演艺术；戏剧天赋既是财富也导致“不实际”的名声",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "他曾经与德国戏剧导演马克斯·雷恩哈德合作过"
+      },
+      {
+       "block": "S0131",
+       "quote": "他研究了100多个戏剧、电影以及 从歌剧到马戏的其他各种表演艺术"
+      },
+      {
+       "block": "S0131",
+       "quote": "同时也导致他得到“不实际”和不能为制造商的问题带来可靠解决方案的名声"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1958",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "贝尔·盖迪斯（Bel Geddes, 1893—1958）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其事务所的合作客户全表",
+     "state": "not_found",
+     "scope": "客户全表未见于本章",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "他从智威汤逊广告公司的客户那里承接到各种概念设计项目"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以舞台设计的宏大想象拓展了工业设计的视野。",
+   "questions": "客户全表需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-geddes-gas-range-ch28",
+   "title": "标准燃气设备公司金属电炉",
+   "description": "贝尔·盖迪斯1933年设计的电炉，通过问卷调查发现清洁是女性消费者最关心的问题，采用白色釉面与落地挡板。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "电炉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "1933年为标准燃气设备公司设计的金属电炉"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属、白色釉面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "1933年为标准燃气设备公司设计的金属电炉"
+      },
+      {
+       "block": "S0135",
+       "quote": "出于心理学考虑，贝尔·盖迪斯还提出釉面使用白色，因为它与清洁相关"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指贝尔·盖迪斯1933年为标准燃气设备公司设计、得以投入生产的金属电炉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "也许他早期最成功的项目，并得以投入生产的是1933年为标准燃气设备公司设计的金属电炉"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "通过问卷揭示清洁是女性消费者最关心的问题，设计延伸到地面的金属挡板与炉面盖子；釉面用白色因其与清洁相关，并解决釉面裂开问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "贝尔·盖迪斯通过问卷调查，揭示了电炉清洁是女性消费者最关心的问题"
+      },
+      {
+       "block": "S0135",
+       "quote": "他设计了一片延伸到地面的金属挡板，还为炉面设计了盖子"
+      },
+      {
+       "block": "S0135",
+       "quote": "他的事务所还解决了釉面裂开的问题"
+      },
+      {
+       "block": "S0135",
+       "quote": "出于心理学考虑，贝尔·盖迪斯还提出釉面使用白色，因为它与清洁相关"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该电炉的销售数量",
+     "state": "not_found",
+     "scope": "销售数量未见于本章",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "并得以投入生产的是1933年为标准燃气设备公司设计的金属电炉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志以用户调查驱动设计的新型方法。",
+   "questions": "销售数量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-white-appliance-color-ch28",
+   "title": "白色作为厨房家电的主流色彩",
+   "description": "贝尔·盖迪斯电炉以白色釉面关联清洁，与黑色铸铁电炉形成对比，通用电气与西屋等制造商也转向白色。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "出于心理学考虑，贝尔·盖迪斯提出釉面使用白色，因为它与清洁相关，这种设计与传统的黑色铸铁电炉形成鲜明对比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "出于心理学考虑，贝尔·盖迪斯还提出釉面使用白色，因为它与清洁相关，这种设计与传统的黑色铸铁电炉形成鲜明对比"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "其他一些制造商如通用电气和西屋也开始偏爱白色作为厨房家电的颜色，多年来白色成为这类产品的主要色彩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "其他一些制造商，如通用电气和西屋也开始偏爱白色作为厨房家电的颜色，多年来白色成为这类产品的主要色彩"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这一设计超越了卡尔金斯提出的美是设计师应提供给制造商的首要品质的观点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "这个项目提出了一种设计方式，超越了卡尔金斯提出的美是设计师应该提供给制造商的首要品质的观点"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记白色成为主流的确切年份",
+     "state": "not_found",
+     "scope": "确切年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "多年来白色成为这类产品的主要色彩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示色彩心理学对工业产品设计的影响。",
+   "questions": "确切年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-henry-dreyfuss-ch28",
+   "title": "亨利·德雷夫斯（Henry Dreyfuss）",
+   "description": "曾在贝尔·盖迪斯手下做舞台设计师，更愿意考虑制造商客户需求、拒绝简单风格方案、重视产品功能。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Dreyfuss",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "亨利·德雷夫斯（Henry Dreyfuss, 1904—1972）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、舞台设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "亨利·德雷夫斯（Henry Dreyfuss, 1904—1972）曾作为一名舞台设计师在贝尔·盖迪斯手下工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "贝尔302型桌面电话",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "图28.11：亨利·德雷夫斯，贝尔302型桌面电话，耶鲁大学艺术画廊"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "更愿意考虑制造商客户的需求，拒绝简单的风格方案，重视产品的功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "但他更愿意考虑制造商客户的需求，拒绝简单的风格方案，重视产品的功能"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "亨利·德雷夫斯（Henry Dreyfuss, 1904—1972）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未在此处展开其电话设计细节",
+     "state": "not_found",
+     "scope": "电话设计细节在后续章节另述",
+     "evidence": [
+      {
+       "block": "S0151",
+       "quote": "贝尔302型桌面电话"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表以客户需求和功能为先的工业设计取向。",
+   "questions": "电话设计细节详见后续批次。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-raymond-loewy-ch28",
+   "title": "雷蒙德·罗维（Raymond Loewy）",
+   "description": "法国移民，插图画家与电力工程师出身，为《时尚》等杂志设计插图时把法国装饰艺术风格带入作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Raymond Loewy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "雷蒙德·罗维（Raymond Loewy, 1893—1986）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、插图画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "来自法国的移民雷蒙德·罗维（Raymond Loewy, 1893—1986）和沃尔特·道文·提革一样，开始是插图画家"
+      },
+      {
+       "block": "S0132",
+       "quote": "罗维也曾受过电力工程师的教育"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在为《时尚》《时尚芭莎》及《萨克斯第五大道》等杂志设计插图时，将法国装饰艺术风格带入作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "他在为《时尚》（Vogue）、《时尚芭莎》（Harper's Bazaar）以及《萨克斯第五大道》（Saks Fifth Avenue）等杂志设计插图时，将法国的装饰艺术风格带入作品中"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1986",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "雷蒙德·罗维（Raymond Loewy, 1893—1986）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未在此处列举其具体工业设计产品",
+     "state": "not_found",
+     "scope": "具体产品未见于本章此处",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "雷蒙德·罗维（Raymond Loewy, 1893—1986）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多早期作品",
+     "state": "not_found",
+     "scope": "更多早期作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "来自法国的移民雷蒙德·罗维（Raymond Loewy, 1893—1986）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把法国装饰艺术与工程教育带入美国工业设计。",
+   "questions": "具体产品详见后续批次。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-walter-teague-ch28",
+   "title": "沃尔特·道文·提革（Walter Dorwin Teague）",
+   "description": "插图画家出身，长期为卡尔金斯&霍尔登广告公司做广告艺术家，以装饰花边设计闻名，后成为工业设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Walter Dorwin Teague",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "沃尔特·道文·提革（Walter Dorwin Teague, 1883—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师、广告艺术家、插图画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "提革在成为工业设计师前，长期为卡尔金斯 & 霍尔登广告公司担任广告艺术家"
+      },
+      {
+       "block": "S0132",
+       "quote": "作为插画家，提革以设计装饰花边而出名"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为史都本玻璃、利贝玻璃、柯达等公司的设计项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "分公司聘请了工业设计师沃尔特·道文·提革（Walter Dorwin Teague, 1883—1960）设计一批现代风格的玻璃器皿"
+      },
+      {
+       "block": "S0119",
+       "quote": "富尔斯特还和提革合作，在1939年纽约世界博览会上，为联邦大厦中的国宴厅设计了一套刻花高脚杯和大碗"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "装饰花边设计基于对动态韵律和法国古典装饰图案的研究；习惯与大公司合作，在宣传销售框架下分析产品线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "作为插画家，提革以设计装饰花边而出名，这是基于他对动态韵律和法国古典装饰图案的研究"
+      },
+      {
+       "block": "S0115",
+       "quote": "他是一位工业设计师，习惯与大公司合作，在更大的宣传和销售的框架下分析他们的产品线"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "沃尔特·道文·提革（Walter Dorwin Teague, 1883—1960）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其柯达项目的细节",
+     "state": "not_found",
+     "scope": "柯达项目细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "提革为史都本公司所做的贡献远远超出了一位传统玻璃设计师所能做的那些"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是广告艺术家转型工业设计师的典型。",
+   "questions": "柯达项目细节需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-industrial-design-nyc-ch28",
+   "title": "工业设计实践向纽约的集中",
+   "description": "工业设计源自纽约，重要工业设计师都在纽约开设事务所，广告代理公司把设计师推荐给客户。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业设计源自纽约，大多数广告代理公司都创办在那里，所有这些重要的工业设计师都在纽约开设事务所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "工业设计源自纽约，大多数广告代理公司都创办在那里"
+      },
+      {
+       "block": "S0134",
+       "quote": "所有这些重要的工业设计师都在纽约开设事务所"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "贝尔·盖迪斯通过智威汤逊广告公司总裁斯坦利·里索介绍，在20世纪20年代末开始为制造商工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "贝尔·盖迪斯正是通过智威汤逊广告公司总裁斯坦利·里索介绍，才在20世纪20年代末开始为制造商工作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "工业设计师与实用艺术家没有多少交集，但有几位积极加入美国装饰艺术和手工艺联合会并展出作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "然而，这些工业设计师与实用艺术家并没有多少交集，有几位工业设计师积极加入美国装饰艺术和手工艺联合会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记纽约之外的重要设计事务所",
+     "state": "not_found",
+     "scope": "纽约之外事务所未见于本章此处",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "所有这些重要的工业设计师都在纽约开设事务所"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示广告代理网络对工业设计职业的孵化作用。",
+   "questions": "纽约之外事务所需另查。"
+  }
+ ]
+}

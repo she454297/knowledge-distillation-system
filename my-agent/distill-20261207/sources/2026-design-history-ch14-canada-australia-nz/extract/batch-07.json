@@ -1,0 +1,1112 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-australian-distance-advantage-ch14",
+   "title": "遥远的地理位置成为车辆制造的优势",
+   "description": "澳大利亚远离欧洲，这一地理位置对发展马车制造与铁路车辆行业反而是优势，使其可与更昂贵的进口成品车辆竞争。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "远离欧洲使本地车辆制造可与昂贵的进口成品竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "澳大利亚远离欧洲，这种地理位置对于发展马车制造和铁路车辆行业都是一种优势，使之可以同来自国外的更为昂贵的成品车辆竞争"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "墨尔本的丹尼尔·怀特公司与阿德莱德的邓肯和弗雷泽公司是行业领先者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "在澳大利亚的马车制造厂中，墨尔本的丹尼尔·怀特有限公司（Daniel White & Co. Ltd）以及阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）是领先者"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "运输成本使整车进口不经济，本地装配与制造因而可行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "使之可以同来自国外的更为昂贵的成品车辆竞争"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记地理与产业的关系，不记各厂产量",
+     "state": "inferred",
+     "basis": "来源只作优势判断",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "这种地理位置对于发展马车制造和铁路车辆行业都是一种优势"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与加拿大\"依附美国专利\"的路径对照：同样是殖民地，澳洲靠距离保护本地制造，加拿大靠帝国市场消化复制品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-daniel-white-ch14",
+   "title": "丹尼尔·怀特有限公司",
+   "description": "墨尔本的马车制造厂，澳大利亚同业领先者；专产工艺优良、装饰精美的马车，包括四轮游览轻便马车与带篷四轮小马车；新世纪起为进口汽车底盘生产车身。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Daniel White & Co. Ltd（丹尼尔·怀特有限公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "墨尔本的丹尼尔·怀特有限公司（Daniel White & Co. Ltd）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "墨尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "墨尔本的丹尼尔·怀特有限公司（Daniel White & Co. Ltd）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "四轮游览轻便马车；带篷四轮小马车；汽车车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "有四轮游览轻便马车，也有更为讲究的带篷四轮小马车"
+      },
+      {
+       "block": "S0104",
+       "quote": "丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产品与转型，不记其产量",
+     "state": "inferred",
+     "basis": "来源只作品质评价",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "这些车辆工艺优良，装饰精美"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-duncan-fraser-ch14",
+   "title": "邓肯和弗雷泽公司",
+   "description": "阿德莱德的马车制造厂，兼造马拉与电驱动有轨车辆；从拼装美国运来的未组装车辆学起，最终实现阿德莱德有轨车辆的本土化生产。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Duncan & Fraser（邓肯和弗雷泽公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "阿德莱德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "马车；马拉与电驱动有轨车辆；汽车车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "邓肯和弗雷泽公司也制造马车，但增加了有轨车辆的生产，既有马拉的，也有电驱动的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其技术学习路径，不记其线路业务",
+     "state": "inferred",
+     "basis": "来源只作学习路径说明",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "这最终成就了阿德莱德所有有轨车辆的本土化生产"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"从拼装进口散件到自制\"是本章最清楚的一次技术转移过程，比购买专利更接近能力建设。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-cobb-co-ch14",
+   "title": "柯布有限公司",
+   "description": "1853年由四名美国企业家建立的澳大利亚首要马车运输公司之一，承担19世纪50年代以前的陆路旅行。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Cobb & Co.（柯布有限公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "一些首要的马车公司包括由四名美国企业家在 1853 年建立的柯布有限公司（Cobb & Co.）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1853年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "由四名美国企业家在 1853 年建立的柯布有限公司（Cobb & Co.）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "四名美国企业家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "由四名美国企业家在 1853 年建立的柯布有限公司（Cobb & Co.）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "长途马车客运",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "在澳大利亚旅行要么靠马车，要么靠海岸船运服务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建立与业务，不记其线路网",
+     "state": "inferred",
+     "basis": "来源只作公司列举",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "一些首要的马车公司包括"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-australian-first-railway-ch14",
+   "title": "澳大利亚最早的铁路与轨距不一",
+   "description": "铁路由各殖民地自建，最早为1854年维多利亚引进第一辆蒸汽机车；此后各线飞速增长却互不协调，到联邦要连接时轨距不一致，难以对接。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "铁路建设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "澳大利亚的第一批铁路建在各殖民地"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "最早为1854年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "最早是在 1854 年，当时人们在维多利亚引进了第一辆蒸汽机车"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "各殖民地各自建线，互不协调，导致轨距不一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "此后，其他殖民地的铁路线飞速增长，但彼此之间没有任何协调"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记首建与轨距问题，不记各线里程",
+     "state": "inferred",
+     "basis": "来源只作后果说明",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "因而在联邦建立、要把它们连接在一起的时候，它们在尺度上很不一致，难以对接"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "轨距不一是本章\"各殖民地各自为战\"最具体的代价，与后文展览的\"缺少统一规则\"同源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-phoenix-foundry-ch14",
+   "title": "凤凰铸铁厂",
+   "description": "澳大利亚火车机车的主要生产商；1871年从维多利亚铁路公司接到第一份蒸汽机车订单，1883年完成100辆，四年后又完成100辆，同时为西澳采矿业造大型设备。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Phoenix Foundry（凤凰铸铁厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "火车机车的主要生产商是凤凰铸铁厂（Phoenix Foundry）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "蒸汽机车；采矿大型设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单"
+      },
+      {
+       "block": "S0106",
+       "quote": "凤凰铸铁厂还为西澳采矿工业生产大型设备"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "1883年完成100辆机车，四年后再完成100辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "到了1883年，该厂已经完成了100辆机车，四年后又完成了100辆"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记订单与产量，不记其设计来源",
+     "state": "inferred",
+     "basis": "来源只作生产交代",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-australian-locomotive-imitation-ch14",
+   "title": "澳大利亚机车设计靠仿造",
+   "description": "本地机车产量虽大，但设计并非原创，大多仿造由国外公司设计建造的进口机车。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "本地制造的机车设计并非原创，多仿造进口机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "当然，其设计并非原创。大多仿造由国外其他公司设计建造的进口机车"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "到80年代大多数铁路设备已可在本地生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "但到了80年代，大多数设备就可以在本地生产了"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "凤凰铸铁厂的产量增长与设计仿造同时发生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "到了1883年，该厂已经完成了100辆机车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记设计与制造的分工，不记各型机车的技术参数",
+     "state": "inferred",
+     "basis": "来源只作判断",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "大多仿造由国外其他公司设计建造的进口机车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-newport-railway-workshops-ch14",
+   "title": "纽波特铁路工厂",
+   "description": "凤凰铸铁厂最主要的竞争者，1882年前后在墨尔本附近开办。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Newport Railway Workshops（纽波特铁路工厂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "凤凰最主要的竞争者是纽波特铁路工厂（Newport Railway Workshops）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1882年前后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "它于1882年前后在墨尔本附近开"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "墨尔本附近",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "它于1882年前后在墨尔本附近开"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "铁路机车与车辆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "凤凰最主要的竞争者是纽波特铁路工厂（Newport Railway Workshops）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与竞争地位，不记其产量",
+     "state": "inferred",
+     "basis": "来源只作竞争交代",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "凤凰最主要的竞争者是纽波特铁路工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-crystal-palace-australia-ch14",
+   "title": "1851年水晶宫博览会上的澳大利亚",
+   "description": "在1851年水晶宫博览会上，除塔斯马尼亚的家具外，澳大利亚分部缺少成品；但国内已有很强的推动制造业发展的意愿。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1851年水晶宫上澳大利亚分部除塔斯马尼亚家具外缺少成品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "在 1851 年的水晶宫博览会上，除了来自塔斯马尼亚的家具之外，澳大利亚分部是缺少成品的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国内却有着很强的推动制造业发展的意愿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "尽管如此，国内却有着很强的推动制造业发展的意愿"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "各殖民地因此举办许多展览以提升农工产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "由此，各殖民地举办了很多展览，以提升其农工产品"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "展会中器具、装置与机械捉襟见肘，组织者须依赖国外参展者提供具现代性的展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "而在澳大利亚的展会中，这些东西却捉襟见肘"
+      },
+      {
+       "block": "S0107",
+       "quote": "那些组织者们要依赖国外的参展者来提供具有现代性的展品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展品构成与应对，不记各届展会的评奖",
+     "state": "inferred",
+     "basis": "来源只作展况描述",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "澳大利亚分部是缺少成品的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-colonial-exhibitions-dependence-ch14",
+   "title": "殖民地展览对外国展品的依赖",
+   "description": "澳大利亚并非不能形成大机器生产的气候，而是地方车间与工厂各自为战、缺少统一规则，故展会须靠外国展品补足\"现代性\"。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "问题不在不能生产，而在各厂各自为战、缺少统一规则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "并不是说澳大利亚没有能够快速形成一种大机器生产的气候"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "地方上的车间和工厂各自为战，缺少统一规则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "而是这些地方上的车间和工厂都在各自为战，缺少统一规则"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "其结果是展会组织者依赖国外参展者提供具现代性的展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "那些组织者们要依赖国外的参展者来提供具有现代性的展品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记产业组织问题，不记具体工厂",
+     "state": "inferred",
+     "basis": "来源只作结构判断",
+     "evidence": [
+      {
+       "block": "S0107",
+       "quote": "缺少统一规则"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-hoffenberg-machine-exhibitions-ch14",
+   "title": "霍芬伯格论殖民地机器展览",
+   "description": "据霍芬伯格，机器展览在澳大利亚各殖民地非常流行，包括北美机械尤其是农机的展示；1872年悉尼大都会展览的观众把机器视为工业化了的耕种手段。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "机器展览在各殖民地非常流行，农用机械需求尤大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样，机器展览在澳大利亚各殖民地是非常流行的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "展览包括北美洲机械的展示，尤其是需求量很大的农用机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "这包括北美洲机械的展示，尤其是需求量很大的农用机械"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1872年悉尼大都会展览的参观者把机器视为工业化了的耕种手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "1872年悉尼大都会展览的参观者们将机器视为工业化了的耕种手段"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "数年后加拿大人展出了自己的农业设备，形成对照",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "然而加拿大人却在数年之后展出了他们自己的农业设备"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展览与观众认知，不记展品清单",
+     "state": "inferred",
+     "basis": "来源转述他人判断",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "机器展览在澳大利亚各殖民地是非常流行的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-melbourne-intercolonial-1866-ch14",
+   "title": "首届墨尔本跨殖民地展会",
+   "description": "1866年举办，其特殊产物是筹建工业和技术博物馆的计划，意在教育公众与未来的机械师和工匠；博物馆1870年开放，效法欧洲类似场馆。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "跨殖民地展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "首届墨尔本跨殖民地展会举办于1866年"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1866年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "首届墨尔本跨殖民地展会举办于1866年"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "促成一个工业与技术博物馆计划，1870年开放",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "它的一个特殊产物是筹建工业和技术博物馆的计划"
+      },
+      {
+       "block": "S0108",
+       "quote": "博物馆于1870年开放"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展会与博物馆的因果，不记展品与评奖",
+     "state": "inferred",
+     "basis": "来源只作事件交代",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "首届墨尔本跨殖民地展会举办于1866年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "museum",
+   "role": "subject",
+   "id": "institution-industrial-technological-museum-ch14",
+   "title": "墨尔本工业和技术博物馆",
+   "description": "1866年跨殖民地展会的产物，1870年开放，效法欧洲类似场馆；收藏工业材料样品与机器模型，用以向公众及未来的机械师、工匠普及知识。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "工业和技术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "筹建工业和技术博物馆的计划"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1870年开放",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "博物馆于1870年开放"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "墨尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "首届墨尔本跨殖民地展会举办于1866年"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "工业材料样品；机器模型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "这个博物馆会有工业材料的样品和机器的模型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与收藏取向，不记其后的馆史",
+     "state": "inferred",
+     "basis": "来源只作建馆说明",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "它效法欧洲类似的场馆"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-sydney-international-1879-ch14",
+   "title": "悉尼首个国际性展览",
+   "description": "1879年在悉尼举办，是澳大利亚第一个国际性展览，第二年在墨尔本又办一届；两者都试图仿效欧洲自1851年之后的历次博览会。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "1879年，澳大利亚在悉尼举办了第一个国际性展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1879年，次年墨尔本再办一届",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "1879年，澳大利亚在悉尼举办了第一个国际性展览，第二年在墨尔本又举办了一届"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "两届均以欧洲1851年之后的博览会为范本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "它们都试图仿效那些欧洲自1851年之后举办的历次"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记首办时间与范本，不记展馆与展品",
+     "state": "inferred",
+     "basis": "来源只作事件交代",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "澳大利亚在悉尼举办了第一个国际性展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-melbourne-centennial-1888-ch14",
+   "title": "1888年墨尔本百年国际展会",
+   "description": "19世纪澳大利亚较出色的一届展会，展示本国在家具、玻璃、陶瓷、染织与机械等领域的成就。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1888年墨尔本百年国际展会是较为出色的一届"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1888年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1888年墨尔本百年国际展会是较为出色的一届"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "集中展示家具、玻璃、陶瓷、染织与机械等门类成就",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "展示了一系列澳大利亚在家具、玻璃、陶瓷、染织和机械等领域所取得的成就"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展出门类，不记评奖与参观人数",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1888年墨尔本百年国际展会是较为出色的一届"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-exhibitions-industrial-will-ch14",
+   "title": "展览热与工业化的意愿",
+   "description": "悉尼、墨尔本两届国际展之后，展览在19世纪余下时间层出不穷；到联邦建立时几乎所有殖民地都至少办过一次会展，说明工业化意愿已遍布大陆，但实现条件尚未齐备。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展览遍布各殖民地，说明工业化意愿已遍及大陆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "在建立联邦之际，几乎所有的澳大利亚殖民地都已至少举办过一次会展了"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "两届国际展之后，展览在19世纪余下时间层出不穷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "有太多的展览紧随其后举办，在19世纪余下来的时间里层出不穷"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "阿德莱德、朗塞斯顿、霍巴特与西澳相继办展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "1887年的阿德莱德庆典国际会展，1891年在朗塞斯顿举办的塔斯马尼亚国际会展；四年之后在霍巴特又举办了一次；还有1899年的西澳大利亚国际矿业和工业展览会"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "意愿虽遍布，但实现这种意愿的条件还没有齐备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "这说明工业化的意愿已遍布这片大陆，尽管实现这种意愿的条件还没有齐备"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展览密度与意愿，不记各届的组织者",
+     "state": "inferred",
+     "basis": "来源只作总体判断",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "在建立联邦之际，几乎所有的澳大利亚殖民地都已至少举办过一次会展了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这句\"意愿已备、条件未备\"是全章的判断句，也是后面新西兰部分的共同前提。",
+   "questions": ""
+  }
+ ]
+}

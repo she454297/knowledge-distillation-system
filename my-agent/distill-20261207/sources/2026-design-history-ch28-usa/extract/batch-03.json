@@ -1,0 +1,1005 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-great-depression-ch28",
+   "title": "1929年股市崩盘与大萧条",
+   "description": "1929年10月股市崩盘终结20年代繁荣，导致30年代大萧条与大规模失业。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "20世纪20年代的经济繁荣由于1929年10月的股市崩盘而破灭，这导致了20世纪30年代的大萧条"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1929年10月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "20世纪20年代的经济繁荣由于1929年10月的股市崩盘而破灭"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "股市崩盘终结经济繁荣并导致大萧条；富兰克林·D.罗斯福1932年当选总统时约25%的劳动力失业、家庭收入降低约40%",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "这导致了20世纪30年代的大萧条"
+      },
+      {
+       "block": "S0023",
+       "quote": "富兰克林·D.罗斯福1932年当选总统时，市场崩溃以来，约 $25\\%$ 的劳动力失业，家庭收入降低约 $40\\%$"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记崩盘的具体诱因",
+     "state": "not_found",
+     "scope": "崩盘诱因未见于本章",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "由于1929年10月的股市崩盘而破灭"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它构成新政与政府介入设计的直接背景。",
+   "questions": "崩盘诱因需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-new-deal-ch28",
+   "title": "罗斯福新政",
+   "description": "罗斯福为应对大萧条推出的一系列政策，通过建立机构创造就业、稳定银行并提供社会保障。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "罗斯福的政策统称为“新政”，其目标之一是通过创造成千上万的工作机会刺激经济",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "罗斯福的政策统称为“新政”。它的目标之一是通过创造成千上万的工作机会刺激经济"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "建立平民保育团、公共事业振兴署与社会保障局；新政前100天推出条例稳定银行系统并建立田纳西河谷管理局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "设置了“平民保育团”，它雇佣了250万名年轻人，通过植树和其他方式改造大片林地"
+      },
+      {
+       "block": "S0024",
+       "quote": "还有“公共事业振兴署”，每年雇佣包括许多艺术家、作家、音乐家、演员和设计师在内的200多万员工"
+      },
+      {
+       "block": "S0024",
+       "quote": "联邦政府还创办了一个新的机构“社会保障局”，确保退休工人的收入"
+      },
+      {
+       "block": "S0023",
+       "quote": "罗斯福在就职的前100天，就推出了一系列条例稳定银行系统，为政府提供了新的监管权力，并且建立了田纳西河谷管理局"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "从1932年到1937年之间，罗斯福总统将失业率减少到9%，之后数据一直保持稳定",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "从1932年到1937年之间，罗斯福总统将失业率减少到 $9\\%$ ，之后的数据一直保持稳定"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未展开新政各机构间的权责关系",
+     "state": "not_found",
+     "scope": "机构权责关系未见于本章",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "在罗斯福政府建立的各种机构中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把艺术家与设计师纳入联邦就业与公共项目体系。",
+   "questions": "机构权责关系需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "context",
+   "id": "institution-wpa-ch28",
+   "title": "公共事业振兴署（WPA）",
+   "description": "新政机构，每年雇佣包括艺术家与设计师在内的200多万员工，从事壁画、戏剧、海报与公共设施改善。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "公共事业振兴署",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "还有“公共事业振兴署”，每年雇佣包括许多艺术家、作家、音乐家、演员和设计师在内的200多万员工"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "画壁画、写戏剧、创作海报，逐步改善成千上万所学校、医院、机场以及其他公共设施",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "画壁画、写戏剧、创作海报，逐步改善成千上万 所学校、医院、机场以及其他公共设施"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "雇佣许多艺术家、作家、音乐家、演员和设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "每年雇佣包括许多艺术家、作家、音乐家、演员和设计师在内的200多万员工"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未列其具体设计项目名称",
+     "state": "not_found",
+     "scope": "具体项目名称未见于本章",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "画壁画、写戏剧、创作海报，逐步改善成千上万 所学校、医院、机场以及其他公共设施"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国政府直接赞助设计与艺术创作的重要渠道。",
+   "questions": "具体项目名称需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-paris-1925-expo-us-ch28",
+   "title": "巴黎国际装饰艺术博览会对美国的邀请",
+   "description": "法国邀请美国设计建造博览会美国展厅，胡佛未认识到其战略价值，仅派代表团参展并准备报告。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "当法国巴黎“国际装饰艺术博览会”向美国发出邀请，请其设计和建造博览会的美国展厅的时候"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "本章未给出该博览会的举办年份",
+     "state": "not_found",
+     "scope": "举办年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "当法国巴黎“国际装饰艺术博览会”向美国发出邀请，请其设计和建造博览会的美国展厅的时候"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "胡佛向被挑选出的一些制造商征求意见，认为美国没有什么有价值的东西可以展出；他没能提议建立展厅，但后来派了一支代表团去巴黎参展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他向被挑选出的一些制造商征求意见，并且遵循了他们的意见，认为美国没有什么有价值的东西可以展出"
+      },
+      {
+       "block": "S0026",
+       "quote": "由于这些意见，他没能提议建立一个展厅，但他后来派了一支代表团去巴黎参展"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "代表团准备了一份很长的报告阐述他们对美国工业的重要意义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "并准备了一份很长的报告阐述他们对美国工业的重要意义"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记博览会的举办年份（相关年份在第25章）",
+     "state": "not_found",
+     "scope": "举办年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "法国巴黎“国际装饰艺术博览会”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它触发了美国对现代设计与工业展览价值的重新认识。",
+   "questions": "举办年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "context",
+   "id": "idea-hoover-craft-gender-ch28",
+   "title": "胡佛的工业美术性别观",
+   "description": "胡佛认为工业美术是妇女的工作，其首要目的是建立“艺术和趣味的原则”，反映工程师对设计/装饰的性别分工观。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工业美术是妇女的工作，而它的首要目的是建立“艺术和趣味的原则”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "胡佛表明了他的理念，工业美术是妇女的工作，而它的首要目的是建立“艺术和趣味的原则”"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "作为一名工程师，他认为塑造物品和开发它的机械功能的艰难设计是男人的工作，而装饰则应该留给妇女的感觉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "他的反应说明作为一名工程师，他认为塑造物品和开发它的机械功能的艰难设计是男人的工作，而装饰则应该留给妇女细腻 的感觉"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "由于这样的理念，他不太可能认识到巴黎展会对美国经济的价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "由于这样的理念，他不太可能认识到巴黎展会对美国经济的价值"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未讨论此观念在当时受到的批评",
+     "state": "not_found",
+     "scope": "当时批评未见于本章",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "胡佛表明了他的理念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示了装饰与设计职业化过程中的性别偏见。",
+   "questions": "当时批评需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-charles-richards-ch28",
+   "title": "查尔斯·R.理查兹（Charles R. Richards）",
+   "description": "巴黎代表团领导之一，促使胡佛组织代表团，推动“工业中的艺术”调查并长期倡导应用艺术。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles R. Richards",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "查尔斯·R.理查兹（Charles R. Richards, 1865—1936）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "应用艺术倡导者、美国博物馆协会理事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "领导之一是查尔斯·R.理查兹（Charles R. Richards, 1865—1936），也是他促使胡佛组织这个代表团"
+      },
+      {
+       "block": "S0029",
+       "quote": "他成为了美国博物馆协会理事"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "推动“工业中的艺术”调查；从巴黎博览会选取400件产品在全国博物馆举办展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "一部分原因是他被1920年美国应用艺术大量调查所打动。这个被称为“工业中的艺术”的调查"
+      },
+      {
+       "block": "S0029",
+       "quote": "从这次博览会选取了400件产品，在从美国东海岸到中西部的多个博物馆举办了展览"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1865—1936",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "查尔斯·R.理查兹（Charles R. Richards, 1865—1936）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整著作清单",
+     "state": "not_found",
+     "scope": "完整著作清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "然而，理查兹仍是应用艺术的主要倡导者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是通过博物馆推广现代设计的关键组织者。",
+   "questions": "著作清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-art-in-industry-ch28",
+   "title": "《工业中的艺术》调查",
+   "description": "1920年美国应用艺术调查，覆盖家具、灯具、印刷、时装、纺织、壁纸、陶瓷及欧美应用艺术教育。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《工业中的艺术》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "这个被称为“工业中的艺术”的调查"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "调查报告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "一部分原因是他被1920年美国应用艺术大量调查所打动"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1920年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "一部分原因是他被1920年美国应用艺术大量调查所打动"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "覆盖了许多制造领域，从家具和灯具设计到印刷、时装、纺织品、壁纸和陶瓷；包含了对欧洲应用艺术教育和许多美国应用艺术学校的广泛讨论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "覆盖了许多制造领域，从家具和灯具设计到印刷、时装、纺织品、壁纸和陶瓷"
+      },
+      {
+       "block": "S0028",
+       "quote": "调查也包含了对欧洲应用艺术教育和许多美国的应用艺术学校的广泛讨论"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该调查的主持机构",
+     "state": "not_found",
+     "scope": "主持机构未见于本章",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "这个被称为“工业中的艺术”的调查"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国系统调查应用艺术状况的早期文献。",
+   "questions": "主持机构需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-richard-bach-ch28",
+   "title": "理查德·巴赫（Richard Bach）",
+   "description": "大都会博物馆“产业关系部”领导，通过组织年展促进应用艺术发展。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Bach",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "理查德·巴赫（Richard Bach, 1887—1968）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "大都会博物馆产业关系部领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "1918年，他被委任为大都会博物馆新设的“产业关系部”的领导"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "通过组织一系列年展促进应用艺术发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "20世纪二三十年代，巴赫通过组织一系列年展，在促进应用艺术发展中起到了重要作用"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "多年来他对设计的概念还停留在将历史风格应用在当代商品的造型设计上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "尽管多年来他对设计的概念还停留在将历史风格应用在当代商品的造型设计上"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "理查德·巴赫（Richard Bach, 1887—1968）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未列其组织的年展完整清单",
+     "state": "not_found",
+     "scope": "年展完整清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "通过组织一系列年展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表博物馆推动产业设计的重要路径。",
+   "questions": "年展清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "context",
+   "id": "person-john-dana-ch28",
+   "title": "约翰·科顿·达纳（John Cotton Dana）",
+   "description": "纽瓦克博物馆馆长，20年代不断举办应用艺术展览，展出便宜的日用产品以提升公众趣味。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Cotton Dana",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "约翰·科顿·达纳（John Cotton Dana）若干年前曾在纽瓦克博物馆举办的突破性的展览（见第17章）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "博物馆馆长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "曾在纽瓦克博物馆举办的突破性的展览"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "20世纪20年代不断举办应用艺术展览，展出便宜的日用产品，试图提升公众趣味",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "20世纪20年代，达纳不断举办应用艺术展览，展出便宜的日用产品，试图提升公众趣味"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年（第17章有更多记述）",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "约翰·科顿·达纳（John Cotton Dana）若干年前曾在纽瓦克博物馆举办的突破性的展览（见第17章）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以博物馆展览推动日常美学的大众化。",
+   "questions": "生卒年与第17章内容需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-herman-rosse-ch28",
+   "title": "赫尔曼·罗斯（Herman Rosse）",
+   "description": "芝加哥艺术学院装饰设计系主任，建筑与室内设计师出身，后进入电影业任美术总监。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Herman Rosse",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "赫尔曼·罗斯（Herman Rosse, 1887—1965）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "装饰设计系主任、建筑和室内设计师、电影美术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "在领导艺术学院的装饰设计系担任系主任的赫尔曼·罗斯"
+      },
+      {
+       "block": "S0031",
+       "quote": "罗斯出身建筑和室内设计师，后来进入电影业担任美术总监和道具、服装设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在芝加哥艺术学院装饰设计系任系主任；后进入电影业担任美术总监和道具、服装设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "20世纪20年代初在领导艺术学院的装饰设计系担任系主任的赫尔曼·罗斯"
+      },
+      {
+       "block": "S0031",
+       "quote": "罗斯出身建筑和室内设计师，后来进入电影业担任美术总监和道具、服装设计师"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1965",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "赫尔曼·罗斯（Herman Rosse, 1887—1965）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未列其具体设计作品",
+     "state": "not_found",
+     "scope": "具体作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "罗斯出身建筑和室内设计师，后来进入电影业担任美术总监和道具、服装设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他显示设计教育与电影美术之间的职业流动。",
+   "questions": "具体作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-department-store-taste-ch28",
+   "title": "百货商场作为趣味塑造者",
+   "description": "历史学家温迪·卡普兰指出，百货商场在刺激公众趣味上甚至超过博物馆，从展示欧洲商品转向推介美国设计师作品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "百货商场在刺激公众趣味的作用上甚至超过了博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "历史学家温迪·卡普兰（Wendy Kaplan）指出，百货商场在刺激公众趣味的作用上甚至超过了博物馆"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "商场不致力于过去的物品，而是提倡新的现代风格，最初通过展示许多来自欧洲的商品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "商场不致力于过去的物品，而是提倡新的现代风格，并且也是这么实践的，最初通过展示许多来自欧洲的商品"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "巴黎博览会是最重要的刺激来源，但后来百货商场开始推介美国设计师设计的现代家具和装饰品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "巴黎博览会是最重要的刺激来源，但后来这些百货商场开始推介美国设计师设计的现代家具和装饰品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未展开卡普兰的著作信息",
+     "state": "not_found",
+     "scope": "著作信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "历史学家温迪·卡普兰（Wendy Kaplan）指出"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把商业零售空间确立为现代设计传播的关键场域。",
+   "questions": "卡普兰著作需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-macys-art-in-industry-ch28",
+   "title": "梅西百货“工业中的艺术展”",
+   "description": "1928年梅西百货举办的大型现代设计展览，由奥斯汀·珀维斯组织、李·西蒙森设计，欧洲大师参与，吸引大量观众。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "梅西百货一年后又举办了另一场规模更大的展览——“工业中的艺术展”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "紧接1927年“贸易中的艺术展”一年之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "第一家百货商场的展览是1927年梅西百货的“贸易中的艺术展”"
+      },
+      {
+       "block": "S0033",
+       "quote": "梅西百货一年后又举办了另一场规模更大的展览——“工业中的艺术展”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "这场展览由梅西百货新的设计部的领导、画家奥斯汀·珀维斯组织，由西蒙森担纲设计，著名欧洲设计师约瑟夫·霍夫曼、莫里斯·杜佛尼、布鲁诺·保罗和吉奥·庞蒂参与",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这场展览由梅西百货的新的设计部的领导、画家奥斯汀·珀维斯（Austin Purvis, 生卒不详）组织，由西蒙森担纲设计"
+      },
+      {
+       "block": "S0033",
+       "quote": "著名欧洲设计师约瑟夫·霍夫曼、莫里斯·杜佛尼、布鲁诺·保罗和吉奥·庞蒂参与了这次展览"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "这场展览在一周内吸引了10万名观众，这个数字只被洛德 & 泰勒公司同年举办的现代法国装饰艺术展（20多万名观众）超越",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "这场展览毫无疑问地在一周内吸引了10万名观众"
+      },
+      {
+       "block": "S0033",
+       "quote": "这个数字只被梅西百货的竞争 对手洛德 & 泰勒公司超越过，它同年举办的现代法国装饰艺术展吸引了 20 多万名观众"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "受到这些纽约展览的大量观众的带动，全国上下的其他百货公司都开始举办现代家具和装饰艺术展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "受到这些纽约展览的大量观众的带动，全国上下的其他百货公司都开始举办现代家具和装饰艺术展览"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展览的展期长度",
+     "state": "not_found",
+     "scope": "展期长度未见于本章",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "在一周内吸引了10万名观众"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志美国百货业成为现代设计大众传播的核心机构。",
+   "questions": "展期长度需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-lee-simonson-ch28",
+   "title": "李·西蒙森（Lee Simonson）",
+   "description": "纽约剧场道具设计师，为梅西百货两次展览担纲设计，把剧场魔幻视觉效果带到百货商场。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lee Simonson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "李·西蒙森（Lee Simonson, 1888—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "剧场道具设计师、展览设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "作为一名曾经的纽约著名剧场道具设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计梅西百货“贸易中的艺术展”与“工业中的艺术展”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "李·西蒙森（Lee Simonson, 1888—1967）设计了这次展览"
+      },
+      {
+       "block": "S0033",
+       "quote": "由西蒙森担纲设计"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "他试图将同样的魔幻视觉效果带到百货商场中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "他试图将同样的魔幻视觉效果带到百货商场中"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "李·西蒙森（Lee Simonson, 1888—1967）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "李·西蒙森（Lee Simonson, 1888—1967）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把舞台设计经验转译为商业展览的视觉语言。",
+   "questions": "更多作品需另查。"
+  }
+ ]
+}

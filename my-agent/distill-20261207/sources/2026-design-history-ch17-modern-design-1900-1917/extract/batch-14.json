@@ -1,0 +1,1750 @@
+{
+ "doc_id": "2026-design-history-ch17-modern-design-1900-1917",
+ "batch": "batch-14",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-atf-ch17",
+   "title": "美国文字创建公司（ATF, American Type Founders）",
+   "description": "1892 年由 23 家文字铸造厂联合建立，在 1933 年破产倒闭之前一直是世界最大的文字铸造厂；为避开与新型莱诺整行铸排机公司的竞争，召集合伙公司本顿、瓦尔多公司及林恩·博伊德·本顿，于 1885 年对自动文字切割器申请专利；兼并后要求本顿设立文字设计部，这是以铸造金属文字为传统目的的工厂中成立的第一个设计部。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "American Type Founders（美国文字创建公司，ATF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "23家文字铸造厂联合建立美国文字创建公司（ATF）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "多家铸造厂的联合公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "23家文字铸造厂联合建立美国文字创建公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1892 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "1892年，23家文字铸造厂联合建立美国文字创建公司（ATF）"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1933 年破产倒闭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "它在1933年破产倒闭之前"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "倒闭前一直是世界最大的文字铸造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "一直是世界最大的文字铸造厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "金属活字与字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "用自动文字切割器去切掉金属中突起的文字"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "林恩·博伊德·本顿（1844—1932年）；莫里斯·福勒·本顿（1872—1948年，1898 年任设计部主管）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "合作伙伴林恩·博伊德·本顿（Linn Boyd Benton, 1844—1932年）"
+      },
+      {
+       "block": "S0301",
+       "quote": "本顿雇用了自己的儿子莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年）"
+      },
+      {
+       "block": "S0301",
+       "quote": "小本顿在1898年当上部门的主管"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "兼并后设立文字设计部，为铸字厂内首个设计部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "这是在以铸造金属文字为传统目的而不是以文字设计为目的工厂中，成立的第一个设计部"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记合并资本与各厂名称",
+     "state": "inferred",
+     "basis": "合并资本与厂名本章无据",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "23家文字铸造厂联合建立"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次横向合并造就世界最大铸字厂，也第一次把\"字体设计\"设为厂内部门。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-benton-pantograph-ch17",
+   "title": "自动文字切割器（1885 年专利）",
+   "description": "ATF 为避开与莱诺整行铸排机公司竞争，联合本顿、瓦尔多公司及林恩·博伊德·本顿于 1885 年申请专利的机器：通过操作器跟踪已画好的文字，运用缩放仪原理，设置刳刨机制定大小，用自动切割器切掉金属中突起的文字，大大提升切割速率，对铸造新字体尤为重要。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体雕刻机械（缩放仪式）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "在1885年对一个自动文字切割器申请专利"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "林恩·博伊德·本顿（1844—1932年）；本顿、瓦尔多公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "以及合作伙伴林恩·博伊德·本顿（Linn Boyd Benton, 1844—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "在1885年对一个自动文字切割器申请专利"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "美国文字创建公司（ATF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "美国文字创建公司召集它的合伙公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字坯（本章未记具体合金）",
+     "state": "inferred",
+     "basis": "合金成分本章未记",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "用自动文字切割器去切掉金属中突起的文字"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以缩放仪原理按已画好的字样自动缩放雕刻，取代手工刻字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "通过一个操作器跟踪已经画好的文字，运用缩放仪的原理，设置刳刨机制定大小"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "机器大幅提升切割速率，对新字体的铸造尤为重要",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "这个机器大大地提升了文字切割速率，对于铸造新的字体尤为重要"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记机型、产量与存世实物",
+     "state": "not_found",
+     "scope": "机型、产量与实物本章无据",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "对一个自动文字切割器申请专利"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记专利号与其后改进型",
+     "state": "inferred",
+     "basis": "专利号与改进型本章无据",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "在1885年对一个自动文字切割器申请专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "没有这台机器，就没有 20 世纪字体工业的规模——它是字体设计的\"生产工具革命\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-benton-linn-boyd-ch17",
+   "title": "林恩·博伊德·本顿",
+   "description": "1844—1932 年，与 ATF 合伙公司合作，1885 年对自动文字切割器申请专利；ATF 兼并后被要求设立文字设计部，并雇用其子莫里斯·福勒·本顿协助工作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Linn Boyd Benton, 1844—1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "林恩·博伊德·本顿（Linn Boyd Benton, 1844—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1844—1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "林恩·博伊德·本顿（Linn Boyd Benton, 1844—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体雕刻机械发明者；设计部创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "本顿被要求设立一个文字设计部"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "本顿、瓦尔多公司；其子莫里斯·福勒·本顿（1872—1948年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "本顿雇用了自己的儿子莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "自动文字切割器（1885）；ATF 文字设计部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0297",
+       "quote": "在1885年对一个自动文字切割器申请专利"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在 ATF 的职务名称",
+     "state": "inferred",
+     "basis": "职务名称本章无据",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "本顿被要求设立一个文字设计部"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "父亲造机器、儿子造字体——ATF 的字体霸权是父子两代的技术+设计组合。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-benton-morris-ch17",
+   "title": "莫里斯·福勒·本顿",
+   "description": "1872—1948 年，林恩·博伊德·本顿之子，1898 年成为 ATF 文字设计部主管；毕生效力 ATF，设计超过 260 种字体；早期任务是标准化各铸造厂不同大小与样式的字体，并采用一套标准系统（1886 年起其他铸造厂陆续采用）；此后从外部获取新字体并自行设计，作品包括富兰克林哥特风（1912）、奥沃（1911）等。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Morris Fuller Benton, 1872—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1948 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师；ATF 设计部主管（1898 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "小本顿在1898年当上部门的主管"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "美国文字创建公司（ATF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "小本顿把毕生事业都献给了美国文字创建公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "超过 260 种字体，含富兰克林哥特风（1912）、奥沃（1911）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "他设计了超过260种字体"
+      },
+      {
+       "block": "S0328",
+       "quote": "在1911年，本顿还创作了一种新颖的字体，叫奥沃字体（Hobo）"
+      },
+      {
+       "block": "S0299",
+       "quote": "图 17.29：莫里斯·福勒·本顿，富兰克林哥特风，1912 年。"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "一战前在字体设计方面最大的对手是索尔·赫斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "一战前，本顿在字体设计方面最大的对手是索尔·赫斯（Sol Hess, 1886—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景",
+     "state": "inferred",
+     "basis": "教育背景本章无据",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "小本顿在1898年当上部门的主管"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "260 余种字体、一套标准化系统、一个部门——他几乎以一己之力定义了美国的字体工业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-atf-standardization-ch17",
+   "title": "ATF 的字体标准化系统（1886 年起推行）",
+   "description": "小本顿在 ATF 的第一项任务是标准化来自各铸造厂不同大小与样式的字体，为此采用一套标准系统；1886 年起其他文字铸造厂陆续决定采用这一标准。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以统一的大小与样式系统整理各厂字体，形成行业通用标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "开始他的任务是标准化来自各个铸造厂不同大小和样式的字体"
+      },
+      {
+       "block": "S0301",
+       "quote": "为此，他采用了一个标准的系统"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "莫里斯·福勒·本顿；美国文字创建公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "开始他的任务是标准化来自各个铸造厂不同大小和样式的字体"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "合并前各厂字号与样式互不统一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "标准化来自各个铸造厂不同大小和样式的字体"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1886 年起其他铸造厂陆续采用该标准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "1886年，其他文字铸造厂都决"
+      },
+      {
+       "block": "S0314",
+       "quote": "定采用这一标准"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "为美国字体工业提供统一的技术语言，类似德国的类型化",
+     "state": "inferred",
+     "basis": "本章未直接与德国类型化作比较，此处据其性质推得",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "为此，他采用了一个标准的系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系统的具体分级与编号方式",
+     "state": "inferred",
+     "basis": "分级与编号本章无据",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "一个标准的系统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"标准系统\"与德国的\"类型化\"是同一件事的两种说法：先统一度量，才能规模生产。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-franklin-gothic-ch17",
+   "title": "富兰克林哥特风（Franklin Gothic，1912，图17.29）",
+   "description": "本顿设计的字体中沿用最久的一种，对 19 世纪传统英格兰无衬线字体进行现代化改良。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "无衬线铅字字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "图 17.29：莫里斯·福勒·本顿，富兰克林哥特风，1912 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "莫里斯·福勒·本顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "莫里斯·福勒·本顿，富兰克林哥特风"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "富兰克林哥特风，1912 年"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "美国文字创建公司（ATF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "小本顿把毕生事业都献给了美国文字创建公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属铅字（本章未记字号与字符集）",
+     "state": "inferred",
+     "basis": "字号与字符集本章未记",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "富兰克林哥特风"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "对 19 世纪传统英格兰无衬线字体作现代化改良",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "它对19世纪传统英格兰没有衬线的字体进行现代化改良（图17.29）"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "本顿另作斜体、简体、极简体、宽体、阴影字、草书，以及 1903 年另类哥特风、1908 年新哥特风等变体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "本顿创作了几个字体，包括斜体、简体、极简体、宽体、阴影字和草书"
+      },
+      {
+       "block": "S0327",
+       "quote": "包括1903年创作的另类哥特风字体和1908年的新哥特风字体"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "见本书图17.29",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "图 17.29：莫里斯·福勒·本顿，富兰克林哥特风，1912 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记其字号系列与完整字符集",
+     "state": "not_found",
+     "scope": "字号与字符集本章无据",
+     "evidence": [
+      {
+       "block": "S0299",
+       "quote": "富兰克林哥特风，1912 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其原型字体的具体来源",
+     "state": "inferred",
+     "basis": "原型来源本章无据",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "对19世纪传统英格兰没有衬线的字体进行现代化改良"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "富兰克林哥特风至今仍在用——它是美国字体史上最长寿的作品之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-hess-sol-ch17",
+   "title": "索尔·赫斯",
+   "description": "1886—1953 年，在费城兰斯顿莫诺铸排机公司工作，是一战前本顿在字体设计方面最大的对手；他重画并重新改编了莱诺铸排机用于铸造的材料，供莫诺铸排机使用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sol Hess, 1886—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "索尔·赫斯（Sol Hess, 1886—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1953 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "索尔·赫斯（Sol Hess, 1886—1953年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "这个人在费城的兰斯顿莫诺铸排机公司工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "兰斯顿莫诺铸排机公司（费城）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "在费城的兰斯顿莫诺铸排机公司工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为莫诺铸排机重画改编莱诺铸排机的铸造材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "他重画并重新改编了莫诺铸排机上印刷莱诺铸排机用于铸造材料"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被视为一战前本顿最大的竞争对手",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "一战前，本顿在字体设计方面最大的对手是索尔·赫斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体字体作品",
+     "state": "inferred",
+     "basis": "具体字体作品本章无据",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "索尔·赫斯（Sol Hess, 1886—1953年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两大排字机阵营（莱诺 vs 莫诺）之间的字体互译，是这场竞争的技术实质。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-hobo-ch17",
+   "title": "奥沃字体（Hobo，1911）",
+   "description": "本顿 1911 年创作的新颖字体，与奥托·艾克曼设计的一种字体有相似之处，但含特殊元素，如小写字母的高度与特殊曲线；这种风格 19 世纪已开始盛行，尤其在木版画设计上。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "展示用铅字字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "在1911年，本顿还创作了一种新颖的字体，叫奥沃字体（Hobo）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "莫里斯·福勒·本顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "本顿还创作了一种新颖的字体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1911 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "在1911年，本顿还创作了一种新颖的字体"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "美国文字创建公司（ATF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "小本顿把毕生事业都献给了美国文字创建公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属铅字（本章未记字号与字符集）",
+     "state": "inferred",
+     "basis": "字号与字符集本章未记",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "叫奥沃字体（Hobo）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以小写字母高度与特殊曲线造成非规范感，风格源自 19 世纪木版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "但是奥沃字体包含了一些特别的元素，如小写字母的高度和特殊的曲线"
+      },
+      {
+       "block": "S0328",
+       "quote": "这种设计风格在19世纪开始盛行，尤其是在木版画的设计上"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "与奥托·艾克曼所设计的一种字体有相似之处",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "奥沃字体跟奥托·艾克曼设计的一种字体有相似之处"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记其字号系列与销量",
+     "state": "not_found",
+     "scope": "字号与销量本章无据",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "叫奥沃字体（Hobo）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与艾克曼字体的具体差异",
+     "state": "inferred",
+     "basis": "具体差异本章无据",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "跟奥托·艾克曼设计的一种字体有相似之处"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"手写感\"的展示字体在 1911 年出现，说明无衬线主流之外还有一条\"反规范\"的支线。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-tribal-typefaces-ch17",
+   "title": "美国铸字业的\"部落字体\"与异域字体",
+   "description": "一种新型字体与移民大量涌入有关：这些移民说部落语言，其语言不依赖英语书写系统，通常以卡通漫画形式表达；字体史学家保罗·肖称最古老的部落字体是布鲁斯的\"1048 号装饰字体\"，1867 年由布鲁斯纽约字体铸造厂推向市场，后改名\"米吉它\"（Mikita），因其具有亚洲文字精简的特性。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "移民语言与漫画表达催生一批\"部落字体\"，其形态建立在对他者的想象上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "有一种新型字体跟移民大量的涌入有关"
+      },
+      {
+       "block": "S0328",
+       "quote": "而这种语言又不依赖于英语的书写系统，通常是以卡通漫画的形式表达"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "保罗·肖（字体史学家）；布鲁斯纽约字体铸造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "字体史学家保罗·肖（Paul Shaw）说，最古老的部落字体是布鲁斯的“1048号装饰字体”"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "最古老者为 1867 年布鲁斯\"1048 号装饰字体\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "最古老的部落字体是布鲁斯的“1048号装饰字体”"
+      },
+      {
+       "block": "S0328",
+       "quote": "1867年由布鲁斯纽约字体铸造厂推向市场"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "部落字体；\"米吉它\"（Mikita）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "这种字体后来改名为“米 吉它”（Mikita）"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "所谓\"亚洲文字精简的特性\"实为对异域的简化想象",
+     "state": "inferred",
+     "basis": "本章未作批评，此处据命名与形态描述推得",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "因为它具有亚洲文字精简的特性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该类字体的数量与流行程度",
+     "state": "inferred",
+     "basis": "数量与流行度本章无据",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "有一种新型字体跟移民大量的涌入有关"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这批字体是设计史上\"文化他者化\"的典型物证，必须如实记录其想象性质。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-shaw-paul-ch17",
+   "title": "保罗·肖",
+   "description": "字体史学家，指出最古老的部落字体是布鲁斯的\"1048 号装饰字体\"，1867 年由布鲁斯纽约字体铸造厂推向市场，后改名\"米吉它\"（Mikita）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paul Shaw（本章未记生卒年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "字体史学家保罗·肖（Paul Shaw）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体史学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "字体史学家保罗·肖"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "关于部落字体的史学研究（本章未记书名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "字体史学家保罗·肖（Paul Shaw）说，最古老的部落字体是布鲁斯的“1048号装饰字体”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作名与出版年",
+     "state": "inferred",
+     "basis": "著作名与出版年本章无据",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "字体史学家保罗·肖"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的考证把\"异域字体\"的起点定在 1867 年，为这类字体提供了可查的谱系。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-chinese-typeface-ch17",
+   "title": "中文字体（1883，克利夫兰字体铸造公司，图17.30）",
+   "description": "1883 年由克利夫兰字体铸造公司出版的字体，与亚洲书写系统有更直接的联系；以结合曲线与尖锐楔形笔画为特征，融合多种中国古典书法的笔画；本章判断它更可能来源于各类\"大杂烩\"（chop suey）字体，即常见于中国餐馆招牌与广告的字体。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "展示用\"东方风格\"铅字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "图 17.30：克利夫兰字体铸造公司，中文字体，1895 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克利夫兰字体铸造公司（Cleveland Type Foundry）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1883年由克利夫兰字体铸造公司出版（图17.30）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1883 年（图注作 1895 年）",
+     "state": "disputed",
+     "conflict": "正文记该字体 1883 年出版，图 17.30 图注却记 1895 年，两者相差十二年，本章未作说明",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1883年由克利夫兰字体铸造公司出版（图17.30）"
+      },
+      {
+       "block": "S0324",
+       "quote": "图 17.30：克利夫兰字体铸造公司，中文字体，1895 年。"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "克利夫兰字体铸造公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "克利夫兰字体铸造公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属铅字（本章未记字号与字符集）",
+     "state": "inferred",
+     "basis": "字号与字符集本章未记",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "中文字体以结合了曲线、尖锐的楔形笔画为特征"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "融合多种中国古典书法笔画，以曲线与尖锐楔形构成异域感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "融合了多种中国古典书法的笔画"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "本章判断其更可能源自中国餐馆招牌与广告中的\"大杂烩\"字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "中文字体更可能是来源于各种各样“大杂烩”（chop suey）的字体"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "见本书图17.30",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0324",
+       "quote": "图 17.30：克利夫兰字体铸造公司，中文字体，1895 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记该字体的字符数量与是否真含汉字",
+     "state": "not_found",
+     "scope": "字符数量与汉字收录本章无据",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "中文字体以结合了曲线、尖锐的楔形笔画为特征"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者与销售情况",
+     "state": "inferred",
+     "basis": "设计者与销售本章无据",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "1883年由克利夫兰字体铸造公司出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是设计史上\"东方主义字体\"的清晰标本：并非汉字，而是对汉字的想象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-colwell-elizabeth-ch17",
+   "title": "伊丽莎白·科尔威",
+   "description": "1881—1954 年，为数不多的女性商业艺术家之一，以手绘文字技艺获殊荣；1916 年本顿据其手绘引进两款字体：科尔威手绘字体（Colwell Handletter）与科尔威手绘字体斜体。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Elizabeth Colwell, 1881—1954 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "尔威（Elizabeth Colwell, 1881—1954 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1954 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "Elizabeth Colwell, 1881—1954 年"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商业艺术家；手绘文字作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "她是为数不多的女性商业艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "科尔威手绘字体与斜体（1916，由本顿引进）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "1916年，本顿引进了两个基于科尔威的字体，即科尔威手绘字体（Colwell Handletter）和科尔威手绘字体斜体（Colwell Handletter Italic）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "因手绘文字技艺获得殊荣，成为铸字厂字体的来源之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "因这项技艺获得殊荣的是伊丽莎白·科"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其受训经历与其他作品",
+     "state": "inferred",
+     "basis": "受训经历与其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "她是为数不多的女性商业艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她的手写字被铸成铅字——这是\"手绘文字→商业字体\"转换链上少见的女性署名。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-colwell-handletter-ch17",
+   "title": "科尔威手绘字体及其斜体（1916）",
+   "description": "本顿 1916 年根据伊丽莎白·科尔威的手绘文字引进的两款字体：科尔威手绘字体（Colwell Handletter）与科尔威手绘字体斜体（Colwell Handletter Italic）。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "手写体铅字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "科尔威手绘字体（Colwell Handletter）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊丽莎白·科尔威（1881—1954年）；莫里斯·福勒·本顿（引进）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "Elizabeth Colwell, 1881—1954 年），她是为数不多的女性商业艺术家"
+      },
+      {
+       "block": "S0326",
+       "quote": "1916年，本顿引进了两个基于科尔威的字体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "1916年，本顿引进了两个基于科尔威的字体"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "美国文字创建公司（ATF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0301",
+       "quote": "小本顿把毕生事业都献给了美国文字创建公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属铅字（本章未记字号与字符集）",
+     "state": "inferred",
+     "basis": "字号与字符集本章未记",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "科尔威手绘字体（Colwell Handletter）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把商业艺术家的手绘文字转为可排铸的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "美国文字创建公司字体的其中一个来源是插画师和商业艺术家用于广告和出版书籍时使用的手绘文字"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "含正体与斜体两款",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "科尔威手绘字体斜体（Colwell Handletter Italic）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记其字号系列与销量",
+     "state": "not_found",
+     "scope": "字号与销量本章无据",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "科尔威手绘字体（Colwell Handletter）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记科尔威原稿的形态",
+     "state": "inferred",
+     "basis": "原稿形态本章无据",
+     "evidence": [
+      {
+       "block": "S0326",
+       "quote": "两个基于科尔威的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一款字体背后是一位插画师的手稿，这条\"手稿—字库\"通道在 ATF 被制度化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-aiga-ch17",
+   "title": "美国平面设计协会（AIGA）",
+   "description": "1914 年在纽约成立，由字体艺术、海报艺术、书本设计领域的领军人物与部分印刷厂老板联合建立；计划以一个大项目提升字体艺术水平，包括出版、排版、参与国内外印刷艺术展；初期急需各类人才入会（艺术家、印刷商、出版商、蚀刻师、雕刻师、摄影师、平版家、电板工人），后逐渐转向激发设计师兴趣而非仅吸纳出版业从业者。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "American Institute of Graphic Arts（美国平面设计协会，AIGA）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1914年在纽约一起建立了美国平面设计协会(AIGA)"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "设计师与印刷业者组成的专业协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "一小部分在字体艺术、海报艺术、书本设计领域 的领军人物和一些印刷厂的老板联合起来"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1914 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1914年在纽约一起建立了美国平面设计协会(AIGA)"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1914年在纽约一起建立了"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "出版、排版、国内外印刷艺术展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "这个项目包括出版、排版、参与国内外印刷艺术展"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "字体艺术、海报艺术、书本设计领域的领军人物与印刷厂老板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "一小部分在字体艺术、海报艺术、书本设计领域 的领军人物"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "逐渐从吸纳印刷技术与出版从业者转向激发设计师的兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "但是美国平面设计协会逐渐开始激发设计师的兴趣，而不是找那些在出版行业工作的人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其首任会长与会员数",
+     "state": "inferred",
+     "basis": "首任会长与会员数本章无据",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "美国平面设计协会(AIGA)"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个协会的成员构成从\"印刷业\"转向\"设计师\"，正是职业身份独立的标志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-phinney-ch17",
+   "title": "约瑟夫·菲尼斯",
+   "description": "1848—1934 年，其黑色大写字母等作品被本顿早期字体引用，用以满足不同顾客需求。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Phinney, 1848—1934 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "约瑟夫·菲尼斯（Joseph Phinney, 1848—1934年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1848—1934 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "约瑟夫·菲尼斯（Joseph Phinney, 1848—1934年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体与装饰字样作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "他早期的作品引用了从约瑟夫·菲尼斯（Joseph Phinney, 1848—1934年）的黑色大写字母"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "黑色大写字母等装饰字样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "从约瑟夫·菲尼斯（Joseph Phinney, 1848—1934年）的黑色大写字母"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其供职机构与作品数量",
+     "state": "inferred",
+     "basis": "供职机构与作品数量本章无据",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "约瑟夫·菲尼斯（Joseph Phinney, 1848—1934年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "ATF 的字体谱系不只是自己设计，还从既有装饰字样中\"回收\"母题。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-bradley-will-ch17",
+   "title": "威尔·布拉德利",
+   "description": "美国插画家与商业艺术家，其装饰风格被本顿早期字体引用；与《美国小伙子的书》（American Chap-Book）等出版物一同促成美国殖民印刷厂的复兴。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Will Bradley（本章未记生卒年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "威尔·布拉德利（Will Bradley）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；商业艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "再到威尔·布拉德利（Will Bradley），来自各门各派的装饰"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "装饰字样与书籍装帧（本章未记具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "来自各门各派的装饰"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其装饰与美国殖民印刷厂的复兴相关",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "这些促成了美国殖民印刷厂的复兴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与代表作",
+     "state": "inferred",
+     "basis": "生卒年与代表作本章无据",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "威尔·布拉德利（Will Bradley）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与《美国小伙子的书》一起，把\"殖民复兴\"带入美国商业印刷。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-american-chap-book-ch17",
+   "title": "《美国小伙子的书》（American Chap-Book）",
+   "description": "每月发行的一本刊物，其装饰与本顿早期字体引用共同促成美国殖民印刷厂的复兴。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "American Chap-Book（《美国小伙子的书》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "每月发行的一本《美国小伙子的书》（American Chap-Book）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "按月发行的印刷／装饰样本刊物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "每月发行的一本"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起讫年份",
+     "state": "inferred",
+     "basis": "起讫年份本章未记",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "每月发行的一本《美国小伙子的书》"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "装饰字样与殖民风格版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "来自各门各派的装饰"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "推动美国殖民印刷风格的复兴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "这些促成了美国殖民印刷厂的复兴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出版方与期数",
+     "state": "inferred",
+     "basis": "出版方与期数本章无据",
+     "evidence": [
+      {
+       "block": "S0315",
+       "quote": "每月发行的一本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本小刊物承担了\"风格复古\"的传播功能，与英国《印记》形成有趣的对照。",
+   "questions": ""
+  }
+ ]
+}

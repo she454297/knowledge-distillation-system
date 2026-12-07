@@ -1,0 +1,922 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "tradition",
+   "role": "subject",
+   "id": "culture-kamon-ch15",
+   "title": "家纹（kamon）",
+   "description": "约在1100年形成的身份标志，在17至19世纪江户时代直至1868年起的明治时代，每每出现在庆典旗幡之上，代表家族谱系；此期其图像范围大幅扩展，纳入清酒与钥匙、鸟兽等寻常事物，云彩与星星等自然现象，以及稻米、豆子、葡萄等农作物。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "身份标志传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "家纹这种在 1100 年左右形成的身份标志"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "约1100年形成；17至19世纪行用于江户与明治时代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "家纹这种在 1100 年左右形成的身份标志"
+      },
+      {
+       "block": "S0114",
+       "quote": "在 17 世纪至 19 世纪幕府将军执政的江户时代，直至始于 1868 年的明治时代"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "日本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "在 17 世纪至 19 世纪幕府将军执政的江户时代"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "出现于庆典旗幡之上，代表家族谱系；图像范围扩展至器物、鸟兽、天象与农作物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "每每会出现在庆典的旗幡之上，代表着家族谱系"
+      },
+      {
+       "block": "S0114",
+       "quote": "包括清酒和钥匙、鸟兽等寻常事物，云彩和星星等自然现象以及稻米、豆子和葡萄等农作物"
+      }
+     ]
+    },
+    {
+     "key": "transformation",
+     "value": "18至19世纪商贾阶层崛起后，家纹被用作商标，由家族标志转为企业与产品标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "这种先前代表家庭和个人的标志转而成为代表企业和产品的标志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记家纹的形态与用途流变，不逐一家族考订纹样",
+     "state": "inferred",
+     "basis": "来源只作形态交代",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "家纹这种在 1100 年左右形成的身份标志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "家纹是本章唯一\"由身份符号转为商业符号\"的完整案例，可与第 14 章日本以外的商标起源对读。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-kamon-as-trademark-ch15",
+   "title": "家纹转为商标与包装标记",
+   "description": "18、19世纪商贾阶层的崛起使家纹被用作商标：先前代表家庭与个人的标志转为代表企业和产品的标志；家纹也被用在包装上，装饰店面时印在暖帘（大块彩色棉布，家纹印成白色）或看板（店铺上方的木质招牌）之上。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商贾阶层崛起使家纹从家族标志转为商标与包装标记",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "18世纪和19世纪商贾阶层的崛起使得家纹被用作商标"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "家纹用于包装；装饰店面时印在暖帘或看板上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "家纹也被用在包装上面"
+      },
+      {
+       "block": "S0115",
+       "quote": "它们会被印在暖帘或看板之上"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "暖帘为大块彩色棉布、家纹印成白色；看板为店铺上方挂着的木质招牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "前者大块的彩色棉布，家纹会印成白色；后者是店铺上方挂着的木质招牌"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记标志用途的转移，不记各商号的纹样内容",
+     "state": "inferred",
+     "basis": "来源只作用途交代",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "家纹被用作商标"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "标志从\"我是谁\"变成\"我卖什么\"，这一转义是日本商业设计的起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-kanban-function-ch15",
+   "title": "看板的功能",
+   "description": "看板的主要功能是为商家在鳞次栉比、售卖同种货品的店铺中建立与众不同的形象；商家也把看板视作身份的表达，正如羽饰之于日本武士。家纹图样有精雅的书法，也有鞋子、梳子、假发之类与商店所售商品一致的图形；看板也可标识多功能的干货店，而这些店铺正是三菱这类大百货商场的前身。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "看板兼具区分同类店铺与表达商家身份两项功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "看板的主要功能是为商家在鳞次栉比的售卖同种货品的店铺中建立一种与众不同的形象"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "商家把看板视作身份的表达，正如羽饰之于武士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "商家也可以把看板视作一种身份的表达，正如羽饰之于日本武士"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "图样有精雅书法，也有鞋子、梳子、假发等与商品一致的图形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "家纹的图样有精雅的书法，也有诸如鞋子、梳子、假发之类的图形，它们与商店出售的产品是一致的"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "看板可标识多功能的干货店，这类店铺是三菱等大百货商场的前身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "而这些店铺正是三菱这样的大百货商场的前身"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记看板的功能，不记其尺寸与制作工艺",
+     "state": "inferred",
+     "basis": "来源只作功能说明",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "看板的主要功能"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "看板的双重功能（区分＋身份）后来被现代招牌继承，只是\"身份\"一项逐渐让位于\"识别\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-kanban-decline-ch15",
+   "title": "看板让位于报纸广告与招贴",
+   "description": "随着经营规模扩大，标志与看板对商铺所有者日益重要，看板极尽华美之能；在江户时代看板是重要的广告手段，但1868年明治维新期间大众传媒崛起后，报纸广告和招贴逐渐取而代之。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "明治维新后大众传媒崛起，报纸广告与招贴取代了看板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "但随着1868年后明治维新期间大众传媒的崛起，报纸广告和招贴逐渐取而代之"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "经营规模扩大使标志与看板日益重要，且极尽华美之能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "随着经营规模的扩大，标志对商铺的所有者变得日益重要，看板也是如此，而且是极尽华美之能"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "江户时代看板是重要的广告手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "在江户时代，看板也是一个重要的广告手段"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记媒介替代，不判定看板何时完全消失",
+     "state": "inferred",
+     "basis": "来源只作趋势交代",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "报纸广告和招贴逐渐取而代之"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-hikifuda-ch15",
+   "title": "引札（商业木刻版画）",
+   "description": "江户之末明治之初出现的新广告形式，是一种商业木刻版画，形态多样：商家可定制的印有店名的日历；也可购置印有和服女郎、日常场景或七位财神的小型传单。版画家会拿新年引札样本往来各处，样本上留有可印店铺名称或个人信息的空白。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "引札是可定制、可留白的商业木刻版画广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这就是引札，一种商业木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "江户之末明治之初开始使用新的广告形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "在 江户之末明治之初，一种新的广告形式开始使用"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "形态多样：定制日历、印有和服女郎或七位财神的小型传单",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "如商家可以定制的印有其店名的日历"
+      },
+      {
+       "block": "S0118",
+       "quote": "上面印有各类图像，如身着和服的女郎，日常生活的场景，或是七位财神"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "版画家拿新年引札样本往来各处，样本留有空白可印店铺名称或个人信息",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "版画家们会拿着一本新年引札样本往来各处"
+      },
+      {
+       "block": "S0118",
+       "quote": "引札上会有空白，上面可以印店铺的名称或个人信息"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "福泽谕吉1884年撰文将传统看板广告与现代印刷传单区别开来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "1884年，西方现代化专家福泽谕吉（Fukuzawa Yukichi）在报纸上发表了一篇文章"
+      },
+      {
+       "block": "S0118",
+       "quote": "在文中他将传统的看板广告与现代的印刷传单区别开来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记引札的形态与流通方式，不记其印量",
+     "state": "inferred",
+     "basis": "来源只作形态交代",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一种商业木刻版画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "留白待印的做法，等于把广告的\"版式\"与\"内容\"分开，这是印刷广告最早的分工雏形。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-banqu-ch15",
+   "title": "番付（剧院海报）",
+   "description": "引札亦被用作早期招贴，挂在茶肆与澡堂，用以昭告歌舞伎表演或相扑比赛之类的事情；这类招贴被称作番付，与其他商业广告不同，因为它们的信息量很大。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "番付（剧院海报）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图 15.06: 番付（剧院海报），1815 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "招贴（剧场与赛事的告知性印刷品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图 15.06: 番付（剧院海报），1815 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1815年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图 15.06: 番付（剧院海报），1815 年。"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "挂在茶肆与澡堂，昭告歌舞伎表演或相扑比赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "引札也被用作早期招贴，挂在茶肆和澡堂，用以昭告歌舞伎表演或相扑比赛之类的事情"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "与其他商业广告不同，番付的信息量很大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这些招贴被称作番付，与其他商业广告不同，因为它们的信息量很大"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记纸张与印制工艺",
+     "state": "not_found",
+     "scope": "来源只记用途与信息量，未记材料",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这些招贴被称作番付"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条描述的是番付这一招贴类型，不指某一件存世印张",
+     "state": "inferred",
+     "basis": "来源只给类型名",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这些招贴被称作番付"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其用途与信息特征，不整理其版式构成",
+     "state": "inferred",
+     "basis": "来源只作一句比较",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "因为它们的信息量很大"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "信息量大到被称为\"不同\"，说明此时的招贴仍是\"告知\"而非\"说服\"——与现代广告的取向正好相反。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-lithography-japan-ch15",
+   "title": "平版印刷传入日本与被搁置的十四年",
+   "description": "1860年一个普鲁士代表团将平版印刷机带到日本，但它直到1874年才被启用，人们用它印出第一本带平版插图的书籍——一本绘画手册；有了最初的石版经验后，自90年代起开始使用锌版和铝版。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "平版印刷机1860年入日却闲置至1874年才启用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "1860年，一个普鲁士代表团将平版印刷机带到日本"
+      },
+      {
+       "block": "S0119",
+       "quote": "它直到1874年才被启用"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "首次启用印出第一本带平版插图的书籍，是一本绘画手册",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "人们用它印出了第一本带有平版插图的书籍——一本绘画手册"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "有了石版经验后，自90年代起使用锌版和铝版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "有了最初的石版印刷经验，人们自90年代后开始使用锌版和铝版"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术传入与启用的时间差，不记设备型号",
+     "state": "inferred",
+     "basis": "来源只作时间交代",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "它直到1874年才被启用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "十四年的闲置期说明：技术可以进口，使用技术的社会需求却不能同时进口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-litho-poster-narrative-ch15",
+   "title": "日本平版招贴的西方叙事结构",
+   "description": "那个时代出现的平版招贴在叙述结构上因循西方：如1900年左右一幅香烟生产商招贴，展示带商标的香烟包装，并将其置于日本扩军备战的叙事之中——前景处军官们叼着香烟，背景中浩浩荡荡的新兵队列在操演。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "日本平版招贴在叙事结构上沿用西方模式，把商品嵌入国家叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "那个时代出现的平版招贴在叙述结构上因循西方"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "香烟招贴展示带商标的包装，并置于扩军备战的叙事中：前景军官叼烟，背景新兵操演",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "如1900年左右的一幅关于香烟生产商的招贴展示出带有商标的香烟包装，并将其置于日本扩军备战的叙事之中"
+      },
+      {
+       "block": "S0119",
+       "quote": "前景处的军官们叼着香烟，背景中浩浩荡荡的新兵队列在操演着"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记一幅招贴的叙事结构，不推断同类招贴的普遍性",
+     "state": "inferred",
+     "basis": "来源以单例说明",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "在叙述结构上因循西方"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "商品图像与国家军事叙事同框，是近代广告最典型的一次\"意义嫁接\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bijinga-poster-ch15",
+   "title": "美人画招贴与三菱百货",
+   "description": "早期平版招贴广告的另一种流行主题是美人画，很可能受浮世绘艺伎画像的影响；这种招贴的一个主要推动者是三菱百货商场，这家商场早在江户时代就已是一家大型干货商场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "美人画成为早期平版招贴的流行主题，三菱百货是主要推动者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "早期平版招贴广告的另一种流行主题是美人画"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "美人画很可能受浮世绘艺伎画像的影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "这很可能是受到了浮世绘上的艺伎画像的影响"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "三菱百货为主要推动者，该商场在江户时代已是大型干货商场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "这种招贴的一个主要推动者是三菱百货商场"
+      },
+      {
+       "block": "S0119",
+       "quote": "这家商场早在江户时代就已经是一家大型干货商场了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记主题与推动者，不记具体画师",
+     "state": "inferred",
+     "basis": "来源只作主题交代",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "另一种流行主题是美人画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-copperplate-replaces-woodblock-ch15",
+   "title": "铜版、石版取代木版画",
+   "description": "1877年意大利印刷商基奥索内用蚀刻铜版印出一张1日元钞票，成为铜版书籍插图的先声；到80年代，铜版与不断增多的石版被用来印刷旅行指南插图、商业广告，以及烟草、啤酒和酒精的标签；这些技术渐渐取代木版画，后者在1905年左右大批消失，但80年代后期至1910年横断面木版印刷仍用于大批量书籍插图与大众流通杂志。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "铜版与石版在80年代扩张，木版画于1905年左右大批消失",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "这些印刷技术渐渐取代了木版画，后者在1905年左右大批消失"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1877年基奥索内以蚀刻铜版印出一张1日元钞票，成为铜版书籍插图的先声",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "1877年，意大利印刷商基奥索内(Chiossone)用蚀刻铜版印出一张1日元钞票，这成为铜版书籍插图的先声"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "80年代铜版与石版用于旅行指南插图、商业广告与烟草、啤酒、酒精标签",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "到了80年代，铜版和不断增多的石版被用来印刷旅行指南插图、商业广告，以及烟草、啤酒和酒精的标签"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "80年代后期至1910年，横断面木版印刷仍用于大批量书籍插图与大众杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "从80年代后期至1910年明治时代后期，横断面木版印刷还是被用于大批量书籍插图和大众流通杂志之中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术替代的时段，不记各印刷厂的设备保有量",
+     "state": "inferred",
+     "basis": "来源只作替代交代",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "这些印刷技术渐渐取代了木版画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"渐渐取代\"与\"1905年左右大批消失\"并存，说明技术替代有十几年的重叠期。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-taiyo-ch15",
+   "title": "《太阳》（Taiyo）",
+   "description": "始于1895年的杂志，是杂志中的典范，其插图完全采用横断面木版印刷，但最终被照相平版印刷所取代。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Taiyo（《太阳》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "始于1895年的《太阳》（Taiyo）是杂志中的典范"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "是杂志中的典范"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1895年创刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "始于1895年的《太阳》（Taiyo）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "插图完全采用横断面木版印刷，后为照相平版取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "其插图完全采用横断面木版印刷，但最终被照相平版印刷所取代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其插图工艺与刊行起点，不记其栏目",
+     "state": "inferred",
+     "basis": "来源只作典范性定位",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "是杂志中的典范"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-magazine-new-reading-ch15",
+   "title": "杂志与新的阅读方式",
+   "description": "据历史学家约翰·克拉克，杂志在日本的现代转型中起了重要作用，因为它们涉及新的阅读方式：不是印刷少量书面材料供读者摄取，而是把视觉材料与文字结合，印出大体量的信息。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "杂志以图文结合的大体量信息改变了阅读方式，因而参与现代转型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "杂志在日本的现代转型中起了重要的作用，因为它们涉及新的阅读方式"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "历史学家约翰·克拉克（John Clark）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "历史学家约翰·克拉克（John Clark）指出"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "不印少量书面材料供摄取，而是把视觉材料与文字结合，印出大体量信息",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "而是将视觉材料和文字结合在一起，印出大体量的信息"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条转引克拉克的判断，不另作评价",
+     "state": "inferred",
+     "basis": "来源转述他人研究结论",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "杂志在日本的现代转型中起了重要的作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"大体量信息\"是杂志区别于书籍的技术条件，也是版面设计开始成为独立问题的时刻。",
+   "questions": ""
+  }
+ ]
+}

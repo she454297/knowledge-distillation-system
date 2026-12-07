@@ -1,0 +1,2135 @@
+{
+ "doc_id": "2026-design-history-ch22-france",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-paris-dada-1920-ch22",
+   "title": "巴黎达达的登场（1920）",
+   "description": "1918 年阿波利奈尔死于流感后，布莱顿、艾吕雅、苏波特与阿拉贡等年轻作家试图继续其文学实验，追随杜尚、曼·雷、毕卡比亚与查拉发起的达达主义；1920 年这些艺术家被邀至巴黎，毕卡比亚继续出版《391》，查拉则筹划出版达达杂志。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "前卫艺术运动进入巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1920年，所有这些艺术家都被邀请来到巴黎"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1920 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1920年，所有这些艺术家都被邀请来到巴黎"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1920年，所有这些艺术家都被邀请来到巴黎"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "安德烈·布莱顿；波勒·艾吕雅；菲利普·苏波特；路易斯·阿拉贡；马塞尔·杜尚；曼·雷；弗朗西斯·毕卡比亚；特里斯坦·查拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "阿波利奈尔去世后其文学实验由年轻作家接续",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "继承文学实验 → 追随纽约与苏黎世的达达 → 汇聚巴黎办刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他们追随纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚和苏黎世的特里斯坦·查拉发起的达达主义运动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各人来巴黎的具体时间与居所",
+     "state": "not_found",
+     "scope": "时间与居所本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "1920年，所有这些艺术家都被邀请来到巴黎"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "达达不是从巴黎开始的，但它在巴黎结束。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-litterature-cover-ch22",
+   "title": "《文学》第七期封面",
+   "description": "毕卡比亚为阿拉贡、布莱顿与苏波特编辑的杂志《文学》设计的封面之一；第七期封面上他把标题做成双关，将“Littérature”拆为“Lit”与“Ratures”（即“床”与“失败”），并配以一只男人鞋底与一只女人鞋底凑成一对的图像，暗示男人躺在床上的女人上面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《文学》（Littérature）第七期封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在《文学》第七期的封面上，他为标题做了一个双关语"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "杂志封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "毕卡比亚为阿拉贡、布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗朗西斯·毕卡比亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "毕卡比亚为阿拉贡、布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "印刷材料本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他还用一张画支持这个笑话"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以字词切分制造双关，再用图像支持这个笑话",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "将“Littérature”（“文学”）拆分为“Lit”和“Ratures”（即“床”和“失败”）"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "封面图像：一只男人的鞋底与一只女人的鞋底凑成一对",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "一只女人的鞋底凑成一对，暗示男人躺在床上的女人上面"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收第七期封面，不含《文学》其他期封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在《文学》第七期的封面上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该期印数与出版月日",
+     "state": "not_found",
+     "scope": "印数与日期本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "在《文学》第七期的封面上，他为标题做了一个双关语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把“文学”切成“床”和“失败”，这就是达达的排版学。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-paris-dada-apolitical-ch22",
+   "title": "巴黎达达的非政治性",
+   "description": "巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言与刺激性的搞怪使观众感到惊诧；这与柏林达达的政治攻击形成鲜明对照。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "同为达达，巴黎一路选择了惊诧而非政治",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "但是巴黎的达达主义成员没有政治行为"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以语言与搞怪作为行动方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "柏林达达以报刊与蒙太奇直接介入政治",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "但是巴黎的达达主义成员没有政治行为"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记巴黎达达与其他城市达达的组织联系",
+     "state": "not_found",
+     "scope": "组织联系本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一个名字，在柏林是子弹，在巴黎是笑话。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "source_document",
+   "id": "publication-coeur-a-barbe-ch22",
+   "title": "《带刺的心灵》（Le Cœur à barbe）",
+   "description": "特里斯坦·查拉为拯救达达运动而创建的新期刊，唯一一期于 1922 年 4 月出版；封面选用 19 世纪埃及字母，以有趣的方式与一些并无特殊意义的印刷图案组合，其设计被认为“比政治本身更加有趣”。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Le Cœur à barbe",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "查拉试图通过创建一本新期刊《带刺的心灵》拯救这场运动"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "期刊（仅出一期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "这本期刊唯一的一期在1922年4月出版"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "特里斯坦·查拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "查拉试图通过创建一本新期刊《带刺的心灵》拯救这场运动"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1922 年 4 月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "这本期刊唯一的一期在1922年4月出版"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面以 19 世纪埃及字母与无意义印刷图案组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "查拉选择了19世纪埃及字母作为封面"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "以版面趣味替代政治内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "封面设计比政治本身更加有趣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该期印数与发行渠道",
+     "state": "not_found",
+     "scope": "印数与渠道本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "这本期刊唯一的一期在1922年4月出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本只出一期的杂志，救不了一场运动，却留下一个封面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-zdanevich-poster-ch22",
+   "title": "“带刺的心灵之夜”海报",
+   "description": "伊利亚·扎达尼维奇为 1923 年“带刺的心灵之夜”活动设计的海报：采用所有达达主义的伎俩，新奇地混合文字尺寸与字体，巧妙运用小插图，形成一种并不和谐的词语序列；布局与内容并无联系，仅表现一种混乱关系，而非真正对语言本身的颠覆性联系。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "“带刺的心灵之夜”（Soirée du Cœur à barbe）海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "活动海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "俄国人伊利亚·扎达尼维奇（Ilia Zdanevich, 1894—1975）设计海报时采用了所有达达主义的伎俩"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊利亚·扎达尼维奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "俄国人伊利亚·扎达尼维奇（Ilia Zdanevich, 1894—1975）设计海报时采用了所有达达主义的伎俩"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "“带刺的心灵之夜”次年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "特里斯坦·查拉（活动组织者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "印刷材料本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "新奇地混合了文字的尺寸和字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以文字尺寸与字体的混排制造不和谐的词语序列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "新奇地混合了文字的尺寸和字体，巧妙地运用小插图，以及一种并不和谐的词语序列"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该海报，不含活动本身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "布局和内容并没有什么联系，仅仅表现了一种混乱关系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸与现存数量",
+     "state": "not_found",
+     "scope": "尺寸与存藏本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "设计海报时采用了所有达达主义的伎俩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "混乱也可以是排版技术——但它不必然就是颠覆。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-coeur-a-barbe-soiree-ch22",
+   "title": "“带刺的心灵之夜”与法国达达的终结（1923）",
+   "description": "查拉组织的这场活动包含其戏剧《气心》，最终被斗殴与艾吕雅对查拉的身体攻击打乱，因而更快结束了法国人对达达的更多兴趣；次年布莱顿称这场活动为“第一次超现实主义的表演”，由此开启探索人类行为心理与政治意义的新先锋派。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "前卫艺术晚会与运动终结",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "《带刺的心灵》出版次年的活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "特里斯坦·查拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "第二年当他组织“带刺的心灵之夜”活动时"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "演出查拉戏剧《气心》 → 斗殴与人身攻击 → 观众散去 → 兴趣终结",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "被斗殴和波勒·艾吕雅对查拉的身体攻击所打乱"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "法国人对达达的兴趣更快结束；次年布莱顿将其追认为“第一次超现实主义的表演”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "下一年，布莱顿写到“这场第一次超现实主义的表演”"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "开启探索人类行为心理与政治意义的新先锋派运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "因而开创了一场意义更加深远的，探索人类行为的心理与政治意义的新先锋派运动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记当晚节目单与到场人数",
+     "state": "not_found",
+     "scope": "节目与人数本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "被斗殴和波勒·艾吕雅对查拉的身体攻击所打乱"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场斗殴，被追认成一个运动的开幕。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-david-luxury-defense-ch22",
+   "title": "为奢侈品展陈的辩护与落空",
+   "description": "1925 年博览会被批评为只强调为富人设计的奢侈品；主要管理者费尔南达·戴维在展后演讲中辩护称，没有这些面向昂贵交易的“非同寻常的物品”，展览不可能吸引这么多观众，并敦促 SAD 成员在未来展览中把注意力转向“普通法国人”——然而这并没有发生。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以观众吸引力为奢侈品展陈辩护",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "没有这些非同寻常的物品，尽管它们面向昂贵的交易，这场展览不可能吸引这么多观众"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "呼吁转向“普通法国人”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "他敦促SAD的成员在未来的展览中将注意力转向“普通法国人”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "费尔南达·戴维（博览会主要管理者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "主要管理者费尔南达·戴维进行了辩护"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "展览在国内与国际上都被认为成功，但被批为只为富人设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "1925 年装饰艺术博览会被认为在国内和国际上都很成功，但它也被批评为强调为富人设计 的奢侈品，而不为普通人设计"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "呼吁未被采纳，福洛与杜弗莱纳继续做奢华家居",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "然而，这并没发生"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该演讲的场合与文本",
+     "state": "not_found",
+     "scope": "演讲文本本章无据",
+     "evidence": [
+      {
+       "block": "S0051",
+       "quote": "这次展览后的一次演讲中，主要管理者费尔南达·戴维进行了辩护"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "辩护的人自己也承认：该转向普通人了。但没人转。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-mallet-stevens-ch22",
+   "title": "罗伯特·马莱特-史提文斯",
+   "description": "建筑师，1922 年出版建筑版画集，引用《新精神》编者所歌颂的纯粹几何形态；灵感来自麦金托什与霍夫曼，提出一种“可接受的现代主义”——基本形态通过适度装饰而更显优雅；1923 年为赫比尔电影《无情的女人》设计现代主义道具，是 1925 年博览会活跃设计师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Robert Mallet-Stevens",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；展陈与电影布景设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他也是1925年装饰艺术博览会上活跃的设计师之一"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "受查尔斯·伦尼·麦金托什与约瑟夫·霍夫曼启发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "马莱特-史提文斯的灵感来自建筑师查尔斯·伦尼·麦金托什和约瑟夫·霍夫曼"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1922 年建筑版画集；《无情的女人》电影道具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑作品年表与事务所规模",
+     "state": "not_found",
+     "scope": "作品年表本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他也是1925年装饰艺术博览会上活跃的设计师之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“可接受的现代主义”——加一点装饰，现代就能被上流社会接受。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-l-inhumaine-sets-ch22",
+   "title": "《无情的女人》电影布景",
+   "description": "1923 年马莱特-史提文斯与费尔南达·雷格尔等设计师为马切尔·赫比尔电影《无情的女人》设计的现代主义道具与布景；他把几何形态与装饰结合、为大众设计，借此帮助定义了装饰艺术风格的外观。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《无情的女人》（L'Inhumaine）布景与道具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "电影布景与道具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "罗伯特·马莱特-史提文斯；费尔南达·雷格尔等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他与费尔南达·雷格尔和其他几位设计师合作"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "版画集出版次年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "第二年，他与费尔南达·雷格尔和其他几位设计师合作"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "马切尔·赫比尔（电影导演）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "布景材料本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以几何形态加装饰、面向大众观众",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "马莱特-史提文斯将几何 形态与装饰结合起来，为大众设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该片布景与道具，不含影片本身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记布景数量与拍摄规模",
+     "state": "not_found",
+     "scope": "规模本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "帮助定义了装饰艺术风格的外观"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "装饰艺术风格的外形，先在电影布景里被大众看见。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-djo-bourgeois-ch22",
+   "title": "乔治·波切-布尔乔亚",
+   "description": "曾在建筑专科学校随马莱特-史提文斯学习，长期在卢浮尔百货“斯塔迪”装饰工作室设计家具与室内；其家具朴素而几何化，有时加入橡胶等新材料，1926 年后有时使用铝或钢管。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Georges Djo-Bourgeois",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "乔治·波切-布尔乔亚（Georges Djo-Bourgeois, 1898—1937）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1898—1937",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "乔治·波切-布尔乔亚（Georges Djo-Bourgeois, 1898—1937）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "罗伯特·马莱特-史提文斯（建筑专科学校）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他曾经在建筑专科学校在马莱特-史提文斯手下学习"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "卢浮尔百货“斯塔迪”装饰工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "波切-布尔乔亚曾在卢浮尔大型百货商场的“斯塔迪”装饰工作室长期工作"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他在那里设计家具和室内"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "斯塔迪工作室家具与室内；沙龙钢管家具样板公寓",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他的家具设计朴素而几何化，有时加入一些新材料比如橡胶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其独立作品目录与开业时间",
+     "state": "not_found",
+     "scope": "作品目录本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他在那里设计家具和室内"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "百货公司工作室里，长出了钢管家具的第一批样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-sonia-delaunay-ch22",
+   "title": "索妮娅·德劳内",
+   "description": "与丈夫罗伯特·德劳内以被称为“奥弗斯主义”或“同存主义”的几何形式创作彩色抽象画，并将这些理念用于装饰艺术：先是一本与桑德拉尔合作的书，接着是舞台装置、戏服、时装、纺织品与室内设计；1925 年她甚至在一辆汽车上以同样的色彩图案宣传服装设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sonia Delaunay",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "索妮娅·德劳内（Sonia Delaunay, 1885—1979）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1979",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "索妮娅·德劳内（Sonia Delaunay, 1885—1979）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；时装与纺织品设计师；舞台美术设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "并将这些理念用于装饰艺术中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与桑德拉尔合作的书；舞台装置与戏服；时装与纺织品；汽车涂装宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "首先是在她和作家布莱斯·桑德拉尔（见第18章）一起制作的一本书上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其时装店经营与商业规模",
+     "state": "not_found",
+     "scope": "经营规模本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "接着是舞台装置、戏服、时装、纺织品以及室内设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把画上的色彩直接刷到汽车上——这就是她的广告策略。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-delaunay-car-ch22",
+   "title": "德劳内的服装与相配车身（1925）",
+   "description": "1925 年索妮娅·德劳内在一辆汽车上使用与其服装设计相同的色彩图案，以车身本身作为宣传媒介，图 22.07。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "服装设计与相配的车身（1925）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "图22.07：索妮娅·德劳内，服装设计和相配的车身，1925年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "车身涂装／移动广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "服装设计和相配的车身"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "索妮娅·德劳内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "索妮娅·德劳内，服装设计和相配的车身"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "服装设计和相配的车身，1925年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found（车身涂装材料本章未记）",
+     "state": "not_found",
+     "scope": "涂装材料本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "服装设计和相配的车身"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以同款色彩图案把服装与车身连成一次移动宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "她甚至在一辆汽车上用同样的色彩图案宣传她的服装设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收这一件车身宣传，不含其纺织品与戏服",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "服装设计和相配的车身，1925年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该车的型号与展出场合",
+     "state": "not_found",
+     "scope": "型号与场合本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "服装设计和相配的车身，1925年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "车身是第一块会跑起来的广告牌。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-puiforcat-ch22",
+   "title": "让·皮福尔卡",
+   "description": "银匠兼雕塑家，把新的几何形态用于水罐、茶与咖啡具及其他家居器皿，常将银与水晶、象牙或稀有宝石结合；20 世纪 20 年代初的器皿有源自立体主义、带角度的造型；30 年代起把黄金分割率等数学比例用于设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jean Puiforcat",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "银匠让·皮福尔卡（Jean Puiforcat, 1897—1945）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "银匠让·皮福尔卡（Jean Puiforcat, 1897—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "银匠；雕塑家；器皿设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "他也是一位雕塑家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "几何形态的水罐、茶具与咖啡具；银质茶具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "他将新的几何形态用于水罐、茶和咖啡具以及其他家居器皿中"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "未记著作；其比例理论体现于 30 年代设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "他开始将数学比例，如黄金分割率用在设计中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其工坊规模与品牌经营",
+     "state": "not_found",
+     "scope": "工坊与经营本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "经常将银器与其他材料，如水晶、象牙或其他稀有宝石结合起来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个银匠把黄金分割率带进了茶具。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-puiforcat-teaset-ch22",
+   "title": "皮福尔卡银质茶具（1925）",
+   "description": "图 22.08 所示的银质茶具，1925 年；属其以几何形态改造传统器皿、并以银与水晶、象牙等材料组合的早期实践。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "银质茶具（1925）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "图22.08：让·皮福尔卡，银质茶具，1925年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "茶具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "让·皮福尔卡，银质茶具，1925年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "让·皮福尔卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "让·皮福尔卡，银质茶具，1925年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "银质茶具，1925年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "银；或与其他材料（水晶、象牙、稀有宝石）组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "经常将银器与其他材料，如水晶、象牙或其他稀有宝石结合起来"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以立体主义式的角度造型改造传统银器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "有灵感源自立体主义、带角度造型的餐桌中心摆饰和茶具"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收图 22.08 所示茶具，不含其他器皿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "让·皮福尔卡，银质茶具，1925年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其件数、尺寸与藏地",
+     "state": "not_found",
+     "scope": "件数与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "让·皮福尔卡，银质茶具，1925年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "银器一旦被几何化，就从不了一场“装饰”之争里退场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "source_document",
+   "id": "publication-art-decoratif-aujourdhui-ch22",
+   "title": "《今日装饰艺术》（L'Art décoratif d'aujourd'hui）",
+   "description": "勒·柯布西耶于 1925 年装饰艺术博览会期间出版的文集，收录《新精神》杂志过往论文，将其建筑论争延伸至家具与产品设计领域：呼吁家具更多考虑人的需要，赞扬文件柜、卷盖式书桌等传统办公家具为有效率工具的范例，并赞美爱马仕的优雅而功能化的皮革商品。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "L'Art décoratif d'aujourd'hui",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "勒·柯布西耶出版了《今日装饰艺术》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这是一本收录《新精神》杂志过往论文的合集"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "勒·柯布西耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "勒·柯布西耶出版了《今日装饰艺术》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "1925年装饰艺术博览会时，勒·柯布西耶出版了《今日装饰艺术》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "家具应更多考虑人的需要；办公家具作为效率工具范例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他呼吁家具设计应该更多考虑人的需要"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "把建筑论争延伸至家具与产品设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这些文章将他的建筑上的争论延伸到家具和产品设计领域"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书的出版社与印量",
+     "state": "not_found",
+     "scope": "出版信息本章无据",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这是一本收录《新精神》杂志过往论文的合集"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把杂志文章装订成书，论战就变成了理论。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-gray-steel-turn-ch22",
+   "title": "格雷从漆艺家具转向钢管家具",
+   "description": "勒·柯布西耶对功能的关注，与荷兰与包豪斯为魏森霍夫展设计的新钢管家具一起影响了法国设计师：艾琳·格雷在 1926 年前后停止创作漆艺家具，开始大量用钢管、玻璃等现代材料制作家具原型；1926—1929 年间为自己在洛克布鲁娜马丁角的海边别墅设计了一系列家具，基本点是方便与舒适。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "材料转向由功能论与展会样板双重驱动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "对法国的一些设计师产生了影响，如艾琳·格雷"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以方便与舒适为设计基本点，而非雕塑般造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "她设计的基本点是方便和舒适"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "钢管；玻璃；可折叠；可移动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "开始大量用钢管、玻璃等现代材料制作家具原型"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "灵活与可折叠成为主要特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "无论这些家具是固定的还是可以移动的，灵活和可折叠都成为主要特征"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与莫斯科高等艺术暨技术学院罗德钦科学生们的家具相似",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "和同一时期莫斯科高等艺术暨技术学院的罗德钦科的学生们设计的家具很相似"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "她未宣传自己的设计，量产延至其晚年兴趣复兴之后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "但她并没有宣传她的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该别墅的建成年代与现存状态",
+     "state": "not_found",
+     "scope": "建成与存藏本章无据",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "格雷为她自己位于洛克布鲁娜马丁角的海边别墅设计了一系列家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从漆到钢管，是一次材料换代，也是一次阶级换代。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-gray-e1027-furniture-ch22",
+   "title": "洛克布鲁娜海边别墅家具系列",
+   "description": "1926—1929 年间格雷为自己在洛克布鲁娜马丁角的海边别墅设计的一系列家具：固定件包括藏在橱柜中的写字台、带圆形旋转抽屉的茶几、带旋转臂与可调节书撑的悬臂式床头阅读桌；可移动件包括可升降的圆形玻璃床头桌、带可收纳方形软木桌面的茶几、带软木桌面与镀铬钢腿的餐桌（下端有两个覆皮革支撑托餐盘），以及模仿“米其林宝宝”层叠身体的软垫座椅。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "洛克布鲁娜马丁角海边别墅家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "格雷为她自己位于洛克布鲁娜马丁角的海边别墅设计了一系列家具"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "家具系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "设计了一系列家具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "艾琳·格雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "格雷为她自己位于洛克布鲁娜马丁角的海边别墅设计了一系列家具"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1926—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "1926到1929年间，格雷为她自己位于洛克布鲁娜马丁角的海边别墅设计了一系列家具"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢管、镀铬钢、玻璃、软木、皮革、纺织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "一张钢管制成的圆形玻璃床头桌"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以便利与舒适为基本点，强调灵活与可折叠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "她设计的基本点是方便和舒适"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "多为原型；部分可大批量生产但未推广",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "格雷的许多家具可以投入大批量生产"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "“米其林宝宝”座椅：软垫座位与两个填充靠枕",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "正如她设计的“米其林宝宝”座椅，有一个带软垫的座位和两个覆盖纺织品的填充靠枕"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该别墅家具系列，不含格雷其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "无论这些家具是固定的还是可以移动的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列件数与现存情况",
+     "state": "not_found",
+     "scope": "件数与存藏本章无据",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "其中一些家具直到她长寿的一生的后期，人们对她的作品的兴趣恢复时，才投入大批量生产"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张能升降的床头桌，比一件雕塑般的柜子更接近现代生活。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-steel-furniture-wave-ch22",
+   "title": "1928 年沙龙的钢管家具潮",
+   "description": "格雷从异国情调或漆艺木质的奢侈家具向便宜钢管家具的转变，在 1928 年艺术家-装饰家沙龙上表现得很明显：许多设计师推出钢管家具，无疑受一年前斯图加特魏森霍夫展样板公寓与别墅陈列家具的影响；连“拉·迈特瑞斯”“斯塔迪”等百货工作室也很快加入潮流。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展会样板间是材料潮流的第一传播渠道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "无疑受到一年前斯 图加特举办的魏森霍夫展上的样板公寓和别墅中陈列的家具的影响"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "1928 年沙龙成为钢管家具的集中展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "在1928年的艺术家-装饰家沙龙上表现得很明显，那时有许多设计师推出了钢管家具"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "艾琳·格雷；波切-布尔乔亚；雷内·赫比斯特；夏洛特·贝里安",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "最成功的钢管家具可以在波切-布尔乔亚、建筑师雷内·赫比斯特（René Herbst, 1891—1982）和夏洛特·贝里安（Charlotte Perriand, 1903—1999）设计的样板公寓中看到"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "百货公司工作室迅速跟进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "甚至百货公司的设计工作室，如“拉·迈特瑞斯”和“斯塔迪”工作室也很快加入了这种潮流"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该届沙龙参展者与展品数量",
+     "state": "not_found",
+     "scope": "参展与展品本章无据",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "那时有许多设计师推出了钢管家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次德国展会，改写了巴黎沙龙的金属比例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-perriand-chaise-longue-ch22",
+   "title": "贝里安、柯布西耶与纳雷的躺椅（1928）",
+   "description": "贝里安加入勒·柯布西耶与皮埃尔·纳雷工作室后为索耐特公司钢管家具目录所设计的一组家具之一：1928 年扶手椅把承放坐垫的皮革座封闭在镀铬钢框架内侧升高的侧臂上，第二版在相似框架内放置更柔软的皮革衬垫；躺椅被认为是其中最优雅的一件，以木质支撑与弧形钢框托起倾斜椅背。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "躺椅（Chaise longue，1928）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "图22.09：夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "躺椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "夏洛特·贝里安；勒·柯布西耶；皮埃尔·纳雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "躺椅，1928年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "索耐特公司（Thonet，目录产品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "但索耐特公司（Thonet）要求为他们的钢管家具目录添加一些产品"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "镀铬钢、皮革、木材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "包括一个木质的支撑和弧线形的钢框框架"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "木支撑与弧形钢框托起倾斜椅背",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "托起支撑身体的平面倾斜的椅背"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "为目录提供具建筑式框架的标准件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "这些座椅和躺椅具有建筑式的框架，支撑放坐垫的皮革"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "二十年代扶手椅两版：封闭式侧臂与更柔软衬垫版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "而第二个版本在相似的框架内放置了更柔软的皮革衬垫"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收躺椅一件，不含该目录其他座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该椅的产量与售价",
+     "state": "not_found",
+     "scope": "产量与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "但索耐特公司（Thonet）要求为他们的钢管家具目录添加一些产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "最优雅的那一件，往往是目录里最好卖的一件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "actor",
+   "id": "institution-uam-ch22",
+   "title": "现代艺术家联盟（UAM）",
+   "description": "1929 年 SAD 展评委拒绝举办一场大规模现代家具展后，许多成员脱离该组织另组的联盟；创始成员几乎都是建筑师或家具设计师，另有艺术家、雕塑家与平面设计师（卡桑德拉、卡吕、柯林）参加；因成员含奢侈品工艺师、金匠、珠宝工艺师与装订商，联盟无法就大众住宅或大批量生产提出统一立场，其展览也未能脱离个人展示。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Union des Artistes Modernes（现代艺术家联盟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "组建了“现代艺术家联盟”（Union of Modern Artists）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "设计师与艺术家联合组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "许多成员离开这个组织"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "1929年当SAD展的评委拒绝举办一场大规模的现代家具展时"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "罗伯特·马莱特-史提文斯；弗朗西斯·茹尔丹；雷内·赫比斯特；皮埃尔·夏罗；海伦·亨利；夏洛特·贝里安；艾琳·格雷；勒·柯布西耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特和皮埃尔·夏罗（Pierre Chareau, 1883—1950）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "A. M. 卡桑德拉；让·卡吕；保罗·柯林（平面设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "加入联盟的平面设计师有A.M.卡桑德拉、让·卡吕和保罗·柯林"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "其成立源于 SAD 拒绝举办大规模现代家具展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "1929年当SAD展的评委拒绝举办一场大规模的现代家具展时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记会员人数与其存续年限",
+     "state": "not_found",
+     "scope": "会员与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "其他加入者还有艺术家、设计师、建筑师、雕塑家和平面设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次拒展，逼出了一个更现代的联盟——也逼出了它的分裂。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-werkbund-paris-1930-ch22",
+   "title": "1930 年德意志制造联盟巴黎展",
+   "description": "1928 年法德关系改善后，SAD 邀请德意志制造联盟参加 1930 年沙龙展，为 1910 年以来德国设计师首次在巴黎展出；格罗皮乌斯任展览总监，从包豪斯旧教员中选布劳耶、拜耶、莫霍利-纳吉组队，主题为十层酒店公寓的设计与装修，探讨同一屋檐下公共与私人空间共存的集体生活可能；展厅几乎专展钢管家具，与五年前 SAD 的“法国大使馆”截然不同。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "设计组织交流展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "因此艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "因此艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这是1910年以来德国设计师第一次在巴黎举办展览"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "艺术家-装饰家协会（邀请）；格罗皮乌斯（展览总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "被选为德意志制造联盟展览的总监"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "马塞尔·布劳耶；赫伯特·拜耶；拉兹洛·莫霍利-纳吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "他从前包豪斯教员中挑选了一支包括马塞尔·布劳耶、赫伯特·拜耶、拉兹洛·莫霍利-纳吉在内的团队一起工作"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "1928 年法德关系有较大改善",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1928年，法国和德国的关系有了较大改善"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "邀请 → 格罗皮乌斯任总监组队 → 以十层酒店公寓为题设计 → 展厅以钢桥分层供观众自上而下参观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这次展览的主题是十层酒店公寓的设计和装修，要求探讨同一屋檐下包含公共和私人空间的集体生活的可能性"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "展厅几乎专展钢管家具，呈现与“法国大使馆”完全不同的居住想象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这个展厅几乎专门展示钢管家具"
+      }
+     ]
+    },
+    {
+     "key": "documented_in",
+     "value": "格罗皮乌斯对法国记者的谈话",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "格罗皮乌斯告诉法国记者，要关注“美的造型的标准化制造方式”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参观人数与法方评论",
+     "state": "not_found",
+     "scope": "观众与评论本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "整个展厅与五年前SAD的“法国大使馆”展厅截然不同"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一座城市，五年之间，两次展览说的是两种社会。",
+   "questions": ""
+  }
+ ]
+}

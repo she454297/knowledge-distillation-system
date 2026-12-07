@@ -1,0 +1,41 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-08",
+  "units": [
+    {
+      "admission": {"a1": true, "a2": true, "a3": true, "a4": true},
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-urnfield-ch02",
+      "title": "瓮棺文化（Urnfield，来源记作 Umfield）",
+      "aliases": ["Umfield", "Urnfield", "瓮棺文化"],
+      "description": "约公元前 1300 至公元前 750 年、从匈牙利西部延伸到法国东部的文化；其金属器具分布比陶器更广，包含战车与带轮辐或碟形轮的丧葬马车，并影响了斯堪的纳维亚的装饰倾向。",
+      "fields": [
+        {"key": "culture_type", "value": "考古学文化：以葬式（瓮棺）、金属器具与车辆界定。", "state": "inferred",
+         "basis": "来源以分布范围、金属器具与丧葬马车界定",
+         "evidence": [{"block": "S0127", "quote": "瓮棺（Umfield）文化（约公元前1300—公元前750年）"}]},
+        {"key": "period_range", "value": "约公元前 1300 年至公元前 750 年。", "state": "stated",
+         "evidence": [{"block": "S0127", "quote": "约公元前1300—公元前750年"}]},
+        {"key": "geographic_scope", "value": "从匈牙利西部延伸到法国东部。", "state": "stated",
+         "evidence": [{"block": "S0127", "quote": "从匈牙利西部延伸到法国东部的瓮棺（Umfield）文化"}]},
+        {"key": "defining_traits", "value": "金属器具的分布比陶器更广；包含战车与带轮辐或碟形轮的丧葬马车。", "state": "stated",
+         "evidence": [{"block": "S0127", "quote": "瓮棺文化时期的金属器具比陶器分布更为广泛"},
+                      {"block": "S0127", "quote": "该文化还包含战车和带有轮辐或碟形轮的丧葬马车"}]},
+        {"key": "key_objects", "value": "战车；带轮辐或碟形轮的丧葬马车。", "state": "stated",
+         "evidence": [{"block": "S0127", "quote": "带有轮辐或碟形轮的丧葬马车"}]},
+        {"key": "naming_history", "value": "（无值）", "state": "not_found",
+         "scope": "本批块 S0127；来源未交代命名由来，且拼作「Umfield」，通常作 Urnfield，本卡照录并附常见拼法"},
+        {"key": "relation_to_prior", "value": "其装饰倾向影响了斯堪的纳维亚的金属工艺。", "state": "stated",
+         "evidence": [{"block": "S0127", "quote": "其装饰倾向受到从匈牙利西部延伸到法国东部的瓮棺（Umfield）文化"}]},
+        {"key": "research_boundary", "value": "本卡只记年代、分布与器物特征；葬式细节（瓮棺形制、墓地布局）与人群归属不在本卡范围内。", "state": "inferred",
+         "basis": "S0127 一段只给分布、器具分布与车辆",
+         "evidence": [{"block": "S0127", "quote": "瓮棺文化时期的金属器具比陶器分布更为广泛"}]}
+      ],
+      "relations": [],
+      "significance": "来源以它说明「器物分布不重合」：金属器的流通范围大于陶器，装饰风格也随金属一起走。",
+      "questions": "来源拼作「Umfield」，疑为 Urnfield 之误；本卡保留原拼法并附常见拼法，未改动原文。丧葬马车与战车是实用器还是明器也未说明。"
+    }
+  ],
+  "mentions": []
+}

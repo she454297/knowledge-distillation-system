@@ -1,0 +1,657 @@
+{
+ "doc_id": "2026-design-history-ch03-classical-byzantine",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-kismos-chair-ch03",
+   "title": "克里斯莫斯椅",
+   "description": "为居家舒适与美观而设计的新式轻便座椅，从弧形椅背到曲形椅腿比例精巧，公元前5世纪实现规格统一。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克里斯莫斯椅是为了居家舒适和美观需要而设计的，并非仪式所需。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "克里斯莫斯椅是为了居家舒适和美观需要而设计的，并非仪式所需。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-beauty-separated-from-narrative-ch03",
+   "title": "美与叙事功能的分离",
+   "description": "克里斯莫斯椅表明美的观念已同叙事功能分离，设计基于结构元素之间的关系而非仪式性构件，装饰依附于结构，形态趋于流线型。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "从克里斯莫斯椅可以看出，美的观念已同叙事功能分离开来，而后者曾是希腊大多数应用艺术的重要组成部分。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "从克里斯莫斯椅可以看出，美的观念已同叙事功能分离开来，而后者曾是希腊大多数应用艺术的重要组成部分。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "现设计美学的萌芽，而其主要特点是功能和外形之间的联系，装饰性元素依附于结构性设计，形态上更倾向于流线型。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "现设计美学的萌芽，而其主要特点是功能和外形之间的联系，装饰性元素依附于结构性设计，形态上更倾向于流线型。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "从克里斯莫斯椅可以看出，美的观念已同叙事功能分离开来，而后者曾是希腊大多数应用艺术的重要组成部分。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-x-folding-stool-ch03",
+   "title": "X 型折叠椅",
+   "description": "与埃及早期椅子形制相近的折叠椅，造型简单；据希腊作家记载其轻便或因奴隶需在主人外出时携带。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "根据一名希腊作家记载，其轻便的设计可能是由于奴隶需要在主人外出时携带这些折叠椅，使得奴隶主在任何地方都可以歇坐。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "根据一名希腊作家记载，其轻便的设计可能是由于奴隶需要在主人外出时携带这些折叠椅，使得奴隶主在任何地方都可以歇坐。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-philon-ch03",
+   "title": "菲隆（拜占庭）",
+   "description": "希腊化时期最著名的发明家之一，引入力学原理并尝试水、空气、风能等新能源，制造齿轮、螺丝与杠杆等基础装置。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-ctesibius-ch03",
+   "title": "特西比乌斯",
+   "description": "亚历山大的发明家，撰写第一本关于压缩空气的论著并制造第一台气泵。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "本章未记执业身份",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-archimedes-ch03",
+   "title": "阿基米德",
+   "description": "以数学家知名，提出机械原理并造出杠杆秤、滑轮组与蜗杆等模型。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "本章未记执业身份",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-hero-alexandria-ch03",
+   "title": "亚历山大的希罗",
+   "description": "理论家与多产实验者，著有《气体力学》《折光仪》《弹弩》《力学》，描述螺旋压榨机与汽转球等装置。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "prototype",
+   "role": "subject",
+   "id": "work-aeolipile-ch03",
+   "title": "汽转球（希罗引擎）",
+   "description": "带底部热源蓄水池与两喷嘴旋转球的装置，蒸汽从喷嘴喷出推动球体转动，被许多学者视为早期蒸汽机。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "*图 3.03：汽转球，最初由希罗（亚历山大）设计，1 世纪。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "*图 3.03：汽转球，最初由希罗（亚历山大）设计，1 世纪。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-theory-production-separation-ch03",
+   "title": "理论与制造的分离",
+   "description": "希腊理论型发明家先构思机械原理再设计设备，与第一代匠人“从直观改进到产品成型”的方式根本不同，可视为早期的设计研究。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在发明史上，理论与产品制造的分离不仅是一个变革性的时刻，还带来了更大的想象空间，而“从直观改进到产品成型”的过程就无法做到这一点。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "在发明史上，理论与产品制造的分离不仅是一个变革性的时刻，还带来了更大的想象空间，而“从直观改进到产品成型”的过程就无法做到这一点。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "若未能将某一观点拓展到一定的高度，我们可能会把这些理论型发明家视为早期的设计研究人员；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "若未能将某一观点拓展到一定的高度，我们可能会把这些理论型发明家视为早期的设计研究人员；"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "在发明史上，理论与产品制造的分离不仅是一个变革性的时刻，还带来了更大的想象空间，而“从直观改进到产品成型”的过程就无法做到这一点。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-slave-labor-mechanization-ch03",
+   "title": "奴工与省力机器的争论",
+   "description": "希腊古典学者讨论大量奴工是否阻碍省力机器发明；若广泛使用蒸汽、风能、水能设备，可大幅节约劳动力。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "了省力机器发明的问题展开过讨论。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "了省力机器发明的问题展开过讨论。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "了省力机器发明的问题展开过讨论。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  }
+ ]
+}

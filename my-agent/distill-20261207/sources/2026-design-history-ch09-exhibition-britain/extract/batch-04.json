@@ -1,0 +1,3075 @@
+{
+ "doc_id": "2026-design-history-ch09-exhibition-britain",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-starley-ch09",
+   "title": "约翰·肯普·斯塔里",
+   "description": "现代自行车原型“漫游者”的设计者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Kemp Starley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1854—1901 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "现代自行车原型的设计者",
+     "state": "inferred",
+     "basis": "依来源所述设计行为",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "现代自行车的原型，由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“漫游者”；“安全漫游者”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover）"
+      },
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）取代了“便士法辛车”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其与自行车原型相关的设计，不记其全部产品",
+     "state": "inferred",
+     "basis": "来源只作身份讨论",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "小型工坊中独立的机械师是不能算作设计师的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他设计的“漫游者”称为现代自行车的原型。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "context",
+   "id": "person-john-starley-ch09",
+   "title": "约翰·斯塔里",
+   "description": "纺织机械制造商，1876年申请第一辆三轮车专利并投入生产。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Starley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "他的叔叔约翰·斯塔里（John Starley，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "纺织机械制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "他的叔叔约翰·斯塔里（John Starley，生卒年不详）是一位纺织机械制造商"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1876年申请第一辆三轮车的专利并投入生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1876 年申请了第一辆三轮车的专利并投入生产。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其三轮车专利与制造身份，不记其亲属关系详情",
+     "state": "inferred",
+     "basis": "来源只作亲属说明",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "他的叔叔约翰·斯塔里"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明高轮车之前的三轮车尝试。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "context",
+   "id": "work-penny-farthing-ch09",
+   "title": "便士法辛车",
+   "description": "斯塔里制造的前轮较大的两轮车，因轮子像便士与法辛硬币并置而得名。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "两轮车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "所以他开始制造一种比高轮车更安全的两轮车"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "penny farthing",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "“便士法辛车”（penny farthing）"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "虽说新设计中前轮还是比后轮大，但前后轮的尺寸已经趋于一致；脚踏板被焊在车子的前轮上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "虽说新设计中前轮还是比后轮大，但前后轮的尺寸已经趋于一致。"
+      },
+      {
+       "block": "S0069",
+       "quote": "脚踏板被焊在车子的前轮上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "由于高轮车巨大的前轮和高座椅使得骑行非常不安全",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "由于高轮车巨大的前轮和高座椅使得骑行非常不安全"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该车型设计，不推及后续各型号",
+     "state": "inferred",
+     "basis": "来源指车型",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "这就是人们所知的“便士法辛车”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述的结构与安全动机，不记全部机械细节",
+     "state": "inferred",
+     "basis": "来源只作名称解释",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "它的轮子看起来就像是英国硬币“便士”（penny）和“法辛”（farthing）被放在一起"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为从高轮车到安全自行车之间的过渡车型。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-rover-safety-bicycle-ch09",
+   "title": "“安全漫游者”自行车",
+   "description": "斯塔里与萨顿公司1885年推出的自行车，以相似轮子、靠背座椅、车把和铰链为特点。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自行车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "the Rover Safety",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "“安全漫游者”自行车（the Rover Safety）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·肯普·斯塔里",
+     "state": "inferred",
+     "basis": "来源把两款车同归于其设计",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "现代自行车的原型，由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "斯塔里与萨顿公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton）在 1885 年推出“安全漫游者”自行车"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "新车的代表性特点主要有：前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链（图 9.05）。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "取代了“便士法辛车”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）取代了“便士法辛车”。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该车型设计，不推及其广告或后续改型",
+     "state": "inferred",
+     "basis": "来源指车型",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记推出年、厂商与结构特点，不记销售数据",
+     "state": "inferred",
+     "basis": "来源只列特点",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "新车的代表性特点主要有："
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它取代“便士法辛车”说明安全车型的确立。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "context",
+   "id": "work-dunlop-pneumatic-tyre-ch09",
+   "title": "邓禄普充气轮胎",
+   "description": "1888年贝尔法斯特的J. B. 邓禄普发明的充气轮胎。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "充气轮胎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "J. B. 邓禄普",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1888 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记发明者与年份",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该项发明，不推及其后续产品",
+     "state": "inferred",
+     "basis": "来源把它列为后续改进",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "后来的改进还包括轻质车架以及"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记发明者、年份与地点，不记轮胎构造",
+     "state": "inferred",
+     "basis": "来源只作地点说明",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "贝尔法斯特（Belfast）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为自行车的一项后续改进。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-starley-and-sutton-ch09",
+   "title": "斯塔里与萨顿公司",
+   "description": "坐落在考文垂的自行车制造商，1885年推出“安全漫游者”。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "斯塔里与萨顿公司（Starley & Sutton）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "斯塔里与萨顿公司（Starley & Sutton）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "考文垂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "坐落在考文垂的斯塔里与萨顿公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未给成立年份",
+     "state": "not_found",
+     "scope": "来源本段只记其推出车型",
+     "evidence": []
+    },
+    {
+     "key": "production_lines",
+     "value": "自行车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出“安全漫游者”自行车（the Rover Safety）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记地点与推出车型，不记公司沿革",
+     "state": "inferred",
+     "basis": "来源只作单次推出陈述",
+     "evidence": [
+      {
+       "block": "S0069",
+       "quote": "在 1885 年推出"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与诺丁汉的雷利公司并列为竞争厂商。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-rover-advertisement-ch09",
+   "title": "“安全漫游者”自行车广告",
+   "description": "1885年“安全漫游者”自行车广告，列出厂商与价目表信息。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自行车广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "图 9.05: “安全浸游者” 自行车，广告，1885 年。"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Safer than any Tricycle, faster and easier than any Bicycle ever made.",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "Safer than any Tricycle, faster and easier than any Bicycle ever made."
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1885 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "图 9.05: “安全浸游者” 自行车，广告，1885 年。"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "MANUFACTURED BY STARLEY & SUTTON, METEOR WORKS, WEST ORCHARD, COVENTRY, ENGLAND.",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "STARLEY & SUTTON,"
+      },
+      {
+       "block": "S0074",
+       "quote": "METEOR WORKS, WEST ORCHARD, COVENTRY, ENGLAND."
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "来源未记设计者",
+     "state": "not_found",
+     "scope": "来源只给广告图版文字",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅广告图版，不推及车型本身",
+     "state": "inferred",
+     "basis": "来源指单幅广告",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "自行车，广告，1885 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记图版可读文字与年份，不记排版设计分析",
+     "state": "inferred",
+     "basis": "来源只作图版转录",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "Price Lists of \"Meteer,\" \"Rover,\" \"Deepatch,\" and \"Sociable\" Bicycle, and Tricycles, and the \"Coventry Chair,\" Illustrated, free as application"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源保留了广告中的英文原文与厂商地址。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-thames-ironworks-ch09",
+   "title": "泰晤士钢铁与造船公司",
+   "description": "1857年成立的英国造船厂，设计建造商用船只与皇家海军战船。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1857年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）成立于1857年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "来源未给厂址",
+     "state": "not_found",
+     "scope": "来源本段未记所在城市",
+     "evidence": []
+    },
+    {
+     "key": "production_lines",
+     "value": "商用船只以及皇家海军的新式战船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "设计建造了很多商用船只以及皇家海军的新式战船。"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "大批的木工、接合工、铁匠、画工和船帆索具装配工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "由大批的木工、接合工、铁匠、画工和船帆索具装配工相互配合将船只制造出来。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立年、产品与工种分工，不记全部建造记录",
+     "state": "inferred",
+     "basis": "来源只作组织概述",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "船厂的组织类似于大型工厂，由相互独立的不同部门协同工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其组织方式说明大型工厂式的造船分工。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "context",
+   "id": "work-hms-warrior-ch09",
+   "title": "英国皇家海军舰艇“勇士号”",
+   "description": "1860年海军部下达的首项生产任务，铁制船身的三桅帆船。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "英国皇家海军舰艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "英国皇家海军舰艇“勇士号”（HMS Warrior）"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "HMS Warrior",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“勇士号”（HMS Warrior）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1860年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "泰晤士钢铁与造船公司",
+     "state": "inferred",
+     "basis": "来源以“造船厂”承接上段",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "一艘铁制船身的三桅帆船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这是一艘铁制船身的三桅帆船"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该舰，不推及后续舰艇",
+     "state": "inferred",
+     "basis": "来源指单舰",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "英国皇家海军舰艇“勇士号”（HMS Warrior）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份与船体形式，不记服役史",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“勇士号”和“牛头人号”的成功引来世界各地的海军舰船订单"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铁制船身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这是一艘铁制船身的三桅帆船"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其成功引来世界各地的海军舰船订单。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "context",
+   "id": "work-hms-minotaur-ch09",
+   "title": "英国皇家海军舰艇“牛头人号”",
+   "description": "1863年的英国皇家海军舰艇，四百英尺长并配备后膛装填加农炮。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "英国皇家海军舰艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "英国皇家海军舰艇“牛头人号”（HMS Minotaur）"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "HMS Minotaur",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“牛头人号”（HMS Minotaur）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1863年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "紧接着的是1863年的英国皇家海军舰艇“牛头人号”（HMS Minotaur）"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "四百英尺长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这是一艘四百英尺长并且配备了后膛装填加农炮的舰船。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "配备了后膛装填加农炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "这是一艘四百英尺长并且配备了后膛装填加农炮的舰船。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该舰，不推及同型其他舰",
+     "state": "inferred",
+     "basis": "来源指单舰",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "英国皇家海军舰艇“牛头人号”（HMS Minotaur）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、长度与武备，不记服役史",
+     "state": "inferred",
+     "basis": "来源只作时间衔接",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "紧接着的是1863年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与“勇士号”并列为引来海外订单的成功舰艇。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "context",
+   "id": "work-sans-pareil-ch09",
+   "title": "“绝伦号”",
+   "description": "1890年完工的皇家海军舰艇，装配两门111吨16.25英寸炮。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "皇家海军舰艇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1890年完工的“绝伦号”（Sans Pareil）"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Sans Pareil",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“绝伦号”（Sans Pareil）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1890年完工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "造船厂还为皇家海军建造了1890年完工的“绝伦号”（Sans Pareil）"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "装配了跨时代的重型火炮；装载了两门111吨16.25英寸炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "装配了跨时代的重型火炮。“绝伦号”装载了两门111吨16.25英寸炮"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该舰，不推及其他舰艇",
+     "state": "inferred",
+     "basis": "来源指单舰",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“绝伦号”（Sans Pareil）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记完工年与火炮口径，不记服役史",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "直到第一次世界大战结束之前都是英国战船上口径最大的火炮。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其火炮在一战结束前都是英国战船上口径最大的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "context",
+   "id": "work-shikishima-ch09",
+   "title": "“敷岛号”",
+   "description": "泰晤士钢铁公司为日本海军建造的第一艘战列舰，1898年下水。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "战列舰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "是日本的第一艘战列舰"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Shikishima",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“敷岛号”（Shikishima）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "泰晤士钢铁公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "泰晤士钢铁公司还为日本海军建造了多艘战船"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1898年下水",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "于1898年下水。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指日本的第一艘战列舰这一艘，不推及后续战舰",
+     "state": "inferred",
+     "basis": "来源指单舰",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "“敷岛号”（Shikishima）是日本的第一艘战列舰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记建造方、下水年与地位，不记技术参数",
+     "state": "inferred",
+     "basis": "来源只作数量概述",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "为日本海军建造了多艘战船"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明英国船厂承接的海外海军订单。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-armstrong-ch09",
+   "title": "W. G. 阿姆斯特朗公司",
+   "description": "1847年成立，原为液压机器制造厂，19世纪90年代把海军舰船纳入军备产品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "W. G. 阿姆斯特朗公司（W. G. Armstrong）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "W. G. 阿姆斯特朗公司（W. G. Armstrong）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1847年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "该公司成立于1847年，原先是一家生产液压机器的机械制造厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "液压机器；海军舰船；从复枪到110吨重战船火炮的军事装备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "原先是一家生产液压机器的机械制造厂"
+      },
+      {
+       "block": "S0082",
+       "quote": "在19世纪90年代把海军舰船纳入自己的军备产品生产范围"
+      },
+      {
+       "block": "S0085",
+       "quote": "还推出了从来复枪到110吨重战船火炮等多类型的军事装备产品。"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "来源未记创办人姓名以外的经营者",
+     "state": "not_found",
+     "scope": "来源本段只记公司与产品",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立年、业务沿革与产品范围，不记公司财务",
+     "state": "inferred",
+     "basis": "来源跨块叙述",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "成立不久即受到英国军队委托改"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称它是泰晤士钢铁公司的竞争对手。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-armstrong-gun-ch09",
+   "title": "阿姆斯特朗后膛装填野战加农炮",
+   "description": "1859年生产，可从钢制炮筒发射榴霰弹、霰弹或开花弹。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "后膛装填野战加农炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "阿姆斯特朗公司成功生产出一门后膛装填野战加农炮"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "阿姆斯特朗公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1859年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "到1859年，阿姆斯特朗公司成功生产出一门后膛装填野战加农炮"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "它可以从钢制炮筒发射榴霰弹、霰弹或开花弹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "它可以从钢制炮筒发射榴霰弹、霰弹或开花弹（图9.06）。"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "从日本到美国，世界各处的军队竞相购买这种火炮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "从日本到美国，世界各处的军队竞相购买这种火炮。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该门炮的型号，不推及公司其他军备",
+     "state": "inferred",
+     "basis": "来源用“一门”",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "成功生产出一门后膛装填野战加农炮"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、炮筒与弹药类型，不记弹道数据",
+     "state": "inferred",
+     "basis": "来源只作声誉说明",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "在19世纪末，该公司在弹道和抛射剂上的深入研究为其赢得了声誉"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢制炮筒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "它可以从钢制炮筒发射榴霰弹、霰弹或开花弹"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称美国内战时期南北双方都向其购买军火。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-industrial-print-revolution-ch09",
+   "title": "工业革命下的印刷业变革",
+   "description": "来源所述印刷业变革的两个方面：新式设备引进与印刷品需求膨胀。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "印刷业的变革因素包括两个方面：第一，新式印刷设备的引进；第二，当时对于印刷品的需求巨大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "印刷业的变革因素包括两个方面：第一，新式印刷设备的引进"
+      },
+      {
+       "block": "S0087",
+       "quote": "第二，当时对于印刷品的需求巨大，如报纸和期刊、传单和大型墙体海报等。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与英国所有的贸易一样，印刷业也深受工业革命的影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "与英国所有的贸易一样，印刷业也深受工业革命的影响"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "消费文化在社会服务和制造业商品总量的成熟推动了印刷需求的膨胀；城市生活的扩张支撑了消费文化的发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "消费文化 在社会服务和制造业商品总量的成熟推动了印刷需求的膨胀。"
+      },
+      {
+       "block": "S0087",
+       "quote": "城市生活的扩张则支撑了消费文化的发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的两方面变革，不记印刷技术全史",
+     "state": "inferred",
+     "basis": "来源只作条件补充",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "更广的受教育渠道促进了总体教育水平的提升"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把广告视为19世纪下半叶联系商家与消费者的纽带。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "object_type",
+   "role": "context",
+   "id": "term-stanhope-press-ch09",
+   "title": "斯坦霍普印刷机",
+   "description": "来源所列新式印刷设备之一。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "斯坦霍普印刷机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "特别是斯坦霍普印刷机"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "斯坦霍普印刷机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "特别是斯坦霍普印刷机"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "来源所列的新式印刷设备之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "新式印刷设备的引进，特别是斯坦霍普印刷机"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "与柯尼希团队的蒸汽平版印刷机并列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "以及后来柯尼希（Koenig）团队发明的蒸汽平版印刷机"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "object_type",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "新式印刷设备的引进，特别是斯坦霍普印刷机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该设备在来源中的定位，不记机器构造",
+     "state": "inferred",
+     "basis": "来源只作效果陈述",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "使得短时期完成印刷任务成为可能"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把新式设备与需求并列为印刷业变革的两因素。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "context",
+   "id": "work-heraldic-typeface-ch09",
+   "title": "纹章字型",
+   "description": "1881年卡斯隆铸造厂生产、借鉴中世纪字型设计的字型。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "卡斯隆铸造厂生产的纹章（Heraldic）字型"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Heraldic",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "纹章（Heraldic）字型"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "卡斯隆铸造厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1881年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "1881年卡斯隆铸造厂生产的纹章（Heraldic）字型"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "借鉴了中世纪的字型设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "纹章（Heraldic）字型即借鉴了中世纪的字型设计。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该字型设计，不推及卡斯隆其他字型",
+     "state": "inferred",
+     "basis": "来源指单款字型",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "卡斯隆铸造厂生产的纹章（Heraldic）字型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、厂商与借鉴来源，不记字形谱系",
+     "state": "inferred",
+     "basis": "来源只作总体评价",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "这些设计不仅在字体上加入过度的花体字或复杂的装饰"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明字型设计中怪异的复古倾向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "context",
+   "id": "person-pickering-ch09",
+   "title": "威廉·皮克林",
+   "description": "19世纪40年代策动卡斯隆古体字复兴运动的出版商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Pickering",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "威廉·皮克林（William Pickering, 1796—1854年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1796—1854年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "威廉·皮克林（William Pickering, 1796—1854年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "出版商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "出版商威廉·皮克林（William Pickering, 1796—1854年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "策动卡斯隆古体字的复兴运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "出版商威廉·皮克林（William Pickering, 1796—1854年）策动了卡斯隆古体字的复兴运动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其复古取向，不记其出版目录",
+     "state": "inferred",
+     "basis": "来源只作应用说明",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "并将其广泛应用在宗教书籍中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明卡斯隆古体字在宗教书籍中的流行。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-caslon-revival-ch09",
+   "title": "卡斯隆古体字复兴运动",
+   "description": "皮克林策动的古体字复兴，将其应用于宗教书籍与篇章标题。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "策动了卡斯隆古体字的复兴运动，并将其广泛应用在宗教书籍中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "策动了卡斯隆古体字的复兴运动，并将其广泛应用在宗教书籍中。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "威廉·皮克林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "出版商威廉·皮克林（William Pickering, 1796—1854年）策动了卡斯隆古体字的复兴运动"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "将这种字体用到了篇章开头和标题上；其他宗教读物出版商也加入了这个队伍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "并将这种字体用到了篇章开头和标题上。其他宗教读物出版商也加入了这个队伍。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该复兴运动在来源中的陈述，不记全部参与者",
+     "state": "inferred",
+     "basis": "来源只作流行说明",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在出版量巨大的图书印刷中，卡斯隆古体字是一种流行的字型。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与米勒和理查德古都铎黑体字的复古现象并列。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-illustrated-london-news-ch09",
+   "title": "《伦敦新闻画报》",
+   "description": "自1842年开始每周发行的带插图周刊，成为图片新闻业标杆。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《伦敦新闻画报》（The Illustrated London News）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "《伦敦新闻画报》（The Illustrated London News）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "带插图周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "《伦敦新闻画报》却无疑是这座城市的第一份带插图周刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "自1842年开始实现每周发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "自1842年开始实现每周发行（图9.07）。"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "采用了一种更为激进的大规模发行方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "《伦敦新闻画报》（The Illustrated London News）采用了一种更为激进的大规模发行方法"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "这是人们第一次深入运用木刻印版和木刻活字技术来印制多幅图片和文字信息",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这是人们第一次深入运用木刻印版和木刻活字技术来印制多幅图片和文字信息。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "发行初期，主要内容是英国社会生活，但是最终演变成出版社把艺术家们送往世界各地采集的当地新闻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "发行初期，《画报》的主要内容是英国社会生活，但是最终演变成出版社把艺术家们送往世界各地采集的当地新闻。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊行、插图技术与内容演变，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "就成了研究19世纪伦敦人审视自己、观察世界的一份重要视觉档案。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称它成为大西洋两岸图片新闻业的标杆。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-the-times-ch09",
+   "title": "《泰晤士报》",
+   "description": "来源以它作为采用最新印刷技术却拒绝图片排版的报纸代表。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《泰晤士报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "在所有报纸中，《泰晤士报》持续领跑整个行业"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "报纸",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "在所有报纸中"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未给创刊年",
+     "state": "not_found",
+     "scope": "来源本段只记其排版取向",
+     "evidence": []
+    },
+    {
+     "key": "editorial_stance",
+     "value": "它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述的排版取向，不记其历史沿革",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "持续领跑整个行业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它与《伦敦新闻画报》形成保守与激进的对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-penny-magazine-ch09",
+   "title": "《便士杂志》",
+   "description": "1832年至1846年发行的伦敦第一份周刊出版物。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《便士杂志》（Penny Magazine）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "《便士杂志》（Penny Magazine）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "周刊出版物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "伦敦的第一份周刊出版物是发行于1832年至1846年的《便士杂志》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1832年至1846年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "发行于1832年至1846年的《便士杂志》（Penny Magazine）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊行年份与地位，不记内容目录",
+     "state": "inferred",
+     "basis": "来源只作地位说明",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "伦敦的第一份周刊出版物"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与《伦敦新闻画报》作先后对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-wood-engraving-assembly-line-ch09",
+   "title": "木刻雕版制作组装线",
+   "description": "由画报对图片的快速需求催生的分工式木刻工序。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "木刻雕版制作组装线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这推动了木刻雕版制作组装线的诞生。"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "大量的图画需要快速处理并赶在大众市场发行前完成所有工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "大量的图画需要快速处理并赶在大众市场发行前完成所有工作"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "大量的图画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "大量的图画需要快速处理"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "木刻工必须深化自己的专业技能，与其他工匠一起合作完成最终产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "他们必须深化自己的专业技能，与其他工匠一起合作完成最终产品。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "最终产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "与其他工匠一起合作完成最终产品。"
+      }
+     ]
+    },
+    {
+     "key": "division_of_labour",
+     "value": "木刻工再不能像托马斯·比威克当时那样控制整个绘画与雕刻工序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "木刻工再不能像托马斯·比威克当时那样控制整个绘画与雕刻工序"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该工序的成因与分工，不记具体雕刻步骤",
+     "state": "inferred",
+     "basis": "来源只作行业对照",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "图书出版业的情况则不太一样"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源对比图书出版业有更多时间准备草稿的情况。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "professional_role",
+   "role": "subject",
+   "id": "term-art-director-ch09",
+   "title": "艺术总监",
+   "description": "因每周画报出版需要而出现的、负责整个出版流程的新职位。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "这就引出了艺术总监这一需要 负责整个出版流程的新职位。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "这就引出了艺术总监这一需要 负责整个出版流程的新职位。"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "需要负责整个出版流程的新职位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "这就引出了艺术总监这一需要 负责整个出版流程的新职位。"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "早在1848年，一位匿名英国出版商开始使用“艺术总监”的职位名来招聘全职员工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "只知道早在1848年，一位匿名英国出版商开始使用“艺术总监”的职位名来招聘全职员工"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "艺术总监职位是如何演变成一门专业目前仍不清楚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "艺术总监职位是如何演变成一门专业目前仍不清楚"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "professional_role",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "这就引出了艺术总监这一需要 负责整个出版流程的新职位。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该职位在来源中的定义与最早记载，不记其现代职责",
+     "state": "inferred",
+     "basis": "来源只作别称说明",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "相当数量的杂志将“艺术编辑”（ArtEditor）一职放置在发行人一栏"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源还提到“艺术编辑”一职及其工作内容未可知。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-industrial-art-ch09",
+   "title": "《十九世纪工业艺术》",
+   "description": "怀亚特的两卷作品集，1851至1853年分部出版，收录水晶宫博览会产品图片。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "两卷的作品集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "这是一套两卷的作品集"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1851年到1853年被分部出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "这套书在1851年到1853年被分部出版"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "马修·迪格比·怀亚特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "马修·迪格比·怀亚特（Matthew Digby Wyatt）的《十九世纪工业艺术》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "收录了水晶宫博览会的产品图片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "收录了水晶宫博览会的产品图片。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "20名艺术家组成的队伍在博览会上绘出展品；平版印刷工解构图画，将其转印到石质平板上后付印",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "20名艺术家组成的队伍在博览会上绘出展品"
+      },
+      {
+       "block": "S0094",
+       "quote": "之后，平版印刷工解构图画，将其转印到石质平板上后付印。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年、卷数与图像生产流程，不记各分部目录",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "成为评估水晶宫博览会展品的一个无价宝库。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其彩色雕版比博览会目录的木刻雕版更生动。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-wyatt-ch09",
+   "title": "马修·迪格比·怀亚特",
+   "description": "《十九世纪工业艺术》的编者，维持整套出版流程并处理绘图、印刷和排版细节。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Matthew Digby Wyatt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "马修·迪格比·怀亚特（Matthew Digby Wyatt）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "维持出版流程并处理绘图、印刷与排版细节者",
+     "state": "inferred",
+     "basis": "依来源所述工作",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "怀亚特维持着整个生产流程的正常运转，同时也要自己处理绘图、印刷和排版的细节问题。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《十九世纪工业艺术》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "马修·迪格比·怀亚特（Matthew Digby Wyatt）的《十九世纪工业艺术》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书相关工作，不记其建筑作品",
+     "state": "inferred",
+     "basis": "来源只作图像评价",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "怀亚特使用的彩色雕版在展现产品上更为生动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明艺术总监掌控全程的必要性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-wall-poster-public-space-ch09",
+   "title": "城市墙体作为公共展示空间",
+   "description": "来源所述城市建筑墙体成为广告海报展示空间的现象。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "城市建筑的墙体成为新的公共展示空间——上面放置了木刻版、木刻雕版或平版印刷的广告海报来吸引公众购买产品或服务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "城市建筑的墙体成为新的公共展示空间——上面放置了木刻版、木刻雕版或平版印刷的广告海报来吸引公众购买产品或服务。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "其中一些海报达到了36张单开纸的幅度，人们不得不分块印制，再在墙上拼接组成一幅巨大的图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "其中一些海报达到了36张单开纸的幅度，人们不得不分块印制，再在墙上拼接组成一幅巨大的图像。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "大型字体由经验丰富的工匠专门制作，或者从特殊的活字铸造厂定制购买",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "大型字体由经验丰富的工匠专门制作，或者从特殊的活字铸造厂定制购买。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的墙体展示现象，不记广告法规",
+     "state": "inferred",
+     "basis": "来源前文跨块",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "城市建筑的墙体成为新的公共展示空间——上面放置了木刻版、木刻雕版或平版印刷的广告海报来吸引公众购买产品或服务。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与广告业迎合公众对图片阅读需求相连。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-woman-in-white-poster-ch09",
+   "title": "《白衣女郎》木刻雕版海报",
+   "description": "弗雷德里克·沃克为威尔基·柯林斯改编剧绘制的宣传画，第一份由皇家学院艺术家创作的海报。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "木刻雕版海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "图 9.09：弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871 年。"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "The Woman in White",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "《白衣女郎》(The Woman in White)改编剧绘制的宣传画"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗雷德里克·沃克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "克·沃克（Frederick Walker, 1840—1875年）是一个例外"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1871 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "木刻雕版海报，1871 年。"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "另有人制作了海报的木刻雕版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "之后另有人制作了海报的木刻雕版。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅海报，不推及沃克其他作品",
+     "state": "inferred",
+     "basis": "来源指单幅",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "《白衣女郎》，木刻雕版海报，1871 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记作者、年份与制作方式，不记全部图像细节",
+     "state": "inferred",
+     "basis": "来源只作地位说明",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "这是第一份由皇家学院（Royal Academy）艺术家创作的海报。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源称这是第一份由皇家学院艺术家创作的海报。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-pears-soap-bubbles-poster-ch09",
+   "title": "皮尔斯肥皂《泡泡》海报",
+   "description": "皮尔斯公司购入米莱斯绘画《泡泡》后加上公司名制成的宣传海报。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "皮尔斯公司在购入这幅画之后将公司名添加上去制成宣传海报"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "Bubbles",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "绘画《泡泡》（Bubbles）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·埃弗雷特·米莱斯爵士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "他们从约翰·埃弗雷特·米莱斯爵士（Sir John Everett Millais）那里购买了一幅内容感性的绘画《泡泡》（Bubbles）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "皮尔斯肥皂公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "皮尔斯肥皂（Pears Soap）公司就是这种保守做法的典型代表"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1888 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "图 9.10：约翰·埃弗雷特·米莱斯，《皮尔斯公司的肥皂》，海报，1888 年。"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "上面绘着一个小男孩拿着一只陶土管吹肥皂泡的场景。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅海报，不推及该画在其他广告中的使用",
+     "state": "inferred",
+     "basis": "来源另述广告使用",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "而且还将这幅画用在广告中，登载于《伦敦新闻画报》上。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记画作来源、加工方式与用途，不记销售效果",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这种保守做法的典型代表"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明广告商购买学院派绘画后加上文字的保守做法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-beggarstaff-brothers-ch09",
+   "title": "贝格斯塔夫兄弟",
+   "description": "威廉·尼古尔森与詹姆斯·普莱德组成的画家组合，1894至1899年合作制作简约风格海报。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "贝格斯塔夫兄弟（Beggarstaff Brothers）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "“贝格斯塔夫兄弟”（Beggarstaff Brothers）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1894年到1899年的合作期间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "从1894年到1899年的合作期间"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "威廉·尼古尔森、詹姆斯·普莱德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "威廉·尼古尔森（William Nicholson, 1872—1949年）和他的内弟詹姆斯·普莱德（James Pryde, 1866—1941年"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "为剧场、博览会和商业产品制作各种海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "他们为剧场、博览会和商业产品制作各种海报，但是总量不大。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记合作期、成员与产品类别，不记每位成员独立作品",
+     "state": "inferred",
+     "basis": "来源只作印刷限定",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "虽然贝格斯塔夫兄弟的设计并不是都能付诸印刷"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其被印刷的作品立即在海内外设计师圈产生巨大影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-rowntree-cocoa-poster-ch09",
+   "title": "朗特里可可海报",
+   "description": "1895年贝格斯塔夫兄弟为朗特里可可公司设计的海报，已成商业艺术标志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "贝格斯塔夫兄弟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "后者的代表作是1895年贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "朗特里可可公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "为朗特里可可公司（Rowntree Cocoa）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1895年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "后者的代表作是1895年贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "其内容是一杯浓热的可可和三位具有上层阶级特征的人形简图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "其内容是一杯浓热的可可和三位具有上层阶级特征的人形简图（彩图28）。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "三个人形简图中的服饰代表了不同的历史时期，可可和人物之间的关系映射了三 个人对于可可的价值取向，暗示了朗特里公司高质量的传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "三个人形简图中的服饰代表了不同的历史时期，可可和人物之间的关系映射了三 个人对于可可的价值取向，暗示了朗特里公司高质量的传统。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅海报，不推及兄弟二人其他作品",
+     "state": "inferred",
+     "basis": "来源指单幅",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、委托方、画面与寓意，不记印刷数量",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "它已经成为商业艺术的一个标志"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其人物简化为图形碎片与素白背景预示了下世纪海报的简洁趋势。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-dudley-hardy-ch09",
+   "title": "达德利·哈迪",
+   "description": "来源提到的海报设计师，其海报在伦敦街头更为常见。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Dudley Hardy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "达德利·哈迪（Dudley Hardy, 1866—1922年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1922年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "达德利·哈迪（Dudley Hardy, 1866—1922年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师",
+     "state": "inferred",
+     "basis": "依来源所述设计行为",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "达德利·哈迪（Dudley Hardy, 1866—1922年）设计的海报在伦敦街头更为常见"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在伦敦街头更为常见的海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "设计的海报在伦敦街头更为常见"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述的街头常见程度，不记具体作品",
+     "state": "inferred",
+     "basis": "来源只作流行对照",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "但更为流行的是法国海报设计师朱尔斯·谢雷"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源将其与法国海报设计师谢雷作流行程度对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-cheret-ch09",
+   "title": "朱尔斯·谢雷",
+   "description": "来源提到的法国海报设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jules Chéret",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "朱尔斯·谢雷（Jules Chéret）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "法国海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "法国海报设计师朱尔斯·谢雷（Jules Chéret）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "来源未记具体作品",
+     "state": "not_found",
+     "scope": "来源本段只记设计师身份与流行程度",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记身份与来源所作评价，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "但更为流行的是法国海报设计师朱尔斯·谢雷（Jules Chéret）的蹩脚设计。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用“蹩脚设计”评价其作品，同时称其更为流行。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-crane-poster-contempt-ch09",
+   "title": "沃特·凯恩对海报的偏见",
+   "description": "来源所述凯恩对海报庸俗特征的评述。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "除非是形式简单的广告或者经过指导，海报这种事物本身就带有庸俗的特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "他在评述中指出除非是形式简单的广告或者经过指导，海报这种事物本身就带有庸俗的特征"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃特·凯恩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "沃特·凯恩（Walter Crane）是一名活跃的图书插画师"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "这可能代表了其他艺术家的普遍观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "这可能代表了其他艺术家的普遍观念。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该评述及其限定，不记凯恩全部艺术主张",
+     "state": "inferred",
+     "basis": "来源只作转折",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "虽然凯恩蔑视海报这种形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以贝格斯塔夫兄弟的实践作为这一偏见的对照。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "context",
+   "id": "work-new-frock-advertisement-ch09",
+   "title": "《新连衣裙》阳光香皂广告",
+   "description": "弗里斯学院派画作《新连衣裙》被改制成“阳光香皂”广告。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "它展示了一位年轻女孩炫耀自己新衣服的情形。"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "The New Frock",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "《新连衣裙》（The New Frock）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "W.P.弗里斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "另一个实例是W.P.弗里斯（W.P.Frith）的学院派画作《新连衣裙》（The New Frock）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "这幅画被重新制作成了“阳光香皂”（Sunlight Soap）的广告，只是在图画上直接加入了一句标语“真干净”（So Clean）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "这幅画被重新制作成了“阳光香皂”（Sunlight Soap）的广告，只是在图画上直接加入了一句标语“真干净”（So Clean）。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该幅广告，不推及原画其他用途",
+     "state": "inferred",
+     "basis": "来源指一次改制",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "被重新制作成了“阳光香皂”（Sunlight Soap）的广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记原画、标语与用途，不记销售情况",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "英国广告商们由于没有意识到海报作为一种图形媒介所具有的美学价值"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明广告商在画作上直接加标语的做法。",
+   "questions": ""
+  }
+ ]
+}

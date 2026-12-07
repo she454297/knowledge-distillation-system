@@ -1,0 +1,1062 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-nieuwe-kunst-ch12",
+   "title": "荷兰新艺术（Nieuwe Kunst）",
+   "description": "受荷属东印度视觉图案与蜡染布影响的荷兰新装饰风格。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Nieuwe Kunst",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "荷兰新艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "荷兰新艺术风格面貌的地区"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "荷属东印度文化以视觉图案和形式影响了荷兰新装饰风格的面貌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "荷属东印度（the Dutch East Indies），一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "尤其借用复杂的蜡染布图案与爪哇瓦扬木偶影子戏，1883年阿姆斯特丹殖民地博览会后蜡染图案流行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "尤其是复杂的蜡染布图案——爪哇的手工染纺织品和爪哇人的瓦扬（wayang），这是一种木偶影子戏。"
+      },
+      {
+       "block": "S0118",
+       "quote": "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行。"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "风格名",
+     "state": "inferred",
+     "basis": "来源以风格叙述",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "荷兰新艺术风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记风格的文化来源，不写成完整荷兰设计史",
+     "state": "inferred",
+     "basis": "来源另记技术试验",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一些手工艺人和艺术家用传统的染布技术进行试验，而其他人则寻求简化染制过程以适应于批量化产品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以殖民文化借用说明荷兰新艺术的独特性。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-cuypers-ch12",
+   "title": "库帕斯",
+   "description": "荷兰建筑师，设计阿姆斯特丹国立博物馆，运用维欧勒·勒·杜克对形式的理性主义而非装饰。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "P. J. H. Cuypers",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "库帕斯（P. J. H. Cuypers, 1827—1921年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1827—1921年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "库帕斯（P. J. H. Cuypers, 1827—1921年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "荷兰建筑师不像装饰艺术家那样对印度文化感兴趣。库帕斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "阿姆斯特丹国立博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "在1876年至1885年间设计阿姆斯特丹国立博物馆（Amsterdam's Rijksmuseum）时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其理性主义取向与国立博物馆，不记全部建筑",
+     "state": "inferred",
+     "basis": "来源只作取向说明",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "曾在法国在维欧勒·勒·杜克的指导下学习，运用了维欧勒对于形式方面的理性主义而不是装饰。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以库帕斯说明荷兰建筑师与装饰艺术家的不同取向。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-berlage-ch12",
+   "title": "亨德里克·皮塔斯·贝尔拉格",
+   "description": "荷兰建筑师，1897至1903年设计阿姆斯特丹证券交易所，以结构而非装饰见长，并以社会主义立场关注劳动阶级。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hendrik Petrus Berlage",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "亨德里克·皮塔斯·贝尔拉格（Hendrik Petrus Berlage）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1856—1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "贝尔拉格（Berlage, 1856—1934年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "追随着库帕斯，亨德里克·皮塔斯·贝尔拉格"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "阿姆斯特丹证券交易所；宾恩会斯工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "于1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）"
+      },
+      {
+       "block": "S0120",
+       "quote": "1900年，在证券交易所建设时，他开办了一个名为宾恩会斯（Binnenhuis）的工作室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其建筑与家具设计活动，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另记家具",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "贝尔拉格自己设计了证券交易所的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其证券交易所突出建造结构而非装饰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "office",
+   "role": "subject",
+   "id": "building-amsterdam-beurs-ch12",
+   "title": "阿姆斯特丹证券交易所",
+   "description": "贝尔拉格1897至1903年设计的建筑，突出建造结构而非装饰，并由多位艺术家合作完成总体艺术。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "阿姆斯特丹证券交易所（Amsterdam Beurs）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "阿姆斯特丹证券交易所（Amsterdam Beurs）"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "交易所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "于1897年至1903年间设计的阿姆斯特丹证券交易所"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "阿姆斯特丹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "于1897年至1903年间设计的阿姆斯特丹证券交易所"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨德里克·皮塔斯·贝尔拉格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "亨德里克·皮塔斯·贝尔拉格（Hendrik Petrus Berlage）于1897年至1903年间设计"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1897至1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "于1897年至1903年间设计"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "突出建造结构而不是装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "同样突出的是建造结构而不是装饰。"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "雕塑（兰伯特斯·兹吉）、装饰壁画（扬·托岁普、罗兰·霍斯特）、彩绘玻璃（德肯德仁）及贝尔拉格设计的家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "包括制作雕塑的兰伯特斯·兹吉（Lambertus Zijl, 1866—1947年），绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）和理查德·尼古拉斯·罗兰·霍斯特"
+      },
+      {
+       "block": "S0119",
+       "quote": "以及设计彩绘玻璃的比利时艺术家安顿·德肯德仁（Anton Derkinderen, 1859—1925年）。"
+      },
+      {
+       "block": "S0119",
+       "quote": "贝尔拉格自己设计了证券交易所的家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计者与艺术协作，不记施工细节",
+     "state": "inferred",
+     "basis": "来源另作理念说明",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术（Gesamtkunstwerk）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为贝尔拉格总体艺术观的体现。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-berlage-structure-furniture-ch12",
+   "title": "贝尔拉格的结构性家具观",
+   "description": "来源所述贝尔拉格把建筑看作总体艺术，把家具理解为部分组合为坚实整体的结构。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "贝尔拉格将建筑看作是一种总体的艺术（Gesamtkunstwerk）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术（Gesamtkunstwerk）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亨德里克·皮塔斯·贝尔拉格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "贝尔拉格自己设计了证券交易所的家具，并将他的结构方法归纳如下"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "一件家具包含着将部分组合成一个坚实整体的结构，部分的作用就像镶嵌板的框架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "“一件家具包含着将部分组合成一个坚实整体的结构，对于这种结构而言，部分的作用就像是镶嵌板的框架。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述结构观，不写成完整建筑理论",
+     "state": "inferred",
+     "basis": "来源另记社会立场",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "作为一名社会主义者，贝尔拉格很注意作为他设计潜在客户的劳动阶级。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该结构观说明其家具设计要求。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-binnenhuis-ch12",
+   "title": "宾恩会斯工作室",
+   "description": "贝尔拉格1900年开设的制作朴实便宜家具的工作室，因多方面原因未获成功。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "宾恩会斯（Binnenhuis）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "一个名为宾恩会斯（Binnenhuis）的工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "1900年，在证券交易所建设时，他开办了一个名为宾恩会斯（Binnenhuis）的工作室"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "亨德里克·皮塔斯·贝尔拉格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他开办了一个名为宾恩会斯（Binnenhuis）的工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "朴实的便宜家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "以制作朴实的便宜家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记工作室目标与结果，不记全部产品",
+     "state": "inferred",
+     "basis": "来源只作结果说明",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "尽管因为多方面原因这个项目并没有成功。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明贝尔拉格社会主义立场与廉价家具实践。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-van-wisselingh-ch12",
+   "title": "凡·韦斯林公司工作室",
+   "description": "1898年在阿姆斯特丹成立的工作室，为运河沿岸富有市民设计豪华家具和室内。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "凡·韦斯林公司（E. J. Van Wisselingh & Co.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "凡·韦斯林公司（E. J. Van Wisselingh & Co.）的工作室在阿姆斯特丹成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1898年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "在这之前几年的1898年，凡·韦斯林公司（E. J. Van Wisselingh & Co.）的工作室在阿姆斯特丹成立"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "阿姆斯特丹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "的工作室在阿姆斯特丹成立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "豪华家具和室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "为居住在城市运河沿岸的富有市民设计豪华家具和室内。"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "格瑞特·威尔姆·迪塞霍夫；凯罗尔·阿道夫·莱恩·科柴特；泰多·威尔姆·纽文惠斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "由三位明显与新艺术风格相关的设计师负责：格瑞特·威尔姆·迪塞霍夫（Gerrit Willem Dijsselhof, 1866—1924年）、凯罗尔·阿道夫·莱恩·科柴特（Carol Adolph Lion Cachet, 1864—1945年）和泰多·威尔姆·纽文惠斯（Teodoor Willem Nieuwenhuis, 1866—1951年）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记工作室性质与设计者，不记全部室内项目",
+     "state": "inferred",
+     "basis": "来源另记设计师背景",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他们都在库帕斯创建的工业艺术学院"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明荷兰新艺术设计师的训练来源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-claims-decorative-art-dutch-ch12",
+   "title": "《装饰艺术的主张》荷兰语版",
+   "description": "克兰著作1894年的荷兰语译本，配有迪塞霍夫受蜡染启发设计的封面。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《装饰艺术的主张》（The Claims of Decorative Art）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "瓦尔特·克兰的《装饰艺术的主张》（The Claims of Decorative Art）一书"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "《装饰艺术的主张》（The Claims of Decorative Art）一书"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "瓦尔特·克兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "瓦尔特·克兰的《装饰艺术的主张》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1894年被翻译成荷兰语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "该书1894年被翻译成荷兰语"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "装饰性木刻小插图和由迪塞霍夫受蜡染启发所设计的封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记译本年份与封面，不记全书内容",
+     "state": "inferred",
+     "basis": "来源另记影响",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "克兰的社会主义视角在新艺术风格设计师中找到了一位兴趣相投的读者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该译本说明英国艺术与手工艺运动对荷兰的影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "context",
+   "id": "institution-vank-ch12",
+   "title": "荷兰艺术与手工艺协会（V.A.N.K.）",
+   "description": "1904年成立的协会，推动英国艺术与手工艺运动理想在荷兰的扩散。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "荷兰艺术与手工艺协会（V.A.N.K.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "荷兰艺术与手工艺协会（V.A.N.K.）于1904年成立"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1904年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "荷兰艺术与手工艺协会（V.A.N.K.）于1904年成立"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立年与宗旨，不记全部活动",
+     "state": "inferred",
+     "basis": "来源只作宗旨说明",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "同样推动了那场英国设计运动理想的扩散。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为英国设计运动理想在荷兰扩散的推手。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-salad-oil-poster-ch12",
+   "title": "代尔夫特色拉油海报",
+   "description": "扬·托岁普为代尔夫特色拉油设计的海报，以弯曲的线组合拉长的爪哇木偶人物。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "为代尔夫特色拉油（Delftsche Slaolie）所设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "代尔夫特色拉油（Delftsche Slaolie）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "代尔夫特色拉油（Delftsche Slaolie）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "扬·托岁普",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "由艺术家扬·托岁普（Jan Toorop）为代尔夫特色拉油（Delftsche Slaolie）所设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "生于爪哇并吸收当地文化；以弯曲的线将拉长的爪哇木偶人物组合，可能源于对象征主义的兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "他生于爪哇，年轻时就吸收了那里的文化。"
+      },
+      {
+       "block": "S0123",
+       "quote": "他的海报以弯曲的线将拉长的爪哇木偶人物组合起来，这样的方式可能源于他对象征主义的兴趣。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指这张海报，不推及托岁普其他作品",
+     "state": "inferred",
+     "basis": "来源以单张海报为对象",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "为代尔夫特色拉油（Delftsche Slaolie）所设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记构图与文化来源，不记印刷数量",
+     "state": "inferred",
+     "basis": "来源另记背景",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "代尔夫特色拉油是特罗普对于神秘主义的兴趣在商业上的罕见表现。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其为最为人知的新艺术范例之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-dijsselhof-ch12",
+   "title": "格瑞特·威尔姆·迪塞霍夫",
+   "description": "荷兰新艺术设计师，受库帕斯工业艺术学院训练，为克兰《装饰艺术的主张》设计蜡染启发封面。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gerrit Willem Dijsselhof",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "格瑞特·威尔姆·迪塞霍夫（Gerrit Willem Dijsselhof, 1866—1924年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1924年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "格瑞特·威尔姆·迪塞霍夫（Gerrit Willem Dijsselhof, 1866—1924年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；书籍设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "由三位明显与新艺术风格相关的设计师负责：格瑞特·威尔姆·迪塞霍夫"
+      },
+      {
+       "block": "S0121",
+       "quote": "由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "克兰《装饰艺术的主张》荷兰语版封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡 染启发所设计的封面。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其书籍设计与 training 背景，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其封面说明蜡染图案在书籍设计中的应用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-de-roos-ch12",
+   "title": "德·罗斯",
+   "description": "荷兰书籍设计师，重视字体排印与书页设计胜过封面，舍弃中世纪主义转向现代书籍设计方式。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sjoerd H. De Roos",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "德·罗斯（Sjoerd H. De Roos, 1877—1962年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1962年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "德·罗斯（Sjoerd H. De Roos, 1877—1962年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书籍设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "一种较少对书进行装饰的方法以德·罗斯（Sjoerd H. De Roos, 1877—1962年）的作品为例"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1903年莫里斯《艺术与社会》荷兰语转译版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其书籍设计取向，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为荷兰现代书籍设计奠定基础。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-dutch-book-design-modernity-ch12",
+   "title": "荷兰书籍设计的现代转向",
+   "description": "来源所述德·罗斯受莫里斯高标准影响却舍弃其中世纪主义，转向由罗杰斯、厄普代克和沃克提出的现代方式。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德·罗斯舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "德·罗斯舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "德·罗斯；布鲁斯·罗杰斯；厄普代克；艾莫瑞·沃克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "这种方式由美国的布鲁斯·罗杰斯（Bruce Rogers）和乌普代克（D. B. Updike）和英格兰的艾莫瑞·沃克（Emory Walker）提出。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "字体排印和书页设计比封面重要；放弃格罗塞体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "对他而言，字体排印和书页设计要比封面重要。"
+      },
+      {
+       "block": "S0126",
+       "quote": "这种字体被德·罗斯在后来的设计项目中放弃。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "一些学者视其为荷兰现代风格建立基础的书籍设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述转向，不写成完整书籍设计史",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "尽管受到了莫里斯的高标准的强烈影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明莫里斯影响在荷兰的现代转化。",
+   "questions": ""
+  }
+ ]
+}

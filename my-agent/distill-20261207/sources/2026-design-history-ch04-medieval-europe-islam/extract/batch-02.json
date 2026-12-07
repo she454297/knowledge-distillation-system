@@ -1,0 +1,748 @@
+{
+ "doc_id": "2026-design-history-ch04-medieval-europe-islam",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-kufic-ch04",
+   "title": "库法体（Kufic）",
+   "aliases": [
+    "Kufic"
+   ],
+   "description": "阿拉伯书法最早成名的字体，因库法城得名，行笔刚劲、棱角突出，兼作建筑碑文字体。本卡只记字体本身，不含具体抄本。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Kufic",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "库法体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "最初的字体被称为库法体"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "行笔刚劲有力、棱角突出的阿拉伯字体；最早用于书写《古兰经》，并作为建筑碑文字体广泛使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "其行笔刚劲有力、棱角突出，并作为建筑碑文字体被广泛使用"
+      },
+      {
+       "block": "S0077",
+       "quote": "它也是最早被用于书写《古兰经》书稿的字体"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "用于《古兰经》抄本与建筑铭文；本章未把它与后续行草字体混为一谈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "同时，它也是最早被用于书写《古兰经》书稿的字体"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "风格名（字体名）",
+     "state": "inferred",
+     "basis": "按 ku-fields 的 term_type 分类，该词指字体风格而非材料或工艺",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区）"
+      }
+     ]
+    },
+    {
+     "key": "broader_terms",
+     "value": "阿拉伯书法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "阿拉伯书法拥有悠久的历史，成百上千的字体因其名称或范例而被熟知"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记库法体，不记伊本·穆格莱所定六种笔法；后者另立人物卡",
+     "state": "inferred",
+     "basis": "来源把最早字体与 10 世纪的六种笔法分述",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "10世纪早期，作为阿拉伯三大书法家之首的伊本·穆格莱"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它列为阿拉伯书法最初的字体，并称其兼有装饰与记录功能。",
+   "questions": "库法体与更早的阿拉姆字母表之间的字形演变，来源只给字母表来源，未给字形比对。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-ibn-muqlah-ch04",
+   "title": "伊本·穆格莱（Ibn Muqlah）",
+   "aliases": [
+    "Ibn Muqlah"
+   ],
+   "description": "10 世纪阿拉伯书法家，编定六种行草字体并建立比例书写规则。本卡只记本章所述其书法贡献。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ibn Muqlah",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "伊本·穆格莱（Ibn Muqlah，约885—940年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "约 885—940 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "伊本·穆格莱（Ibn Muqlah，约885—940年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "书法家；被称为阿拉伯三大书法家之首",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "作为阿拉伯三大书法家之首的伊本·穆格莱"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "六种笔法（al aqlam al-sitta）；比例书写格式（al-Khatt-al-Mansub）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "编撰了六种行草风格书写字体，史称“六种笔法”（al aqlam al-sitta）"
+      },
+      {
+       "block": "S0077",
+       "quote": "其比例书写格式（al-Khatt-al-Mansub）基于一套几何原理，奠定了阿拉伯语的书写标准"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其书写规则影响力持续几个朝代，并延续至今；10 至 11 世纪早期受到伊本·巴瓦卜的挑战",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "其书写规则的影响力持续了几个朝代，但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜（Ibn al-Bawwab）的挑战"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其书法规则，不涉及他是否新创字体：来源明言他并未发明新字体",
+     "state": "inferred",
+     "basis": "来源明确区分「编定抄写方法」与「发明新字体」",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "他并没有发明新字体，而是创造了抄写现存手稿的方法"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他建立了一套通用规则取代私人化书风，为阿拉伯语书写定下标准。",
+   "questions": "「六种笔法」各自的形式差别，来源只给名称，未逐一描述。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "family",
+   "sub_type": "craft_lineage",
+   "role": "subject",
+   "id": "family-banu-musa-ch04",
+   "title": "巴努·穆萨兄弟",
+   "aliases": [
+    "Banu Musa"
+   ],
+   "description": "9 世纪巴格达的三兄弟学者群体，活跃于几何学与数学，受哈里发委任编著《精巧装置之书》。本卡只记三人的共同活动，不拆分为三张人物卡。",
+   "fields": [
+    {
+     "key": "family_name",
+     "value": "巴努·穆萨（三兄弟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "9世纪的巴努·穆萨兄弟"
+      }
+     ]
+    },
+    {
+     "key": "lineage_basis",
+     "value": "血缘：三人为兄弟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "9世纪的巴努·穆萨兄弟——贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉"
+      }
+     ]
+    },
+    {
+     "key": "members",
+     "value": "贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉（约 803—873 年）；艾哈迈德·伊本·穆萨伊本·夏奇拉（803—873 年）；奥哈桑·伊本·穆萨伊本·夏奇拉（810—873 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉（Jafar Muhammad ibn Musa ibn Shakir,约803—873年）"
+      },
+      {
+       "block": "S0094",
+       "quote": "Shakir, 810—873年）"
+      }
+     ]
+    },
+    {
+     "key": "active_period",
+     "value": "9 世纪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "9世纪的巴努·穆萨兄弟"
+      }
+     ]
+    },
+    {
+     "key": "notable_works",
+     "value": "《精巧装置之书》（850 年受委任编著）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of Ingenious Devices）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡按来源把三人作为共同作者处理，不推定三人各自负责哪些装置",
+     "state": "inferred",
+     "basis": "来源凡述其发明均以「兄弟几人」为主语，未逐一归属",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "兄弟几人还预想了首个风力驱动的喷泉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他们列为伊斯兰黄金时代自动装置设计的代表，并称其成就超越希腊前辈。",
+   "questions": "三人各自的著作与分工，本章未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-book-ingenious-devices-ch04",
+   "title": "《精巧装置之书》（Book of Ingenious Devices）",
+   "aliases": [
+    "Book of Ingenious Devices"
+   ],
+   "description": "850 年由巴努·穆萨兄弟受巴格达哈里发委任编著的装置图说，含大量插图与自动控制机构。本卡只记该书本身，不含具体装置复原。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Book of Ingenious Devices",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "《精巧装置之书》（Book of Ingenious Devices）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书（装置图说）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "编著了包含大量插图的《精巧装置之书》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "850 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "巴努·穆萨兄弟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "巴格达哈里发委任他们编著"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "收集并改进希腊、中国、印度及波斯早期作者的文本；自动控制装置（先酒后水再混合的出水管、锥形阀、故障保险）、自动喷水器、风力驱动喷泉、水力风琴与自动长笛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0095",
+       "quote": "以及应用人类历史上首次有记载的锥形阀作为控制装置"
+      },
+      {
+       "block": "S0096",
+       "quote": "《精巧装置之书》描述了许多自动喷水器"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "巴格达哈里发委任编著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "850年，巴格达哈里发委任他们编著"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该书内容与委托关系，不把它与晚出的另一部装置书混为一部；后者另立卡",
+     "state": "inferred",
+     "basis": "来源把两部书分述，作者与年代均不同",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "相较同类型的另一本较晚出的书《精巧机械装置知识》"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "authored_by",
+     "target_title": "巴努·穆萨兄弟",
+     "scope": "850 年",
+     "evidence": [
+      {
+       "block": "S0094",
+       "quote": "巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》"
+      }
+     ]
+    }
+   ],
+   "significance": "来源称其对自动控制的兴趣使其成为后世控制工程的先驱。",
+   "questions": "原书插图数量与现存抄本，来源未给。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-al-jazari-ch04",
+   "title": "艾尔·加扎利（al-Jazari）",
+   "aliases": [
+    "al-Jazari"
+   ],
+   "description": "12 至 13 世纪工程师与发明家，服务于阿尔图格王朝，著《精巧机械装置知识》。本卡只记本章所述其身份与著作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "al-Jazari",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "作者艾尔·加扎利（al-Jazari, 1136—1206年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1136—1206 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "艾尔·加扎利（al-Jazari, 1136—1206年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师、发明家；服务于阿尔图格王朝三名统治者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "是一位多才多艺的工程师和发明家，服务于阿尔图格王朝的三名统治者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《精巧机械装置知识》（1206 年出版）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206年出版"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "阿尔图格王朝（统治安纳托利亚东部、叙利亚北部和伊拉克北部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "这些统治者在11世纪—12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "对后世影响堪比阿基米德和巴努·穆萨兄弟；学者认为他更像手工艺人，装置考虑实验与错误的可能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "与其说艾尔·加扎利是工程师，不如说他是手工艺人，他的装置考虑到了实验和错误的可能"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其人其书，不评估各装置的机械原理；装置细节归《精巧机械装置知识》卡",
+     "state": "inferred",
+     "basis": "来源把人物与书的内容分述",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "这本书的价值在于它是唯一一本对装置结构进行详细介绍的书籍"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他与巴努·穆萨兄弟一样重视实践，其自动装置设计超前，但缺乏社会应用动力。",
+   "questions": "「历时 28 年」与 1198 至 1206 年的 8 年不符，是原文笔误还是另有起算点，来源未说明。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-knowledge-mechanical-devices-ch04",
+   "title": "《精巧机械装置知识》",
+   "aliases": [
+    "Book of Knowledge of Ingenious Mechanical Devices"
+   ],
+   "description": "艾尔·加扎利 1206 年出版的装置图说，按六大类详述结构与制法。本卡只记该书结构与内容分类，不含装置复原。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Book of Knowledge of Ingenious Mechanical Devices",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书（装置图说）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "每个装置旁都有相关说明和插图"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1206 年出版；1198 年开始撰写",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "于1206年出版"
+      },
+      {
+       "block": "S0104",
+       "quote": "艾尔·加扎利于1198年开始撰写此书，历时28年"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "艾尔·加扎利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "作者艾尔·加扎利"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "六大类：水钟与蜡烛钟、饮水器、采血与受洗用水罐水盆、喷泉与出屑槽、提水机器、其他设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "每个装置旁都有相关说明和插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "每个装置旁都有相关说明和插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记书的分类与体例，不并入巴努·穆萨兄弟那部更早的装置书",
+     "state": "inferred",
+     "basis": "两书作者、年代与体例均不同，来源并列比较而非等同",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "相较同类型的另一本较晚出的书"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "predicate": "authored_by",
+     "target_title": "艾尔·加扎利（al-Jazari）",
+     "scope": "1198—1206 年",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "艾尔·加扎利于1198年开始撰写此书"
+      }
+     ]
+    }
+   ],
+   "significance": "来源称其价值在于唯一一本详细介绍装置结构、匠人可据以制造的书。",
+   "questions": "「历时 28 年」与出版年、开写年之间的矛盾，来源未解释。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-albarello-ch04",
+   "title": "阿尔巴雷洛罐（albarello）",
+   "aliases": [
+    "药罐",
+    "马略卡陶罐"
+   ],
+   "description": "摩尔人统治的西班牙出产的药罐，后传入意大利并在地中海各地生产。本卡描述该器型，不指某一件藏品。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "药罐",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "其典型作品是药罐（albarello，译者注：阿尔巴雷洛罐）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "陶（马略卡陶罐 majolica）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这最初是一种药店用来装药膏和草药的马略卡陶罐（majolica）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "15 世纪上半叶起在佛罗伦萨、法恩扎等地生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "从15世纪上半叶开始，这种陶罐逐渐在佛罗伦萨（Florence）、法恩扎（Faenza）及其他地区生产制造"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "药店盛装药膏与草药",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这最初是一种药店用来装药膏和草药的马略卡陶罐"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "摩尔式：造型饱满、仅以阿拉伯书法装饰；意大利式：装饰精致、图案色彩丰富",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "摩尔陶罐造型极其饱满，但仅采用阿拉伯书法进行装饰，而意大利样式的陶罐则装饰精致，图案色彩丰富"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述阿尔巴雷洛罐这一器型，不指彩图 9 所示的那一件",
+     "state": "inferred",
+     "basis": "来源以彩图 9 举例，未描述该件尺寸与藏地",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "有时会让穆斯林教民想起这些器物的早期形态（彩图9）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡不涉及意大利陶器整体史，只记该器型的形制与传播路径",
+     "state": "inferred",
+     "basis": "来源只以该器型说明摩尔陶器向意大利的传播",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明摩尔陶器经西班牙传入意大利并在地中海各地被仿制的路径。",
+   "questions": "「阿尔巴雷洛」一名是否即意大利语对药罐的通称，来源只给译注，未给词源。"
+  }
+ ],
+ "mentions": [
+  {
+   "surface": "沙兹（Shazi）",
+   "block": "S0086",
+   "reason": "a1 部分成立（在笔盒上签名并注日期），但本章只此一句，形制与作坊均未述，暂入 mention 待补"
+  },
+  {
+   "surface": "伊本·巴瓦卜（Ibn al-Bawwab）",
+   "block": "S0078",
+   "reason": "a1 成立但信息集中在一句，待与伊本·穆格莱卡合并处理，不单独建卡"
+  },
+  {
+   "surface": "雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi）",
+   "block": "S0078",
+   "reason": "a1 成立（改良笔尖、被称为书法家「苏丹」），本章材料足够但本轮未建，留待第二批扩卡"
+  }
+ ]
+}

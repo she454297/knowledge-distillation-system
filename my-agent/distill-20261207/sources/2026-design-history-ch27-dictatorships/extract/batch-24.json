@@ -1,0 +1,573 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-24",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jose-rocha-ch27",
+   "title": "何塞·罗恰（José Rocha）",
+   "description": "1936 年建立里斯本第一家广告公司的海报艺术家和展示设计师，将公司命名为 ETP，与卡德维拉早期波尔图工作室缩写相同；克罗多尔夫曾与之合作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "José Rocha",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "何塞·罗恰（José Rocha, 1907—1982）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1982",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "何塞·罗恰（José Rocha, 1907—1982）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家；展示设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "海报艺术家和展示设计师何塞·罗恰"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1936年建立里斯本第一家广告公司ETP；与克罗多尔夫合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "随后与1936年建立了里斯本第一家广告公司的海报艺术家和展示设计师何塞·罗恰（José Rocha, 1907—1982）合作"
+      },
+      {
+       "block": "S0334",
+       "quote": "奇怪的是，罗恰将这家广告公司起名为ETP（“技术广告工作室”）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "公司将缩写命名为与卡德维拉早期在波尔图创办的广告工作室相同；是费罗宣传团队的一员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "与卡德维拉早期在波尔图创办的广告工作室有相同的缩写"
+      },
+      {
+       "block": "S0335",
+       "quote": "除了克罗多尔夫，费罗的宣传团队还有何塞·罗恰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "何塞·罗恰（José Rocha, 1907—1982）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是里斯本商业广告与费罗宣传团队的连接点。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-ferro-team-ch27",
+   "title": "费罗的宣传设计团队",
+   "description": "由第一共和国现代主义者及新移民组成，包括克罗多尔夫、罗恰、贝尔纳多·马克斯、托马斯·德·米勒、艾莫瑞考·努内斯、保罗·费雷拉、玛丽亚·凯尔等，设计展厅、出版物与海报。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "费罗的宣传设计团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "除了克罗多尔夫，费罗的宣传团队还有何塞·罗恰"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "克罗多尔夫；何塞·罗恰；贝尔纳多·马克斯；托马斯·德·米勒；艾莫瑞考·努内斯；保罗·费雷拉；阿尔马达·尼格瑞艾罗斯；罗伯托·阿劳霍；玛丽亚·凯尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "除了克罗多尔夫，费罗的宣传团队还有何塞·罗恰和艺术家贝尔纳多·马克斯、托马斯·德·米勒、艾莫瑞考·努内斯和保罗·费雷拉（Paulo Ferreira, 1911—1999）"
+      },
+      {
+       "block": "S0335",
+       "quote": "其他与这个宣传秘书处有关联的设计师还有阿尔马达·尼格瑞艾罗斯（Almada Negreiros）、罗伯托·阿劳霍（Roberto Araújo, 1908—1969）以及与何塞·罗恰的工作室也有联系的玛丽亚·凯尔（Maria Keil, 1914—2012）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "从第一共和国的现代主义者中挑选艺术家和设计师；设计展厅、出版物和海报宣传；以法国设计师保罗·科林的作品为现代海报设计榜样；主张将海报设计作为吸引游客的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "为了帮助萨拉查，费罗从第一共和国的现代主义者中挑选出一队艺术家和设计师"
+      },
+      {
+       "block": "S0335",
+       "quote": "费罗的团队设计了许多项目，包括展厅、出版物和海报宣传"
+      },
+      {
+       "block": "S0335",
+       "quote": "为了鼓励现代海报设计，费罗将法国设计师保罗·科林的作品作 为榜样"
+      },
+      {
+       "block": "S0335",
+       "quote": "旅游是费罗最关注的一个方面，他主张将海报设计作为一种吸引游客游览国家不同地区的方式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记团队的完整成员名单与作品清单",
+     "state": "not_found",
+     "scope": "完整名单与清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "费罗的宣传团队"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙国家宣传设计的实际执行集体。",
+   "questions": "完整名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-portuguese-popular-art-ch27",
+   "title": "《葡萄牙流行艺术图像》",
+   "description": "1937 年宣传秘书处出版并在法国发行的书，费罗在介绍中提到「葡萄牙民俗的大型生活博物馆」，插图由保罗·费雷拉绘制并设计版式。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《葡萄牙流行艺术图像》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "1937年，“宣传秘书处”出版《葡萄牙流行艺术图像》并在法国发行"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "1937年，“宣传秘书处”出版《葡萄牙流行艺术图像》并在法国发行"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1937年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "1937年，“宣传秘书处”出版《葡萄牙流行艺术图像》并在法国发行"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "安东尼奥·费罗（介绍）；保罗·费雷拉（插图与版式）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "在介绍中，费罗提到了“葡萄牙民俗的大型生活博物馆”"
+      },
+      {
+       "block": "S0335",
+       "quote": "这本书中的插图由保罗·费雷拉绘制，他还设计了版式"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "将早期支持的图形现代主义转变为宣传葡萄牙当地传统和历史符号；提及「葡萄牙民俗的大型生活博物馆」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "他也将他早期支持的图形现代主义转变为宣传葡萄牙当地传统和历史符号"
+      },
+      {
+       "block": "S0335",
+       "quote": "在介绍中，费罗提到了“葡萄牙民俗的大型生活博物馆”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其印数与版本",
+     "state": "not_found",
+     "scope": "印数与版本未见于本章",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "《葡萄牙流行艺术图像》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志费罗宣传从现代主义转向民俗传统。",
+   "questions": "印数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-ferro-exhibition-series-ch27",
+   "title": "费罗推动的葡萄牙大型展会系列",
+   "description": "1934 年波尔图「葡萄牙殖民展」、1936 年「庆祝国家革命展」、1937 年「葡萄牙世界扩张大会」展，高潮是 1940 年「葡萄牙世界博览会」；依靠艺术家设计师团队与建筑师合作。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "费罗对萨拉查政权宣传的最重要的贡献是推动了频繁举办的大型展会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1934年、1936年、1937年、1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "最先开始的展 会是1934年在波尔图举办的“葡萄牙殖民展”，接着是1936年的“庆祝国家革命展”，以及1937年的“葡萄牙世界扩张大会”展"
+      },
+      {
+       "block": "S0338",
+       "quote": "这一系列展会的最高潮是1940年举办的盛大的“葡萄牙世界博览会”"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "国家宣传秘书处；安东尼奥·费罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "费罗对萨拉查政权宣传的最重要的贡献是推动了频繁举办的大型展会"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "与艺术家和设计师团队及建筑师合作完成室内设计，将艺术与易于理解的符号叙事结合起来，强化萨拉查强调的「上帝、国家和家庭」；也用于1937年巴黎、1939年纽约和旧金山等海外展览的葡萄牙展位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "费罗依靠他的艺术家和设计师团队，与建筑师合作完成室内设计"
+      },
+      {
+       "block": "S0338",
+       "quote": "将艺术与易于理解的符号叙事结合起来，强化了萨拉查所强调的“上帝、国家和家庭”"
+      },
+      {
+       "block": "S0338",
+       "quote": "对于这些展览，以及1937年在巴黎、1939年在纽约和旧金山等海外展览中的葡萄牙展位"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "成为萨拉查政权宣传的最重要贡献；1940年世博会是系列展会的最高潮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "费罗对萨拉查政权宣传的最重要的贡献是推动了频繁举办的大型展会"
+      },
+      {
+       "block": "S0338",
+       "quote": "这一系列展会的最高潮是1940年举办的盛大的“葡萄牙世界博览会”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各展的观众人数",
+     "state": "not_found",
+     "scope": "观众人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "推动了频繁举办的大型展会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙国家宣传的展览体系。",
+   "questions": "观众人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-portugal-world-fair-1940-ch27",
+   "title": "1940 年葡萄牙世界博览会",
+   "description": "宣传秘书处最耗费心力的项目，纪念从 1140 年葡萄牙建国到 500 年后从西班牙独立；注重历史而非未来，在国家历史成就与现在之间创造无间隙连续性。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "宣传秘书处最耗费心力的项目是1940年的“葡萄牙世界博览会”"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "宣传秘书处最耗费心力的项目是1940年的“葡萄牙世界博览会”"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "里斯本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "里斯本展览更注重历史而不是未来"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "国家宣传秘书处；安东尼奥·费罗；考提尼力·特尔莫（建筑师协助）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "宣传秘书处最耗费心力的项目是1940年的“葡萄牙世界博览会”"
+      },
+      {
+       "block": "S0340",
+       "quote": "1933年，在执导过葡萄牙第一部有声电影《里斯本之歌》的建筑师考提尼力·特尔莫（Cotinelli Telmo）的协助下"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "纪念从1140年葡萄牙建国到500年后从西班牙独立的全历程；注重历史而非未来，在国家历史成就和现在之间创造无间隙连续性；展厅囊括所有葡萄牙展位（除前殖民地巴西）；纪念式建筑，入口四根大柱子上的骑士浮雕；艺术家创作壁画与墙面浮雕，设计师为各展位设计表格、图示、展示及手册海报出版物的平面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "它纪念了从1140年葡萄牙建国到500年后从西班牙独立的全历程"
+      },
+      {
+       "block": "S0339",
+       "quote": "里斯本展览更注重历史而不是未来"
+      },
+      {
+       "block": "S0339",
+       "quote": "它的目的是在国家的历史成就和它的现在之间创造一种无间隙的连续性"
+      },
+      {
+       "block": "S0340",
+       "quote": "展厅囊括了所有葡萄牙的展位，只有葡萄牙前殖民地巴西除外"
+      },
+      {
+       "block": "S0340",
+       "quote": "这座建筑物是纪念式的，充斥着英雄主义的形象，例如在展厅入口的四根大柱子上的骑士浮雕（图27.43）"
+      },
+      {
+       "block": "S0340",
+       "quote": "在展位设计上，艺术家创作了壁画和墙面浮雕，体现了历史性的叙事和寓言"
+      },
+      {
+       "block": "S0340",
+       "quote": "设计师为 各展位设计了大量表格、图示和展示，并配以手册、海报和其他出版物的平面设计"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "灵感来自1932年罗马的「法西斯革命展」，但更注重纪念国家历史而不仅是「新国家体制」下的成就",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "虽然，1932年罗马的“法西斯革命展”也试图为法西斯政党构建一种历史性的叙事，它成为了“葡萄牙世博会”的灵感来源"
+      },
+      {
+       "block": "S0339",
+       "quote": "但“葡萄牙世博会”更注重纪念了国家的历史，而不仅仅是“新国家体制”下的成就"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其观众人数",
+     "state": "not_found",
+     "scope": "观众人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "1940年的“葡萄牙世界博览会”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙新国家体制宣传设计的巅峰。",
+   "questions": "观众人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-portugal-modernists-cooperation-ch27",
+   "title": "葡萄牙早期现代主义者与政权的合作",
+   "description": "第一共和国时期在幽默沙龙和讽刺文学报刊展示作品的艺术家后来与萨拉查政权合作，原因是费罗赋予他们在管制严格的国家框架下创造现代视觉文化的「虚伪的自由」。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "促使他们与萨拉查政权合作的原因是费罗赋予他们的虚伪的自由，他允许他们在管制严格的国家框架下创造现代视觉文化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "促使他们与萨拉查政权合作的原因是费罗赋予他们的虚伪的自由，他允许他们在管制严格的国家框架下创造现代视觉文化"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "后来积极为国家宣传秘书处工作的许多艺术家和设计师，当他们在幽默沙龙展示绘画和漫画作品、在蓬勃发展的讽刺和文学报刊上发表时，第一共和国还无人预见到这次展览的纪念意义和设计的宏大效果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "后来积极为安东尼奥·费罗（António Ferro）的“国家宣传秘书处”工作的许多艺术家和设计师"
+      },
+      {
+       "block": "S0343",
+       "quote": "当他们在幽默沙龙展示绘画和漫画作品，在蓬勃发展的讽刺和文学报刊上发表这些作品的时 候，第一共和国还并无人预见到这次展览的纪念意义和设计的宏大效果"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "安东尼奥·费罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "费罗赋予他们的虚伪的自由"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记合作艺术家的完整名单",
+     "state": "not_found",
+     "scope": "完整名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0343",
+       "quote": "许多艺术家和设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释现代主义设计如何被威权政权吸纳。",
+   "questions": "完整名单需另查。"
+  }
+ ]
+}

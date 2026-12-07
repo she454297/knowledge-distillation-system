@@ -1,0 +1,2537 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-veshch-ch21",
+   "title": "《物象》（Veshch）",
+   "description": "李西茨基与俄罗斯作家爱伦堡合作编辑的文化杂志，共出两期，以成为欧洲与苏俄艺术家交流的桥梁为宗旨；其最初编辑说明以“构成艺术”表述使命。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Veshch（《物象》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "合作编辑了两期文化杂志《物象》（Veshch）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文化杂志（跨语种，俄、法、德）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "合作编辑了两期文化杂志"
+      },
+      {
+       "block": "S0044",
+       "quote": "他在封面设计中运用黑色斜线来装饰译自俄语的法语和德语"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "埃尔·李西茨基；伊利亚·爱伦堡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "李西茨基还与俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）合作编辑了两期文化杂志《物象》（Veshch）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1922（据封面图注推定）",
+     "state": "inferred",
+     "basis": "本章未直接记创刊年，仅图注标封面为 1922 年",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "图21.04：埃尔·李西茨基，《物象》封面，1922年。"
+      }
+     ]
+    },
+    {
+     "key": "frequency",
+     "value": "共两期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "合作编辑了两期文化杂志"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "构成艺术并非生活的修饰，而是生活的组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "他们使用“构成艺术”一词来表述他们的使命：“归根结底，我们并非生活的修饰者，而是其组织者。”"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以杂志作为欧洲与苏俄艺术家交流的桥梁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "以期成为欧洲和苏俄艺术家交流的桥梁"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "李西茨基设计的封面与版式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两期的出版地、印数与发行范围",
+     "state": "not_found",
+     "scope": "出版地、印数本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "以期成为欧洲和苏俄艺术家交流的桥梁"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本只出两期的杂志，把“组织生活”写成了编辑方针。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-constructive-art-organizer-ch21",
+   "title": "“并非生活的修饰者，而是其组织者”",
+   "description": "《物象》最初的编辑说明用“构成艺术”一词界定使命：艺术家的任务不是装饰生活，而是组织生活。这一句把构成主义从风格问题转成了社会分工问题。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "艺术家的职能是组织生活，而不是修饰生活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "归根结底，我们并非生活的修饰者，而是其组织者"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "“归根结底，我们并非生活的修饰者，而是其组织者。”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "他们使用“构成艺术”一词来表述他们的使命：“归根结底，我们并非生活的修饰者，而是其组织者。”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基；伊利亚·爱伦堡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "李西茨基还与俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）合作编辑了两期文化杂志"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "《物象》最初的编辑说明中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "在最初的编辑中，他们使用“构成艺术”一词来表述他们的使命"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "欧洲与苏俄艺术家寻求交流渠道的时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "以期成为欧洲和苏俄艺术家交流的桥梁"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "“修饰”与“组织”的对立：前者附属于既有物，后者安排物的秩序",
+     "state": "inferred",
+     "basis": "由“修饰者／组织者”的对照推出",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "而是其组织者"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《物象》封面与版式被举为“组织意识”的范例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该句的作者归属（李西茨基抑或爱伦堡）",
+     "state": "not_found",
+     "scope": "句子归属本章无据",
+     "evidence": [
+      {
+       "block": "S0040",
+       "quote": "他们使用“构成艺术”一词来表述他们的使命"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一句话把设计师从装饰者改写成组织者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-veshch-cover-ch21",
+   "title": "《物象》封面",
+   "description": "李西茨基为《物象》两期所作封面，以醒目的黑色斜线搭配水平排列的标题与期刊数，构成充满动感的画面；斜线同时用来装饰译自俄语的法语与德语文本。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《物象》（Veshch）封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "图21.04：埃尔·李西茨基，《物象》封面"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "期刊封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "在这两期《物象》封面上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "图21.04：埃尔·李西茨基"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1922",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "《物象》封面，1922年"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "醒目黑色斜线搭配水平向标题与期刊数",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "他用醒目的黑色斜线搭配水平向的标题与期刊数，建构了一幅充满动感的画面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以斜线装饰译自俄语的法语与德语，强调视觉秩序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "他在封面设计中运用黑色斜线来装饰译自俄语的法语和德语"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张、印刷方式与开本",
+     "state": "not_found",
+     "scope": "材料与印刷本章无据",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "在这两期《物象》封面上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指《物象》两期封面，非内页版式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "在这两期《物象》封面上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记封面尺寸、印数与现藏",
+     "state": "not_found",
+     "scope": "尺寸、印数、收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0043",
+       "quote": "图21.04：埃尔·李西茨基，《物象》封面，1922年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "斜线不是装饰，是把一页纸切成有方向的场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-publication-as-structure-ch21",
+   "title": "出版物设计即精密结构",
+   "description": "李西茨基受过完备的建筑师训练，因此把出版物设计当作精密的结构组成，而非常规排版。这一立场使封面从“装帧”变成可分析、可建造的构造物。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "出版物设计应被视作精密的结构组成，而非常规排版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "他将出版物设计视作精密的结构组成而非常规排版"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以建筑师而非商业艺术家的身份介入版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "较之于商业艺术家的身份而言，李西茨基更是一个接受过完备训练的建筑师"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "李西茨基更是一个接受过完备训练的建筑师"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "结构先于装饰：版面元素按受力与比例关系安排",
+     "state": "inferred",
+     "basis": "由“结构组成”与“常规排版”的对立推出",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "他将出版物设计视作精密的结构组成"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《物象》两期封面；第一届俄罗斯博览会封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "在这两期《物象》封面上"
+      },
+      {
+       "block": "S0044",
+       "quote": "他在图像构成中所使用的建筑学手法也充分地展现在了1922年为柏林范迪门画廊"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这一手法被用于把字母当作构成元素处理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基将字母视作构成的元素"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑学训练的具体学校与年限",
+     "state": "not_found",
+     "scope": "受训机构与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0041",
+       "quote": "李西茨基更是一个接受过完备训练的建筑师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把版面当结构，意味着它可以被计算。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-first-russian-exhibition-cover-ch21",
+   "title": "“第一届俄罗斯博览会”封面",
+   "description": "1922 年李西茨基为柏林范迪门画廊“第一届俄罗斯博览会”所作的封面，把字母当作构成元素，并在单个词语内使用不同比例的字母，以制造强烈的设计感。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "the First Russian Exhibition（第一届俄罗斯博览会）封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "为柏林范迪门画廊“第一届俄罗斯博览会”（the First Russian Exhibition）所做的封面设计"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览出版物封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "所做的封面设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基将字母视作构成的元素"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "柏林范迪门画廊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "为柏林范迪门画廊“第一届俄罗斯博览会”"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1922",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "也充分地展现在了1922年为柏林范迪门画廊"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "字母视作构成元素，单词内以不同比例字母制造设计感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "通过在单个词语中使用不同比例的字母来展现其强烈的设计感"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印刷方式",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "所做的封面设计"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该展封面一幅，不含展览本身的陈列设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "所做的封面设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该展的展期、展品清单与图录页数",
+     "state": "not_found",
+     "scope": "展期与图录本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "为柏林范迪门画廊“第一届俄罗斯博览会”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一个词里的字母大小不一，读者被迫去看字形本身。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-letter-as-constructive-element-ch21",
+   "title": "字母与抽象形态等价",
+   "description": "李西茨基赋予文字与抽象形态同等的可塑价值：字母不再只是承载语义的符号，而是与方块、斜线一样可以被排列、缩放、切分的构成材料。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "文字与抽象形态具有同等的可塑价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在赋予文字与抽象形态以同等的可塑价值后"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "将字母视作构成的元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基将字母视作构成的元素"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基将字母视作构成的元素"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "字母；构成元素；可塑价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在赋予文字与抽象形态以同等的可塑价值后"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "单词内部的比例变化即可产生设计感，无需附加图形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "通过在单个词语中使用不同比例的字母来展现其强烈的设计感"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《物象》封面；第一届俄罗斯博览会封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基从商业美术中剥离出了一种新颖的版式结构"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其是否为此写过理论文字",
+     "state": "not_found",
+     "scope": "理论文字本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基将字母视作构成的元素"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字母一旦与方块等价，排版就成了构图。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-new-page-layout-ch21",
+   "title": "从商业美术中剥离出的新版式结构",
+   "description": "李西茨基在赋予文字与抽象形态同等可塑价值之后，从商业美术中剥离出一种新颖的版式结构；本章明确把它称作“一个全新的页面布局形式”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "一种不同于商业美术的新页面布局形式由此成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这被视作一个全新的页面布局形式"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "从商业美术中剥离，而非从美术中派生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基从商业美术中剥离出了一种新颖的版式结构"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基从商业美术中剥离出了一种新颖的版式结构"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "商业美术已有成熟的版面惯例，新结构是针对它而立的",
+     "state": "inferred",
+     "basis": "由“从商业美术中剥离”一语推出",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "李西茨基从商业美术中剥离出了一种新颖的版式结构"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "文字与抽象形态等价，是这一新结构的成立条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "在赋予文字与抽象形态以同等的可塑价值后"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "此判断把先锋派版面纳入设计史而非绘画史",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这被视作一个全新的页面布局形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该判断出自哪位史家",
+     "state": "not_found",
+     "scope": "判断出处本章无据",
+     "evidence": [
+      {
+       "block": "S0044",
+       "quote": "这被视作一个全新的页面布局形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“全新的页面布局形式”——这一句是史学判断，不是设计者自述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-mecano-ch21",
+   "title": "《机械》（Mécano）",
+   "description": "凡·杜斯伯格办的国际性杂志，1922 至 1923 年间出版四期；最初三期版面巨大，折叠后共 16 页，每页边缘连续印风格派三原色蓝、黄、红。凡·杜斯伯格在此表明自己的达达主义者身份。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Mécano（《机械》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "国际性艺术杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这本杂志在1922年至1923年间出版了四期"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "特奥·凡·杜斯伯格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "凡·杜斯伯格既是风格派的创始人"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1922—1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这本杂志在1922年至1923年间出版了四期"
+      }
+     ]
+    },
+    {
+     "key": "frequency",
+     "value": "1922 至 1923 年间共四期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这本杂志在1922年至1923年间出版了四期"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "混合豪斯曼的图像与雕塑风格、莫霍利·纳吉的绘画、查拉式的达达诗作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "凡·杜斯伯格混合了劳尔·豪斯曼的图像及雕塑风格，在绘画上学习莫霍利·纳吉"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "以达达身份编辑，但对达达持折中态度，未参加任何达达团体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他对于达达主义持折中态度且从未参加任何柏林、巴黎或其他地方的达达团体"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "最初三期开本巨大，折叠后 16 页，页缘连续印蓝、黄、红",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "最初的三期《机械》版面巨大，折叠后共有16页，每一页的边缘上都连续地印有风格派的标志性色彩：蓝色、黄色和红色"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记四期的印数、定价与发行城市",
+     "state": "not_found",
+     "scope": "印数与发行本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "这本杂志在1922年至1923年间出版了四期"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本用三原色包边的杂志，四期就停了。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-order-and-play-ch21",
+   "title": "秩序与童趣的混合",
+   "description": "凡·杜斯伯格的版式总是同时显出秩序与童趣：在封面上，他用直线型框架分割标题中的字母，在严格的几何秩序与游戏的随意之间找到平衡。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "版式应在几何秩序与童趣之间取得平衡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "凡·杜斯伯格的版式设计总是明显地表现出秩序与童趣的混合性"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以直线型框架分割标题字母，以此寻找平衡点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "他总是能够利用直线型的框架分割标题中的字母，以此寻找到二者的平衡点"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "特奥·凡·杜斯伯格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "凡·杜斯伯格的版式设计总是明显地表现出秩序与童趣的混合性"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "风格派的严格几何与达达的玩世不恭同时存在于他身上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "既是风格派的创始人"
+      },
+      {
+       "block": "S0045",
+       "quote": "他对于达达主义持折中态度"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "框架是秩序的载体，字母分割是游戏的入口",
+     "state": "inferred",
+     "basis": "由“框架分割字母”与“平衡点”推出",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "利用直线型的框架分割标题中的字母"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《机械》封面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "正如在封面设计中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其对“童趣”的具体界定",
+     "state": "not_found",
+     "scope": "概念界定本章无据",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "秩序与童趣的混合性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "风格派的直线，达达的手感，压在同一个封面上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-schwitters-ch21",
+   "title": "库尔特·施维特斯（Kurt Schwitters）",
+   "description": "1887—1949，德国艺术家、诗人、图形设计师；以废纸、包裹标签、街头车票制成的结构细密拼贴著称；在汉诺威发起名为“墨茨”的单人运动，并经营墨茨广告中心。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Kurt Schwitters",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "库尔特·施维特斯（Kurt Schwitters, 1887—1949）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1949",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "库尔特·施维特斯（Kurt Schwitters, 1887—1949）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；诗人；图形设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家"
+      },
+      {
+       "block": "S0047",
+       "quote": "身为诗人的施维特斯还将他和 朋友们的先锋派诗作刊于其上"
+      },
+      {
+       "block": "S0054",
+       "quote": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "废纸拼贴；《墨茨》杂志；“墨茨”运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "那些用废纸制成的结构细密的拼贴画、包裹标签、街头汽车票"
+      },
+      {
+       "block": "S0047",
+       "quote": "他于1923年开始不定期出版一本同名的在小范围内流传的杂志"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自营墨茨广告中心（汉诺威）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "凡·杜斯伯格；埃尔·李西茨基；莫霍利·纳吉；劳尔·豪斯曼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "在与杜斯伯格、李西茨基和莫霍利·纳吉的交往中，施维特斯逐渐对印刷产生了兴趣"
+      },
+      {
+       "block": "S0055",
+       "quote": "邀请李西茨基为他的两场演出设计海报，其中一次是在汉诺威与劳尔·豪斯曼一起"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "本章未记其专利",
+     "state": "not_found",
+     "scope": "专利本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "库尔特·施维特斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出生地、师承与流亡经历",
+     "state": "not_found",
+     "scope": "出生地与师承本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "库尔特·施维特斯（Kurt Schwitters, 1887—1949）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把车票和包装纸拼成画的人，同时开着一家广告公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-merz-ch21",
+   "title": "墨茨（Merz）",
+   "description": "施维特斯在汉诺威发起的单人运动，名称取自德语“商业”（Kommerz）一词的最后四个字母；他有时也以达达主义者身份参加集会，但墨茨始终是他一个人的事业。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "单人艺术运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "施维特斯开始了一项名为“墨茨”（Merz）的单人运动"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "1923 年前后（本章未记起止年）",
+     "state": "inferred",
+     "basis": "本章仅以 1923 年“完成墨茨运动”为时间锚点",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "在完成“墨茨”运动后，他于1923年开始不定期出版一本同名的"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "汉诺威",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "在汉诺威，施维特斯开始了一项名为“墨茨”（Merz）的单人运动"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "以废弃物拼贴为手法；名称取自“商业”一词的词尾；单人而非团体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "这个单词实际上就是德语“商业”中的最后四个字母"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "库尔特·施维特斯（唯一发起者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "名为“墨茨”（Merz）的单人运动"
+      }
+     ]
+    },
+    {
+     "key": "key_objects",
+     "value": "废纸拼贴、包裹标签、街头汽车票",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "那些用废纸制成的结构细密的拼贴画、包裹标签、街头汽车票"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "与达达并行但不等同：他有时具达达身份，墨茨却不是达达的分支",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "正如凡·杜斯伯格一样，他有时也具有达达主义者的身份"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记“墨茨”名称启用的确切年份与总期数",
+     "state": "not_found",
+     "scope": "启用年份本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "名为“墨茨”（Merz）的单人运动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个运动，一个人，名字来自“商业”的最后四个字母。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-schwitters-collage-ch21",
+   "title": "施维特斯的废纸拼贴",
+   "description": "用废纸、包裹标签、街头汽车票等短时性材料制成的结构细密拼贴画；本章以复数形式指称这一类作品，未给出单件名称。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "本章未记单件标题（以“那些拼贴画”统称）",
+     "state": "not_found",
+     "scope": "单件标题本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他最为人所知的也许就是那些用废纸制成的结构细密的拼贴画"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "拼贴画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "用废纸制成的结构细密的拼贴画"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "库尔特·施维特斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "库尔特·施维特斯（Kurt Schwitters, 1887—1949）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "废纸；包裹标签；街头汽车票等短时性材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "用废纸制成的结构细密的拼贴画、包裹标签、街头汽车票，以及其他的短时性设计"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "拼贴（本章称“结构细密”）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "结构细密的拼贴画"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记创作年份",
+     "state": "not_found",
+     "scope": "年份本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "他最为人所知的也许就是那些用废纸制成的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指这一类拼贴作品，非单件；本章未区分具体某幅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "那些用废纸制成的结构细密的拼贴画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记单件尺寸、收藏与创作序列",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0046",
+       "quote": "以及其他的短时性设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "材料是别人丢掉的东西，结构却极紧。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-merz-magazine-ch21",
+   "title": "《墨茨》（Merz）",
+   "description": "施维特斯 1923 年起不定期出版的同名杂志，小范围流传；排版与内容都极富新意，并刊出他与朋友的先锋派诗作。第四期刊有李西茨基《版式形貌》宣言。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Merz（《墨茨》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "他于1923年开始不定期出版一本同名的在小范围内流传的杂志"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "先锋派小型杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "与同时代的其他小型杂志一样，它在排版及内容上都极富新意"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "库尔特·施维特斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "身为诗人的施维特斯还将他和 朋友们的先锋派诗作刊于其上"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年起（本章未记终刊）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "他于1923年开始不定期出版一本同名的在小范围内流传的杂志"
+      }
+     ]
+    },
+    {
+     "key": "frequency",
+     "value": "不定期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "于1923年开始不定期出版"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "先锋派诗作；李西茨基《版式形貌》宣言（第四期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "小范围流传的设计师与艺术家群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "在小范围内流传的杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记总期数、印数与出版地",
+     "state": "not_found",
+     "scope": "期数与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "不定期出版一本同名的在小范围内流传的杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第四期上那篇短宣言，比杂志本身活得更久。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-topography-of-typography-ch21",
+   "title": "《版式形貌》（Topography of Typography）",
+   "description": "李西茨基的短篇宣言，刊于《墨茨》第四期；它针对俄罗斯人所争论的两个问题展开：印刷经济的表达，以及版式与内容表达之间的紧密联系。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "版式的形态与内容的表达之间存在紧密联系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "有关于印刷经济的表达和版式与内容表达之间的紧密联系"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“版式形貌”为题，把版面当作可测绘的地形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "他刊出了埃尔·李西茨基名为《版式形貌》"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "《墨茨》第四期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "俄罗斯人此前关于印刷经济与版式表达的争论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "针对俄罗斯人所争论的有关于印刷经济的表达"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "两个议题：印刷的经济性；版式与内容表达的关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "这两个问题展开阐述"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该宣言的条文数与具体主张条目",
+     "state": "not_found",
+     "scope": "条文内容本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "名为《版式形貌》（Topography of Typography）的短篇宣言"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把版面当地形来测绘——标题为“版式形貌”名副其实。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-typographic-economy-ch21",
+   "title": "印刷经济与版式表达",
+   "description": "俄罗斯人争论的一个问题：印刷的“经济”如何表达，以及版式与内容表达之间的紧密联系。李西茨基在《版式形貌》中正面处理了这两点。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "印刷的经济性与版式的表达力是同一问题的两面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "有关于印刷经济的表达和版式与内容表达之间的紧密联系"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "把“印刷经济”作为一个需要表达的问题提出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "针对俄罗斯人所争论的有关于印刷经济的表达"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基（在《版式形貌》中阐述）；俄罗斯先锋派（争论者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "针对俄罗斯人所争论的有关于印刷经济的表达"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "苏俄构成派内部关于节约材料与版面效率的争论",
+     "state": "inferred",
+     "basis": "原文仅称“俄罗斯人所争论的”，未展开争论内容",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "针对俄罗斯人所争论的"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "经济不是削减，而是让版式承担表达功能",
+     "state": "inferred",
+     "basis": "由两句并列推出，本章未直接给出论证",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "版式与内容表达之间的紧密联系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记争论的具体参与者与文章",
+     "state": "not_found",
+     "scope": "争论参与者本章无据",
+     "evidence": [
+      {
+       "block": "S0047",
+       "quote": "俄罗斯人所争论的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“经济”在排版里不是省钱，是不浪费读者的注意力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-merz-2-cover-ch21",
+   "title": "《墨茨 II》封面",
+   "description": "施维特斯《墨茨》第二期封面，1924 年；图 21.05 所载。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《墨茨 II》（Merz II）封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "图 21.05：库尔特·施维特斯，《墨茨 II》封面"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "杂志封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "《墨茨 II》封面"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "库尔特·施维特斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "图 21.05：库尔特·施维特斯"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "《墨茨 II》封面，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与印刷方式",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "《墨茨 II》封面，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "本章未记具体版式手法",
+     "state": "not_found",
+     "scope": "版式手法本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "《墨茨 II》封面"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指《墨茨》第二期封面一幅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "《墨茨 II》封面，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅有图注，未展开该封面的设计分析",
+     "state": "not_found",
+     "scope": "设计分析本章无据",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "图 21.05：库尔特·施维特斯，《墨茨 II》封面，1924 年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "图注只给了作者、刊名与年份——本章对它没有多说一句。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-merz-theater-poster-ch21",
+   "title": "《墨茨剧场》海报",
+   "description": "李西茨基 1923 年为施维特斯演出所作海报；运用极复杂的版式形态，以各种图形、文本和箭头引导读者从几个不同方向通读整份公告。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《墨茨剧场》（Merz Theater）海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "图 21.06：埃尔·李西茨基，《墨茨剧场》，海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "演出海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "《墨茨剧场》，海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "图 21.06：埃尔·李西茨基"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "库尔特·施维特斯（演出主办者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "邀请李西茨基为他的两场演出设计海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "《墨茨剧场》，海报，1923 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以图形、文本与箭头引导读者从多个方向通读公告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "其中包括了各种图形、文本以及箭头来引导读者从几个不同的方向去通读整个公告"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张、尺寸与印刷",
+     "state": "not_found",
+     "scope": "材料与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "《墨茨剧场》，海报，1923 年"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该演出海报一幅；施维特斯另一场演出海报本章未标图号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "邀请李西茨基为他的两场演出设计海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记演出场次、地点与该海报的张贴范围",
+     "state": "not_found",
+     "scope": "演出信息本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "为他的两场演出设计海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "箭头不是装饰，是阅读顺序的说明书——而它给了好几条。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-multi-directional-reading-ch21",
+   "title": "多向阅读的版式",
+   "description": "李西茨基在《墨茨剧场》海报中用图形、文本与箭头组成引导系统，让读者可以从几个不同方向通读整份公告；版面因此不再是单向的文本流，而是一张可择路的地图。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "版面可以提供多条阅读路径，由读者择路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "引导读者从几个不同的方向去通读整个公告"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以箭头作为路径指示，而非装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "其中包括了各种图形、文本以及箭头"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·李西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "李西茨基的海报运用了极为复杂的版式形态"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "箭头；图形；文本；通读",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "各种图形、文本以及箭头"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "路径由版式给出，读者不必按行序读",
+     "state": "inferred",
+     "basis": "由“几个不同的方向”推出多路径",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "从几个不同的方向去通读整个公告"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《墨茨剧场》海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "李西茨基的海报运用了极为复杂的版式形态"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该版式是否用于其他作品",
+     "state": "not_found",
+     "scope": "其他应用本章无据",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "李西茨基的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "当一页纸有几条读法，读者就成了走路的人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-merz-werbezentrale-ch21",
+   "title": "墨茨广告中心（Merz Werbezentrale）",
+   "description": "施维特斯在汉诺威自营的广告设计机构；客户包括百利金墨水的古勒万纳家族、汉诺威市，以及卡尔斯鲁厄的丹默斯托克住宅展览会，为其设计全部宣传材料。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "墨茨广告中心（Merz Werbezentrale）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "个人经营（施维特斯自营）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "自己经营的墨茨广告中心"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "库尔特·施维特斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "施维特斯在自己经营的墨茨广告中心里"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "汉诺威",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在汉诺威生产百利金（Pelikan）墨水及相关产品的古勒万纳（Günther Wagner）家族"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "库尔特·施维特斯（负责设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "还是一位图形设计师"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "百利金（Pelikan）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "生产百利金（Pelikan）墨水及相关产品"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "为汉诺威市与丹默斯托克住宅展览会设计全部宣传材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他还为汉诺威市及卡尔斯鲁厄（Karlsruhe）的丹默斯托克住宅展览会（the Dammerstock housing exhibition）设计了所有的宣传材料"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机构的成立年份、雇员与营业额",
+     "state": "not_found",
+     "scope": "成立年份与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "自己经营的墨茨广告中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先锋派艺术家开的广告公司，客户是墨水厂和市政府。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-gunther-wagner-ch21",
+   "title": "古勒万纳（Günther Wagner）",
+   "description": "汉诺威的家族企业，生产百利金（Pelikan）墨水及相关产品；是施维特斯墨茨广告中心的重要商业客户。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "古勒万纳（Günther Wagner）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在汉诺威生产百利金（Pelikan）墨水及相关产品的古勒万纳（Günther Wagner）家族"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "家族企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "古勒万纳（Günther Wagner）家族"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "汉诺威",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在汉诺威生产百利金（Pelikan）墨水及相关产品"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "百利金（Pelikan）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "生产百利金（Pelikan）墨水及相关产品"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "墨水及相关产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "百利金（Pelikan）墨水及相关产品"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "本章未记家族成员姓名",
+     "state": "not_found",
+     "scope": "成员姓名本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "古勒万纳（Günther Wagner）家族"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该企业的创立年份与规模",
+     "state": "not_found",
+     "scope": "创立年份与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在汉诺威生产百利金（Pelikan）墨水及相关产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "百利金墨水的厂名与品牌名不是同一个——本章只顺带提了一句。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-pelikan-merz-ads-ch21",
+   "title": "施维特斯为百利金所作广告设计",
+   "description": "施维特斯在《墨茨》第二期为百利金产品所做的一系列新设计，被举为墨茨广告中心“在广告设计界引入全新思想”的例证。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "本章未记单件标题（称“一系列新设计”）",
+     "state": "not_found",
+     "scope": "单件标题本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "为百利金产品所做的一系列新设计"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "产品广告设计（系列）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "为百利金产品所做的一系列新设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "库尔特·施维特斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "正如施维特斯在第二期杂志上为百利金产品所做的一系列新设计那样"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "古勒万纳（百利金）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在汉诺威生产百利金（Pelikan）墨水及相关产品的古勒万纳（Günther Wagner）家族"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料与印刷方式",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "一系列新设计"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "在广告设计界引入全新的思想",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "墨茨的目标就是在广告设计界引入全新的思想"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指刊于《墨茨》第二期的一组广告设计，非单件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在第二期杂志上为百利金产品所做的一系列新设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列件数与具体版面",
+     "state": "not_found",
+     "scope": "件数本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "一系列新设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "广告客户与先锋版面在同一页上握手。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-merz-advertising-new-thought-ch21",
+   "title": "墨茨的广告主张：引入全新思想",
+   "description": "施维特斯给墨茨广告中心定下的目标不是接活，而是在广告设计界引入全新的思想；百利金系列即其实践。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "广告设计的目标是引入全新思想，而非仅完成委托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "墨茨的目标就是在广告设计界引入全新的思想"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以《墨茨》杂志上的百利金系列作为示范",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "正如施维特斯在第二期杂志上为百利金产品所做的一系列新设计那样"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "库尔特·施维特斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "墨茨的目标就是在广告设计界引入全新的思想"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "商业委托与先锋实践在同一机构内并行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "百利金产品广告；汉诺威市与丹默斯托克展览宣传材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他还为汉诺威市及卡尔斯鲁厄（Karlsruhe）的丹默斯托克住宅展览会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记“全新思想”的具体内容",
+     "state": "not_found",
+     "scope": "主张内容本章无据",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "在广告设计界引入全新的思想"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把广告当实验场，客户当赞助人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-dada-constructivist-diffusion-ch21",
+   "title": "短暂活跃期与快速扩散",
+   "description": "达达与构成主义的活跃期很短，其出版物却在设计师与艺术家群体中极快地产生了广泛影响；影响经由大批量发行进入平面设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "运动短暂，出版物的影响却很广",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "达达主义和构成主义只有一个短暂的活跃期，它们的出版物却极为快速地在设计师和艺术家群体中产生了广泛的影响"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "影响由出版物而非展览或教学扩散",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "它们的出版物却极为快速地在设计师和艺术家群体中产生了广泛的影响"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "达达主义者；构成主义者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "达达主义和构成主义只有一个短暂的活跃期"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "小型杂志与廉价印品构成跨国传播网络",
+     "state": "inferred",
+     "basis": "由“出版物…快速…广泛影响”推出传播渠道",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "它们的出版物却极为快速地在"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "在大批量发行中运用先锋艺术的图像设计探索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "他们在大批量发行中运用了更多先锋艺术中有关图像设计的全新探索"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体发行量与传播路径",
+     "state": "not_found",
+     "scope": "发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "它们的出版物却极为快速地在设计师和艺术家群体中产生了广泛的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "运动只几年，版式却留了下来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-artist-not-designer-training-ch21",
+   "title": "以艺术家身份受训，故态度开放",
+   "description": "这批人几乎毫无例外地以艺术家而非设计师的身份受训；正因如此，他们能把图像与版式当作交流手段，而不受职业惯例约束。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "艺术家训练使从业者对图像与版式的态度更为开放",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "这使得他们能够以一种更为开放的态度将图像及版式视作交流的手段"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "受训身份是艺术家，不是设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "几乎毫无例外地，他们几乎都是以艺术家的身份接受训练，而非设计师"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "达达与构成主义的出版者群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "他们几乎都是以艺术家的身份接受训练"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "不受职业惯例约束，故能跨用图像与文字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "将图像及版式视作交流的手段"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "模糊艺术与设计的界线，使先锋探索进入大批量印品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "在模糊了艺术与设计的传统界线之后"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这一群体中受过正规设计教育者的比例",
+     "state": "not_found",
+     "scope": "比例本章无据",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "几乎毫无例外地"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "正因为没被教成设计师，才敢把版面当画布。",
+   "questions": ""
+  }
+ ]
+}

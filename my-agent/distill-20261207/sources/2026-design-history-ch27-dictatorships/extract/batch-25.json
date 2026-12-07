@@ -1,0 +1,1304 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-25",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-eugenio-quarti-ch27",
+   "title": "欧格尼奥·夸蒂与马里奥·夸蒂",
+   "description": "「自由风格」家具制造商父子，擅长手工制作奢侈家具，采用更古典的「20世纪艺术运动」风格，为皮亚森蒂尼设计的两栋政府建筑设计家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eugenio Quarti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "“自由风格”（Stile Liberty）家具制造商欧格尼奥·夸蒂（Eugenio Quarti, 1867—1929）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1867—1929；马里奥 1901—1974",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "欧格尼奥·夸蒂（Eugenio Quarti, 1867—1929）和他的儿子马里奥（Mario, 1901—1974）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具制造商；手工艺人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "“自由风格”（Stile Liberty）家具制造商"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为皮亚森蒂尼设计的司法部和国家法西斯社会保障部两栋建筑设计家具；1933年至1944年为「公司管理部」接待台设计的家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "他们擅长手工制作的奢侈家具"
+      },
+      {
+       "block": "S0093",
+       "quote": "为皮亚森蒂尼设计的司法部和国家法西斯社会保障部的两栋建筑设计了家具"
+      },
+      {
+       "block": "S0093",
+       "quote": "1933年至1944年皮亚森蒂尼邀请庞蒂为“公司管理部”的接待台设计的家具上"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "得到官方委托项目较多；采用更古典的「20世纪艺术运动」风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "设计师中得到官方委托项目较多的是“自由风格”（Stile Liberty）家具制造商"
+      },
+      {
+       "block": "S0093",
+       "quote": "夸蒂和他的儿子采用更古典的“20世纪艺术运动”风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "欧格尼奥·夸蒂（Eugenio Quarti, 1867—1929）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表法西斯官方偏好的古典主义奢侈家具路线。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-italian-brand-advertising-ch27",
+   "title": "意大利国内品牌市场与广告部",
+   "description": "意大利国内品牌市场发展缓慢，比托尼、马丁尼、菲亚特、皮雷利等成立广告部，堪培利个人聘请平面艺术家，奥利维蒂凭开发宣传部了解家居风格概念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "意大利的国内品牌市场发展缓慢，但一些公司还是为自己的产品创立了品牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "意大利的国内品牌市场发展缓慢，但一些公司还是为自己的产品创立了品牌"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "无论酒、衣服、化妆品、家电还是汽车，它们常常聘用海报画家设计广告；意大利没有与法国相似的家居艺术沙龙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "无论是酒、衣服、化妆品、家电还是汽车，它们常常聘用海报画家设计广告"
+      },
+      {
+       "block": "S0111",
+       "quote": "意大利没有与法国相似的家居艺术沙龙，在那里新款国产电器可以被推介给公众"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "比托尼、马丁尼、菲亚特、皮雷利、「文艺复兴」商场以及后来的奥利维蒂和莫塔都成立了广告部；堪培利公司以个人方式聘请平面艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "其中一些公司，如比托尼、马丁尼、菲亚特、皮雷利、“文艺复兴”商场以及后来的奥利维蒂和莫塔，都成立了广告部"
+      },
+      {
+       "block": "S0164",
+       "quote": "而另外一些公司，如堪培利公司，则更多以个人的方式聘请平面艺术家工作"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "菲亚特广告项目并没有统一起来，整体时好时坏，缺乏视觉的一致性；奥利维蒂也许是仅有能够根据开发和宣传部指导了解家居风格概念的公司之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "但它的广告项目并没有统一起来。这个广告部虽然确实创作了一些优秀的海报，但是整体时好时坏，缺乏视觉的一致性"
+      },
+      {
+       "block": "S0164",
+       "quote": "奥利维蒂也许是仅有的，或很少数的几家公司之一，能够根据公司的开发和宣传部的指导，了解家居风格的概念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各广告部的预算",
+     "state": "not_found",
+     "scope": "预算未见于本章",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "意大利的国内品牌市场发展缓慢"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释意大利商业广告体制化的不均衡。",
+   "questions": "预算需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-casa-elettrica-rationalism-ch27",
+   "title": "「电屋」与意大利理性主义的困境",
+   "description": "与威森霍夫住宅展现代家居相比「电屋」并不特别，但在意大利语境下代表新方向；公众与工业界未准备好，理性主义者被排除于重要政府项目之外。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "在意大利的语境下，它代表了意大利建筑师和设计师的新方向，尽管理性主义的设计哲学的发展还有许多困难",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "但是在意大利的语境下，它代表了意大利建筑师和设计师的新方向，尽管理性主义的设计哲学的发展还有许多困难"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与三年前在斯图加特的威森霍夫住宅展上展出的现代家居相比，「电屋」并不那么与众不同；公众还没有准备好接受所有新的家居技术，意大利的工业界也还没有准备好生产这些产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "与三年前在斯图加特的威森霍夫住宅展上展出的现代家居相比，“电屋”并不那么与众不同"
+      },
+      {
+       "block": "S0081",
+       "quote": "一方面，公众还没有准备好接受所有新的家居技术，意大利的工业界也还没有准备好生产这些产品"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "20世纪30年代中期这些建筑师与墨索里尼关系密切，皮亚森蒂尼和巴拉斯尼周围的建筑师顽固追随纪念式古典主义风格，将理性主义者排除于所有重要政府项目之外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "20世纪30年代中期，这些建筑师与墨索里尼关系密切"
+      },
+      {
+       "block": "S0081",
+       "quote": "那些围绕在马尔切罗·皮亚森蒂尼和阿曼多·巴拉斯尼周围的建筑师，顽固追随纪念式的古典主义风格，因而将理性主义者排除于所有重要政府项 目之外"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "他们的争论首先只能作为三年展的项目出现，在那里至少能将理念付诸建筑和家具的实物形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "因此，他们的争论首先只能作为三年展的项目出现，在那里他们至少能将理念付诸建筑和家具的实物形式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记理性主义者的完整名单",
+     "state": "not_found",
+     "scope": "完整名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "理性主义的设计哲学的发展还有许多困难"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释三年展成为理性主义替代性展示空间的原因。",
+   "questions": "完整名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-fascist-triennale-freedom-ch27",
+   "title": "法西斯政权对三年展的自由态度",
+   "description": "法西斯主义者对大批量生产感兴趣，三年展成为展示新理念的实验室，也是意大利与更国际化欧洲世界竞争的最佳公共平台。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法西斯政权对三年展所持的自由态度可能有许多原因",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "法西斯政权对三年展所持的自由态度可能有许多原因"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "首先法西斯主义者对大批量生产感兴趣，三年展是个实验室，大批量生产的商品的新理念可以被展示出来赢得公众关注；其次三年展是最佳公共平台，使意大利能与其他更国际化的欧洲世界的建筑和应用艺术开展竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "首先，法西斯主义者对大批量生产感兴趣，尽管它们在意大利的消费品领域还很少见"
+      },
+      {
+       "block": "S0092",
+       "quote": "因而三年展是个实验室，大批量生产的商品的新理念可以被展示出来，赢得公众的关注"
+      },
+      {
+       "block": "S0092",
+       "quote": "其次，三年展是最佳公共平台，使意大利能与其他更国际化的欧洲世界的建筑和应用艺术开展竞争"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1940年第7届三年展上展出的收音机就是个例子；1936年第6届三年展展出马克斯·比尔设计项目与阿尔瓦·阿尔托桦木家具并获金奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "1940年第7届三年展上展出的收音机就是个例子"
+      },
+      {
+       "block": "S0092",
+       "quote": "马克斯·比尔（Max Bill）的一个设计项目被瑞士政府送到了1936年第6届三年展"
+      },
+      {
+       "block": "S0092",
+       "quote": "来自芬兰的阿尔瓦·阿尔托的桦木家具也被展出并获得金奖"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记三年展的完整参展国名单",
+     "state": "not_found",
+     "scope": "参展国名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "法西斯政权对三年展所持的自由态度可能有许多原因"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释法西斯政权容忍现代主义展览的政治逻辑。",
+   "questions": "参展国名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gerdy-troost-ch27",
+   "title": "戈地·图斯特（Gerdy Troost）",
+   "description": "建筑师鲍尔·路德维格·图斯特之妻，指导希特勒住所和元首府家具生产；希特勒喜欢简单款式，不倾向其草图中华丽装饰。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gerdy Troost",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "建筑师戈地·图斯特（Gerdy Troost, 1904—2003）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—2003",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "建筑师戈地·图斯特（Gerdy Troost, 1904—2003）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；家具设计指导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "其中许多家具都在建筑师戈地·图斯特"
+      },
+      {
+       "block": "S0257",
+       "quote": "她是设计了纳粹党部大楼的建筑师鲍尔·路德维格·图斯特（Paul Ludwig Troost）的妻子"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "希特勒住所和元首府家具（「慕尼黑联合工作室」生产）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "希特勒的住所和元首府的家具由“慕尼黑联合工作室”生产，其中许多家具都在建筑师戈地·图斯特（Gerdy Troost, 1904—2003）的指导下完成"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "正如弗里德里克·斯帕特所指出的，希特勒喜欢简单的款式，不倾向于留存草图中壁炉、餐柜、沙发和巨大实木餐桌表现的华丽装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "正如弗里德里克·斯帕特（Frederic Spotts）所指出的，希特勒喜欢简单的款式，而不倾向于在他留存下来的草图中绘制的壁炉、餐柜、壁炉架、沙发和巨大的实木餐桌所表现出来的华丽的装饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "戈地·图斯特（Gerdy Troost, 1904—2003）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是希特勒私人空间家具设计的指导者。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-italian-avantgarde-typography-origin-ch27",
+   "title": "意大利先锋派版式传统的起点",
+   "description": "始于 1914 年马里内蒂诗集《Zang Tumb Tumb》，培育未来主义书籍杂志广告，但没成为 30 年代现代主义平面设计核心；七人组建筑与 Casabella 更重要。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "意大利先锋派版式设计的悠久传统始于1914年F.T.马里内蒂（F.T.Marinetti）著名的诗集Zang Tumb Tumb的出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "意大利先锋派版式设计的悠久传统始于1914年F.T.马里内蒂（F.T.Marinetti）著名的诗集Zang Tumb Tumb的出版"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这本诗集有助于在两次世界大战之间培育大量实验性的未来主义书籍、杂志和广告，但它和在它之后的作品都没能成为20世纪30年代初的现代主义平面设计运动的核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "虽然这本诗集有助于在两次世界大战之间培育了大量实验性的未来主义书籍、杂志和广告"
+      },
+      {
+       "block": "S0188",
+       "quote": "但它和在它之后的作品都没能成为20世纪30年代初的现代主义平面设计运动的核心"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "相反，「七人组」的建筑唤起了公众对欧洲理性主义运动的兴趣，并且Casabella之类杂志的创办也有助于意大利现代设计的发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "相反，“七人组”的建筑唤起了公众对欧洲理性主义运动的兴趣，并且Casabella之类的杂志的创办，也有助于意大利现代设计的发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该诗集的完整版式分析",
+     "state": "not_found",
+     "scope": "完整版式分析未见于本章",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "诗集Zang Tumb Tumb的出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它重新定位未来主义与现代主义平面设计的关系。",
+   "questions": "版式分析需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-empreza-do-bolhao-ch27",
+   "title": "恩普瑞扎·多·波尔豪有限公司",
+   "description": "波尔图广告形象制作者，能印制平板海报和来自 ETP 的红酒标签；早期设计师未经商业设计培训，海报多模仿巴黎样品，红酒标签则多为原创。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "恩普瑞扎·多·波尔豪有限公司（Empreza do Bolhão Limitada）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "由恩普瑞扎·多·波尔豪有限公司（Empreza do Bolhão Limitada）制作的"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "有能力印制平板海报和来自ETP公司的红酒标签；海报主要依赖模仿来自巴黎的样品，法国艺术家卡皮耶（Cappiello）的作品一直影响这些海报；红酒标签多是原创，传统可追溯到18世纪末",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "这家公司有能力印制平板海报和来自ETP公司的红酒标签"
+      },
+      {
+       "block": "S0317",
+       "quote": "虽然这些海报主要依赖于模仿来自巴黎的样品，法国艺术家卡皮耶（Cappiello）的作品一直影响着这些海报"
+      },
+      {
+       "block": "S0317",
+       "quote": "但红酒标签则多是原创，传统可以追溯到18世纪末"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "未经商业设计培训的艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "海报和红酒标签的设计师最初是一些没有经过商业设计培训的艺术家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与完整客户",
+     "state": "not_found",
+     "scope": "创立年份与客户未见于本章",
+     "evidence": [
+      {
+       "block": "S0317",
+       "quote": "恩普瑞扎·多·波尔豪有限公司（Empreza do Bolhão Limitada）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是波尔图商业海报与红酒标签的本土印厂。",
+   "questions": "创立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-radiomarelli-ch27",
+   "title": "马瑞利收音机公司（Radiomarelli）",
+   "description": "由汽车电池制造商马瑞利电力公司创办，1930 年开始生产大批量制造的收音机以满足大众需求；早期意大利收音机像工匠制造的木质家具，装饰传统且昂贵。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "马瑞利收音机公司（Radiomarelli）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "1930年，马瑞利收音机公司（Radiomarelli）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1930年开始生产大众收音机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "1930年，马瑞利收音机公司（Radiomarelli），一家由汽 车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司开始生产大批量制造的收音机"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "马瑞利电力公司（Magneti Marelli factory）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "一家由汽 车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "生产大批量制造的收音机来满足日益增长的大众需求；收音机被用作宣传媒体，制造商格外有动力设计研发；最早的意大利收音机像件家具，工匠制造的木质外壳，装饰传统、制造成本昂贵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "开始生产大批量制造的收音机来满足日益增长的大众需求"
+      },
+      {
+       "block": "S0114",
+       "quote": "收音机也是设计师关注的产品类型，因为它被用作宣传媒体，其制造商格外有动力设计研发"
+      },
+      {
+       "block": "S0114",
+       "quote": "最早的大利收音机像件家具，是工匠制造的木质外壳。它们装饰传统，制造成本昂贵"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整型号与产量",
+     "state": "not_found",
+     "scope": "型号与产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "马瑞利收音机公司（Radiomarelli）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志意大利收音机从手工艺向批量生产转型。",
+   "questions": "型号产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-socialist-realism-graphic-design-ch27",
+   "title": "社会主义现实主义在苏联平面设计中的地位",
+   "description": "社会主义现实主义是苏联艺术家的官方风格，但在平面设计中并未明确确立同样地位，李茨斯基、罗德钦科和斯捷潘诺娃得以在30年代书籍杂志版式中采用先锋派手法。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "社会主义现实主义是苏联艺术家的官方风格，但它在平面设计中并没有明确确立同样的地位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "社会主义现实主义是苏联艺术家的官方风格，但它在平面设计中并没有明确确立同样的地位"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "李茨斯基创造「史诗的叙述」风格，将漫画、统计图表和照片拼贴等各种视觉元素组合起来；罗德钦科和斯捷潘诺娃采用结构严格的跨栏页",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "李茨斯基创造了一种“史诗的叙述”风格，将漫画、统计图表和照片拼贴等各种视觉元素组合起来"
+      },
+      {
+       "block": "S0290",
+       "quote": "而罗德钦科和斯捷潘诺娃采用结构严格的跨栏页，使人联想到他们20世纪20年代的设计作品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "因此李茨斯基、罗德钦科和斯捷潘诺娃可以在20世纪30年代的书籍和杂志的布局设计中采用许多先锋派的手法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "因此，李茨斯基、罗德钦科和斯捷潘诺娃 可以在20世纪30年代的书籍和杂志的布局设计中采用许多先锋派的手法"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记官方美学对平面设计的完整规范文本",
+     "state": "not_found",
+     "scope": "规范文本未见于本章",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "但它在平面设计中并没有明确确立同样的地位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释先锋派版式在苏联官方美学下的存续空间。",
+   "questions": "规范文本需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-italian-aviation-industry-ch27",
+   "title": "意大利航空工业",
+   "description": "飞机是法西斯主义的重要标志，墨索里尼热衷于提升航空技术；30年代意大利拥有近18家飞机制造厂，领先公司包括菲亚特、卡普罗尼和萨沃亚-马尔凯蒂。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "到了20世纪30年代，意大利已经拥有非常发达的航空工业，拥有近18家飞机制造厂以及其他一些发动机制造企业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "到了20世纪30年代，意大利已经拥有非常发达的航空工业，拥有近18家飞机制造厂以及其他一些发动机制造企业"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "飞机是法西斯主义的重要标志，并且墨索里尼热衷于提升航空技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "飞机是法西斯主义的重要标志，并且墨索里尼热衷于提升航空技术"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "菲亚特；意大利卡普罗尼公司；萨沃亚-马尔凯蒂公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "领先的公司包括菲亚特、意大利卡普罗尼公司和萨沃亚-马尔凯蒂公司"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "它们都为意大利空军制造飞机，但卡普罗尼公司和萨沃亚-马尔凯蒂公司对发展民用航空抱有浓厚兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "它们都为意大利空军制造飞机，但卡普罗尼公司和萨沃亚-马尔凯蒂公司对发展民用航空抱有浓厚的兴趣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各厂产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0147",
+       "quote": "拥有近18家飞机制造厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是法西斯航空现代性叙事的产业基础。",
+   "questions": "产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-lissitzky-german-soviet-exhibitions-ch27",
+   "title": "李茨斯基协调的德国苏联展览（1929—1930）",
+   "description": "「全苏印刷展」获媒体赞扬后，李茨斯基被选中协调德国其他苏联展览，包括 1929 年「电影和图片展」苏联展区、德累斯顿「国际卫生展」和莱比锡「国际皮草贸易展」。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "使李茨斯基被选中来协调德国举办的其他苏联展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1929年、1930年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "其中比较重要的有1929年德意志制造联盟的“电影和图片展”上的苏联摄影和电影展区"
+      },
+      {
+       "block": "S0273",
+       "quote": "后两个展览都举办于1930年"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "德国（德累斯顿、莱比锡）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "德累斯顿的“国际卫生展”以及莱比锡的“国际皮草贸易展”"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "埃尔·李茨斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "使李茨斯基被选中来协调德国举办的其他苏联展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "「全苏印刷展」在国外媒体获得广泛赞扬；设计1929年「电影和图片展」苏联摄影电影展区、德累斯顿「国际卫生展」、莱比锡「国际皮草贸易展」；用照片、电影和文字创造宏大叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "“全苏印刷展”在国外媒体获得广泛赞扬"
+      },
+      {
+       "block": "S0273",
+       "quote": "1929年德意志制造联盟的“电影和图片展”上的苏联摄影和电影展区，德累斯顿的“国际卫生展”以及莱比锡的“国际皮草贸易展”"
+      },
+      {
+       "block": "S0273",
+       "quote": "李茨斯基用照片、电影和文字创造了宏大的叙事，所有一切都以新奇的方式展示出来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各展观众人数",
+     "state": "not_found",
+     "scope": "观众人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "李茨斯基被选中来协调德国举办的其他苏联展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它奠定李茨斯基作为苏联国家设计师的地位。",
+   "questions": "观众人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-triennale-renaming-1930-ch27",
+   "title": "1930 年双年展改为三年展",
+   "description": "1930 年双年展改为三年展并更名「国际装饰和现代工业艺术三年展」，名称加入「工业」承认对本地民间手工艺兴趣的终结和对现代工业艺术的新关注。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "1930年，双年展改为三年展"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1930年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "1930年，双年展改为三年展，并更名为“国际装饰和现代工业艺术三年展”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "更名「国际装饰和现代工业艺术三年展」；新的名称加入形容词「工业」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "并更名为“国际装饰和现代工业艺术三年展”"
+      },
+      {
+       "block": "S0078",
+       "quote": "新的名称加入了形容词“工业”"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "承认展览对本地民间手工艺兴趣的终结和对现代工业艺术的新关注；「三年展」成为现代意大利建筑和设计最重要的展示场所",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "承认了展览对本地民间手工艺兴趣的终结和对现代工业艺术的新关注"
+      },
+      {
+       "block": "S0078",
+       "quote": "“三年展”成为了现代意大利建筑和设计最重要的展示场所"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "从传统地方主义到国际现代主义，部分出于外国参展者影响，他们更先进的设计理念凸显当时意大利应用艺术有些落后的状况",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "从传统的地方主义到国际现代主义，部分出于外国参展者的影响，他们更先进的设计理念凸显了当时意大利应用艺术有些落后的状况"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记更名的确切届次",
+     "state": "not_found",
+     "scope": "确切届次未见于本章",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "1930年，双年展改为三年展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志意大利展览体制转向工业现代主义。",
+   "questions": "确切届次需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-portugal-first-republic-ch27",
+   "title": "葡萄牙第一共和国的终结",
+   "description": "1926 年 5 月军事政变结束从 1910 年帝制崩溃起仅持续 14 年的第一共和国；新制宪议会通过宪法，但政治经济双重问题困扰共和国，经济依赖农业与殖民地原材料。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "1926年5月一场军事政变结束了葡萄牙第一共和国"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1910年至1926年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "1926年5月一场军事政变结束了葡萄牙第一共和国，从1910年帝制崩溃起，第一共和国只持续了14年"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "一个新选出的制宪议会撰写并通过了宪法；葡萄牙经济主要依靠农业和有钱人交易从殖民地获取的原材料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "此后不久，一个新选出的制宪议会撰写并通过了宪法"
+      },
+      {
+       "block": "S0314",
+       "quote": "葡萄牙经济主要依靠农业和有钱人交易从殖民地获取的原材料"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "年轻的共和国遭遇到破坏其稳定性的政治和经济双重问题；农业与殖民地原材料交易都对欧洲其他地方迅速发展的工业文明形成阻碍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "但年轻的共和国遭遇到破坏其稳定性的政治和经济双重问题"
+      },
+      {
+       "block": "S0314",
+       "quote": "两者都对欧洲其他地方迅速发展的工业文明形成了阻碍"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记政变领导者",
+     "state": "not_found",
+     "scope": "政变领导者未见于本章",
+     "evidence": [
+      {
+       "block": "S0314",
+       "quote": "1926年5月一场军事政变结束了葡萄牙第一共和国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙新国家体制与宣传设计的前史。",
+   "questions": "政变领导者需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-italian-appliance-promotion-ch27",
+   "title": "意大利电器产品的宣传困境",
+   "description": "电器销售量因缺乏适当宣传手段而低于应有水平；意大利没有法国式家居艺术沙龙，《多姆斯》和 Casabella 仅宣传建筑室内家居装饰文化而非工业产品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "意大利电器产品的销售量还可以，但由于缺乏适当的宣传手段，还是低于它们本应达到的水平",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "意大利电器产品的销售量还可以，但由于缺乏适当的宣传手段，还是低于它们本应达到的水平"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "意大利没有与法国相似的家居艺术沙龙，在那里新款国产电器可以被推介给公众",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "意大利没有与法国相似的家居艺术沙龙，在那里新款国产电器可以被推介给公众"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "顶级设计杂志《多姆斯》和Casabella仅仅宣传一种重视建筑、室内和家居装饰的文化，而不是工业产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "同时，顶级设计杂志《多姆斯》和Casabella仅仅宣传一种重视建筑、室内和家居装饰的文化，而不是工业产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记电器销售数据",
+     "state": "not_found",
+     "scope": "销售数据未见于本章",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "意大利电器产品的销售量还可以"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释意大利工业产品设计传播的制度障碍。",
+   "questions": "销售数据需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-isotta-fraschini-ch27",
+   "title": "伊索塔-弗拉西尼公司（Isotta-Fraschini）",
+   "description": "1905 年创建，主营进口、修理和销售汽车，早期制造赛车，后擅长为美国上流社会生产豪华轿车；因 30 年代经济危机与二战混乱战后停产。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伊索塔-弗拉西尼公司（Isotta-Fraschini）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "伊索塔-弗拉西尼公司（Isotta-Fraschini）创建于1905年"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1905年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "伊索塔-弗拉西尼公司（Isotta-Fraschini）创建于1905年"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "二战后停产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "由于20世纪30年代的经济危机以及二战中的混乱，伊索塔-弗拉西尼在战后停产"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "开始主营进口、修理和销售汽车；最开始制造赛车，后来擅长为美国上流社会生产豪华轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "开始主营进口、修理和销售汽车"
+      },
+      {
+       "block": "S0144",
+       "quote": "虽然最开始这家公司制造赛车，但它后来擅长为美国上流社会生产豪华轿车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整车型目录",
+     "state": "not_found",
+     "scope": "车型目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0144",
+       "quote": "伊索塔-弗拉西尼公司（Isotta-Fraschini）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它代表意大利面向美国市场的豪华轿车传统。",
+   "questions": "车型目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "source_document",
+   "id": "publication-the-modern-office-ch27",
+   "title": "《现代办公室》（The Modern Office）",
+   "description": "当时重要的探讨广告代理理论和方法的出版物。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Modern Office",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "《现代办公室》（The Modern Office）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "探讨广告代理理论和方法的出版物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "是当时重要的探讨广告代理的理论和方法的出版物"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记其出版年份",
+     "state": "not_found",
+     "scope": "出版年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "《现代办公室》（The Modern Office）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "探讨广告代理的理论和方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "是当时重要的探讨广告代理的理论和方法的出版物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其作者与出版社",
+     "state": "not_found",
+     "scope": "作者与出版社未见于本章",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "《现代办公室》（The Modern Office）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是广告代理职业化的重要文献。",
+   "questions": "作者出版社需另查。"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+﻿type,type_zh,group,field,field_zh,card,req,definition
+person,人物,名称与身份,name_original,原名,single,must,原语言全名及书写系统；与 title 指向同一人
+person,人物,名称与身份,name_variants,异名与拼写变体,multi,cond,有据的转写、缩写、笔名；不合并他人
+person,人物,名称与身份,gender,性别,single,opt,仅在有据或研究必要时填写
+person,人物,名称与身份,birth_death,生卒,single,cond,保留已知的一端与历法精度，不把只有年份补成 1 月 1 日
+person,人物,名称与身份,birthplace,出生地,single,cond,历史行政归属与现代地名分列
+person,人物,名称与身份,deathplace,去世地,single,cond,同上
+person,人物,训练与执业,training,训练,multi,cond,学徒、工场历练、学校、自学；逐条给时间与场所，不硬套现代学位
+person,人物,训练与执业,teachers,师承,multi,cond,具体师从关系；影响与正式授业分开
+person,人物,训练与执业,employers,任职与受雇,multi,cond,机构 + 职位 + 起止；同一段经历只维护一次
+person,人物,训练与执业,partnerships,合伙与事务所,multi,cond,合伙关系、共同署名、事务所作坊的成员身份
+person,人物,训练与执业,professional_roles,执业身份,multi,must,设计师/工匠/工程师/厂主等，逐条给证据；身份不是标签堆叠
+person,人物,训练与执业,licences_registration,执业注册/资格,multi,opt,有注册制度时填写
+person,人物,成果与影响,major_works,代表作品,multi,must,链接已有 work 卡或给可识别名称；标明本卡覆盖范围，不称全集
+person,人物,成果与影响,patents,专利,multi,opt,专利号 + 授予年 + 标的；链接 archive(patent)
+person,人物,成果与影响,writings,著述,multi,opt,著作、文章、讲稿；刊行者链 publication
+person,人物,成果与影响,teaching,教学,multi,cond,任教机构、课程、时段
+person,人物,成果与影响,awards,获奖,multi,opt,奖项 + 授予机构 + 年份；不明确者不补造
+person,人物,成果与影响,reception,后世评价,multi,cond,具名评价与时间；区分当时评价与后世追认
+person,人物,边界,attribution_note,署名与归属,single,cond,厂内设计、集体署名、存疑归属如何处置
+person,人物,边界,research_boundary,对象边界,single,must,明确不属于此人的贡献，防止把后世应用回记
+family,家族,基本,family_name,族名,single,must,含原文与译名；不因同姓推定同族
+family,家族,基本,lineage_basis,成员资格依据,single,must,血缘/婚姻/收养/收徒，说明据何判断
+family,家族,基本,origin_place,起源地,single,cond,链接 place
+family,家族,基本,active_period,活动期,single,cond,最早有据活动到终止；不确定处留白并标状态
+family,家族,成员与联结,members,成员,multi,must,人物 + 支系 + 活动期 + 归属依据
+family,家族,成员与联结,marriages,联姻,multi,cond,时间 + 双方 + 关联家族；联姻不合并家族
+family,家族,成员与联结,transmission,承继,multi,cond,技艺、字号、财产如何传给下一代
+family,家族,经营与作品,firm_holdings,关联企业,multi,cond,链接 institution，并说明所有/经营/受雇的区别
+family,家族,经营与作品,notable_works,相关作品,multi,cond,以家族为单位的产出；个人作品归 person
+family,家族,经营与作品,research_boundary,对象边界,single,must,不预设完整族谱与世代连续
+institution,机构,身份,official_name,正式名称,single,must,含原语言；简称另列，不由中文简称造新机构
+institution,机构,身份,ownership_form,所有形式,single,cond,家族所有/合伙/股份/国有/合作社；不据此推定治理方式
+institution,机构,身份,founded,成立,single,cond,年份或区间 + 依据性质（注册/开业/首份目录）
+institution,机构,身份,dissolved,终止,single,cond,停产、合并、清算分别写明；不确定不写终点
+institution,机构,身份,founders,创办者,multi,cond,人物/家族 + 角色
+institution,机构,身份,parent_org,隶属,single,cond,上级机构或集团；与受托生产区分
+institution,机构,场所与规模,locations,厂址与迁址,multi,cond,链接 place/building + 起止 + 该址承担的功能
+institution,机构,场所与规模,production_capacity,产能,multi,opt,产量、班次、设备数；须给年份与口径
+institution,机构,场所与规模,workforce,人员规模,multi,opt,人数与构成；给年份，不把峰值当常态
+institution,机构,场所与规模,production_lines,生产门类,multi,cond,产品线与工序范围，链接 work 与 procedure
+institution,机构,品牌与流通,brands,品牌与商标,multi,cond,品牌名、商标、注册年；品牌不是机构本身
+institution,机构,品牌与流通,catalogs,目录与样本,multi,cond,链接 publication(trade_catalog)
+institution,机构,品牌与流通,distribution,销售与分销,multi,cond,自营/代理/百货/出口；给年份
+institution,机构,沿革与收藏,key_persons,关键人物,multi,cond,职位 + 起止，不把受雇写成成员资格
+institution,机构,沿革与收藏,succession,承继与更名,multi,cond,改名、合并、国有化；法人更替才拆卡
+institution,机构,沿革与收藏,holdings,藏品与档案,multi,opt,机构自藏或受托保管；与生产活动分开
+institution,机构,沿革与收藏,research_boundary,对象边界,single,must,与同名建筑、同名品牌、同名风格的界限
+polity,政治主体,基本,official_name,正式名称,single,must,含时期限定，政权更替不共用一个名称
+polity,政治主体,基本,jurisdiction,管辖范围,single,must,领土与权限；链接 place
+polity,政治主体,基本,active_period,存续期,single,must,起止与依据
+polity,政治主体,基本,relevant_functions,与本研究相关的职能,multi,cond,立法、关税、专利、标准、采购等，仅列有据者
+polity,政治主体,基本,agencies,下属机构,multi,opt,链接 institution
+polity,政治主体,基本,research_boundary,对象边界,single,must,与不行使统治权的官署分开
+civilization,文明,基本,name,名称,single,must,含命名来源与使用者
+civilization,文明,基本,period,时期,single,must,起止与精度
+civilization,文明,基本,geographic_scope,地理范围,single,must,链接 place
+civilization,文明,基本,research_boundary,对象边界,single,must,与跨国风格运动、单一国家的界限
+culture,文化,形态,culture_type,形态类别,single,must,运动/风格/复兴/传统/场景，与 sub_type 一致
+culture,文化,形态,period_range,有据使用区间,single,must,最早与最晚的有据使用，不写成机构存续期
+culture,文化,形态,geographic_scope,扩散范围,multi,cond,链接 place；分核心区与传播区
+culture,文化,形态,defining_traits,界定特征,multi,must,形态、材料、工艺、语汇上的可观察特征，逐条给证据
+culture,文化,载体与主体,key_participants,关键人物与机构,multi,cond,链接 person/institution，并说明其在形态中的角色
+culture,文化,载体与主体,key_objects,代表作品,multi,cond,链接 work/building；只列有据者，不称全集
+culture,文化,载体与主体,formations,组织与刊物,multi,cond,学校、协会、期刊；这些本身另有卡，此处只作承载
+culture,文化,载体与主体,spread_channels,传播渠道,multi,cond,展览、刊物、教学、出口、殖民网络等
+culture,文化,关系与争议,naming_history,命名史,multi,cond,自称、他称、后设命名分开；后设名不得冒充当时用语
+culture,文化,关系与争议,relation_to_prior,与先前形态的关系,multi,cond,继承、反拨、并存；不预设线性演进
+culture,文化,关系与争议,transformation,转变与终止,multi,cond,式微、分化、被吸收；不强行给终止年
+culture,文化,关系与争议,contested_boundaries,边界争议,multi,cond,哪些对象算不算在内，谁说的
+culture,文化,关系与争议,research_boundary,对象边界,single,must,与同名机构、同名术语的界限
+place,地点,空间身份,modern_name,今名,single,must,现行地名与范围
+place,地点,空间身份,historical_names,历史名称,multi,cond,名称 + 适用期 + 范围；不互相覆盖
+place,地点,空间身份,place_type,地理性质,single,must,城市/区域/国家/街区/场地
+place,地点,空间身份,coordinates,坐标,single,opt,区域与线路不强给单点
+place,地点,空间身份,spatial_scope,空间范围,single,cond,本卡采用的范围与定义来源
+place,地点,归属与沿革,administrative_context,行政归属,multi,cond,按时期记录；不把今属直接套到历史年份
+place,地点,归属与沿革,spatial_history,空间沿革,multi,cond,建置、扩界、功能变化
+place,地点,归属与沿革,economic_context,产业与交通条件,multi,cond,与设计生产相关的区位条件，如原料、水路、铁路
+place,地点,关联,related_works,相关作品与建筑,multi,opt,链接 work/building；同地不自动成强关系
+place,地点,关联,research_boundary,对象边界,single,must,与建筑、行政区划制度的界限
+building,建筑,营建,original_name,原名,single,cond,含原语言
+building,建筑,营建,building_type,建筑类型,single,must,厂房/校舍/展馆/店铺等，与 sub_type 一致
+building,建筑,营建,location,位置,single,must,链接 place；地址写 location_note
+building,建筑,营建,design_period,设计时间,single,cond,方案、定稿、开工、竣工分列，不合并为一个年份
+building,建筑,营建,designers,设计者,multi,cond,建筑师/工程师/厂内设计，逐条给角色
+building,建筑,营建,builders,建造者,multi,cond,营造厂、施工方、结构承包商
+building,建筑,营建,clients,委托方,multi,cond,业主/出资方；与使用者分开
+building,建筑,结构与材料,structure_system,结构体系,single,cond,框架、拱、桁架等；给来源依据
+building,建筑,结构与材料,materials,主要材料,multi,cond,链接 term(material)；分主体与装饰
+building,建筑,结构与材料,dimensions,尺度,multi,opt,测量对象 + 数值 + 单位
+building,建筑,结构与材料,spatial_program,空间构成,multi,cond,功能分区与流线；展馆另记展陈
+building,建筑,变迁,alterations,改建与损毁,multi,cond,时间 + 部位 + 性质
+building,建筑,变迁,current_state,现存状态,single,cond,存/毁/改；给观察或来源日期
+building,建筑,变迁,heritage_status,保护身份,multi,opt,列入名录的时间与级别
+building,建筑,变迁,research_boundary,对象边界,single,must,与可移动作品、固定装修、城市地块的界限
+work,作品,身份与设计,title_original,原名,single,cond,型号名、商品名、方案名；命名性质（原题/后拟/描述）须标明
+work,作品,身份与设计,object_type,器物类型,single,must,椅、壶、海报、字体等，与 sub_type 一致
+work,作品,身份与设计,designers,设计者,multi,cond,人物/机构 + 角色 + 部位；厂内集体设计写机构
+work,作品,身份与设计,design_date,设计时间,single,cond,设计、定稿、投产分列；概数标 inferred
+work,作品,身份与设计,client,委托方,multi,cond,委托、资助、指定；与购买者区分
+work,作品,身份与设计,design_rationale,设计意图,single,cond,来源所述目标与约束；与研究者分析分开
+work,作品,生产与材料,manufacturers,制造者,multi,cond,链接 institution；授权生产另记
+work,作品,生产与材料,materials,材料,multi,must,链接 term(material)；主材与辅材分列
+work,作品,生产与材料,procedures,工艺,multi,cond,链接 procedure；不确定的工序不反推
+work,作品,生产与材料,structure_joint,结构与连接,single,cond,榫、焊、铆、螺钉等；给可观察依据
+work,作品,生产与材料,dimensions,尺寸,multi,cond,测量对象 + 数值 + 单位；系列不给单一尺寸
+work,作品,生产与材料,mass,重量,single,opt,适用于可核对的实物
+work,作品,生产与材料,production_method,生产方式,single,cond,手作单件/批量/系列化部件；与产量一致
+work,作品,生产与材料,quantity,产量,multi,opt,数量 + 年份/区间 + 口径（累计/年产量/批次）
+work,作品,生产与材料,model_number,型号与货号,multi,cond,厂方编号、目录号；与实物馆藏号分开
+work,作品,流通与使用,price,价格,multi,opt,金额 + 币种 + 年份 + 性质（目录价/实售价/批发价）
+work,作品,流通与使用,distribution,销售渠道,multi,opt,自营、代理、百货、出口
+work,作品,流通与使用,intended_use,用途与场景,single,cond,来源所述的预期使用；与实测使用分开
+work,作品,流通与使用,target_user,目标用户,single,cond,来源明说的市场定位，不由价格反推
+work,作品,流通与使用,markings,印记与铭牌,multi,cond,商标、钢印、标签；真伪判断的重要依据
+work,作品,版本与实物,variants,变体与再版,multi,cond,改款、再版、授权版；用关系表达，不各建同义卡
+work,作品,版本与实物,counterfeit_note,仿制,multi,opt,未授权仿制的有据记载；不把疑似写成确定
+work,作品,版本与实物,instances,存世实例,multi,cond,馆藏号 + 收藏机构 + 状态 + 证据；实物与型号分开
+work,作品,版本与实物,patents,专利,multi,opt,链接 archive(patent)
+work,作品,版本与实物,exhibition_history,展出史,multi,opt,链接 event(exhibition)，给年份与展名
+work,作品,版本与实物,condition,保存状况,single,opt,针对具体实物，不针对型号
+work,作品,边界,instance_boundary,型号与实物边界,single,must,本卡描述的是设计对象还是具体实物，必须说清
+work,作品,边界,research_boundary,对象边界,single,must,与建筑、图纸、图录的界限
+publication,出版物,书目身份,title_original,原题,single,must,刊名/书名，含副题与变体
+publication,出版物,书目身份,publication_type,出版类型,single,must,与 sub_type 一致
+publication,出版物,书目身份,authors_editors,责任者,multi,cond,作者、编者、主编，责任范围分开
+publication,出版物,书目身份,publisher,出版者,multi,cond,链接 institution；与印刷者、发行者分开
+publication,出版物,书目身份,place,出版地,single,cond,绑定具体版本
+publication,出版物,书目身份,year_range,刊行年份,single,must,起止 + 期数/卷数；不把馆藏覆盖期当刊行期
+publication,出版物,书目身份,frequency,刊期,single,opt,周刊/月刊/不定期
+publication,出版物,书目身份,identifiers,标识号,multi,opt,ISSN/ISBN/OCLC；历史原版无号不补造
+publication,出版物,内容,contents,内容构成,multi,cond,栏目、章节、图版范围；有实质介绍
+publication,出版物,内容,illustrations,图像,multi,cond,图版数量、技法、是否彩色；给页码范围
+publication,出版物,内容,editorial_stance,立场与导向,single,opt,来源所述编辑方针；与研究者判断分开
+publication,出版物,内容,audience,读者对象,single,cond,来源明说的对象，不凭发行量反推
+publication,出版物,流通与版本,distribution,发行,multi,cond,定价、赠阅、代理、出口
+publication,出版物,流通与版本,editions,版次与重印,multi,cond,版次 + 年份 + 差异
+publication,出版物,流通与版本,holdings,馆藏,multi,opt,馆藏机构 + 索书号 + 残缺情况
+publication,出版物,流通与版本,digital_access,数字获取,multi,opt,链接 + 访问日期 + 覆盖范围
+publication,出版物,流通与版本,research_boundary,对象边界,single,must,与单篇文章、未刊样本、出版机构的界限
+archive,档案,文献身份,title_original,原题,single,must,原件题名；无题名时用描述性暂题并标明性质
+archive,档案,文献身份,doc_type,文献类型,single,must,与 sub_type 一致
+archive,档案,文献身份,creators,制作者,multi,must,作者、绘图者、签发者、抄写者分别列
+archive,档案,文献身份,date_range,成文时间,single,cond,成文、签署、寄发分列；精度如实
+archive,档案,文献身份,place_of_origin,成文地,single,cond,链接 place
+archive,档案,文献身份,language,语言,single,cond,原件语言
+archive,档案,载体与内容,physical_form,载体形态,single,cond,纸、描图纸、蓝晒、照片；尺寸与页数
+archive,档案,载体与内容,extent,数量,single,opt,页/张/件 + 单位
+archive,档案,载体与内容,content_summary,内容摘要,single,must,这份文献实际写了什么，不写空泛介绍
+archive,档案,载体与内容,related_objects,涉及对象,multi,cond,链接 work/building/institution；区分记载对象与被记载关系
+archive,档案,保管与获取,holding_institution,保管机构,single,cond,链接 institution
+archive,档案,保管与获取,collection_ref,档号,single,cond,全宗/系列/卷/件号或索书号
+archive,档案,保管与获取,provenance,来源与流传,multi,opt,移交、购藏、捐赠；不推测
+archive,档案,保管与获取,access_note,阅读条件,single,cond,实际读到的是原件、影像还是刊本；转引须声明
+archive,档案,保管与获取,published_in,刊录,multi,opt,链接 publication；全文/节录/转述性质
+archive,档案,保管与获取,research_boundary,对象边界,single,must,与已刊图录、二次文献的界限
+term,术语,词形与定义,term_original,原词,single,must,原语言词形，不以文件名代替考证
+term,术语,词形与定义,term_language,原语,single,cond,语言代码
+term,术语,词形与定义,term_zh,中文词,single,must,首选译名；过宽译名会抹掉技术区别
+term,术语,词形与定义,translations,译名变体,multi,opt,有据的异译
+term,术语,词形与定义,avoid_translations,应避免的译法,multi,opt,常见误译及原因
+term,术语,词形与定义,definition,定义,single,must,必要特征；不能只用一个实例代替概念
+term,术语,词形与定义,scope_note,适用范围,single,must,适用、排除与边界情况
+term,术语,词形与定义,term_type,术语类别,single,must,材料名/工艺名/器物类型名/风格名/职务名/概念
+term,术语,沿革与关系,first_attested,最早有据用例,single,cond,不给确定发明年；最早已见≠发明
+term,术语,沿革与关系,coined_by,提出者,multi,opt,有据者才填
+term,术语,沿革与关系,broader_terms,上位概念,multi,cond,分类依据
+term,术语,沿革与关系,narrower_terms,下位概念,multi,cond,分析性细分与正式建档术语分开
+term,术语,沿革与关系,distinctions,辨析,multi,cond,与易混概念的差别与可否替换
+term,术语,材料专属（term_type=material 时）,material_properties,材料属性,multi,cond,强度、耐热、透明度、可加工性；给来源或测试条件
+term,术语,材料专属（term_type=material 时）,availability,供应与可得性,multi,cond,产地、供应量、进口依赖；给年份
+term,术语,材料专属（term_type=material 时）,cost_note,成本特征,single,opt,相对成本或价格区间；不精确到无据数字
+term,术语,材料专属（term_type=material 时）,processing_limits,加工限制,multi,cond,成型、连接、收缩、老化等问题
+term,术语,边界,usage_examples,用例,multi,cond,链接具体对象；实例特征不全部升为定义
+term,术语,边界,research_boundary,对象边界,single,must,与风格实体、观念、器物实例的界限
+idea,观念,主张,idea_statement,主张陈述,single,must,用一句可检验的话概括，不加褒贬
+idea,观念,主张,original_formulation,原始表述,single,cond,提出者的原话或原书表述，附定位
+idea,观念,主张,proponents,主张者,multi,cond,人物/机构 + 角色；区分提出、传播、挪用
+idea,观念,主张,first_stated,首次表述,single,cond,时间 + 场合；不确定标状态
+idea,观念,主张,key_terms,关键术语,multi,cond,链接 term；概念不能自造
+idea,观念,语境与论证,context,语境,single,cond,针对什么状况提出的；与后世复述分开
+idea,观念,语境与论证,arguments,论证,multi,cond,支撑理由，逐条
+idea,观念,语境与论证,applications,应用,multi,cond,链接 work/institution/procedure；应用不等于主张者本人所为
+idea,观念,语境与论证,critiques,批评,multi,cond,具名批评与时间；不把批评写成定论
+idea,观念,语境与论证,influence,影响,multi,cond,后续引用与转化，区分直接影响与相似
+idea,观念,语境与论证,research_boundary,对象边界,single,must,与单词术语、口号、运动的界限
+event,事件,基本,event_type,事件类型,single,must,与 sub_type 一致
+event,事件,基本,date_range,起止,single,must,开始、结束、阶段；不随意延长终点
+event,事件,基本,location,地点,multi,cond,链接 place/building
+event,事件,基本,organizers,组织者,multi,cond,机构/人物 + 角色
+event,事件,基本,participants,参与者,multi,cond,人物/机构/作品 + 具体角色与阶段
+event,事件,过程,cause,起因,single,cond,来源所述背景；解释不等于因果识别
+event,事件,过程,process,经过,multi,must,按阶段或时间展开；计划/举办/取消分开写
+event,事件,过程,outputs,产出,multi,cond,作品、奖项、决议、目录等
+event,事件,过程,result,结果,single,cond,即时结果；与后续影响分开
+event,事件,过程,later_impact,后续影响,multi,cond,须标明判断主体（谁认为有影响）
+event,事件,边界,documented_in,记载于,multi,cond,链接 archive/publication
+event,事件,边界,research_boundary,对象边界,single,must,与惯例、机构史的界限
+procedure,工序,目的与条件,action_name,动作名称,single,must,做什么、对什么做
+procedure,工序,目的与条件,purpose,目的,single,must,该工序要达成的效果
+procedure,工序,目的与条件,period_developed,发展期,single,cond,出现、成熟、普及分开判断
+procedure,工序,目的与条件,developed_by,发展者,multi,opt,证据充分才认定唯一发明者
+procedure,工序,目的与条件,inputs,输入,multi,must,材料、半成品、能源、信息
+procedure,工序,目的与条件,tools,工具与设备,multi,cond,工具、机器、模具；给年代或型号
+procedure,工序,步骤与参数,steps,步骤,multi,must,有序动作 + 结果；不为凑格式编造序列
+procedure,工序,步骤与参数,parameters,关键参数,multi,cond,温度、压力、时间、含水率；无据不给数字
+procedure,工序,步骤与参数,division_of_labour,分工,multi,cond,谁做哪一步；与角色区分
+procedure,工序,步骤与参数,mechanization,机械化程度,single,cond,手工/半机械/机械化；给年份与厂别
+procedure,工序,步骤与参数,outputs,产出,multi,must,成品、次品、副产物
+procedure,工序,步骤与参数,defects,缺陷与品控,multi,opt,常见缺陷、检验方式
+procedure,工序,步骤与参数,constraints,限制,multi,cond,条件、局限、地区差异；不编造统一数值
+procedure,工序,谱系,predecessor,前身工艺,multi,opt,有据的继承关系；否则只作邻近比较
+procedure,工序,谱系,successor,后续工艺,multi,opt,替代与被替代的时间与范围
+procedure,工序,谱系,example_works,应用实例,multi,cond,链接 work；实例不升为通则
+procedure,工序,谱系,research_boundary,对象边界,single,must,与单次实施、材料本身的界限

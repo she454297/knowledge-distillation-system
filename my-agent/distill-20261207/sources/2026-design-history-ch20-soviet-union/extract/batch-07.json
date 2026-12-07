@@ -1,0 +1,3075 @@
+{
+ "doc_id": "2026-design-history-ch20-soviet-union",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-lissitzky-typographic-layout-ch20",
+   "title": "利西茨基的排版方法：去冗余、共用字母、对角布局",
+   "description": "《两个正方形的故事》的排版与\"一行文字加附属图释\"的传统形式不同：大胆使用不同大小与粗细的铅字互相组合，以对角线布局使视觉元素平行排列，令读者更顺畅读完。其设计目标之一是去除冗余视觉元素、使读者更快获取信息，因此频繁在多个单词间共用同一个字母。本章称该书是利西茨基第一次证明\"与未来同步的书\"可以把文字与图形融为一体。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "排版的目标是加快信息获取，故须删冗余、共用字形、以对角线组织阅读路径",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "利西茨基的设计目标之一就是去除冗余的视觉元素，使读者更快地获取信息"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "不同大小与粗细的铅字组合；对角线布局；跨词共用同一字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他在排版设计中大胆地使用不同大小和粗细的铅字互相组合"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃尔·利西茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "利西茨基在书中的设计与传统的一行一行的文字加附属图释的形式相比"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "《两个正方形的故事》创作时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "利西茨基通过《两个正方形的故事》第一次证明了他的这本与未来“同步”的书可以把文字与图形融为一体"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "铅字大小；对角线布局；共用字母；冗余元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "而且他的对角线布局使得视觉元素平行排列"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "传统版式是一行行文字加附属图释，阅读路径单一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "与传统的 一行一行的文字加附属图释的形式相比，呈现了一种不同的图形排列方法"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "平行排列的视觉元素缩短了视线跳转，故阅读更顺畅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "使读者得以更顺畅地读完"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "跨词共用字母；对角线排布；图文合一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他频繁地在多个单词间共用同一个字母"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "该书被本章视为其\"与未来同步\"的书的第一次证明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "第一次证明了他的这本与未来“同步”的书可以把文字与图形融为一体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书具体页面的版式分析",
+     "state": "not_found",
+     "scope": "页面分析本章无据",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "呈现了一种不同的图形排列方法"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"频繁共用同一个字母\"——这是把排版当作压缩算法在做。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-russian-transport-backwardness-ch20",
+   "title": "沙俄在汽车与飞机上的落后与个别例外",
+   "description": "20世纪初西方国家为设计汽车和飞机激烈竞争时，沙俄政府仍不为所动。当时普提洛夫工厂是火车头与军事设备的主要生产商，但政府未能营造发明创造的文化氛围，继续依赖大量进口。此政策下工程师西科斯基是例外：1909年建造第一架试验性双叶旋翼直升机，两个模型接连失败后转向固定翼，1911年造出比外国飞机更快的S-5。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "制度环境而非技术能力，决定了沙俄在新技术上的落后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "但是沙俄政府没能营造发明创造的文化氛围，还是继续依赖大量进口的各种商品"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "政府不为所动、依赖进口，个别工程师的自发突破成为例外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "沙俄政府仍然不为所动"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沙俄政府（政策主体）；普提洛夫工厂（既有产能）；西科斯基（例外）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "当时普提洛夫工厂（Putilov Factory）是火车头和军事设备的主要生产商"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "20 世纪初（1909—1913 年间的个案）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候"
+      },
+      {
+       "block": "S0120",
+       "quote": "1909年他建造了第一架试验性的双叶旋翼直升机"
+      },
+      {
+       "block": "S0120",
+       "quote": "在1913年5月进行了第一次试飞"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "进口依赖；发明创造的文化氛围；固定翼飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "继续依赖大量进口的各种商品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "既有产能集中在火车头与军事设备，不在新式交通工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "是火车头和军事设备的主要生产商"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "缺乏创新氛围使既有工厂无法转为新技术生产者",
+     "state": "inferred",
+     "basis": "由\"没能营造氛围\"与\"继续依赖进口\"的因果表述推知",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "没能营造发明创造的文化氛围"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "西科斯基的直升机与 S-5、S-21、S-22 飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "并在1911年制造出了比外国飞机还要快的S-5型飞机"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "革命后苏联的飞机设计由图波列夫另起体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记进口商品的具体门类与金额",
+     "state": "not_found",
+     "scope": "进口数据本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "继续依赖大量进口的各种商品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "有工厂、有工程师，缺的只是\"允许发明\"这件事本身。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-putilov-ch20",
+   "title": "普提洛夫工厂（Putilov Factory）",
+   "description": "沙俄时期火车头与军事设备的主要生产商，是当时俄国重工业产能的代表；但在汽车与飞机的竞争中未被转入新式交通工具的生产。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "普提洛夫工厂（Putilov Factory）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "当时普提洛夫工厂（Putilov Factory）是火车头和军事设备的主要生产商"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "俄国（本章未记城市）",
+     "state": "not_found",
+     "scope": "厂址本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "普提洛夫工厂（Putilov Factory）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "火车头；军事设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "是火车头和军事设备的主要生产商"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年",
+     "state": "not_found",
+     "scope": "成立年本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "普提洛夫工厂（Putilov Factory）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量、厂区与工人数",
+     "state": "not_found",
+     "scope": "产量与厂区本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "是火车头和军事设备的主要生产商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它有造火车的能力，却没有造飞机的意愿。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-sikorsky-ch20",
+   "title": "伊戈尔·西科斯基（Igor Sikorsky, 1889—1972）",
+   "description": "工程师，沙俄依赖进口政策下的例外。1909年建造第一架试验性双叶旋翼直升机；两个模型接连失败后转向固定翼，1911年造出比外国飞机更快的S-5；被任命为俄国波罗的海铁路车辆厂飞机子公司总工程师，并获准制造第一架四引擎飞机S-21（1913年5月首飞）；随后设计更大的S-22\"伊利亚·穆罗梅茨\"，1913年12月首次载客飞行。十月革命时离开俄国、很快移民美国，1939年在美国成功生产第一架直升机。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Igor Sikorsky",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "伊戈尔·西科斯基（Igor Sikorsky, 1889—1972）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "Igor Sikorsky, 1889—1972"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程师；飞机设计师；飞机子公司总工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "因此西科斯基被任命为俄国波罗的海铁路车辆厂（Russian Baltic Railroad Car Factory）飞机子公司总工程师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "俄国波罗的海铁路车辆厂（飞机子公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "俄国波罗的海铁路车辆厂（Russian Baltic Railroad Car Factory）飞机子公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "试验性双叶旋翼直升机（1909）；S-5（1911）；S-21 四引擎飞机（1913 首飞）；S-22\"伊利亚·穆罗梅茨\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "1909年他建造了第一架试验性的双叶旋翼直升机"
+      },
+      {
+       "block": "S0120",
+       "quote": "并在1911年制造出了比外国飞机还要快的S-5型飞机"
+      },
+      {
+       "block": "S0120",
+       "quote": "在1913年5月进行了第一次试飞"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "本章未记专利",
+     "state": "not_found",
+     "scope": "专利本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "并且公司还批准了他制造第一架四引擎飞机的建议"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被本章称为沙俄政策下的\"例外\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "一名叫伊戈尔·西科斯基（Igor Sikorsky, 1889—1972）的工程师是个例外"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "十月革命时离开俄国并移民美国，1939 年在美国成功生产第一架直升机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "西科斯基在十月革命时离开俄国，并且很快移民美国，1939年他最终在美国成功生产了第一架直升机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在美期间的公司与型号",
+     "state": "not_found",
+     "scope": "在美经历本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "很快移民美国"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他造出了俄国第一架四引擎飞机，然后离开了俄国。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-sikorsky-muromets-ch20",
+   "title": "西科斯基 S-22\"伊利亚·穆罗梅茨\"，1913 年",
+   "description": "西科斯基在 S-21 之后设计的更大飞机 S-22，取名\"伊利亚·穆罗梅茨\"，源自一位俄罗斯民间英雄。S-22 拥有封闭客舱、一间厕所、软垫座椅，机身上方还有一个狭小通道供乘客呼吸新鲜空气；1913年12月首次搭载乘客飞行。随后同类型轰炸机被制造供帝国空军使用，第一次世界大战期间部队使用了70多架。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "S-22；Ilya Muromets",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "随后西科斯基设计了一个更大的飞机S-22——取名伊利亚·穆罗梅茨（Ilya Muromets）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle（四引擎客机／轰炸机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "这架被命名为S-21的四引擎飞机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "伊戈尔·西科斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "随后西科斯基设计了一个更大的飞机S-22"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1913 年 12 月首次载客飞行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "它在1913年12月开始第一次搭载乘客飞行"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "俄国波罗的海铁路车辆厂／帝国空军",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "随后同类型的轰炸机被制造出来供帝国空军部队使用"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记机体材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "S-22拥有一个封闭的客舱、一间厕所、软垫座椅"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以封闭客舱、厕所、软垫座椅与通风通道提供客运舒适性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "在机身上方还有一个 狭小的通道供乘客呼吸新鲜空气"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "民用载客；同类机改装为军用轰炸机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "随后同类型的轰炸机被制造出来供帝国空军部队使用"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "乘客；帝国空军部队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "在第一次世界大战期间，部队使用了70多架这样的轰炸机"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "一战期间部队使用 70 多架同类轰炸机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "在第一次世界大战期间，部队使用了70多架这样的轰炸机"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "客机版与轰炸机版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "随后同类型的轰炸机被制造出来"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "S-22拥有一个封闭的客舱"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记的是 S-22 这一型，未逐一区分各架次",
+     "state": "inferred",
+     "basis": "原文以型号称呼",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "随后西科斯基设计了一个更大的飞机S-22"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其航程、载客数与发动机型号",
+     "state": "not_found",
+     "scope": "技术参数本章无据",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "这架被命名为S-21的四引擎飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "封闭客舱加厕所加软垫座椅——1913年的客机已经有了后来民航的全部要素。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-tupolev-ch20",
+   "title": "安德烈·图波列夫（Andrei Tupolev, 1889—1972）",
+   "description": "十月革命后苏联主要的飞机设计师。因与航空先驱茹科夫斯基共同研究的经历，在1922年被任命为中央航空水动力研究院飞机设计局局长之前曾任几个学术职位。他把设计局变成苏联主要的飞机设计中心，重要原因在于手下有一批才华横溢的人员：设计工程师、制模工、金属加工工人、机械师与木匠，通力合作组装全尺寸实体模型并建造真机。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Andrei Tupolev",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "安德烈·图波列夫（Andrei Tupolev, 1889—1972）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1972",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "Andrei Tupolev, 1889—1972"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "飞机设计师；设计局局长；学术职位任职者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "成为苏联主要的飞机设计师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "中央航空水动力研究院（TsAGI）飞机设计局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "图波列夫在1922年被任命为中央航空水动力研究院（Central Aero-Hydrodynamic Institute）飞机设计局（Aircraft Design Bureau）局长"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "尼古拉·茹科夫斯基（共同研究）；设计局团队（工程师、制模工、金属工、机械师、木匠）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "由于他有与航空先驱尼古拉·茹科夫斯基（Nikolai Zhukovsky, 1847—1921）共同研究的经历"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "ANT-1（1923）；ANT-2（苏联第一架全金属飞机）；ANT-9（客机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图波列夫团队设计制造的第一架飞机是ANT-1"
+      },
+      {
+       "block": "S0122",
+       "quote": "它于1923年完工"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "任设计局局长前曾担任过几个学术职位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "之前曾担任过几个学术职位"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被本章记为使设计局成为苏联主要飞机设计中心的关键",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "他使飞机设计局变成了苏联主要的飞机设计中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后期遭遇与作品全目",
+     "state": "not_found",
+     "scope": "后期与全目本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "Andrei Tupolev, 1889—1972"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"最重要的原因在于他手下有一批才华横溢的工作人员\"——本章把功劳给了团队。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "research_institute",
+   "role": "subject",
+   "id": "institution-tsagi-ch20",
+   "title": "中央航空水动力研究院（TsAGI）飞机设计局",
+   "description": "苏联航空研究机构，1922年由图波列夫任飞机设计局局长。该设计局在其主持下成为苏联主要的飞机设计中心，团队含设计工程师、制模工、金属加工工人、机械师与木匠，合作组装全尺寸实体模型并建造真机。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "中央航空水动力研究院（Central Aero-Hydrodynamic Institute）飞机设计局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "中央航空水动力研究院（Central Aero-Hydrodynamic Institute）飞机设计局（Aircraft Design Bureau）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年（1922 年已有设计局建制）",
+     "state": "not_found",
+     "scope": "成立年本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "图波列夫在1922年被任命为中央航空水动力研究院"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "苏联（本章未记城市）",
+     "state": "not_found",
+     "scope": "驻地本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "中央航空水动力研究院（Central Aero-Hydrodynamic Institute）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "飞机设计；全尺寸实体模型制作；原型机制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "他们通力合作组装出全尺寸的实体模型，并将真正的飞机建造了出来"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "飞机设计工程师；制模工；金属加工工人；机械师；木匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "团队成员包括负责设计飞机的工程师，一组制模工、金属加工工人、机械师和木匠"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "安德烈·图波列夫（设计局局长）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "图波列夫在1922年被任命为"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其编制、设备与试验设施",
+     "state": "not_found",
+     "scope": "编制与设备本章无据",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "飞机设计局（Aircraft Design Bureau）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计局把模型工、木匠和机械师编进同一个团队——这是工程而非画室的逻辑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-ant-1-ch20",
+   "title": "图波列夫 ANT-1（1923）与 ANT-2",
+   "description": "图波列夫团队设计制造的第一架飞机 ANT-1，单座、木质金属组合结构单翼机，1923年完工，名字取自图波列夫的首字母缩写。第二架 ANT-2 是苏联生产的第一架全金属飞机；与属模型机的 ANT-1 不同，ANT-2 与20世纪20年代该团队设计的其他7架飞机一起投入了生产。除 ANT-9 之外，ANT-2 之后的飞机都是军用机。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "ANT-1；ANT-2",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图波列夫团队设计制造的第一架飞机是ANT-1"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle（飞机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "这是一个单座的木质金属组合结构单翼飞机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "图波列夫团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图波列夫团队设计制造的第一架飞机"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "ANT-1 于 1923 年完工",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "它于1923年完工"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "本章未记委托方（设计局自研）",
+     "state": "not_found",
+     "scope": "委托方本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "名字是取自图波列夫的首字母缩写"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "ANT-1 为木质与金属组合结构；ANT-2 为全金属",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "第二架飞机ANT-2是苏联生产的第一架全金属飞机"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "单翼结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "单座的木质金属组合结构单翼飞机"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "先组装全尺寸实体模型，再建造真机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "他们通力合作组装出全尺寸的实体模型"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "ANT-2 与同期另 7 架飞机投入生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-2与20世纪20年代图波列夫团队设计的其他7架飞机一起投入了生产"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "ANT-1 为模型机，ANT-2 起进入批量生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "与属于模型机的ANT-1不同的是"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "型号名取自图波列夫的首字母缩写",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "名字是取自图波列夫的首字母缩写"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图波列夫团队设计制造的第一架飞机是ANT-1"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章合并叙述 ANT-1 与 ANT-2 两型，未逐一给参数",
+     "state": "inferred",
+     "basis": "原文分述两型但无细目",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "第二架飞机ANT-2是苏联生产的第一架全金属飞机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两型的技术参数与产量",
+     "state": "not_found",
+     "scope": "参数与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "它于1923年完工"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "ANT——一个人的姓名缩写，成了一系列飞机的家族名。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-ant-9-ch20",
+   "title": "图波列夫 ANT-9 客机",
+   "description": "除西科斯基革命前的成功设计外，ANT-9 可算苏联第一架国内自主设计的客机。它可容纳9名乘客，兼飞国内航线与国际航线。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "ANT-9",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-9可以算是苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle（客机）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "图波列夫团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "图波列夫团队设计的其他7架飞机"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记首飞年份",
+     "state": "not_found",
+     "scope": "首飞年份本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-9可以算是苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "本章未记订购方（民用航空）",
+     "state": "not_found",
+     "scope": "订购方本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "兼飞国内航线和国际航线"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-9可以算是苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "key": "dimensions",
+     "value": "可容纳 9 名乘客（据型号数推测，本章未另给尺寸）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-9可容纳9名乘客"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "兼飞国内航线与国际航线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "兼飞国内航线和国际航线"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "民航乘客",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-9可容纳9名乘客"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "ANT-9可以算是苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章以\"可算\"限定，未作严格的首创认定",
+     "state": "inferred",
+     "basis": "原文用\"可以算是\"，为有限定的判断",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "如果除去西科斯基在革命前的那些成功设计，ANT-9可以算是苏联第一架国内自主设计的客机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与航线",
+     "state": "not_found",
+     "scope": "产量与航线本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "兼飞国内航线和国际航线"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"如果除去西科斯基\"——这个限定让\"第一架国产客机\"的说法变得诚实。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-amo-f15-ch20",
+   "title": "阿莫工厂 F-15 卡车",
+   "description": "1916年成立的阿莫（AMO）工厂在1924至1931年间生产出一辆卡车F-15，它在农产品运输中发挥了很大作用。本章以此说明地面运输的迟缓发展。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "F-15",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "在1924年至1931年间就已经生产出一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle（卡车）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "生产出一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "本章未记设计者（阿莫工厂生产）",
+     "state": "not_found",
+     "scope": "设计者本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "1916年成立的阿莫（AMO）工厂"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记设计年份",
+     "state": "not_found",
+     "scope": "设计年份本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "在1924年至1931年间就已经生产出一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "阿莫工厂（AMO，1916 年成立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "尽管如此，1916年成立的阿莫（AMO）工厂"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "原文作\"一辆卡车\"（1924—1931 年间生产）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "在1924年至1931年间就已经生产出一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "农产品运输",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "它在农产品运输中发挥了很大作用"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世实物",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "生产出一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章仅记一型一车，未记系列与改型",
+     "state": "inferred",
+     "basis": "原文用\"一辆\"",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "一辆卡车F-15"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其载重与产量",
+     "state": "not_found",
+     "scope": "载重与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "它在农产品运输中发挥了很大作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"一辆卡车\"——原文就写了\"一辆\"，这恰好是地面运输落后的证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-ground-transport-lag-ch20",
+   "title": "地面运输的滞后与第一个五年计划的转机",
+   "description": "地面运输发展较慢。新经济政策阶段已制造出一些早期轿车、卡车与拖拉机，但其进一步发展和批量生产，要等第一个五年计划启动、大型工厂建立后才实现。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "地面交通工具的批量生产依赖大型工厂，故晚于航空取得突破",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "但是这些车辆的进一步发展和批量生产则是随着第一个五年计划启动后大型工厂建立起来才实现的"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "早期车辆已能制造，但批量生产滞后至五年计划",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "在新经济政策实施阶段一些早期的轿车、卡车和拖拉机被制造了出来"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "苏联工业管理部门与新建大型工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "随着第一个五年计划启动后大型工厂建立起来"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "新经济政策阶段至第一个五年计划启动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "在新经济政策实施阶段"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "地面运输；轿车；卡车；拖拉机；批量生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "地面运输则发展较慢"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "航空有设计局与团队可先行，汽车拖拉机需要整车厂",
+     "state": "inferred",
+     "basis": "由\"大型工厂建立后才实现\"推知",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "地面运输则发展较慢"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "瓶颈不在设计而在产能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "随着第一个五年计划启动后大型工厂建立起来才实现"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "早期轿车、卡车、拖拉机的试制；阿莫工厂 F-15 卡车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "一些早期的轿车、卡车和拖拉机被制造了出来"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "第一个五年计划后车辆工业转为规模化（本章未记具体产量）",
+     "state": "inferred",
+     "basis": "由时间先后推知",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "第一个五年计划启动后大型工厂建立起来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各厂产量与车型清单",
+     "state": "not_found",
+     "scope": "产量与车型本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "地面运输则发展较慢"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计能做出来，产量做不出来——这是计划经济早期的典型瓶颈。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-yermak-icebreaker-ch20",
+   "title": "\"耶尔马克\"（Yermak）破冰船，1899 年首航",
+   "description": "第一艘真正的破冰船，由海军上将马卡罗夫在帝国海军建造，1899年实现首次航行。坚固船头足以击碎北极地区的坚冰；破冰船的设计可追溯到1870年左右，其持续发展为北极地区军事、科技与商业运输提供便利。其他船陆续在20世纪20、30年代建造，用于北冰洋及相邻海洋与水路的探险，公众对此饶有兴趣，探险最后也带来一些重要发现。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Yermak",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "第一艘真正的破冰船“耶尔马克”（Yermak）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "vehicle（破冰船）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "第一艘真正的破冰船"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "海军上将斯蒂芬·马卡罗夫（主持建造）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "是由海军上将斯蒂芬·马卡罗夫（Stepan Makarov, 1848—1904）在帝国海军建造的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1899 年首次航行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "并在1899年实现了首次航行"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "帝国海军",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "在帝国海军建造的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记船体材料（仅记船头坚固）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "坚固的船头足以击碎北极地区的坚冰"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "坚固船头用于击碎坚冰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "坚固的船头足以击碎北极地区的坚冰"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以强化船头破冰，开辟北极航路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "坚固的船头足以击碎北极地区的坚冰"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "北极地区的军事、科技与商业运输",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "为北极地区军事、科技和商业运输的开展提供了便利的交通工具"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "本章未记展出记录",
+     "state": "not_found",
+     "scope": "展出本章无据",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "并在1899年实现了首次航行"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记存世状况",
+     "state": "not_found",
+     "scope": "存世本章无据",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "第一艘真正的破冰船“耶尔马克”"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记的是\"第一艘真正的破冰船\"这一型，未记后续改装",
+     "state": "inferred",
+     "basis": "原文以\"第一艘真正的\"限定",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "第一艘真正的破冰船"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其排水量、动力与服役年限",
+     "state": "not_found",
+     "scope": "技术参数本章无据",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "并在1899年实现了首次航行"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "破冰船是俄国最有资格称为\"本土设计\"的交通工具——因为它必须对付只有这里才有的冰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-makarov-ch20",
+   "title": "斯蒂芬·马卡罗夫（Stepan Makarov, 1848—1904）",
+   "description": "海军上将，在帝国海军主持建造第一艘真正的破冰船\"耶尔马克\"，该船1899年首航。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stepan Makarov",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "海军上将斯蒂芬·马卡罗夫（Stepan Makarov, 1848—1904）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1848—1904",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "Stepan Makarov, 1848—1904"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海军上将；破冰船建造主持者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "由海军上将斯蒂芬·马卡罗夫"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "帝国海军",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "在帝国海军建造的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"耶尔马克\"破冰船（1899 年首航）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "第一艘真正的破冰船“耶尔马克”（Yermak）"
+      },
+      {
+       "block": "S0124",
+       "quote": "并在1899年实现了首次航行"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章以其主持建造的船被认定为\"第一艘真正的破冰船\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "第一艘真正的破冰船"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其海军生涯与著述",
+     "state": "not_found",
+     "scope": "生涯与著述本章无据",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "Stepan Makarov, 1848—1904"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的名字与一艘船绑在一起——那艘船重新定义了\"船头\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-advertising-deficit-ch20",
+   "title": "俄国商业广告的起点劣势",
+   "description": "十月革命以前，很多面向俄国人的广告都在海外制作，特别是为海外商品做广告的海报，因此俄国本土的商业美术与排版印刷技术无法同国外水准相比。布尔什维克掌权后很快聚焦于政治宣传，没有针对商品广告业提出类似有效的策略。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商品广告在俄国的技术与人才基础本就薄弱，革命后又无对应政策",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "因此俄国本土的商业美术和排版印刷技术无法同国外的水准相比较"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "革命前广告多在海外制作；革命后只聚焦政治宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "很多面向俄国人的广告都是在海外制作的"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "布尔什维克政权（政策主体）；海外广告制作者（既有供应方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "布尔什维克掌权之后很快便聚焦于政治宣传"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "十月革命以前至革命后初期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "在十月革命以前"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "商业美术；排版印刷；政治宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "俄国本土的商业美术和排版印刷技术"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "政治宣传有完整机构与资源，商品广告没有",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "没有针对商品广告业提出类似有效的策略"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "技术落差与政策空缺叠加，使商品广告只能靠设计师自行探索",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "苏俄设计师们不得不自己探索道路"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "新经济政策时期国营企业不得不雇佣艺术家做广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "它们需要雇佣艺术家为自己的产品做广告"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这一空缺直接导致罗德琴科与马雅科夫斯基的广告实验",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "罗德琴科和马雅科夫斯基在此过程中扮演了重要的角色"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记政权后来是否补上该政策",
+     "state": "not_found",
+     "scope": "后续政策本章无据",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "没有针对商品广告业提出类似有效的策略"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记革命前海外广告的具体数量与承制方",
+     "state": "not_found",
+     "scope": "数量与承制方本章无据",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "很多面向俄国人的广告都是在海外制作的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "政治广告一夜之间有了整套机构，商品广告连排版技术都要从头学。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-state-enterprise-advertising-ch20",
+   "title": "新经济政策下国营企业的广告需求",
+   "description": "新经济政策执行时期，国营销售部门与其他国营企业要与私营企业竞争，因此需要雇佣艺术家为产品做广告。国营企业生产从香烟、巧克力到婴儿奶嘴、啤酒和胶鞋的各种东西；古姆百货公司（GUM）与负责报纸、书籍杂志出版的国营出版社戈斯达特出版社等也会提供促销商品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "竞争压力来自私营企业，迫使国营企业第一次需要广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "由于国营销售部门和其他的国营企业要与私营企业竞争，它们需要雇佣艺术家为自己的产品做广告"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "国营企业雇佣艺术家为自己的产品做广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "它们需要雇佣艺术家为自己的产品做广告"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "国营销售部门；古姆百货（GUM）；戈斯达特出版社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社（Gosizdat）"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "新经济政策执行时期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "在新经济政策执行时期"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "国营销售部门；私营企业；促销",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "国营销售部门和其他的国营企业要与私营企业竞争"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "新经济政策允许私营商业存在，形成竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "要与私营企业竞争"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "广告需求由市场竞争产生，而非由意识形态产生",
+     "state": "inferred",
+     "basis": "由\"要与私营企业竞争\"的因果表述推知",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "它们需要雇佣艺术家为自己的产品做广告"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "香烟、巧克力、婴儿奶嘴、啤酒、胶鞋等国营产品的促销",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "从香烟、巧克力到婴儿奶嘴、啤酒和胶鞋"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "为罗德琴科与马雅科夫斯基的广告代理机构提供了客户群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各国营企业的广告预算",
+     "state": "not_found",
+     "scope": "预算本章无据",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "它们需要雇佣艺术家为自己的产品做广告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "国营企业第一次发现：商店里要有顾客，就得有人画海报。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-advertising-agency-ch20",
+   "title": "马雅可夫斯基与罗德琴科的广告代理机构（1923）",
+   "description": "1923年马雅可夫斯基与罗德琴科一起创办的广告代理机构，为国营销售部门与国营企业效力。两人自称\"广告的建造者\"：马雅可夫斯基负责文案（延续其为罗斯塔海报工作的方式），罗德琴科在几名学生协助下负责设计并描绘海报与其他图表材料。成品中很多作为独特象征摆放在商店橱窗，其他则用平版印刷批量生产。客户包括雷兹诺切斯特、古姆、戈斯达特出版社与莫塞普罗姆。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "本章未给机构正式名称（两人自称\"广告的建造者\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "他们自称“广告的建造者”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1923 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗拉基米尔·马雅可夫斯基；亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构来为国营销售部门和国营企业效力"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "本章未记法律形式（服务于国营部门的合作性机构）",
+     "state": "not_found",
+     "scope": "法律形式本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "来为国营销售部门和国营企业效力"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科（本章未记具体地址）",
+     "state": "inferred",
+     "basis": "客户含莫斯科的古姆与莫塞普罗姆总部",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "很多都作为独特的象征摆放在商店橱窗中"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "海报；图表材料；商标；包装；商店橱窗陈列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "负责设计和描绘海报及其他图表材料"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "马雅可夫斯基（文案）；罗德琴科（设计）及其几名学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "而罗德琴科则在他几名学生的协助下负责设计和描绘海报及其他图表材料"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "部分作为橱窗陈列，部分以平版印刷批量生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "制作出来的海报中很多都作为独特的象征摆放在商店橱窗中，其他的海报则会使用平版印刷批量生产"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "雷兹诺切斯特；古姆；戈斯达特出版社；莫塞普罗姆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "“雷兹诺切斯特”（Rezinotrest）、位于莫斯科的大型百货商场古姆（GUM）、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "马雅可夫斯基；罗德琴科；罗德琴科的学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "马雅科夫斯基像他过去为罗斯塔海报工作那样继续负责文案撰写"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机构的存续年限与营业额",
+     "state": "not_found",
+     "scope": "存续与营业额本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一家由诗人与画家开的广告公司——苏联商业广告的起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-agitation-and-advertising-ch20",
+   "title": "《鼓动与广告》（Agitation and Advertising）宣言",
+   "description": "马雅可夫斯基的宣言，称\"广告是对工业商业性的鼓吹\"，并断言：没有一种行业，特别是那些发展不够稳固的行业，可以不靠广告存活下去；广告是赢得竞争的武器。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Agitation and Advertising",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "book（宣言）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "弗拉基米尔·马雅可夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "他写道：“广告是对工业商业性的鼓吹"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1923 年前后（本章未记发表年）",
+     "state": "not_found",
+     "scope": "发表年本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "苏联（本章未记出版地）",
+     "state": "not_found",
+     "scope": "出版地本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "广告是工业商业性的鼓吹；是行业存活的必要条件；是赢得竞争的武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "没有一种行业，特别是那些发展不够稳固的行业，可以不靠广告存活下去"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "把商业广告等同于政治鼓动的一种形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "马雅科夫斯基深知广告对于苏维埃企业来说是另一种鼓吹宣传政治的方式"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "苏维埃企业与广告从业者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "广告是赢得竞争的武器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该宣言的篇幅与初版信息",
+     "state": "not_found",
+     "scope": "篇幅与初版本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"广告是赢得竞争的武器\"——一句资本世界的口号，被写进了苏联宣言。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-mayakovsky-advertising-doctrine-ch20",
+   "title": "马雅可夫斯基的广告观：商业广告即政治鼓动",
+   "description": "马雅可夫斯基深知广告对苏维埃企业来说是另一种鼓吹宣传政治的方式。他在宣言中把广告界定为\"对工业商业性的鼓吹\"，认为任何行业（尤其发展不够稳固的行业）都不能不靠广告存活，广告是赢得竞争的武器。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商业广告在苏维埃条件下等同于政治鼓动的一种形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "马雅科夫斯基深知广告对于苏维埃企业来说是另一种鼓吹宣传政治的方式"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "广告是对工业商业性的鼓吹，是赢竞争的武器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "广告是对工业商业性的鼓吹"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "弗拉基米尔·马雅可夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "马雅科夫斯基深知广告对于苏维埃企业来说"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "《鼓动与广告》宣言发表之时（1923 年前后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中"
+      },
+      {
+       "block": "S0129",
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "鼓吹；竞争；武器；存活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "广告是赢得竞争的武器"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国营企业需与私营企业竞争，广告成为生存手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "没有一种行业，特别是那些发展不够稳固的行业，可以不靠广告存活下去"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "以政治鼓动的语言与手法来写商业文案，两者在同一套修辞中运作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "另一种鼓吹宣传政治的方式"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "\"只在'莫塞普罗姆'才有\"等口号；糖果包装上的政治叙事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "马雅科夫斯基创作了一句口号，“只在‘莫塞普罗姆’才有”"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这一观念使苏联商业广告带上了宣言式与鼓动性的视觉语言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "这些宣传海报和包装的宣言式视觉和语言风格在苏联商业广告中产生了一种新的鼓动性效 果"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章记这种风格只有一小部分艺术家会追随",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "这是一种只有一小部分艺术家会追随的风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该观念在同行中的接受度",
+     "state": "not_found",
+     "scope": "接受度本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "广告是赢得竞争的武器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把广告词当口号写，把商店橱窗当宣传栏用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-rodchenko-abstract-trademark-ch20",
+   "title": "罗德琴科的抽象商标观",
+   "description": "罗德琴科可能是苏维埃第一个将商标构想为一种抽象图形、而不是镰刀与锤子那样的具象标识的设计师。他为促进苏维埃航天制造业投资的机构\"多波勒特\"（Dobrolet）设计商标。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商标可以是抽象图形，不必是镰刀锤子式的具象标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "罗德琴科可能是苏维埃第一个将商标构想为一种抽象图形而不是镰刀与锤子那样的具象标识的设计师"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以抽象图形承担企业识别，替代政治符号式的具象标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "将商标构想为一种抽象图形"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "罗德琴科可能是苏维埃第一个"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "本章未记具体年份",
+     "state": "not_found",
+     "scope": "起始年份本章无据",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "罗德琴科可能是苏维埃第一个将商标构想为一种抽象图形"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "商标；抽象图形；具象标识",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "商标构想为一种抽象图形而不是镰刀与锤子那样的具象标识"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国营企业需要与私营企业竞争，因而需要可识别的企业形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "他雇用了很多艺术家试图直观地创造出一个识别形象"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "抽象图形的识别效率高于政治符号，因为它不与其他企业共享语义",
+     "state": "inferred",
+     "basis": "由\"而不是\"的对比推知",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "一种抽象图形而不是镰刀与锤子那样的具象标识"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "多波勒特（Dobrolet）商标；莫塞普罗姆商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "还为一家致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet）"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章用\"可能\"限定，未作确证的首创认定",
+     "state": "disputed",
+     "conflict": "\"可能是第一个\"为推测性判断，本章未给出比对依据",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "罗德琴科可能是苏维埃第一个"
+      },
+      {
+       "block": "S0130",
+       "quote": "将商标构想为一种抽象图形而不是镰刀与锤子那样的具象标识的设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记多波勒特商标的具体形态",
+     "state": "not_found",
+     "scope": "形态本章无据",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "还为一家致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一个把商标画成抽象图形的苏联设计师——企业识别由此脱离政治符号。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-mosselprom-ch20",
+   "title": "莫塞普罗姆（Mosselprom）",
+   "description": "大型国营农产品分销机构，是罗德琴科与马雅可夫斯基最大的客户之一。其中央艺术处由现实主义画家康斯坦丁·耶昂领导，负责设计公司所有图形：从描画抱持丰盛产品的农场工人的徽章，到海报、包装、价目表，乃至国营商店中烟草销售人员的彩色罩衫。公司广告虽雅致，但大部分显得传统而平淡。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "莫塞普罗姆（Mosselprom，大型国营农产品分销机构）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "国营（农产品分销机构）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "大型国营农产品分销机构"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科（总部位于市中心，有一栋六层建筑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "“莫塞普罗姆”位于莫斯科中心的总部一栋六层建筑的整整一面墙"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "农产品分销；香烟等商品销售（含广告与包装）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "设计海报、包装和价目表"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "康斯坦丁·耶昂（中央艺术处领导）；罗德琴科与马雅可夫斯基（外部广告设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "康斯坦丁·耶昂（Konstantin Yuon, 1875—1958）是一位领导“莫塞普罗姆”中央艺术处的现实主义画家"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "莫塞普罗姆香烟等（本章未列完整品牌表）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "《“莫塞普罗姆”香烟女孩》（The Cigarette Girl from Mosselprom）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其规模、营业额与存续时间",
+     "state": "not_found",
+     "scope": "规模与营业额本章无据",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "“莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它有自己的中央艺术处、自己的画家、自己的广告语——一个企业版的宣传部。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-yuon-ch20",
+   "title": "康斯坦丁·耶昂（Konstantin Yuon, 1875—1958）",
+   "description": "现实主义画家，领导莫塞普罗姆中央艺术处，负责设计该公司所有图形：从农场工人徽章到海报、包装、价目表，乃至国营商店烟草销售人员的彩色罩衫。他雇用很多艺术家试图直观地创造识别形象，但公司广告大部分显得传统而平淡。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Konstantin Yuon",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "康斯坦丁·耶昂（Konstantin Yuon, 1875—1958）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1958",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "Konstantin Yuon, 1875—1958"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "现实主义画家；企业中央艺术处领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "是一位领导“莫塞普罗姆”中央艺术处的现实主义画家"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫塞普罗姆（中央艺术处）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "领导“莫塞普罗姆”中央艺术处"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "莫塞普罗姆的全部图形：徽章、海报、包装、价目表、售货员罩衫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "他负责设计该公司所有的图形"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "受雇于其艺术处的众多艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "他雇用了很多艺术家试图直观地创造出一个识别形象"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章评其主持的广告\"雅致但大部分传统且平淡无味\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "虽然“莫塞普罗姆”的广告是雅致的，但大部分显得传统且平淡无味"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其绘画作品与训练经历",
+     "state": "not_found",
+     "scope": "绘画与师承本章无据",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "是一位领导“莫塞普罗姆”中央艺术处的现实主义画家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"雅致但平淡\"——一位现实主义画家主持的国营企业视觉，就是这样。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-mosselprom-trademark-ch20",
+   "title": "罗德琴科\"莫塞普罗姆\"商标，1924 年",
+   "description": "罗德琴科设计的莫塞普罗姆商标，1924年，图 20.13。商标中\"莫塞普罗姆\"的建筑上面和下面分别被两个红色箭头和一段曲线环绕，独具特色；并整合了马雅可夫斯基的口号\"只在'莫塞普罗姆'才有\"。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "本章未给原名（图注作\"莫塞普罗姆\"商标）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "图20.13: 亚历山大·罗德琴科，“莫塞普罗姆”商标，1924年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic（企业商标）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "“莫塞普罗姆”商标，1924年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "亚历山大·罗德琴科，“莫塞普罗姆”商标"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "“莫塞普罗姆”商标，1924年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "莫塞普罗姆（Mosselprom）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "“莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记载体与工艺",
+     "state": "not_found",
+     "scope": "载体与工艺本章无据",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "“莫塞普罗姆”商标，1924年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以两个红色箭头与一段曲线环绕建筑图形，并嵌入广告口号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "在商标的图案中“莫塞普罗姆”的建筑上面和下面分别被两个红色的箭头和一段曲线环绕"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "嵌入马雅可夫斯基的口号\"只在'莫塞普罗姆'才有\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这句广告词也被整合进了罗德琴科设计的商标中"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "企业识别与商品标记",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这句广告词也被整合进了罗德琴科设计的商标中"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记原件收藏（版权属 Rodchenko & Stepanova Archive、DACS、RAO）",
+     "state": "not_found",
+     "scope": "收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "© Rodchenko & Stepanova Archive, DACS, RAO, 2014"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只存图 20.13 一件图版，未记尺寸与应用范围",
+     "state": "not_found",
+     "scope": "尺寸与应用本章无据",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "图20.13: 亚历山大·罗德琴科，“莫塞普罗姆”商标，1924年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该商标的使用年限",
+     "state": "not_found",
+     "scope": "使用年限本章无据",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这句广告词也被整合进了罗德琴科设计的商标中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把广告语直接焊进商标——这是把文案变成图形的一次示范。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-mosselprom-slogan-ch20",
+   "title": "\"只在'莫塞普罗姆'才有\"：一句口号的三种载体",
+   "description": "马雅可夫斯基为莫塞普罗姆创作的口号\"只在'莫塞普罗姆'才有\"被用于公司大部分广告：罗德琴科将其用于超图风格的广告，覆盖莫塞普罗姆莫斯科中心总部一栋六层建筑的整面墙，成效显著；口号又被整合进商标；还进入一系列引人眼球的售货亭广告——这些广告展示重复的产品图片，配上马雅可夫斯基设计的粗体文字。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "同一句口号在墙面、商标、售货亭三个尺度上重复，形成识别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这句广告词用在了公司的大部分广告中"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "超图广告覆盖整面六层楼外墙；口号并入商标；口号进入售货亭广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "该广告覆盖了“莫塞普罗姆”位于莫斯科中心的总部一栋六层建筑的整整一面墙"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "弗拉基米尔·马雅可夫斯基（文案）；亚历山大·罗德琴科（设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "马雅科夫斯基创作了一句口号，“只在‘莫塞普罗姆’才有”"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "代理机构成立后（1923—1924 年间）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "马雅科夫斯基和罗德琴科在为“莫塞普罗姆”的设计工作中注入了更为激进的广告感"
+      },
+      {
+       "block": "S0129",
+       "quote": "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构"
+      },
+      {
+       "block": "S0134",
+       "quote": "“莫塞普罗姆”商标，1924年"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "口号；超图；商标；售货亭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "这句广告词也被整合进了罗德琴科设计的商标中"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "莫塞普罗姆原有广告雅致但平淡，故需要更激进的广告感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "注入了更为激进的广告感"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "重复同一句话在多个载体上，比更换创意更能建立记忆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "此广告词取得了显著成效"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "总部整面外墙；商标；售货亭广告（重复产品图片＋粗体文字）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "罗德琴科也把这句广告词整合进了“莫塞普罗姆”一系列引人眼球的售货亭广告中"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "本章以\"显著成效\"评价其效果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "此广告词取得了显著成效"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记销售数据以支持\"显著成效\"的判断",
+     "state": "not_found",
+     "scope": "销售数据本章无据",
+     "evidence": [
+      {
+       "block": "S0132",
+       "quote": "此广告词取得了显著成效"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一句口号上了一栋楼的外墙，又缩进一枚商标，再贴到街边亭子上。",
+   "questions": ""
+  }
+ ]
+}

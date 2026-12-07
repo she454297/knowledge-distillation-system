@@ -1,0 +1,1236 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-lithography-commercial-art-australia-ch14",
+   "title": "平版印刷带来的商业艺术剧变",
+   "description": "19世纪澳大利亚商业艺术随平版印刷术的引进发生剧烈变化；最早的平版印刷始自德国人绰德尔，其企业年产演艺海报、广告卡片、信笺、股票、标签与书籍插图。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "商业艺术随平版印刷引进发生剧烈变化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "在19世纪，澳大利亚的商业艺术随着平版印刷术的引进发生了剧烈的变化"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "各殖民地最早的平版印刷始自查尔斯·绰德尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "在澳大利亚各殖民地，最早的平版印刷始自于查尔斯·绰德尔（Charles Troedel，约1836—1906年）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "绰德尔企业制作演艺海报、商业广告海报、广告卡片、信笺、股票、标签与书籍插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "包括演艺海报和商业广告海报、广告卡片、信笺、股票、商业标签，以及书籍插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术与业务的对应，不记各印品的图像",
+     "state": "inferred",
+     "basis": "来源只作行业概述",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "这个德国人1860年来到墨尔本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-charles-troedel-ch14",
+   "title": "查尔斯·绰德尔",
+   "description": "德国人，1860年到墨尔本，1863年创立绰德尔有限公司（1910年后更名绰德尔和库珀公司），是澳大利亚各殖民地最早的平版印刷业者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Troedel（约1836—1906年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "查尔斯·绰德尔（Charles Troedel，约1836—1906年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平版印刷商；企业创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "他创立了自己的企业，称为绰德尔有限公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "绰德尔有限公司；绰德尔和库珀公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "1910年后更名为绰德尔和库珀公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其企业与迁澳，不记其学徒经历",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "这个德国人1860年来到墨尔本"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-troedel-ltd-ch14",
+   "title": "绰德尔有限公司",
+   "description": "1863年创立于墨尔本的平版印刷企业，1910年后更名绰德尔和库珀公司；年复一年生产演艺海报、商业广告海报、广告卡片、信笺、股票、商业标签与书籍插图。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "绰德尔有限公司（1910年后为绰德尔和库珀公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "他创立了自己的企业，称为绰德尔有限公司，1910年后更名为绰德尔和库珀公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1863年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "1863年，他创立了自己的企业，称为绰德尔有限公司"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "查尔斯·绰德尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "1863年，他创立了自己的企业"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "墨尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "这个德国人1860年来到墨尔本"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "演艺海报；商业广告海报；广告卡片；信笺；股票；商业标签；书籍插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "包括演艺海报和商业广告海报、广告卡片、信笺、股票、商业标签，以及书籍插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其业务门类，不记其客户",
+     "state": "inferred",
+     "basis": "来源只作业务列举",
+     "evidence": [
+      {
+       "block": "S0135",
+       "quote": "年复一年，公司制作出各种各样的平版印刷品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-australian-early-poster-letterpress-ch14",
+   "title": "澳大利亚早期海报的排字方式",
+   "description": "早期海报是正规印刷的墙上公告；印刷商用大型木质标准字体（Egyptian、Fat Face、gothic、Tuscan等）组构，能有多少种字体取决于印刷商库存。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "早期海报以大型木质标准字体组构，字体多寡取决于库存",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "澳大利亚早期的海报是各种正规印刷的墙 上公告"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与英美相似，印刷商组构大型木质标准字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "与英美的情况相似，印刷商会去组构大型的木质标准字体"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "所用字体含Egyptian、Fat Face、gothic、Tuscan及几种较新的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "即Egyptian，Fat Face, gothic，Tuscan以及几种较新的字体"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "国外已出现从排字到平版印刷的转变，因广告客户愿意把文字与插画结合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "而且还有一种从排字到平版印刷的转变，因为广告客户们愿意将文字和插画结合在一起"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记早期海报的排字惯例，不记各印商的作品",
+     "state": "inferred",
+     "basis": "来源只作惯例描述",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "能有多少种字体就看印刷商的库存了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-sydney-poster-exhibition-1897-ch14",
+   "title": "悉尼艺术家协会海报展",
+   "description": "1897年举办，展出海报以说明艺术可走出专业画廊进入商业领域；展品含谢雷、穆夏、哈代与莱恩德克等欧美设计师作品。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "海报展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "悉尼艺术家协会在1897年举办了展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1897年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "悉尼艺术家协会在1897年举办了展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "展出海报，说明艺术可走出画廊进入商业领域，并陈列欧美名家作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "当时展出了一些海报，意在说明艺术可以走出专业画廊，进入商业领域"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展览宗旨与展品来源，不记参展人数",
+     "state": "inferred",
+     "basis": "来源只作展况说明",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "展出的海报中包含一些欧洲和美国的著名设计师的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-melbourne-poster-center-ch14",
+   "title": "墨尔本成为海报艺术中心",
+   "description": "尽管悉尼办了海报展，墨尔本却成为海报艺术中心：一是绰德尔有限公司制作平版广告海报，二是若干艺术家在当地定居并创办艺术海报工作室。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "海报展在悉尼，海报艺术中心却在墨尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "尽管悉尼举办了海报展，但墨尔本却成为海报艺术中心"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "一部分原因在于绰德尔有限公司的活动，该公司制作平版印刷广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "这家公司制作平版印刷广告海报"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "另一部分原因是艺术家在当地定居并创立艺术海报工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "同时也是由于一些艺术家在那里定居，并创立了艺术海报工作室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记中心转移的两个原因，不记各工作室名录",
+     "state": "inferred",
+     "basis": "来源只作因果说明",
+     "evidence": [
+      {
+       "block": "S0137",
+       "quote": "墨尔本却成为海报艺术中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-blamire-young-ch14",
+   "title": "布拉迈尔·杨",
+   "description": "英国人，原赴澳教数学；1893年回英与拜格斯塔夫兄弟共事，习得木刻版画技巧，衍生出带粗重黑色轮廓的图像；1897至1899年任南方自行车代理公司广告部经理。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Blamire Young（1862—1935年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "这个团体的主要人物是英国人布拉迈尔·杨（Blamire Young, 1862—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报设计师；广告部经理；版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "从1897年到1899年，杨担任南方自行车代理公司的广告部经理"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "与拜格斯塔夫兄弟共事，习得木刻版画技巧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "但在1893年回到英国，与拜格斯塔夫兄弟共事"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "栎树茶公司海报；自行车骑行宣传木版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其海报生涯，不记其绘画创作",
+     "state": "inferred",
+     "basis": "来源只作技法说明",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "从而衍生出一种带有粗重的黑色轮廓的图像"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-oaktree-tea-poster-ch14",
+   "title": "栎树茶公司海报",
+   "description": "杨第一幅引起关注的作品：描绘一对上层社会夫妇坐于桌旁，一名穿制服的服务生为他们倒茶；因风格现代而从当时的澳大利亚广告海报中脱颖而出。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "栎树茶公司海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "布拉迈尔·杨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记印制方式",
+     "state": "not_found",
+     "scope": "来源只记画面，未记印制",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "它描绘了一对上层社会的夫妇，坐在桌旁"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以现代风格描绘上层社会饮茶场景，使其从当时海报中脱颖而出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "这幅海报风格现代，这使它从当时的澳大利亚广告海报中脱颖而出"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记栎树茶这一幅，不记其自行车宣传木版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "他第一幅引起关注的作品是为栎树茶公司所作的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记画面与风格，不记其张贴规模",
+     "state": "inferred",
+     "basis": "来源只作画面描述",
+     "evidence": [
+      {
+       "block": "S0138",
+       "quote": "一名穿制服的服务生在给他们倒茶"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-young-poster-studio-ch14",
+   "title": "杨的海报工作室",
+   "description": "1899年成立于墨尔本，昙花一现；成员除杨外还有哈利·韦斯顿、诺尔曼·林赛与其兄莱昂内尔，木版与平版并用地印制海报。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "杨的海报工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "杨于1899年在墨尔本成立的海报工作室昙花一现"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1899年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "杨于1899年在墨尔本成立的海报工作室昙花一现"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "布拉迈尔·杨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "杨于1899年在墨尔本成立的海报工作室昙花一现"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "墨尔本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "杨于1899年在墨尔本成立的海报工作室昙花一现"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "哈利·韦斯顿；诺尔曼·林赛；莱昂内尔·林赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "它包括另外三名艺术家——哈利·韦斯顿（Harry Weston, 1874—1938年）、诺尔曼·林赛（Norman Lindsay, 1879—1969年）以及他的哥哥莱昂内尔（Lionel, 1874—1961年）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木版与平版印刷海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "用木版印了一些海报，以平版印刷印了另一些"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其成员与印法，不记其订单来源",
+     "state": "inferred",
+     "basis": "来源只作成员与业务",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "他们获得了一些订单"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-victoria-police-poster-ch14",
+   "title": "维多利亚警察部队海报《招之即来》",
+   "description": "林赛兄弟为维多利亚警察部队所作的两张海报之一；绘画风格传统，但以平面背景衬托人物组合、以带黑色轮廓的字符显出一些现代气息。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《招之即来》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "其中一张名为“招之即来”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "机构宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "他们的海报中有两张是给维多利亚警察部队做的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "诺尔曼·林赛；莱昂内尔·林赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "设计者都是诺尔曼·林赛和莱昂内尔·林赛"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木版或平版印刷",
+     "state": "inferred",
+     "basis": "来源只记工作室两种印法",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "用木版印了一些海报，以平版印刷印了另一些"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "平涂背景加黑色轮廓字符，在传统画法中引入现代感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "但以平面背景衬托人物组合以及带有黑色轮廓的字符又呈现出一些现代气息"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记《招之即来》这一张，不记同批另一张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "其中一张名为“招之即来”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记画面手法，不记其张贴与效果",
+     "state": "inferred",
+     "basis": "来源只作风格判断",
+     "evidence": [
+      {
+       "block": "S0139",
+       "quote": "它的绘画风格是传统的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-samuel-gill-ch14",
+   "title": "塞缪尔·托马斯·吉尔",
+   "description": "澳大利亚最早且最突出的商业艺术家之一，英国人，1839年赴澳，1852年移居墨尔本后展开商业艺术；受殖民银行委托作纸币设计，并直接在石板上作画。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Samuel Thomas Gill（1818—1880年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "塞缪尔·托马斯·吉尔（Samuel Thomas Gill, 1818—1880年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商业艺术家；石版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "是澳大利亚最早和最为突出的商业艺术家之一"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "澳大拉西亚殖民银行；出版商J.R.克拉克；艾伦和怀斯利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "澳大拉西亚殖民银行委托他做纸币设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "纸币设计；书籍、地图与乐谱插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "用它的素描刻版而成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其商业委托，不记其风景画",
+     "state": "inferred",
+     "basis": "来源只作职业定位",
+     "evidence": [
+      {
+       "block": "S0140",
+       "quote": "实际上，他是一位艺术家，靠商业艺术谋生而已"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-australian-trademark-animals-ch14",
+   "title": "澳大利亚商标中的本土动物",
+   "description": "商标在澳大利亚直到19世纪60至80年代政府立法要求注册后才广泛使用；早期商标流行当地动物与鸟类形象，袋鼠、鸸鹋、琴鸟、笑翠鸟乃至野狗，最终袋鼠与鸸鹋成为国徽。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "早期商标以本土动物与鸟类为形象，袋鼠与鸸鹋终成国徽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "早期的商标中流行当地动物和鸟类的形象"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "商标直到19世纪60至80年代政府立法要求注册后才广泛使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "商标在澳大利亚一直没有广泛使用，直到19世纪60年代至80年代，政府颁布法律，要求注册商标，以防止复制"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "形象含袋鼠、鸸鹋、琴鸟、笑翠鸟乃至野狗，用于自行车、酒、肥皂、食品与镜框",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "如袋鼠、鸸鹋、琴鸟、笑翠鸟甚至是丁狗或野狗"
+      },
+      {
+       "block": "S0141",
+       "quote": "从自行车、红酒和白酒、肥皂直到食品和镜框"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "袋鼠与鸸鹋为各行业通用图标，最终成为澳大利亚国徽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "袋鼠和鸸鹋是早期使用的图标，各种行业都用，最终还成为澳大利亚国徽"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形象类型与制度背景，不记各企业商标",
+     "state": "inferred",
+     "basis": "来源只作类型归纳",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "这些符号标志着各种产品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-billy-tea-trademark-ch14",
+   "title": "比利茶商标",
+   "description": "杰姆斯英格利斯有限公司1888年推出的品牌商标：原为新月围绕宝塔、背景为热带地区，随即被带铺盖与铁壶的流浪袋鼠形象取代，暗指内陆打工者。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "比利茶商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "商品商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "他们所采用的原创商标是一弯新月围绕着一个宝塔的图像"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1888年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "茶叶铁罐上的印刷商标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "贴在用来包装茶叶的铁罐上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以流浪袋鼠与比利壶影射内陆打工者带铺盖往来煮茶的生活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "这种商标立即被带着铺盖和铁壶的流浪袋鼠或袋鼠的形象所取代"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "杰姆斯英格利斯有限公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记比利茶这一商标，不记该公司其他产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "袋鼠还被用作比利茶这种著名产品的商标"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记图像更替与所指，不记其广告投放量",
+     "state": "inferred",
+     "basis": "来源只作图像说明",
+     "evidence": [
+      {
+       "block": "S0141",
+       "quote": "这个场景出现在黑白报纸广告上，后来又有了色彩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "比利茶把\"内陆打工者\"变成可复制的商标符号，是本章商标政治最完整的一例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-aboriginal-imagery-marketing-ch14",
+   "title": "原住民形象被用于营销",
+   "description": "原住民形象出现在与土著文化毫不相干的产品上（成药、出口肉类、茶叶、黄油），漫画式或写实，都强调其\"原始属性\"；土著语言亦被用作品牌名。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "原住民形象被用于与土著文化无关的产品，强调其原始属性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "另外一种影射澳大利亚内陆生活的东西是澳洲原住民，他们的形象出现在与土著文化毫不相干的产品上"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "产品包括成药、出口肉类、茶叶和黄油，形象或漫画或写实",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "这些产品包括成药、出口肉类、茶叶和黄油"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "男子常被画成拉开架势要投掷飞镖或投枪的样子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "他们常常被描绘成拉开架势，要投掷飞去来去的飞镖或投枪的样子"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "土著语言被用作品牌名，如招呼语\"Coo-ee\"成为香烟、番茄酱与可乐的品牌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "如，“Coo-ee”原本是用来跟人打招呼的话语，却被用作香烟、番茄酱和可乐的品牌名称"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形象与命名的挪用，不记其后的广告监管",
+     "state": "inferred",
+     "basis": "来源只作图像分析",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "但都会强调常常被称为奥布的澳洲原住民的原始属性"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一节与第 13 章美国商标中的种族表征完全同构，说明\"以族群形象做品牌\"是19世纪殖民商业的通用手法。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-oceania-window-ch14",
+   "title": "悉尼市政厅的\"澳洲\"彩色玻璃窗",
+   "description": "吕西安·亨利1888年设计，以被称为\"澳洲\"（Oceania）的女子形象出现；在缺乏约翰牛或山姆大叔式民族形象的殖民地，这是少数可作广告用的拟人形象。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "\"澳洲\"（Oceania）彩色玻璃窗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "她出现在吕西安·亨利（Lucien Henry）在1888年设计的悉尼市政厅的彩色玻璃窗上"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "彩色玻璃窗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "悉尼市政厅的彩色玻璃窗"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "吕西安·亨利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "她出现在吕西安·亨利（Lucien Henry）在1888年设计的悉尼市政厅的彩色玻璃窗上"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1888年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "在1888年设计的悉尼市政厅的彩色玻璃窗上"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "彩色玻璃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "悉尼市政厅的彩色玻璃窗"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以女性拟人形象充当可广告化的民族象征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "没有英国的约翰牛和美国的山姆大叔，缺少那种可以被 用于广告的带有历史感的民族主义形象"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记这一扇窗的拟人形象，不记市政厅其他装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "那就是被称为“澳洲”（Oceania）的女子形象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形象与作者，不记其制作工坊",
+     "state": "inferred",
+     "basis": "来源只作图像交代",
+     "evidence": [
+      {
+       "block": "S0145",
+       "quote": "那就是被称为“澳洲”（Oceania）的女子形象"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

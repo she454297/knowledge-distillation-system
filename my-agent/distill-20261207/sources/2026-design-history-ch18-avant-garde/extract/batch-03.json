@@ -1,0 +1,2381 @@
+{
+ "doc_id": "2026-design-history-ch18-avant-garde",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-futurist-manifesto-1909-ch18",
+   "title": "未来主义宣言发表（1909 年 2 月，《费加罗报》）",
+   "description": "马里内蒂 1909 年 2 月在法国《费加罗报》发表未来主义运动宣言。他清楚此举比在故乡意大利做同样的事能获得更广泛的受众与更多宣传，并有意把未来主义定位于法国先锋派传统之中，从文学象征主义扩展到绘画立体主义。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "宣言发表（媒体事件）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1909 年 2 月（单日发表）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1909年2月，菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎（《费加罗报》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "马里内蒂择巴黎发表，意在把未来主义嵌入法国先锋派传统，由象征主义扩及立体主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "他清楚这将比在他的家乡意大利尝试类似的事情获得更广泛的受众和更多的宣传度"
+      },
+      {
+       "block": "S0079",
+       "quote": "并从文学中的象征主义扩展内涵到绘画中的立体主义"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "宣言以速度、战争、暴力为新世界价值，挑战对美的传统观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "同时宣布新世界是速度、战争和暴力的世界"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记宣言全文条款与署名人数",
+     "state": "not_found",
+     "scope": "全文条款与署名本章无据",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "发表了未来主义运动（Futurist movement）宣言"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言不是在罗马发布的，而是在巴黎——先锋派的\"国籍\"从一开始就是策略问题。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-marinetti-ch18",
+   "title": "菲利波·托马索·马里内蒂",
+   "description": "1876—1944 年，意大利诗人、未来主义发起人。1905 年创刊《诗歌号》（米兰，出至 1909 年）；1909 年 2 月在《费加罗报》发表未来主义宣言；1912 年《未来主义文学的技术宣言》主张破坏语法、废除副词形容词；1913 年提出\"自由之词\"与\"同时性\"；1919 年出版《未来主义自由之言》诗集；后加入法西斯党，试图使未来主义成为公开政治运动。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Filippo Tommaso Marinetti, 1876—1944 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1944 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；刊物创办者；运动组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "作为一位诗人，马里内蒂认为诗歌是未来作战的主要武器"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《诗歌号》（1905 年创刊）；《Zang Tumb Tumb》；《未来主义自由之言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在1905年他创立了一个文学杂志《诗歌号》（Poesia）"
+      },
+      {
+       "block": "S0172",
+       "quote": "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《未来主义文学的技术宣言》（1912）；《语法的破坏——没有字符串的想象——自由之词》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在他写于1912年的《未来主义文学的技术宣言》（Technical Manifesto of Futurist Literature）中"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "第二阶段加入法西斯党派，使未来主义政治化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派，试图使未来主义成为一个更公开的政治运动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出生地与早期教育",
+     "state": "inferred",
+     "basis": "出生地与教育本章未记",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "马里内蒂年轻时曾住在巴黎"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把运动当作产品来运营：刊物、宣言、巡演、文具、明信片，全套齐备。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-poesia-ch18",
+   "title": "《诗歌号》（Poesia，1905—1909，米兰）",
+   "description": "马里内蒂 1905 年创立的文学杂志，在米兰出版至 1909 年；其封面插图由意大利艺术家与插画家阿尔贝托·马提尼所作，描绘裸体女人在山顶以弓和箭杀死多头乳房的怪物，象征马里内蒂的新诗学。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Poesia（《诗歌号》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在1905年他创立了一个文学杂志《诗歌号》（Poesia）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他创立了一个文学杂志《诗歌号》（Poesia）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "菲利波·托马索·马里内蒂（创办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在1905年他创立了一个文学杂志《诗歌号》（Poesia）"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "米兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "并且一直在米兰出版至1909年"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1905 年创刊，出至 1909 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在1905年他创立了一个文学杂志《诗歌号》（Poesia）"
+      },
+      {
+       "block": "S0080",
+       "quote": "并且一直在米兰出版至1909年"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面由阿尔贝托·马提尼作，图像含裸体女人、弓与箭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "自由诗与象征主义诗学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "为了促进一种新的自由诗或称为“自由诗体”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与发行量",
+     "state": "not_found",
+     "scope": "期数与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "并且一直在米兰出版至1909年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份杂志办了四年，最后长出一场运动——这是 20 世纪先锋派的典型孵化方式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-poesia-cover-martini-ch18",
+   "title": "《诗歌号》第 4 期封面（马提尼，1905）",
+   "description": "阿尔贝托·马提尼为《诗歌号》所作封面插图，描绘一个裸体女人在山顶上，象征马里内蒂的创新诗学；她刚用弓和箭杀死一个有很多乳房的怪物，图像延续象征主义艺术家的风格。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "杂志封面插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "图 18.10：阿尔贝托·马提尼，诗歌号，第 4 期，封面，1905 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔贝托·马提尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1905 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "诗歌号，第 4 期，封面，1905 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷封面（本章未记印刷方式）",
+     "state": "inferred",
+     "basis": "印刷方式本章未记",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "封面，1905 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以裸女杀怪象征新诗学，延续象征主义图像传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这重回了象征主义艺术家作品的风格，它描绘了一个裸体女人在山顶上，象征着马里内蒂的创新诗学"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记第 4 期封面，未记其他期封面",
+     "state": "not_found",
+     "scope": "其他期封面本章无据",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "第 4 期，封面，1905 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该图的尺寸与原件藏地",
+     "state": "not_found",
+     "scope": "尺寸与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "阿尔贝托·马提尼，诗歌号"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "用象征主义的画法宣告反象征主义的诗学——先锋派常常借旧语法说新话。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-futurism-speed-war-ch18",
+   "title": "未来主义纲领：速度、战争与暴力",
+   "description": "马里内蒂在《费加罗报》的宣言继续其反对过去的斗争，同时宣布新世界是速度、战争与暴力的世界；宣言富含侵略性隐喻，并挑战对美的传统观念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以速度、战争与暴力为新世界的价值核心，以否定过去为方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "同时宣布新世界是速度、战争和暴力的世界"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "马里内蒂发表在《费加罗报》的未来主义宣言"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "宣言以侵略性隐喻挑战对美的传统观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "宣言富含侵略性的隐喻以及挑战了对于美的传统观念"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "继续其反对过去的斗争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "继续了他反对过去的斗争"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章把该纲领与其后加入法西斯党的政治转向并列记述",
+     "state": "inferred",
+     "basis": "本章并列记述，未作因果断言",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记宣言十一条款的具体措辞",
+     "state": "not_found",
+     "scope": "具体条款措辞本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "同时宣布新世界是速度、战争和暴力的世界"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把战争写进美学纲领，是 20 世纪最需要被如实记录的判断失误。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-futurist-typography-ch18",
+   "title": "\"自由之词\"（parole in libertà）与破坏语法",
+   "description": "马里内蒂 1912 年《未来主义文学的技术宣言》主张破坏语法、独用不定式、废除副词与形容词，以标点与数学符号传达运动；1913 年进一步提出\"自由之词\"，并在排版上混用字体字号、以字母重复扩展声音、把词间空白纳入页面整体模式。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "语法与排版的常规都是障碍，须以字体、字号与空白直接传达运动感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "马里内蒂呼吁破坏语法，独家采用不定式，废除副词和形容词，用标点符号和惯例的数学符号来传达运动"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1912 年《未来主义文学的技术宣言》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在他写于1912年的《未来主义文学的技术宣言》（Technical Manifesto of Futurist Literature）中"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "混用字体字号；以单字母重复扩展词的声音；把词间空白纳入页面模式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "他混合字体和字号，通过单个字母的不断重复扩展词汇的声音"
+      },
+      {
+       "block": "S0172",
+       "quote": "并将单词之间的空格纳入页面的整体模式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "“同时性”概念源自立体派与俄耳甫斯派，用以指多种感觉同时被体验的状态",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "“同时性”源自于立体派和俄尔甫斯流派"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "与马拉美相反：马拉美在寂静空间中嵌入文本，马里内蒂要造出充满噪音的文本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "而马拉美是在寂静的空间嵌入文本，但是，马里内蒂所做的恰恰相反，从而产生一个充满了噪音的文本"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其排字工人与印刷所",
+     "state": "not_found",
+     "scope": "排字与印刷所本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "展示他的新排版技术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "马拉美让页面安静，马里内蒂让页面吵闹——同一套\"版面即语言\"的前提，两种政治。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-zang-tumb-tumb-ch18",
+   "title": "《Zang Tumb Tumb》（1912 年起，1914 年出版）",
+   "description": "马里内蒂展示新排版技术的著作，讲述巴尔干战争期间保加利亚人围攻土耳其阿德里亚诺波利斯；他混合字体与字号，以单字母重复扩展词的声音，同尺寸字母组词，用粗体引入单词，把词间空白纳入页面整体模式，并加入捕获的土耳其气球等图像成分。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "排版实验书籍（文字与图像混合）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "始于 1912 年，1914 年出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "这始于1912年，但直到1914年才最终发布（图18.12）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷页面（本章未记开本与印数）",
+     "state": "inferred",
+     "basis": "开本与印数本章未记",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "这本书讲述了一个故事，内容是巴尔干战争期间保加利亚人围攻土耳其阿德里亚诺波利斯"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以字体混排与字母重复把战斗的激烈与愤怒译成版面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "他寻求在设计印刷文本中传达战斗的激烈和愤怒"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "以版面传达围攻阿德里亚诺波利斯的战斗激烈与愤怒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "这本书讲述了一个故事，内容是巴尔干战争期间保加利亚人围攻土耳其阿德里亚诺波利斯"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记 1914 年版，未记初版印数与存世",
+     "state": "not_found",
+     "scope": "印数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "但直到1914年才最终发布（图18.12）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与战地报道的关系细节",
+     "state": "inferred",
+     "basis": "报道与写作的先后本章未详",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "马里内蒂已经在战场上作为一名战地记者工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把\"战争报道\"排成了噪音——文字第一次被当作声音的材料来使用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-marinetti-evening-bed-ch18",
+   "title": "《在晚上，躺在床上，她阅读着来自前方她的炮兵的信》（1919）",
+   "description": "马里内蒂 1919 年的\"自由之词\"作品：诗中一个裸体女人拱着臀部躺在床上，以刺耳的词汇描述现实生活并强调她身上的冲突；他把此前的排版页面彻底打碎，代之以融合语言、声音、标志与混乱形状的视觉构成，比印刷页面更接近立体派拼贴。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自由之词版面作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "在 1919 年题为 “在晚上，躺在床上，她阅读着来自前方她的炮兵的信”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "他扩展了他创作“嘈杂”文本的渴望"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "在 1919 年题为 “在晚上，躺在床上，她阅读着来自前方她的炮兵的信”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷页面（本章未记印刷方式）",
+     "state": "inferred",
+     "basis": "印刷方式本章未记",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "马里内蒂彻底打碎 了之前的排版页面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以语言、声音、标志与混乱形状合成视觉构成，逼近立体派拼贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "取而代之的是创建了一种视觉构成，融合了语言、声音、富有表现力的标志和混乱的形状"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "把前线的嘈杂与身体经验排成同一视觉构成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "马里内蒂色情地描绘了一个裸体女人拱着臀部躺在床上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记其收录集与印数",
+     "state": "not_found",
+     "scope": "收录集与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "这成为一种新形式的排版形式，比打印页面更接近立体派拼贴（图 18.13）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该作品的接受与争议",
+     "state": "inferred",
+     "basis": "接受与争议本章未记",
+     "evidence": [
+      {
+       "block": "S0173",
+       "quote": "也强调了她身上的冲突"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "情色与炮火共用一套排版语法——未来主义把身体也当成了战场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-les-mots-en-liberte-ch18",
+   "title": "《未来主义自由之言》（1919）",
+   "description": "马里内蒂 1919 年出版的\"自由之词\"视觉诗诗集；至此他展示了一个普遍的未来主义理论，也表明其与传统的印刷内容相距多远。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Les mots en liberté futuristes（Words in Futurist Liberty）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "一本名为《未来主义自由之言》（Les mots en liberté futuristes）（Words in Futurist Liberty）视觉诗诗集"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "视觉诗集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "一本名为《未来主义自由之言》（Les mots en liberté futuristes）（Words in Futurist Liberty）视觉诗诗集"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "当他已经出版了一本名为《未来主义自由之言》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "截至1919年，当他已经出版了一本名为《未来主义自由之言》（Les mots en liberté futuristes）（Words in Futurist Liberty）视觉诗诗集后"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "自由之词视觉诗，并附普遍的未来主义理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "马里内蒂展示了一个普遍的未来主义理论，也表明了它距离传统的印刷内容有多远"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版者、印数与开本",
+     "state": "not_found",
+     "scope": "出版者、印数与开本本章无据",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "视觉诗诗集后"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把散见的版面实验收成一本书，运动才具备可复制的\"理论形态\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-lacerba-ch18",
+   "title": "《拉谢巴》（Lacerba，1913—1915，佛罗伦萨）",
+   "description": "乔凡尼·帕皮尼与阿尔登格·索菲奇 1913 年初创办的文化与政治报纸，出版持续到 1915 年；创刊一段时间后开始刊发马里内蒂的未来主义宣言，并在卷首提供未来主义者的自由诗（坎吉洛、布吉、索菲奇等）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Lacerba（《拉谢巴》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "开创了一份文化和政治报纸《拉谢巴》（Lacerba）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文化与政治报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "开创了一份文化和政治报纸《拉谢巴》（Lacerba）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "乔凡尼·帕皮尼；阿尔登格·索菲奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）和阿尔登格·索菲奇"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "佛罗伦萨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "这份佛罗伦萨的报纸表示欢迎马里内蒂和其他未来主义者的宣言和无文字照片"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1913 年初创刊，出至 1915 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1913年初，乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）和阿尔登格·索菲奇"
+      },
+      {
+       "block": "S0181",
+       "quote": "此报纸的出版一直持续到1915年（图18.14）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "未来主义宣言；自由诗；自由词图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "《拉谢巴》开始刊发马里内蒂的未来主义宣言并在卷首提供一个来自未来主义者的自由诗"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "欢迎马里内蒂与其他未来主义者的宣言与无文字照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "这份佛罗伦萨的报纸表示欢迎马里内蒂和其他未来主义者的宣言和无文字照片"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与政治路线变化",
+     "state": "not_found",
+     "scope": "期数与路线变化本章无据",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "此报纸的出版一直持续到1915年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "佛罗伦萨的一份报纸，成了意大利未来主义排版的试验场与输出口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-papini-ch18",
+   "title": "乔凡尼·帕皮尼",
+   "description": "1881—1956 年，意大利作家，《拉谢巴》创办人之一（1913 年初，与索菲奇）；该报创刊后开始刊发马里内蒂的未来主义宣言。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giovanni Papini, 1881—1956 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1956 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "作家；报纸创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "开创了一份文化和政治报纸《拉谢巴》（Lacerba）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《拉谢巴》（1913 年创刊，与索菲奇）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1913年初，乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）和阿尔登格·索菲奇"
+      },
+      {
+       "block": "S0181",
+       "quote": "开创了一份文化和政治报纸《拉谢巴》（Lacerba）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "阿尔登格·索菲奇（共同创办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）和阿尔登格·索菲奇"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作与后期立场",
+     "state": "not_found",
+     "scope": "著作与后期立场本章无据",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "开创了一份文化和政治报纸《拉谢巴》（Lacerba）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的名字与一份报纸绑在一起——在先锋派里，办刊就是代表作。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-soffici-ch18",
+   "title": "阿尔登格·索菲奇",
+   "description": "1879—1964 年，意大利艺术家与作家，《拉谢巴》创办人之一；为《拉谢巴》页面创作词语组合，风格近似马里内蒂但更克制；1915 年在《BIF & ZF + 18：同时性与抒情化学》中转载其视觉诗《在车站的自助餐》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ardengo Soffici, 1879—1964 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "Soffici, 1879—1964年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1879—1964 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "Soffici, 1879—1964年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；作家；报纸创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "开创了一份文化和政治报纸《拉谢巴》（Lacerba）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《在车站的自助餐》（视觉诗）；《BIF & ZF + 18：同时性与抒情化学》（1915）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟，及报纸的一部分"
+      },
+      {
+       "block": "S0186",
+       "quote": "在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》（BIF &ZF + 18: Simultaneità e Chimismi Lirici）中"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "乔凡尼·帕皮尼（共同创办《拉谢巴》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "乔凡尼·帕皮尼（Giovanni Papini, 1881—1956年）和阿尔登格·索菲奇"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其词语组合较马里内蒂更为克制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "索菲奇为《拉谢巴》页面创作的词语组合，有点类似于马里内蒂的，尽管他的创作更为克制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与立体主义的直接往来",
+     "state": "inferred",
+     "basis": "往来细节本章未记",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "他分享了马里内蒂和阿波利奈尔的创作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他分享了两个人的方法，却都做得更克制——这提示\"影响\"不等于\"复制\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-soffici-al-buffet-ch18",
+   "title": "《在车站的自助餐》（拉谢巴，1914）",
+   "description": "索菲奇的视觉诗：以静物构图呈现一杯咖啡、茶托上燃烧的香烟与一部分报纸，\"黎明\"的消息以多种字体印刷；对角线自画面顶部延伸至咖啡杯，兼作桌面线。其形式与立体派拼贴最接近，区别在于文本由自己排版而非粘贴报纸。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "视觉诗（无文字照片／词语组合）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "图 18.16：阿尔登格·索菲奇，在车站的自助餐，拉谢巴，1914 年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔登格·索菲奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟，及报纸的一部分"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1914 年（《拉谢巴》刊出）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "在车站的自助餐，拉谢巴，1914 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷页面（铅字排版，本章未记印刷方式）",
+     "state": "inferred",
+     "basis": "印刷方式本章未记",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "“黎明”的消息由多种字体印刷（图18.16）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以自排文本取代粘贴报纸，达成与拼贴最接近的效果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "主要的区别在 于，他由自己的排版文本组成而不是依靠粘贴报纸"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记《拉谢巴》1914 年刊出的一件，另知其 1915 年著作转载",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "在车站的自助餐，拉谢巴，1914 年"
+      },
+      {
+       "block": "S0186",
+       "quote": "连同其他排版形式的诗一起，转载了“在车站的自助餐”"
+      },
+      {
+       "block": "S0186",
+       "quote": "在他1915年出版的著作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该页尺寸与原件藏地",
+     "state": "not_found",
+     "scope": "尺寸与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "拉谢巴，1914 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"用排字代替剪贴\"——这句话把未来主义与立体主义的分野说清了。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-cangiullo-ch18",
+   "title": "弗朗切斯科·坎吉洛",
+   "description": "1884—1976 年，意大利未来主义诗人与\"自由词图像\"（tavole parolibere）作者；其作品从自由话语的文本转向无文字的照片式构图，如 1915 年《合唱女郎》以字母组合成跳舞人物轮廓并置于运动形态；1919 年出版《咖啡协奏曲：惊喜字母表》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francesco Cangiullo, 1884—1976 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "弗朗切斯科·坎吉洛（FrancescoCangiullo, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1976 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "弗朗切斯科·坎吉洛（FrancescoCangiullo, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；自由词图像作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "坎吉洛以他的“avole parolibere”或“自由词图像”（freeword pictures）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《合唱女郎》（1915）；《咖啡协奏曲：惊喜字母表》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "在“合唱女郎”（Chorus Girls）中，一组1915年的无文字照片，坎吉洛用字母组合成跳舞的人物轮廓"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "《拉谢巴》作者群",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "《拉谢巴》开始刊发马里内蒂的未来主义宣言并在卷首提供一个来自未来主义者的自由诗"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "以字母组合成人物轮廓，使文字本身成为图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "坎吉洛用字母组合成跳舞的人物轮廓，然后把他们放置成运动的形态"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其戏剧与晚年创作",
+     "state": "not_found",
+     "scope": "戏剧与晚年创作本章无据",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "弗朗切斯科·坎吉洛（FrancescoCangiullo, 1884—1976年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "字母一旦被当作形状，\"读\"就让位于\"看\"——这是字体设计的观念转折。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-cangiullo-chorus-girls-ch18",
+   "title": "《合唱女郎》（1915）",
+   "description": "坎吉洛 1915 年的\"无文字照片\"（tavola parolibera）：以字母组合成跳舞人物的轮廓，并把它们排成运动的形态，全图不含可读语句。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "自由词图像（无文字照片）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "一组1915年的无文字照片"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗朗切斯科·坎吉洛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "坎吉洛用字母组合成跳舞的人物轮廓"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1915 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "在“合唱女郎”（Chorus Girls）中，一组1915年的无文字照片"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷页面（铅字排版，本章未记印刷方式）",
+     "state": "inferred",
+     "basis": "印刷方式本章未记",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "坎吉洛用字母组合成跳舞的人物轮廓"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以字母形体代替线条，把舞蹈动作编码为字形排列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "然后把他们放置成运动的形态"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此一件，未记尺寸与藏地",
+     "state": "not_found",
+     "scope": "尺寸与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "“合唱女郎”（Chorus Girls）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该图是否单独印行",
+     "state": "inferred",
+     "basis": "是否单张印行本章未记",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "一组1915年的无文字照片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "没有句子的版面依然在叙事——它叙的是动作。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-balla-ch18",
+   "title": "贾科莫·巴拉",
+   "description": "1895—1911 年（原文如此），意大利未来主义画家，被马里内蒂招募；1912 年作《运动的皮带》；后专注服装与装饰艺术，主张用\"有力的肌肉颜色\"材料与动态、不对称线条，并绘未来主义家具图纸、实做若干木制部分。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giacomo Balla, 1895—1911 年（原文记年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "贾科莫·巴拉（Giacomo Balla, 1895—1911年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "原文记 1895—1911 年，与其 1912 年创作活动不相容，当为笔误",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "贾科莫·巴拉（Giacomo Balla, 1895—1911年）"
+      },
+      {
+       "block": "S0161",
+       "quote": "巴拉在1912创作的《运动的皮带》（Leash in Motion）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；服装与家具设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "巴拉随后专注于服装和装饰艺术"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《运动的皮带》（1912）；未来主义家具图纸与木制实物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "巴拉在1912创作的《运动的皮带》（Leash in Motion）"
+      },
+      {
+       "block": "S0162",
+       "quote": "他绘制了许多未来主义家具图纸，并真正创造了几个木制部分"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "马里内蒂（招募者）；未来主义艺术家群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "他招募了一群意大利艺术家"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "主张服装用\"有力的肌肉颜色\"材料与动态、不对称线条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他敦促使用“有力的肌肉颜色”（forceful MUSCULAR colors）的材料，并且削减结合动态和不对称的线条"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其家具的存世情况",
+     "state": "inferred",
+     "basis": "存世情况本章未记",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "并真正创造了几个木制部分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "未来主义从画布走到衣服与家具，说明它真正的目标是\"生活环境\"而非画面。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-futurist-fashion-furniture-ch18",
+   "title": "未来主义服装与家具：以\"变\"刺激生产",
+   "description": "巴拉在几篇未来主义服装宣言中主张使用\"有力的肌肉颜色\"材料，削减并结合动态与不对称的线条；其家具设计同样由动态形状、激进图案与强烈颜色构成，离开所有历史风格与\"自由风格\"（意大利版新艺术）。他相信风格应经常改变，以刺激工业生产并产生新奇感。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "风格的频繁更替本身即是生产机制：新奇感被当作设计目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "巴拉的一个关于时尚的信念是风格应该经常改变，以刺激工业生产和产生一种新奇的感觉"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "贾科莫·巴拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "巴拉随后专注于服装和装饰艺术"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "服装用\"有力的肌肉颜色\"材料与动态、不对称线条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他敦促使用“有力的肌肉颜色”（forceful MUSCULAR colors）的材料"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "未来主义服装；家具图纸与木制实物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "巴拉的家具设计也是由动态形状、激进的模式和强烈的颜色构成"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与传统历史风格及\"自由风格\"（意大利版新艺术）决裂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "离开了所有历史风格以及自由风格，这是意大利版的新艺术"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "\"形式不断变化\"的观念亦见于圣埃利亚的建筑构想",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "形式不断变化的想法也是安东尼奥·圣埃利亚（Antonio Sant' Elia, 1888—1916年）有远见架构的核心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其服装是否投产",
+     "state": "inferred",
+     "basis": "是否投产本章未记",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他敦促使用“有力的肌肉颜色”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把\"过时\"设计进产品，是未来主义对 20 世纪消费设计最长久的影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-sant-elia-ch18",
+   "title": "安东尼奥·圣埃利亚",
+   "description": "1888—1916 年，意大利建筑师，由马里内蒂带入未来主义领域；在经马里内蒂大量剪辑的《未来派建筑的宣言》中呼吁建筑应源自最先进的技术与科学，设想每代人都颠覆其城市，城市以发电站、外露运行的电梯等工业结构为特征，并适应汽车与飞机；其愿景由奇通补充，死后由马奇短暂延续。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Antonio Sant' Elia, 1888—1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "安东尼奥·圣埃利亚（Antonio Sant' Elia, 1888—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1916 年（一战期间去世）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "安东尼奥·圣埃利亚（Antonio Sant' Elia, 1888—1916年）"
+      },
+      {
+       "block": "S0163",
+       "quote": "他死后（死于一战期间）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；未来主义城市构想者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "他是由马里内蒂带入未来主义领域的人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《未来派建筑的宣言》；未来主义城市图纸（图 18.11）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "图 18.11：安东尼奥·圣埃利亚，飞机和带有电梯的火车站，约 1914 年"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "马里内蒂（编辑其宣言）；奇通（图纸补充者）；马奇（死后延续）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "圣埃利亚的城市愿景被马里奥·奇通（Mario Chiattone, 1891—1957年）的图纸补充"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《未来派建筑的宣言》（经马里内蒂大量剪辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建成作品",
+     "state": "not_found",
+     "scope": "建成作品本章无据",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "他设想了每一代人都会颠覆其城市的建筑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"每代人颠覆自己的城市\"——这句话让圣埃利亚成为此后所有\"未建成建筑\"的原型。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-futurist-architecture-ch18",
+   "title": "未来主义建筑：以技术与交通重写城市",
+   "description": "圣埃利亚在《未来派建筑的宣言》中主张建筑应源自最先进的技术与科学；设想每代人都颠覆其城市的建筑，城市以发电站等工业结构与外露运行的办公楼电梯为特征，并须适应汽车与飞机等最新交通工具。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "建筑的形式依据是技术与交通，而非历史样式；城市须被每代人重写",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "安东尼奥·圣埃利亚呼吁建筑是源自最先进的技术和科学的"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "安东尼奥·圣埃利亚（宣言）；马里内蒂（剪辑与推广）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "城市以发电站与电梯等工业结构为特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "他设想的城市景象具有特色突出的工业结构，例如发电站和强调在外面运行的办公楼电梯"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "飞机与带电梯的火车站（约 1914，图 18.11）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "图 18.11：安东尼奥·圣埃利亚，飞机和带有电梯的火车站，约 1914 年"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "须适应汽车与飞机等最新交通工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "此外，还应该适应最先进的交通工具——汽车和飞机（图18.11）"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "宣言经马里内蒂大量剪辑，作者原意与刊行文本需分开看",
+     "state": "inferred",
+     "basis": "原文点明\"大量剪辑\"，未比较两稿",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记宣言的发表场合与年份",
+     "state": "not_found",
+     "scope": "发表场合与年份本章无据",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这份纲领的重要性不在建成，而在它把\"技术\"正式立为建筑的合法性来源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-sant-elia-station-ch18",
+   "title": "飞机和带有电梯的火车站（约 1914）",
+   "description": "圣埃利亚的未来主义建筑图纸（图 18.11），约作于 1914 年；图中以工业结构与大跨度交通设施组织空间，回应汽车与飞机等新交通工具，并设外露运行的电梯。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "建筑图纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "图 18.11：安东尼奥·圣埃利亚，飞机和带有电梯的火车站，约 1914 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "安东尼奥·圣埃利亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "安东尼奥·圣埃利亚，飞机和带有电梯的火车站"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "约 1914 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "约 1914 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "绘图（本章未记纸笔与尺寸）",
+     "state": "inferred",
+     "basis": "纸笔与尺寸本章未记",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "飞机和带有电梯的火车站"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以电梯与交通设施外露为形式母题，回应新交通工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "例如发电站和强调在外面运行的办公楼电梯"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记此图，未记其系列张数与藏地",
+     "state": "not_found",
+     "scope": "系列张数与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "图 18.11"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该图是否展出",
+     "state": "inferred",
+     "basis": "是否展出本章未记",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "约 1914 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "未建成的图之所以重要，是因为它给后世建筑设定了\"必须像机器\"的想象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-futurist-letterhead-ch18",
+   "title": "未来主义文具与明信片（马里内蒂设计）",
+   "description": "马里内蒂为建立未来主义的视觉识别而设计的文具与明信片，用于通信与宣布事件；设计历经数版，最终采用基于薄邱尼抽象雕塑\"拳头\"的动态版本，图形为一只正伸向前方的紧握拳头。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "文具与明信片（机构识别设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "为了给未来主义者建立视觉识别，马里内蒂设计了文具和明信片"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "菲利波·托马索·马里内蒂；薄邱尼（雕塑\"拳头\"作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "最终采用了一个基于薄邱尼抽象雕塑“拳头”（The Fist）的动态版本"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记具体年份（在一战前）",
+     "state": "not_found",
+     "scope": "具体年份本章无据",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "他的文具设计历经几个不同的版本"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸张与油墨（本章未记工艺）",
+     "state": "inferred",
+     "basis": "印刷工艺本章未记",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "马里内蒂设计了文具和明信片"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以一个可复制的动态符号统一通信与事件宣告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "他修改后的图形是一只正伸向前方的紧握的拳头"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "历经数版，末版取\"拳头\"母题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "他的文具设计历经几个不同的版本"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记各版存世与使用范围",
+     "state": "not_found",
+     "scope": "存世与使用范围本章无据",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "用于通信和宣布事件"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与 commercial 客户的关系",
+     "state": "inferred",
+     "basis": "商业客户本章未记",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "为了给未来主义者建立视觉识别"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是最早的一批\"运动识别系统\"：不是给公司，而是给一场运动做 VI。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-boccioni-ch18",
+   "title": "翁贝托·薄邱尼",
+   "description": "1882—1916 年，意大利未来主义画家与雕塑家，被马里内蒂招募；作抽象雕塑《拳头》（The Fist），其动态图形被马里内蒂用作未来主义文具的最终母题。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Umberto Boccioni, 1882—1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "翁贝托·薄邱尼（Umberto Boccioni, 1882—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "翁贝托·薄邱尼（Umberto Boccioni, 1882—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；雕塑家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "并鼓励他们创作油画、雕塑、音乐，以表达速度的感觉"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "抽象雕塑《拳头》（The Fist）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "最终采用了一个基于薄邱尼抽象雕塑“拳头”（The Fist）的动态版本"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "菲利波·托马索·马里内蒂（招募者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "他招募了一群意大利艺术家，包括翁贝托·薄邱尼"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其绘画作品与阵亡经过",
+     "state": "not_found",
+     "scope": "绘画作品与阵亡经过本章无据",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "翁贝托·薄邱尼（Umberto Boccioni, 1882—1916年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一件雕塑变成一个标志，标志又变成一整套文具——形式在这里完成了它的传播链。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-futurism-fascism-ch18",
+   "title": "未来主义第二阶段的法西斯化",
+   "description": "未来主义最激进阶段的结论出现在 1918 年一战结束后：马里内蒂当时是意大利参战战士，此前并未把未来主义与特定政治活动绑定；在\"未来主义的第二阶段\"，他加入法西斯党派，试图使未来主义成为更公开的政治运动。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "先锋派运动在战后主动并入政党政治，以换取公共性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派，试图使未来主义成为一个更公开的政治运动"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "菲利波·托马索·马里内蒂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "马里内蒂加入了法西斯党派"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "一战结束后（1918 年）马里内蒂为参战战士；此前未来主义未绑定特定政治活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "与文具相对应，未来主义最激进阶段的结论，发生在1918年第一次世界大战结束后"
+      },
+      {
+       "block": "S0192",
+       "quote": "但他没有把未来主义与特定的政治活动联系起来"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"试图使其成为更公开的政治运动\"记其动机，未作辩护",
+     "state": "inferred",
+     "basis": "本章只述事实与动机，未评价",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "试图使未来主义成为一个更公开的政治运动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入党年份与党内职务",
+     "state": "not_found",
+     "scope": "入党年份与职务本章无据",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "马里内蒂加入了法西斯党派"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是 20 世纪先锋派与极权关系的第一份档案，必须原样保留、不得美化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-martini-alberto-ch18",
+   "title": "阿尔贝托·马提尼",
+   "description": "1876—1954 年，意大利艺术家与插画家，为马里内蒂的《诗歌号》作封面插图，以象征主义风格呈现裸女杀怪图像，象征马里内蒂的新诗学。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alberto Martin, 1876—1954 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "阿尔贝托·马提尼（Alberto Martin, 1876—1954年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1954 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "阿尔贝托·马提尼（Alberto Martin, 1876—1954年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《诗歌号》封面插图（1905，第 4 期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "图 18.10：阿尔贝托·马提尼，诗歌号，第 4 期，封面，1905 年"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "菲利波·托马索·马里内蒂（《诗歌号》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他展示了马里内蒂对一种新文化强劲的推广"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其其他插图与海报作品",
+     "state": "not_found",
+     "scope": "其他作品本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "阿尔贝托·马提尼（Alberto Martin, 1876—1954年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "运动的第一张脸不是未来主义的，而是象征主义的——视觉识别总比纲领慢一步。",
+   "questions": ""
+  }
+ ]
+}

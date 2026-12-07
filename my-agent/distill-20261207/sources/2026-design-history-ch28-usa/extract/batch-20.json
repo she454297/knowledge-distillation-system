@@ -1,0 +1,775 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-20",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-otto-kuhler-ch28",
+   "title": "奥托·库勒（Otto Kuhler）",
+   "description": "1923年移民美国的德国设计师，在20世纪二三十年代美国火车外观改造上有巨大影响力，创造\"库勒风格\"子弹头造型。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Otto Kuhler",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "奥托·库勒（Otto Kuhler, 1894—1977）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "机车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "在20世纪二三十年代的美国火车外观改造方面有着不低于他们的影响力"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"海华沙\"机车；国会有限公司列车；\"阿沙·帕克尔\"与\"约翰·威尔克斯\"号；\"黑钻石\"号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "库勒为ALCO最早完成的成功设计是1934 年左右的密尔沃基铁路的“海华沙”机车（Hiawatha）"
+      },
+      {
+       "block": "S0274",
+       "quote": "库勒和他的两位助手为这辆火车的发动机部分采用了他的一款子弹头造型，这种造型在行业内被称为“库勒风格”"
+      },
+      {
+       "block": "S0276",
+       "quote": "他的最后一个项目是1940年为里埃山谷铁路（Lehigh Valley）重新设计了旗舰列车"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1928年前后发布流线型火车设计图；1932年起任美国机车公司顾问；学过艺术并为广告画册设计动态封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "直到库勒在纽约作为一名自由艺术家工作时，在1928年前后发布了一种流线型火车的设计图"
+      },
+      {
+       "block": "S0273",
+       "quote": "1932 年开始，奥托·库勒通过担任美国机车公司（ALCO）的顾问，巩固了作为流线型 机车设计师的声望"
+      },
+      {
+       "block": "S0276",
+       "quote": "库勒过去学习过艺术，他也为广告画册设计了动态的封面效果"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1977",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "奥托·库勒（Otto Kuhler, 1894—1977）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多机车设计",
+     "state": "not_found",
+     "scope": "更多机车设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "库勒为巴尔的摩和俄亥俄火车所做的设计具有很强的再设计的成分"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是美国流线型机车外观改造的关键人物。",
+   "questions": "更多机车设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-streamlined-train-origins-ch28",
+   "title": "流线型火车概念的早期历史",
+   "description": "卡瑟罗普1865年\"抗空气阻力火车\"专利，库勒1928年设计图、阿伦斯1931年文章、盖迪斯同年管状火车效果图共同更新概念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "塞缪尔·R.卡瑟罗普神父1865年为一种锥形的“抗空气阻力火车”的设计申请了专利，但这个概念当年没有开发成实物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "塞缪尔·R.卡瑟罗普神父（Samuel R. Calthrop，生卒不详）1865年为一种锥形的“抗空气阻力火车”的设计申请了专利，但这个概念当年没有开发成实物"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "库勒1928年前后发布流线型火车设计图；阿伦斯1931年发表《明天的火车》并发给主要铁路管理层；盖迪斯同年制作管状流线型火车效果和模型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "在1928年前后发布了一种流线型火车的设计图"
+      },
+      {
+       "block": "S0263",
+       "quote": "1931年，埃格蒙特·阿伦斯（Egmont Arens）发表了一篇名为《明天的火车》的文章，并且将它发送给所有主要铁路的管理层"
+      },
+      {
+       "block": "S0263",
+       "quote": "同年，贝尔·盖迪斯也制作了一款管状流线型火车的效果图和模型"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "历史学家唐纳德·J.布什指出这一早期历史",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "正如历史学家唐纳德·J. 布什（Donald J."
+      },
+      {
+       "block": "S0263",
+       "quote": "Bush）所指出的那样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记卡瑟罗普专利的编号",
+     "state": "not_found",
+     "scope": "专利编号未见于本章",
+     "evidence": [
+      {
+       "block": "S0263",
+       "quote": "1865年为一种锥形的“抗空气阻力火车”的设计申请了专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它追溯了流线型火车从专利到具体设计的历史。",
+   "questions": "专利编号需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-m10000-train-ch28",
+   "title": "联合太平洋M-10000列车",
+   "description": "1934年投入使用的流线型火车，子弹头造型、管形铝质车身，被视为第一辆投入使用的流线型火车。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "火车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "1934年，联合太平洋铁路的M-10000投入使用"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "铝质车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "铝质车身明显减轻了火车的重量"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1934年投入使用、库勒参与竞标设计的联合太平洋M-10000",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "1934年，联合太平洋铁路的M-10000投入使用"
+      },
+      {
+       "block": "S0264",
+       "quote": "参加联合太平洋铁路的“蛋形火车”的竞标"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "子弹头造型和来自大量空洞实验的管形车身；铝质车身减轻重量、高度更矮；门窗水平排列减少阻力；吸引人内饰与色彩方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "它具有子弹头的造型和来自大量空洞实验的管形车身"
+      },
+      {
+       "block": "S0268",
+       "quote": "而它的高度也比其他火车矮了很多，门窗水平排列在车身上减少阻力"
+      },
+      {
+       "block": "S0268",
+       "quote": "M-10000具有吸引人的内饰和诱人的色彩方案，舒适的座椅以及可供乘客购餐的自助餐厨房"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其载客量",
+     "state": "not_found",
+     "scope": "载客量未见于本章",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "1934年，联合太平洋铁路的M-10000投入使用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国流线型火车时代的开端。",
+   "questions": "载客量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-burlington-zephyr-ch28",
+   "title": "“伯灵顿和风”号火车",
+   "description": "1934年推出，比M-10000晚不到两个月，安装柴油发动机、不锈钢车身，用巴迪\"脉冲焊接\"专利使车身浑然一体。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "火车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "1934年推出的“伯灵顿和风”列车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "不锈钢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "“和风”和M-10000不同，安装了一台柴油发动机，并且由不锈钢制成"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1934年为芝加哥、伯灵顿和昆西铁路制造的\"伯灵顿和风\"号（图28.18）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "1934年推出的“伯灵顿和风”列车"
+      },
+      {
+       "block": "S0271",
+       "quote": "“和风”火车由爱德华·巴迪（Edward Budd）制造公司为芝加哥、伯灵顿和昆西铁路制造"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "巴迪公司\"脉冲焊接\"专利使两片金属壳压紧通电熔为一体，车身浑然一体；安装柴油发动机、不锈钢车身",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "巴迪公司拥有一项叫作“脉冲焊接”的专利技术，它能使车身浑然一体"
+      },
+      {
+       "block": "S0271",
+       "quote": "脉冲焊接使两片金属壳彼此压紧，再让电流通过连接处使它们熔为一体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其载客量",
+     "state": "not_found",
+     "scope": "载客量数字未见于本章",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "虽然最初的“和风”列车只能携带为数不多的乘客"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是不锈钢脉冲焊接流线型火车的代表。",
+   "questions": "载客量数字需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "actor",
+   "id": "person-albert-dean-ch28",
+   "title": "艾伯特·加德纳·迪安（Albert Gardner Dean）",
+   "description": "航空工程师，\"伯灵顿和风\"号外观主设计师，创造斜车头造型。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Albert Gardner Dean",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "艾伯特·加德纳·迪安（Albert Gardner Dean，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空工程师、火车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "“和风”号火车外观的主设计师是一位航空工程师艾伯特·加德纳·迪安"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"伯灵顿和风\"号斜车头造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "他创造了斜车头造型"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "艾伯特·加德纳·迪安（Albert Gardner Dean，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现航空工程思维向火车造型的转移。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-paul-cret-ch28",
+   "title": "鲍尔·菲利普·克瑞特（Paul Phillipe Cret）",
+   "description": "法国出生的建筑师，为\"和风\"号设计当代风格乘客车厢内饰，与巴迪公司长期合作设计流线型火车内饰。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paul Phillipe Cret",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "鲍尔·菲利普·克瑞特（Paul Phillipe Cret, 1876—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师、火车内饰设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "建筑师鲍尔·菲利普·克瑞特（Paul Phillipe Cret, 1876—1945）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"和风\"号乘客车厢内饰；1937年圣塔菲\"超级首席\"号等流线型火车内饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "将“和风”的乘客车厢设计为当代风格以配合外观的流线型风格"
+      },
+      {
+       "block": "S0272",
+       "quote": "包括1937年圣塔菲铁路的“超级首席”号（Super Chief）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "生于法国、学习传统艺术建筑；在车厢内设计带衬垫座椅、非直射灯光、柔和颜色；其费城建筑公司与巴迪公司长期合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "克瑞特生于法国，学习传统艺术建筑"
+      },
+      {
+       "block": "S0272",
+       "quote": "他在车厢内设计了舒适的带衬垫的座椅，非直射的灯光，柔和的颜色"
+      },
+      {
+       "block": "S0272",
+       "quote": "克瑞特和哈比森的建筑公司位于费城，也是巴迪制造公司的所在地，因而与巴迪公司保持了长期的合作关系"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "鲍尔·菲利普·克瑞特（Paul Phillipe Cret, 1876—1945）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多火车内饰",
+     "state": "not_found",
+     "scope": "更多火车内饰未见于本章",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "他们为巴迪公司制造的大多数流线型火车设计了内饰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把建筑美学带入流线型火车的内饰设计。",
+   "questions": "更多内饰需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-hiawatha-locomotive-ch28",
+   "title": "“海华沙”机车（Hiawatha）",
+   "description": "库勒1934年为密尔沃基铁路设计的流线型机车，光滑护罩与子弹头前端，1935年实现世界最快客运服务。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "库勒为ALCO最早完成的成功设计是1934 年左右的密尔沃基铁路的“海华沙”机车（Hiawatha）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "他为发动机设计了一个光滑的护罩"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1934年库勒为密尔沃基铁路设计的\"海华沙\"机车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "库勒为ALCO最早完成的成功设计是1934 年左右的密尔沃基铁路的“海华沙”机车（Hiawatha）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "光滑护罩、略微凸出前端让人想到\"伯灵顿和风\"；工程师座椅在后面；与奈斯特隆合作设计带拱形垂直条分隔宽窗的游览车厢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "他为发动机设计了一个光滑的护罩，它略微凸出的前端让人想到“伯灵顿和风”列车"
+      },
+      {
+       "block": "S0273",
+       "quote": "而“海华沙”机车的工程师座椅在后面"
+      },
+      {
+       "block": "S0273",
+       "quote": "库勒与密尔沃基铁路的首席机械师卡尔·F.奈斯特隆（Karl F. Nystrom，生卒不详）合作，为“海华沙”号火车设计了一节引人注目的游览车厢"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其速度数值",
+     "state": "not_found",
+     "scope": "速度数值未见于本章",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "它们实现了世界上最快的客运服务"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它确立了库勒风格的流线型机车形象。",
+   "questions": "速度数值需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "context",
+   "id": "work-capitol-limited-ch28",
+   "title": "国会有限公司列车（Capitol Limited）",
+   "description": "库勒为巴尔的摩和俄亥俄铁路设计的华盛顿—纽约列车，采用子弹头\"库勒风格\"与弧形屋顶、围裙板整体覆盖。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "火车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "设计承担了从华盛顿到纽约的主要运力的巴尔的摩和俄亥俄列车"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "轮子被围裙板整体覆盖，车厢之间也被覆盖"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指库勒受雇于国会有限公司设计的巴尔的摩和俄亥俄列车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "库勒的其他火车车身设计中，还有受雇于国会有限公司（Capitol Limited）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "子弹头造型\"库勒风格\"；弧形屋顶替代带天窗屋顶；轮子与车厢间用围裙板覆盖使外观成整体；蓝色底白色菱形窗色彩方案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "库勒和他的两位助手为这辆火车的发动机部分采用了他的一款子弹头造型，这种造型在行业内被称为“库勒风格”"
+      },
+      {
+       "block": "S0274",
+       "quote": "库勒将客车车厢带天窗的屋顶替换为弧形屋顶"
+      },
+      {
+       "block": "S0274",
+       "quote": "轮子被围裙板整体覆盖，车厢之间也被覆盖，使火车外观成为一个整体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其投入使用年份",
+     "state": "not_found",
+     "scope": "投用年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "设计承担了从华盛顿到纽约的主要运力的巴尔的摩和俄亥俄列车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以再设计现有设备实现整体流线型效果。",
+   "questions": "投用年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-lehigh-valley-redesign-ch28",
+   "title": "里埃山谷铁路的流线型改造委托",
+   "description": "1938—1940年库勒为里埃山谷铁路设计\"阿沙·帕克尔\"、\"约翰·威尔克斯\"与\"黑钻石\"号，含老蒸汽机车子弹头改造。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "1938年他为里埃山谷铁路设计的“阿沙·帕克尔”（Asa Packer）列车也是如此"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1938年至1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "1938年他为里埃山谷铁路设计的“阿沙·帕克尔”（Asa Packer）列车也是如此"
+      },
+      {
+       "block": "S0276",
+       "quote": "他的最后一个项目是1940年为里埃山谷铁路（Lehigh Valley）重新设计了旗舰列车"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "\"阿沙·帕克尔\"用前倾面板和象征速度的裙板；\"约翰·威尔克斯\"是老蒸汽机车子弹头改造，加倾斜格栅与镀铬条；\"黑钻石\"号子弹头造型并 redesign 内饰与制服",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "库勒为它设计了简单的向前倾斜的面板和适度的裙板，裙板颜色被喷涂成象征速度的颜色"
+      },
+      {
+       "block": "S0275",
+       "quote": "里埃山谷铁路推出了“约翰·威尔克斯”号火车，这就是一款改造的蒸汽机车，也具有库勒最具代表性的子弹头造型"
+      },
+      {
+       "block": "S0276",
+       "quote": "和“约翰·威尔克斯”号一样，库勒选择了子弹头造型，并对火车内饰做了一些相似的改造"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "这些设计获得了出资人的正面评价；库勒还为火车员工设计了红黑色加白花边的新制服",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "这些设计获得了出资人的正面评价"
+      },
+      {
+       "block": "S0276",
+       "quote": "他还为火车员工设计了红黑色加白花边的新制服"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这些列车的运营年限",
+     "state": "not_found",
+     "scope": "运营年限未见于本章",
+     "evidence": [
+      {
+       "block": "S0276",
+       "quote": "往返纽约和布法罗之间的“黑钻石”号"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示流线型再设计在既有铁路设备上的应用。",
+   "questions": "运营年限需另查。"
+  }
+ ]
+}

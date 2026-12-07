@@ -1,0 +1,1173 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-07",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "manufacturing",
+      "role": "subject",
+      "id": "procedure-chinese-cast-iron-ch02",
+      "title": "中国的冶铁与铁器铸造",
+      "description": "中国自西周晚期开始冶铁，直接走向铸造：与青铜一样，把铁水倒入陶范中塑形。来源称中国出现铁器的时间大约比欧洲早 2,000 年；周朝以铁制农具取代石制农具，并制造铁制武器。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "冶铁与铁器铸造（陶范浇铸）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "中国人自西周晚期就开始冶铁，并径直向铁器铸造发展"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "制造农具与武器，取代石制农具与青铜武器。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "周朝用铁制农具代替了石制农具"
+            }
+          ]
+        },
+        {
+          "key": "period_developed",
+          "value": "西周晚期开始；来源称中国出现铁器约比欧洲早 2,000 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "中国出现铁器的时间大约比欧洲早2,000年"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "与青铜铸造相同：把铁水倒入陶范中塑形。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "铸造方式和青铜一样，是倒入陶范中塑形的"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0109；来源只说「倒入陶范中塑形」，未给铁料来源、矿石或燃料"
+        },
+        {
+          "key": "tools",
+          "value": "陶范（与青铜铸造共用）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "是倒入陶范中塑形的"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "铁制农具（如马拉的犁）、铁制武器。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "比如马拉的焊铁犁"
+            }
+          ]
+        },
+        {
+          "key": "predecessor",
+          "value": "青铜铸造（同一套陶范工艺）。",
+          "state": "inferred",
+          "basis": "来源明说铸造方式与青铜一样",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "铸造方式和青铜一样"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记起始时间、工艺路线与产品；冶炼温度、炉型与铁器成分来源均未给出，也不涉及「焊铁犁」的具体做法。",
+          "state": "inferred",
+          "basis": "S0109 一块概述起始、路线与产品",
+          "evidence": [
+            {
+              "block": "S0109",
+              "quote": "作为一种比青铜硬得多的金属，铁被用于制造武器"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用「径直向铸造发展」点出中西差异：同样进入铁器时代，中国延续的是铸造，而不是锻打。",
+      "questions": "「比欧洲早 2,000 年」的依据未给；「焊铁犁」一词是否为「焊」或「悍」的误植，来源与 OCR 均未澄清。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "publication",
+      "sub_type": "manual",
+      "role": "subject",
+      "id": "publication-kaogongji-ch02",
+      "title": "《考工记》（工匠检测记录）",
+      "aliases": [
+        "考工记"
+      ],
+      "description": "周代文献，来源称其为中国手工业史上最早的书籍，是检验和评估工匠的指南；它描述了 6 大类的 30 种工作，并显示地方政府提供原材料与工坊空间、对生产统一调度。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "考工记",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "周代的《考工记》（工匠检测记录）是中国手工业史上最早的书籍"
+            }
+          ]
+        },
+        {
+          "key": "publication_type",
+          "value": "官修技术规范／手册（来源称「工匠检测记录」）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "《考工记》是检验和评估工匠的指南"
+            }
+          ]
+        },
+        {
+          "key": "year_range",
+          "value": "周代（来源未给具体年份）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "周代的《考工记》"
+            }
+          ]
+        },
+        {
+          "key": "contents",
+          "value": "6 大类共 30 种工作，含木匠、金属工、皮革工、瓷器工、画师与雕刻师；以检验与评估工匠为用途。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "它描述了6大类的30种工作，包括木匠、金属工、 皮革工、瓷器工、画师和雕刻师"
+            }
+          ]
+        },
+        {
+          "key": "audience",
+          "value": "评估工匠者与生产管理者（地方政府）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "地方政府提供了原材料和工坊空间，对生产管理进行了统一调度"
+            }
+          ]
+        },
+        {
+          "key": "editorial_stance",
+          "value": "把手工艺列为社会劳动分类之一，与官员、文人、农民、商人并列。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "手工艺是社会劳动分类的一种"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记该书的性质、篇目规模与用途；具体工艺条文、成书年代与版本流传不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0110 一段概述性质与篇目",
+          "evidence": [
+            {
+              "block": "S0110",
+              "quote": "它描述了6大类的30种工作"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它当作最早的技术标准文本：设计第一次被写成可检验的条目，而不只靠师徒传授。",
+      "questions": "「6 大类 30 种工作」的分类依据未给；书名副题「工匠检测记录」是原书所有还是译者所加，也未说明。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-oracle-bone-script-ch02",
+      "title": "甲骨文",
+      "aliases": [
+        "甲骨文",
+        "卜辞"
+      ],
+      "description": "刻在兽骨与龟甲上、用于占卜的文辞，起源于大约公元前 1200 年；占卜时先把甲骨灸热至出现裂纹，祭司据裂纹启示用青铜针刻下卜辞。来源称其与金文相对而言。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0112–S0115；来源只给中文「甲骨文」，未附古文字形或英文名"
+        },
+        {
+          "key": "term_zh",
+          "value": "甲骨文",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "这种刻在兽骨上的字符被称为甲骨文"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "刻在兽骨和龟甲上、用于占卜的文辞；占卜时先把甲骨灸热至出现裂纹，祭司据裂纹启示用青铜针刻写。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "将甲骨灸热直至出现裂纹，祭司根据裂纹启示用青铜针将卜辞刻在甲骨之上"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源把甲骨文与金文对举：前者刻于甲骨，后者铸刻于青铜器并见于钱币与印章；未讨论两者字形先后的争议。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "用以区分金文（青铜器上的文字）"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "大约公元前 1200 年（商朝）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "起源于大约公元前1200年"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一类文字及其载体组合，来源以其用途（占卜）与刻写方式界定",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "中国首个文字记载出现在商朝"
+            }
+          ]
+        },
+        {
+          "key": "usage_examples",
+          "value": "商朝完整的王室宗谱，是书面语言记录历史事件的早期例子；图 2.11 为甲骨文实物。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0113",
+              "quote": "如商朝完整的王室宗谱，这是用书面语言来记录历史事件的早期例子"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理性质、年代与载体；甲骨的数量、出土地与释读成果不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0112、S0113 只给性质、年代与用途",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "它们是刻在兽骨和龟甲上用来占卜的文辞"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明文字的起点常是「与神沟通的记录」：最早成体系的汉字写在占卜档案里。",
+      "questions": "「灸热」后刻字（而非先刻后烧）的做法与常见表述不同，来源如此，本卡照录；青铜针是否为刻具也未展开。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-bronze-inscription-ch02",
+      "title": "金文（青铜器铭文）",
+      "aliases": [
+        "金文",
+        "青铜器铭文"
+      ],
+      "description": "雕镌在鼎等青铜器上的文字，也出现在钱币与印章上；来源以它与甲骨文相对，作为商周文字的另一种载体形式。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0112–S0113；来源只给中文「金文」"
+        },
+        {
+          "key": "term_zh",
+          "value": "金文",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "用以区分金文（青铜器上的文字）"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "雕镌在鼎等青铜器上的文字；也出现在钱币和印章上。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "金文是指后来雕镌在鼎等青铜器上的文字，它还出现在钱币和印章上"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只用它来与甲骨文区分载体，未给金文的年代区间、字数与书体特征。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "用以区分金文"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0112–S0113；来源只说「后来」，未给年代"
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指以青铜器为载体的文字形态，来源以载体界定",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "青铜器上的文字"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理载体与用处；金文的铭文内容、铸造方式（是否与器同铸）不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批关于金文只有一句",
+          "evidence": [
+            {
+              "block": "S0112",
+              "quote": "雕镌在鼎等青铜器上的文字"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它提示：同一个字可以刻在甲骨上，也可以铸在鼎上——载体决定字形的大小与笔势。",
+      "questions": "「雕镌」是刻还是铸，来源用词偏向前者，与青铜器铭文多为铸造的常见说法不同，本卡不作改写。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-dazhuan-ch02",
+      "title": "大篆（篆文／大印章体文字）",
+      "aliases": [
+        "大篆",
+        "篆文"
+      ],
+      "description": "周代主要的书写文字，由曲线和直线组成，后来作为书写文字被遗弃，但长期用于中文印章的印刻文字，并成为多种书法字体的基础。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0113；来源只给中文「大篆」「篆文」"
+        },
+        {
+          "key": "term_zh",
+          "value": "大篆",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0113",
+              "quote": "周代主要的书写文字被称作大篆（也叫篆文）或大印章体文字"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "周代主要书写文字，由曲线和直线组成；后作为书写文字被弃用，但仍长期用于印章印刻，并成为多种书法字体的基础。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0113",
+              "quote": "大篆由曲线和直线组成，后来成为多种书法字体的基础"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只说它在周代为「主要书写文字」，未给字形举例与年代细分；其与「古文（古代图形文字）」的关系也未说明。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0113",
+              "quote": "与甲骨文相关的一种文字是古文（古代图形文字）"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0113；来源只说「周代」，未给年代"
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一种书体，来源以其笔画构成与用途界定",
+          "evidence": [
+            {
+              "block": "S0113",
+              "quote": "大篆由曲线和直线组成"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "与后世的「小篆」相对：小篆经秦统一文字而定，更为抽象（见「汉字」一节）。",
+          "state": "inferred",
+          "basis": "来源在下一节另立小篆，并称其「比之前的字体更为抽象」",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "这一阶段的文字叫作“小篆”，比之前的字体更为抽象"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理书体性质与用途延续；字形谱系、与小篆的具体差异不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0113 只有一句相关",
+          "evidence": [
+            {
+              "block": "S0113",
+              "quote": "之后作为书写文字被遗弃，但它仍在相当长的时期内被用于中文印章的印刻文字"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以「废弃但仍用于印章」说明书体的存亡不取决于日常书写：印章这种小面积载体让它活了下来。",
+      "questions": "「大印章体文字」是否为「大篆」的别称抑或另指，来源表述含糊。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-chinese-script-ch02",
+      "title": "汉字（语标文字系统）",
+      "aliases": [
+        "中文",
+        "汉字",
+        "小篆",
+        "楷书"
+      ],
+      "description": "作为语标文字系统发展的中文：每个字代表一个不同的东西（物体或语法要素）；到公元前 1400 年约含 2,500 至 3,000 字；秦统一文字后为小篆，最后阶段为真书／楷书，使用近 2,000 年。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0118；来源只给中文「中文」「汉字」，未附原语言名称"
+        },
+        {
+          "key": "term_zh",
+          "value": "汉字",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "中文作为一种语标文字系统得以发展"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "语标文字系统：每个文字代表一个不同的东西，非物体即语法要素；字体经秦统一为小篆，最后阶段为真书／楷书。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只给系统性质、字数与三个阶段（大篆—小篆—楷书），未给造字法与简化过程。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "到公元前1400年，这一系统包含了大约2,500到3,000个 文字"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "公元前 1400 年时已含约 2,500 至 3,000 字；公元前 2 世纪秦始皇统一文字。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "直到公元前2世纪秦始皇统一文字"
+            },
+            {
+              "block": "S0118",
+              "quote": "到公元前1400年，这一系统包含了大约2,500到3,000个 文字"
+            }
+          ]
+        },
+        {
+          "key": "narrower_terms",
+          "value": "小篆（秦统一后）、真书／楷书（最后一阶段，使用近 2,000 年）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "最后一阶段字体被称为“真书”或“楷书”"
+            },
+            {
+              "block": "S0118",
+              "quote": "这种字体使用了近2,000年"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "书写工具与书体的对照：苏美尔用尖笔、埃及记录员用羽毛笔、中国书法家用毛笔并通过笔画变化形成书法。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "苏美尔文字使用尖笔书写而成，埃及记录员用羽毛笔书写，而历史上中国书法家用毛笔书写"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一套文字系统，来源以「语标」定义它",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "语标文字系统"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记系统性质、字数与书体阶段；六书、字形演变与书法流派不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0118 一段概述性质、字数与三阶段",
+          "evidence": [
+            {
+              "block": "S0118",
+              "quote": "中国各地发展出不同的字体"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把书体演变与书写工具并置：毛笔的弹性使「笔画」成为可经营的对象，书法由此而生。",
+      "questions": "「竹筒」应为「竹简」之误（OCR 或原译），本卡照录原文用字；载体一段未提帛书与简牍的先后。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-jomon-ch02",
+      "title": "绳文文化",
+      "aliases": [
+        "绳文人",
+        "Jomon"
+      ],
+      "description": "约公元前 14000 至公元前 300 年定居于今日本的绳文文化；以贮存与烹饪用的陶器著称，纹样由细绳按压黏土坯形成，陶罐保持方正外形而边缘出现不寻常表现。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以绳纹陶器与定居形态界定。",
+          "state": "inferred",
+          "basis": "来源以陶器纹样与年代界定",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "绳文人从约公元前14000到公元前300年间定居在现在的日本"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "约公元前 14000 年至公元前 300 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "绳文人从约公元前14000到公元前300年间"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "今日本。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "定居在现在的日本"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "制作陶器用于贮存与烹饪；纹样以细绳按压黏土坯形成；陶罐保持方正基本外形，边缘呈现不寻常的表现形式。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "将细绳按压到黏土坯上形成"
+            },
+            {
+              "block": "S0120",
+              "quote": "但是边缘呈现出了不寻常的表现形式"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "绳纹陶罐（本书第一章已提及同类装饰方法）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "其装饰方法正如第一章所提到的那样"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0120；来源未交代「绳文」一名的由来（文中只说纹样由细绳压印）"
+        },
+        {
+          "key": "relation_to_prior",
+          "value": "来源以「正如第一章所提到的那样」把它与旧石器时代的同类装饰技术相连。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "正如第一章所提到的那样"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、分布与陶器特征；聚落形态、生计方式与绳文晚期变化不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0120 一段只谈陶器与年代",
+          "evidence": [
+            {
+              "block": "S0120",
+              "quote": "他们开始制作陶器用来贮存和烹饪"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明制陶可以长期停留在一个技术层次上：纹样来自「压绳」这一动作，几千年不变。",
+      "questions": "「边缘呈现出不寻常的表现形式」具体指什么（口沿起伏还是装饰），来源未描述。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-olmec-ch02",
+      "title": "奥尔梅克文化",
+      "aliases": [
+        "Olmec"
+      ],
+      "description": "起源于约公元前 1400 年的中美洲文化，以玉、黑曜石与磁铁矿制成的奢侈手工艺品闻名；来源称其可能是西半球首个发明文字系统者，并可能是长历法的创造者。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以奢侈工艺品材料、文字与历法界定。",
+          "state": "inferred",
+          "basis": "来源以材料、文字与历法三点界定",
+          "evidence": [
+            {
+              "block": "S0121",
+              "quote": "奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "起源于约公元前 1400 年（来源未给下限）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0121",
+              "quote": "起源于约公元前1400年的奥尔梅克（Olmec）文化"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "中美洲。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0121",
+              "quote": "在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "以玉、黑曜石、磁铁矿制作奢侈手工艺品；可能是西半球首个发明文字系统者（早于公元前 500 年的萨巴特克文字）；可能是长历法的创造者。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0121",
+              "quote": "奥尔梅克人可能是西半球首个发明文字系统的人种"
+            },
+            {
+              "block": "S0121",
+              "quote": "他们也可能是长历法的创造者"
+            },
+            {
+              "block": "S0121",
+              "quote": "比公元前500年的萨巴特克（Zapotec）文字要早"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0121；来源未交代命名由来"
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "「首个发明文字系统」与「长历法创造者」两说来源都用「可能」，未给证据。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0121",
+              "quote": "奥尔梅克人可能是西半球首个发明文字系统的人种"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、材料与两项归属存疑的发明；遗址、图像与宗教不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0121 一段概述年代、材料与发明归属",
+          "evidence": [
+            {
+              "block": "S0121",
+              "quote": "因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它列为「其他早期文化」中的美洲代表：奢侈品材料（玉、黑曜石）在这里承担了与青铜礼器相近的社会功能。",
+      "questions": "「比公元前 500 年的萨巴特克文字要早」是唯一的时间对照，未给奥尔梅克文字本身的年代。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-african-iron-origin-dispute-ch02",
+      "title": "非洲冶铁起源的两种解释",
+      "description": "本章记录的争议：学界普遍认为非洲直接从石器时代跨越到铁器时代，但冶铁技术是本土发展还是外来传入（可能经腓尼基人传至迦太基再沿海路扩散）没有一致意见；尼日尔发现公元前 1500 年的铜铁制品，而熔炉仅可追溯至公元前 800 年。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "非洲是否独立发展出冶铁尚无定论：一派认为没有外部影响，一派认为技术自外部传入（可能经迦太基与海路）；两地证据的年代不吻合（制品早于熔炉）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0124",
+              "quote": "一些考古学家认为非洲冶铁的发展没有受到外部的影响"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "虽然对非洲冶铁的起源还没有形成一致的意见，学界普遍认为非洲直接从石器时代跨越到了铁器时代。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0124",
+              "quote": "学界普遍认为非洲直接从石器时代跨越到了铁器时代"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "非洲农业社会在公元前 3000 年之前已出现；公元前 1000 至公元前 500 年间人口从尼日利亚与喀麦隆扩散至中非与南非，说原始班图语。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0123",
+              "quote": "有证据表明非洲农业社会在公元前3000年之前就已出现"
+            },
+            {
+              "block": "S0123",
+              "quote": "公元前1000到公元前500年间，人口通过迁移从尼日利亚和喀麦隆地区扩散到中非和南非"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "本土说：无外部影响；外来说：可能经腓尼基人传至北非迦太基，再沿海路扩散；年代证据：尼日尔的铜铁制品可追溯至公元前 1500 年，熔炉仅至公元前 800 年，二者不吻合。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0124",
+              "quote": "在尼日尔曾发现了可追溯至公元前1500年的铜和铁制手工艺品，而发现的熔炉仅可追溯至公元前800年"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "冶铁；熔炉；技术传播",
+          "state": "inferred",
+          "basis": "争议核心是技术来源与年代证据",
+          "evidence": [
+            {
+              "block": "S0124",
+              "quote": "冶铁技术是从外部传到非洲的"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录两说与年代证据；不判定孰是，也不涉及具体冶铁遗址的发掘报告。",
+          "state": "inferred",
+          "basis": "S0124 一块并列两说与两组年代",
+          "evidence": [
+            {
+              "block": "S0124",
+              "quote": "而其他考古学家认为冶铁技术是从外部传到非洲的"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此示范「技术起源」类问题的标准形态：争论的其实是证据的年代能否咬合。",
+      "questions": "外来说提到的迦太基传播路线没有年代支撑；本土说也未给冶炼遗址。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-craft-status-variation-ch02",
+      "title": "铁匠社会地位的两种来源",
+      "description": "本章的判断：不同社会中冶铁匠与铁匠的地位不同——低地位可能与体力劳动和巫术相关，高地位则因技术由家族世代相传、且所产材料对社会有价值；部分冶铁匠被认为具有超自然能力。这一判定方式与美索不达米亚、埃及按「所生产之物」评定工匠不同。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "铁匠的社会地位由两组因素决定：与体力劳动、巫术的关联会压低地位；技术由家族传承且材料对社会有价值则抬高地位。这与美索不达米亚、埃及按产品评定工匠的方式不同。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0125",
+              "quote": "较低的社会地位可能是由于与人力劳动和巫术相关所导致"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "这种形成手工艺工匠社会地位的方法与美索不达米亚和埃及文化大相径庭，这两种文化认为手工艺工匠是社会性的，判定因素是他们所生产的东西，而不是他们所体现的知识或传统价值。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0125",
+              "quote": "判定因素是他们所生产的东西， 而不是他们所体现的知识或传统价值"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "非洲冶铁的起源与传播尚未定论；铁因耐久成为农具、武器、鱼钩、箭头与矛的理想材料，也用于乐器、装饰品与交易用钱币。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0124",
+              "quote": "铁因其耐久性受到欢迎"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "高地位的两条理由：技术以家族为单位代代相传；所产材料为社会所需。另有「超自然能力」一说，使部分冶铁匠获得更高地位。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0125",
+              "quote": "较高的社会地位则是因为铁加工技术是通过家族代代相传的"
+            },
+            {
+              "block": "S0125",
+              "quote": "一些冶铁匠被认为具有超自然能力，并因此获得了更高的地位"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "社会地位；家族传承；巫术",
+          "state": "inferred",
+          "basis": "主张以「知识归属」而非「产品」解释地位",
+          "evidence": [
+            {
+              "block": "S0125",
+              "quote": "铁加工技术是通过家族代代相传的"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一地位判断与两项对照；不涉及具体族群的名字与田野案例，来源均未给出。",
+          "state": "inferred",
+          "basis": "S0125 一块给出两种地位来源与一处对比",
+          "evidence": [
+            {
+              "block": "S0125",
+              "quote": "不同的社会中，冶铁匠和铁匠拥有不同的社会地位"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此提出一个比较尺度：工匠的地位取决于社会看重他的「东西」还是他的「知识」。这条尺度可以用来比较全书的各个文明。",
+      "questions": "「巫术」与低地位的因果关系是作者推测（用了「可能」），未给案例；超自然能力一说也未注明民族志来源。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-european-bronze-age-ch02",
+      "title": "欧洲青铜时代",
+      "aliases": [
+        "英国青铜时代",
+        "斯堪的纳维亚青铜时代"
+      ],
+      "description": "以工具发展为代表的欧洲青铜时代：英国约公元前 2100 至公元前 700 年；康沃尔是西欧陶罐产地，北威尔士为铜矿开采要地；埃斯勒姆发现最大青铜器宝库；斯堪的纳维亚无铜锡资源、依靠进口，发展出丰富的装饰语汇。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化（区域分期）：以青铜工具与武器组合、矿源与窖藏界定。",
+          "state": "inferred",
+          "basis": "来源以工具发展、矿源与窖藏界定欧洲青铜时代",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "与非洲不同，欧洲的青铜时代是以工具发展为代表的"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "英国：约公元前 2100 年至公元前 700 年；斯堪的纳维亚的金属使用约自公元前 1800 年延续到公元前 500 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "英国的青铜时代普遍被认为是自公元前2100到公元前700年"
+            },
+            {
+              "block": "S0126",
+              "quote": "这一状况从大约公元前1800年延续到公元前500年"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "英国、北威尔士、康沃尔、高加索北部与斯堪的纳维亚；来源称青铜制品在英国与高加索北部都有发现，「两地相隔甚远」。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "青铜制品在英国和高加索北部的地区都有发现，而两地相隔甚远"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "工具与武器为主的青铜器组合（剑、矛头、箭头、斧、刀、匕首、盔甲、马具）；矿源依赖（康沃尔陶罐、北威尔士铜矿）；窖藏；斯堪的纳维亚无铜锡资源、靠进口，却发展出丰富装饰语汇，并以铜配其他金属制礼器。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "康沃尔（Cornwall）是西欧大部分陶罐的发源地，而北威尔士（northern Wales）是铜矿开采的重要地区"
+            },
+            {
+              "block": "S0126",
+              "quote": "斯堪的纳维亚既没有铜资源，也没有锡资源，所以必须依靠进口来获得这些金属"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "埃斯勒姆（Isleham）青铜器宝库：剑、矛头、箭头、斧、刀、匕首、盔甲与马具，起源于公元前 1000 年左右；剑身以青铜螺柱固定于木柄。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "在剑桥郡（Cambridgeshire）的埃斯勒姆（Isleham）发现了最大的青铜器宝库"
+            },
+            {
+              "block": "S0126",
+              "quote": "皆起源于公元前1000年左右"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0126；来源未交代「青铜时代」一名在欧洲的用法"
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源称学者「还做了性别区分」，认为特定青铜器按性别分别使用，并通过性别决定的不同分配制度流通；未给具体器物与证据。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "学者们还做了性别区分"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、矿源、窖藏与装饰特征；欧洲各区域的分期名称、墓葬制度与交换网络不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0126 一段概括英国、斯堪的纳维亚与窖藏",
+          "evidence": [
+            {
+              "block": "S0126",
+              "quote": "地区不同，发展的时期也不同"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以斯堪的纳维亚为例说明资源匮乏反而催生装饰投入：没有铜锡，就在器表上做文章。",
+      "questions": "「康沃尔是西欧大部分陶罐的发源地」一句疑与「锡」有关（陶罐／锡矿？），来源与 OCR 均未能澄清，本卡照录；性别分配制度也无具体器物对应。"
+    }
+  ],
+  "mentions": []
+}

@@ -1,0 +1,2528 @@
+{
+ "doc_id": "2026-design-history-ch18-avant-garde",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "subject",
+   "id": "term-avant-garde-ch18",
+   "title": "\"先锋\"（avant-garde）",
+   "description": "原为军事术语，指军队在战场上的前驱位置；19 世纪起移用于艺术，指自居于社会前列、以形式与语言创新为务的艺术家群体。1845 年拉夫丹已用其指最前卫的社会潮流，但诗人、画家、设计师取用的是其\"激进程度适中\"的一面。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "avant-garde",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "“先锋”（avant-garde）这一术语"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "\"先锋\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "“先锋”（avant-garde）这一术语最开始是用来描述军队在战场上的位置"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "概念（艺术与社会位置）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "而现在也用来描述艺术"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "由军事位置词转为艺术与社会位置词：原指军队在战场上的前驱位置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这一术语最开始是用来描述军队在战场上的位置，而现在也用来描述艺术"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章用于指 19 世纪后期以语言与形式创新自居的诗人、画家、设计师；与拉夫丹所指的社会潮流有分别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "诗人、画家、设计师试图去把自己定位成一个激进程度适中的“先锋派”"
+      },
+      {
+       "block": "S0004",
+       "quote": "他们把更多的精力放在了语言创新、图像和形式创作"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "1845 年，拉夫丹论艺术使命的论文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词在英、德语中的接受时间",
+     "state": "inferred",
+     "basis": "英德语接受时间本章无据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "而现在也用来描述艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个军事词进入艺术，带进来的不是战术而是\"位置感\"——这决定了先锋派此后一百年的自我叙述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-laverdant-ch18",
+   "title": "加布里埃尔·德西雷·拉夫丹",
+   "description": "法国论者。1845 年撰文论艺术的使命，意在说明最前卫的社会潮流，主张艺术家的地位应在社会的前列。其预言的社会维度未被后来的诗人、画家、设计师承接，后者把精力放在语言创新、图像与形式创作上。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gabriel Désiré Laverdant",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "本章未记生卒年",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "论者（艺术使命论文作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "写了一篇关于艺术使命的论文，意在说明最前卫的社会潮流"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1845 年论艺术使命的论文（本章未记篇名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "1845 年论艺术使命的论文，主张艺术家应居于社会前列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文"
+      },
+      {
+       "block": "S0004",
+       "quote": "他声称艺术家的地位应在社会的前列"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其对社会出路的关切未被先锋派承接",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "而不是像加布里埃尔·德西雷·拉夫丹预感的那样，思考人文学科未来的出路"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生平与其他著作",
+     "state": "not_found",
+     "scope": "生平与其他著作本章无据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "写了一篇关于艺术使命的论文"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把\"先锋\"指向社会，后来的先锋派把它收回到形式——这条分岔是理解 20 世纪艺术自主性的起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-avant-garde-formalist-turn-ch18",
+   "title": "先锋派把\"先锋\"从社会纲领收缩为形式纲领",
+   "description": "拉夫丹式的先锋指最前卫的社会潮流并要求艺术家思考人文学科的出路，而 19 世纪末的诗人、画家、设计师虽自认先锋，却把主要精力放在语言创新、图像与形式创作上，未承接社会改造的议程。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "先锋派的自我理解以形式创新为核心，社会议程被悬置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "然而，他们把更多的精力放在了语言创新、图像和形式创作"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "诗人、画家、设计师（群体，本章未列名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "诗人、画家、设计师试图去把自己定位成一个激进程度适中的“先锋派”"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "法国是绘画与文学先锋派的中心试验田",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "法国是绘画和文学先锋派人士的中心试验田"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "印象派与象征派分别从视觉与语言两端拆解再现与格律",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "虽然印象派画家也描绘他们周围的世界，但他们的画风没有那么写实"
+      },
+      {
+       "block": "S0006",
+       "quote": "文学作品中，象征主义诗人探索可以唤起人类视觉、听觉和嗅觉感官的文字"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章把这一收缩记为对拉夫丹预感的偏离，而非进步",
+     "state": "inferred",
+     "basis": "本章只述偏离，未作价值评判",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "而不是像加布里埃尔·德西雷·拉夫丹预感的那样，思考人文学科未来的出路"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未论各国先锋派社会议程的差异",
+     "state": "inferred",
+     "basis": "国别差异本章未展开",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "法国是绘画和文学先锋派人士的中心试验田"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "形式主义不是先锋派的起点，而是它的一次选择——理解这一点才能解释它后来为何易被政治收编。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-avant-garde-economic-base-ch18",
+   "title": "先锋派的可能性条件：工业资本主义与私人赞助",
+   "description": "先锋派艺术的形成依赖两项物质条件：19 世纪后期工业革命的发展与资本主义的崛起；以及赞助商的支持——他们购买作品、委托任务或资助出版。许多艺术家另有继承遗产，得以自行择路。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "先锋派的形式激进并不排斥市场与赞助，反而以其为前提",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "如果没有19世纪后期工业革命的发展和资本主义的崛起，先锋派艺术也不可能形成"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "赞助商购买作品、委托任务、资助出版；不少艺术家另有继承遗产，可自主选择道路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "他们都有赞助商的支持，那些赞助商购买他们的艺术作品，委托他们任务或资助他们出版书籍"
+      },
+      {
+       "block": "S0012",
+       "quote": "很多情况下，艺术家自身有继承的遗产，这使他们可以追求自己想要的道路"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "批判的激进程度与赞助关系并存，二者不互相取消",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "无论艺术家对艺术和社会的批判有多么激进"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体赞助人姓名与金额",
+     "state": "not_found",
+     "scope": "赞助人姓名与金额本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "他们都有赞助商的支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把先锋派写成\"反市场\"是后来的神话；本章给出的是一张账单。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-avant-garde-mainstream-ch18",
+   "title": "先锋派形式在初期即被主流吸收",
+   "description": "在探索的最初期，许多新的先锋派文学与视觉形式就已融入文化主流，尽管形式差别细微；广告、出版设计、家具设计、外观设计与建筑设计都因先锋派的出现而改变。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "先锋派与商业应用之间不存在长时段的时间差，吸收在探索初期即发生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "在探索的最初期，很多新的先锋派的文学和视觉形式都融入到了文化主流当中，尽管形式只有细微的差别"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "广告；出版设计；家具设计；外观设计；建筑设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "广告、出版设计、家具设计、外观设计及建筑设计都因为先锋派的出现而发生了改变"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "形式差别被压缩为细微差异，主流取用的是形式而非纲领",
+     "state": "inferred",
+     "basis": "本章只记\"形式差别细微\"，未论吸收机制",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "尽管形式只有细微的差别"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体被吸收的案例与年份",
+     "state": "not_found",
+     "scope": "具体案例与年份本章无据",
+     "evidence": [
+      {
+       "block": "S0013",
+       "quote": "都因为先锋派的出现而发生了改变"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一句是本章的方法论枢纽：后面各节讲的都是\"形式如何落地\"，而不是\"艺术如何被误解\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "actor",
+   "id": "person-mallarme-ch18",
+   "title": "史蒂芬·马拉美",
+   "description": "1842—1898 年，法国诗人。主张诗歌语言应区别于日常语言、传达抽象而纯净的感觉；真正把精力转向页面文字视觉布局者。1897 年在《国际都市》发表《骰子一掷，不会改变偶然》，把文字拆成固定模式、让空白承担表意功能，并在 1914 年版本中改用更朴素的字体以强调文字的模式化。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stéphane Mallarmé, 1842—1898 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "史蒂芬·马拉美（Stéphane Mallarmé, 1842—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1842—1898 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "史蒂芬·马拉美（Stéphane Mallarmé, 1842—1898年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "诗人；版面实验者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "真正把精力直接转移到页面文字的视觉布局的人是史蒂芬·马拉美"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《骰子一掷，不会改变偶然》（1897 年发表于《国际都市》，1914 年另出改版）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "在他于1897年首次"
+      },
+      {
+       "block": "S0007",
+       "quote": "在1914年版本的诗中，为了让字体样式更加朴素和清晰"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "诗学主张：诗歌语言应传达抽象而纯净的感觉，区别于日常语言；页面空白承担表意",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "对于马拉美来说，页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "对与先锋派运动有关的诗人影响最为深刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "《骰子一掷，不会改变偶然》对那些与先锋派运动有关的诗人们产生的影响最为深刻"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其诗学论著与生平行事",
+     "state": "not_found",
+     "scope": "诗学论著与生平行事本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "他觉得诗歌的语言应该在学术界占一席之地"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把空白当作声音、把字体当作语气——20 世纪版面设计的第一块基石由一位诗人放下。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-un-coup-de-des-ch18",
+   "title": "《骰子一掷，不会改变偶然》（1897／1914）",
+   "description": "马拉美的版面诗：拒绝以规矩诗行堆砌文字，把文字拆成固定模式，如掷骰子的仪态；以页面空白传递静谧感，使词与空格之间形成中等的空间尺度；字体混用不同大小的常规罗马体斜体，1914 年版本改为更朴素的字体以强调文字的模式化。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "版面诗（印刷页面的文字排布）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "马拉美拒绝像传统的诗文一样，用规矩的诗行堆砌文字"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "史蒂芬·马拉美",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "真正把精力直接转移到页面文字的视觉布局的人是史蒂芬·马拉美"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1897 年首发；1914 年出改版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "在他于1897年首次"
+      },
+      {
+       "block": "S0007",
+       "quote": "在1914年版本的诗中"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷页面（纸张、铅字，本章未记具体纸墨）",
+     "state": "inferred",
+     "basis": "纸张与油墨本章未记",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "页面上空白空间的作用远不止背景这么简单"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以空白与字号差异代替格律，用直观感觉改变文本排版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "他设定了词与空格（声音与视觉）间中等的空间大小，用直观感觉改变了文本的排版（图18.01）"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "初版用混合字号的罗马体斜体；后出改版改用更朴素清晰的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "融合了不同大小的常规罗马字体的斜体形式"
+      },
+      {
+       "block": "S0007",
+       "quote": "为了让字体样式更加朴素和清晰，强调文字的模式化而不是字体多"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记《国际都市》首发本与后出改版，未记印数与售价",
+     "state": "not_found",
+     "scope": "印数与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "图 18.01：史蒂芬·马拉美，“骰子一掷，不会改变偶然”，《大都市》，1897 年 5 月。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各版的排字者与印刷所",
+     "state": "not_found",
+     "scope": "排字者与印刷所本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "《大都市》，1897 年 5 月"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它不只是一首诗，而是一份版面规范：此后所有\"把页面当空间\"的尝试都要回到这一页。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-page-space-as-meaning-ch18",
+   "title": "页面空白与字号差异承担表意功能",
+   "description": "马拉美的做法把版面从容器变成语句：空白不再只是背景，而传递静谧感，页面上文字如同其中的声音；词与空格之间的空间尺度被有意设定，字体的大小与体式也随之成为语气的一部分。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "版面诸要素（空白、字号、字体）本身即为表意手段，而非内容的容器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感，页面上的文字就像其中的声音"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "史蒂芬·马拉美",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "他设定了词与空格（声音与视觉）间中等的空间大小"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "文字被拆成固定模式，如掷骰子的仪态",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "他把文字拆分成固定的模式，像人掷骰子时的仪态一样"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《骰子一掷，不会改变偶然》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "用直观感觉改变了文本的排版（图18.01）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "20 世纪初与先锋派运动有关的诗人们受其影响最深",
+     "state": "inferred",
+     "basis": "本章只记影响最深，未列具体承袭者",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "《骰子一掷，不会改变偶然》对那些与先锋派运动有关的诗人们产生的影响最为深刻"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未论其在商业排版中的转用",
+     "state": "inferred",
+     "basis": "商业转用本章未展开",
+     "evidence": [
+      {
+       "block": "S0007",
+       "quote": "用直观感觉改变了文本的排版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条原则后来成为平面设计的常识；它在 1897 年是一次越界。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-expressionism-ch18",
+   "title": "表现主义（德国，1905 年前后起）",
+   "description": "以德累斯顿\"桥\"社与慕尼黑\"青骑士社\"为核心的德国艺术运动，借木版画的粗直刀痕与手绘棱角字体表达强烈情感；其海报与书籍设计并未远离同期\"适当海报派\"的图形，但对机械的大规模复制持顽强抵抗，保留个人姿态。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "艺术运动（视觉与文学）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "## · 表现主义"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "19 世纪末至一战前（本章以“桥”社成立原文记“1995年”与《青骑士年历》1912 年为节点）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "1995年，他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组"
+      },
+      {
+       "block": "S0026",
+       "quote": "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面"
+      }
+     ]
+    },
+    {
+     "key": "geographic_scope",
+     "value": "德累斯顿、慕尼黑、维也纳、柏林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "木版画的粗直刀痕；手绘棱角字体；平版海报上的重黑色刻字；对机械复制的抵抗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他们的非洲和海洋雕刻品依赖于又粗又直的线条"
+      },
+      {
+       "block": "S0027",
+       "quote": "表现主义艺术家的这些设计会继续传达他们对强大的机械复制品的顽强的抵抗"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "柯克纳、黑克尔、施密特－劳特劳夫、康定斯基、柯克西卡、席勒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "spread_channels",
+     "value": "期刊封面与书籍插图：《黎明》《行动》《风暴》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑"
+      }
+     ]
+    },
+    {
+     "key": "relation_to_prior",
+     "value": "上承高更对木版画与原始艺术的兴趣，远接丢勒的木版传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在塔希提岛的时候，高更对木版画有了新的认识"
+      },
+      {
+       "block": "S0023",
+       "quote": "在15世纪末到16世纪初，随着阿尔布雷特·丢勒（Albrecht Dürer）精湛的木版画的出现"
+      }
+     ]
+    },
+    {
+     "key": "contested_boundaries",
+     "value": "学者通常并不认为高更是德国表现派的先驱，但\"桥\"社奉其为前辈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "学者通常并不认为高更是德国表现派画家的先驱"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该运动的成员名单全貌与展历年表",
+     "state": "inferred",
+     "basis": "成员全貌与展历本章无据",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "表现主义在版画里找到了它的道德：刀痕不可复制地粗糙，正好对抗机械的光滑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-noa-noa-ch18",
+   "title": "《香味》（Noa Noa，1896 年首次出版）",
+   "description": "高更以塔希提生活为题材的木版画插图作品《香味》（Fragrant Scent），1896 年首次出版；他用木版画粗略的刻法表达强烈情感，与他1893—1894 年的画作《令人愉悦的地方》同一母题。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Noa Noa（《香味》，Fragrant Scent）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他以这种方式粗略地刻了他的插画《香味》（Noa Noa）（Fragrant Scent）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "插图本书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "作品诠释了他在塔希提岛的生活，该作品于1896年首次出版（图18.02）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "保罗·高更",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在塔希提岛的时候，高更对木版画有了新的认识"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1896 年首次出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "该作品于1896年首次出版（图18.02）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "木版画插图，刻法粗略",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他以这种方式粗略地刻了他的插画"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "塔希提岛生活的记录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "作品诠释了他在塔希提岛的生活"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版地、印数与插图幅数",
+     "state": "not_found",
+     "scope": "出版地、印数与插图幅数本章无据",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "该作品于1896年首次出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "画家改用木口木面的粗刀，是为了让情感不被印刷机磨平——这条理由在德国被完整继承。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-woodcut-emotional-print-ch18",
+   "title": "木版画被重新估价为\"强烈情感的载体\"",
+   "description": "木版画曾是几个世纪里大规模生产图像的主要方式，因比维克的木版雕刻无法画出优美线条而被弃用，后又因平版印刷术兴起而进一步被弃；高更却认为版画正是表达强烈情感的最佳载体，德国表现派与\"青骑士\"沿此路重拾木版。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "技术上的\"落后\"被重新读作表现上的\"有力\"，木版画由此回到先锋派手中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "但是对高更而言，版画正是表达强烈情感的最佳载体"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "保罗·高更；德国表现派画家；\"青骑士社\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "创作木版画成为那些与“青骑士社”（The Blue Rider）有关联的艺术家们重要的表达方式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "木版画因不能画优美线条而被弃，又因平版印刷术而再遭弃用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "因为不能画出优美的线条而被弃用，后来又因为平版印刷术的出现，旧式木版画遭受进一步遗弃"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《香味》插图；\"桥\"派书籍插图与期刊封面；《青骑士年历》封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记木版技术（木口／木面）的具体差别",
+     "state": "inferred",
+     "basis": "木口与木面之别本章未论",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "在几个世纪以前大规模生产图像的重要方式就是采用木版画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "媒介史里没有单向的进步：被淘汰的技术总在某个时刻被重新赋予意义。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-die-brucke-ch18",
+   "title": "“桥”社（Die Brücke，德累斯顿）",
+   "description": "德累斯顿的青年艺术家团体，成员包括柯克纳、黑克尔、施密特－劳特劳夫；以木版画为主要表达方式，受德累斯顿民族志博物馆所藏非洲与海洋雕刻启发，刀痕粗直。原文记其组成于\"1995年\"，与图 18.03 所记 1906 年宣言不合，当为笔误。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Die Brücke（The Bridge，\"桥\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "原文作“1995年”，与图 18.03 所记 1906 年宣言不合，当为笔误",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "1995年，他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组"
+      },
+      {
+       "block": "S0021",
+       "quote": "“‘桥’派宣言”，木版画，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "德累斯顿；成员另在柏林活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "柯克纳、黑克尔、施密特－劳特劳夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木版画、书籍插图、期刊封面、展览目录封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "在展览中这些艺术家创作的木版画作品都成为了书本的插图、广告画和目录封面"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "柯克纳（宣言与字体作者）；黑克尔（标题页）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "柯克纳在对“桥”派发表的1906宣言中，重点介绍了他手绘的棱角分明的字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成员退出与团体解散时间",
+     "state": "not_found",
+     "scope": "解散时间与成员变动本章无据",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个以\"桥\"为名的团体，把自己架在非洲雕刻与德国木版传统之间——取名即纲领。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-kirchner-ch18",
+   "title": "厄恩斯特·路德维希·柯克纳",
+   "description": "1880—1938 年，\"桥\"社核心成员。1906 年为\"桥\"社宣言手绘棱角分明的字体，被视为前无古人；不为追摹丢勒的柔美线条，而以纸上的水墨斑点突出木板不规则的平面；另为作家多布林与诗人海姆的书作标题页与内容页，并为《黎明》等期刊刻制标题。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ernst Ludwig Kirchner, 1880—1938 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1938 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；木版画家；字体与标题页设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "重点介绍了他手绘的棱角分明的字体，堪称是前无古人（图18.03）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "\"桥\"社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "柯克纳在对“桥”派发表的1906宣言中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“桥”派宣言（1906）；《雷丁监狱之歌》之外的标题页与内容页；《黎明》刻字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "恩斯特·路德维希·基尔希纳，“‘桥’派宣言”，木版画，1906 年"
+      },
+      {
+       "block": "S0024",
+       "quote": "而柯克纳给德国作家阿尔弗德·多布林（Alfred Döblin）的书以及表现主义诗人史蒂芬·海姆（Stephen Heym）创作了相似的标题页和内容页"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其木版以水墨斑点突出木板不规则平面，不追摹丢勒式柔美线条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "柯克纳并没有刻意向丢勒早期画的柔美线条靠近，而是在纸上用随意的水墨斑点来突出木板不规则的平面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其迁居与晚年经历",
+     "state": "not_found",
+     "scope": "迁居与晚年经历本章无据",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言上的字是他手写的——字体在这里不是排版，而是签名。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-heckel-ch18",
+   "title": "埃里希·黑克尔",
+   "description": "1883—1970 年，\"桥\"社成员。为奥斯卡·王尔德《雷丁监狱之歌》设计标题页并以常规字母衬托其插图；为《黎明》刻制标题。其标题页做法代表\"桥\"社把书籍当作整体木版作品的处理方式。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Erich Heckel, 1883—1970 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "埃里希·黑克尔（Erich Heckel, 1883—1970年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1970 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "埃里希·黑克尔（Erich Heckel, 1883—1970年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；木版画家；标题页设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "黑克尔设计了标题页"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "\"桥\"社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《雷丁监狱之歌》标题页与插图；《黎明》刻字标题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "用常规的字母去衬托他为作家奥斯卡·王尔德的《雷丁监狱之歌》（Ballad of Reading Gaol）所作的插图"
+      },
+      {
+       "block": "S0024",
+       "quote": "《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其版画数量与晚期转向",
+     "state": "not_found",
+     "scope": "版画数量与晚期转向本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "黑克尔设计了标题页"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以\"常规字母\"衬托木刻插图，是一种克制的排版判断——让文字退后，让刀痕说话。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-schmidt-rottluff-ch18",
+   "title": "卡尔·施密特－劳特劳夫",
+   "description": "1884—1976 年，\"桥\"社三位创办成员之一，与柯克纳、黑克尔同属来自德累斯顿的青年艺术家群体；本章未记其具体作品与设计分工。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Karl Schmidt-Rotluff, 1884—1976 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1976 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；\"桥\"社成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "\"桥\"社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其具体作品",
+     "state": "not_found",
+     "scope": "具体作品本章无据",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "这些年轻艺术家包括"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅在成员名单中提及，未展开其设计与版画",
+     "state": "inferred",
+     "basis": "本章无其专段",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "这些年轻艺术家包括"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "入册而未被展开——这类成员在知识图谱里保留为\"在场者\"，避免史观只记住两三个名字。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-brucke-manifesto-1906-ch18",
+   "title": "“桥”派宣言（木版画，1906）",
+   "description": "柯克纳 1906 年为\"桥\"社所作的宣言木版画，其重点在手绘的棱角分明字体，被视为前无古人；他不追摹丢勒的柔美线条，而以纸上的水墨斑点突出木板不规则的平面。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "宣言木版画（文字与图像合一）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "恩斯特·路德维希·基尔希纳，“‘桥’派宣言”，木版画，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "厄恩斯特·路德维希·柯克纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "柯克纳在对“桥”派发表的1906宣言中，重点介绍了他手绘的棱角分明的字体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1906 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "“‘桥’派宣言”，木版画，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木版（本章未记木种与印数）",
+     "state": "inferred",
+     "basis": "木种与印数本章未记",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "而是在纸上用随意的水墨斑点来突出木板不规则的平面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以手绘棱角字体与水墨斑点取代雕版工整，强调木板的物理性质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "重点介绍了他手绘的棱角分明的字体，堪称是前无古人（图18.03）"
+      },
+      {
+       "block": "S0023",
+       "quote": "柯克纳并没有刻意向丢勒早期画的柔美线条靠近"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只记 1906 年一件，未记存世份数与藏地",
+     "state": "not_found",
+     "scope": "存世份数与藏地本章无据",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "木版画，1906 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记宣言文字内容",
+     "state": "not_found",
+     "scope": "宣言文字内容本章无据",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "柯克纳在对“桥”派发表的1906宣言中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言的载体就是宣言的内容：手写的棱角字比任何句子都更直接地宣告了立场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-angular-hand-lettering-ch18",
+   "title": "以手绘棱角字体取代雕版工整字",
+   "description": "\"桥\"派把字体当作刀痕的延伸：柯克纳在 1906 年宣言上用手绘的棱角分明字体，故意留下水墨斑点以显出木板的不规则平面；这一做法把排字从\"工艺精度\"转向\"手的在场\"。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "字体的价值在于留下手的痕迹与材料的阻力，而非排版的匀整",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "重点介绍了他手绘的棱角分明的字体，堪称是前无古人（图18.03）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "厄恩斯特·路德维希·柯克纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "柯克纳在对“桥”派发表的1906宣言中"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "不以丢勒式的柔美线条为标准，而以粗直刀痕为表现手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "他们的非洲和海洋雕刻品依赖于又粗又直的线条"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "\"桥\"派宣言；书籍标题页与内容页；期刊封面刻字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "在展览中这些艺术家创作的木版画作品都成为了书本的插图、广告画和目录封面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该字体是否被铸成铅字",
+     "state": "inferred",
+     "basis": "是否铸字本章无据",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "重点介绍了他手绘的棱角分明的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "手写字在此不是复古，而是对机械排字的一次拒绝——这是版面史上\"反排版\"的第一步。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-der-anbruch-ch18",
+   "title": "《黎明》（Der Anbruch）",
+   "description": "与表现主义运动有关的柏林文化期刊，其标题由黑克尔雕刻；与《行动》《风暴》同属\"桥\"派艺术家为其创作木版封面的期刊群。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Der Anbruch（Dawn，《黎明》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文化期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "柏林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "本章未记编者",
+     "state": "not_found",
+     "scope": "编者与出版者本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面木版插画；标题由黑克尔雕刻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "由黑克尔雕刻的标题"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起止年",
+     "state": "not_found",
+     "scope": "起止年本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《黎明》（Der Anbruch）（Dawn）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其期数与存世情况",
+     "state": "not_found",
+     "scope": "期数与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "由黑克尔雕刻的标题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "期刊在这里充当展览墙：封面木刻让表现主义每周进入报摊。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-die-aktion-ch18",
+   "title": "《行动》（Die Aktion）",
+   "description": "与表现主义运动有关的柏林文化期刊，由弗兰茨·菲弗特编辑，\"桥\"派艺术家为其封面创作木版插画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Die Aktion（Action，《行动》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文化期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "与表现主义运动有关"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "柏林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "弗兰茨·菲弗特（编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "由弗兰茨·菲弗特（Franz Pfemfert）编辑"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面木版插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起止年与期数",
+     "state": "not_found",
+     "scope": "起止年与期数本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《行动》（Die Aktion）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其政治立场演变",
+     "state": "inferred",
+     "basis": "政治立场本章未论",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "由弗兰茨·菲弗特（Franz Pfemfert）编辑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "编辑的名字被写下，画家的名字被省略——期刊史里\"谁署名\"本身就是一种立场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-der-sturm-ch18",
+   "title": "《风暴》（Der Sturm）",
+   "description": "与表现主义运动有关的柏林文化期刊，由赫瓦尔·瓦尔登编辑，\"桥\"派艺术家为其封面创作木版插画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Der Sturm（The Storm，《风暴》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文化期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "这些期刊与表现主义运动有关"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "柏林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "赫瓦尔·瓦尔登（编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "由赫瓦尔·瓦尔登（Herwarth Walden）编辑"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面木版插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "为一些柏林文化期刊的封面创作木版插画"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起止年与期数",
+     "state": "not_found",
+     "scope": "起止年与期数本章无据",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "《风暴》（Der Sturm）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其与画廊、出版社的连带关系",
+     "state": "inferred",
+     "basis": "连带机构本章未论",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "由赫瓦尔·瓦尔登（Herwarth Walden）编辑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《风暴》把期刊、画廊、出版社绑成一体，是 20 世纪\"媒体—展览\"复合体的早期样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-kokoschka-ch18",
+   "title": "奥斯卡·柯克西卡",
+   "description": "1886—1980 年，维也纳艺术家。1908 年为维也纳艺术展的戏剧表演绘制海报，以《圣母怜子》的独特诠释描绘两个危险人物；同年以木版画表现诗作《睡梦中的男孩》，运用弗洛伊德梦的解析；其重黑色刻字或由拉里奇的刻字理论衍生。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Oskar Kokoshka, 1886—1980 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1980 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；海报与木版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1908 年维也纳艺术展戏剧海报；木版画《睡梦中的男孩》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报"
+      },
+      {
+       "block": "S0026",
+       "quote": "柯克西卡曾经用木版画去表现他1908年创作的诗“睡梦中的男孩”（Die Träumenden Knaben）（Dreaming Boys）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "作品以极端情绪与绝望情感为内容，海报用几行重黑色刻字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "这些艺术家画的画带有极端的情绪和绝望的情感，在他们的海报中使用几行重黑色的刻字"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其剧作与晚期流亡经历",
+     "state": "not_found",
+     "scope": "剧作与流亡经历本章无据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "维也纳的版画不刻田园，刻的是弗洛伊德式的噩梦——表现主义的另一条支流。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-schiele-ch18",
+   "title": "埃贡·席勒",
+   "description": "1890—1918 年，维也纳艺术家，与柯克西卡、奥本海姆同以平版印刷海报为艺术展与戏剧演出宣传；其作品带极端情绪与绝望情感，海报使用几行重黑色刻字。本章未记其具体海报作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Egon Schiele, 1890—1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "埃贡·席勒（Egon Schiele, 1890—1918 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "埃贡·席勒（Egon Schiele, 1890—1918 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；海报作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "维也纳先锋派圈子（本章未记组织名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "在维也纳浓厚的文化环境和精神温室中工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其具体海报",
+     "state": "not_found",
+     "scope": "具体海报作品本章无据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "埃贡·席勒（Egon Schiele, 1890—1918 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章只在与柯克西卡并列时提及",
+     "state": "inferred",
+     "basis": "本章无其专段",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）、马克斯·奥本海姆 （Max Oppenheim, 1885—1954 年）和埃贡·席勒（Egon Schiele, 1890—1918 年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同被列入维也纳三人组，却无一件作品被点名——这类条目在图谱里标为\"旁证\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-larisch-lettering-theory-ch18",
+   "title": "拉里奇的刻字理论（维也纳）",
+   "description": "鲁道夫·冯·拉里奇的刻字理论主张以重黑色、少行数的刻字作视觉重心；该理论前些年曾影响维也纳分离派的绘画方式，又经此路影响柯克西卡等人在海报中使用几行重黑色刻字。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "刻字应作为视觉重心：行数少、笔画重、字形自制，而非照排现成字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "在他们的海报中使用几行重黑色的刻字，这大概是由鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论中衍生出来的"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "鲁道夫·冯·拉里奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "这大概是由鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论中衍生出来的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "拉里奇此前已影响维也纳分离派艺术家的绘画方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "而拉里奇前些年曾对维也纳分离派艺术家的绘画方式产生了重要的影响"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "柯克西卡 1908 年维也纳艺术展戏剧海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章以\"大概\"记其影响路径，属推测性归属",
+     "state": "inferred",
+     "basis": "原文用\"大概\"，未给出直接证据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "这大概是由鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论中衍生出来的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其著作名与任教机构",
+     "state": "not_found",
+     "scope": "著作名与任教机构本章无据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "维也纳的现代性是从\"写字\"开始的——这条线与德国的木刻线并行而不同源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-blue-rider-ch18",
+   "title": "“青骑士社”（The Blue Rider，慕尼黑）",
+   "description": "慕尼黑的艺术家组织，核心人物是来自俄罗斯的瓦西里·康定斯基；木版画是其成员重要的表达方式，康定斯基以木版画制 1912 年《青骑士年历》封面及 1913 年《和谐》插图。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "The Blue Rider（“青骑士社”）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "“青骑士社”（The Blue Rider）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "慕尼黑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "“青骑士社”是慕尼黑的一个艺术家组织"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "瓦西里·康定斯基（核心人物）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "社里的核心人物是来自俄罗斯的瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木版画、年鉴封面与书籍插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "创作木版画成为那些与“青骑士社”（The Blue Rider）有关联的艺术家们重要的表达方式"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年份",
+     "state": "not_found",
+     "scope": "成立年份本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "“青骑士社”是慕尼黑的一个艺术家组织"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成员全貌与展览",
+     "state": "not_found",
+     "scope": "成员全貌与展览本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "“青骑士社”是慕尼黑的一个艺术家组织"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与\"桥\"社的团体宣言不同，青骑士更像一个围绕出版与展览的松散网络。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-kandinsky-ch18",
+   "title": "瓦西里·康定斯基",
+   "description": "1866—1944 年，俄国出身，慕尼黑\"青骑士社\"核心人物，被很多学者认为是第一个画纯抽象画的人；以木版画制 1912 年《青骑士年历》封面，并为 1913 年出版的著作《和谐》作插图。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wassily Kandinsky, 1866—1944 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1944 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；木版画家；书籍插图作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "“青骑士社”（核心人物）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "社里的核心人物是来自俄罗斯的瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《青骑士年历》封面（1912）；《和谐》（1913）插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面以及他自己1913年出版的著作《和谐》（Klänge）的插图"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被很多学者认为是第一个画纯抽象画的人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他被很多学者认为是第一个画纯抽象画的人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其理论著作与教学经历",
+     "state": "not_found",
+     "scope": "理论著作与教学经历本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "抽象画的起点与一本年鉴的封面在同一段文字里出现——形式革命与出版是同一件事。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "annual",
+   "role": "subject",
+   "id": "publication-blaue-reiter-almanach-ch18",
+   "title": "《青骑士年历》（Blaue Reiter Almanach，1912）",
+   "description": "1912 年出版的年鉴，封面由康定斯基以木版画制成；与《和谐》插图同属\"青骑士\"以木版为媒介的出版实践。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Blaue Reiter Almanach（《青骑士年历》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "《青骑士年历》（Blaue Reiter Almanach）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "年鉴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "1912年出版的《青骑士年历》（Blaue Reiter Almanach）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "本章未记编者（康定斯基为封面作者）",
+     "state": "not_found",
+     "scope": "编者姓名本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "康定斯基木版封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "本章未记其篇目与作者",
+     "state": "not_found",
+     "scope": "篇目与作者本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "《青骑士年历》（Blaue Reiter Almanach）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版地与印数",
+     "state": "not_found",
+     "scope": "出版地与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "1912年出版的《青骑士年历》（Blaue Reiter Almanach）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "年鉴是宣言的实体形式：一次印刷，把一群人的立场固定下来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-expressionism-vs-sachplakat-ch18",
+   "title": "表现主义图形与\"适当海报派\"的同代并置",
+   "description": "表现主义的海报与书籍设计无法远离同期柏林与慕尼黑的\"适当海报派\"图形；但表现主义艺术家对商业艺术几乎无影响，其设计回归德国传统的书本插图与库奇式字体，并在机械复制主导大众传播的年代坚持个人姿态。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "表现主义与商业海报在同一时期分享图形资源，却走向相反的取向：前者保留个人姿态，后者服务信息传达",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "表现主义派的海报和书籍设计不可能远离同属一个时期的来自柏林和慕尼黑的“适当海报派”（Sachplakat）艺术家的图形"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "机械的大规模复制在 20 世纪早期已主导大众传播",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "因为机械的大规模复制在20世纪早期已在大众传播中占主导地位"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "表现主义设计回归德国传统的书本插图与受过训练的排字设计师的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "他们的设计回归到了德国传统的书本插图和类似鲁道夫·库奇"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "表现主义对商业艺术影响甚微",
+     "state": "inferred",
+     "basis": "原文作\"对商业艺术几乎没什么影响\"，此处仅取同义转述",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "即使表现主义艺术家对商业艺术几乎没什么影响"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "以个人姿态抵抗机械复制，成为其历史位置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "表现主义艺术家的这些设计会继续传达他们对强大的机械复制品的顽强的抵抗"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两者的具体客户与委托关系",
+     "state": "inferred",
+     "basis": "客户与委托关系本章未论",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "“适当海报派”（Sachplakat）艺术家的图形"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一座城市、同一批印刷厂，两条路：一条通向说服，一条通向抵抗。",
+   "questions": ""
+  }
+ ]
+}

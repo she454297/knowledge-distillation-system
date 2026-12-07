@@ -1,0 +1,2152 @@
+{
+ "doc_id": "2026-design-history-ch09-exhibition-britain",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-great-exhibition-1851-ch09",
+   "title": "万国工业博览会",
+   "description": "1851年5月在伦敦水晶宫开幕的第一届世界博览会，由英国改革者策划以推动出口。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "万国工业博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1851年5月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1851年5月，万国工业博览会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伦敦的水晶宫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "在位于伦敦的水晶宫开幕"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "英国官员亨利·科尔以及维多利亚女王的丈夫阿尔伯特亲王领头的改革者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "这次博览会由一批设计学科领域的改革者策划组织，领头人是英国官员亨利·科尔（Henry Cole）以及维多利亚女王的丈夫阿尔伯特（Albert）亲王。"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "将本国产品推入世界市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "他们将这次世博会看作将本国产品推入世界市场的一条渠道。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "由一批设计学科领域的改革者策划组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "这次博览会由一批设计学科领域的改革者策划组织"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "在位于伦敦的水晶宫开幕",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "在位于伦敦的水晶宫开幕"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记开幕、组织者与动因，不记全部展品与各国展区",
+     "state": "inferred",
+     "basis": "来源本段只作总述",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "1851年5月，万国工业博览会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它放在英国工业强国与出口扩张的语境中叙述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "building-crystal-palace-ch09",
+   "title": "水晶宫",
+   "description": "第一届世界博览会的主场馆，采用玻璃和钢铁建成。本卡只记来源所述的材料与设计者。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "第一届世界博览会的主场馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "“水晶宫”是第一届世界博览会的主场馆"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "在位于伦敦的水晶宫开幕"
+      }
+     ]
+    },
+    {
+     "key": "original_name",
+     "value": "水晶宫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "“水晶宫”是第一届世界博览会的主场馆"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃和钢铁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "采用玻璃和钢铁材质建成的建筑"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·帕克斯顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记场馆的材料与设计者，不记全部建造过程",
+     "state": "inferred",
+     "basis": "来源另段才述建造",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "水晶宫的建造历时九个月"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出其名称来自《Punch》编辑的讽刺评论。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-paxton-ch09",
+   "title": "约瑟夫·帕克斯顿",
+   "description": "设计水晶宫的英国造园师，曾设计温室。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Paxton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "约瑟夫·帕克斯顿（Joseph Paxton）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1801—1865年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "约瑟夫·帕克斯顿（1801—1865年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "造园师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "由曾经设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "水晶宫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其水晶宫方案与温室经验，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作方案衔接",
+     "evidence": [
+      {
+       "block": "S0038",
+       "quote": "帕克斯顿基于早年的温室设计经验提出由铁与玻璃材质构成的建筑方案得以实施。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他的温室经验视为水晶宫方案得以实施的条件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-henry-cole-ch09",
+   "title": "亨利·科尔",
+   "description": "英国公务员、设计改革者，世博会与设计学校的主要推动人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Cole",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "亨利·科尔（Henry Cole）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1808—1882年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "英国公务员亨利·科尔（1808—1882年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国公务员；设计改革者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "英国公务员亨利·科尔（1808—1882年）"
+      },
+      {
+       "block": "S0014",
+       "quote": "科尔在设计史上所扮演的角色是改革者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "日用茶具；萨默利艺术产品公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      },
+      {
+       "block": "S0020",
+       "quote": "1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "档案局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "曾就职于档案局，并在此开始他的行政生涯"
+      }
+     ]
+    },
+    {
+     "key": "name_variants",
+     "value": "费列克斯·萨默利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他化名费列克斯·萨默利（Felix Summerly）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其改革角色与代表性作为，不记全部公务经历",
+     "state": "inferred",
+     "basis": "来源只作角色说明",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "他完全接受英国皇室的任命，并严格按照相关要求执行管理权力。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他为核心串起设计学校、学报与博览会三件事。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-prince-albert-ch09",
+   "title": "阿尔伯特亲王",
+   "description": "维多利亚女王的丈夫，与科尔共同领衔世博会策划。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Albert",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "维多利亚女王的丈夫阿尔伯特（Albert）亲王"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "维多利亚女王的丈夫",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "维多利亚女王的丈夫阿尔伯特（Albert）亲王"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "领衔策划万国工业博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "领头人是英国官员亨利·科尔（Henry Cole）以及维多利亚女王的丈夫阿尔伯特（Albert）亲王。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其在世博会策划中的角色，不记其全部公共活动",
+     "state": "inferred",
+     "basis": "来源只作领衔陈述",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "领头人是英国官员亨利·科尔（Henry Cole）以及维多利亚女王的丈夫阿尔伯特（Albert）亲王。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他与科尔并列为博览会改革者群体的领头人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-industrial-resource-conversion-ch09",
+   "title": "以科技转化资源的工业观念",
+   "description": "来源对英国工业产量增长方式的解释：不靠消耗更多自然资源，而靠科技与机械转化资源。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这些产量并不是以消耗更多的自然资源实现的，而是运用先进的科学技术和机械设备将所掌握的资源转化为可用的材料和产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这些产量并不是以消耗更多的自然资源实现的，而是运用先进的科学技术和机械设备将所掌握的资源转化为可用的材料和产品。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "英国已经成为世界领先的工业强国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "当时，英国已经成为世界领先的工业强国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源对增长方式的解释，不把这一解释推广为普遍规律",
+     "state": "inferred",
+     "basis": "来源只作英国个案陈述",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "仅考虑原材料一项，就消耗了世界三分之二的煤炭"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一观念与英国的资源消耗数据并列陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-coal-smog-pollution-ch09",
+   "title": "燃煤引发的严重城市污染",
+   "description": "来源所述英国城市因燃煤蒸汽动力而出现的严重空气污染。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "燃煤引发的严重城市空气污染",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "从而引发了严重污染。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "来源未给明确起止",
+     "state": "not_found",
+     "scope": "来源本段只描述污染状态，未给起止年月",
+     "evidence": []
+    },
+    {
+     "key": "cause",
+     "value": "煤炭燃烧产生的煤烟被排放到城市空气中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "煤炭燃烧产生的煤烟被排放到城市空气中"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "工厂运营所需的蒸汽动力来自于燃煤烧水",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "工厂运营所需的蒸汽动力来自于燃煤烧水"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "家庭和工厂的烟囱吐出浓烟，遮挡住很多城市上空的阳光",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "家庭和工厂的烟囱吐出浓烟，遮挡住很多城市上空的阳光"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的污染成因与现象，不记治理措施",
+     "state": "inferred",
+     "basis": "来源只作状态陈述",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "英国几乎没有采取任何环保措施"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把污染与英国工业领先并列陈述，未作因果判断。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "context",
+   "id": "institution-select-committee-ch09",
+   "title": "艺术与制造特选委员会",
+   "description": "1835年英国政府为应对法国出口产品威胁而成立，调查英国设计问题。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艺术与制造特选委员会（Select Committee on Arts and Manufactures）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "成立了艺术与制造特选委员会（Select Committee on Arts and Manufactures）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1835年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "1849年提请召开世界博览会的决议实际要追溯到1835年，当时的英国政府感受到法国出口产品对于本国经济的威胁，于是成立了艺术与制造特选委员会"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "英国政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "当时的英国政府感受到法国出口产品对于本国经济的威胁，于是成立了艺术与制造特选委员会"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "来源未列委员名单",
+     "state": "not_found",
+     "scope": "来源本段只记成立缘由与宗旨",
+     "evidence": []
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记成立缘由与宗旨，不记全部调查记录",
+     "state": "inferred",
+     "basis": "来源只引宗旨",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "希望“在本国的民众（特别是制造业群体）中征询传播艺术知识和设计原则的最佳方法”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把1849年的世博会决议追溯到该委员会。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-design-schools-ch09",
+   "title": "设计学校",
+   "description": "特选委员会建议所促成的新式学校，培养设计师而非艺术家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "设计学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1837年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "1837年，第一所设计学校建成开班"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "特选委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他明确强调其位于伦敦的学校把重点放在装饰设计上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记首校成立与教学取向，不记各分校沿革",
+     "state": "inferred",
+     "basis": "来源另段才述分校",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "主要教授绘画课程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称其为特选委员会最重要的成就。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-ornamental-art-ch09",
+   "title": "装饰品艺术",
+   "description": "学院派对设计的命名，来源记其与室内艺术的区分之争。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "ornamental art",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "（ornamental art）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "装饰品艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "“装饰品艺术”（ornamental art）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "学院派对于设计的命名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "“装饰品艺术”（ornamental art）这一学院派对于设计的命名"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "与传统室内艺术区分开来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "关于如何将“装饰品艺术”（ornamental art）这一学院派对于设计的命名与传统的室内艺术区分开来"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "这一学院派对于设计的命名"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记词义与区分问题，不记争论全程",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他们进行过长时间的讨论。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这场命名争论放在设计学校课程设计的语境中。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-grammar-of-ornament-ch09",
+   "title": "装饰规则",
+   "description": "设计学校辩论中产生的概念，指可用于产品设计的装饰性元素合集。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "grammar of ornament",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "（grammar of ornament）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "装饰规则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "“装饰规则”（grammar of ornament）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "一系列可用于产品设计的装饰性元素的合集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "它指的是一系列可用于产品设计的装饰性元素的合集。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "与欧文·琼斯的《装饰法则》书名区分：此处指辩论中产生的概念",
+     "state": "inferred",
+     "basis": "来源两处分别叙述概念与书名",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "这场辩论中产生了“装饰规则”（grammar of ornament）的概念"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "这场辩论中产生了“装饰规则”（grammar of ornament）的概念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记概念在来源中的定义，不推及后世用法",
+     "state": "inferred",
+     "basis": "来源只作派生称谓",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "如果设计师在这个概念下进行产品和艺术创造，那么就会被称作装饰设计师。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与“装饰设计师”的称谓联系起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-dyce-ch09",
+   "title": "威廉·戴斯",
+   "description": "伦敦设计学校的著名教师与艺术家，强调装饰设计。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Dyce",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "威廉·戴斯（William Dyce, 1806—1864年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1806—1864年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "威廉·戴斯（William Dyce, 1806—1864年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "著名教师和艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "威廉·戴斯（William Dyce, 1806—1864年）是一位著名教师和艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "其伦敦学校把重点放在装饰设计上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他明确强调其位于伦敦的学校把重点放在装饰设计上，而非其他。"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "伦敦的设计学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "他明确强调其位于伦敦的学校把重点放在装饰设计上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其教学取向，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另段只列名",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "联系了一批广受尊敬的学院派画家和雕塑家，如威廉·戴斯"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明设计学校的教学重点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-female-school-of-design-ch09",
+   "title": "女子设计学校",
+   "description": "1843年在伦敦开学的政府下设女子设计学校。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "女子设计学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "一所政府下设的女子设计学校于 1843 年在伦敦开学"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1843年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "一所政府下设的女子设计学校于 1843 年在伦敦开学"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "一所政府下设的女子设计学校于 1843 年在伦敦开学"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "范尼·麦克兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "校长是艺术家范尼·麦克兰（Fanny Mclan, 1814—1897 年）"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "45 位来自英国中上流社会的年轻女性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "45 位来自英国中上流社会的年轻女性在一间教室中工作和学习。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记开办、校长与学生构成，不记后续校史",
+     "state": "inferred",
+     "basis": "来源只作后续简述",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "此后两年，这里变成了中产及以上阶 层妇女的私立学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与学生谋求谋生手艺的愿望联系起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-fanny-mclan-ch09",
+   "title": "范尼·麦克兰",
+   "description": "女子设计学校校长、艺术家，1857年被迫离职。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fanny Mclan",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "范尼·麦克兰（Fanny Mclan, 1814—1897 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1814—1897 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "范尼·麦克兰（Fanny Mclan, 1814—1897 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "校长是艺术家范尼·麦克兰"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "担任女子设计学校校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "直到 1857 年疑似被迫离职之前，麦克兰一直担任校长职位。"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "女子设计学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "校长是艺术家范尼·麦克兰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其校长身份与离职，不记其艺术作品",
+     "state": "inferred",
+     "basis": "来源只作任职陈述",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "直到 1857 年疑似被迫离职之前"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源对其离职用了“疑似被迫”的限定，本卡照录。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-design-school-branches-ch09",
+   "title": "公办设计学校分校",
+   "description": "1842至1852年间在工业城市设立的分校网络。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "公办分校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "总共有 21 家公办分校"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1842 到 1852 年间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "1842 到 1852 年间，总共有 21 家公办分校"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "曼彻斯特、伯明翰、谢菲尔德、纽卡斯尔、考文垂、利兹和其他城市",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯尔（Newcastle）、考文垂（Coventry）、利兹（Leeds）和其他城市创立或捐建成立"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "21 家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "总共有 21 家公办分校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记分校数量、城市与学生构成，不记各校单独沿革",
+     "state": "inferred",
+     "basis": "来源只作总体陈述",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "这些学校的学生包括了夜校工人以及他们的孩子。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出女生参加课程时经常遭到男性歧视。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-redgrave-ch09",
+   "title": "理查德·瑞德格瑞福",
+   "description": "学院派画家，参与萨默利艺术产品公司并设计马克杯。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Redgrave",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1804—1888年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "学院派画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "联系了一批广受尊敬的学院派画家和雕塑家，如威廉·戴斯、理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为萨默利艺术产品公司设计马克杯；负责洗礼仪式杯具原创图纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+      },
+      {
+       "block": "S0021",
+       "quote": "理查德·瑞德格瑞福负责原创图纸的绘制。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其为公司所做的两类工作，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另段才述主编身份",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "艺术家理查德·瑞德格瑞福作为杂志主编"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以他说明艺术家与制造商合作的两种方式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-horsley-ch09",
+   "title": "约翰·考克特·霍斯利",
+   "description": "为第一张圣诞节贺卡设计插图的艺术家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Callcott Horsley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1817—1903年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一张圣诞节贺卡的插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他还制作了第一张圣诞节贺卡，并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记这张贺卡的插图工作，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作争议陈述",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "引发了一些争议。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出插图因儿童喝酒画面引发争议。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-first-christmas-card-ch09",
+   "title": "第一张圣诞节贺卡",
+   "description": "科尔化名制作的贺卡，由霍斯利设计插图。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "圣诞节贺卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他还制作了第一张圣诞节贺卡"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·考克特·霍斯利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "并由艺术家约翰·考克特·霍斯利（John Callcott Horsley, 1817—1903年）设计插图"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "来源未给题名",
+     "state": "not_found",
+     "scope": "来源本段只记制作与插图者",
+     "evidence": []
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记制作与插图者",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指来源所述的第一张圣诞节贺卡这一设计对象，不推及后续贺卡",
+     "state": "inferred",
+     "basis": "来源用“第一张”限定",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "他还制作了第一张圣诞节贺卡"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记制作者、插图者及插图争议，不记存世情况",
+     "state": "inferred",
+     "basis": "来源只作争议陈述",
+     "evidence": [
+      {
+       "block": "S0015",
+       "quote": "由于插图展示了一个儿童喝酒的画面，引发了一些争议。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与科尔不满儿童书籍质量一事并列叙述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-cole-tea-service-ch09",
+   "title": "科尔日用茶具",
+   "description": "科尔1846年为艺术协会竞赛设计的素白骨瓷茶具，由明顿生产。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "日用茶具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "素白色骨瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "在对茶壶、碗、杯子、碟子和奶壶的素白色骨瓷设计上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1846年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "明顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "科尔说服了著名的瓷器制造商明顿（Minton）以他为名生产这套茶具"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "体现出他崇尚简约的理念和风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "体现出他崇尚简约的理念和风格。"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "作为茶壶把手的公羊羊头造型以及作为壶嘴的另一种动物头造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "茶具的主要装饰元素是，作为茶壶把手的公羊羊头造型以及作为壶嘴的另一种动物头造型。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指科尔设计的这套茶具，不推及明顿其他产品",
+     "state": "inferred",
+     "basis": "来源指单套设计",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "科尔说服了著名的瓷器制造商明顿（Minton）以他为名生产这套茶具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记材料、年份、制造商与装饰，不记烧制工艺",
+     "state": "inferred",
+     "basis": "来源只作背景说明",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "科尔在装饰艺术上没有接受过训练"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它作为科尔在艺术制造领域唯一的作品。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-summerly-art-manufactures-ch09",
+   "title": "萨默利艺术产品公司",
+   "description": "1847年科尔创建的英国最早的设计公司之一，聚集艺术家与制造商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "萨默利艺术产品公司（Summerly's Art Manufactures）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "萨默利艺术产品公司（Summerly's Art Manufactures）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1847年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "1847年，科尔创建了英国最早的设计公司之一"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "亨利·科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "威廉·戴斯、理查德·瑞德格瑞福以及约翰·贝尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0020",
+       "quote": "联系了一批广受尊敬的学院派画家和雕塑家，如威廉·戴斯、理查德·瑞德格瑞福（Richard Redgrave, 1804—1888年）以及约翰·贝尔（John"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "花瓶、陶土罐、盛面包的盘子、面包切片刀、台灯、衣帽架、洗礼仪式杯具以及书信架、刷握盒与墨水台",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "生产出了花瓶、陶土罐、盛面包的盘子、面包切片刀、台灯、衣帽架、洗礼仪式杯具以及书信架、刷握盒与墨水台等用具。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记创办、参与者与产品类别，不记公司经营数据",
+     "state": "inferred",
+     "basis": "来源只作角色判断",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "相较于制造商身份，他更像是一个设计推动者。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把科尔定位为中间人而非制造商。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-simple-design-vs-historicism-ch09",
+   "title": "简约设计反对历史风格混搭",
+   "description": "科尔倾向简约设计，反对同时代制造商混搭历史风格的花哨设计。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "倾向于进行简约的设计，而非当时的大多数制造商混搭杂糅的埃及风格、哥特式、文艺复兴风格、巴洛克或洛可可风格的花哨设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "他倾向于进行简约的设计，而非当时的大多数制造商混搭杂糅的埃及风格、哥特式、文艺复兴风格、巴洛克或洛可可风格的花哨设计。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "科尔遵循了18世纪的英国制造商的开明传统"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "科尔遵循了18世纪的英国制造商的开明传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "科尔遵循了18世纪的英国制造商的开明传统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的取向，不记其理论化表述",
+     "state": "inferred",
+     "basis": "来源只作动机陈述",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "深知必须生产有品位的产品来与对手们竞争。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一取向与出口竞争联系起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-redgrave-mug-ch09",
+   "title": "瑞德格瑞福马克杯",
+   "description": "瑞德格瑞福1848年为萨默利公司设计的马克杯，1865年才投入生产。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "马克杯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "理查德·瑞德格瑞福",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1848年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "萨默利艺术产品公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+      }
+     ]
+    },
+    {
+     "key": "production_method",
+     "value": "在1865年才投入生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "在1865年才投入生产"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "浮雕天使的装饰元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "加入了浮雕天使的装饰元素"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记设计、生产与装饰",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该设计版本，不推及实际投产的各件实物",
+     "state": "inferred",
+     "basis": "来源用“版本之一”限定",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "这件产品很可能只是他设计出的版本之一。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计年份、投产年份与装饰，不记销售情况",
+     "state": "inferred",
+     "basis": "来源只作观念对照",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "这与科尔所欣赏的简约设计理念相违背"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它说明瑞德格瑞福自己的装饰观念与科尔不同。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-ornament-as-structure-ch09",
+   "title": "装饰是产品结构的一部分",
+   "description": "瑞德格瑞福的装饰观念：装饰应是产品结构的一部分而非附属物。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "装饰应当是产品结构的一部分，而非它的附属物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "他认为装饰应当是产品结构的一部分，而非它的附属物。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "理查德·瑞德格瑞福",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "瑞德格瑞福1848年为萨默利艺术产品公司设计的马克杯"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "这与科尔所欣赏的简约设计理念相违背",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "这与科尔所欣赏的简约设计理念相违背"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该观念在来源中的表述，不记其后续影响",
+     "state": "inferred",
+     "basis": "来源只作观念对照",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "也与瑞德格瑞福自己的装饰观念不一致"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以马克杯的浮雕天使装饰作为这一观念的对照案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "competition",
+   "role": "context",
+   "id": "event-society-of-arts-competition-ch09",
+   "title": "艺术协会竞赛",
+   "description": "1846年艺术协会举办、科尔以茶具参赛的竞赛。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "艺术协会举办的竞赛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "艺术协会（Society of Arts）举办的竞赛"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1846年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "亨利·科尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "为参加艺术协会举办的竞赛而设计的日用茶具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "日用茶具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记参赛事实与产物，不记评奖结果",
+     "state": "inferred",
+     "basis": "来源另述销售",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "后来的销售情况非常理想。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为科尔在艺术制造领域唯一作品的由来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-industrial-quality-crisis-ch09",
+   "title": "行会没落后的工业品质危机",
+   "description": "来源所述18世纪中叶行会没落后英国制造业品质下降的状况。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "行会没落给英国产业管理留下真空",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "18世纪中叶，行会的没落给英国产业管理留下了一片真空"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "18世纪中叶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "18世纪中叶，行会的没落给英国产业管理留下了一片真空"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "行会的没落",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "18世纪中叶，行会的没落给英国产业管理留下了一片真空"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "制造商们抛弃了对产品的质量保证，追求在尽可能短的时间内实现更高的产量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "制造商们抛弃了对产品的质量保证，追求在尽可能短的时间内实现更高的产量。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "英国产能过快的增长已经难以保证工业制造具备传统工匠手工制品所独有的品质",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "英国产能过快的增长已经难以保证工业制造具备传统工匠手工制品所独有的品质。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的品质危机，不记行会制度全貌",
+     "state": "inferred",
+     "basis": "来源只作举例",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "例如，手 工制造的陶瓷、银器或家具中文雅精致的品位就很难在工厂制造中实现。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它解释特选委员会成立的背景。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-design-education-for-designers-ch09",
+   "title": "设计学校培养设计师而非艺术家",
+   "description": "来源所述设计学校的培养目标与教学方式。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计学校的成立目的在于培养设计师，而不是像传统艺术学院一样培养艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "特选委员会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "老师们也尽量选取具有一定历史价值的产品代替传统的人体模特进行教学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "老师们也尽量选取具有一定历史价值的产品代替传统的人体模特进行教学。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的培养目标和教学方式，不记课程设置全貌",
+     "state": "inferred",
+     "basis": "来源只作课程概述",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "主要教授绘画课程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把培养目标与选用历史产品作教具并列陈述。",
+   "questions": ""
+  }
+ ]
+}

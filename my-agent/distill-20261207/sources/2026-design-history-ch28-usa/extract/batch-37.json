@@ -1,0 +1,673 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-37",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-behaviorist-advertising-ch28",
+   "title": "广告作为\"销售的科学\"与行为主义心理学",
+   "description": "产业界求助行为主义心理学家，用实验方法激发消费者购买，削弱了美术总监、插画师与文案的自发性。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "产业界渴望将广告发展成一门销售的科学，求助于行为主义心理学家，用实验方法激发消费者购买广告促销的商品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "产业界渴望将广告发展成一门销售的科学，并求助于约翰·B.华生这样的心理学家"
+      },
+      {
+       "block": "S0372",
+       "quote": "他将实验方法用于广告，激发消费者购买广告促销"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "第一次世界大战末，增强广告效果的理论在美国比其他任何地方都得到了更快的发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "第一次世界大战末，增强广告效果的理论在美国比其他任何地方都得到了更快的发展"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "依赖心理学作为工具设计广告活动减少了美术总监、插画师、文案的自发性，他们不得不在一个指导广告创作的动机框架下工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "依赖心理学作为一种工具设计广告活动减少了美术总监、插画师、文案的自发性，他们不得不在一个指导广告创作的动机框架下工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体实验数据",
+     "state": "not_found",
+     "scope": "具体实验数据未见于本章",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "他将实验方法用于广告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国广告区别于欧洲艺术主导传统的科学化转向。",
+   "questions": "具体实验数据需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-john-b-watson-ch28",
+   "title": "约翰·B.华生",
+   "description": "行为主义创立者、心理学家，曾受雇于智威汤逊广告公司并把实验方法用于广告。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "约翰·B.华生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "并求助于约翰·B.华生这样的心理学家"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "心理学家；行为主义创立者；曾受雇于智威汤逊广告公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "华生是行为主义的创立者，曾受雇于智威汤逊广告公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "试图通过实验方法让心理学更加科学，并将实验方法用于广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "华生试图通过实验方法让心理学更加科学，他将实验方法用于广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0372",
+       "quote": "并求助于约翰·B.华生这样的心理学家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把行为主义心理学引入广告效果研究。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "context",
+   "id": "institution-calkins-holden-ch28",
+   "title": "卡尔金斯 & 霍尔登广告公司",
+   "description": "在赋予广告非凡视觉品质方面领先的公司，拥有成为行业榜样的自有美术部，1929年开设工业造型部门。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "卡尔金斯 & 霍尔登广告公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "和他的卡尔金斯&霍尔登公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "欧内斯特·埃尔莫·卡尔金斯；美术总监汤姆·霍尔；J.C.莱恩德克、任·克拉克等插画师；沃尔特·道文·提革曾在美术部工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "欧内斯特·埃尔莫·卡尔金斯和他的卡尔金斯&霍尔登公司"
+      },
+      {
+       "block": "S0375",
+       "quote": "卡尔金斯 & 霍尔登公司的美术总监汤姆·霍尔（TomHall，生卒不详）"
+      },
+      {
+       "block": "S0375",
+       "quote": "卡尔金斯 & 霍尔登公司聘用了几位著名艺术家和插画师"
+      },
+      {
+       "block": "S0376",
+       "quote": "沃尔特·道文·提革成为工业设计师之前，曾在这个部门工作过几年"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "赋予广告非凡的视觉品质；拥有自己的美术部并成为其他广告公司榜样；1929年开设工业造型部门，为许多客户设计和重新设计包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "在赋予广告非凡的视觉品质方面处于领先地位"
+      },
+      {
+       "block": "S0376",
+       "quote": "除了雇佣一些业绩斐然的自由插画师，卡尔金斯&霍尔登公司还拥有自己的美术部，它成为了其他广告公司的榜样"
+      },
+      {
+       "block": "S0397",
+       "quote": "1929年，恩斯特·艾莫加入卡尔金斯&霍尔登广告公司后，在公司内开设了一个工业造型部门"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "和他的卡尔金斯&霍尔登公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国广告公司美术部制度的样板。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-european-vs-american-advertising-ch28",
+   "title": "美国动机框架与欧洲艺术家自主性的差异",
+   "description": "依赖心理学的美国广告代理方式，完全不同于欧洲广告中艺术家有很大余地创造视觉吸引力作品的方式。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "依赖心理学的美国广告代理工作方式完全不同于源自大多数欧洲广告的方式，在欧洲广告中艺术家有很大的余地去创造有视觉吸引力的海报或其他平面媒介",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "这种方式完全不同于源自大多数欧洲广告的美国广告代理公司的工作方式，在欧洲广告中，艺术家有很大的余地去创造有视觉吸引力的海报或其他平面媒介"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该对比的具体案例",
+     "state": "not_found",
+     "scope": "具体案例未见于本章",
+     "evidence": [
+      {
+       "block": "S0374",
+       "quote": "这种方式完全不同于源自大多数欧洲广告的美国广告代理公司的工作方式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是理解本章现代艺术进入美国广告的阻力框架。",
+   "questions": "具体案例需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-jc-leyendecker-ch28",
+   "title": "J.C. 莱恩德克（J. C. Leyendecker）",
+   "description": "以《星期六晚邮报》封面和广告插图闻名的插画师，创造\"箭牌衣领男士\"形象。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "J. C. Leyendecker",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "J.C. 莱恩德克（J. C. Leyendecker, 1874—1951）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家、插画师；以《星期六晚邮报》封面和广告插图闻名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "如以《星期六晚邮报》的封面和广告插图而闻名的 J.C. 莱恩德克"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "创造\"箭牌衣领男士\"形象；也为B.库帕海默联合公司、哈特·马克斯公司和因特沃·索克斯公司设计男性服饰广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "莱恩德克的“箭牌衣领男士”"
+      },
+      {
+       "block": "S0375",
+       "quote": "莱恩德克也被其他男性服饰公司聘请做设计，如 B. 库帕海默联合公司、哈特·马克斯公司和因特沃·索克斯（Interwoven Sox）公司"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1874—1951",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "J.C. 莱恩德克（J. C. Leyendecker, 1874—1951）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "完整作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "J.C. 莱恩德克（J. C. Leyendecker, 1874—1951）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他塑造了战间期美国广告中最具辨识度的男性形象。",
+   "questions": "完整作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-arrow-collar-man-ch28",
+   "title": "\"箭牌衣领男士\"广告形象",
+   "description": "汤姆·霍尔提议、莱恩德克以情人查尔斯·比奇为模特绘制，把衣领作为整体着装的一部分来呈现。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "广告形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "莱恩德克的“箭牌衣领男士”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "J.C.莱恩德克（以情人查尔斯·比奇为模特）；美术总监汤姆·霍尔提议绘制英俊男士",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "卡尔金斯 & 霍尔登公司的美术总监汤姆·霍尔（TomHall，生卒不详）决定为箭牌衣领的广告绘制一位英俊的男士"
+      },
+      {
+       "block": "S0375",
+       "quote": "莱恩德克的“箭牌衣领男士”以他的情人查尔斯·比奇为模特"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确媒介",
+     "state": "not_found",
+     "scope": "具体媒介未见于本章",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "决定为箭牌衣领的广告绘制一位英俊的男士"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指为箭牌衣领广告绘制、以查尔斯·比奇为模特的\"箭牌衣领男士\"形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "决定为箭牌衣领的广告绘制一位英俊的男士，他戴的箭牌衣领是整体着装的一部分，而不仅仅展示衣领本身"
+      },
+      {
+       "block": "S0375",
+       "quote": "莱恩德克的“箭牌衣领男士”以他的情人查尔斯·比奇为模特"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把衣领作为整体着装的一部分而非单独展示；塑造温文尔雅、穿着无可挑剔的男性角色，迷住打扮精致的美国有闲阶层妇女；呼应\"吉布森女孩\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "他戴的箭牌衣领是整体着装的一部分，而不仅仅展示衣领本身"
+      },
+      {
+       "block": "S0375",
+       "quote": "正如查尔斯·戴纳·吉布森（Charles Dana Gibson）以前将“吉布森女孩”塑造为世纪之交的理想女性"
+      },
+      {
+       "block": "S0375",
+       "quote": "塑造了一位温文尔雅、穿着无可挑剔的男性角色，他迷住了一位打扮精致的美国有闲阶层的妇女"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其投放刊物",
+     "state": "not_found",
+     "scope": "投放刊物未见于本章",
+     "evidence": [
+      {
+       "block": "S0375",
+       "quote": "为箭牌衣领的广告绘制一位英俊的男士"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是以生活方式和人物魅力替代产品特写的广告范式。",
+   "questions": "投放刊物需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-rene-clarke-ch28",
+   "title": "任·克拉克（René Clarke）",
+   "description": "从插画师升至设计总监，为韦森烹饪油制作广告，1927年被卡尔金斯撰文赞扬。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "René Clarke",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "任·克拉克（René Clarke, 1886—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画师；设计总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "开始在金斯和霍尔顿广告公司担任插画师，最终成为了设计总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为韦森烹饪油制作广告，描绘烹饪油从韦森金属罐倾倒到煎锅上；1927年被卡尔金斯撰文赞扬",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "他为韦森烹饪油制作的广告，通过描绘烹饪油从一个韦森金属罐倾倒到煎锅上"
+      },
+      {
+       "block": "S0376",
+       "quote": "1927年的一篇文章中，卡尔金斯赞扬克拉克是一位"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "任·克拉克（René Clarke, 1886—1969）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整广告目录",
+     "state": "not_found",
+     "scope": "完整广告目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "任·克拉克（René Clarke, 1886—1969）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是美术部晋升为设计总监的现代主义实践者。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-wesson-oil-ad-ch28",
+   "title": "韦森烹饪油广告（任·克拉克）",
+   "description": "描绘烹饪油从金属罐倾倒到煎锅上，说服家庭主妇以液态烹饪油替换酥油，并采用\"联合销售\"技巧。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "他为韦森烹饪油制作的广告"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "任·克拉克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "他为韦森烹饪油制作的广告"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确媒介",
+     "state": "not_found",
+     "scope": "具体媒介未见于本章",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "他为韦森烹饪油制作的广告"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指任·克拉克为韦森烹饪油制作的、描绘烹饪油从金属罐倾倒到煎锅上的广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "他为韦森烹饪油制作的广告，通过描绘烹饪油从一个韦森金属罐倾倒到煎锅上，说服家庭主妇应尽快将酥油替换为液态烹饪油"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "说服家庭主妇尽快将酥油替换为液态烹饪油；有时伴随多叶沙拉或丰盛蛋糕，即\"联合销售\"技巧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "说服家庭主妇应尽快将酥油替换为液态烹饪油"
+      },
+      {
+       "block": "S0376",
+       "quote": "这个图像有时还伴随着多叶的沙拉或丰盛的蛋糕，这是一种被称为“联合销售”的技巧"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其投放刊物",
+     "state": "not_found",
+     "scope": "投放刊物未见于本章",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "他为韦森烹饪油制作的广告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是卡尔金斯眼中现代艺术被商业采纳的代表。",
+   "questions": "投放刊物需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-calkins-modernism-commerce-ch28",
+   "title": "卡尔金斯论现代主义艺术被商业采纳",
+   "description": "卡尔金斯认为克拉克在商业需求与艺术可能性之间发现交汇点，广告可把现代艺术的乐趣带给广大公众。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "卡尔金斯认为克拉克在商业实际需求与艺术无限可能性之间发现交汇点；克拉克描绘的韦森烹饪油罐代表现代主义艺术被商业所采纳，成为把现代艺术乐趣带给广大公众的方式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "卡尔金斯赞扬克拉克是一位“在商业的实际需求和艺术无限的、梦想不到的可能性之间发现了交汇点的艺术家"
+      },
+      {
+       "block": "S0376",
+       "quote": "虽然卡拉卡描绘的韦森烹饪油易拉罐算不上前卫艺术，但对卡尔金斯而言，它们代表现代主义艺术被商业所采纳，通过促销商品，成为了一种将现代艺术的乐趣带给广大公众的方式"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "尽管卡尔金斯支持现代主义，但它只限于偶尔的广告中，大部分的广告还依赖于传统现实主义的插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "尽管卡尔金斯支持现代主义，但它只限于偶尔的广告中，大部分的广告还依赖于传统现实主义的插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该观点的完整文章",
+     "state": "not_found",
+     "scope": "完整文章未见于本章",
+     "evidence": [
+      {
+       "block": "S0376",
+       "quote": "1927年的一篇文章中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它划出了现代主义进入美国广告的限度。",
+   "questions": "完整文章需另查。"
+  }
+ ]
+}

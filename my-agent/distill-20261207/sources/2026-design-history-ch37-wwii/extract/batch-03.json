@@ -1,0 +1,675 @@
+{
+ "doc_id": "2026-design-history-ch37-wwii",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-britain-air-defense-ch37",
+   "title": "英国防空与海战战略",
+   "description": "英国以空袭与海战为战略重点，先进防空系统助皇家空军抵御德国空中力量。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "早在德国拒绝从波兰撤军以前，英国就已经开始了其全方位的战前军事准备，并于1939年9月正式对德宣战。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "早在德国拒绝从波兰撤军以前，英国就已经开始了其全方位的战前军事准备，并于1939年9月正式对德宣战。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "无论在战前还是在战争期间，英国的军事努力都显得庞杂丰富。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "无论在战前还是在战争期间，英国的军事努力都显得庞杂丰富。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "早在德国拒绝从波兰撤军以前，英国就已经开始了其全方位的战前军事准备，并于1939年9月正式对德宣战。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-british-ministry-supply-ch37",
+   "title": "英国供应部",
+   "description": "1939年成立统筹三军供应设备，管理皇家军械工厂生产炸药、弹药、枪械、坦克与装甲车。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "英国备战工作的几个重点，一是设计生产常规武器和优化电讯系统；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "英国备战工作的几个重点，一是设计生产常规武器和优化电讯系统；"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1939年的供应部（MOS）负责对这三个部门进行供应设备的统筹。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "1939年的供应部（MOS）负责对这三个部门进行供应设备的统筹。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "英国备战工作的几个重点，一是设计生产常规武器和优化电讯系统；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-churchill-trenchard-ch37",
+   "title": "丘吉尔与特伦查德",
+   "description": "丘吉尔任一战海军大臣时推动陆地委员会与坦克，后任首相积极促进新武器与产量。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "1936年，政府任命托马斯·英斯基普（Thomas Inskip）爵士出任国防部长，其职能是监督和推行英国的军备振兴计划。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "1936年，政府任命托马斯·英斯基普（Thomas Inskip）爵士出任国防部长，其职能是监督和推行英国的军备振兴计划。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "在第一次世界大战期间，初任海军大臣的丘吉尔，负责建立了皇家海军的陆地委员会，这一组织生产了世界上第一门坦克。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "在第一次世界大战期间，初任海军大臣的丘吉尔，负责建立了皇家海军的陆地委员会，这一组织生产了世界上第一门坦克。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "这项设计是由一个巨大的犁与一个旋转圆筒构成的，它们一起运动从两个方向进行挖掘，形成5英尺深8英尺宽的壕沟。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这项设计是由一个巨大的犁与一个旋转圆筒构成的，它们一起运动从两个方向进行挖掘，形成5英尺深8英尺宽的壕沟。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "1936年，政府任命托马斯·英斯基普（Thomas Inskip）爵士出任国防部长，其职能是监督和推行英国的军备振兴计划。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cultivator-no6-ch37",
+   "title": "耕种者6号挖掘装甲车",
+   "description": "丘吉尔推动的巨型犁与旋转圆筒装甲车可挖5英尺深壕沟，因法国沦陷失去用途并于1943年取消。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "尽管陆军部对这一计划缺乏热情，丘吉尔依然希望以这种装甲车装备军队。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "尽管陆军部对这一计划缺乏热情，丘吉尔依然希望以这种装甲车装备军队。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这项设计是由一个巨大的犁与一个旋转圆筒构成的，它们一起运动从两个方向进行挖掘，形成5英尺深8英尺宽的壕沟。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "这项设计是由一个巨大的犁与一个旋转圆筒构成的，它们一起运动从两个方向进行挖掘，形成5英尺深8英尺宽的壕沟。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0057",
+       "quote": "尽管陆军部对这一计划缺乏热情，丘吉尔依然希望以这种装甲车装备军队。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-dmwd-ch37",
+   "title": "海军部杂项武器发展董事局",
+   "description": "1940年成立，俗称惠泽与道奇，由古德韦负责开发非常规反潜武器与声学装置。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "海军部的杂项武器发展董事局（DMWD），成立于1940年，俗称为惠泽（Wheezers）和道奇（Dodgers）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "海军部的杂项武器发展董事局（DMWD），成立于1940年，俗称为惠泽（Wheezers）和道奇（Dodgers）。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "海军部杂项武器发展董事局（DMWD）开展了广泛的项目。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "海军部杂项武器发展董事局（DMWD）开展了广泛的项目。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "海军部的杂项武器发展董事局（DMWD），成立于1940年，俗称为惠泽（Wheezers）和道奇（Dodgers）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-panjandrum-ch37",
+   "title": "潘扬德朗火箭车",
+   "description": "双轮火箭推进爆破车因稳定性差偏移一侧，未能在诺曼底登陆中使用。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "这个部门的一个重大失误是没有对“潘扬德朗”（Panjandrum）进行确实可信的实验。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "这个部门的一个重大失误是没有对“潘扬德朗”（Panjandrum）进行确实可信的实验。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "这个部门的一个重大失误是没有对“潘扬德朗”（Panjandrum）进行确实可信的实验。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-mir-soe-ch37",
+   "title": "军事情报研究处与特别行动处",
+   "description": "MIR成立于1938年研究非常规武器，1940年与第四处合并为SOE，支持游击战与间谍破坏。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "战争指挥部拥有自己的秘密武器开发部门，即成立于1938年的军事情报研究处（MIR）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "战争指挥部拥有自己的秘密武器开发部门，即成立于1938年的军事情报研究处（MIR）。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "丘吉尔出任首相后，他将军事情报研究处（MIR）和第四处合并成一个新的组织——特别行动处（SOE）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "丘吉尔出任首相后，他将军事情报研究处（MIR）和第四处合并成一个新的组织——特别行动处（SOE）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "战争指挥部拥有自己的秘密武器开发部门，即成立于1938年的军事情报研究处（MIR）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-habbakuk-pykrete-ch37",
+   "title": "哈巴库克与皮克雷特",
+   "description": "派克提出冰与木浆混合材料皮克雷特以建巨型航母，样机在加拿大制造但1943年项目叫停。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "新成立的部门在战争中期的几年中与联合作战部办公室密切合作，组建了包括陆军和海军部队的突击队袭击德国。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "新成立的部门在战争中期的几年中与联合作战部办公室密切合作，组建了包括陆军和海军部队的突击队袭击德国。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "新成立的部门在战争中期的几年中与联合作战部办公室密切合作，组建了包括陆军和海军部队的突击队袭击德国。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-station-nine-ch37",
+   "title": "第九站",
+   "description": "1940年成立的绝密实验室，由多尔芬负责开发军用车辆、设备、炸药、伪装与生化战装备，项目以Wel为前缀。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "特种作战指挥部有个绝密实验室被称为第 九站，其职责是开发专业的军事装备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "特种作战指挥部有个绝密实验室被称为第 九站，其职责是开发专业的军事装备。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "特种作战指挥部有个绝密实验室被称为第 九站，其职责是开发专业的军事装备。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-welbike-welchman-ch37",
+   "title": "威尔士自行车与微型潜艇",
+   "description": "可空投折叠摩托车Welbike供伞兵使用，Welman微型潜艇攻击浮船坞失败，Welfreighter未能投入欧洲战场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "多尔芬与前赛车工程师哈里·李斯特（Harry Lester，生卒不详）共同为伞兵发明了一种可以折叠起来放在一个降落伞空投容器中的小型摩托车，代号为威尔士自行车（Welbike）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "多尔芬与前赛车工程师哈里·李斯特（Harry Lester，生卒不详）共同为伞兵发明了一种可以折叠起来放在一个降落伞空投容器中的小型摩托车，代号为威尔士自行车（Welbike）。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "（Welfreighter）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "（Welfreighter）。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "威尔士飞船的外观看起来像一个传统的摩托艇，拥有一个额外插入的空桅杆和帆彼此连接起来将其掩饰成为一艘渔船。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "威尔士飞船的外观看起来像一个传统的摩托艇，拥有一个额外插入的空桅杆和帆彼此连接起来将其掩饰成为一艘渔船。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "多尔芬与前赛车工程师哈里·李斯特（Harry Lester，生卒不详）共同为伞兵发明了一种可以折叠起来放在一个降落伞空投容器中的小型摩托车，代号为威尔士自行车（Welbike）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-md1-churchill-toys-ch37",
+   "title": "MD1与丘吉尔的玩具店",
+   "description": "杰弗里斯与麦克雷负责的秘密武器实验室，开发黏性炸弹、帽贝地雷、PIAT反坦克武器与铅笔雷管。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "当军事情报研究处（MIR）和第四处合并成特别行动处时，军事情报研究处的另一部分则构成了一个新的秘密武器的研究和开发的实验室——国防部 MD1。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "当军事情报研究处（MIR）和第四处合并成特别行动处时，军事情报研究处的另一部分则构成了一个新的秘密武器的研究和开发的实验室——国防部 MD1。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "当军事情报研究处（MIR）和第四处合并成特别行动处时，军事情报研究处的另一部分则构成了一个新的秘密武器的研究和开发的实验室——国防部 MD1。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-british-tanks-ch37",
+   "title": "英国坦克与霍巴特怪物",
+   "description": "英国重防空轻地面武器，维克斯轻型坦克装甲薄，克伦威尔较成功，霍巴特怪物为诺曼底登陆改装。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英国的战略重点强调防空，较少关注地面常规武器。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "英国的战略重点强调防空，较少关注地面常规武器。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1934年设计的维克斯（Vickers）是最广泛使用的陆地车辆，是一款通用运输装甲车。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "1934年设计的维克斯（Vickers）是最广泛使用的陆地车辆，是一款通用运输装甲车。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "英国的战略重点强调防空，较少关注地面常规武器。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-sten-gun-ch37",
+   "title": "斯登冲锋枪",
+   "description": "敦刻尔克后沙伯特与图尔皮以德国MP38为原型设计钢管焊接冲锋枪，廉价快速生产约十万件。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "英军从敦刻尔克撤离，损失了大量武器，大量新的机枪急需迅速补充。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "英军从敦刻尔克撤离，损失了大量武器，大量新的机枪急需迅速补充。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "英军从敦刻尔克撤离，损失了大量武器，大量新的机枪急需迅速补充。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": "",
+   "batch": "batch-03"
+  }
+ ]
+}

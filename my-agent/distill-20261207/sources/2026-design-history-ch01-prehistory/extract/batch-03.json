@@ -1,0 +1,497 @@
+{
+  "doc_id": "2026-design-history-ch01-prehistory",
+  "batch": "batch-03",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "subject",
+      "id": "culture-acheulean-ch01",
+      "title": "阿舍利文化（Acheulean）",
+      "aliases": [
+        "Acheulean",
+        "Mode 2",
+        "阿舍利工具"
+      ],
+      "description": "奥杜韦工具之后的新式石器文化，与「Mode 2」相关，以心形、锥形、卵形手斧为代表，石料两端对称处理。2026-12-03 由 `term` 迁入 `culture.archaeological_culture` 建档；迁入时补得一处原词：本章 S0020 已出现「阿舍利（Acheulean）」，原卡记 `term_original` 为「无值」，属漏引。卡片只记录本章给出的陈述。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以命名遗址、传播时间与器物组合界定。",
+          "state": "inferred",
+          "basis": "本章以命名遗址与器物组合界定它，未给族属或政体",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "它的名字起源于法国亚眠一个叫圣阿舍利的郊区"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "170 万年前开始向整个非洲与亚洲、欧洲大多数地方传播；起始与终止年代本章未给。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "发展于非洲；传播范围包括非洲、亚洲与欧洲大多数地方。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "虽然阿舍利工具发展于非洲"
+            },
+            {
+              "block": "S0021",
+              "quote": "传播到整个非洲和亚洲及欧洲的大多数地方"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "以心形、锥形、卵形等形状划分的手斧为主，另含切肉刀、刮刀与再加工的鳞片刀；石料两端对称处理，故称「两面器」；材料除鹅卵石、圆石外，亦用火石、石英等天然岩石打制；除锤石外，还用骨、鹿角与木材制斧；又称「Mode 2」。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "与“Mode 2”工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧"
+            },
+            {
+              "block": "S0022",
+              "quote": "阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征"
+            },
+            {
+              "block": "S0022",
+              "quote": "除了不同形状的手斧，阿舍利工具中还包括切肉刀、刮刀和再加工的鳞片刀"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "阿舍利手斧（图 1.02，图注标公元前 500,000 至公元前 300,000 年间）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "图1.02：阿舍利手斧，公元前500,000至公元前300,000年间"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "名「阿舍利工具」，原词 Acheulean；发展地在非洲，名字却起源于法国亚眠的圣阿舍利郊区——19 世纪在那里发现样品，此后该名覆盖全欧亚同类器物。名称由后来研究者给出，来源未记当时用语。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0020",
+              "quote": "从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分"
+            },
+            {
+              "block": "S0021",
+              "quote": "它的名字起源于法国亚眠一个叫圣阿舍利的郊区，19世纪人们在那里发现了这些工具的样品"
+            }
+          ]
+        },
+        {
+          "key": "relation_to_prior",
+          "value": "属奥杜韦工具之后的「新式工具」，出现于奥杜韦制造衰落时期；形状比奥杜韦工具更具目的性。来源只称先后与差别，未称直接演化。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具"
+            },
+            {
+              "block": "S0022",
+              "quote": "所制成的形状也比奥杜韦时期的工具更具目的性"
+            }
+          ]
+        },
+        {
+          "key": "transformation",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "所引 S0020–S0022、S0029 均未给阿舍利文化的终止年代与去向；本卡不据后文推断"
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源一律称「阿舍利工具」而非「阿舍利文化」，却按考古学文化的命名法（依首次发现地）命名；它究竟是文化、石器工业还是器物类型，本章未表态。",
+          "state": "inferred",
+          "basis": "全章只出现「阿舍利工具」「阿舍利石器」，未出现「阿舍利文化」",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "虽然阿舍利工具发展于非洲"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "只记命名、传播时间、器物组合与形制特征；不记分期细分、各类型年代序列与打制技术参数。与 `work-acheulean-handaxe-ch01` 分工：本卡记整体形态与扩散，器物卡记单件。",
+          "state": "inferred",
+          "basis": "所引四块只给命名、传播与器类，未给分期细分与技术参数",
+          "evidence": [
+            {
+              "block": "S0022",
+              "quote": "阿舍利工具在石头的两端经过了对称处理"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以它标出奥杜韦之后的一次工具形制转变，并把「对称」作为该工业的识别特征。",
+      "questions": "来源未给该类工具在西欧以外各地区的具体年代，也未说明「Mode 2」编号体系的由来。图 1.02 图注标公元前 500,000 至公元前 300,000 年，与正文「170 万年前开始传播」相容但不构成区间上下限，本卡不把图注年代升为文化年代。",
+      "anchor_quote": "虽然阿舍利工具发展于非洲，但是它的名字起源于法国亚眠一个叫圣阿舍利的郊区"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-acheulean-handaxe-ch01",
+      "title": "阿舍利手斧",
+      "aliases": [
+        "手斧",
+        "两面器"
+      ],
+      "description": "阿舍利工具中以心形、锥形、卵形划分的一类石制工具，石料两端经对称处理，故又称两面器。卡片描述的是这一器物类型，不是某一件出土实物。",
+      "fields": [
+        {
+          "key": "object_type",
+          "value": "手斧（石制工具）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "以心形、锥形、卵形等形状划分的几种类型的手斧"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "170 万年前（该类工具开始传播的时期）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "鹅卵石或圆石；火石、石英等天然岩石；另有以骨头、鹿角和木材制作的斧子",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0022",
+              "quote": "尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成"
+            },
+            {
+              "block": "S0022",
+              "quote": "除了锤石，工具制造者还用骨头、鹿角和木材制作斧子"
+            }
+          ]
+        },
+        {
+          "key": "variants",
+          "value": "心形斧（形似梨子，带圆头）；锥形斧（尖头）；卵形斧（浑圆，刀刃与把手之间无明显区分）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "心形斧外形类似梨子，带有一个圆头；锥形斧是尖头；卵形斧是浑圆形的，其刀刃部分和把手之间没有明显的区分"
+            }
+          ]
+        },
+        {
+          "key": "procedures",
+          "value": "以锤石打制；石料两端作对称处理，故称两面器",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0022",
+              "quote": "阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征"
+            }
+          ]
+        },
+        {
+          "key": "structure_joint",
+          "value": "整器由单块石料打制，无连接件",
+          "state": "inferred",
+          "basis": "来源所述工序只涉及对石料两端作对称处理，未提及任何拼接或绑缚",
+          "evidence": [
+            {
+              "block": "S0022",
+              "quote": "阿舍利工具在石头的两端经过了对称处理"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "多种用途：从树上伐取木材、切肉、刮切兽皮；来源称用途只是一种推测。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "不仅能用于从树上伐取木材或者切肉，也能用于刮切兽皮"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "所制成的形状比奥杜韦时期的工具更具目的性；有推测认为制作者能提前预想工具使用的几个步骤。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0022",
+              "quote": "所制成的形状也比奥杜韦时期的工具更具目的性"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡描述的是“阿舍利手斧”这一器物类型，不是任何一件具体出土实物；图 1.02 所示的实例年代区间（公元前 500,000 至公元前 300,000 年）只属于该图版所摄的那件标本。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0029",
+              "quote": "图1.02：阿舍利手斧，公元前500,000至公元前300,000年间"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡与奥杜韦砍斫器、莫斯特工具的界限不在本卡论述；手斧的象征性用途另见主张卡，本卡只记实用用途的推测。",
+          "state": "inferred",
+          "basis": "本批块分别处理器类描述与用途推测，象征性解释另立主张条",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "阿舍利工具的用途只是一种推测"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它作为阿舍利工业的代表器物，并用它说明石料对称处理这一新特征。",
+      "questions": "来源未给手斧的尺寸与重量；图 1.02 的实例只给年代区间，未给收藏机构。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-handaxe-symbolic-purpose-ch01",
+      "title": "手斧具有象征性目的之推测",
+      "description": "科恩与米森提出的推测：许多手斧可能具有象征性目的，部分手斧可能是男性展示力量与技巧的展示品。卡片只记录该推测及其论据。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "许多手斧可能具有象征性的目的，而不只是实用工具；部分手斧可能是男性用来展示力量与技巧的展示品。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "许多手斧可能具有象征性的目的，因为它们显示出似乎超越了使用需求的高度技巧、设计和对称性。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "因为它们显示出似乎超越了使用需求的高度技 巧、设计和对称性"
+            }
+          ]
+        },
+        {
+          "key": "proponents",
+          "value": "马雷克·科恩（提出）；史蒂芬·米森（提出）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "针对阿舍利工具用途不明的情形：来源称其用途只是一种推测，目前的观点认为有多种用途。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "阿舍利工具的用途只是一种推测，但目前的观点认为它们是有多种用途"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "手斧显示出似乎超越使用需求的高度技巧、设计和对称性；一些斧头在实际使用时不是太大就是太小；大的石手斧显示了男性拥有足够的力量和技巧来传宗接代。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "科恩和米森也声称一些斧头在实际使用时不是太大就是太小"
+            },
+            {
+              "block": "S0023",
+              "quote": "因为大的石手斧显示了男性拥有足够的力量和技巧来传宗接代"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "阿舍利工具；手斧",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "许多手斧可能具有象征性的目的"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录科恩与米森提出的推测及其论据；该推测在来源中未被当作已证结论，其后续检验与反驳不在本卡范围内。",
+          "state": "inferred",
+          "basis": "来源以“则认为”“可能”“推测”行文，未给实证检验",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "这种理论支持了另一种推测"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把部分手斧从实用工具重新解释为具有社会展示功能的器物，从而把设计意图问题引入石器研究。",
+      "questions": "来源未说明科恩与米森在何处发表该主张，也未给出支持“过大或过小”的测量数据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-oldowan-chopper-melka-ch01",
+      "title": "玛卡龚杜雷出土的奥杜韦砍斫器",
+      "description": "图 1.01 所示的奥杜韦文化砍斫器，出土于埃塞俄比亚玛卡龚杜雷。卡片只记录图注给出的器物名、文化与出土地，实物形制与年代均未载。",
+      "fields": [
+        {
+          "key": "object_type",
+          "value": "砍斫器（石制）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0021–S0030 的图注与正文；图注只给器物名与出土地，未给材质描述"
+        },
+        {
+          "key": "design_date",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0021–S0030；图 1.01 的图注未给年代，与图 1.02、图 1.03 给了年代区间的做法不同"
+        },
+        {
+          "key": "instances",
+          "value": "埃塞俄比亚玛卡龚杜雷出土；图 1.01 所摄即此件。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡描述的是图 1.01 所示这一件出土实物，不是奥杜韦砍斫器的一般类型；其材质与年代在来源中均未给出。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录图注给出的器物名、文化归属与出土地；该件的尺寸、重量、收藏机构与断代均不在本卡范围内，砍斫器的形制特征见奥杜韦文化条。",
+          "state": "inferred",
+          "basis": "本批块 S0026 仅一条图注，无尺寸与馆藏信息",
+          "evidence": [
+            {
+              "block": "S0026",
+              "quote": "出土的奥杜韦文化砍斫器，埃塞俄比亚"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以这件实物给奥杜韦文化的砍斫器物类提供图版例证。",
+      "questions": "图注未给该件的年代、尺寸与收藏机构；若要补全，需另找来源。"
+    }
+  ],
+  "mentions": [
+    {
+      "surface": "马雷克·科恩",
+      "block": "S0023",
+      "reason": "a3 为假：来源仅记其提出该推测，未述身份与生平，主张已由 idea 卡承接"
+    },
+    {
+      "surface": "史蒂芬·米森",
+      "block": "S0023",
+      "reason": "同上：仅作主张提出者出现，不单独建 person 卡"
+    },
+    {
+      "surface": "圣阿舍利",
+      "block": "S0021",
+      "reason": "仅作为命名来源的郊区地名出现，无独立地理与遗址信息"
+    },
+    {
+      "surface": "法国亚眠",
+      "block": "S0021",
+      "reason": "随命名来源一并出现，单独建 place 卡会缺失可核信息"
+    }
+  ]
+}

@@ -1,0 +1,2098 @@
+{
+ "doc_id": "2026-design-history-ch25-central-eastern-europe",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-kagr-ch25",
+   "title": "平面广告艺术家圈（KAGR）",
+   "description": "1933 年格诺夫斯基与另外十个设计师采用巴特洛米切克的倡议组成的组织，迅速壮大；通过在波兰各地参加展览和竞赛促进成员工作，部分成员还参与月刊《广告》的创作。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "平面广告艺术家圈（KAGR）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "组成了平面广告艺术家圈（KAGR）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "平面设计行业在1933年迅速繁荣"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "塔迪乌斯·格诺夫斯基与另外十个设计师；倡议来自埃德蒙德·巴特洛米切克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "当时格诺夫斯基和另外十个设计师采用来自埃德蒙德·巴特洛米切克的倡议"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "在波兰各地参加展览和竞赛以促进成员工作；参与《广告》月刊创作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "KAGR通过在波兰各地参加展览和竞赛，从而促进其成员的工作"
+      },
+      {
+       "block": "S0191",
+       "quote": "一些KAGR成员还参与了一个月刊《广告》（Reklama）的创作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记会员总数、会址与解散时间",
+     "state": "not_found",
+     "scope": "会员与沿革本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "且这个组织迅速发展壮大"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰平面设计行业在 1933 年制度化繁荣的组织标志，把学院倡议转成行业团体。",
+   "questions": "本章未说明 KAGR 与「海报」工作室或美术学院的隶属关系。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-reklama-ch25",
+   "title": "《广告》（Reklama）",
+   "description": "一些 KAGR 成员参与创作的月刊，讨论当前与设计有关的问题；本章以之说明 1933 年平面设计行业的繁荣不止于接单，也有行业内的理论讨论载体。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《广告》（Reklama）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "一个月刊《广告》（Reklama）的创作"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "设计与广告问题月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "一个月刊《广告》（Reklama）的创作"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "平面广告艺术家圈（KAGR）部分成员参与",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "一些KAGR成员还参与了一个月刊《广告》（Reklama）的创作"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章记其与 1933 年 KAGR 的成立同期出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "平面设计行业在1933年迅速繁荣"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "讨论当前与设计有关的问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "讨论当前与设计有关的问题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记编者、刊期与停刊年",
+     "state": "not_found",
+     "scope": "编者与刊期本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "讨论当前与设计有关的问题"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰商业平面设计从作品走向行业自我讨论的刊物证据。",
+   "questions": "本章未给该刊创刊号与发行范围。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-adam-poltawski-ch25",
+   "title": "阿达姆·耶瑟·博达夫斯基",
+   "description": "1928 年设计博达夫斯基古字体、并设计波兰独立后第一张钞票的字体设计师；相信自己的字体最适合其母语，为某些字母设计特殊形式以免打印时扭曲；本章把他与捷克斯洛伐克的门哈特并列。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adam Jerzy Półtawski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "阿达姆·耶瑟·博达夫斯基（Adam Jerzy Półtawski, 1881—1952）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1881—1952",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "（Adam Jerzy Półtawski, 1881—1952）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师；钞票设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "只有阿达姆·耶瑟·博达夫斯基（Adam Jerzy Półtawski, 1881—1952）在1928年设计的博达夫斯基古字体"
+      },
+      {
+       "block": "S0192",
+       "quote": "同时他也设计了波兰独立后的第一张钞票"
+      },
+      {
+       "block": "S0192",
+       "quote": "像捷克斯洛伐克的奥尔德里奇·门哈特一样，博达夫斯基相信他设计的字体是最适合其自己语言的字体"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1928 年博达夫斯基古字体（Antykwa Półtawskiego）；波兰独立后第一张钞票",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego）"
+      },
+      {
+       "block": "S0192",
+       "quote": "同时他也设计了波兰独立后的第一张钞票"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、任职机构与其他字体",
+     "state": "not_found",
+     "scope": "训练与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "这意味着他为某些字母设计了特殊的形式，否则在打印时会看起来扭曲"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章唯一被点名的印刷字体设计师，把「字体须适配本国语言」的命题与捷克门哈特连成跨章对照。",
+   "questions": "本章称斜体字设计不佳，却未给出批评者姓名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-antykwa-poltawskiego-ch25",
+   "title": "博达夫斯基古字体（Antykwa Półtawskiego）",
+   "description": "1928 年由博达夫斯基设计、1931 年由华沙铸造厂最初投产的波兰字体；为某些字母设计特殊形式以免打印扭曲，二战后由国家型铸造厂重铸修改并成为波兰一段时间内最受欢迎的字体。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "印刷活字字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿达姆·耶瑟·博达夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属活字（华沙铸造厂投产）；本章未给字号与字重规格",
+     "state": "not_found",
+     "scope": "字号规格本章无据",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "华沙铸造厂在1931年最初投产的博达夫斯基古字体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928 年设计；1931 年最初投产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego）"
+      },
+      {
+       "block": "S0192",
+       "quote": "华沙铸造厂在1931年最初投产的博达夫斯基古字体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "为某些字母设计特殊形式，否则在打印时会看起来扭曲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "这意味着他为某些字母设计了特殊的形式，否则在打印时会看起来扭曲"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "二战后波兰国家型铸造厂重新铸造和修改",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "波兰国家型铸造厂重新铸造和修改了博达夫斯基古字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记其 1931 年投产、二战后重铸并成为波兰一段时间内最受欢迎的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "华沙铸造厂在1931年最初投产的博达夫斯基古字体"
+      },
+      {
+       "block": "S0192",
+       "quote": "它后来成为波兰一段时间内最受欢迎的字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记字样本、字符集与售价",
+     "state": "not_found",
+     "scope": "字样本与售价本章无据",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "但另一些人则认为某些字母，特别是斜体字并没有设计好"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰印刷类型设计「进步较小」判断中唯一被点名的成果，且评价两极。",
+   "questions": "本章未说明重铸版本与 1931 年初版的字形差异。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-polish-futurism-typography-ch25",
+   "title": "波兰未来主义诗人的排版实验",
+   "description": "1919—1922 年间波兰未来主义出版物的排版主张：正方形书籍与大号黑色字母标题、不同字体和字号、宽边报纸格式与挑衅式重黑标题；沃特与斯特恩认为文字具有重量、声音、颜色和形状，但反对马里内蒂式对句法的破坏，其影响主要来自俄罗斯未来主义与达达主义。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "文字具有重量、声音、颜色和形状；以版面与字号承担诗意，但反对对句法的破坏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "沃特和斯特恩认为，文字具有重量、声音、颜色和形状"
+      },
+      {
+       "block": "S0197",
+       "quote": "句法的破坏。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "阿列克桑德·沃特；阿纳托尔·斯特恩；布鲁诺·杰西斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "这其中包括了在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》的阿列克桑德·沃特（Aleksander Wat, 1900—1967）和阿纳托尔·斯特恩（Anatol Stern, 1899—1968）"
+      },
+      {
+       "block": "S0198",
+       "quote": "1921年，诗人布鲁诺·杰西斯基（Bruno Jasieński, 1901—1939）在报纸上发表了几篇未来主义宣言"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1919 年至 1922 年间的出版物；主要影响非意大利未来主义而是俄罗斯未来主义与达达主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "未来主义诗人在1919年至1922年之间的出版物主要影响的不是马里内蒂的意大利未来主义"
+      },
+      {
+       "block": "S0193",
+       "quote": "主要影响了俄罗斯未来主义和达达主义，两者都依赖于具语言意义的颠覆性戏剧"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "正方形书籍与大号黑色字母标题；不同字体字号与齐平左右边距；宽边报纸格式与重黑标题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "书籍形状为正方形，标题使用大号的黑色字母"
+      },
+      {
+       "block": "S0198",
+       "quote": "标题采用大的黑色字母，文章使用不同的字体和字号"
+      },
+      {
+       "block": "S0198",
+       "quote": "然而，他以常规格式布局文本，特征是齐平的左右边距"
+      },
+      {
+       "block": "S0198",
+       "quote": "采用宽边的报纸格式"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "反对马里内蒂的「自由话语」对句法的破坏",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "沃特和斯特恩认为，文字具有重量、声音、颜色和形状，但他们反对马里内蒂的"
+      },
+      {
+       "block": "S0197",
+       "quote": "句法的破坏。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这些出版物的印数与发行渠道",
+     "state": "not_found",
+     "scope": "印数与发行本章无据",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "虽然被放置在标题下面有点小，但仍是大胆的尝试"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把「现代排版」从设计师手里交给诗人的一段，也解释了后文广告机械师与建构主义排版的语言来源。",
+   "questions": "本章把 S0193 与 S0197 拆成两块，反对「自由话语」一句跨块断开，建卡分引。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-first-polish-almanac-futurist-poetry-ch25",
+   "title": "《未来主义诗歌的第一个波兰年鉴》",
+   "description": "阿列克桑德·沃特与阿纳托尔·斯特恩于 1920 年出版的书籍，形状为正方形、标题使用大号的黑色字母；本章以之作为波兰未来主义排版实验的起点出版物。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《未来主义诗歌的第一个波兰年鉴》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "未来主义诗歌年鉴（书籍）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "阿列克桑德·沃特；阿纳托尔·斯特恩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "的阿列克桑德·沃特（Aleksander Wat, 1900—1967）和阿纳托尔·斯特恩（Anatol Stern, 1899—1968）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1920 年出版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "未来主义诗歌；正方形开本与大号黑色字母标题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "书籍形状为正方形，标题使用大号的黑色字母"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版社、页数与印数",
+     "state": "not_found",
+     "scope": "出版与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "波兰的未来主义运动诗人也是如此"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章波兰未来主义排版最早被点名的实物，把「书籍形状」本身变成形式主张。",
+   "questions": "本章未给该年鉴的波兰文原名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-aleksander-wat-ch25",
+   "title": "阿列克桑德·沃特",
+   "description": "波兰未来主义诗人，1920 年与斯特恩出版《未来主义诗歌的第一个波兰年鉴》；认为文字具有重量、声音、颜色和形状；1922 年未来主义运动结束后成为共产主义者、转向更具社会指导性的写作，1924 年与布鲁兹、贝勒维合办「广告机械师」并为宣传册写副本。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Aleksander Wat",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "阿列克桑德·沃特（Aleksander Wat, 1900—1967）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "（Aleksander Wat, 1900—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "未来主义诗人；共产主义写作者；广告文案作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "沃特变成了共产主义者，对诗歌和文学失去兴趣，写作内容更具社会指导性"
+      },
+      {
+       "block": "S0200",
+       "quote": "沃特为公司的宣传册写了一份副本"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《未来主义诗歌的第一个波兰年鉴》；1924 年共创「广告机械师」；Plutos 巧克力宣传册文案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》"
+      },
+      {
+       "block": "S0199",
+       "quote": "1924年，他与诗人斯坦尼斯瓦夫·布鲁兹（Stanisław Brucz, 1899—1978）、艺术家亨利克·贝勒维（Henryk Berlewi, 1894—1967）合作创办了广告代理公司"
+      },
+      {
+       "block": "S0200",
+       "quote": "期间一个主要项目是Plutos巧克力的宣传册"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "阿纳托尔·斯特恩；斯坦尼斯瓦夫·布鲁兹；亨利克·贝勒维",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "1924年，他与诗人斯坦尼斯瓦夫·布鲁兹（Stanisław Brucz, 1899—1978）、艺术家亨利克·贝勒维（Henryk Berlewi, 1894—1967）合作创办了广告代理公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其诗集清单与后期政论",
+     "state": "not_found",
+     "scope": "著作清单本章无据",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "1922年，未来主义运动已经结束，沃特、斯特恩、杰西斯基等诗人开始进行新的努力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章把未来主义诗人直接转成现代广告从业者的关键个案，连起诗歌排版与商业小册子。",
+   "questions": "本章记其 1900—1967，未记其后期遭遇。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-anatol-stern-ch25",
+   "title": "阿纳托尔·斯特恩",
+   "description": "波兰未来主义诗人，与沃特共同主张文字具有重量、声音、颜色和形状并反对马里内蒂式句法破坏；1924 年与杰西斯基转向更具社会责任的诗歌，联合出版诗集《地球左边》，由斯杜卡设计摄影封面。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Anatol Stern",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "阿纳托尔·斯特恩（Anatol Stern, 1899—1968）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "（Anatol Stern, 1899—1968）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "未来主义诗人；《地球左边》合著者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "斯特恩和杰西斯基转向更具社会责任的诗歌方向发展"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《未来主义诗歌的第一个波兰年鉴》；1924 年《地球左边》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》"
+      },
+      {
+       "block": "S0205",
+       "quote": "1924年，他们联合出版诗集《地球左边》"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "阿列克桑德·沃特；布鲁诺·杰西斯基；米谢斯拉夫·斯杜卡（封面设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "采用米谢斯拉夫·斯杜卡的摄影封面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其独立诗集与论著清单",
+     "state": "not_found",
+     "scope": "著作清单本章无据",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "1922年，未来主义运动已经结束"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他与杰西斯基把未来主义的形式能量转向社会题材诗歌，并由斯杜卡的摄影封面接上建构主义平面设计。",
+   "questions": "本章 S0207 另记「阿列克桑德·斯特恩」的《欧洲》，与「阿纳托尔·斯特恩」名字不一，照录并存。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-bruno-jasienski-ch25",
+   "title": "布鲁诺·杰西斯基",
+   "description": "1921 年在报纸上发表几篇未来主义宣言的诗人：标题用大黑色字母、文章用不同字体字号，但以齐平左右边距的常规格式布局文本；同年其后出现最后一个重要未来主义出版物《胃里的刀》；1924 年与斯特恩转向社会责任诗歌并合出《地球左边》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Bruno Jasieński",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "诗人布鲁诺·杰西斯基（Bruno Jasieński, 1901—1939）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1939",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "（Bruno Jasieński, 1901—1939）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "未来主义诗人；宣言作者；《地球左边》合著者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "在报纸上发表了几篇未来主义宣言"
+      },
+      {
+       "block": "S0205",
+       "quote": "斯特恩和杰西斯基转向更具社会责任的诗歌方向发展"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1921 年未来主义宣言；1924 年《地球左边》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "1921年，诗人布鲁诺·杰西斯基（Bruno Jasieński, 1901—1939）在报纸上发表了几篇未来主义宣言"
+      },
+      {
+       "block": "S0205",
+       "quote": "1924年，他们联合出版诗集《地球左边》"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其宣言以常规格式布局文本、齐平左右边距，与激进标题形成反差",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "然而，他以常规格式布局文本，特征是齐平的左右边距"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其诗集全目与流亡经历",
+     "state": "not_found",
+     "scope": "诗集与经历本章无据",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "沃特、斯特恩、杰西斯基等诗人开始进行新的努力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现本章未来主义排版的折衷性：字体与标题激进，正文版式却保守。",
+   "questions": "《胃里的刀》是否为其所编？本章只说在其宣言之后出现。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-knife-in-the-stomach-ch25",
+   "title": "《胃里的刀》",
+   "description": "1921 年出现、在杰西斯基宣言之后的最后一个重要未来主义出版物：采用宽边报纸格式，以未来主义诗歌与铺在纸上的挑衅式重黑字母标题为主，并借用苏黎世达达主义者的短语。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《胃里的刀》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "最后一个重要的未来主义出版物是《胃里的刀》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "宽边报纸格式的未来主义出版物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "采用宽边的报纸格式"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1921 年出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "出现在1921年，在杰西斯基的宣言之后"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "未来主义诗歌；挑衅式的重黑字母标题；借自苏黎世达达主义者的短语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "主要包括的是未来主义诗歌、挑衅式的重黑字母标题铺在纸上"
+      },
+      {
+       "block": "S0198",
+       "quote": "从苏黎世达达主义者那里借用短语"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记编者、出版地与印数",
+     "state": "not_found",
+     "scope": "编者与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "虽然被放置在标题下面有点小，但仍是大胆的尝试"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章未来主义出版实验的终点，把报纸开本与重黑标题推到最激进处。",
+   "questions": "本章引达达短语带引号，未给原文语种。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-reklama-mechano-ch25",
+   "title": "「广告机械师」（Reklama Mechano）广告代理公司",
+   "description": "1924 年沃特与诗人斯坦尼斯瓦夫·布鲁兹、艺术家亨利克·贝勒维合作创办的广告代理公司，只在 1924 至 1926 年间活跃；沃特为宣传册写副本承诺高速度低成本与智慧简洁美丽，主要项目为 Plutos 巧克力宣传册。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "「广告机械师」（Reklama Mechano）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "（Reklama Mechano）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1924 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "1924年，他与诗人斯坦尼斯瓦夫·布鲁兹（Stanisław Brucz, 1899—1978）、艺术家亨利克·贝勒维（Henryk Berlewi, 1894—1967）合作创办了广告代理公司"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "只在 1924 年和 1926 年之间很活跃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "该机构只在1924年和1926年之间很活跃"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "阿列克桑德·沃特；斯坦尼斯瓦夫·布鲁兹；亨利克·贝勒维",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "1924年，他与诗人斯坦尼斯瓦夫·布鲁兹（Stanisław Brucz, 1899—1978）、艺术家亨利克·贝勒维（Henryk Berlewi, 1894—1967）合作创办了广告代理公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "现代广告与小册子设计；承诺客户高速度低成本以及智慧、简洁和美丽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "其中承诺客户高速度和低成本，以及智慧、简洁和美丽"
+      },
+      {
+       "block": "S0200",
+       "quote": "他试图通过设计现代广告，彰显他的构建主义绘画的视觉质量"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "亨利克·贝勒维（视觉）；阿列克桑德·沃特（文案）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "沃特为公司的宣传册写了一份副本"
+      },
+      {
+       "block": "S0200",
+       "quote": "显著特征是贝勒维布置的对角线和沃特的复制线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记客户总数、地址与账目",
+     "state": "not_found",
+     "scope": "客户与账目本章无据",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "虽然这只是商业设计的一个例子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章前卫诗人与建构主义艺术家合办的广告机构，把实验排版直接商业化。",
+   "questions": "公司中文名带引号，本章以 Reklama Mechano 括注给出原名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-henryk-berlewi-ch25",
+   "title": "亨利克·贝勒维",
+   "description": "原对未来主义与达达主义感兴趣、1921 年在华沙遇埃尔·利西茨基后转向建构主义的艺术家；曾参与意第绪语出版物设计，在柏林与国际建构主义者往来并创造 Mechno-Faktur；1924 年合办「广告机械师」，1925 年为华沙奥斯汀戴姆勒展厅设计几何形海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henryk Berlewi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "艺术家亨利克·贝勒维（Henryk Berlewi, 1894—1967）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "（Henryk Berlewi, 1894—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；建构主义平面设计师；广告代理公司合伙人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "开始对建构主义感兴趣"
+      },
+      {
+       "block": "S0200",
+       "quote": "他试图通过设计现代广告，彰显他的构建主义绘画的视觉质量"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Mechno-Faktur；1925 年奥斯汀戴姆勒展厅海报；Plutos 巧克力宣传册；「广告机械师」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他称之为Mechno-Faktur"
+      },
+      {
+       "block": "S0199",
+       "quote": "他为1925年华沙的奥斯汀戴姆勒展厅设计的海报"
+      },
+      {
+       "block": "S0200",
+       "quote": "期间一个主要项目是Plutos巧克力的宣传册"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "埃尔·利西茨基；特奥·凡·杜斯伯格；拉斯洛·莫侯利-纳吉；阿列克桑德·沃特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "遇到俄罗斯艺术家埃尔·利西茨基后，开始对建构主义感兴趣"
+      },
+      {
+       "block": "S0199",
+       "quote": "在那里他与国际建构主义者如特奥·凡·杜斯伯格（Theo van Doesburg）和拉斯洛·莫侯利-纳吉（László Moholy-Nagy）等人混在一起"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练、画作清单与后期去向",
+     "state": "not_found",
+     "scope": "训练与画作本章无据",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "贝勒维是《方块》的成员，但他并没有在运动或其杂志中发挥核心作用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章把利西茨基—柏林国际建构主义语汇直接带进波兰商业广告的中介人物。",
+   "questions": "本章记其为《方块》成员却「未发挥核心作用」，与 S0158 名单未列其名相符。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-mechno-faktur-ch25",
+   "title": "Mechno-Faktur",
+   "description": "贝勒维在柏林创造的一种非客观艺术形式，由表面上各种平面几何形状排列组合而成；其视觉质量被他移用于现代广告，以打破艺术和生活之间的障碍。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "非客观艺术形式，由表面上各种平面几何形状排列组合而成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "在柏林，贝勒维创造了一种非客观艺术形式，他称之为Mechno-Faktur，由表面上各种 平面几何形状排列组合而成"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亨利克·贝勒维",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他称之为Mechno-Faktur"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "在柏林与国际建构主义者往来期间提出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "那之后他选择花时间在柏林待几年"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1925 年奥斯汀戴姆勒展厅海报的几何形状与钢板字母；Plutos 宣传册的对角线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他为1925年华沙的奥斯汀戴姆勒展厅设计的海报"
+      },
+      {
+       "block": "S0199",
+       "quote": "将不同的几何形状与钢板字母紧密组合，并以白底及红、黑元素为特征，与他的画风一致"
+      },
+      {
+       "block": "S0200",
+       "quote": "显著特征是贝勒维布置的对角线"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "非客观；平面几何形状；白底及红、黑元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "并以白底及红、黑元素为特征"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该术语的宣言文本与命名年份",
+     "state": "not_found",
+     "scope": "宣言与命名本章无据",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "在柏林，贝勒维创造了一种非客观艺术形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章唯一被命名的波兰前卫自创形式术语，且明确被用作广告视觉的语法。",
+   "questions": "本章拼作 Mechno-Faktur，与公司名 Reklama Mechano 的 Mechano 拼写不同，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-berlewi-austin-daimler-poster-ch25",
+   "title": "贝勒维 1925 年奥斯汀戴姆勒展厅海报",
+   "description": "贝勒维为 1925 年华沙奥斯汀戴姆勒展厅设计的海报：把不同几何形状与钢板字母紧密组合，以白底及红、黑元素为特征，与其 Mechno-Faktur 画风一致（图 25.14）。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "展厅广告海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他为1925年华沙的奥斯汀戴姆勒展厅设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利克·贝勒维",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他为1925年华沙的奥斯汀戴姆勒展厅设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张、印刷工艺与尺寸",
+     "state": "not_found",
+     "scope": "材质与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "图25.14：亨利克·贝勒维，展览海报，1925年。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他为1925年华沙的奥斯汀戴姆勒展厅设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以几何形状与钢板字母的组合体现 Mechno-Faktur 的非客观画风",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "将不同的几何形状与钢板字母紧密组合，并以白底及红、黑元素为特征，与他的画风一致（图25.14）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章以图 25.14 记此一张展览海报，未给版次与收藏细目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "图25.14：亨利克·贝勒维，展览海报，1925年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记客户、印数与投放地点细目",
+     "state": "not_found",
+     "scope": "客户与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "为1925年华沙的奥斯汀戴姆勒展厅设计的海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章 Mechno-Faktur 从绘画落到商业海报的唯一具名实例。",
+   "questions": "图注称「展览海报」，正文称「奥斯汀戴姆勒展厅」，二者所指是否同一张未明说。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-plutos-chocolate-brochure-ch25",
+   "title": "Plutos 巧克力宣传册",
+   "description": "「广告机械师」活跃期间的主要项目：以贝勒维布置的对角线与沃特的复制线为显著特征，文本用红色和黑色印在明黄色背景上；本章称其实验性布局使沃特和其他未来主义诗人产生兴趣。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "商业广告小册子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "期间一个主要项目是Plutos巧克力的宣传册"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利克·贝勒维（视觉）；阿列克桑德·沃特（文案）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "显著特征是贝勒维布置的对角线和沃特的复制线"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记纸张与开本；文本为红、黑两色印在明黄色背景上",
+     "state": "not_found",
+     "scope": "纸张与开本本章无据",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "贝勒维选择红色和黑色作为文本颜色，打印在明黄色的背景上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以对角线与复制线构成实验性布局、以红黑配明黄制造强对比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "显著特征是贝勒维布置的对角线和沃特的复制线"
+      },
+      {
+       "block": "S0200",
+       "quote": "贝勒维选择红色和黑色作为文本颜色，打印在明黄色的背景上"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记其为广告机械师 1924 至 1926 年间的一个主要项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "该机构只在1924年和1926年之间很活跃"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记页数、印数与投放渠道",
+     "state": "not_found",
+     "scope": "页数与投放本章无据",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "虽然这只是商业设计的一个例子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把未来主义诗人与建构主义形式同时压进一件商业印刷品的具体样本。",
+   "questions": "本章说小册子使未来主义诗人「产生兴趣」，未说明是否因此加入公司。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-earth-to-the-left-ch25",
+   "title": "《地球左边》",
+   "description": "1924 年斯特恩与杰西斯基转向更具社会责任的诗歌后联合出版的诗集，采用米谢斯拉夫·斯杜卡的摄影封面（图 25.15）；出于政治同情，斯杜卡吸引了两位诗人。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《地球左边》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "1924年，他们联合出版诗集《地球左边》"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "诗集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "联合出版诗集《地球左边》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "阿纳托尔·斯特恩；布鲁诺·杰西斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "斯特恩和杰西斯基转向更具社会责任的诗歌方向发展"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1924 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "1924年，他们联合出版诗集《地球左边》"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "米谢斯拉夫·斯杜卡设计的摄影封面（图 25.15）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "采用米谢斯拉夫·斯杜卡的摄影封面"
+      },
+      {
+       "block": "S0202",
+       "quote": "图 25.15：米谢斯拉夫·斯杜卡，Earth to the Left，封面，1924 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版社、页数与印数",
+     "state": "not_found",
+     "scope": "出版与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "出于政治同情，斯杜卡吸引了斯特恩和杰西斯基"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章诗歌—政治—摄影封面三者合流的节点，把斯杜卡从《方块》引向左翼出版设计。",
+   "questions": "本章中文书名《地球左边》与图注英文 Earth to the Left 对应，但未给波兰文原名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-szczuka-photomontage-ch25",
+   "title": "斯杜卡的照片蒙太奇理论",
+   "description": "斯杜卡作为波兰第一个照片蒙太奇理论家，在书籍和报刊设计中大量使用该技术：因它比绘画更能满足工业化大生产的需要、生产廉价且易广泛传播，并精确代替艺术家个人的重复性复制工作。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "照片蒙太奇因适配工业化大生产、廉价易传播、可代替个人重复性复制而优于绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "他之所以选择照片蒙太奇是因为它比绘画更能满足工业化大生产的需要"
+      },
+      {
+       "block": "S0206",
+       "quote": "这项技术生产廉价且易广泛传播"
+      },
+      {
+       "block": "S0206",
+       "quote": "照片蒙太奇还精确地代替了艺术家个人的重复性复制工作"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "米谢斯拉夫·斯杜卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "斯杜卡是波兰第一个照片蒙太奇的理论家"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "作为书籍和报刊的设计师，在工作中大量使用这种技术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "作为一名书籍和报刊的设计师，他在工作中大量使用这种技术"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "《地球左边》摄影封面；《欧洲》图片插图；《新文化》编辑工作；左翼政治刊物图形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "采用米谢斯拉夫·斯杜卡的摄影封面"
+      },
+      {
+       "block": "S0207",
+       "quote": "斯杜卡为阿列克桑德·斯特恩的另一首诗《欧洲》（Europa）制作了图片插图"
+      },
+      {
+       "block": "S0205",
+       "quote": "之后他成为波兰共产党新闻杂志《新文化》的编辑"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "本章后文记阿诺尔、博曼、布鲁斯基、珀斯德奇等在政治与商业刊物中延续蒙太奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "她着重使用摄影及蒙太奇照片，将蒙太奇图片和功能主义排版结合起来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该理论的专文与发表出处",
+     "state": "not_found",
+     "scope": "专文出处本章无据",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "照片蒙太奇还精确地代替了艺术家个人的重复性复制工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章前卫的「机械化」主张从宣言推进到可复制的图像生产，并解释了波兰左翼平面设计为何普遍选择蒙太奇。",
+   "questions": "斯杜卡生卒年在本章出现 1898—1927 与「1929 年出版两年后死于登山事故」两种说法，需并置存疑。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mieczyslaw-berman-ch25",
+   "title": "米切斯拉夫·博曼",
+   "description": "毕业于华沙美术学院、具左翼政治目的且喜爱使用蒙太奇照片的设计师，大量使用约翰·赫特菲尔德的讽刺摄影组合；除政治图片与自由蒙太奇组合外，也是一名商业艺术家，设计常含照片或摄影元素的海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mieczysław Berman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "米切斯拉夫·博曼（Mieczysław Berman, 1903—1975）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1975",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "（Mieczysław Berman, 1903—1975）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "政治宣传设计师；商业海报艺术家；蒙太奇照片创作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "除了从事政治图片和自由的蒙太奇照片组合，博曼还是一名地道的商业艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "左翼政治图片与蒙太奇组合；含照片或摄影元素的商业海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "他设计海报，且经常包括照片或摄影元素"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "华沙美术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "毕业于华沙美术学院"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章记其大量使用约翰·赫特菲尔德的讽刺摄影组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "他大量使用约翰·赫特菲尔德的讽刺摄影组合"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体作品题名与任职机构",
+     "state": "not_found",
+     "scope": "作品与任职本章无据",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "另一位具左翼政治目的且喜爱使用蒙太奇照片的设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现本章蒙太奇的两用性：既服务左翼政治，也进入商业海报。",
+   "questions": "本章未说明他与赫特菲尔德是否有直接接触。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-tajny-detektyw-ch25",
+   "title": "《私人观点》（Tajny Detektyw）",
+   "description": "每日快讯集团具有轰动性的犯罪杂志，1931 至 1934 年由布鲁斯基任平面设计师；把蒙太奇照片与实际犯罪现场镜头及暗示罪行原因和周围环境的照片结合使用，后因对波兰公众过于耸人听闻而夭折。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《私人观点》（Tajny Detektyw）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "犯罪杂志《私人观点》（Tajny Detektyw）的平面设计师"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "轰动性犯罪杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "集团具有轰动性的犯罪杂志《私人观点》（Tajny Detektyw）"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "每日快讯（Illustrowany Kurier Codzienny）新闻集团",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "在波兰，布鲁斯基在由新闻集团每日快讯（Illustrowany Kurier Codzienny）出版的商业周刊的照片插图中"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1931 年至 1934 年布鲁斯基任平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "从1931年到1934年，布鲁斯基是集团具有轰动性的犯罪杂志《私人观点》（Tajny Detektyw）的平面设计师"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "蒙太奇照片与实际犯罪现场镜头、暗示罪行原因与周围环境的照片结合（图 25.16）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "他将蒙太奇照片同实际犯罪现场镜头结合使用，以及和其他暗示罪行原因和周围环境的照片（图25.16）"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "波兰公众；本章记其被证明过于耸人听闻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0211",
+       "quote": "然而，出版几年之后，《私人观点》被证明对波兰公众来说过于耸人听闻，便夭折了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记期号、印数与主编",
+     "state": "not_found",
+     "scope": "期号与主编本章无据",
+     "evidence": [
+      {
+       "block": "S0210",
+       "quote": "图 25.16：亚努斯·玛瑞安·布鲁斯基，《私人观点》，封面，1932 年。马佐夫图书馆。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章把照片蒙太奇从政治宣传移入大众商业期刊的典型，也记录了先锋形式与公众接受度的冲突。",
+   "questions": "图注 25.16 记封面 1932 年，与 1931—1934 的任期相合。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-spaf-ch25",
+   "title": "克拉科夫工作室（SPAF）",
+   "description": "1932 年布鲁斯基与卡斯米尔斯·珀斯德奇共同创立的工作室；二人合作 1933 年蒙太奇电影《准确》（Beton），表明对现代科技社会的强烈批评，并把杂志布局与电影剪辑互相影响。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "克拉科夫工作室（SPAF）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "一起创立了克拉科夫工作室（SPAF）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1932 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "在1932年，他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "亚努斯·玛瑞安·布鲁斯基；卡斯米尔斯·珀斯德奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "蒙太奇插图与杂志布局；实验电影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "后者曾为每日快讯制作蒙太奇插图，许多插图很是怪异"
+      },
+      {
+       "block": "S0212",
+       "quote": "布鲁斯基还制作实验电影"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记成员数、地址与解散时间",
+     "state": "not_found",
+     "scope": "成员与沿革本章无据",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把本章照片蒙太奇从静态印刷推进到电影，也把「杂志布局 ↔ 电影剪辑」的互文关系写成明确主张。",
+   "questions": "本章未说明 SPAF 的波兰文全称。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-kazimierz-podsadecki-ch25",
+   "title": "卡斯米尔斯·珀斯德奇",
+   "description": "为每日快讯制作怪异蒙太奇插图、主要为《跨越世界》和《世界观察者》工作的设计师；1932 年与布鲁斯基共创 SPAF 并合作 1933 年电影《准确》；1926—1927 年设计《掌舵》第二个前卫系列的实验性排版封面与革命性广告布局。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Kasimierz Podsadecki",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1970",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "（Kasimierz Podsadecki, 1904—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "蒙太奇插图师；前卫排版设计师；实验电影作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "珀斯德奇提供实验性的排版封面"
+      },
+      {
+       "block": "S0212",
+       "quote": "后者曾为每日快讯制作蒙太奇插图"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1926—1927 年《掌舵》第二个前卫系列；每日快讯蒙太奇插图；1933 年电影《准确》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "1926—1927年，他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）"
+      },
+      {
+       "block": "S0212",
+       "quote": "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "每日快讯（Illustrowany Kurier Codzienny）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "珀斯德奇主要为每日快讯的每周杂志《跨越世界》（Na Szerokim Swiecie）和《世界观察者》（Worldseer）工作"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "亚努斯·玛瑞安·布鲁斯基；瓦拉迪斯拉夫·斯塔夫斯基（排版灵感源）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0212",
+       "quote": "他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）"
+      },
+      {
+       "block": "S0216",
+       "quote": "珀斯德奇的灵感来自瓦拉迪斯拉夫·斯塔夫斯基在《方块》中的早期印刷设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练与完整作品清单",
+     "state": "not_found",
+     "scope": "训练与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "基于对蒙太奇照片的兴趣，珀斯德奇对现代排版也有兴趣"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章把蒙太奇、实验排版与电影三线并作一人处理的唯一案例。",
+   "questions": "本章 S0216 的「瓦拉迪斯拉夫·斯塔夫斯基」与 S0158 的亨瑞克·斯塔夫斯基译名相近，须分辨。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-zwrotnica-ch25",
+   "title": "《掌舵》（Zwrotnica）",
+   "description": "由诗人塔迪乌斯·派佩尔创立、第一个系列自 1922 年起出版（早《方块》两年）的当代诗歌讨论论坛；1926—1927 年珀斯德奇设计其第二个前卫系列的实验性排版封面与革命性广告布局。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《掌舵》（Zwrotnica）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "当代诗歌讨论的前卫杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "《掌舵》是当代诗歌讨论的重要论坛"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "塔迪乌斯·派佩尔（创立者）；卡斯米尔斯·珀斯德奇（第二个系列排版）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "由诗人塔迪乌斯·派佩尔（Tadeusz Peiper, 1891—1969）创立"
+      },
+      {
+       "block": "S0213",
+       "quote": "珀斯德奇提供实验性的排版封面"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "第一个系列从 1922 年开始出版；第二个系列 1926—1927 年由珀斯德奇设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "其第一个系列从1922年开始出版，早《方块》两年"
+      },
+      {
+       "block": "S0213",
+       "quote": "1926—1927年，他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "当代诗歌讨论；封面元素隐含在复杂的语法设计中；广告交替使用大小粗细不同的字母",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "珀斯德奇提供实验性的排版封面，其封面元素隐含在复杂的语法设计中"
+      },
+      {
+       "block": "S0213",
+       "quote": "大量交替使用大小和粗细不同的字母、排列字母于水平和垂直轴上，且重复使用某类单词以达到有节奏的效果"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版社、期号与停刊年",
+     "state": "not_found",
+     "scope": "出版与停刊本章无据",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "早《方块》两年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是本章时间上早于《方块》的前卫杂志，说明波兰实验排版并非自《方块》才开始。",
+   "questions": "本章把「第一个系列」与「第二个前卫系列」的年份分述，未给两系列间隔原因。"
+  }
+ ]
+}

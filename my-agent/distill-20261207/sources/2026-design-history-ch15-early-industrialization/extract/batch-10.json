@@ -1,0 +1,1198 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ottoman-industrial-decline-ch15",
+   "title": "奥斯曼工业的衰落与局部恢复",
+   "description": "18世纪后期奥斯曼工业已举步维艰并失去许多国际市场，原因包括国际消费者口味的改变与西欧竞争产业的兴起；从帝国角度看，1750至1820年间工业降到低点，之后有所恢复，本地厂商重新进入国际市场，并更有效地赢得国内消费者的关注。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "奥斯曼工业在1750至1820年间降至低点，其后本地厂商重新进入市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "在1750年至1820年这一段时间里，工业下降到了低点"
+      },
+      {
+       "block": "S0163",
+       "quote": "之后有所恢复，本地厂商重新进入国际市场"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "18世纪后期奥斯曼工业已举步维艰，失去许多国际市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "到了18世纪后期，奥斯曼工业已举步维艰，并失去了许多国际市场"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "原因包括国际消费者口味的改变与西欧竞争产业的兴起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "包括国际消费者口味的改变以及西欧各国竞争产业的兴起"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记衰退与恢复的时段判断，不记各行业产量",
+     "state": "inferred",
+     "basis": "来源只作趋势判断",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "工业下降到了低点"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-mahmud-ii-ch15",
+   "title": "穆罕默德二世（Mahmud II，奥斯曼苏丹）",
+   "description": "1808至1839年统治奥斯曼帝国，开始急剧的现代化过程，试图建立强有力的中央集权；许多产业的成功创建实为个人创建的结果，如丝绸织造厂、制毯厂与棉纺厂。其治下许多传统机构与风俗被与欧洲社会接触中形成的新机构与风俗取代。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mahmud II（穆罕默德二世）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "统治期1808—1839年（生卒年来源未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "穆罕默德自1808年至1839年统治该国"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "奥斯曼帝国苏丹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "穆罕默德自1808年至1839年统治该国"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "推行中央集权与机构改革；以蒸汽船取代海军帆船；创办被服厂等军用工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "默德二世开启了以现代蒸汽船取代海军的老旧帆船的过程"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其治下传统机构与风俗被与欧洲接触中形成的新机构与新风俗取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "许多奥斯曼传统机构和风俗都被新的在与欧洲社会接触的过程中形成的机构和风俗所取代"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其现代化举措，不记其军事战役",
+     "state": "inferred",
+     "basis": "来源只作举措交代",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "试图建立强有力的中央集权"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-muhammad-ali-ch15",
+   "title": "穆罕默德·阿里帕夏（Muhammad Ali Pasha）",
+   "description": "埃及统治者，1769—1849年；1805年夺取权力，宣布脱离奥斯曼帝国正式独立并领导大规模改革；认为教育是现代化的关键，极力提倡实用科目，如造船、工程、数学与医学。其工业成就于19世纪30年代被英国人瓦解。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Muhammad Ali Pasha",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "穆罕默德·阿里帕夏（Muhammad Ali Pasha, 1769—1849年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1769—1849年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "穆罕默德·阿里帕夏（Muhammad Ali Pasha, 1769—1849年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "埃及统治者；改革推行者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "在1805年夺取了权力"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "脱离奥斯曼帝国独立；推行大规模改革；提倡实用科目教育",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "他宣布脱离奥斯曼帝国正式独立，并领导了大规模的改革"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其举世瞩目的工业成就于19世纪30年代被英国人瓦解",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "早在19世纪30年代，英国人瓦解了埃及穆罕默德·阿里帕夏（Muhammad Ali Pasha）举世瞩目的工业成就"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其改革与教育主张，不记其对外战争",
+     "state": "inferred",
+     "basis": "来源只作改革交代",
+     "evidence": [
+      {
+       "block": "S0164",
+       "quote": "他认识到教育是现代化的关键并极力提倡教育"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一时期埃及与奥斯曼都在办厂办学，但埃及的工业成果被外部力量拆解——这是本章\"外围\"命运的最直接例证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ottoman-military-modernization-ch15",
+   "title": "军事行业作为技术吸收的先锋",
+   "description": "奥斯曼帝国唯一不遗余力吸取欧洲技术与生产实践经验的行业是军事：在英国人建议与技术支持下，以现代蒸汽船取代海军老旧帆船；并创办新型工厂满足其他军事需求，设备从欧洲进口，在外国顾问帮助下运行。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "军事是奥斯曼唯一全力吸收欧洲技术的行业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "奥斯曼帝国的一个行业在不遗余力地吸取欧洲技术和生产实践经验，这个行业就是军事"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "在英国人的建议与技术支持之下，以现代蒸汽船取代海军的老旧帆船",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "在英国人的建议和技术支持之下，默德二世开启了以现代蒸汽船取代海军的老旧帆船的过程"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "新型工厂的设备从海外购买，在外国顾问帮助下运行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "这些都是在外国顾问的帮助下进行的，而设备也是从海外购买的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记军事行业的技术吸收，不记其战果",
+     "state": "inferred",
+     "basis": "来源只作行业判断",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "这个行业就是军事"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与日本\"重工业优先\"同型：两国的工业化都从军工开始，民用品设计因此长期滞后。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-ottoman-clothing-factory-ch15",
+   "title": "奥斯曼被服厂（1827）",
+   "description": "1827年开张的官办工厂，使用从欧洲进口的机器，专门生产制服、鞋类、餐具盒以及其他装置，以满足军事需求。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "被服厂（奥斯曼军用）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "一家被服厂在1827年开张了"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1827年开张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "一家被服厂在1827年开张了"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "官办（满足军事需求）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "他还创建了一些新型工厂，以满足其他军事需求"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "制服、鞋类、餐具盒及其他装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "专门生产制服、鞋类、餐具盒以及其他装 置"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "使用从欧洲进口的机器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "有了从欧洲进口的机器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与产品，不记其产量与厂址",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "一家被服厂在1827年开张了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-fez-factory-ch15",
+   "title": "伊兹密尔毡帽厂（1835）",
+   "description": "1835年在伊兹密尔建立的工厂，使传统的帽类生产得以机械化。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伊兹密尔毡帽厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "1835年，一家土耳其毡帽厂在伊兹密尔建立起来"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1835年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "1835年，一家土耳其毡帽厂在伊兹密尔建立起来"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伊兹密尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "在伊兹密尔建立起来"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "传统帽类（毡帽）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "使传统的帽类生产得以机械化"
+      }
+     ]
+    },
+    {
+     "key": "production_capacity",
+     "value": "以机器取代手工制帽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "使传统的帽类生产得以机械化"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其建立与机械化，不记其产量",
+     "state": "inferred",
+     "basis": "来源只作一句交代",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "一家土耳其毡帽厂在伊兹密尔建立起来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "毡帽（fez）既是服饰也是身份标识：把它机械化，等于把一种国家形象标准化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-ottoman-arsenals-ch15",
+   "title": "奥斯曼铸炮厂与多玛巴切枪炮厂",
+   "description": "新建的铸炮厂成为加农炮、迫击炮、炮车、地雷与炮弹的生产与维修基地；在多玛巴切（今伊斯坦布尔一部分）建立的现代枪炮厂生产步枪、卡宾枪、手枪、刺刀以及包括斧子在内的其他武器与器械。二者均在外国顾问帮助下运行，设备从海外购买。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "铸炮厂；多玛巴切枪炮厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "而一家新建的铸炮厂也成为加农炮、迫击炮、炮车、地雷和炮弹的生产和维修基地"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "多玛巴切（今伊斯坦布尔一部分）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "在多玛巴切（现在是伊斯坦布尔的一部分）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "加农炮、迫击炮、炮车、地雷、炮弹；步枪、卡宾枪、手枪、刺刀及其他武器器械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "生产步枪、卡宾枪、手枪、刺刀以及包括斧子在内的其他武器、器械等"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "官办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "土耳其人建立了一家现代枪炮工厂"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "外国顾问参与运行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "这些都是在外国顾问的帮助下进行的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两厂的产品范围，不记其建厂年份",
+     "state": "inferred",
+     "basis": "来源未给年份",
+     "evidence": [
+      {
+       "block": "S0165",
+       "quote": "一家新建的铸炮厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-ottoman-railways-ch15",
+   "title": "奥斯曼帝国的铁路建设（1856年起）",
+   "description": "1856年克里米亚战争结束后，奥斯曼政府开始野心勃勃的铁路建设，但仍依赖外国生产商与金融家；项目启动很慢，80年代后期被苏丹阿卜杜拉哈米德二世提速，到1907年已将铁道长度增加三倍。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "全国铁路建设",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "1856年，克里米亚战争结束，奥斯曼帝国政府开始了野心勃勃的铁路建设"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1856年起；80年代后期提速，至1907年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "1856年，克里米亚战争结束"
+      },
+      {
+       "block": "S0166",
+       "quote": "他到1907年已将铁道的长度增加了三倍"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "奥斯曼帝国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "奥斯曼帝国政府开始了野心勃勃的铁路建设"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "外国生产商与金融家；苏丹阿卜杜拉哈米德二世推动提速",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "但这次仍然依赖外国生产商和金融家"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "启动很慢，80年代后期提速，到1907年铁道长度增加三倍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "项目启动很慢，但在80年代后期被苏丹阿卜杜拉哈米德二世提速，他到1907年已将铁道的长度增加了三倍"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "铁路扩张刺激农业发展，国外农机代理商起促进作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "铁路的扩张刺激了奥斯曼帝国农业的发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记建设节奏与外资依赖，不记各线路里程",
+     "state": "inferred",
+     "basis": "来源只作建设交代",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "开始了野心勃勃的铁路建设"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ottoman-farm-machinery-ch15",
+   "title": "奥斯曼农机市场与德国小型机械",
+   "description": "铁路扩张刺激农业，国外农用设备公司的代理商起了促进作用；起初英美生产商占据市场，德国公司随后加入，其生产的小巧轻便机械非常适合于多岩石的不平坦土地。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德国以适合多石地形的轻便机械切入奥斯曼农机市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "他们生产的小巧轻便的机械非常适合于那些多岩石的不平坦的土地"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "国外农用设备公司的代理商促进了农业发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "国外农用设备公司的代理商们对此起到了促进的作用"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "起初英美生产商占据市场，德国公司随后加入",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "一开始，英美生产商占据了市场，但德国公司也很快加入了进来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记市场竞争与产品适配，不记销量",
+     "state": "inferred",
+     "basis": "来源只作产品判断",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "小巧轻便的机械"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"地形决定机型\"是设计史意义上的关键句：市场后来者靠适配本地条件而非价格取胜。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-ottoman-telegraph-ch15",
+   "title": "电报引入奥斯曼帝国",
+   "description": "克里米亚战争中英法把莫尔斯发明的电报带入奥斯曼帝国，以便尽快将战时新闻传至欧洲；战争结束时，这种设备与训练有素的电报员成为奥斯曼电报行业的核心。电报以法语和土耳其语发送，最后设计出一架土耳其文字的电报机以发送非拉丁文字。1881年伊斯坦布尔设立实验性电报机构用作邮政服务，但因阿卜杜拉哈米德二世怕电，私人企业被禁止使用电报直至其统治终结。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "通信技术的引入与制度化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "英国人和法国人将塞缪尔·莫尔斯（Samuel Morse）发明的电报带入奥斯曼帝国"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "克里米亚战争期间引入；1881年设实验机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "在克里米亚战争中"
+      },
+      {
+       "block": "S0167",
+       "quote": "1881年，伊斯坦布尔设立了实验性电报机构"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "奥斯曼帝国；伊斯坦布尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1881年，伊斯坦布尔设立了实验性电报机构"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "英国人与法国人引入；莫尔斯为发明者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "塞缪尔·莫尔斯（Samuel Morse）发明的电报"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以法语和土耳其语发送；后设计出土耳其文字电报机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "电报以法语和土耳其语发送，最后，人们设计出一架土耳其文字的电报机，用以发送非拉丁文字"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "私人企业被禁用电报，奥斯曼的现代化被欧美落得更远",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "私人企业被禁止使用电报，直至他的统治终结"
+      },
+      {
+       "block": "S0167",
+       "quote": "这样，奥斯曼帝国的现代化就被欧美落得更远了"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记引入与管制，不记线路长度",
+     "state": "inferred",
+     "basis": "来源只作引入交代",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "这种设备和训练有素的电报员成为奥斯曼电报行业的核心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "为土耳其文改造电报机，是\"技术本地化\"的一个小而确切的例子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ottoman-no-design-corps-ch15",
+   "title": "外国技术人员泛滥与设计骨干的缺席",
+   "description": "整个19世纪外国公司不断把生产制造方面的革新介绍给土耳其人：机械与技术人员从欧洲到来，外籍人员包括绘图员、模型工、蒸汽工程师与造船师；由于欧洲设备与技术人员的泛滥，本土制造业发展缓慢。到19世纪后期，手工业者仍负责土耳其制造业的许多部分，伊斯坦布尔的大多数产品仍是手工劳动的成果，无论工艺品还是工业产品；本地设计师的需求因而非常小，设计行业的骨干也就没有出现。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "外国技术人员包办了技术岗位，本地对设计师的需求极小，设计骨干因此没有出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "当然，本地设计师的需求也就非常小，这样，设计行业的骨干也就没有出现"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "外国公司不断把生产制造方面的革新介绍给土耳其人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "在整个19世纪，外国公司不断将许多生产制造方面的革新介绍给土耳其人"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "外籍人员包括绘图员、模型工、蒸汽工程师与造船师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "外籍工作人员包括绘图员、模型工、蒸汽工程师以及造船师"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "欧洲设备与技术人员泛滥，使本土制造业发展缓慢",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "由于欧洲设备和技术人员的泛滥，本土的制造业发展缓慢"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "19世纪后期手工业者仍负责制造业许多部分，伊斯坦布尔多数产品仍是手工劳动成果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "手工业者仍然负责土耳其制造业的许多部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记技术人员的来源与设计职业的缺席，不记各厂雇工数",
+     "state": "inferred",
+     "basis": "来源只作因果判断",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "设计行业的骨干也就没有出现"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是全章关于\"设计职业为何没有出现\"最直接的一段：技术岗位被外人占满，本地画图的人反而无处生长。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-nargile-ch15",
+   "title": "纳尔吉尔（水烟管）",
+   "description": "19世纪奥斯曼城市咖啡馆中吸用的水烟管，属本地工艺制造的成功范例。烟经长管过水吸到嘴里；由数部分组成：上部为烧烟草的黏土或金属，下部装水，由玻璃、金属或土耳其水晶制成；一支活动软管用于吸烟，一个金属部件将上下两部分固定。由专业工匠制成各式品种，在当地市场销售。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "纳尔吉尔（nargile，水烟管）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "本地工艺制造的一个成功范例是纳尔吉尔或水烟管"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "吸烟器具（水烟管）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "本地工艺制造的一个成功范例是纳尔吉尔或水烟管"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "上部烧烟草的黏土或金属、下部盛水容器、活动软管，以金属部件固定上下",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "上部是烧烟草的黏土或金属，下部装水，由玻璃、金属或土耳其水晶制成"
+      },
+      {
+       "block": "S0169",
+       "quote": "还有一个金属部件将上部和下部固定在一起"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "烟以长管过水吸到嘴里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "烟管的烟是以长管过水吸到嘴里的"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "黏土或金属（上部）；玻璃、金属或土耳其水晶（下部）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "由玻璃、金属或土耳其水晶制成"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "由专业工匠制成各式品种",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "纳尔吉尔由专业的工匠制成，他们会做出各式各样的纳尔吉尔"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "在当地市场销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "并在当地市场销售"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "19世纪遍布土耳其城市的咖啡馆中的吸用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "人们在19世纪布满土耳其城市的咖啡馆里吸着这种水烟"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条描述的是纳尔吉尔这一器型，不指某一件存世实物",
+     "state": "inferred",
+     "basis": "来源只给器型与结构",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "他们会做出各式各样的纳尔吉尔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其结构与制作，不记其装饰纹样",
+     "state": "inferred",
+     "basis": "来源只作结构交代",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "本地工艺制造的一个成功范例"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "在外国机器充斥的市场里，水烟管靠\"手的经验\"存活：它的复杂度在装配与手感，不在动力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-singer-ottoman-ch15",
+   "title": "辛格缝纫机与奥斯曼的装配业",
+   "description": "美国辛格公司生产的廉价缝纫机出口到奥斯曼帝国并以分期付款方式销售，促成了几种面向国内市场的产业：部件来自欧洲的雨伞装配业，以及由本地商场督办的成衣产业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "辛格缝纫机的分期付款销售催生了雨伞装配与成衣两个行业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "美国辛格公司生产的廉价缝纫机出口到这里，并以分期付款方式销售"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "促成部件来自欧洲的雨伞装配业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "包括部件来自欧洲的雨伞装配业"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "由本地商场督办的成衣产业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "以及由本地商场督办的成衣产业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记两项衍生行业，不记缝纫机销量",
+     "state": "inferred",
+     "basis": "来源只作因果交代",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "促成了几种面向国内市场的产业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "分期付款是这条链条的关键：消费信贷让机器进入家庭，家庭手工业才转为成衣业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ottoman-export-raw-ch15",
+   "title": "出口原料而非投资本地生产",
+   "description": "如果土耳其人与欧洲人都愿意提供投资以促进当地生产，一个更有活力的奥斯曼制造业本可发展起来，但他们对此不感兴趣；相反，他们以向欧洲出口原材料和进口制成品赚了大钱。早在19世纪30年代，英国人瓦解了埃及穆罕默德·阿里帕夏举世瞩目的工业成就，因其会对奥斯曼市场形成威胁；1882年英国占领埃及，将其与奥斯曼帝国完全分隔。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "土欧双方都宁愿出口原料进口成品，而不投资本地生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "相反，他们以向欧洲出口原材料和进口制成品赚了大钱"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "若双方愿意投资本地生产，本可发展出更有活力的制造业；但双方对此不感兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "一个更为充满活力的奥斯曼制造业本可以发展起来，但他们对此不感兴趣"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "19世纪30年代英国人瓦解埃及的工业成就，因其威胁奥斯曼市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "早在19世纪30年代，英国人瓦解了埃及穆罕默德·阿里帕夏（Muhammad Ali Pasha）举世瞩目的工业成就"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1882年英国占领埃及，将其与奥斯曼帝国完全分隔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "1882年，他们占领埃及，将其与奥斯曼帝国完全分隔开来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记投资取向与外部干预，不记贸易额",
+     "state": "inferred",
+     "basis": "来源只作取向判断",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "他们以向欧洲出口原材料和进口制成品赚了大钱"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与拉美\"精英让出经济控制权\"同构：贸易获利越容易，本地制造就越没有理由成长。",
+   "questions": ""
+  }
+ ]
+}

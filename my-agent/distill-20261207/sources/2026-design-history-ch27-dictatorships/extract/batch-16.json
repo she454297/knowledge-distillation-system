@@ -1,0 +1,512 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-16",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-herbert-bayer-ch27",
+   "title": "赫伯特·拜耶（Herbert Bayer）",
+   "description": "1928 年离开包豪斯后任《时尚》德国版艺术总监，加入多兰德工作室，在多兰德创作现代广告与展览，脱离「新版式」严格表现。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "赫伯特·拜耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "图 27.26：赫伯特·拜耶，《新线条》杂志封面，1930 年。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；艺术总监；展览设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他一直创作现代广告和出版物"
+      },
+      {
+       "block": "S0231",
+       "quote": "作为艺术总监，拜耶设计了封面和页面布局"
+      },
+      {
+       "block": "S0231",
+       "quote": "1933年到1938年期间，他还设计了许多展览"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯出身，1928年离开包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "1928年拜耶离开包豪斯后，短暂担任过《时尚》杂志德国版的艺术总监，后加入了这家广告代理公司"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《时尚》德国版艺术总监；多兰德工作室首席设计师；《新线条》杂志封面与页面布局；1933—1938年设计许多展览；展览三部曲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "1928年拜耶离开包豪斯后，短暂担任过《时尚》杂志德国版的艺术总监，后加入了这家广告代理公司"
+      },
+      {
+       "block": "S0231",
+       "quote": "作为艺术总监，拜耶设计了封面和页面布局（图27.26）"
+      },
+      {
+       "block": "S0231",
+       "quote": "1933年到1938年期间，他还设计了许多展览"
+      },
+      {
+       "block": "S0232",
+       "quote": "拜耶设计了展览“三部曲”，包括1934年的“德国人民—德国工作”，1935年的“生命的奇迹”和1936年的“德国展览”"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "在多兰德工作期间脱离了「新版式」风格严格的表现方式，将照片蒙太奇和超现实主义图像用于一些广告和封面设计中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他脱离了“新版式”风格严格的表现方式，将照片蒙太奇和超现实主义图像用于一些广告和封面设计中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整作品目录",
+     "state": "not_found",
+     "scope": "生卒年与作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "图 27.26：赫伯特·拜耶，《新线条》杂志封面，1930 年。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是包豪斯传统在纳粹德国商业化与展览化的关键人物。",
+   "questions": "作品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-studio-dorland-ch27",
+   "title": "多兰德工作室（Studio Dorland）",
+   "description": "国际广告代理公司，柏林首席设计师拜耶领导；重要客户《新线条》杂志；接待「德国文化和经济宣传委员会」等纳粹机构展览委托。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "多兰德工作室（Studio Dorland）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "国际广告代理公司多兰德工作室（Studio Dorland）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "柏林",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "国际广告代理公司多兰德工作室（Studio Dorland）的柏林首席设计师是赫伯"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "赫伯特·拜耶（柏林首席设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "柏林首席设计师是赫伯"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "《新线条》杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "多兰德工作室最重要的客户之一是一本时尚杂志《新线条》（The New Line）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "创作现代广告和出版物；设计封面和页面布局；设计展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0230",
+       "quote": "他一直创作现代广告和出版物"
+      },
+      {
+       "block": "S0231",
+       "quote": "作为艺术总监，拜耶设计了封面和页面布局（图27.26）"
+      },
+      {
+       "block": "S0231",
+       "quote": "1933年到1938年期间，他还设计了许多展览"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创办年份与完整客户清单",
+     "state": "not_found",
+     "scope": "创办年份与客户清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "国际广告代理公司多兰德工作室（Studio Dorland）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是现代主义设计与纳粹宣传需求之间的中介平台。",
+   "questions": "客户清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-the-new-line-ch27",
+   "title": "《新线条》（The New Line）",
+   "description": "多兰德工作室重要客户之一的时尚杂志，拜耶任艺术总监设计封面和页面布局。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The New Line",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "一本时尚杂志《新线条》（The New Line）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "时尚杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "多兰德工作室最重要的客户之一是一本时尚杂志《新线条》（The New Line）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记其发行年份",
+     "state": "not_found",
+     "scope": "发行年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "一本时尚杂志《新线条》（The New Line）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "赫伯特·拜耶（艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "作为艺术总监，拜耶设计了封面和页面布局（图27.26）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "拜耶设计的封面，1930年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "图 27.26：赫伯特·拜耶，《新线条》杂志封面，1930 年。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其发行量与停刊年份",
+     "state": "not_found",
+     "scope": "发行量与停刊年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "一本时尚杂志《新线条》（The New Line）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它见证拜耶把现代版式带入商业时尚出版。",
+   "questions": "发行量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-bayer-exhibition-trilogy-ch27",
+   "title": "拜耶的展览三部曲（1934—1936）",
+   "description": "1934 年「德国人民—德国工作」、1935 年「生命的奇迹」、1936 年「德国展览」，声称促进德国贸易和工业，实则展示符合纳粹价值观的新景象。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "1933年到1938年期间，他还设计了许多展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1934年、1935年、1936年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "拜耶设计了展览“三部曲”，包括1934年的“德国人民—德国工作”，1935年的“生命的奇迹”和1936年的“德国展览”"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "德国文化和经济宣传委员会；展览和贸易展示事务局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "其中之一是“德国文化和经济宣传委员会”，另一家是“展览和贸易展示事务局”"
+      },
+      {
+       "block": "S0231",
+       "quote": "这些组织参与展览规划，清楚表明了所有展览的目的都是传递宣传信息"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "赫伯特·拜耶；沃尔特·格罗皮乌斯；朱斯特·施密特；莉莉·瑞克；米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "拜耶得到了包豪斯前教师沃尔特·格罗皮乌斯、朱斯特·施密特、莉莉·瑞克和米斯·凡·德·罗等设计师的帮助"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "在展示德国现代工业产品的背景上使用照片拼贴进行文化叙事；第三次「德国展」目录展现地球顶部的德国地图，时区线聚敛到边界一点；巨大三棱形展板上希特勒举起握紧的拳头",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "这次展览在展示德国现代工业产品的背景上，使用照片拼贴进行文化叙事"
+      },
+      {
+       "block": "S0232",
+       "quote": "第三次“德国展”的目录通过展现一张在地球顶部的德国地图，地 球上标志时区划分的线聚敛到边界上的一点，暗示了德国的帝国意志"
+      },
+      {
+       "block": "S0232",
+       "quote": "展览的一块巨大的三棱形展板上，希特勒举起握紧的拳头，后面追随者工人、士兵和年轻人，他们逐渐消失到匿名的人群中，向后延伸到一个似乎无限的消失点上"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "虽然声称目的是促进德国贸易和工业，但它们其实主要是展示德国符合纳粹政治和文化价值观的新景象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "虽然，这些展览声称的目的是促进德国贸易和工业，但它们其实主要是展示德国符合纳粹政治和文化价值观的新景象"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "表明纳粹根据项目目的战略性地在现代和传统设计之间游移；展览既面向外国观众也面向本国观众，可能呈现为现代主义风格，但内容体现传统民族主义价值观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "许多展览采用的现代主义装饰手法表明，纳粹根据项目目的，战略性地在现代和传统设计之间游移"
+      },
+      {
+       "block": "S0232",
+       "quote": "拜耶设计的这些展览，既面向外国观众也面向本国观众，可能呈现为现代主义风格，但在内容上体现了纳粹提倡的传统民族主义价值观"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展览的观众人数",
+     "state": "not_found",
+     "scope": "观众人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "拜耶设计了展览“三部曲”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是纳粹战略性游移于现代与传统设计之间的范例。",
+   "questions": "观众人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-nazi-enemy-exhibitions-ch27",
+   "title": "纳粹妖魔化敌人的展览（1937）",
+   "description": "「永恒的犹太人」展和「布尔什维克主义」展，把犹太人描绘为放债人、布尔什维克描绘为嗜血蜘蛛，以魔幻灯光、巨大照片和实物营造侵入式氛围。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "另外几个展览则是妖魔化德国的敌人"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1937年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "如1937年举办的“永恒的犹太人”展和“布尔什维克主义”展"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "本章未记举办地点",
+     "state": "not_found",
+     "scope": "举办地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "如1937年举办的“永恒的犹太人”展和“布尔什维克主义”展"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "「永恒的犹太人」展的海报描绘典型的犹太放债人；「布尔什维克主义」展的海报中的布尔什维克被描绘为嗜血的蜘蛛，试图用毛茸茸的腿包住整个地球；设计师创造了一种整体的侵入式的氛围",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "“永恒的犹太人”展的海报描绘了典型的犹太放债人，而“布尔什维克主义”展的海报中的布尔什维克被描绘为嗜血的蜘蛛，试图用毛茸茸的腿包住整个地球（彩图41）"
+      },
+      {
+       "block": "S0235",
+       "quote": "设计师创造了一种整体的侵入式的氛围，公众被魔幻的灯光、巨大的照片和实物所包围"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "这些展览作为宣传媒介被证明非常有效，有力的展示方式突出了主办方的价值观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "这些展览作为宣传媒介被证明非常有效"
+      },
+      {
+       "block": "S0235",
+       "quote": "它们有力的展示方式突出了主办方的价值观"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展览的设计师姓名",
+     "state": "not_found",
+     "scope": "设计师姓名未见于本章",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "设计师创造了一种整体的侵入式的氛围"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现纳粹展览作为有效宣传媒介的侵入式设计。",
+   "questions": "设计师姓名需另查。"
+  }
+ ]
+}

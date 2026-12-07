@@ -1,0 +1,946 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-12",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-ceramics-plain-ch14",
+   "title": "新西兰陶瓷业的朴实性格",
+   "description": "陶瓷制造是少数获得适度成功的产业；早期陶瓷厂往往与砖厂紧密相关，产品实在，没有英国韦奇伍德或道尔顿那种\"阳春白雪\"的设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "陶瓷厂与砖厂一体，产品实在而无精细设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "早期的陶瓷厂往往与砖厂紧密相关"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "陶瓷制造是少数获得适度成功的产业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "有一种产业的确获得了适度的成功，这就是陶瓷制造"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "砖厂生产砖头与陶瓷管道等建筑材料，陶瓷生产仍属实用层级",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "砖厂会生产一些建筑材料，例如砖头和陶瓷管道"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "其产品没有英国韦奇伍德或道尔顿那种阳春白雪的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "没有像英国的韦奇伍德公司或道尔顿公司那种阳春白雪的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记产业性格，不记各厂产量与窑型",
+     "state": "inferred",
+     "basis": "来源只作品质判断",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "他们的陶瓷生产是比较实在的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "陶瓷是本章唯一\"成功\"的新西兰制造业，其成功恰恰以放弃设计抱负为代价。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-james-wright-ch14",
+   "title": "詹姆斯·赖特",
+   "description": "英国人，来自英国陶瓷业中心斯塔福德郡，是新西兰早期陶艺师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James Wright（1819—1887年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "英国人詹姆斯·赖特（James Wright, 1819—1887年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶艺师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "早期的陶艺师包括英国人詹姆斯·赖特（James Wright, 1819—1887年）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "来自英国陶瓷业中心斯塔福德郡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "前者来自英国陶瓷业中心斯塔福德郡"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "新西兰早期陶瓷制作",
+     "state": "inferred",
+     "basis": "来源只记其从业",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "早期的陶艺师包括"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其来源地与身份，不记其产品",
+     "state": "inferred",
+     "basis": "来源只作身份交代",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "前者来自英国陶瓷业中心斯塔福德郡"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-george-boyd-ch14",
+   "title": "乔治·博伊德",
+   "description": "爱尔兰人，新西兰早期陶艺师，在奥克兰建立纽顿陶瓷厂；1861年开设砖厂，兼产花盆与瓶饰，到80年代已制造花瓶、盆碗、托架与底座等大量家用陶瓷。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Boyd（1825—1886年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "乔治·博伊德（George Boyd, 1825—1886年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶艺师；砖厂与陶瓷厂主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "他在奥克兰建立了纽顿陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自营砖厂（1861年开设）；纽顿陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "博伊德经营一家砖厂，是他在1861年开设的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "纽顿陶瓷厂；家用陶瓷系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "到了19世纪80年代，博伊德已在制造各种各样的家用陶瓷产品了，包括数量极多的花瓶、盆碗、托架和底座"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其陶瓷与砖业，不记其移民经历",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "后者是一个爱尔兰人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-newton-pottery-ch14",
+   "title": "纽顿陶瓷厂",
+   "description": "博伊德在奥克兰建立的陶瓷厂，与自营砖厂一体；除砖瓦外生产花盆与瓶饰，80年代已产大量家用陶瓷。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "纽顿陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "他在奥克兰建立了纽顿陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "乔治·博伊德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "他在奥克兰建立了纽顿陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "奥克兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "他在奥克兰建立了纽顿陶瓷厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "砖瓦；花盆；瓶饰；家用陶瓷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "他在那里还生产花盆和瓶饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产品与设立，不记其窑炉与雇工",
+     "state": "inferred",
+     "basis": "来源只作产品说明",
+     "evidence": [
+      {
+       "block": "S0159",
+       "quote": "除了砖瓦之外"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-milton-pottery-ch14",
+   "title": "密尔顿陶瓷厂",
+   "description": "新西兰最大的陶瓷厂，位于奥塔哥，建于1874年（时为托克马力罗蒸汽陶器工厂）；产品覆盖面广、质量有竞争力，但未获足够地方市场，1915年关闭前已逾12次易主。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "密尔顿陶瓷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "新西兰最大的陶瓷厂是奥塔哥的密尔顿陶瓷 厂"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1874年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "建于1874年，时为托克马力罗蒸汽陶器工厂"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "奥塔哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "新西兰最大的陶瓷厂是奥塔哥的密尔顿陶瓷 厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家用容器（门类广）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "涵盖每一种可能会在家里用到的容器"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1915年关闭，此前逾12次易主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "在1915年密尔顿陶瓷厂关闭时，它已经超过12次易主，包括一次联合经营"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记规模与存续，不记其产品样式",
+     "state": "inferred",
+     "basis": "来源只作经营说明",
+     "evidence": [
+      {
+       "block": "S0160",
+       "quote": "但公司的产品还是没有能够获得足够的地方市场"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-dunedin-exhibition-1865-ch14",
+   "title": "1865年达尼丁新西兰博览会",
+   "description": "新西兰首次大型展会；达尼丁因该地区淘金热而兴盛，其领导者认为展览可刺激新兴产业，甚至产出值得送南肯辛顿博物馆的物件。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民地博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "首次大型的展会是1865年在达尼丁举办的新西兰博览会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1865年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "首次大型的展会是1865年在达尼丁举办的新西兰博览会"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "由梅森设计展览建筑，展出1,500多件展品，其中至少1,100件产自新西兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑，它容纳了1,500多件展品，而其中至少1,100件产自新西兰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展会规模与意图，不记评奖与参观人数",
+     "state": "inferred",
+     "basis": "来源只作意图说明",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "这样一次展览将会刺激新兴产业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-william-mason-ch14",
+   "title": "威廉·梅森",
+   "description": "建筑师，设计了1865年达尼丁新西兰博览会的展览建筑，该建筑容纳1,500多件展品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Mason（1810—1897年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "建筑师威廉·梅森（William Mason, 1810—1897年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1865年达尼丁博览会的展览建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "首次大型的展会是1865年在达尼丁举办的新西兰博览会"
+      },
+      {
+       "block": "S0161",
+       "quote": "设计了展览建筑，它容纳了1,500多件展品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一座展览建筑，不记其其他作品",
+     "state": "inferred",
+     "basis": "来源只作设计归属",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-exhibition-limited-industrial-proof-ch14",
+   "title": "展品不足以昭示工业文化",
+   "description": "1865年达尼丁博览会虽有一千余件本国展品，但批量化生产的例证很少，不足以昭示一种工业文化的出现，许多东西只是个体工匠提交的工艺品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "本国展品以个体工匠的工艺品为主，批量生产例证很少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "当然批量化生产的例证很少，不足以昭示一种工业文化的出现"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "展览容纳1,500多件展品，其中至少1,100件产自新西兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "它容纳了1,500多件展品，而其中至少1,100件产自新西兰"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "许多展品由个体工匠提交，属工艺品而非工业制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "许多东西都是由个体工匠提交的工艺品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记展品构成，不记各门类比例",
+     "state": "inferred",
+     "basis": "来源只作展品判断",
+     "evidence": [
+      {
+       "block": "S0161",
+       "quote": "批量化生产的例证很少"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-tonson-garlick-ch14",
+   "title": "汤森·加利克公司",
+   "description": "奥克兰的批量家具厂，建于1876年；出版细致的产品目录，涵盖住宅每一房间以及办公室、教堂与公共建筑的家具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Tonson Garlick Company（汤森·加利克公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "其中有奥克兰的汤森·加利克公司（Tonson Garlick Company），建于1876年"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1876年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "建于1876年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "奥克兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "其中有奥克兰的汤森·加利克公司（Tonson Garlick Company）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "住宅各房间家具；办公室、教堂与公共建筑家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "不仅描绘了为住宅的每一个房间所设计的家具，而且还有为办公室、教堂以及公共建筑所设计的家具"
+      }
+     ]
+    },
+    {
+     "key": "catalogs",
+     "value": "细致的产品目录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "公司出版了细致的产品目录"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产品与目录，不记其售价",
+     "state": "inferred",
+     "basis": "来源只作产品说明",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "公司出版了细致的产品目录"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-scoullar-chisholm-ch14",
+   "title": "斯库拉和奇瑟姆公司",
+   "description": "更老牌的批量家具公司，1863年建于达尼丁（当时用另一名称），产品与汤森·加利克无大差别，并参加1865年之后的各届博览会。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Scoullar and Chisholm（斯库拉和奇瑟姆公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "一家更老牌的批量生产家具的公司是斯库拉和奇瑟姆公司（Scoullar and Chisholm）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1863年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "1863年建于达尼丁"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "达尼丁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "1863年建于达尼丁"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "批量生产的家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他们生产的东西和汤森·加利克公司生产的没有太大区别"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与产品，不记其参展记录",
+     "state": "inferred",
+     "basis": "来源只作产品比较",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "诸如斯库拉和奇瑟姆之类的公司参加了在1865年达尼丁博览会之后的一些展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-nz-furniture-historical-pastiche-ch14",
+   "title": "新西兰家具对历史原型的一知半解",
+   "description": "据劳埃德·詹金斯，这些批量家具公司对历史家具原型只有一知半解，却利用这些造型来吸引大量消费者。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "厂商对历史家具原型一知半解，借其造型吸引大众消费者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "这些公司对历史家具原型的一知半解，他们利用这些造型来吸引大量的消费者"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "大多数城镇都有木匠为当地市场生产家具，但也有公司以机械手段批量生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "尽管大多数城镇都有木匠为当地市场生产家具，但也有些公司在用机械手段批量生产家具"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "汤森·加利克与斯库拉和奇瑟姆的产品没有太大区别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他们生产的东西和汤森·加利克公司生产的没有太大区别"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记风格取用方式，不记具体家具样式",
+     "state": "inferred",
+     "basis": "来源转述他人判断",
+     "evidence": [
+      {
+       "block": "S0162",
+       "quote": "他们利用这些造型来吸引大量的消费者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这句与第 13 章美国\"机器与家具质量\"之争同题：批量生产把历史风格变成可复制的卖点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-dunedin-exhibition-1889-ch14",
+   "title": "新西兰和南部海域博览会",
+   "description": "第三次达尼丁博览会，1889至1890年间举办，力求超越前两次的范围；加拿大与英国均作重大贡献。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民地博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "这次展览举办于1889年至1890年之间，名为新西兰和南部海域博览会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1889年至1890年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "这次展览举办于1889年至1890年之间"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "规模力求超越前两届，加拿大与英国均作重大贡献",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "而第三次则力求超越前两次的范围"
+      },
+      {
+       "block": "S0163",
+       "quote": "加拿大对第三次达尼丁博览会做出了重大贡献，英国也一样"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记时间与参展国，不记展馆与展品",
+     "state": "inferred",
+     "basis": "来源只作事件交代",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "这次展览举办于1889年至1890年之间，名为新西兰和南部海域博览会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-foreign-firms-dominate-nz-exhibitions-ch14",
+   "title": "外企雄踞新西兰展会",
+   "description": "据汤姆普森，以英国企业为首的外企在新西兰大有雄踞所有展会之势；惠灵顿1881年博览会、1885年新西兰工业展览会、十年后的克莱斯特彻奇博览会与1897年奥克兰博览会皆然。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以英国企业为首的外企雄踞新西兰各展会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "以英国企业为首的外企在新西兰大有雄踞所有展会之势"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这些展会包括惠灵顿1881年博览会、1885年新西兰工业展览会、克莱斯特彻奇与奥克兰博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "这些展览包括在惠灵顿举办的1881年博览会以及1885年新西兰工业展览会"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "英国在所有其他新西兰会展上也有很重的分量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "英国也一样，它在所有其他新西兰会展上也有很重的分量"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记外企在展会中的比重，不记各国展品内容",
+     "state": "inferred",
+     "basis": "来源转述他人判断",
+     "evidence": [
+      {
+       "block": "S0163",
+       "quote": "以英国企业为首的外企在新西兰大有雄踞所有展会之势"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "展会本为扶植本国工业，结果成了外国产品的陈列场——这与澳大利亚\"依赖外国展品\"是同一机制。",
+   "questions": ""
+  }
+ ]
+}

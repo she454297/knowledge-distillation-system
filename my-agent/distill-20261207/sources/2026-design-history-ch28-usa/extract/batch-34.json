@@ -1,0 +1,632 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-34",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-rocketport-ch28",
+   "title": "\"火箭港\"（Rocketport，交通展区）",
+   "description": "罗维为纽约世博会交通展区创造的展示，以火箭跨洲运送乘客的未来想象取代国家交通系统规划。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "交通展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "对于备受关注的交通展区，雷蒙德·罗维采用了其他方式"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "雷蒙德·罗维",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "对于备受关注的交通展区，雷蒙德·罗维采用了其他方式"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "对于备受关注的交通展区"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指罗维为1939年纽约世博会交通展区创造的\"火箭港\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      },
+      {
+       "block": "S0357",
+       "quote": "而是创造了一个“火箭港”（Rocketport）"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "没有考虑如何将汽车、公交车和火车加入高效的国家交通系统，而是精彩展现未来世界中火箭如何把乘客迅速从一个大洲带到另一个大洲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "他没有考虑如何将汽车、公交车和火车加入到高效的国家交通系统中"
+      },
+      {
+       "block": "S0357",
+       "quote": "精彩地展现了在未来的世界，火箭如何将乘客迅速地从一个大洲带到另一个大洲"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展区尺寸",
+     "state": "not_found",
+     "scope": "展区尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "对于备受关注的交通展区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以科幻式未来想象替代系统规划作为展区叙事。",
+   "questions": "展区尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-food-zone-exhibit-ch28",
+   "title": "食品展区展位（拉塞尔·赖特）",
+   "description": "以娱乐性戏剧手段解释1879年以来食品种植、加工和销售过程，高潮是带窗户的卵形造型。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "食品展区展位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "在食品展区，拉塞尔·赖特设计了一个展位"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "拉塞尔·赖特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "在食品展区，拉塞尔·赖特设计了一个展位"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "巨大的带窗户的卵形造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "它的最高潮是一个巨大的带窗户的卵形造型"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指拉塞尔·赖特为1939年纽约世博会食品展区设计的展位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      },
+      {
+       "block": "S0357",
+       "quote": "在食品展区，拉塞尔·赖特设计了一个展位"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "用娱乐性的戏剧手段解释1879年以来食品种植、加工和销售的过程；通过卵形造型窗户展示超现实主义风格的宝石迷阵排列的鳄梨、飞行的龙虾等场面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "用娱乐性的戏剧手段解释1879年以来食品种植、加工和销售的过程"
+      },
+      {
+       "block": "S0357",
+       "quote": "通过窗户，参观者能看到超现实主义风格的宝石迷阵排列的鳄梨、飞行的龙虾和其他一些精彩场面的展示"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展位面积",
+     "state": "not_found",
+     "scope": "展位面积未见于本章",
+     "evidence": [
+      {
+       "block": "S0357",
+       "quote": "拉塞尔·赖特设计了一个展位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把超现实主义展示语汇用于食品产业叙事。",
+   "questions": "展位面积需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-teague-emotional-exhibition-ch28",
+   "title": "提革\"渗透情感的展览是有价值的销售工具\"",
+   "description": "纽约世博会以提革设计最多公司展厅的事实，印证其展览应作为艺术作品与销售工具投入成本的观念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "提革的观念认为渗透情感的展览是有价值的销售工具，值得投入成本；纽约世博会正有力地证明了这一点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "这个博览会事实上正有力地证明了提革的观念，即渗透情感的展览是有价值的销售工具，值得投入成本"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "提革没有设计这些主题区中的任何重要展区，但设计了比任何其他设计师都多的公司展厅，客户包括杜邦、福特、爱迪生联合电气公司、柯达、A.B.迪克和美国钢铁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革没有设计这些主题区中的任何重要展区，但是他设计了比任何其他设计师都多的公司展厅"
+      },
+      {
+       "block": "S0358",
+       "quote": "他还为其他一些客户设计了展位，包括杜邦、福特、爱迪生联合电气公司、柯达、A.B.迪克和美国钢铁"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该观念的原始文献出处",
+     "state": "not_found",
+     "scope": "原始文献出处未见于本章",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "即渗透情感的展览是有价值的销售工具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是理解本章公司展厅设计商业逻辑的核心命题。",
+   "questions": "原始文献出处需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-ncr-cash-register-exhibit-ch28",
+   "title": "国家现金出纳机公司巨大现金出纳机",
+   "description": "提革设计的能拨打观众号码的巨型出纳机，成为纽约世博会重要标志之一。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "公司展厅标志物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "他为国家现金出纳机公司设计了一个巨大的现金出纳机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·道文·提革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革没有设计这些主题区中的任何重要展区，但是他设计了比任何其他设计师都多的公司展厅"
+      },
+      {
+       "block": "S0358",
+       "quote": "他为国家现金出纳机公司设计了一个巨大的现金出纳机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "一个巨大的现金出纳机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指提革为国家现金出纳机公司设计的巨大现金出纳机，成为1939年纽约世博会重要标志之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      },
+      {
+       "block": "S0358",
+       "quote": "他为国家现金出纳机公司设计了一个巨大的现金出纳机，能拨打观众号码，并突出地展示出来，成为了博览会重要的标志之一"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "能拨打观众号码并突出地展示出来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "能拨打观众号码，并突出地展示出来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体尺寸",
+     "state": "not_found",
+     "scope": "具体尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "他为国家现金出纳机公司设计了一个巨大的现金出纳机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以产品尺度化把公司标识变成博览会地标。",
+   "questions": "具体尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-city-of-light-ch28",
+   "title": "\"灯光之城\"（爱迪生联合电气公司）",
+   "description": "提革设计的展区，以超过三层楼高的纽约微缩模型配合灯光、音效与声音叙述展示城市能源功能。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "公司展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革为爱迪生联合电气公司设计了“灯光之城”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·道文·提革（为爱迪生联合电气公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革为爱迪生联合电气公司设计了“灯光之城”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纽约的微缩模型；灯光、音效以及声音叙述",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "其中有一个纽约的微缩模型，它不仅仅是一个城市街区，比三层楼的建筑还要高"
+      },
+      {
+       "block": "S0358",
+       "quote": "通过灯光、音效以及声音叙述"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指提革为1939年纽约世博会爱迪生联合电气公司设计的\"灯光之城\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      },
+      {
+       "block": "S0358",
+       "quote": "提革为爱迪生联合电气公司设计了“灯光之城”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以戏剧化的方式展示电、燃气和蒸汽在城市生活中的功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "它以戏剧化的方式展示了电、燃气和蒸汽在城市生活中的功能"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其模型比例",
+     "state": "not_found",
+     "scope": "模型比例未见于本章",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "其中有一个纽约的微缩模型"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把城市基础设施转译为可沉浸观看的剧场。",
+   "questions": "模型比例需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-ford-production-cycle-ch28",
+   "title": "\"福特生产周期\"展区",
+   "description": "提革为福特设计的豪华展区，以超过80个展品的巨大转盘展示从原料到成品车的全过程。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "公司豪华展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革还为福特设计了另一个豪华展区"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·道文·提革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革还为福特设计了另一个豪华展区"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "巨大的转盘，上面有超过80个展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "这个叫作“福特生产周期”的展区有一个巨大的转盘，上面有超过80个展品"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指提革为1939年纽约世博会福特设计的\"福特生产周期\"展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      },
+      {
+       "block": "S0358",
+       "quote": "这个叫作“福特生产周期”的展区"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "转盘展示从原料到成品车的全过程，与亨利·福特在红河工厂构思的流程一样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "展示了从原料到成品车的全过程，就和亨利·福特在红河工厂构思的流程一样"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "超越了提革在\"世纪进程展\"上为福特设计的展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "超越了他在“世纪进程展”上为福特设计的展厅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其转盘直径",
+     "state": "not_found",
+     "scope": "转盘直径未见于本章",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "有一个巨大的转盘"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把流水线本身戏剧化为可观看的展区。",
+   "questions": "转盘直径需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-road-of-tomorrow-ch28",
+   "title": "\"明日之路\"（福特展区参观动线）",
+   "description": "提革增加的参观动线，参观者坐上汽车环绕整个展馆，经过描绘未来超级高速公路的壁画。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "公司展区内的参观动线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革还增加了“明日之路”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃尔特·道文·提革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革还增加了“明日之路”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "描绘未来超级高速公路的壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "参观者被引导坐上汽车环绕整个展馆，经过并欣赏描绘未来超级高速公路的壁画"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指提革在1939年纽约世博会福特展区增加的\"明日之路\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      },
+      {
+       "block": "S0358",
+       "quote": "提革还增加了“明日之路”"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "参观者被引导坐上汽车环绕整个展馆，经过并欣赏描绘未来超级高速公路的壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "参观者被引导坐上汽车环绕整个展馆，经过并欣赏描绘未来超级高速公路的壁画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其动线长度",
+     "state": "not_found",
+     "scope": "动线长度未见于本章",
+     "evidence": [
+      {
+       "block": "S0358",
+       "quote": "提革还增加了“明日之路”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以乘车动线把观众身体纳入未来公路叙事。",
+   "questions": "动线长度需另查。"
+  }
+ ]
+}

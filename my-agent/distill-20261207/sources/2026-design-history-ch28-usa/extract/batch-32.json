@@ -1,0 +1,394 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-32",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-century-progress-racial-exclusion-ch28",
+   "title": "\"世纪进程展\"的种族排斥",
+   "description": "博览会信息只传递给多数白人群体，黑人参观与就业被严格限制，涉及非洲裔美国人成就的展区极少。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "博览会的信息只传递给了一部分公众，即这个国家的多数白人群体；尽管芝加哥有大量黑人人口，没有几场展览允许他们参加，且只有少数黑人雇员承担清洁卫生间之类的工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "但博览会的信息只传递给了一部分公众，即这个国家的多数白人群体"
+      },
+      {
+       "block": "S0348",
+       "quote": "尽管芝加哥有大量黑人人口，他们中的许多人在1916年前后开始的大移民过程中，从南方来到芝加哥，但没有几场展览允许他们参加"
+      },
+      {
+       "block": "S0348",
+       "quote": "并且除了一些艺人要承担特定的工作，只有少数黑人雇员在世博会中承担清洁卫生间之类的工作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "新建筑、交通工具和技术的壮观展览是为了鼓励大萧条中的公众乐观情绪，那时候百万人失业，对未来看不到多少希望",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "新建筑、交通工具和技术的壮观的展览是为了鼓励大萧条中的公众乐观的情绪，那时候百万人失业，对未来看不到多少希望"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "涉及非洲裔美国人成就的展区很少，包括杜·塞布尔1779年小木屋的复制品和社会科学展厅中\"全国城市联盟\"的展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "1779年建造的小木屋的复制品是展览中少数涉及非洲裔美国人成就的展区之一"
+      },
+      {
+       "block": "S0348",
+       "quote": "另一个是社会科学展厅中的“全国城市联盟”的展区"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记黑人参观者人数",
+     "state": "not_found",
+     "scope": "黑人参观者人数未见于本章",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "没有几场展览允许他们参加"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示大萧条时期设计乐观叙事的种族边界。",
+   "questions": "参观者人数需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "anonymous",
+   "role": "actor",
+   "id": "person-jean-baptiste-point-du-sable-ch28",
+   "title": "吉恩·巴普蒂斯·波因特·杜·塞布尔（Jean Baptiste Point du Sable）",
+   "description": "被称为芝加哥缔造者的海地黑人，其1779年建造的小木屋复制品是\"世纪进程展\"少数涉及黑人成就的展区。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jean Baptiste Point du Sable",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "芝加哥的缔造者，海地黑人吉恩·巴普蒂斯·波因特·杜·塞布尔（Jean Baptiste Point du Sable）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "芝加哥的缔造者；海地黑人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "芝加哥的缔造者，海地黑人吉恩·巴普蒂斯·波因特·杜·塞布尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1779年建造的小木屋，其复制品是\"世纪进程展\"少数涉及非洲裔美国人成就的展区之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "1779年建造的小木屋的复制品是展览中少数涉及非洲裔美国人成就的展区之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "芝加哥的缔造者，海地黑人吉恩·巴普蒂斯·波因特·杜·塞布尔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的小屋复制品是博览会中黑人历史叙事的少数入口。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-nul-exhibit-ch28",
+   "title": "\"全国城市联盟\"展区（社会科学展厅）",
+   "description": "由黑人艺术家查尔斯·C.道森设计，以描绘北方黑人移民的油画与统计图表展现黑人成就。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "社会科学展厅展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "另一个是社会科学展厅中的“全国城市联盟”的展区"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "黑人艺术家查尔斯·C.道森",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这个展区由黑人艺术家查尔斯·C.道森（Charles C. Dawson, 1889—1980）设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "道森描绘来到北方的黑人移民的许多油画；展现黑人获得的经济和社会有利条件统计数据及成就的图表",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "包括他许多的油画，描绘了来到北方的黑人移民，还用图表展现了黑人获得的经济和社会的有利条件的统计数据以及他们的成就"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指\"世纪进程展\"社会科学展厅中的\"全国城市联盟\"展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "另一个是社会科学展厅中的“全国城市联盟”的展区"
+      },
+      {
+       "block": "S0337",
+       "quote": "1933年至1934年在芝加哥举办的“世纪进程展”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展区面积",
+     "state": "not_found",
+     "scope": "展区面积未见于本章",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "社会科学展厅中的“全国城市联盟”的展区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是博览会中以数据与设计呈现黑人成就的案例。",
+   "questions": "展区面积需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-charles-c-dawson-ch28",
+   "title": "查尔斯·C.道森（Charles C. Dawson）",
+   "description": "黑人艺术家，设计\"世纪进程展\"社会科学展厅\"全国城市联盟\"展区并创作描绘北方黑人移民的油画。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles C. Dawson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这个展区由黑人艺术家查尔斯·C.道森（Charles C. Dawson, 1889—1980）设计"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "黑人艺术家；展区设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这个展区由黑人艺术家查尔斯·C.道森（Charles C. Dawson, 1889—1980）设计"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计社会科学展厅\"全国城市联盟\"展区，包括描绘来到北方的黑人移民的许多油画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这个展区由黑人艺术家查尔斯·C.道森（Charles C. Dawson, 1889—1980）设计"
+      },
+      {
+       "block": "S0348",
+       "quote": "包括他许多的油画，描绘了来到北方的黑人移民"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1980",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这个展区由黑人艺术家查尔斯·C.道森（Charles C. Dawson, 1889—1980）设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品",
+     "state": "not_found",
+     "scope": "完整作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "黑人艺术家查尔斯·C.道森"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是以艺术与图表介入社会叙事的黑人设计者。",
+   "questions": "完整作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-african-american-exhibit-1933-ch28",
+   "title": "\"非洲和美国黑人展\"（1933年）",
+   "description": "1933年5月与\"世纪进程展\"同时在芝加哥南部举办，展示非洲古代艺术建筑与黑人当代成就编年史。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "历史学家克利斯多夫·里德详尽描述了“非洲和美国黑人展”上展示的黑人成就"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1933年5月",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "这个展览于1933年5月与“世纪进程展”同时在芝加哥南部举办"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "芝加哥南部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "这个展览于1933年5月与“世纪进程展”同时在芝加哥南部举办"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "与\"世纪进程展\"同时举办；展示与非洲古代艺术和建筑相关的展示，以及当代艺术、商品和黑人在科学、军队、职业和文化上的成就的编年史",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "这个展览于1933年5月与“世纪进程展”同时在芝加哥南部举办"
+      },
+      {
+       "block": "S0349",
+       "quote": "在这个展览上，人们可以看到与非洲古代艺术和建筑相关的展示,同时还有当代艺术、商品和黑人在科学、军队、职业和文化上的成就的编年史"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "由历史学家克利斯多夫·里德详尽描述了展出的黑人成就",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "历史学家克利斯多夫·里德详尽描述了“非洲和美国黑人展”上展示的黑人成就"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其主办机构",
+     "state": "not_found",
+     "scope": "主办机构未见于本章",
+     "evidence": [
+      {
+       "block": "S0349",
+       "quote": "这个展览于1933年5月与“世纪进程展”同时在芝加哥南部举办"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是与主流世博会并行的黑人成就自主展示。",
+   "questions": "主办机构需另查。"
+  }
+ ]
+}

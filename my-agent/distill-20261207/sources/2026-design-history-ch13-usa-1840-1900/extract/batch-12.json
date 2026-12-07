@@ -1,0 +1,1464 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-12",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-harper-brothers-ch13",
+   "title": "哈珀兄弟公司",
+   "description": "1833年以书籍出版起家，80年代转为拥有《哈珀新月刊》《哈珀周刊》《时尚芭莎》《哈珀少年》等一批杂志的出版集团；可能是第一个雇佣艺术总监的出版商。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Harper & Brothers（哈珀兄弟公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "哈珀兄弟公司（Harper & Brothers）是在1833年以书籍出版起家的"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1833年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "是在1833年以书籍出版起家的"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "纽约",
+     "state": "inferred",
+     "basis": "来源未记城市，据后文哈珀刊物与纽约出版业推定",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "哈珀兄弟公司（Harper & Brothers）是在1833年以书籍出版起家的"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "书籍；《哈珀新月刊》《哈珀周刊》《时尚芭莎》《哈珀少年》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "但80年代转而成为出版集团，旗下拥有一大批杂志。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其出版结构与主要刊物，不记公司股权",
+     "state": "inferred",
+     "basis": "来源只作结构说明",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "但80年代转而成为出版集团"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "哈珀是本章\"出版集团化\"的核心案例，其多刊结构使艺术总监制度成为必要。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-harpers-monthly-ch13",
+   "title": "《哈珀新月刊》",
+   "description": "1850年创刊，比其他哈珀期刊更具文学性，连载英美小说并收纳著名作家文章，配有配置得当的木版插画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Harper's New Monthly Magazine",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "Magazine)出现在1850年"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学综合月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀新月刊》比其他期刊更具文学性。"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "哈珀兄弟公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "旗下拥有一大批杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1850年创刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "Magazine)出现在1850年"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "连载英美小说；收纳著名作家文章；配木版插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "它连载了许多英国和美国的小说，并收纳了当时许多著名作家的文章。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "木版插画，配置得当",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "杂志还为小说和文章配了木版插画，这些画配置得十分得当。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊、内容与插图，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作内容概述",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀新月刊》比其他期刊更具文学性。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-harpers-weekly-ch13",
+   "title": "《哈珀周刊》",
+   "description": "1857年创刊，是早期\"图片新闻\"的典范；除报头外封面只刊登有新闻价值事件的木刻或木版插画，内页使用相似图像作为报道的有机组成部分。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Harper's Weekly",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀周刊》(Harper's Weekly)出现在1857年"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "图片新闻周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "相比之下，《哈珀周刊》是早期“图片新闻”的典范。"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "哈珀兄弟公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "旗下拥有一大批杂志"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1857年创刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀周刊》(Harper's Weekly)出现在1857年"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "有新闻价值事件的木刻与木版插画；内战报道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀周刊》的封面只刊登有新闻价值事件的木刻或木版插画。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面与内页均以木刻插画为主体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "杂志内页会使用相似图像，作为其报道的有机组成部分（图13.19）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其定位与插图策略，不记各期发行量",
+     "state": "inferred",
+     "basis": "来源只作定位说明",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀周刊》是早期“图片新闻”的典范"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《哈珀周刊》把图像从\"点缀\"提升为报道主体，是本章视觉新闻的转折点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-pictorial-news-ch13",
+   "title": "\"图片新闻\"的概念与做法",
+   "description": "\"图片新闻\"一词用以说明新闻报道中图像的大肆使用；《哈珀周刊》除报头外封面只刊有新闻价值事件的木刻插画，内页图像成为报道的有机组成部分。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "图像成为新闻报道的有机组成部分，而非装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "人们铸就“图片新闻”一词是为了说明新闻报道中图像的大肆使用。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "封面以新闻木刻为主体，内页图像配合报道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀周刊》的封面只刊登有新闻价值事件的木刻或木版插画。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1857年《哈珀周刊》创刊后的编辑实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "《哈珀周刊》(Harper's Weekly)出现在1857年"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "内战报道使《哈珀周刊》在战争报道方面超过《弗兰克·莱斯利图报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "哈珀兄弟公司更为雄厚的财力使得《哈珀周刊》青出于蓝，在战争报道方面超过了《弗兰克·莱斯利图报》。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记图片新闻的概念与实践，不记各刊竞争细节",
+     "state": "inferred",
+     "basis": "来源只作概念说明",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "人们铸就“图片新闻”一词是为了说明新闻报道中图像的大肆使用。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这一概念是本章\"图像成为信息\"的命名时刻，也是后来画报与 photo essay 的源头。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-charles-parsons-ch13",
+   "title": "查尔斯·帕森斯",
+   "description": "曾在柯里尔和艾伍兹旗下，1863年加入哈珀兄弟公司并工作26年，分派与监管书籍和杂志插画创作，以发现和培养新秀著称。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Parsons（1821—1910年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "查尔斯·帕森斯（Charles Parsons, 1821—1910年）"
+      },
+      {
+       "block": "S0270",
+       "quote": "曾在柯里尔和艾伍兹公司旗下的查尔斯·帕森斯加入了哈珀兄弟公司"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术总监；插图监管者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "他分派、监管公司书籍和杂志的插画的创作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "哈珀兄弟公司的书籍与杂志插画体系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "他分派、监管公司书籍和杂志的插画的创作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其艺术总监职责，不记其个人画作",
+     "state": "inferred",
+     "basis": "来源只作职责评价",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "他那种发现和培养初出茅庐者的能力得到大家的认可。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "帕森斯是美国第一位有明确记载的艺术总监，标志插画生产从个人手艺转为组织化流程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-art-director-ch13",
+   "title": "艺术总监制度的出现",
+   "description": "哈珀兄弟公司可能是第一个雇佣艺术总监的出版商：由艺术总监分派与监管书籍杂志插画，另有6到8名艺术家与美术编辑监管众多自由职业者的作品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "插画生产由艺术总监统一分派与监管，形成编辑层级",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "查尔斯·帕森斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "查尔斯·帕森斯加入了哈珀兄弟公司，并与他们休戚与共26年"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "艺术总监之外另雇6到8名艺术家与美术编辑，监管自由职业者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "哈珀兄弟公司雇佣6到8名艺术家以及一些美术编辑，负责监管出自许多自由职业者的作品。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "培养出艾比、弗罗斯特、肯伯、派尔、雷明顿等后来成名的艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "在那些帕森斯雇佣过的艺术家中，有些人后来成就了一番事业"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该制度的形成与人员结构，不记薪资与合同",
+     "state": "inferred",
+     "basis": "来源只作制度说明",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "艺术总监制度是本章\"职业平面设计\"章节的制度前身，把审美判断变成可管理的工序。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-winslow-homer-ch13",
+   "title": "温斯洛·霍默",
+   "description": "画家兼记者，《哈珀周刊》首席插画家之一，其内战描绘使杂志发行量骤增；常带素描从前线归来，由雕工刻成木版画，对战争激烈感的表达胜过摄影师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Winslow Homer（1836—1910年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "画家兼记者温斯 洛·霍默（Winslow Homer, 1836—1910 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；战地记者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "画家兼记者温斯 洛·霍默"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《哈珀周刊》的内战插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他关于内战的描绘使杂志的发行量骤增"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其画报工作，不记其油画创作",
+     "state": "inferred",
+     "basis": "来源只作画报叙述",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "霍默常常会带着一些素描从前线归来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "霍默说明画报插画可以兼具新闻性与艺术性，是本章\"艺术家进入新闻业\"的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-thomas-nast-ch13",
+   "title": "托马斯·纳斯特",
+   "description": "《哈珀周刊》政治卡通画家，1863年素描《解放》强烈谴责奴隶制，被林肯称为\"我们最棒的雇佣兵\"；70年代以卡通攻击特威德集团，并创造民主之驴与共和之象等持久符号。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Thomas Nast（1840—1902年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "托马斯·纳斯特（Thomas Nast, 1840—1902年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "政治卡通画家；插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《解放》；特威德漫画；民主之驴与共和之象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "他1863年的素描《解放》(Emancipation)强烈谴责了奴隶制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其画报卡通，不记其后期作品",
+     "state": "inferred",
+     "basis": "来源只作卡通叙述",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "纳斯特创作了许多政治卡通"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "纳斯特证明单幅卡通可以撼动政治，是本章\"图像具有公共效力\"的最强证据。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-nast-tweed-cartoon-ch13",
+   "title": "纳斯特《罗马斗兽场中的博斯·特威德》",
+   "description": "把特威德画成一位罗马君王，为坦慕尼老虎亵渎自由而鼓掌大笑；这张画或许比任何文字都更能煽动公众反对坦慕尼协会。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《罗马斗兽场中的博斯·特威德》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "图 13.20: 托马斯·纳斯特，罗马斗兽场中的博斯·特威德漫画，《哈珀周刊》，1871 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "政治卡通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "在一张辛辣的卡通画中"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "托马斯·纳斯特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "图 13.20: 托马斯·纳斯特，罗马斗兽场中的博斯·特威德漫画"
+      },
+      {
+       "block": "S0275",
+       "quote": "《哈珀周刊》，1871 年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1871年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "《哈珀周刊》，1871 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木刻版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "罗马斗兽场中的博斯·特威德漫画，《哈珀周刊》，1871 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把特威德画成罗马君王，以视觉羞辱煽动公众",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "纳斯特把特威德画成一位罗马君王，他正在为坦慕尼老虎亵渎自由而鼓掌大笑（图13.20）。"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "刊于《哈珀周刊》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "《哈珀周刊》，1871 年"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记图13.20所载1871年这张漫画，不记纳斯特其他卡通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "图 13.20: 托马斯·纳斯特，罗马斗兽场中的博斯·特威德漫画"
+      },
+      {
+       "block": "S0275",
+       "quote": "《哈珀周刊》，1871 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形象设计与政治效果，不记坦慕尼协会史",
+     "state": "inferred",
+     "basis": "来源只作效果判断",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "这张画或许比任何文字都更能够煽动公众去"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这张漫画是本章\"平面设计直接参与政治\"的最高点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "context",
+   "id": "institution-gleason-pictorial-ch13",
+   "title": "《格里森画室伴侣》",
+   "description": "美国历史上第一个画刊，1851年出现，受《伦敦新闻画报》启示；创建者弗雷德里克·格里森强调画风泼辣的木刻插图而不大注意内容质量。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Gleason's Pictorial Drawing-Room Companion",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "美国历史上的第一个画刊是《格里森画室伴侣》（Gleason's Pictorial Drawing-Room Companion）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1851年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "出现在1851年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "美国",
+     "state": "inferred",
+     "basis": "来源未记城市",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "美国历史上的第一个画刊"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗雷德里克·格里森",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "它的创建者弗雷德里克·格里森（Frederick Gleason）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木刻插图为主的画刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "反而很强调其画风泼辣的木刻插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其首创地位与编辑取向，不记各期内容",
+     "state": "inferred",
+     "basis": "来源只作定位说明",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "美国历史上的第一个画刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-frank-leslie-ch13",
+   "title": "《弗兰克·莱斯利图报》",
+   "description": "英国人亨利·卡特以弗兰克·莱斯利之名创办，1855年年末首度亮相；声誉长期高于《哈珀周刊》，直到内战时哈珀财力更雄而反超。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Frank Leslie's Illustrated Newspaper",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "兰克·莱斯利图报》（Frank Leslie's Illustrated Newspaper）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "画报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "创建者是英国人亨利·卡特"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "亨利·卡特（笔名弗兰克·莱斯利）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他当时用了弗兰克·莱斯利（Frank Leslie）这个名字"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "弗兰克·莱斯利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "并创办了《弗兰克·莱斯利图报》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1855年年末创刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "它首次亮相是在1855年年末"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "强烈的社会责任感，以揭露丑闻报道著称",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "《莱斯利》有着强烈的社会责任感"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与竞争地位，不记各期发行量",
+     "state": "inferred",
+     "basis": "来源只作竞争叙述",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "此后声誉一直高于其竞争对手《哈珀周刊》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《莱斯利》代表画报的另一条路线：以调查报道而非文学插图取胜。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-henry-carter-ch13",
+   "title": "亨利·卡特（弗兰克·莱斯利）",
+   "description": "英国人，年轻时向《伦敦新闻画报》投画稿并使用\"弗兰克·莱斯利\"之名，后移民美国创办《弗兰克·莱斯利图报》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Carter（1821—1880年），笔名 Frank Leslie",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "创建者是英国人亨利·卡特（Henry Carter, 1821—1880年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画报创办者；插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "创建者是英国人亨利·卡特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《弗兰克·莱斯利图报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "并创办了《弗兰克·莱斯利图报》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其笔名由来与办刊，不记其生平",
+     "state": "inferred",
+     "basis": "来源只作身份说明",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他当时用了弗兰克·莱斯利（Frank Leslie）这个名字"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "context",
+   "id": "idea-muckraking-ch13",
+   "title": "\"扒粪\"式调查报道",
+   "description": "《莱斯利》以激荡人心的报道挖出肮脏丑恶之事，1858至1859年因曝光猪食牛奶丑闻名声大噪：奶牛吃酿酒残渣以刺激产量，残渣造成开放式溃疡并致牛死亡。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以调查报道揭露商业丑闻，形成\"扒粪\"范式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "其激荡人心的报道也成为所谓“扒粪”（muckraking）的范例"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "《弗兰克·莱斯利图报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "《莱斯利》有着强烈的社会责任感"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "奶牛吃酿酒残渣刺激产量，残渣致牛溃疡并死亡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "杂志记者发现生产了大部分纽约牛奶的奶牛吃的是酿酒残渣，因为酒精残渣可以刺激牛奶的产量。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1858至1859年猪食牛奶丑闻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "在1858至1859年期间，《莱斯利》以曝光猪食牛奶丑闻名声大噪。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "成为后世调查报道与图像曝光的先例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "其激荡人心的报道也成为所谓“扒粪”（muckraking）的范例"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该报道范式与个案，不记其他扒粪报道",
+     "state": "inferred",
+     "basis": "来源只作个案说明",
+     "evidence": [
+      {
+       "block": "S0286",
+       "quote": "《莱斯利》有着强烈的社会责任感"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "扒粪报道把图像与调查结合，说明画报不仅是\"看新闻\"，也是\"查问题\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-scribners-monthly-ch13",
+   "title": "《斯克里布纳月刊》",
+   "description": "1870年由霍兰德与史密斯创办，查尔斯·斯克里布纳之子图书公司出版，艺术总监为德雷克；创建十年后停刊，同批人另创《世纪》。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Scribner's Monthly",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "创办了《斯克里布纳月刊》（Scribner's Monthly）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学综合月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "创办了《斯克里布纳月刊》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "J.C.霍兰德；罗斯威尔·史密斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "J.C.霍兰德（J.C.Holland）和罗斯威尔·史密斯（Roswell Smith）创办了《斯克里布纳月刊》"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "查尔斯·斯克里布纳之子图书公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "由查尔斯·斯克里布纳之子（Charles Scribner's Sons）图书公司出版"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1870年创办，十年后停刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "1870年，J.C.霍兰德（J.C.Holland）和罗斯威尔·史密斯（Roswell Smith）创办了《斯克里布纳月刊》"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "艺术总监亚历山大·威尔逊·德雷克，油画家兼木版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "它的艺术总监是亚历山大·威尔逊·德雷克（Alexander Wilson Drake, 1843—1916年），一位油画家和木版画家。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创办与人事，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作创办概述",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "创建十年后，杂志终止了出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-the-century-ch13",
+   "title": "《世纪》",
+   "description": "1881年首度发行，由史密斯与霍兰德在《斯克里布纳月刊》停刊后创办，德雷克再任艺术总监；连载传记与小说，插图精美，因拿破仑传记受追捧，也刊载哈里斯描写奴隶的方言小说。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Century",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "而史密斯和霍兰德又启动了新的出版物《世纪》（The Century）。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与传记月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "《世纪》专门连 载传记和小说，插图精美"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "罗斯威尔·史密斯；J.C.霍兰德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "而史密斯和霍兰德又启动了新的出版物《世纪》"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "查尔斯·斯克里布纳之子图书公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "由查尔斯·斯克里布纳之子（Charles Scribner's Sons）图书公司出版"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1881年首度发行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "该刊物于1881年首度发行"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "拿破仑传记；哈里斯描写奴隶的方言小说",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "由于刊载拿破仑传记受到追捧"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "插图精美；德雷克任艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "德雷克又一次充任了艺术总监的角色"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊、内容与插图，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "该刊物于1881年首度发行"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《世纪》的拿破仑传记连载说明画报可以靠长篇图文叙事建立读者忠诚。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-de-vinne-ch13",
+   "title": "西奥多·娄·德·文尼",
+   "description": "学者型印刷商，在纽约的印刷厂承印《斯克里布纳》与《世纪》，因19世纪领衔批量发行杂志的严肃外观而受赞誉；委托本顿制作更厚重清晰的《世纪》封面，并印行《世纪词典与百科全书》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Theodore Low De Vinne（1824—1914年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "西奥多·娄·德·文尼（Theodore Low De Vinne, 1824—1914年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷商；字体与版式学者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "此人是一位学者型印刷商"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《世纪词典与百科全书》；《世纪》封面改进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "德·文尼作为印刷商的最伟大的成就是《世纪词典与百科全书》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其印刷成就，不记其印刷史著作",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "他因19世纪领衔批量发行杂志的严肃外观而受到赞誉。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "德·文尼代表\"印刷商作为设计者\"的传统，其字典把排版规范推向工具书规模。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-century-dictionary-ch13",
+   "title": "《世纪词典与百科全书》",
+   "description": "六卷本，1889至1891年间初次印刷；被视为早期信息图形的杰作，制作需成百上千次设计选择，木刻插画涵盖海贝、建筑立面、技术图解与数学运算。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Century Dictionary and Cyclopedia",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "德·文尼作为印刷商的最伟大的成就是《世纪词典与百科全书》（Century Dictionary and Cyclopedia）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "工具书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "以六卷本初次印刷于1889至1891之间"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "西奥多·娄·德·文尼与出版商艺术总监协作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "德·文尼无疑与出版商的艺术总监进行了协调"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1889至1891年间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "以六卷本初次印刷于1889至1891之间"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "活字；木刻插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "那些木刻插画也包罗万象"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以统一体例处理条目样式、语音拼写、参考与义项数；木刻插画涵盖海贝、建筑立面、技术图解与数学运算",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "共同决定了各个条目的样式，它们的语音拼写，进一步的参考，在古语中的出处以及它们该有多少种含义。"
+      },
+      {
+       "block": "S0288",
+       "quote": "从海贝到建筑立面，直至技术图解、数学运算以及其他复杂的现象"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记1889至1891年初印的六卷本，不记后续版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "以六卷本初次印刷于1889至1891之间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其信息设计特征，不记词条数量",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0288",
+       "quote": "它是早期信息图形的杰作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这部词典是本章\"信息设计\"的最高成就：排版规范本身成为知识组织的方式。",
+   "questions": ""
+  }
+ ]
+}

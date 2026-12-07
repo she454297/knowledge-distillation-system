@@ -1,0 +1,7 @@
+# 语义判读 · 组合级（_support_bundles.yml）
+# 组合支持：当一条陈述需多段/多源证据合证时才产生。
+# 第一、二章为单一来源 book_design-history，每条陈述由单一证据直接支持，无多证据组合，故本文件为空。
+
+bundles: []
+# 说明：若后续补充外部独立来源（Wikipedia/Wikidata/权威档等），形成「原书 + 外部」合证时，
+# 才在此登记 claim_id -> member_roles -> joint_review。当前无组合，保持空，不得为凑数伪造。

@@ -1,0 +1,2172 @@
+{
+ "doc_id": "2026-design-history-ch08-industrial-revolution",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-caslon-ch08",
+   "title": "约翰·卡斯隆",
+   "description": "英国工业时代第一种字体的创造者，字体设计者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Caslon",
+     "state": "inferred",
+     "basis": "来源以中文名叙述，原名据卡名标注",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "卡斯隆的精力主要放在了字体设计上"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1720年接受第一份字体设计任务创造英阿字体；1722年左右设计古体字；1734年第一份样张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他在1720年接受了第一份字体设计任务，创造出了“英阿字体”（English Arabic font）"
+      },
+      {
+       "block": "S0061",
+       "quote": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”"
+      },
+      {
+       "block": "S0061",
+       "quote": "1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字，并以此奠定了自己的声誉。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其字体设计，不记其铸造厂经营细节",
+     "state": "inferred",
+     "basis": "来源集中于字体",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "卡斯隆的字体应归类于“古体字”（Old Style）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-old-style-ch08",
+   "title": "古体字",
+   "description": "卡斯隆设计的类似早期书法的英文字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Old Style",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "卡斯隆的字体应归类于“古体字”（Old Style）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "卡斯隆的字体应归类于“古体字”（Old Style）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·卡斯隆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1722年左右",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "将英国图书印刷业从早期手工印书的影响中解放出来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0060/S0061 只述字体风格与年代，未写字模材质",
+     "evidence": [],
+     "scope": "S0060/S0061 只述字体风格与年代，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指卡斯隆的古体字这一字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "卡斯隆的字体应归类于“古体字”（Old Style）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记风格、年代与影响，不记各字号",
+     "state": "inferred",
+     "basis": "来源只作风格描述",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "其字体中笔画的粗细区分不是很明显"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-english-arabic-ch08",
+   "title": "英阿字体",
+   "description": "卡斯隆1720年创造、用于宗教读物的字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "English Arabic font",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "创造出了“英阿字体”（English Arabic font）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "创造出了“英阿字体”（English Arabic font）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·卡斯隆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他在1720年接受了第一份字体设计任务，创造出了“英阿字体”（English Arabic font）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1720年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他在1720年接受了第一份字体设计任务"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "基督教知识宣传协会将其用在赞美诗集和《新约全书》中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在各国发行宗教读物的基督教知识宣传协会将其用在了赞美诗集和《新约全书》中。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0061 只述任务与用途，未写字模材质",
+     "evidence": [],
+     "scope": "S0061 只述任务与用途，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指英阿字体这一字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "创造出了“英阿字体”（English Arabic font）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记设计者与用途，不记字形细节",
+     "state": "inferred",
+     "basis": "来源未述字形",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在各国发行宗教读物的基督教知识宣传协会将其用在了赞美诗集和《新约全书》中。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-baskerville-ch08",
+   "title": "约翰·巴斯克维尔",
+   "description": "关注纸张墨水设计排版质量的印刷者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Baskerville",
+     "state": "inferred",
+     "basis": "来源以中文名叙述，原名据图注标注",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "巴斯克维尔的兴趣则在于整个印刷的过程"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "印刷者；字体设计师",
+     "state": "inferred",
+     "basis": "来源述其印刷关注",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "巴斯克维尔的兴趣则在于整个印刷的过程；后者因其对纸张、墨水、设计和排版质量的关注而名声斐然。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "改良高光泽白纸和浓厚黑墨水；1763年为剑桥大学刊印大约50册对开本《圣经》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "他参与到了印刷流程中的各个步骤，包括高光泽白纸和浓厚黑墨水的改良。"
+      },
+      {
+       "block": "S0063",
+       "quote": "巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其印刷与字体，不记其漆器生意细节",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-baskerville-type-ch08",
+   "title": "巴斯克维尔字体",
+   "description": "被认为处于古体字与现代字体之间的过渡字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·巴斯克维尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "巴斯克维尔的兴趣则在于整个印刷的过程"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "较卡斯隆的更为开放，其作为书法家的早期经历使字体更为优雅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "其字体较卡斯隆的更为开放，而且其作为书法家的早期经历也使得其字体更为优雅。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0060 只述字体风格，未写字模材质",
+     "evidence": [],
+     "scope": "S0060 只述字体风格，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指巴斯克维尔字体这一字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记风格定位，不记各字号",
+     "state": "inferred",
+     "basis": "来源只作定位",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-virgil-baskerville-ch08",
+   "title": "维吉尔田园诗集",
+   "description": "巴斯克维尔1757年出版的维吉尔作品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Bucolica, Georgica, et Aeneis",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "即1757年出版的罗马田园诗诗人维吉尔（Virgil）的《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "诗集",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "罗马田园诗诗人维吉尔（Virgil）的《牧歌》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1757年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "即1757年出版的罗马田园诗诗人维吉尔"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "约翰·巴斯克维尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "图 8.08: 约翰·巴斯克维尔，维吉尔田园诗集"
+      },
+      {
+       "block": "S0062",
+       "quote": "他参与到了印刷流程中的各个步骤"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "在书籍中轴的两侧均匀排版，在行与行之间以及字母周围留出超乎寻常的空白",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "巴斯克维尔在书籍中轴的两侧均匀排版，在行与行之间以及字母周围留出了超乎寻常的空白（图8.08）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年、出版者与版式，不记诗文内容",
+     "state": "inferred",
+     "basis": "来源只作版式描述",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "巴斯克维尔在书籍中轴的两侧均匀排版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-cambridge-bible-ch08",
+   "title": "剑桥大学《圣经》",
+   "description": "巴斯克维尔1763年刊印的对开本《圣经》。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《圣经》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "圣经",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "对开本《圣经》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1763年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "约翰·巴斯克维尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "巴斯克维尔在1763年为剑桥大学刊印"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "大约50册对开本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "大约50册对开本《圣经》被认为是其代表作。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊印者、年份与册数，不记经文",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "他的版面设计简洁明朗"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-bell-ch08",
+   "title": "约翰·贝尔",
+   "description": "1788年宣传更现代字体的出版商和印刷商。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Bell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "约翰·贝尔（John Bell, 1745—1831年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "出版商；印刷商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "出版商和印刷商约翰·贝尔（John Bell, 1745—1831年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1788年宣传更现代的字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "而且也正如出版商和印刷商约翰·贝尔（John Bell, 1745—1831年）于1788年所宣传的那样，他们为更现代的字体亦贡献颇多。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1745—1831年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "（John Bell, 1745—1831年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其宣传现代字体一事，不记其全部出版",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "卡斯隆和巴斯克维尔的字体设计为英国图书和期刊的大规模出版打下了坚实的基础"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-bewick-ch08",
+   "title": "托马斯·比威克",
+   "description": "重新发扬木刻雕版术的制版工与插画师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Thomas Bewick",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "托马斯·比威克（Thomas Bewick, 1753—1828年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "制版工；插画师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "来自纽卡斯尔的制版工和插画师托马斯·比威克"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "发明白线技艺；出版《四足动物通史》与两卷《英国鸟类史》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "比威克使用土耳其黄杨木制作雕版，创造了以微型插图为代表的“白线”（white-line）技艺。"
+      },
+      {
+       "block": "S0169",
+       "quote": "他在1790年出版发行了自己的巨著《四足动物通史》（A General History of Quadrupeds），并分别在1797年和1804年出版了两卷《英国鸟类史》（History of British Birds）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1753—1828年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "（Thomas Bewick, 1753—1828年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其木刻雕版与博物学图书，不记其全部插图",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "自然主义者，而且在为众多18世纪作者绘制精巧的书籍插图之外"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "printing",
+   "role": "subject",
+   "id": "procedure-wood-engraving-ch08",
+   "title": "木刻雕版术",
+   "description": "比威克重新发扬的凸版印刷技术。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "木刻雕版术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "重新将木刻雕版术发扬光大。"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "使整个印刷过程只用在凸起的表面印刷一次",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0064",
+       "quote": "使得整个印刷过程只用在凸起的表面印刷一次"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "土耳其黄杨木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "比威克使用土耳其黄杨木制作雕版"
+      }
+     ]
+    },
+    {
+     "key": "tools",
+     "value": "称为“錾刀”的锋利雕刻工具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路。"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "用錾刀处理木头根部纹路；在木板上雕刻纹路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "比威克发明了一种技艺，即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路。"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "以微型插图为代表的白线技艺作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "创造了以微型插图为代表的“白线”（white-line）技艺。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记比威克所用工具与材料，不记各刻版流派",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "这项技巧相比木刻能够呈现出更精细以及更暗的色调"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "technique_name",
+   "role": "subject",
+   "id": "term-white-line-ch08",
+   "title": "白线技艺",
+   "description": "比威克创造的微型插图雕刻技艺。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "white-line",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "创造了以微型插图为代表的“白线”（white-line）技艺。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "白线技艺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "创造了以微型插图为代表的“白线”（white-line）技艺。"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "以微型插图为代表的雕刻技艺，相比木刻能呈现更精细更暗的色调",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "这项技巧相比木刻能够呈现出更精细以及更暗的色调，并且印制的图案非常接近铜版印刷和钢雕印刷的效果。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本条指比威克的白线技艺，不推及其他雕刻法",
+     "state": "inferred",
+     "basis": "来源特指比威克",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "比威克使用土耳其黄杨木制作雕版"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "technique_name",
+     "state": "inferred",
+     "basis": "依来源所述技艺",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "创造了以微型插图为代表的“白线”（white-line）技艺。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记效果特征，不记各作品细节",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "印制的图案非常接近铜版印刷和钢雕印刷的效果。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-daily-courant-ch08",
+   "title": "《每日新闻》",
+   "description": "1702年创刊的英国第一份日报。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Daily Courant",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "英国第一份日报是1702年创刊的《每日新闻》（Daily Courant）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "日报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "英国第一份日报是1702年创刊的《每日新闻》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1702年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "英国第一份日报是1702年创刊的《每日新闻》（Daily Courant）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其创刊与地位，不记各期内容",
+     "state": "inferred",
+     "basis": "来源只作对照",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "而更广为人知且发行时间更久的《泰晤士报》（London Times）则直到1785年才创刊。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-houghton-ch08",
+   "title": "约翰·霍顿",
+   "description": "报纸和期刊广告发展的创新者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Houghton",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "约翰·霍顿（John Houghton，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "药剂师；宣传员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "作为一名药剂师和宣传员，约翰·霍顿（John Houghton，生卒年不详）是报纸和期刊广告发展的创新者。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "向商人和出版商展示广告作用；大量运用视觉设计引起对广告的关注",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "他不仅向商人和出版商展示了广告的作用，还大量运用视觉设计来引起对广告的关注。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年不详",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "（John Houghton，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其广告创新，不记其药剂业务",
+     "state": "inferred",
+     "basis": "来源只述广告手法",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "霍顿采用了一些具有视觉冲击效果的表现形式，如首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-ad-visual-ch08",
+   "title": "广告的视觉手法",
+   "description": "霍顿采用首字母下沉、手指标志等视觉冲击形式。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "霍顿采用首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等具有视觉冲击效果的表现形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "霍顿采用了一些具有视觉冲击效果的表现形式，如首字母下沉一行、首词大写、手指型指向标志和三星号段落标记等。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所列手法，不记各广告客户",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0172",
+       "quote": "书籍印刷商很早就采用了这些方法，但经霍顿的处理后取得了更好的效果。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-warren-ad-ch08",
+   "title": "沃伦鞋油广告",
+   "description": "被称为第一个观点呈现型广告的猫与靴子图片广告。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "广告史学家弗兰克·普利斯布瑞（Frank Presbrey）将沃伦公司的鞋油广告称为第一个“观点呈现型”（idea illustration）广告"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "乔治·克鲁克山",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "尔斯·狄更斯（Charles Dickens）小说画插图闻名的插画师乔治·克鲁克山（George Cruikshank, 1792—1878年）绘制了这则广告。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "由一张图片和几行打油诗组成，描绘一只猫从闪亮的靴子中看自己倒影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "这一广告由一张图片和几行打油诗组成，图片中描绘的是一只猫从闪亮的靴子中看自己倒影的情形。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0175/S0179 只述图片内容与绘制者，未写印刷材质",
+     "evidence": [],
+     "scope": "S0175/S0179 只述图片内容与绘制者，未写印刷材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指沃伦鞋油广告这一则，不推及其他广告",
+     "state": "inferred",
+     "basis": "来源指单则",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "沃伦公司的鞋油广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记形式、作者与观点，不记后续仿制",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "这种夸张手法在19世纪广告的视觉和文字修饰策略中十分普遍。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "object_type",
+   "role": "subject",
+   "id": "term-display-type-ch08",
+   "title": "展示字体",
+   "description": "用以区别于书本字体的新型大字字体。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "展示字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "展示字体是一种新型字体，用以区分阅读所用的小型书本字体。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "展示字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "展示字体是一种新型字体"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "广告海报要求更大更富创意的字母而产生的新型字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "这促使了展示字体的发展，展示字体是一种新型字体，用以区分阅读所用的小型书本字体。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本条指19世纪广告海报所用展示字体，不推及书本字体",
+     "state": "inferred",
+     "basis": "来源以书本字体为对照",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "即字母应比传统书籍的印刷字体更大且更富创意"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "object_type",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "展示字体是一种新型字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其产生缘由，不记各字体谱系",
+     "state": "inferred",
+     "basis": "来源只提首批设计者",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "首批尝试新字体设计的有几位威廉·卡斯隆过去的学徒"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-jackson-ch08",
+   "title": "约瑟夫·杰克逊",
+   "description": "卡斯隆学徒、展示字体早期设计者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Jackson",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "约瑟夫·杰克逊（Joseph Jackson, 1733—1792 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师",
+     "state": "inferred",
+     "basis": "来源列为早期设计者",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "首批尝试新字体设计的有几位威廉·卡斯隆过去的学徒，包括了约瑟夫·杰克逊"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "来源只记其为卡斯隆学徒和早期展示字体设计者",
+     "state": "not_found",
+     "basis": "S0182 未列其具体字体",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "首批尝试新字体设计的有几位威廉·卡斯隆过去的学徒，包括了约瑟夫·杰克逊"
+      }
+     ],
+     "scope": "S0182 未列其具体字体"
+    },
+    {
+     "key": "birth_death",
+     "value": "1733—1792年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "（Joseph Jackson, 1733—1792 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其学徒身份与字体尝试，不记其全部作品",
+     "state": "inferred",
+     "basis": "来源只作衔接",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "费金斯是约瑟夫·杰克逊的学徒，他在1792年杰克逊逝世后成立了自己的铸造厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-cotterell-ch08",
+   "title": "托马斯·科特罗",
+   "description": "找到沙模铸造两英寸高金属字母方法的字体设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Thomas Cotterell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体设计师",
+     "state": "inferred",
+     "basis": "来源列为早期设计者",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "托马斯·科特罗（Thomas Cotterell，出生年不详—1785 年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "找到沙模铸造两英寸高金属字母的方法并列入1766年铸造产品目录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "科特罗找到了一种沙模铸造两英寸高金属字母的方法，这比卡斯隆和巴斯克维尔的字体大十倍以上。"
+      },
+      {
+       "block": "S0183",
+       "quote": "他将该字体列入1766年出版的铸造产品目录中进行出售。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "出生年不详—1785年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "（Thomas Cotterell，出生年不详—1785 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其沙模铸造法，不记其全部字体",
+     "state": "inferred",
+     "basis": "来源只作影响",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "其他字体设计师采用了科特罗大号字体的方法，设计出更宽、更圆的字体。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-fat-face-ch08",
+   "title": "粗黑体",
+   "description": "夸张放大粗细线条对比的罗马风格字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Fat Face",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "粗黑体是一种夸张地放大粗细线条对比的罗马风格字体。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "粗黑体是一种夸张地放大粗细线条对比的罗马风格字体。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "竖线与衬线之间连接处呈现一定的角度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "前者呈现一定的角度而后者呈现一定的弧度。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0183 只述字体形态，未写字模材质",
+     "evidence": [],
+     "scope": "S0183 只述字体形态，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指粗黑体这一类字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "粗黑体是一种夸张地放大粗细线条对比的罗马风格字体。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记形态特征与发明者争议，不记各版本",
+     "state": "inferred",
+     "basis": "来源标明一般观点",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "一般观点认为，罗伯特·索恩（Robert Throne，出生年不详—1820年）在1803年发"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-figgins-ch08",
+   "title": "文森特·费金斯",
+   "description": "铸造埃及体等多种字型的字体铸造者。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vincent Figgins",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "文森特·费金斯（Vincent Figgins, 1766—1844年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "字体铸造者",
+     "state": "inferred",
+     "basis": "来源述其设厂",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "他在1792年杰克逊逝世后成立了自己的铸造厂"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1815年样本书首次出现埃及体；1792年成立铸造厂生产罗马字型外文字型及数理符号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "第二类印刷字体是粗体拉丁体或埃及体，这在索恩的竞争对手文森特·费金斯（Vincent Figgins, 1766—1844年）1815年的样本书中首次出现。"
+      },
+      {
+       "block": "S0192",
+       "quote": "他在1792年杰克逊逝世后成立了自己的铸造厂，并生产了一系列完整的罗马字型、外文字型以及许多从数学、天文学和其他学科中提取的符号。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1766—1844年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "（Vincent Figgins, 1766—1844年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其铸造厂与埃及体，不记其全部字型",
+     "state": "inferred",
+     "basis": "来源只作比较",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "埃及字体与粗黑体字差异巨大"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-egyptian-ch08",
+   "title": "埃及体",
+   "description": "费金斯1815年样本书中首次出现的粗体拉丁体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Egyptian",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "图 8.11：文森特·费金斯，四行十二点字体古埃及语。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "第二类印刷字体是粗体拉丁体或埃及体"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1815年样本书首次出现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "这在索恩的竞争对手文森特·费金斯（Vincent Figgins, 1766—1844年）1815年的样本书中首次出现。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "据考可能因拿破仑1798—1799年入侵埃及期间得名，反映对埃及文化的狂热追逐",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "据考可能是拿破仑·波拿巴（Napoleon Bonaparte）1798—1799年入侵埃及期间得名，它有可能反映了其对埃及文化的狂热追逐。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0192 只述字体形态来源，未写字模材质",
+     "evidence": [],
+     "scope": "S0192 只述字体形态来源，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指埃及体这一类字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "第二类印刷字体是粗体拉丁体或埃及体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记得名与形态，不记各变体细节",
+     "state": "inferred",
+     "basis": "来源只列举变形",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "埃及字体有两种变形：一是爱奥尼亚字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "object_type",
+   "role": "subject",
+   "id": "term-sans-serif-ch08",
+   "title": "无衬线字体",
+   "description": "19世纪早期仅由无衬线字母构成的字体。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "无衬线字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "印刷字体的第三种创新是19世纪早期的无衬线字体，即仅由无衬线的字母构成。"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "无衬线字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "19世纪早期的无衬线字体"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "仅由无衬线字母构成的字体，1816年以英式埃及体名义出现在卡斯隆样本书中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "印刷字体的第三种创新是19世纪早期的无衬线字体，即仅由无衬线的字母构成。"
+      },
+      {
+       "block": "S0219",
+       "quote": "它以英式埃及体的名义出现在1816年威廉·卡斯隆的样本书中"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本条指19世纪早期无衬线字体，不推及后来的无衬线体系",
+     "state": "inferred",
+     "basis": "来源只述命名",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "只有费金斯定义其为无衬线字体并沿用至今，成为使用最广泛的名称。"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "object_type",
+     "state": "inferred",
+     "basis": "依来源所述类别",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "印刷字体的第三种创新是19世纪早期的无衬线字体，即仅由无衬线的字母构成。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记出现时间与命名，不记各版本字形",
+     "state": "inferred",
+     "basis": "来源只作风格描述",
+     "evidence": [
+      {
+       "block": "S0219",
+       "quote": "卡斯隆字母结构匀称且粗细均匀，看起来颇具都市风"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "typeface",
+   "role": "subject",
+   "id": "work-tuscan-ch08",
+   "title": "托斯卡纳体",
+   "description": "衬线于中央处断裂的最华丽新奇字体。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Tuscan",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "衬线于中央处断裂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）。"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "1815年出现在费金斯产品目录，1825年其他主要铸造厂推出仿制版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "早在1815年托斯卡纳体就出现在费金斯的产品目录中，到了1825年其他主要铸造厂也推出各自的仿制版本。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "",
+     "state": "not_found",
+     "basis": "S0220 只述字体形态与目录，未写字模材质",
+     "evidence": [],
+     "scope": "S0220 只述字体形态与目录，未写字模材质"
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指托斯卡纳体这一类字体，不指某套字模",
+     "state": "inferred",
+     "basis": "来源作字体叙述",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记形态与流通，不记各版本字形",
+     "state": "inferred",
+     "basis": "来源只提仿制",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "到了1825年其他主要铸造厂也推出各自的仿制版本。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-priestley-ch08",
+   "title": "约瑟夫·普利斯特里",
+   "description": "1765年发布第一幅时间线图的科学家和神学家。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Priestley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "约瑟夫·普利斯特里（Joseph Priestley, 1733—1804 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "科学家；神学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "科学家和神学家约瑟夫·普利斯特里"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1765年发布第一幅时间线图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "在 1765 年取得了突破并发布了第一幅时间线图，该图表的不同栏目中分别呈现出约两千位历史人物的生平。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1733—1804年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "（Joseph Priestley, 1733—1804 年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其时间线图，不记其科学神学全部著作",
+     "state": "inferred",
+     "basis": "来源只述此图",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "用时间线来呈现历史事件的设计在当时还是新奇的想法"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-playfair-ch08",
+   "title": "威廉·普莱费尔",
+   "description": "苏格兰启蒙运动产物，数据统计图表发展的重要人物。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Playfair",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "威廉·普莱费尔（William Playfair, 1759—1823年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "作家；绘图员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他曾作为蒸汽机绘图员为詹姆斯·瓦特效力。"
+      },
+      {
+       "block": "S0225",
+       "quote": "大约从1790年开始，普莱费尔的主要职业是作家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1786年《商业与政治图解》应用柱形统计图；1801年《统计学摘要》应用饼状图；发明扇形图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他在1786年出版的里程碑式作品《商业与政治图解》（Commercial and Political Atlas）中应用了称之为“线性算法”（lineal arithmetic）的柱形统计图"
+      },
+      {
+       "block": "S0228",
+       "quote": "饼状 图，他在1801年的《统计学摘要》（Statistical Breviary）中将其应用于展现土耳其帝国1789年前在亚洲、欧洲和非洲的领土比例，另外还有扇形图。"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1759—1823年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "（William Playfair, 1759—1823年）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其图表发明，不记其政治经济全部作品",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "发表了多部关于政治和经济的作品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "archive",
+   "sub_type": "manuscript",
+   "role": "subject",
+   "id": "archive-commercial-atlas-ch08",
+   "title": "《商业与政治图解》",
+   "description": "普莱费尔1786年出版、应用柱形统计图的著作。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Commercial and Political Atlas",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "《商业与政治图解》（Commercial and Political Atlas）"
+      }
+     ]
+    },
+    {
+     "key": "doc_type",
+     "value": "图解著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他在1786年出版的里程碑式作品《商业与政治图解》"
+      }
+     ]
+    },
+    {
+     "key": "creators",
+     "value": "威廉·普莱费尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他在1786年出版的里程碑式作品《商业与政治图解》（Commercial and Political Atlas）中应用了称之为“线性算法”（lineal arithmetic）的柱形统计图"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1786年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他在1786年出版的里程碑式作品"
+      }
+     ]
+    },
+    {
+     "key": "content_summary",
+     "value": "应用线性算法的柱形统计图表示一定年份中若干国家的进出口情况",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "用以表示一定年份中若干国家的进出口情况。"
+      }
+     ]
+    },
+    {
+     "key": "extent",
+     "value": "将一年的进出口数据绘制成34个柱形，呈现苏格兰与17个贸易伙伴的互动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "他将一年的进出口数据绘制成了34个柱形，呈现出苏格兰与17个贸易伙伴的互动情况"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记图表方法，不记全部数据",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "由于缺乏苏格兰的数据"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

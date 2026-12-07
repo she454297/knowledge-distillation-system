@@ -1,0 +1,1899 @@
+{
+ "doc_id": "2026-design-history-ch22-france",
+ "batch": "batch-06",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-bloch-marcel-ch22",
+   "title": "马塞尔·布洛克",
+   "description": "航空工程师，受法国政府要求监督制造“科德龙 G3”；为飞机设计方向舵时做出改良较大的螺旋桨并称之为“伊莱尔”，与波泰合伙开公司销售该螺旋桨；一战末期军队取消巨额订单后临时退出飞机设计，1928 年法国航空部成立后回归，建立“马塞尔·布洛克航空公司”。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marcel Bloch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1986",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "马塞尔·布洛克（Marcel Bloch, 1892—1986）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "航空工程师；飞机制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与亨利·波泰合伙销售“伊莱尔”螺旋桨；与科罗莱合作设计 SAE4",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他们两人一起建立了一家公司销售“伊莱尔”螺旋桨"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“伊莱尔”螺旋桨；SAE4 两座机；MB80、MB120、MB220",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "生产专门用于医疗援助的单引擎飞机MB80和三引擎 的10座飞机MB120"
+      },
+      {
+       "block": "S0097",
+       "quote": "这些飞机之后又设计了新的民用飞机原型MB220"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "马塞尔·布洛克航空公司（法国航空部成立后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "建立了一家新公司“马塞尔·布洛克航空公司”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其战后改名与集团沿革",
+     "state": "not_found",
+     "scope": "改名与沿革本章无据",
+     "evidence": [
+      {
+       "block": "S0097",
+       "quote": "马塞尔·布洛克回归飞机设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "螺旋桨起家、客机立身——法国航空工业的典型路径。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-hilair-propeller-ch22",
+   "title": "“伊莱尔”（Hilair）螺旋桨与 SAE4 飞机",
+   "description": "布洛克在为飞机设计新方向舵时做出的改良较大的螺旋桨，被称为“伊莱尔”；他与波泰合伙建立公司销售该螺旋桨并非常成功；后与科罗莱一起创造出革新的两座飞机 SAE4。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "“伊莱尔”（Hilair）螺旋桨；SAE4 两座飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他制作了一种改进较大的螺旋桨，他称之为“伊莱尔”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "航空螺旋桨；两座飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "创造了一款革新的两座飞机SAE4"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·布洛克；亨利·波泰；路易斯·科罗莱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他们和路易斯·科罗莱（Louis Coroller, 1893—1988）一起"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "布洛克与波泰合办的公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他们两人一起建立了一家公司销售“伊莱尔”螺旋桨，并且非常成功"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他制作了一种改进较大的螺旋桨"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以方向舵任务为契机做出改良幅度更大的螺旋桨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "当布洛克被要求为飞机设计一个新的方向舵时，他制作了一种改进较大的螺旋桨"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡合收螺旋桨与 SAE4，不含后续客机与军机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "创造了一款革新的两座飞机SAE4"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记螺旋桨的技术参数与产量",
+     "state": "not_found",
+     "scope": "参数与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他们两人一起建立了一家公司销售“伊莱尔”螺旋桨"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "被交代做方向舵，却交出一支螺旋桨——设计史里常见的技术越界。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-potez-ch22",
+   "title": "波泰公司（Potez）",
+   "description": "亨利·波泰 1919 年创建的自有飞机公司；产品包括用于阿根廷与智利之间安第斯航线的“波泰 25”双翼机、“波泰 36”与“波泰 60”两款轻型机，以及当时最快的四引擎民用机“波泰 661”（1937 年首飞，仅生产一架）。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Potez（波泰公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "而波泰在1919年继续创建他自己的公司"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营飞机制造公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "而波泰在1919年继续创建他自己的公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1919 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "而波泰在1919年继续创建他自己的公司"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "亨利·波泰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "同样有航空工程师背景的亨利·波泰（Henri Potez, 1891—1981）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "波泰 25、36、60、661",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他的公司设计的飞机包括：“波泰25”双翼飞机"
+      },
+      {
+       "block": "S0096",
+       "quote": "以及当时最快的民用飞机，拥有四个引擎的“波泰661”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模与工厂地点",
+     "state": "not_found",
+     "scope": "规模与厂址本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "而波泰在1919年继续创建他自己的公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一战后的订单取消，反而催生了一批独立的飞机制造商。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-potez-661-ch22",
+   "title": "“波泰 661”四引擎民用机",
+   "description": "当时最快的民用飞机，拥有四个引擎，1937 年完成首飞，但只生产了一架。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "“波泰 661”（Potez 661）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "以及当时最快的民用飞机，拥有四个引擎的“波泰661”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "四引擎民用飞机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "以及当时最快的民用飞机，拥有四个引擎的“波泰661”"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·波泰（公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "他的公司设计的飞机包括"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1937 年首飞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "它在1937年完成了首飞，但只生产了一架"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "波泰公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "而波泰在1919年继续创建他自己的公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "结构材料本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "以及当时最快的民用飞机，拥有四个引擎的“波泰661”"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "仅生产一架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "但只生产了一架"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以四引擎追求当时最高的民用机速度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "以及当时最快的民用飞机"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该四引擎民用机一型，不含波泰其他机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "它在1937年完成了首飞"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其速度数据与用途",
+     "state": "not_found",
+     "scope": "数据与用途本章无据",
+     "evidence": [
+      {
+       "block": "S0096",
+       "quote": "以及当时最快的民用飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "最快的一架，只造了一架。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-breguet-ch22",
+   "title": "路易斯-查尔斯·宝玑",
+   "description": "电气工程师，法国飞机设计第三位重要人物：1907 年设计直升机原型“旋翼机”，1909 年制造自己的飞机，1912 年造水上飞机；一战中法国空军大批量制造其设计作侦察机；1919 年成立商用飞机公司“航空快运公司”（后并入法国航空）；1933 年其飞机完成跨大西洋 4500 英里无停顿飞行。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis-Charles Bréguet",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "电气工程师路易斯-查尔斯·宝玑（Louis-Charles Bréguet, 1880—1955）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1880—1955",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "路易斯-查尔斯·宝玑（Louis-Charles Bréguet, 1880—1955）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "电气工程师；飞机设计师；航空公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "法国飞机设计中第三位重要人物是电气工程师路易斯-查尔斯·宝玑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "旋翼机原型；水上飞机；侦察机；“航空快运公司”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "他设计了一款直升机的原型机——旋翼机"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "航空快运公司（1919 年创办，后并入法国航空）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1919年他成立了一家商用飞机公司“航空快运公司”"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "1934 年前后与工程师雷内·多朗合作重设旋翼机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1934年左右，宝玑与工程师雷内·多朗（René Dorand，生卒不详）合作重新设计旋翼机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其家世与公司在战后的沿革",
+     "state": "not_found",
+     "scope": "家世与沿革本章无据",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "他在1909年制造了自己的飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从旋翼机到跨大西洋，一个人的技术兴趣跨度就是一部航空史。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "award",
+   "role": "context",
+   "id": "event-breguet-transatlantic-ch22",
+   "title": "宝玑飞机的跨大西洋飞行（1933）",
+   "description": "1933 年，宝玑的一架飞机完成跨大西洋的 4500 英里飞行，为当时最长的无停顿飞行。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "飞行纪录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1933年，他的一架飞机完成了跨大西洋的4500英里飞行"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "1933年，他的一架飞机完成了跨大西洋的4500英里飞行"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "跨大西洋航线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "完成了跨大西洋的4500英里飞行"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "路易斯-查尔斯·宝玑（设计者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "他的一架飞机完成了跨大西洋的4500英里飞行"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以自制机体完成长距离无停顿飞行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "这是当时最长的无停顿飞行"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "刷新当时最长无停顿飞行纪录",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "这是当时最长的无停顿飞行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记机型、机组与飞行时长",
+     "state": "not_found",
+     "scope": "机型与机组本章无据",
+     "evidence": [
+      {
+       "block": "S0098",
+       "quote": "完成了跨大西洋的4500英里飞行"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "纪录的意义不在距离，而在“无停顿”三个字。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "fair",
+   "role": "subject",
+   "id": "event-colonial-expo-1931-ch22",
+   "title": "1931 年巴黎国际殖民地展",
+   "description": "把整个帝国的代表物品带到巴黎、向法国人展示殖民地重要性的博览会；此前 1906—1922 年马赛已办过数次同类展览；参展国中一些拒绝参加、另一些（如英国）只带来中等规模展览，中心舞台属于法国，它搭建一排展厅展示非洲、近东、远东与太平洋国家的本土建筑。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "殖民主题国际博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "1931年“国际殖民地展”举办前，1906年到1922年曾在马赛举办过其他几次展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1931 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "1931年殖民地展将整个帝国的代表物品带到巴黎"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "1931年殖民地展将整个帝国的代表物品带到巴黎"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "法国政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "法国政府邀请了许多国家来巴黎参展"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "法国及其殖民地；部分受邀国（英国等）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "一些国家拒绝参加，另一些如英国只带来一个中等规模的展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "邀请各国 → 搭建本土建筑展厅 → 展出工艺品与统计数据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "它搭建了一排展厅，展示了生活在非洲、近东、远东以及太平洋国家的人民的本土建筑"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "以展陈证明殖民地是法国作为帝国与国家的基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "它是法国作为一个帝国和一个国家的基础"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记观众人次与经费",
+     "state": "not_found",
+     "scope": "观众与经费本章无据",
+     "evidence": [
+      {
+       "block": "S0104",
+       "quote": "法国政府邀请了许多国家来巴黎参展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场把“帝国”做成可参观之物的博览会。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-colonial-civilizing-mission-ch22",
+   "title": "殖民展的“教化使命”",
+   "description": "这次展览的潜在目的与法国对待殖民地的态度是政府的教化使命——将这个帝国的外来人转变为良好的法国人、教会他们应该怎么做；为此会展出各式各样关于当地建筑、文化以及健康与福利改进情况的统计数据，通过乐观的图表与立体模型证明教化正在发挥作用。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "展陈的技术被用来证明统治的正当性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0100",
+       "quote": "政府的教化使命，即将这个帝国的外来人转变为良好的法国人，教会他们应该怎么做"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以统计图表与立体模型呈现“改进”的证据",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "毕竟，这个展览展示了各式各样对当地建筑和文化以及大量健康和福利的改进情况的统计数据"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "设计的重要任务是重现“舒适的本地生活”形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "设计的一项重要任务就是重现法帝国多元文化环境下的舒适的本地生活的形象"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "批评者指出该展厅代表的是“因本地武装斗争消失”的文化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这个展厅更代表了由于本地武装斗争消失而法国人现在试图恢复的文化"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记策展机构与宣传预算",
+     "state": "not_found",
+     "scope": "策展与预算本章无据",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "试图向法国公众证明殖民地的重要意义"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "统计图表是最温和的暴力，它把占领说成改善。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-colonial-stereotype-ch22",
+   "title": "西非展厅对“原始风格”的强化",
+   "description": "西非展厅由法国建筑师设计，采用巨大木质结构、挂着笨重茅草，内部陈列民族手工器物与说明法国文化影响的立体模型；为加强真实性，没有非洲人或其他殖民地居民在场穿欧洲服装——展陈以建筑与着装规则共同生产出“原始”的刻板形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "“真实性”由排除现代性来制造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "西非展厅强化了原始风格的刻板形象"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以法国建筑师设计的巨木与茅草构造“本土”外观",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "展厅由法国建筑师设计，采用巨大的木质结构，挂着笨重的茅草"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "禁止殖民地居民穿欧洲服装以维持展陈可信度",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "为了加强真实性，没有非洲人或其他殖民地居民在展会场地穿欧洲服装"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章把该手法明确指为刻板形象的强化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "西非展厅强化了原始风格的刻板形象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该展厅的设计者姓名",
+     "state": "not_found",
+     "scope": "设计者姓名本章无据",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "展厅由法国建筑师设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把“真实”安排在禁止穿衣的规则里，这就是展陈的意识形态。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-demay-colonial-poster-ch22",
+   "title": "1931 年国际殖民地展海报",
+   "description": "由艺术家让-维克多·德默尔设计的展览海报：展现一派殖民地的东方景象、有异国情调的殖民地团结起来效忠法国；画面描绘一个戴独特头巾的阿拉伯柏柏尔人、一个裸露身体的非洲人、一个戴苦力帽的亚洲人，以及第四个人物——一个美国印第安人，也许暗示法国殖民者在北美的探险之旅。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "1931 年国际殖民地展海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "图 22.13：让·维克多·德默尔，国际殖民地展海报，1931年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "博览会海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "国际殖民地展海报，1931年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "让-维克多·德默尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "展览海报由艺术家让-维克多·德默尔（生卒不详）设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "国际殖民地展海报，1931年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "印刷材料本章无据",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "展现了一派殖民地的东方景象"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以四类人物类型化地呈现“殖民地团结效忠法国”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "这些有异国情调的殖民地团结起来效忠法国"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "Bibliothèque Historique de la Ville de Paris / Archives Charmet / Bridgeman Images",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0103",
+       "quote": "版权信息：Bibliothèque Historique de la Ville de Paris, France/Archives Charmet/Bridgeman Images."
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该海报，不含展馆设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0102",
+       "quote": "国际殖民地展海报，1931年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸与印量",
+     "state": "not_found",
+     "scope": "尺寸与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0105",
+       "quote": "展览海报由艺术家让-维克多·德默尔（生卒不详）设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "四个类型化的人，就是一张帝国的人口普查。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "prototype",
+   "role": "subject",
+   "id": "work-angkor-pavilion-ch22",
+   "title": "吴哥窟复制品展厅",
+   "description": "所有法国殖民地展厅中最令人印象深刻者：由查尔斯与加布里埃尔·布兰奇的“法国建筑公司”建造的柬埔寨吴哥窟复制品；据一位批评家，这个展厅更代表了“因本地武装斗争消失而法国人现在试图恢复的文化”，却并不那么能代表当代柬埔寨的伟大文化遗产。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "吴哥窟复制品展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "最令人印象深刻的是柬埔寨吴哥窑的复制品"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "博览会复制建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "查尔斯·布兰奇与加布里埃尔·布兰奇（法国建筑公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "殖民地展当年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "最令人印象深刻的是柬埔寨吴哥窑的复制品"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "法国政府（殖民地展）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "复制材料本章无据",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以复制古迹呈现“法国正在恢复的文化”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这个展厅更代表了由于本地武装斗争消失而法国人现在试图恢复的文化"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该复制展厅，不含其他殖民地展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记复制比例与搭建费用",
+     "state": "not_found",
+     "scope": "比例与费用本章无据",
+     "evidence": [
+      {
+       "block": "S0106",
+       "quote": "最令人印象深刻的是柬埔寨吴哥窑的复制品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "复制一座古迹，比陈述一段历史更容易被接受。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-iribe-ch22",
+   "title": "保罗·艾里布",
+   "description": "曾为保罗·波切利绘制时装的艺术家与设计师；1931 年发表《利润与损失》一文，提出机器摧毁了法国装饰艺术与西方文化，对 1919 年包豪斯宣言作出“奇怪的回应”，呼吁回归手工艺与手工技能，并把选择归结为“标准化和个性化”；其观点被法国报纸广泛转载并在政策上延续多年。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paul Iribe",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "艺术家和设计师保罗·艾里布（Paul Iribe, 1883—1935）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1883—1935",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "保罗·艾里布（Paul Iribe, 1883—1935）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；时装插画家；设计评论者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "20年前曾为保罗·波切利绘制时装的艺术家和设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《利润与损失》一文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "发表了一篇文章《利润与损失》"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《利润与损失》：机器摧毁法国装饰艺术；回归手工艺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "其中他提出机器摧毁了法国装饰艺术以及西方文化"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "观点被法国报纸广泛转载并在政策上延续多年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "奇怪的是，艾里布的观点被法国报纸广泛转载"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其刊物名称与全文内容",
+     "state": "not_found",
+     "scope": "刊物与全文本章无据",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "发表了一篇文章《利润与损失》"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一篇短文，把法国的手工传统变成了国家政策。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-iribe-standardization-ch22",
+   "title": "艾里布的“标准化与个性化”之辩",
+   "description": "艾里布的论证是：选择在于“标准化和个性化”；他批评德国与瑞士对法国装饰艺术的“毒害”，尤其点名德意志制造联盟与勒·柯布西耶，并为法国抛弃“特色产品”的唯一性而悲哀——他认为这种唯一性比标准化产品更可能带来经济成功；这一论证实际延缓了法国大批量制造文化的发展。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把“唯一性”当作国家经济竞争力的来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "他认为这种“唯一性”比起标准化的产品，更可能给这个国家带来经济上的成功"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "二选一的框架：标准化还是个性化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "对他而言，选择在于“标准化和个性化”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "保罗·艾里布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "在一次随后的演讲中，他批评德国和瑞士对法国装饰艺术的毒害"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "点名德意志制造联盟与勒·柯布西耶为“毒害”来源",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "尤其是德意志制造联盟和勒·柯布西耶"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章指出该立场有效延缓了法国量产文化的发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "有效地延缓了工业革命开始以来，服务于其他主要经济体的大批量制造文化在法国的快速发展"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记反对该立场的法国论者",
+     "state": "not_found",
+     "scope": "反对论者本章无据",
+     "evidence": [
+      {
+       "block": "S0108",
+       "quote": "这些观点在政策上得到延续，并持续了很多年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个错误的二选一，能让一个国家慢上十年。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-transat-ch22",
+   "title": "跨大西洋总公司（Transat）",
+   "description": "20 世纪二三十年代装饰艺术的主要赞助者，负责运营法国客轮船队；1855 年以另一个名字创建，开办前往全世界的旅行航线并建造法国大海轮；总裁约翰·达尔·皮亚斯受 1925 年博览会影响，决定建造装饰彻底打破历史风格的“法兰西”号。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Compagnie Générale Transatlantique（跨大西洋总公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "20世纪二三十年代装饰艺术的主要赞助者是“跨大西洋总公司”"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "航运公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "它负责运营法国的客轮船队"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1855 年（以另一名称创建）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "1855年这家公司以另一个名字创建"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "法国大海轮：法兰西号、诺曼底号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "负责开办前往全世界的旅行航线和建造法国大海轮"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "约翰·达尔·皮亚斯（总裁）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "跨大西洋总公司的总裁约翰·达尔·皮亚斯受1925年装饰艺术博览会的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司资本与船队规模",
+     "state": "not_found",
+     "scope": "资本与船队本章无据",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "它负责运营法国的客轮船队"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "装饰艺术最大的客户，不是百货公司，是一家轮船公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-france-liner-ch22",
+   "title": "“法兰西”号邮轮",
+   "description": "跨大西洋总公司 1927 年启用的客轮，装饰彻底打破此前海轮占主导的历史风格室内设计；除大量实用的模制玻璃与漆艺家具外，设计师大量使用木板，船舱内安装铜床（部分为装饰精巧镶嵌物的木艺双层床），酒吧长 27 英尺，为大西洋航线中最长；马丁工作室、苏与米尔工作室及鲁尔曼工作室均参与其装饰，设计服务持续近 30 年。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "“法兰西”号（Île-de-France）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "决定造一艘新船——“法兰西”号"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "远洋客轮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "决定造一艘新船——“法兰西”号"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1927 年启用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "“法兰西”号1927年启用"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "跨大西洋总公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "跨大西洋总公司的总裁约翰·达尔·皮亚斯"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木板、模制玻璃、漆艺、铜（床架）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "除了大量实用的模制玻璃和漆艺家具，设计师还大量使用木板"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马丁工作室；苏与米尔工作室；鲁尔曼工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "马丁工作室、苏和米尔工作室以及雅克-埃米尔·鲁尔曼的工作室都参与了这条航线轮船的装饰设计项目"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "彻底以整体现代风格替代历史风格室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0109",
+       "quote": "它的装饰要彻底打破以前海轮占主导地位的历史风格的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "酒吧长 27 英尺，为大西洋航线最长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "酒吧有27英尺长，是大西洋航线中最长的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收“法兰西”号，不含“诺曼底”号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "“法兰西”号1927年启用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其吨位、造价与拆解年份",
+     "state": "not_found",
+     "scope": "吨位与造价本章无据",
+     "evidence": [
+      {
+       "block": "S0110",
+       "quote": "设计服务持续了近30年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一艘把“整体现代”装进海上的船。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-normandie-liner-ch22",
+   "title": "“诺曼底”号邮轮",
+   "description": "跨大西洋总公司在“法兰西”号之后建造的最大骄傲：1931 年开始工作，装备配置（含所有机器与室内装饰）直到 1935 年初首航才彻底完成；因美国股市崩盘导致经济困难，公司不得不要求法国政府出资；结构上由俄国移民船舶建筑师亚克维奇设计两端狭窄的船体与水下球首，并遮蔽所有甲板机械以实现沿甲板无遮挡的远景；室内为装饰艺术或现代主义风格，主沙龙由艾斯珀特设计，晚宴厅高度等于三层甲板、比凡尔赛镜厅更长。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "“诺曼底”号（Normandie）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "跨大西洋总公司建造了“诺曼底”号"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "远洋客轮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "跨大西洋总公司建造了“诺曼底”号，它成为这家公司的最大骄傲"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931 年开始工作，首航在其后数年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "这艘船1931年开始工作"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "跨大西洋总公司（并获得法国政府出资）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "跨大西洋总公司不得不要求法国政府出资支持建造这艘轮船"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "船体与装修材料本章无据",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "优雅的等候大厅，墙壁都贴上了大理石"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗拉基米尔·亚克维奇（船体）；罗杰-亨利·艾斯珀特（主沙龙）；帕图与帕孔（等候大厅）；尚·杜帕、让·杜南（装饰面板）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "特别是俄国移民船舶建筑师弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）设计的两端狭窄的船体和水下的球首"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以球首与遮蔽甲板机械获得无遮挡远景与优美造型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "亚克维奇还将所有甲板机械遮蔽起来，实现沿甲板无遮挡的远景"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "晚宴厅高度等于三层甲板，公开报道称比凡尔赛镜厅更长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "跨大西洋总公司的公开报道指出：这个晚宴厅比凡尔赛的镜厅还要长"
+      }
+     ]
+    },
+    {
+     "key": "condition",
+     "value": "法国沦陷后在纽约港被美国海军截获改装为运兵舰，改造中失火翻船，1946 年决定报废",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "法国1940年沦陷后，当“诺曼底”号停泊在纽约港时，美国海军截获了这艘船"
+      },
+      {
+       "block": "S0114",
+       "quote": "1946年跨大西洋总公司决定报废“诺曼底”号"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收“诺曼底”号，不含“法兰西”号与战后客轮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "跨大西洋总公司建造了“诺曼底”号"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其吨位与建造费总额",
+     "state": "not_found",
+     "scope": "吨位与费用本章无据",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "政府在室内设计上花费的巨额资金支持聘请了上百名设计师和工艺师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "最豪华的一条船，最后是被自己雇来的人浇沉的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-yourkevitch-ch22",
+   "title": "弗拉基米尔·亚克维奇",
+   "description": "俄国移民船舶建筑师，曾设计俄国战舰并以开发现代船体闻名；为“诺曼底”号设计两端狭窄的船体与水下球首，并将所有甲板机械遮蔽起来，实现沿甲板无遮挡的远景。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vladimir Yourkevitch",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "俄国移民船舶建筑师弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1885—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "船舶建筑师；军舰设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "亚克维奇曾经设计俄国战舰，以开发现代船体而闻名"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“诺曼底”号船体与球首",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "设计的两端狭窄的船体和水下的球首"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在俄国的任职机构与移民时间",
+     "state": "not_found",
+     "scope": "任职与移民本章无据",
+     "evidence": [
+      {
+       "block": "S0111",
+       "quote": "亚克维奇曾经设计俄国战舰"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "流亡的工程师，把一艘法国船变成了流体力学样板。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-normandie-works-program-ch22",
+   "title": "“诺曼底”号作为就业计划",
+   "description": "“诺曼底”号用于豪华旅行，故聘法国顶级装饰艺术建筑师与装饰艺术家设计；政府在室内设计上投入的巨额资金支持聘请了上百名设计师与工艺师；这一项目在功能上类似罗斯福的“工作项目部”（雇佣大量艺术家完成从邮局壁画到民间艺术目录的各种项目）。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "豪华工程同时是就业与技艺保存装置",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "政府在室内设计上花费的巨额资金支持聘请了上百名设计师和工艺师"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "与罗斯福“工作项目部”功能类比",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "这个项目在功能上类似富兰克林·德拉诺·罗斯福的“工作项目部”"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "装饰技艺在公共投资下得以延续",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "项目部雇佣大量艺术家完成各种项目，从绘制邮局的壁画到制作美国民间艺术目录"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "巨额公共支出招来大量反对意见",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "政府花在“诺曼底”号上的巨款招来了很多反对意见"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记参与人数与支出金额",
+     "state": "not_found",
+     "scope": "人数与金额本章无据",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "聘请了上百名设计师和工艺师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一艘船的装修费，实际上是一份隐形的就业计划。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-expert-ch22",
+   "title": "罗杰-亨利·艾斯珀特",
+   "description": "建筑师，设计“诺曼底”号主沙龙：内装饰黑色与金色挂毯、尚·杜帕制作的镀银玻璃板，并展出让·杜南以“游戏和男士娱乐”为主题的镀金与漆艺面板；晚宴厅以 12 面巨大玻璃幕墙从内部点亮，保持非直射光照，该做法源自“法兰西”号。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Roger-Henri Expert",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "建筑师罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1955",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；室内设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "建筑师罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）设计了主沙龙"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“诺曼底”号主沙龙与晚宴厅照明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "设计了主沙龙，里面装饰着黑色和金色挂毯和尚·杜帕制作的镀银玻璃板"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他船内作品",
+     "state": "not_found",
+     "scope": "教育与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "建筑师罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）设计了主沙龙"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "玻璃幕墙从内部点亮——这条船把照明当成了建筑。",
+   "questions": ""
+  }
+ ]
+}

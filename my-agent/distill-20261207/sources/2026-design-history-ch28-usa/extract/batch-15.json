@@ -1,0 +1,858 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-15",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-belle-kogan-ch28",
+   "title": "贝尔·科根（Belle Kogan）",
+   "description": "1932年开设纽约事务所，成功女性工业设计师，描述女设计师面临的抵触，并被认为是第一位雇佣非洲裔美国设计师的人。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Belle Kogan",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "贝尔·科根（Belle Kogan, 1902—2000）也很成功"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "1932年开设了纽约事务所的贝尔·科根（Belle Kogan, 1902—2000）也很成功"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1932年开设纽约事务所；聘用其他女性进入工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "1932年开设了纽约事务所的贝尔·科根（Belle Kogan, 1902—2000）也很成功"
+      },
+      {
+       "block": "S0195",
+       "quote": "科根聘用其他女性进入她的工作室工作"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "描述作为女设计师面对抵触的制造商和怀疑的工程师；被认为是第一位雇佣非洲裔美国设计师的人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "她曾经描述作为一名女设计师所面对的困难，她会遇到一些抵触的制造商和怀疑的工程师"
+      },
+      {
+       "block": "S0195",
+       "quote": "还被认为是第一位雇佣非洲裔美国设计师的人"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—2000",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "贝尔·科根（Belle Kogan, 1902—2000）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体设计产品",
+     "state": "not_found",
+     "scope": "具体设计产品未见于本章",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "不相信女性能有设计一款成功产品的机械方面的能力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是女性进入工业设计职业的开拓者。",
+   "questions": "具体设计产品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-irene-pasinski-ch28",
+   "title": "艾琳·帕森斯基（Irene Pasinski）",
+   "description": "卡耐基理工学院工业设计专业毕业生，在男性主导领域中非常成功的女性设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Irene Pasinski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "艾琳·帕森斯基（Irene Pasinski, 1923—2002）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "在这个领域非常成功的卡耐基理工学院工业设计专业的毕业生艾琳·帕森斯基（Irene Pasinski, 1923—2002）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其具体产品",
+     "state": "not_found",
+     "scope": "具体产品未见于本章",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "艾琳·帕森斯基（Irene Pasinski, 1923—2002）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1923—2002",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "艾琳·帕森斯基（Irene Pasinski, 1923—2002）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多生平",
+     "state": "not_found",
+     "scope": "更多生平未见于本章",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "艾琳·帕森斯基（Irene Pasinski, 1923—2002）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她代表专业教育培养出的女性工业设计师。",
+   "questions": "具体产品与生平需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-women-design-barriers-ch28",
+   "title": "女性进入工业设计的性别障碍",
+   "description": "制造商相信女性比男性能更好感觉客户需求，造就一些女性设计师；但更多女性因偏见转入室内、纺织或纤维设计。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "史蒂文斯和其他男性设计师强化女性消费者的性别，而对于希望进入工业设计职业领域的妇女则完全不同，这种现象是典型的男性沙文主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "史蒂文斯和其他男性设计师强化女性消费者的性别，而对于希望进入工业设计职业领域的妇女则完全不同，这种现象是典型的男性沙文主义"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "制造商相信女性设计师比男性能更好感觉客户需求，造就安·斯文森、艾伦·曼德菲尔德及艾琳·帕森斯基等女性设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "制造商相信女性设计师比男性能更好地感觉到客户的需求，并且事实上这 种态度会造就一些女性设计师，例如安·斯文森（Ann Swainson）、艾伦·曼德菲尔德（Ellen Manderfield）以及在这个领域非常成功的卡耐基理工学院工业设计专业的毕业生艾琳·帕森斯基"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "许多女性改为进入室内、纺织品或纤维设计等女性感觉被视为优势的相关领域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "许多女性改为进入一些相关领域，如室内、纺织品或纤维设计，在这些领域中，女性的感觉被认为是一种优势"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记偏见的具体统计数据",
+     "state": "not_found",
+     "scope": "统计数据未见于本章",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "没有几位女性具有科根那样的决心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它揭示职业准入中的性别结构性障碍。",
+   "questions": "统计数据需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-black-designers-absence-ch28",
+   "title": "有色人种设计师的缺席与“工业化翻译”缺失",
+   "description": "有色人种设计师几乎缺席，原因不在设计能力而在设计实践依赖的社会关系；温斯洛指出缺乏“工业化的翻译”方式。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "假如说在两次大战之间期间没有几位女性工业设计师的话，那么有色人种设计师几乎缺席",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "假如说在两次大战之间期间没有几位女性工业设计师的话，那么有色人种设计师几乎缺席"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "这与设计能力无关，而更在于设计实践所依赖的社会关系；黑人长期从事装饰和机械化艺术，但没有使作品面向更广泛公众的制造和销售条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "这与设计能力无关，而更在于设计实践所依赖的社会关系"
+      },
+      {
+       "block": "S0196",
+       "quote": "例如黑人长期从事装饰和机械化的艺术（见第13章），但是鲜有例外，他们没有能使作品面向更广泛公众的制造和销售的条件"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "温斯洛在《财富》1940年2月号赞扬黑人艺术家创造“黑人的文艺复兴”，但指出白人艺术家信息被白人工业重新捕获，黑人没有工业所有权或参与权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "在“全国城市联盟”的月刊《财富》的1940年2月的期刊上，弗农·温斯洛（Vernon Winslow, ?—1993）赞扬黑人艺术家，提出他们创造了“黑人的文艺复兴”"
+      },
+      {
+       "block": "S0196",
+       "quote": "我们沦为一个贫困无助的群体，没有工业的所有权或参与权"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在白人世界画家可从事商业摄影或广告设计，雕塑家可帮助设计汽车、电熨斗、收音机或电话，黑人艺术家则被局限为绘画和创造神话形象的雕塑家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "在白人的世界，画家可以从事商业摄影或广告设计，雕塑家可以帮助设计汽车或电熨斗、收音机或电话等大量的产品"
+      },
+      {
+       "block": "S0196",
+       "quote": "相对而言，黑人艺术家则被局限为绘画和创造神话形象的雕塑家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记温斯洛文章的完整篇名",
+     "state": "not_found",
+     "scope": "文章完整篇名未见于本章",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "弗农·温斯洛（Vernon Winslow, ?—1993）赞扬黑人艺术家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把种族缺席归因于产业结构而非能力。",
+   "questions": "文章完整篇名需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "context",
+   "id": "person-vernon-winslow-ch28",
+   "title": "弗农·温斯洛（Vernon Winslow）",
+   "description": "在《财富》撰文赞扬黑人艺术“文艺复兴”、指出缺乏“工业化翻译”，并看到WPA区域艺术中心的潜在突破口。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vernon Winslow",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "弗农·温斯洛（Vernon Winslow, ?—1993）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "批评家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "弗农·温斯洛（Vernon Winslow, ?—1993）赞扬黑人艺术家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在《财富》1940年2月号撰文；提出“黑人的文艺复兴”与“工业化翻译”缺失",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "在“全国城市联盟”的月刊《财富》的1940年2月的期刊上"
+      },
+      {
+       "block": "S0196",
+       "quote": "根据温斯洛所言，缺乏“工业化的翻译”的方式"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "看到作为WPA一部分的“区域艺术中心”的潜在突破口，黑人和白人在中心及工作室并肩工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0197",
+       "quote": "温斯洛看到了作为富兰克林·D.罗斯福的“工作项目总署”（WPA）的一部分的“区域艺术中心”的潜在突破口"
+      },
+      {
+       "block": "S0197",
+       "quote": "在这些中心以及WPA为海报和家具制作设立的工作室中，黑人和白人可以并肩工作"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "？—1993",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "弗农·温斯洛（Vernon Winslow, ?—1993）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生年",
+     "state": "not_found",
+     "scope": "生年未见于本章",
+     "evidence": [
+      {
+       "block": "S0196",
+       "quote": "弗农·温斯洛（Vernon Winslow, ?—1993）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把WPA工作室视为打破种族职业隔离的潜在空间。",
+   "questions": "生年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-garrett-morgan-ch28",
+   "title": "加勒特·摩根（Garrett Morgan）",
+   "description": "非洲裔美国全面发明家，创办黑人报纸致富，发明气体面具与交通信号，将交通信号专利卖给通用电气获4万美元。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Garrett Morgan",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "加勒特·摩根（Garrett Morgan, 1877—1963）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家、报纸创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "非洲裔美国人中，有一位全面的发明家加勒特·摩根（Garrett Morgan, 1877—1963），最初通过创办非洲裔美国人的报纸致富"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "气体面具；带机械链接三位置交通信号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他最早获得专利的发明之一是一种气体面具"
+      },
+      {
+       "block": "S0199",
+       "quote": "他还发明了一种交通信号，那是一种T型杆，有三个位置"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "交通信号是威廉·波茨1920年底特律发明的交通灯的变更版，摩根添加机械链接远距离控制；专利卖给通用电气获4万美元",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "这是1920年在底特律由威廉·波茨（William Potts）最先发明的我们熟悉的交通指示灯的一种变更版"
+      },
+      {
+       "block": "S0199",
+       "quote": "摩根添加了通过机械链接在一定距离外控制灯的可能性"
+      },
+      {
+       "block": "S0199",
+       "quote": "他最终将这个发明卖给通用电气公司，获得了4万美元"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1877—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "加勒特·摩根（Garrett Morgan, 1877—1963）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其气体面具专利号",
+     "state": "not_found",
+     "scope": "专利号未见于本章",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "他最早获得专利的发明之一是一种气体面具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现独立发明作为有色人种进入设计生产的路径。",
+   "questions": "专利号需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-marjorie-joyner-ch28",
+   "title": "马乔里·斯图尔特·乔伊娜（Marjorie Stuart Joyner）",
+   "description": "非洲裔美国发明家，1928年为烫发机取得专利并转让给C.J.沃克夫人制造公司，带来可观收入。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marjorie Stuart Joyner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "Stuart Joyner, 1896—1994）凭借一种烫发机取得专利"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "1928年，马乔里·斯图尔特·乔伊娜"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "烫发机（钩在吹风机罩上的一套细棒）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "凭借一种烫发机取得专利，它包括钩在吹风机罩上的一套细棒"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "专利转让给C.J.沃克夫人制造公司，广泛用于发型沙龙并为发明家带来可观收入",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "乔伊娜将这个专利转让给 C. J. 沃克夫人制造公司，他们将这项设备广泛地用在发型沙龙内，因而为发明家带来了可观的收入"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1994",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "Stuart Joyner, 1896—1994）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多发明",
+     "state": "not_found",
+     "scope": "更多发明未见于本章",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "凭借一种烫发机取得专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是非洲裔美国女性发明家的代表。",
+   "questions": "更多发明需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-beulah-henry-ch28",
+   "title": "比乌拉·路易斯·亨利（Beulah Louise Henry）",
+   "description": "纽约白人妇女，被称为“爱迪生女士”，一生获多达110项专利，创办两家公司并诸多发明。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Beulah Louise Henry",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "比乌拉·路易斯·亨利（Beulah Louise Henry，1887—1973）经常被称为“爱迪生女士”"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家、公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "虽然20世纪五六十年代，她曾经被许多公司雇佣开发产品，但那是在她自己已经取得了许多专利，并且运营了几家自己的公司之后"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "真空冰淇淋冰柜（1912年首个专利）、手袋、可拆卸布盖阳伞、“原型图”复印设备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "第一个专利是1912年的一款真空冰淇淋冰柜"
+      },
+      {
+       "block": "S0202",
+       "quote": "1930年她为一款被称为“原型图”的设备申请了专利，它能生成一份原始打字的文件和4份复制件，而无须使用碳纸"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "一生获得多达110项专利；亨利雨伞和阳伞公司和第二家亨利公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "亨利一生中获得了多达110项专利"
+      },
+      {
+       "block": "S0202",
+       "quote": "亨利创办了“亨利雨伞和阳伞公司”销售她的阳伞，还创办了第二家亨利公司，销售其他专利"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "比乌拉·路易斯·亨利（Beulah Louise Henry，1887—1973）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部专利清单",
+     "state": "not_found",
+     "scope": "全部专利清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "多达110项专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是高产女性独立发明家的代表。",
+   "questions": "全部专利清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "context",
+   "id": "person-ge-women-inventors-ch28",
+   "title": "通用电气的女性发明家：亚当斯与克拉克",
+   "description": "玛迪·亚当斯在通用电气开发用于彩色电影放映机的白炽灯泡；伊迪丝·克拉克1925年获电力监控计算机专利。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Maude Adams / Edith Clarke",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "玛迪·亚当斯（Maude Adams, 1872—1953）"
+      },
+      {
+       "block": "S0203",
+       "quote": "伊迪丝·克拉克（Edith Clarke, 1883—1959）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家、工程师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "玛迪·亚当斯（Maude Adams, 1872—1953）在通用电气公司开发了一种白炽灯泡"
+      },
+      {
+       "block": "S0203",
+       "quote": "伊迪丝·克拉克（Edith Clarke, 1883—1959）也曾在通用电气公司工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "亚当斯：彩色电影放映机白炽灯泡；克拉克：1925年监控预测电力传输线的计算机专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "在通用电气公司开发了一种白炽灯泡，被广泛应用在彩色电影放映机中"
+      },
+      {
+       "block": "S0203",
+       "quote": "1925年获得了一项专利，是一台能够监控和预测电力传输线和其他设备的运行情况的计算机"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "亚当斯1872—1953；克拉克1883—1959",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "玛迪·亚当斯（Maude Adams, 1872—1953）"
+      },
+      {
+       "block": "S0203",
+       "quote": "伊迪丝·克拉克（Edith Clarke, 1883—1959）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记她们的其他发明",
+     "state": "not_found",
+     "scope": "其他发明未见于本章",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "还对播放彩色电影的投射灯做了其他改进设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她们显示少数女性得以进入大公司研发体系。",
+   "questions": "其他发明需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-invention-alternative-path-ch28",
+   "title": "独立发明作为替代性职业路径",
+   "description": "社会藩篱阻碍主动性时，黑人活跃成为独立发明人；女性同样有丰富发明史；女性与有色人群在设计领域不活跃源于偏见导致缺乏机会。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20世纪二三十年代期间，因为没有了社会藩篱阻碍他们的主动性，黑人活跃地成为了独立发明人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "然而 20 世纪二三十年代期间，因为没有了社会藩篱阻碍他们的主动性，黑人活跃地成为了独立发明人"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "他们可以提交适当的效果图获得专利，接着出售专利或找到途径自己将产品市场化；女性从美国共和国初期就有丰富发明史",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "他们可以提交适当的效果图获得专利，接着出售专利或找到途径自己将产品市场化"
+      },
+      {
+       "block": "S0198",
+       "quote": "对女性而言同样如此，从美国共和国的初期开始，她们就有了丰富的发明史"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "女性和有色人群并非因为缺乏天赋才在工业设计领域不活跃，而是由于各种偏见导致缺乏机会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "女 性和有色人群并非因为缺乏天赋，才在工业设计师的领域中并不活跃，而是由于各种偏见导致缺乏机会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记更多独立发明人案例",
+     "state": "not_found",
+     "scope": "更多案例未见于本章",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "黑人活跃地成为了独立发明人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把设计职业的缺席问题重新定义为机会不平等。",
+   "questions": "更多案例需另查。"
+  }
+ ]
+}

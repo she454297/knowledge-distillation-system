@@ -1,0 +1,1757 @@
+{
+ "doc_id": "2026-design-history-ch22-france",
+ "batch": "batch-07",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "fair",
+   "role": "subject",
+   "id": "event-expo-1937-ch22",
+   "title": "1937 年巴黎国际博览会",
+   "description": "1929 年开始筹划，开幕时欧洲已临近另一场大战；因大萧条，与 1925 年博览会主要依靠私人资金不同，这次政府提供主要经费；展览以从现代主义到纪念式古典主义的展厅展示国家成就，设专门展示时装、珠宝与香水的展厅，外国展厅超过 40 个。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "当1929年人们开始计划1937年展览时"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1937 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "当1929年人们开始计划1937年展览时"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "当1929年人们开始计划1937年展览时"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "法国政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这次政府提供了展会的主要经费支持"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "法国政府欲展示国家辉煌成就；大萧条使私人资金退出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "因为大萧条，与1925年博览会主要来自私人资金不同"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "政府出资 → 建多风格展厅 → 设时装珠宝香水专馆 → 40 余国参展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "这次展览不同寻常地有了许多外国展厅，超过40个"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "达成宣传法国在奢侈品创造方面领先地位的目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "两次展会都试图宣传法国在奢侈品创造方面的领先地位"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "法国各设计组织；苏联；德国；等 40 余国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "其中，俄国和德国是最引人注意的，它们不吉利地面对面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记观众人次与总造价",
+     "state": "not_found",
+     "scope": "观众与造价本章无据",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "这次政府提供了展会的主要经费支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场在战争边缘举办的“辉煌成就”展。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-1937-no-industrial-hall-ch22",
+   "title": "1937 年展缺一个工业设计展厅",
+   "description": "1937 年展中 SAD 保持展示富裕阶层全比例房屋的传统；现代艺术联盟（UAM）第一次有自己的展厅，但内容主要按成员分别展出、很难创新；尤其缺少一个确认法国工业设计成就的展厅——尽管家居艺术沙龙成功宣传了家居中的工业产品，工业设计的理念仍不能进入法国人的意识，因此没有理由存在独立的工业产品展厅。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "缺少一个展厅，等于缺少一个概念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "尤其是缺少一个展厅确认法国工业的设计成就"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“理念未入意识”解释展厅的缺席",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "但工业设计的理念仍然不能进入法国人的意识"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "家居艺术沙龙的成功未能转化为“工业设计”这一类别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "尽管家居艺术沙龙成功地宣传了家居中的工业产品"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "UAM 首次拥有独立展厅，但按成员分列、难以创新",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "现代艺术联盟（UAM）则是第一次有自己的展厅，但内容主要按照联盟成员分别展出，很难创新"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展会组织架构与展厅分配表",
+     "state": "not_found",
+     "scope": "组织架构本章无据",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "因此也就没有理由存在一个独立的工业产品展厅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个国家看不见“工业设计”，展会上就真的没有它。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-1937-pavilion-confrontation-ch22",
+   "title": "1937 年苏德展厅的对峙",
+   "description": "1937 年展上俄国与德国展厅“不吉利地面对面”：苏联展厅由艾芬设计、顶部为穆欣娜的巨型雕塑《工人和集体农场的女孩》；德国展厅由斯佩尔设计，高耸的新古典主义立面顶部有一只鹰栖在纳粹标志上，传达纳粹理念；这种象征性对峙很大程度上预示了欧洲不久的未来。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "两个展厅的对望比任何外交文书都更早预告战争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "这种权力观念的象征性的对峙很大程度上预示了欧洲不久的未来"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以巨型雕塑与鹰徽的对立构成象征对峙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "鲍里斯·艾芬（苏联馆）；薇拉·穆欣娜（雕塑）；阿尔伯特·斯佩尔（德国馆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "纳粹以新古典立面与鹰徽传达权力理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1939 年 3 月德国入侵捷克斯洛伐克，9 月二战爆发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "事实上，德国在1939年3月入侵捷克斯洛伐克，9月第二次世界大战爆发"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两馆的规模与布展内容",
+     "state": "not_found",
+     "scope": "规模与布展本章无据",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "它们不吉利地面对面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "建筑立面可以是一种宣战。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-iofan-soviet-pavilion-ch22",
+   "title": "1937 年苏联展厅",
+   "description": "由建筑师鲍里斯·艾芬设计，顶部为薇拉·穆欣娜的巨型雕塑《工人和集体农场的女孩》；与德国展厅面对面，构成 1937 年展最具政治意味的一组对峙。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "巴黎国际博览会苏联展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "博览会国家展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "鲍里斯·艾芬（建筑）；薇拉·穆欣娜（雕塑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "博览会当年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "这次展览不同寻常地有了许多外国展厅"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "苏联政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "建筑材料本章无据",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以巨型工人集体农庄女性雕塑宣示国家形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收苏联展厅，不含德国展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展厅面积与拆除情况",
+     "state": "not_found",
+     "scope": "面积与拆除本章无据",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "雕塑站在屋顶上，宣言就写在天际线上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-speer-german-pavilion-ch22",
+   "title": "1937 年德国展厅",
+   "description": "由希特勒首席建筑师阿尔伯特·斯佩尔设计：高耸的新古典主义建筑立面，顶部有一只鹰栖息在纳粹“卍”字标志上，以此传达纳粹理念；与苏联展厅面对面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "巴黎国际博览会德国展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "博览会国家展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔伯特·斯佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "博览会当年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "这次展览不同寻常地有了许多外国展厅"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "纳粹德国政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "传达了纳粹的理念"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "建筑材料本章无据",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "高耸的新古典主义建筑立面"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "顶部鹰徽立于纳粹“卍”字标志之上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "顶部有一只鹰栖息在纳粹“卍”字标志上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以新古典立面与帝国鹰徽传达权力观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "传达了纳粹的理念"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收德国展厅，不含苏联展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "而德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展厅面积与内部陈列",
+     "state": "not_found",
+     "scope": "面积与陈列本章无据",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "高耸的新古典主义建筑立面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "用古典比例包装的，是即将到来的战争。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-fashion-illustration-ch22",
+   "title": "战前时尚插画传统的延续",
+   "description": "一战后《 Gazette du Bon Ton 》《 Jardin des Modes 》等战前巴黎顶级时尚杂志继续成为巴比尔、勒帕普、马蒂与马丁等插画家的主要阵地；新杂志如《艺术、品味、美》以手绘插画闻名，《时尚女人》也为这些插画家提供机会；战后立体主义对插画与商业美术的影响扩大。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "杂志版面是插画家职业的承载体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "乔治·巴比尔；乔治·勒帕普；安德烈·马蒂；查尔斯·马丁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "等插画家的主要阵地"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "立体主义对插画与商业美术的影响在战后扩大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "战后立体主义对插画和商业美术的影响扩大"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "新刊《艺术、品味、美》以手绘插画闻名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "新的杂志，如《艺术、品味、美》以手绘插画闻名"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各刊发行量与稿酬",
+     "state": "not_found",
+     "scope": "发行量与稿酬本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "《时尚女人》也为这些插画家提供了机会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "时尚杂志养活了画家，画家定义了“现代女性”的样子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-martin-charles-ch22",
+   "title": "查尔斯·马丁",
+   "description": "法国插画家，其绘画大量参考毕加索与莫迪利亚尼；插画中细曲线与斜角线的混合、体现体量的色条产生轻盈的感觉，与法国战后情感共鸣；其风格可见于吕西安·沃格尔委托他为萨蒂 1923 年钢琴曲《运动和娱乐》珍藏本所作的插图。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Martin",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "查尔斯·马丁（Charles Martin, 1884—1934）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1934",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "查尔斯·马丁（Charles Martin, 1884—1934）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "在马丁的绘画中明显表现出来"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "萨蒂《运动和娱乐》珍藏本插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "吕西安·沃格尔委托他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其轻盈风格与法国战后情感共鸣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "都产生轻盈的感觉，与法国战后的情感产生了共鸣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与其他出版物",
+     "state": "not_found",
+     "scope": "教育与出版物本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "他大量参考了毕加索和莫迪利亚尼的作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "轻盈的线条，是战后法国最想要的那种感觉。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-martin-satie-sports-ch22",
+   "title": "萨蒂《运动和娱乐》珍藏本插图",
+   "description": "吕西安·沃格尔委托查尔斯·马丁为作曲家埃里克·萨蒂 1923 年出版的钢琴曲《运动和娱乐》珍藏本所作的插图（彩图 13）；画面体现细曲线与斜角线的混合以及表现体量的色条。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《运动和娱乐》（Sports et Divertissements）插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "书籍插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "的珍藏本插图"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "查尔斯·马丁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "他的风格可以在吕西安·沃格尔委托他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图上"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "吕西安·沃格尔（出版委托）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "吕西安·沃格尔委托他"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "纸张与印制本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "的珍藏本插图"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以细曲线、斜角线与色条表现音乐中的轻盈感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "马丁的插画中，细曲线和斜角线的混合以及体现体量的色条"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该书插图，不含马丁其他插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "的珍藏本插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该版本印数与装帧",
+     "state": "not_found",
+     "scope": "印数与装帧本章无据",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "钢琴曲《运动和娱乐》的珍藏本插图"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "为一组钢琴小品做插图，成了装饰艺术最轻的一页。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "merger",
+   "role": "context",
+   "id": "event-conde-nast-gazette-ch22",
+   "title": "《 Gazette du Bon Ton 》停刊与被收购（1925）",
+   "description": "1925 年吕西安·沃格尔的《 Gazette du Bon Ton 》停刊，美国出版商康泰纳仕收购该杂志并将其并入自己的《时尚》；康泰纳仕 1920 年已推出法国版《时尚》，一些《 Gazette 》插画家转而为其绘制插图。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "刊物停办与并购",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎／纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "美国出版商康泰纳仕收购了这本杂志"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "康泰纳仕（收购方）；吕西安·沃格尔（原出版人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "法国时尚刊物的经营被美国出版资本整合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "美国出版商康泰纳仕收购了这本杂志"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "停刊 → 收购 → 并入《时尚》 → 插画家转为《时尚》作图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "一些Gazette的插画家开始为它绘制插图"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "法国版《时尚》成为插画家新的主要阵地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "康泰纳仕在1920年推出了法国版《时尚》杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记收购金额与原刊停刊原因",
+     "state": "not_found",
+     "scope": "金额与原因本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "巴黎的品味杂志，最后卖给了纽约的出版公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-lepape-ch22",
+   "title": "乔治·勒帕普",
+   "description": "插画家，早年为《时尚》纽约版与伦敦版绘制插图，其后为法国版绘制封面直到 1939 年；其风格逐渐转向 1920 年代的立体主义美学，主题变为高而苗条、留运动短发、穿着香奈儿、朗文与维奥等新锐设计师服装的人物。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "George Lepape",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "乔治·勒帕普（GeorgeLepape, 1887—1971）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1971",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "乔治·勒帕普（GeorgeLepape, 1887—1971）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "时尚插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "乔治·勒帕普以前就曾为《时尚》纽约版和伦敦版绘制插图"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《时尚》（Vogue）法国版（封面，至 1939 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "接着他为法国版绘制封面直到1939 年"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《时尚》法国版封面系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "接着他为法国版绘制封面直到1939 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练背景与其他刊物",
+     "state": "not_found",
+     "scope": "训练与其他刊物本章无据",
+     "evidence": [
+      {
+       "block": "S0123",
+       "quote": "他的风格逐渐转变，更接近20世纪20年代的立体主义美学"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他画的高瘦女性，就是 1920 年代“现代”的样子。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-photo-vs-illustration-fr-ch22",
+   "title": "法国：摄影与插画并行而非取代",
+   "description": "1925 年后摄影逐渐替代时装画，但《时尚》等杂志的时尚编辑仍继续使用埃尔特、贝拉尔、布埃-维劳米斯、德里昂与鲍奇等插画家的插图来强调著名服装设计师的作品；顶级时尚摄影师包括曼·雷、霍斯特、霍宁根-霍恩；使用摄影的趋势也见于 30 年代初的广告——但与德国不同，法国并未争论是否以摄影取代插图，这里在所有商业美术中使用照片成为“新排版设计”的基本宗旨。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法国不把摄影与插画视为替代关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "然而，法国并没有像德国那样，争论是否以摄影取代插图"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "摄影作为“新排版设计”的基本宗旨被普遍接受",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "这里在所有形式的商业美术中使用照片成为“新排版设计”的基本宗旨"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "曼·雷；霍斯特·P. 霍斯特；乔治·霍宁根-霍恩；埃尔特；贝拉尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "顶级的时尚摄影师包括与马塞尔·杜尚合作过的曼·雷（Man Ray, 1890—1976）"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "插画继续承担强调设计师作品的功能",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "但《时尚》和其他杂志的时尚编辑还继续使用埃尔特"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "摄影进入广告的趋势在 30 年代初尤为明显",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "使用摄影的趋势也能在广告中看到，特别是在20世纪30年代初期"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记法国业界关于摄影的讨论文本",
+     "state": "not_found",
+     "scope": "讨论文本本章无据",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "法国并没有像德国那样，争论是否以摄影取代插图"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一项技术，在德国引发论战，在法国直接变成惯例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "source_document",
+   "id": "publication-vu-ch22",
+   "title": "《 Vu 》杂志",
+   "description": "1928 年吕西安·沃格尔创办的新闻周刊，几乎全部依赖照片，成为法国第一本这样的杂志；德国的《柏林插画杂志》《慕尼黑插画杂志》等成为以新方式看待世界的典范，并被其他地方的相似刊物模仿。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Vu",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "1928年，吕西安·沃格尔创办了一本 新的新闻周刊 $Vu$ 杂志"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "新闻画报周刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "新的新闻周刊"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "吕西安·沃格尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "吕西安·沃格尔创办了一本 新的新闻周刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1928 年创刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "1928年，吕西安·沃格尔创办了一本 新的新闻周刊"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "几乎全部依赖照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "它几乎全部依赖照片，成为法国第一本这样的杂志"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "以照片而非文字组织报道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "成为法国第一本这样的杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其发行量与编辑团队",
+     "state": "not_found",
+     "scope": "发行量与团队本章无据",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "它几乎全部依赖照片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "法国第一本“几乎全靠照片”的杂志，创办人是位品味商人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-vu-cover-1933-ch22",
+   "title": "《 Vu 》1933 年封面“他胜利了！”",
+   "description": "图 22.15 所示的《 Vu 》杂志封面，1933 年，封面大字标题为“IL A GAGNÉ !”（他胜利了！）；版权归 photos12/Alawy。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《 Vu 》封面“IL A GAGNÉ !”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "IL A GAGNÉ!"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "杂志封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "图22.15：他胜利了！Vu杂志封面，1933年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "Vu杂志封面，1933年"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "《 Vu 》杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "Vu杂志封面"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "印刷材料本章无据",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "Vu杂志封面，1933年"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "封面标题“IL A GAGNÉ !”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "IL A GAGNÉ!"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "© photos12/Alawy",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0134",
+       "quote": "版权信息：© photos12/Alawy."
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只据图注与封面标题，不含该期内容",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "图22.15：他胜利了！Vu杂志封面，1933年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该期摄影者与期号",
+     "state": "not_found",
+     "scope": "摄影者与期号本章无据",
+     "evidence": [
+      {
+       "block": "S0133",
+       "quote": "Vu杂志封面，1933年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个感叹号，就是 1933 年欧洲的情绪。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-zuber-ch22",
+   "title": "雷内·朱伯",
+   "description": "摄影家，20 世纪 20 年代末开始为《 Vu 》等杂志制作扩展的人物报道与复杂跨页广告；最初着迷于德国摄影家伦格-帕契连续排列、轮廓清晰的照片，30 年代与皮埃尔·布歇成为搭档，开始制作更多报道。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "René Zuber",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "雷内·朱伯（René Zuber, 1902—1979）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1979",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "雷内·朱伯（René Zuber, 1902—1979）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影家；图片报道作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与皮埃尔·布歇搭档（20 世纪 30 年代）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "他与皮埃尔·布歇（Pierre Boucher, 1908—2000）成为搭档"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《 Vu 》等刊的人物报道与跨页广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "也正式创作一些复杂的跨页广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练背景与工作室",
+     "state": "not_found",
+     "scope": "训练与工作室本章无据",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "德国摄影的排列法，被法国杂志学去做了跨页。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-boucher-ch22",
+   "title": "皮埃尔·布歇",
+   "description": "摄影家，对罗德钦科的构成主义摄影与莫霍利的“新视角”特别有兴趣；为平面设计杂志《工艺美术图形》创作摄影封面，也在《 Vu 》发表摄影图片；在技术上投入大量精力，对摄影蒙太奇、曝光过度、图像叠加等实验技术有浓厚兴趣，并把实验技术用于广告摄影与个人作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pierre Boucher",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "皮埃尔·布歇（Pierre Boucher, 1908—2000）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—2000",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "皮埃尔·布歇（Pierre Boucher, 1908—2000）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影家；广告摄影师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "布歇在摄影技术上投入了大量精力"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《工艺美术图形》摄影封面；《 Vu 》图片；广告摄影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "他为平面设计杂志《工艺美术图形》创作了一些摄影封面"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与雷内·朱伯搭档",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "他与皮埃尔·布歇（Pierre Boucher, 1908—2000）成为搭档"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其工作室与客户名单",
+     "state": "not_found",
+     "scope": "工作室与客户本章无据",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "他接到了许多广告摄影的需求"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把蒙太奇与过度曝光带进广告，是法国摄影的现代主义入口。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-kollar-ch22",
+   "title": "弗朗索瓦·科勒",
+   "description": "摄影家，与布歇相似，擅长商业与工业摄影；客户包括克里斯托夫勒（玻璃器皿）、爱马仕（皮革）、科蒂（香水）等奢侈品制造商；为《时尚芭莎》与斯基亚帕雷、香奈儿等女装设计师拍摄时装照片，也为《 Vu 》等以插图为主的杂志工作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "François Kollar",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "弗朗索瓦·科勒（François Kollar, 1904—1979）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1979",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "弗朗索瓦·科勒（François Kollar, 1904—1979）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商业与工业摄影师；时装摄影师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "擅长商业和工业摄影"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "奢侈品广告摄影；《时尚芭莎》时装照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "他的客户包括一些奢侈品制造商，如玻璃器皿公司克里斯托夫勒、皮革用品制造商爱马仕以及香水制造商科蒂"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《时尚芭莎》；《 Vu 》（供稿）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "他为《时尚芭莎》以及某些女装设计师，如斯基亚帕雷和香奈儿拍摄时装照片"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其工作室与作品集",
+     "state": "not_found",
+     "scope": "工作室与作品集本章无据",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "擅长商业和工业摄影"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "奢侈品的图像，开始由摄影师而不是插画家决定。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-french-ad-photo-mix-ch22",
+   "title": "法国广告摄影的“新客观主义＋超现实主义”",
+   "description": "法国广告摄影把德国“新客观主义”与超现实主义的影响混合起来，常为图片添加奇特的或诗歌般的元素；安德烈·维哥诺为佩鲁贾鞋所作的广告即体现这种混合：他把一只鞋表现为能唤起想象的神秘之物，置于黑白方格之中，格子营造并传递秩序感。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法国广告摄影的配方是技术客观＋图像诗意",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "法国广告摄影将德国“新客观主义”和超现实主义的影响混合起来"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以奇特的或诗歌般的元素加于产品图片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "常常为图片添加奇特的或诗歌般的元素"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "安德烈·维哥诺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "秩序感的方格与神秘之物并置，构成广告的张力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "将它放在黑白方格子里面，格子营造和传递了一种秩序感"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该风格在业界的名称与论争",
+     "state": "not_found",
+     "scope": "名称与论争本章无据",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "法国广告摄影将德国“新客观主义”和超现实主义的影响混合起来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把一只鞋拍成神秘之物——这是法国广告最擅长的一手。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-vigneau-perugia-ad-ch22",
+   "title": "佩鲁贾鞋广告照片",
+   "description": "安德烈·维哥诺为佩鲁贾（Perugia）鞋拍摄的广告：把一只鞋表现为能唤起想象的神秘之物，置于黑白方格之中，格子营造并传递秩序感；是法国广告摄影混合“新客观主义”与超现实主义的代表例。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "佩鲁贾（Perugia）鞋广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "广告摄影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "安德烈·维哥诺（摄影）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "佩鲁贾（鞋制造商）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "not_found",
+     "state": "not_found",
+     "scope": "印制材料本章无据",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "将它放在黑白方格子里面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以黑白方格的秩序感反衬鞋的“神秘”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "格子营造和传递了一种秩序感"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只收该广告，不含维哥诺其他作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记刊载媒体与年份",
+     "state": "not_found",
+     "scope": "刊载与年份本章无据",
+     "evidence": [
+      {
+       "block": "S0136",
+       "quote": "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一只鞋，被拍成了唤起想象的东西。",
+   "questions": ""
+  }
+ ]
+}

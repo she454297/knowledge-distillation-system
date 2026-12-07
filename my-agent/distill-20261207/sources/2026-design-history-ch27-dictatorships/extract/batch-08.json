@@ -1,0 +1,1137 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-olivetti-ch27",
+   "title": "奥利维蒂公司（Olivetti）",
+   "description": "成立于 1908 年，两次世界大战之间最积极地将建筑、产品设计和广告整合为统一设计项目的意大利公司。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥利维蒂公司（Olivetti）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "成立于1908年的奥利维蒂公司（见第17章）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1908年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "成立于1908年的奥利维蒂公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "阿德里亚诺·奥利维蒂（1929年起任总经理）；桑迪·沙文斯基；列奥纳多·斯尼斯戈利；乔凡尼·平托里；马赛罗·尼佐里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "阿德里亚诺·奥利维蒂（1901—1960），1929年担任奥利维蒂的总经理"
+      },
+      {
+       "block": "S0130",
+       "quote": "1936年沙文斯基离开美国，接着诗人、数学家、艺术家列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981）和乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "打字机、计算器、办公机器；建筑、产品设计和广告整合为统一设计项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "是最积极地将建筑、产品设计和广告整合为统一的设计项目的公司之一"
+      },
+      {
+       "block": "S0126",
+       "quote": "阿德里亚诺管理下的第一款新产品是MPI，这也是奥利维蒂公司最早的便携打字机"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伊夫雷亚（Ivrea）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "他任命“七人建筑师组织”成员菲吉尼和波里尼扩建奥利维蒂的伊夫雷亚（Ivrea）工厂"
+      }
+     ]
+    },
+    {
+     "key": "holdings",
+     "value": "设计部充当现代公司设计策略发展的实验室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0131",
+       "quote": "它的设计部充当了现代公司设计策略发展的实验室"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整产品目录与营业额",
+     "state": "not_found",
+     "scope": "完整产品目录与营业额未见于本章",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "成立于1908年的奥利维蒂公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是现代公司设计策略的先驱案例。",
+   "questions": "完整产品目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-adriano-olivetti-ch27",
+   "title": "阿德里亚诺·奥利维蒂（Adriano Olivetti）",
+   "description": "公司创始人之子，1929 年任总经理；考察美国方法改革生产，组建开发与公共实务部，推动建筑、产品、广告统一设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adriano Olivetti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "阿德里亚诺·奥利维蒂（1901—1960），1929年担任奥利维蒂的总经理"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "阿德里亚诺·奥利维蒂（1901—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "总经理；工业设计推动者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "1929年担任奥利维蒂的总经理，主导 了公司设计的转变"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "奥利维蒂公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "1929年担任奥利维蒂的总经理"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1929年改革生产（打字机制造时间从12小时降到4小时，产量增加30%）；1931年组建开发与公共实务部；推广MPI与工作室42号打字机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "1929年担任奥利维蒂的总经理"
+      },
+      {
+       "block": "S0122",
+       "quote": "将打字机的制造时间从12个小时降到4小时，并且产量增加了30%"
+      },
+      {
+       "block": "S0125",
+       "quote": "1931年，他组建了“开发与公共实务部”"
+      },
+      {
+       "block": "S0126",
+       "quote": "阿德里亚诺管理下的第一款新产品是MPI"
+      },
+      {
+       "block": "S0128",
+       "quote": "公司1935年开始销售的“工作室42号”打字机"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "致力于提高工人福利，将伊夫雷亚设想为理想的工厂小镇；坚持理性主义，雇佣艺术家和建筑师与设计产品的工程师合作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "和他的父亲一样，阿德里亚诺致力于提高工人福利，他将伊夫雷亚设想为理想的工厂小镇"
+      },
+      {
+       "block": "S0131",
+       "quote": "他坚持理性主义，雇佣了有创意的人，将现代形式带到了奥利维蒂的建筑、产品和广告上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整履历与著述",
+     "state": "not_found",
+     "scope": "履历与著述未见于本章",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "公司创始人的儿子阿德里亚诺·奥利维蒂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他以社会愿景与艺术家协作重塑了公司设计。",
+   "questions": "著述需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "research_institute",
+   "role": "subject",
+   "id": "institution-olivetti-development-office-ch27",
+   "title": "奥利维蒂「开发与公共实务部」",
+   "description": "阿德里亚诺 1931 年组建的部门，将具有现代主义视角的艺术家、设计师和诗人集合在一起。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "开发与公共实务部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "1931年，他组建了“开发与公共实务部”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1931年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "1931年，他组建了“开发与公共实务部”"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "奥利维蒂公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "他任命与米兰艺术和设计圈联系紧密的雷纳托·泽维特瑞米奇（Renato Zveteremich，生卒不详）担任部门领导"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "雷纳托·泽维特瑞米奇（部门领导）；菲吉尼；波里尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "他任命与米兰艺术和设计圈联系紧密的雷纳托·泽维特瑞米奇（Renato Zveteremich，生卒不详）担任部门领导"
+      },
+      {
+       "block": "S0125",
+       "quote": "两年后，他任命“七人建筑师组织”成员菲吉尼和波里尼扩建奥利维蒂的伊夫雷亚（Ivrea）工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "将具有现代主义视角的艺术家、设计师和诗人集合在一起；负责工厂扩建、总部大楼、工人住宅与公共设施设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "将具有现代主义视角的艺术家、设计师和诗人集合在一起"
+      },
+      {
+       "block": "S0125",
+       "quote": "后来还委托他们设计了新的总部大楼、工人住宅以及公共设施"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整人员编制与解散年份",
+     "state": "not_found",
+     "scope": "人员编制与解散年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "1931年，他组建了“开发与公共实务部”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是奥利维蒂统一设计策略的组织核心。",
+   "questions": "编制与解散年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-olivetti-mpi-ch27",
+   "title": "奥利维蒂 MPI 便携打字机",
+   "description": "1932 年生产的奥利维蒂第一款便携打字机，由工程师阿尔多·马涅利设计；第一次将外壳从机械结构上分离出来。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "MPI",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "阿德里亚诺管理下的第一款新产品是MPI，这也是奥利维蒂公司最早的便携打字机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "product",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "奥利维蒂公司最早的便携打字机"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔多·马涅利（很可能得到其兄弟阿尔伯托·马涅利帮助）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "MPI打字机在1932年生产，由工程师阿尔多·马涅利（Aldo Magnelli，生卒不详）设计，很可能得到了他的兄弟、抽象艺术家阿尔伯托·马涅利（Alberto Magnelli, 1888—1971）的帮助"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "MPI打字机在1932年生产"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "由于减少了部件，MPI比起上一代产品扁平了许多"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "未来的奥利维蒂设计最重要的部分是外壳，这是第一次将它从机械结构上分离出来；由于减少了部件，MPI比起上一代产品扁平了许多",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "未来的奥利维蒂设计最重要的部分是外壳，这是第一次将它从机械结构上分离出来"
+      },
+      {
+       "block": "S0127",
+       "quote": "由于减少了部件，MPI比起上一代产品扁平了许多，从而为未来的便携打字机奠定了基础"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1932年生产的便携打字机，1935年由沙文斯基设计海报推广",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "MPI打字机在1932年生产"
+      },
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报上，MPI被展示为新的女性员工的办公室工作设计的打字机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与售价",
+     "state": "not_found",
+     "scope": "产量与售价未见于本章",
+     "evidence": [
+      {
+       "block": "S0126",
+       "quote": "奥利维蒂公司最早的便携打字机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它奠定奥利维蒂产品外壳与机械分离的设计方法。",
+   "questions": "产量与售价需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-olivetti-studio-42-ch27",
+   "title": "奥利维蒂「工作室42号」打字机",
+   "description": "1935 年开始销售，由沙文斯基、菲吉尼、波里尼与勒扎提合作设计；色彩多样，打破早期方方正正垂直款造型。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "工作室42号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "公司1935年开始销售的“工作室42号”打字机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "product",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "“工作室42号”既可以在家庭也可以在办公室使用"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "桑迪·沙文斯基；卢吉·菲吉尼；基诺·波里尼；奥塔维奥·勒扎提",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "因而聘请了桑迪·沙文斯基和两位建筑师——菲吉尼、波里尼与工程师奥塔维奥·勒扎提（Ottavio Luzzati，生卒不详）合作设计这款产品"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1935年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "公司1935年开始销售的“工作室42号”打字机"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "它的外壳比MPI大"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "既可以在家庭也可以在办公室使用；打破了早期方方正正垂直款的造型，并且色彩多样，而不是更易于搭配家居环境的黑色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "“工作室42号”既可以在家庭也可以在办公室使用，它的外壳比MPI大，但它打破了早期方方正正、垂直款的打字机的造型，并且色彩多样，而不是为了更易于搭配家居环境而使用的黑色"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1935年开始销售的打字机，本章未记其产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "公司1935年开始销售的“工作室42号”打字机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其售价与存世情况",
+     "state": "not_found",
+     "scope": "售价与存世未见于本章",
+     "evidence": [
+      {
+       "block": "S0128",
+       "quote": "“工作室42号”打字机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示艺术家与建筑师参与工业产品设计的协作模式。",
+   "questions": "产量与售价需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-olivetti-summa-ch27",
+   "title": "奥利维蒂「大全」（Summa）计算器",
+   "description": "1940 年尼佐里为奥利维蒂设计的第一款产品，圆润造型成为战后尼佐里设计的奥利维蒂打字机的主要特点。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Summa",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "他为这家公司设计的第一款产品是1940年的“大全”（Summa）计算器"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "product",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这款机器具有圆润的造型"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马赛罗·尼佐里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "到阿德里亚诺，对方邀请他设计公司产品。他为这家公司设计的第一款产品是1940年的“大全”（Summa）计算器"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "1940年的“大全”（Summa）计算器"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其材料构成",
+     "state": "not_found",
+     "scope": "材料构成未见于本章",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这款机器具有圆润的造型"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "这款机器具有圆润的造型，成为战后尼佐里设计的奥利维蒂打字机的主要特点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "这款机器具有圆润的造型，这成为了战后尼佐里设计的奥利维蒂打字机的主要特点"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1940年为奥利维蒂设计的第一款尼佐里产品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "他为这家公司设计的第一款产品是1940年的“大全”（Summa）计算器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量与尺寸",
+     "state": "not_found",
+     "scope": "产量与尺寸未见于本章",
+     "evidence": [
+      {
+       "block": "S0129",
+       "quote": "“大全”（Summa）计算器"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它开启尼佐里与奥利维蒂的长期合作。",
+   "questions": "产量与尺寸需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-xanti-schawinsky-ch27",
+   "title": "桑迪·沙文斯基（Xanti Schawinsky）",
+   "description": "包豪斯学生，1933 年因纳粹离开德国移居意大利；为奥利维蒂设计 MPI 海报、LOGO 与「工作室42号」，后管理其广告部。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Xanti Schawinsky",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报上"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；摄影师；艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报"
+      },
+      {
+       "block": "S0197",
+       "quote": "他幸运地找到了1924年至1929年曾是包豪斯学生的瑞士艺术家桑迪·沙文斯基（Xanti Schawinsky）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "1924—1929年包豪斯学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0197",
+       "quote": "1924年至1929年曾是包豪斯学生的瑞士艺术家桑迪·沙文斯基（Xanti Schawinsky）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "奥利维蒂 MPI 海报与 LOGO；工作室42号；1936年前管理奥利维蒂广告部；博格瑞工作室海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报上，MPI被展示为新的女性员工的办公室工作设计的打字机"
+      },
+      {
+       "block": "S0127",
+       "quote": "沙文斯基还为这家公司设计了新LOGO，采用大的小写字母书写的公司名字"
+      },
+      {
+       "block": "S0128",
+       "quote": "因而聘请了桑迪·沙文斯基和两位建筑师——菲吉尼、波里尼"
+      },
+      {
+       "block": "S0130",
+       "quote": "阿德里亚诺最初聘请他管理公司广告部门"
+      },
+      {
+       "block": "S0198",
+       "quote": "沙文斯基对许多年轻的意大利设计师影响很深，他一直在博格瑞工作室工作，直到1936年离开前往美国"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "海报采用着色的拼贴照片，代表博格瑞工作室初露端倪的现代平面设计手法；其作品对年轻意大利设计师影响很深",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基的海报——采用了着色的拼贴照片，代表了沙文斯基那时合作的博格瑞（Boggeri）工作室初露端倪的现代平面设计手法"
+      },
+      {
+       "block": "S0198",
+       "quote": "沙文斯基对许多年轻的意大利设计师影响很深"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整作品清单",
+     "state": "not_found",
+     "scope": "生卒年与作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "桑迪·沙文斯基（Xanti Schawinsky）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是包豪斯现代平面设计传入意大利的关键人物。",
+   "questions": "生卒年需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-mpi-poster-ch27",
+   "title": "沙文斯基 MPI 打字机海报",
+   "description": "1935 年沙文斯基为奥利维蒂 MPI 设计的海报，采用着色拼贴照片，将打字机与迷人的时尚女士联系在一起。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "MPI 海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报上，MPI被展示为新的女性员工的办公室工作设计的打字机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基的海报——采用了着色的拼贴照片"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "桑迪·沙文斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1935年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "着色的拼贴照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基的海报——采用了着色的拼贴照片"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "将MPI与迷人的、衣着时尚的女士联系在一起，诱人的色彩使它成为既时尚又实用的商品，强化了奥利维蒂的时尚感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "它与迷人的、衣着时尚的女士联系在一起，它诱人的色彩使它成为既时尚又实用的商品"
+      },
+      {
+       "block": "S0127",
+       "quote": "强化了奥利维蒂的时尚感（彩图38）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "1935年为奥利维蒂MPI设计的海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与存世情况",
+     "state": "not_found",
+     "scope": "尺寸与存世未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基的海报——采用了着色的拼贴照片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是奥利维蒂将产品塑造为时尚商品的平面设计例证。",
+   "questions": "尺寸与存世需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-olivetti-logo-ch27",
+   "title": "奥利维蒂新 LOGO",
+   "description": "沙文斯基设计，采用大的小写字母书写公司名字，代表打字机键盘上的字符。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "奥利维蒂新LOGO",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基还为这家公司设计了新LOGO"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "graphic",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "采用大的小写字母书写的公司名字"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "桑迪·沙文斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基还为这家公司设计了新LOGO"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "采用大的小写字母书写公司名字，它代表了打字机键盘上的字符",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "采用大的小写字母书写的公司名字，它代表了打字机键盘上的字符"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记其载体与制作工艺",
+     "state": "not_found",
+     "scope": "载体与工艺未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "采用大的小写字母书写的公司名字"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "沙文斯基为奥利维蒂设计的公司标识，本章未记采用年份",
+     "state": "not_found",
+     "scope": "采用年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "沙文斯基还为这家公司设计了新LOGO"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与使用规范",
+     "state": "not_found",
+     "scope": "尺寸与规范未见于本章",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "它代表了打字机键盘上的字符"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把公司标识与产品键盘形成视觉关联。",
+   "questions": "采用年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-olivetti-advertising-ch27",
+   "title": "奥利维蒂广告部",
+   "description": "沙文斯基最初管理，1936 年后由斯尼斯戈利与平托里领导；使奥利维蒂广告在战后世界闻名。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "奥利维蒂广告部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "阿德里亚诺最初聘请他管理公司广告部门"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "奥利维蒂公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "阿德里亚诺也想创造新的公众形象"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "桑迪·沙文斯基；列奥纳多·斯尼斯戈利；乔凡尼·平托里；康斯坦丁诺·尼沃拉；路易吉·韦罗内西；布鲁诺·莫那；艾尔贝尔托·卡尔波尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "1936年沙文斯基离开美国，接着诗人、数学家、艺术家列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981）和乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导"
+      },
+      {
+       "block": "S0130",
+       "quote": "其他几位艺术家也对奥利维蒂的广告做出了贡献，如同样在蒙扎的ISIA和平托里一起学习过的康斯坦丁诺·尼沃拉（Constantino Nivola, 1911—1988）、抽象派画家和摄影师路易吉·韦罗内西（Luigi Veronesi, 1908—1998）、设计师布鲁诺·莫那（Bruno Munari）和艾尔贝尔托·卡尔波尼（Erberto Carboni, 1899—1984）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "创造新的公众形象；整合艺术家、诗人、数学家与设计师参与广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "阿德里亚诺也想创造新的公众形象"
+      },
+      {
+       "block": "S0130",
+       "quote": "战后奥利维蒂广告世界闻名，其中斯尼斯戈利和平托里起到了重要作用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份与完整人员编制",
+     "state": "not_found",
+     "scope": "成立年份与编制未见于本章",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "阿德里亚诺最初聘请他管理公司广告部门"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是现代公司广告由艺术家主导的少见案例。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-giovanni-pintori-ch27",
+   "title": "乔凡尼·平托里（Giovanni Pintori）",
+   "description": "在蒙扎 ISIA 学习艺术，1936 年后与斯尼斯戈利成为奥利维蒂广告部领导，战后对奥利维蒂广告世界闻名起重要作用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Giovanni Pintori",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；广告设计领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在佩西科、帕加诺和尼佐里执教的蒙扎 ISIA 学习艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "平托里曾经在佩西科、帕加诺和尼佐里执教的蒙扎ISIA学习艺术"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1936年后任奥利维蒂广告部领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "1936年沙文斯基离开美国，接着诗人、数学家、艺术家列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981）和乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与完整作品清单",
+     "state": "not_found",
+     "scope": "生卒年与作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0130",
+       "quote": "乔凡尼·平托里（Giovanni Pintori）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是战后奥利维蒂广告风格的主要塑造者。",
+   "questions": "生卒年需另查。"
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "doc_id": "2026-design-history-ch15-early-industrialization",
+ "batch": "batch-11",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ottoman-carpet-industry-ch15",
+   "title": "奥斯曼织毯业：手工外表下的批量生产",
+   "description": "织毯业是奥斯曼唯一在与欧洲竞争中占上风的产业，主要兴盛于安那托利亚；尽管土耳其织毯在西方被当作工艺精良的手工制品销售，大多数毯子实际上是批量生产的。到50年代产量剧增以满足国外需求，增长持续到19世纪末；毛纱改为机器制造，合成染料取代自然染料；技术上小毯仍在织机上手工织成，但织毯业已了无痕迹地失去了手工艺的灵光。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "奥斯曼织毯以\"手工\"名义出口，实则批量生产、机纺毛纱与合成染料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "尽管土耳其织毯主要是被当作一种独特的工艺精良的手工制品在西方销售，但大多数毯子实际上是批量生产的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "织毯业是与欧洲竞争中占上风的行业，主要兴盛于安那托利亚",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "而且在与欧洲的竞争中占据上风，这就是织毯业，主要兴盛于土耳其安那托利亚地区"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "毛纱由机器制造而非手工；合成染料取代自然染料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "毛纱是机器制造的，而非手工，而且合成染料也取代了自然染料"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "50年代产量剧增以满足国外需求，增长持续至19世纪末",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "到了50年代，织毯的产量剧增，以满足国外需求"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "技术上小毯仍在织机上手工织成，但织毯业已失去手工艺的灵光",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "但织毯业已了无痕迹地失去了手工艺的灵光"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记生产方式与市场取向，不记各地区的纹样类型",
+     "state": "inferred",
+     "basis": "来源只作生产判断",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "大多数毯子实际上是批量生产的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"手工\"在这里已是营销标签而非生产方式，这是本章对\"工艺美术\"话语最锋利的一处反证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-carpet-design-outsourced-ch15",
+   "title": "织毯图案由欧美毯商提供",
+   "description": "土耳其厂商自己不做织毯设计，欧美毯商常给他们提供图案以满足西方人的品位；有时人们也抄袭杂志中的图画，抄袭欧洲油画图像很普遍，尤以华托的画最为流行。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "织毯的图案设计由买方（欧美毯商）决定，厂商只承担生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "土耳其厂商自己不做织毯的设计，相反，欧美毯商常常会给他们提供一些图案"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "图案目的在满足西方人的品位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "以满足西方人的品位"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "有时抄袭杂志图画；抄袭欧洲油画图像很普遍，尤以华托的画最流行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "有时候人们也会抄袭杂志中的图画，而抄袭欧洲油画图像是很普遍的，尤以华托的画最为流行"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记设计来源，不判定具体图案的出处",
+     "state": "inferred",
+     "basis": "来源只作来源交代",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "土耳其厂商自己不做织毯的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计权随订单转移：这是\"代工\"最早、也最彻底的形态之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-oriental-carpet-ch15",
+   "title": "东方织毯公司（1897，伊兹密尔）",
+   "description": "1897年由伊兹密尔地区几个商人联手创立，使其在出口市场占据优势；公司专事纺纱、印染与结边等工序，编织则发包给作坊，由妇女和女童在公司的织机上织毯。厂家付给女性的工资较低，与欧洲厂家相同；劳动分工成为安那托利亚织工去技术化的主要因素。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "东方织毯公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "几个商人在1897年联手创立了东方织毯公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1897年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "几个商人在1897年联手创立了东方织毯公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "土耳其伊兹密尔地区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "在土耳其伊兹密尔地区"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "商人合股",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "几个商人在1897年联手创立了东方织毯公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "纺纱、印染、结边；编织发包给作坊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "公司专事纺纱、印染和结边等工序，而后将编织报给一些作坊"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "妇女与女童在公司的织机上织毯；工资低于男性，与欧洲厂家相同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "在那里妇女和女孩子们会在公司的织机上织出毯子"
+      },
+      {
+       "block": "S0174",
+       "quote": "厂家付给女性的工资较低，这一点和欧洲厂家一样"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "以出口市场为主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "使他们能够在出口市场中占据优势"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其工序分工与用工，不记其产量与资本",
+     "state": "inferred",
+     "basis": "来源只作分工交代",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "公司专事纺纱、印染和结边等工序"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把纺、染、结边留在厂内、把编织发给家庭，这种\"部分外包\"正是去技术化的机制。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-carpet-deskilling-ch15",
+   "title": "安那托利亚织工的去技术化",
+   "description": "劳动分工成为安那托利亚地区织工去技术化的主要因素：厂商掌握纺纱、印染与结边，织工只承担在给定织机上的编织，图案亦由买方提供；女工工资较低，与欧洲厂家相同。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "工序拆分与图案外供共同造成织工的去技术化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "而劳动分工也成为安那托利亚地区织工去技术化的主要因素"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "女工工资较低，与欧洲厂家相同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "厂家付给女性的工资较低，这一点和欧洲厂家一样"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "图案由欧美毯商提供，厂商不做设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "土耳其厂商自己不做织毯的设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记去技术化的成因，不估算工资水平",
+     "state": "inferred",
+     "basis": "来源只作因果判断",
+     "evidence": [
+      {
+       "block": "S0174",
+       "quote": "劳动分工也成为安那托利亚地区织工去技术化的主要因素"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "可与第 10 章英国工艺美术运动对分工的批判对读：同一过程在西欧被抗议，在安那托利亚被实施。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-ottoman-paris-1867-ch15",
+   "title": "奥斯曼帝国参加1867年巴黎世界博览会",
+   "description": "为参加1867年巴黎世界博览会，奥斯曼政府出版了三种学术性刊物，呈现堂堂现代化国家之风，全然没有\"后宫女眷\"与\"落后行业\"；帝国在博览会上的展览由三种建筑类型组成——清真寺、住宅与浴室，分别代表帝国的宗教、家庭与社会。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "世界博览会的国家参展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "为参加1867年巴黎世界博览会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1867年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "为参加1867年巴黎世界博览会"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "为参加1867年巴黎世界博览会"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "奥斯曼政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "奥斯曼政府出版了三种学术性刊物"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "出版三种学术性刊物以呈现现代化国家形象；展馆由清真寺、住宅、浴室三种建筑类型组成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "呈现出堂堂现代化国家之风，全然没有所谓“后宫女眷”和“落后行业”"
+      },
+      {
+       "block": "S0175",
+       "quote": "帝国在博览会上的展览由三种建筑类型组成——清真寺、住宅以及浴室"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "三种学术性刊物；三类建筑组成的展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "奥斯曼政府出版了三种学术性刊物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记参展的自我呈现方式，不记展品清单",
+     "state": "inferred",
+     "basis": "来源只作呈现交代",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "为参加1867年巴黎世界博览会"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "刊物讲现代化、建筑讲宗教家庭社会：一个国家在同一展会上同时说两种话。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-gautier-orientalism-ch15",
+   "title": "戈蒂埃对奥斯曼展区的东方主义评语",
+   "description": "法国评论家希波吕忒·戈蒂埃参观1867年博览会东方区的奥斯曼展品与其他国家展品后，盛赞工业展品的缺位：\"不要在这儿寻找机器，也不要寻找人类思维的实践性发明；你身处冥思静虑的境界；禅悦优先于实用，诗性融于存在之微。\"",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "西方评论把工业展品的缺席读成精神优越，这是典型的东方主义读法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "他盛赞工业展品的缺位"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "法国评论家希波吕忒·戈蒂埃（Hippolyte Gautier）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "一位名叫希波吕忒·戈蒂埃（Hippolyte Gautier）的法国评论家"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "\"不要在这儿寻找机器，也不要寻找人类思维的实践性发明；你身处冥思静虑的境界；禅悦优先于实用，诗性融于存在之微。\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "不要在这儿寻找机器，也不要寻找人类思维的实践性发明；你身处冥思静虑的境界；禅悦优先于实用，诗性融于存在之微。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "奥斯曼参展本欲呈现现代化国家形象，评论者却盛赞其缺乏工业展品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "呈现出堂堂现代化国家之风"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该评语及其语境，不评价其美学立场",
+     "state": "inferred",
+     "basis": "来源只作引述",
+     "evidence": [
+      {
+       "block": "S0175",
+       "quote": "他盛赞工业展品的缺位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "评论者把\"没有机器\"说成\"高于机器\"：这一句话可以解释此后半个世纪西方对非欧设计的全部误读。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-arab-pavilion-spectacle-ch15",
+   "title": "欧洲博览会中的阿拉伯复制景观",
+   "description": "整个19世纪，别致的景观、富于东方韵味的建筑与古迹的复制一直是阿拉伯国家在其他欧洲展会中的特征：1889年一条照原物尺寸的开罗街道在巴黎建起，意在呈现一个机械文明未曾染指的阿拉伯专区；1893年芝加哥世界哥伦比亚博览会与1900年巴黎博览会也有类似表现。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "欧洲博览会以原尺寸复制街景，把阿拉伯地区呈现为\"机械文明未曾染指\"的专区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "意在呈现一个机械文明未曾染指的阿拉伯专区"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "复制古迹与东方韵味建筑是阿拉伯国家在欧洲展会中的一贯特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "富于东方韵味的建筑和古迹的复制一直都是阿拉伯国家在其他欧洲展会中的特征"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1889年巴黎建起照原物尺寸的开罗街道",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "1889年，一条照原物尺寸的开罗街道在巴黎建起"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1893年芝加哥世界哥伦比亚博览会与1900年巴黎博览会亦有类似表现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "在1893年的芝加哥世界哥伦比亚博览会上也有类似的表现，还有1900年的巴黎博览会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记复制景观的做法，不记各展区的设计者",
+     "state": "inferred",
+     "basis": "来源只作套路判断",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "这是一种套路"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-zaki-lament-ch15",
+   "title": "扎基对埃及缺席的哀叹",
+   "description": "埃及知识分子艾哈迈德·扎基曾哀叹博览会上缺少向世人昭告埃及工业和商业的展览；西方人眼中的阿拉伯图像一直是奇特与欠发达的，这非常应和展览组会的口味——把这些欠发达的国家罗曼蒂克一番，总比把它们当成潜在的竞争对手惬意。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "被展示者一方指出：博览会只呈现\"欠发达\"，不呈现工商实力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "一位名为艾哈迈德·扎基（Ahmad Zaki）的埃及知识分子曾哀叹那里缺少向世人昭告埃及工业和商业的展览"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "埃及知识分子艾哈迈德·扎基（Ahmad Zaki）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "一位名为艾哈迈德·扎基（Ahmad Zaki）的埃及知识分子"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "西方眼中的阿拉伯图像一直奇特而欠发达，正合展览组会的口味",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "而这非常应和展览组会的口味"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "把欠发达国家罗曼蒂克化，比把它们当作潜在竞争对手更令人惬意",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "把 这些欠发达的国家罗曼蒂克一番总比把它们当成潜在的竞争对手惬意得多"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一批评，不评价其代表性",
+     "state": "inferred",
+     "basis": "来源只作引述",
+     "evidence": [
+      {
+       "block": "S0176",
+       "quote": "曾哀叹那里缺少向世人昭告埃及工业和商业的展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章少见的\"被展示者的声音\"，与戈蒂埃的赞语正好构成一对反证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "fair",
+   "role": "subject",
+   "id": "event-istanbul-expo-1863-ch15",
+   "title": "伊斯坦布尔奥斯曼博览会（1863）",
+   "description": "1863年在伊斯坦布尔举办，意在展现土耳其的经济实力并探索发展战略；主展馆分设手工、染织、工业产品、家具、皮革制品、织毯等部门，国外机器也在展出之列，但被放在为国家展览预留的附加展馆中；此次展览催生许多商业活动，并吸引包括企业家与实业家在内的许多外国人来到伊斯坦布尔。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国内工业博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1863年，奥斯曼博览会在伊斯坦布尔举办"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1863年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1863年，奥斯曼博览会在伊斯坦布尔举办"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伊斯坦布尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1863年，奥斯曼博览会在伊斯坦布尔举办"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "奥斯曼帝国政府",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "意在展现土耳其的经济实力，并探索发展战略"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "意在展现经济实力并探索发展战略，与欧洲展会中的\"永恒伊甸园\"套路相反",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "相反，在奥斯曼帝国境内组织的展览却在强调现代化，而非所谓永久性伊甸园的老套"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "主展馆分设手工、染织、工业产品、家具、皮革制品、织毯；国外机器置于附加展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "分别展出手工、染织、工业产品、家具、皮革制品、织毯等"
+      },
+      {
+       "block": "S0177",
+       "quote": "来自国外的机器也在展览之列，但它们被放置在为国家展览预留的附加展馆中"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "催生许多商业活动，吸引企业家与实业家等外国人来到伊斯坦布尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "这次展览催生了许多商业活动，还吸引许多外国人来到伊斯坦布尔"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其目的与展区构成，不记参观人数",
+     "state": "inferred",
+     "basis": "来源只作展会交代",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1863年，奥斯曼博览会在伊斯坦布尔举办"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把国外机器放进\"附加展馆\"，是一种明确的陈列政治：本国的在手艺，外国的在机器。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-istanbul-agro-industrial-1893-ch15",
+   "title": "伊斯坦布尔农工展（1893年筹划，因地震无限期取消）",
+   "description": "1893年人们更雄心勃勃地筹划第二次展览，即伊斯坦布尔农工展；展品将放置在一个永久性会址，每年有八个月向公众开放，但因1894年地震被无限期取消。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "筹划中的工业与农业展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "即伊斯坦布尔农工展"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1893年筹划，因1894年地震取消",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "1893年，人们更加雄心勃勃地开始筹划第二次展览"
+      },
+      {
+       "block": "S0177",
+       "quote": "但由于1894年地震被无限期取消"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "伊斯坦布尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "即伊斯坦布尔农工展"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "计划设永久性会址，每年八个月向公众开放",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "展品将会放置在一个永久性会址，每年有八个月向公众开放"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "因1894年地震被无限期取消，未能举办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "但由于1894年地震被无限期取消"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条记的是筹划而非举办，不得当作已办展览引用",
+     "state": "inferred",
+     "basis": "来源明记取消",
+     "evidence": [
+      {
+       "block": "S0177",
+       "quote": "但由于1894年地震被无限期取消"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一条\"永久性会址＋每年八个月\"的设想，说明奥斯曼此时已把展览理解为常设机构而非一次性活动。",
+   "questions": ""
+  }
+ ]
+}

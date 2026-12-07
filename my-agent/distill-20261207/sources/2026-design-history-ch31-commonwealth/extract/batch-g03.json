@@ -1,0 +1,1602 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-g03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-smith-julius-ch31",
+   "title": "史密斯与朱利叶斯工作室（Smith & Julius）",
+   "description": "悉尼商业艺术工作室，两位创始人皆为优秀绘图师，早期作品多为报刊插图与百货公司广告的黑白画稿；1912年引入合伙管理商务，使创始人专注艺术；此后以作品艺术品质与最先进印刷技术著称，1917年已组建成才员工团队。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "史密斯与朱利叶斯工作室（Smith & Julius）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "史密斯和朱利叶斯都是很优秀的绘图师，因此其工作室的早期作品多半是黑白画稿，要么是为报刊文章和故事所配的插图，要么就是为大型百货公司制作的广告。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "悉尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "史密斯和朱利叶斯都是很优秀的绘图师，因此其工作室的早期作品多半是黑白画稿，要么是为报刊文章和故事所配的插图，要么就是为大型百货公司制作的广告。"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "报刊插图、百货公司广告、海报与印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "史密斯和朱利叶斯都是很优秀的绘图师，因此其工作室的早期作品多半是黑白画稿，要么是为报刊文章和故事所配的插图，要么就是为大型百货公司制作的广告。"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "1917年已组成颇具才能的员工团队",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "1917年，史密斯和朱利叶斯已经组建了一个颇具才能的员工团队，他俩相信团队中这些训练有素的艺术家在创作商业作品之外，也给艺术"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1934年与卡特·帕特森广告公司合并",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "之后哈利·朱利叶斯和艺术家阿尔伯特·柯林斯（Albert Collins）负责运营工作室事务，直到1934年工作室与卡特·帕特森广告公司（Catts Patterson Advertising Agency）合并，后者在1920年成为了澳大利亚最大和最全面的机构。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "史密斯和朱利叶斯都是很优秀的绘图师，因此其工作室的早期作品多半是黑白画稿，要么是为报刊文章和故事所配的插图，要么就是为大型百货公司制作的广告。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以“艺术品质＋印刷技术”双轮驱动，成为悉尼最大的商业艺术机构之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-smith-julius-clients-ch31",
+   "title": "史密斯与朱利叶斯工作室的客户与四色印刷",
+   "description": "其客户包括家具公司、百货公司与澳大利亚通用电气、巴恩斯亚麻籽油等大企业；1916年后多数广告刊于悉尼·乌尔·史密斯创办的《澳大利亚艺术》杂志，因主办者对印刷技术有兴趣，工作室可用四色印刷大量广告。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "史密斯和朱利叶斯的客户包括家具公司、百货公司和其他一些大型的企业，其中有澳大利亚通用电气公司和巴恩斯亚麻籽油公司。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "史密斯和朱利叶斯的客户包括家具公司、百货公司和其他一些大型的企业，其中有澳大利亚通用电气公司和巴恩斯亚麻籽油公司。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1916年以后，该工作室为这些客户制作的广告许多都被刊登在了《澳大利亚艺术》（Art in Australia）杂志上，这本杂志是由悉尼·乌尔·史密斯创办的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "1916年以后，该工作室为这些客户制作的广告许多都被刊登在了《澳大利亚艺术》（Art in Australia）杂志上，这本杂志是由悉尼·乌尔·史密斯创办的。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "由于他对印刷技术很感兴趣，所以公司可以用4种颜色来印刷大量的广告。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "由于他对印刷技术很感兴趣，所以公司可以用4种颜色来印刷大量的广告。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "史密斯和朱利叶斯的客户包括家具公司、百货公司和其他一些大型的企业，其中有澳大利亚通用电气公司和巴恩斯亚麻籽油公司。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "刊物主办人的技术兴趣，直接扩大了工作室的印刷能力。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-smith-julius-layout-ch31",
+   "title": "史密斯与朱利叶斯工作室的版式原则",
+   "description": "该工作室广告的文字与图像之间界限严格，排版限制更多来自书籍设计而非大胆的广告装饰；在自我宣传的广告中，图像周围的装饰花边及图像与文字栏的位置关系，可见工艺美术运动的深刻影响。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "该工作室的广告文字和图像之间有着严格的分隔，对排版的限制更多地受书籍设计而不是大胆的广告装饰影响。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "该工作室的广告文字和图像之间有着严格的分隔，对排版的限制更多地受书籍设计而不是大胆的广告装饰影响。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在工作室为宣传自身服务制作的一些广告中，图像周围的装饰性花边以及图像的位置与文字栏的关系都体现出了工艺美术运动对其产生的深刻影响。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "在工作室为宣传自身服务制作的一些广告中，图像周围的装饰性花边以及图像的位置与文字栏的关系都体现出了工艺美术运动对其产生的深刻影响。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "该工作室的广告文字和图像之间有着严格的分隔，对排版的限制更多地受书籍设计而不是大胆的广告装饰影响。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“书页式”版式与工艺美术花边，构成其可辨识的视觉签名。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-smith-julius-staff-ch31",
+   "title": "史密斯与朱利叶斯工作室的分工",
+   "description": "为其工作的艺术家包括戈德森、劳伦斯、贝克、阿尔德、费特、帕斯莫、柯林斯与萨斯；工作室另设独立印刷部门，印刷员格林负责多数广告排版，皮克尔斯专精装饰边框，刻字师罗伯茨被公认为悉尼最好的刻字师。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "其他为史密斯和朱利叶斯工作的艺术家还 包括 J. B. 戈德森（J.B.Godson, 1882—1957）、乔治·劳伦斯（George Lawrence，约 1901—1981）、雷马·贝克（Rema Becke，生卒不详）、詹姆斯·穆尔·阿尔德（James Muir Auld, 1879—1942）、阿德里安·费特（Adrian Feint）、约翰·帕斯莫（John Passmore, 1904—1984）、阿尔伯特·柯林斯（Albert Collins，生卒不详）和阿列克·萨斯（Alek Sass, 1877—1922）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "其他为史密斯和朱利叶斯工作的艺术家还 包括 J. B. 戈德森（J.B.Godson, 1882—1957）、乔治·劳伦斯（George Lawrence，约 1901—1981）、雷马·贝克（Rema Becke，生卒不详）、詹姆斯·穆尔·阿尔德（James Muir Auld, 1879—1942）、阿德里安·费特（Adrian Feint）、约翰·帕斯莫（John Passmore, 1904—1984）、阿尔伯特·柯林斯（Albert Collins，生卒不详）和阿列克·萨斯（Alek Sass, 1877—1922）。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "工作室还有一个独立的印刷部门，其中有一些员工包括印刷员皮尔斯·格林，他负责大多数广告的排版，还有珀西·皮克尔斯，他是一位装饰边框设计专家。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "工作室还有一个独立的印刷部门，其中有一些员工包括印刷员皮尔斯·格林，他负责大多数广告的排版，还有珀西·皮克尔斯，他是一位装饰边框设计专家。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "后来还加入了一位刻字师 W.E. 罗伯茨（W.E. Roberts），他也是公认的悉尼最好的刻字师。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "后来还加入了一位刻字师 W.E. 罗伯茨（W.E. Roberts），他也是公认的悉尼最好的刻字师。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "其他为史密斯和朱利叶斯工作的艺术家还 包括 J. B. 戈德森（J.B.Godson, 1882—1957）、乔治·劳伦斯（George Lawrence，约 1901—1981）、雷马·贝克（Rema Becke，生卒不详）、詹姆斯·穆尔·阿尔德（James Muir Auld, 1879—1942）、阿德里安·费特（Adrian Feint）、约翰·帕斯莫（John Passmore, 1904—1984）、阿尔伯特·柯林斯（Albert Collins，生卒不详）和阿列克·萨斯（Alek Sass, 1877—1922）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "排版、边框与刻字分工专精，是“综合型广告服务”的技术基础。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-harry-julius-ch31",
+   "title": "哈利·朱利叶斯",
+   "description": "史密斯与朱利叶斯工作室的两位创始人之一；1924年史密斯退出后，他与艺术家柯林斯共同运营工作室直至1934年并入卡特·帕特森广告公司。他1912年制作了澳大利亚第一部动画电影，后设该国第一家制作动画广告的工作室。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "哈利·朱利叶斯（Harry Julius）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "之后哈利·朱利叶斯和艺术家阿尔伯特·柯林斯（Albert Collins）负责运营工作室事务，直到1934年工作室与卡特·帕特森广告公司（Catts Patterson Advertising Agency）合并，后者在1920年成为了澳大利亚最大和最全面的机构。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商业艺术家、工作室主理人、动画作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "之后哈利·朱利叶斯和艺术家阿尔伯特·柯林斯（Albert Collins）负责运营工作室事务，直到1934年工作室与卡特·帕特森广告公司（Catts Patterson Advertising Agency）合并，后者在1920年成为了澳大利亚最大和最全面的机构。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1912年澳大利亚第一部动画电影；此后动画广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "朱利叶斯后来开始从事动画事业，在1912年制作了澳大利亚第一部动画电影，之后他成立了澳大利亚第一家制作动画广告的工作室。"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与史密斯共同创办工作室，后与柯林斯共管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "之后哈利·朱利叶斯和艺术家阿尔伯特·柯林斯（Albert Collins）负责运营工作室事务，直到1934年工作室与卡特·帕特森广告公司（Catts Patterson Advertising Agency）合并，后者在1920年成为了澳大利亚最大和最全面的机构。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0205",
+       "quote": "之后哈利·朱利叶斯和艺术家阿尔伯特·柯林斯（Albert Collins）负责运营工作室事务，直到1934年工作室与卡特·帕特森广告公司（Catts Patterson Advertising Agency）合并，后者在1920年成为了澳大利亚最大和最全面的机构。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "动画广告在本地的起点可追溯至该工作室。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-jones-jardine-ch31",
+   "title": "琼斯与贾丁公司（Jones & Jardine）",
+   "description": "1905年成立于悉尼，是史密斯与朱利叶斯的主要竞争对手，负责人之一为插画师瓦尔特·贾丁；公司曾组建20名艺术家与学徒的团队，贾丁后赴纽约成为成功的插画师与平面设计师，1928年返悉尼开设工作室，承接东方蒸汽航运、耐力服装、国防部门与新南威尔士农业协会等客户。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "琼斯与贾丁公司（Jones & Jardine）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "在悉尼，史密斯和朱利叶斯公司的主要竞争对手是琼斯和贾丁公司（Jones & Jardine），该公司于1905年成立，负责人之一是插画师瓦尔特·贾丁（Walter Jardine）。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1905年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "在悉尼，史密斯和朱利叶斯公司的主要竞争对手是琼斯和贾丁公司（Jones & Jardine），该公司于1905年成立，负责人之一是插画师瓦尔特·贾丁（Walter Jardine）。"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "悉尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "在悉尼，史密斯和朱利叶斯公司的主要竞争对手是琼斯和贾丁公司（Jones & Jardine），该公司于1905年成立，负责人之一是插画师瓦尔特·贾丁（Walter Jardine）。"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "插画师瓦尔特·贾丁（Walter Jardine）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "在悉尼，史密斯和朱利叶斯公司的主要竞争对手是琼斯和贾丁公司（Jones & Jardine），该公司于1905年成立，负责人之一是插画师瓦尔特·贾丁（Walter Jardine）。"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "20名艺术家与学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "琼斯和贾丁公司已经建立了一个由20名艺术家和学徒 组成的员工团队，之后贾丁离开公司去往了纽约，并在此成为了一名成功的插画家和平面设计师。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "在悉尼，史密斯和朱利叶斯公司的主要竞争对手是琼斯和贾丁公司（Jones & Jardine），该公司于1905年成立，负责人之一是插画师瓦尔特·贾丁（Walter Jardine）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以线描与单色水彩见长，客户结构偏向航运与政府机构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-northfield-posters-ch31",
+   "title": "诺斯菲尔德海报的说明性与叙事性",
+   "description": "诺斯菲尔德的海报与广告牌具说明性与叙事性，采用广告修辞：为杰克鞋油与罗克西婴儿粉所作海报强调企业商标，为格兰谷茶与金羊毛内衣所作海报则以简洁叙事场景取胜，内衣海报画一家人都穿公司长内衣裤、唯母亲衣着更精致而不暴露。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "诺斯菲尔德设计的海报和广告牌是具有说明性和叙事性的，采用了广告的修辞策略，例如他在为杰克鞋油（Jacko Boot Polish）和罗克西婴儿粉（Roxy Baby Powder）设计的海报中强调了企业的商标，在为格兰谷茶（Glen Valley Tea）和金羊毛内衣（Golden Fleece Underwear）设计的海报中运用了简洁的叙事场景，在内衣海报中描绘了一家人都穿着公司的长内衣裤，只有 妈妈穿着更加精致但不暴露的服装。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "诺斯菲尔德设计的海报和广告牌是具有说明性和叙事性的，采用了广告的修辞策略，例如他在为杰克鞋油（Jacko Boot Polish）和罗克西婴儿粉（Roxy Baby Powder）设计的海报中强调了企业的商标，在为格兰谷茶（Glen Valley Tea）和金羊毛内衣（Golden Fleece Underwear）设计的海报中运用了简洁的叙事场景，在内衣海报中描绘了一家人都穿着公司的长内衣裤，只有 妈妈穿着更加精致但不暴露的服装。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "诺斯菲尔德设计的海报和广告牌是具有说明性和叙事性的，采用了广告的修辞策略，例如他在为杰克鞋油（Jacko Boot Polish）和罗克西婴儿粉（Roxy Baby Powder）设计的海报中强调了企业的商标，在为格兰谷茶（Glen Valley Tea）和金羊毛内衣（Golden Fleece Underwear）设计的海报中运用了简洁的叙事场景，在内衣海报中描绘了一家人都穿着公司的长内衣裤，只有 妈妈穿着更加精致但不暴露的服装。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "诺斯菲尔德设计的海报和广告牌是具有说明性和叙事性的，采用了广告的修辞策略，例如他在为杰克鞋油（Jacko Boot Polish）和罗克西婴儿粉（Roxy Baby Powder）设计的海报中强调了企业的商标，在为格兰谷茶（Glen Valley Tea）和金羊毛内衣（Golden Fleece Underwear）设计的海报中运用了简洁的叙事场景，在内衣海报中描绘了一家人都穿着公司的长内衣裤，只有 妈妈穿着更加精致但不暴露的服装。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "诺斯菲尔德设计的海报和广告牌是具有说明性和叙事性的，采用了广告的修辞策略，例如他在为杰克鞋油（Jacko Boot Polish）和罗克西婴儿粉（Roxy Baby Powder）设计的海报中强调了企业的商标，在为格兰谷茶（Glen Valley Tea）和金羊毛内衣（Golden Fleece Underwear）设计的海报中运用了简洁的叙事场景，在内衣海报中描绘了一家人都穿着公司的长内衣裤，只有 妈妈穿着更加精致但不暴露的服装。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "商标强调与家庭叙事两种策略并行，服务不同品类。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-australia-commercial-art-schools-ch31",
+   "title": "澳大利亚商业艺术学校与工作室的组织方式",
+   "description": "墨尔本的商业艺术教育包括诺斯菲尔德任教多年并任研究部主任的培训机构，以及1925—1935年由莱申·怀特运营的莱申·怀特商业艺术学校；据查班观察，早期工作室多由一两个全才包揽一切，而韦斯顿公司、帕顿广告服务、琼斯与贾丁，尤其史密斯与朱利叶斯，则由各有所长的多方人才协作，形成差异化的综合型广告服务。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "Training Institute），詹姆斯·诺斯菲尔德曾在那里教过几年书，并成为了研究部主任；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "Training Institute），詹姆斯·诺斯菲尔德曾在那里教过几年书，并成为了研究部主任；"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "以及同样位于墨尔本的莱申·怀特商业艺术学校（Leyshon White Commercial Art School），1925—1935年间由商业艺术家兼画家莱申·怀特（Leyshon White, 1894—1962）运营。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "以及同样位于墨尔本的莱申·怀特商业艺术学校（Leyshon White Commercial Art School），1925—1935年间由商业艺术家兼画家莱申·怀特（Leyshon White, 1894—1962）运营。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "正如吉奥·查班（Geo Caban）指出的那样，澳大利亚早期的广告工作室中，像詹姆斯·诺斯菲尔德这样的工作室通常由一两个全才包揽一切事务，但其他一些工作室例如韦斯顿公司、帕顿广告服务、琼斯和贾丁，特别是史密斯和朱利叶斯工作室则通常由多方面的人才组成，他们各有所长，各尽其才，并一起努力，塑造一个差异化、更为现代化的综合型广告服务公司。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "正如吉奥·查班（Geo Caban）指出的那样，澳大利亚早期的广告工作室中，像詹姆斯·诺斯菲尔德这样的工作室通常由一两个全才包揽一切事务，但其他一些工作室例如韦斯顿公司、帕顿广告服务、琼斯和贾丁，特别是史密斯和朱利叶斯工作室则通常由多方面的人才组成，他们各有所长，各尽其才，并一起努力，塑造一个差异化、更为现代化的综合型广告服务公司。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "Training Institute），詹姆斯·诺斯菲尔德曾在那里教过几年书，并成为了研究部主任；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“全才作坊”向“分工公司”的转变，是行业专业化的标志。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-australia-aboriginal-trademark-ch31",
+   "title": "以原住民形象作商标及其沿用",
+   "description": "某商标由装饰飞镖与手执飞镖准备投掷的原住民形象构成；到1940年代商标虽已精简，但以“土著”（The Abo）指称原住民的描述始终未改。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "到了20世纪40年代，这个商标变得更精简了，但是代表原住民的“土著”（The Abo）描述，依然没有变化。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "到了20世纪40年代，这个商标变得更精简了，但是代表原住民的“土著”（The Abo）描述，依然没有变化。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "到了20世纪40年代，这个商标变得更精简了，但是代表原住民的“土著”（The Abo）描述，依然没有变化。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "到了20世纪40年代，这个商标变得更精简了，但是代表原住民的“土著”（The Abo）描述，依然没有变化。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "到了20世纪40年代，这个商标变得更精简了，但是代表原住民的“土著”（The Abo）描述，依然没有变化。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "图形可简化，指称的种族化用语却被固化下来。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-victoria-railways-tourism-ch31",
+   "title": "克拉普与维多利亚铁路的旅游宣传",
+   "description": "1920年克拉普任维多利亚铁路委员会主席，掌管包括广告在内的运营；可能受皮克推介伦敦地铁广告的启发，他发起把维多利亚打造成旅游胜地的运动，委托诺斯菲尔德、赛尔海姆与特洛姆普等商业艺术家制作海报；特洛姆普1923年入吉尔斯与理查兹公司，后自设工作室专攻广告与海报。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1920年，哈罗德·克拉普（Harold Clapp）被任命为维多利亚铁路委员会的主席，并参与了铁路运营的各个方面，包括其广告。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "1920年，哈罗德·克拉普（Harold Clapp）被任命为维多利亚铁路委员会的主席，并参与了铁路运营的各个方面，包括其广告。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "可能是受到弗兰克·皮克（Frank Pick）推介宣传伦敦地铁的广告项目启发，克拉普发起了一场将维多利亚打造成旅游胜地的运动。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "可能是受到弗兰克·皮克（Frank Pick）推介宣传伦敦地铁的广告项目启发，克拉普发起了一场将维多利亚打造成旅游胜地的运动。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "海报制作委托了一些著名的商业艺术家：詹姆斯·诺斯菲尔德（James Northfield）、格特·赛尔海姆（Gert Sellheim, 1901—1970）和珀西·特洛姆普（Percy Trompf, 1902—1964）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "海报制作委托了一些著名的商业艺术家：詹姆斯·诺斯菲尔德（James Northfield）、格特·赛尔海姆（Gert Sellheim, 1901—1970）和珀西·特洛姆普（Percy Trompf, 1902—1964）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "1920年，哈罗德·克拉普（Harold Clapp）被任命为维多利亚铁路委员会的主席，并参与了铁路运营的各个方面，包括其广告。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "铁路既是广告主，也是国家旅游形象的经营者。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-victoria-posters-style-ch31",
+   "title": "维多利亚铁路海报的风格坐标",
+   "description": "诺斯菲尔德与特洛姆普为维多利亚铁路所作海报比皮克为伦敦地铁所作更保守，反而更接近普维斯等人在英国为铁路系统形成的旅行海报风格；二人均描绘享受国家公园美景的络绎游客与壮丽自然，如水牛山国家公园与格兰扁山脉。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "诺斯菲尔德和特洛姆普为维多利亚铁路设计的海报比弗兰克·皮克为伦敦地铁设计的海报更加保守。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "诺斯菲尔德和特洛姆普为维多利亚铁路设计的海报比弗兰克·皮克为伦敦地铁设计的海报更加保守。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "诺斯菲尔德和特洛姆普均描绘了享受着维多利亚国家公园美景，络绎不绝的游客，以及一些壮丽的自然风景，例如水牛山国家公园（Mt. Buffalo National Park）和格兰扁山脉（Grampian Mountains）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "诺斯菲尔德和特洛姆普均描绘了享受着维多利亚国家公园美景，络绎不绝的游客，以及一些壮丽的自然风景，例如水牛山国家公园（Mt. Buffalo National Park）和格兰扁山脉（Grampian Mountains）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "诺斯菲尔德和特洛姆普为维多利亚铁路设计的海报比弗兰克·皮克为伦敦地铁设计的海报更加保守。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同属“铁路旅游海报”类型，却选择了更写实的风景路线。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-anta-posters-ch31",
+   "title": "ANTA 海报与特洛姆普的内陆想象",
+   "description": "为 ANTA 制作海报的仍是诺斯菲尔德、特洛姆普与赛尔海姆三人，风格与技术与其铁路海报高度相似；特洛姆普虽偏爱自然，却善画富裕游客，其笔下游客不仅游览壮景，也深入内陆，遭遇粗犷牧羊人与被描绘成外来原始人的土著；其经典之作中有一幅以鲜明色彩与细致笔法描绘大堡礁海洋生活。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "为 ANTA 制作海报的艺术家包括曾为维多利亚铁路设计海报的三位艺术家——詹姆斯·诺斯菲尔德、珀西·特洛姆普和格特·赛尔海姆。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "为 ANTA 制作海报的艺术家包括曾为维多利亚铁路设计海报的三位艺术家——詹姆斯·诺斯菲尔德、珀西·特洛姆普和格特·赛尔海姆。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在这幅海报中，特洛姆普用生动的色彩和细致的绘画风格描绘了大堡礁丰富的海洋生活。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "在这幅海报中，特洛姆普用生动的色彩和细致的绘画风格描绘了大堡礁丰富的海洋生活。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "为 ANTA 制作海报的艺术家包括曾为维多利亚铁路设计海报的三位艺术家——詹姆斯·诺斯菲尔德、珀西·特洛姆普和格特·赛尔海姆。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "旅游图像把原住民置于“原始景观”的位置。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-sellheim-photomontage-ch31",
+   "title": "赛尔海姆：摄影进入澳大利亚海报",
+   "description": "赛尔海姆可能是首位、至少是第一批在海报中运用摄影照片的澳大利亚设计师，可见于其为维多利亚铁路与 ANTA 所作海报；此举很可能早于安南——后者到1930年代末才把照片用于 ANTA 海报与杂志封面。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "赛尔海姆可能是首位，或者至少是第一批在海报中运用摄影照片的澳大利亚设计师之一。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "赛尔海姆可能是首位，或者至少是第一批在海报中运用摄影照片的澳大利亚设计师之一。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "他在设计中运用摄影图像很可能在道格拉斯·安南（Douglas Annand, 1903—1976）之前，后者则是在 20 世纪 30 年代才开始将此技术运用在杂志封面和海报中的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "他在设计中运用摄影图像很可能在道格拉斯·安南（Douglas Annand, 1903—1976）之前，后者则是在 20 世纪 30 年代才开始将此技术运用在杂志封面和海报中的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "赛尔海姆可能是首位，或者至少是第一批在海报中运用摄影照片的澳大利亚设计师之一。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "技术先后顺序可据本章叙述明确排出：赛尔海姆先，安南后。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-anta-artists-ch31",
+   "title": "为 ANTA 与东方航线工作的艺术家群",
+   "description": "除前述三人，为 ANTA 设计海报的还有柯蒂斯、古德希尔、弗雷德·格雷、约翰·特雷弗·格雷、凯利、梅雷、鲁塞尔、斯卡特与英国海报设计师普维斯；安南则与贝克、贾丁等一同为东方航线邮轮设计风格新颖的海报。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国设计师直接参与，说明帝国范围内的图像流通。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-walkabout-holmes-ch31",
+   "title": "《徒步旅行》、福尔摩斯与“吉米”照片",
+   "description": "福尔摩斯三十年间是 ANTA 刊物的核心人物，常与摄影师深入内陆收集图片与故事；作为白澳政策支持者，他对原住民有偏见，在《徒步旅行》中视之为异族原始人。其表现之一是邓斯坦拍摄的“吉米”（Gwoja Tjungurrayi）——一位仅腰间裹缠腰布、几近赤裸的年长土著男性，被当作澳大利亚土著人群的原型实例。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "著男性，他被摄影师当作了澳大利亚土著人群的原型实例。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0236",
+       "quote": "著男性，他被摄影师当作了澳大利亚土著人群的原型实例。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0231",
+       "quote": "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "民族志式照片被用于旅游宣传，同时固化种族偏见。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-norman-lindsay-ch31",
+   "title": "诺曼·林赛",
+   "description": "《公报》的漫画家与插画师，兼画家、蚀刻师与书籍插图师，被视为澳大利亚最杰出的艺术家之一；出身艺术家庭，兄莱昂内尔、妹鲁比（笔名鲁比·林德）皆能画，三人与布莱迈尔·扬1899年创办的墨尔本海报公司有交集，鲁比的海报以单色与缥缈女性形象著称。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "诺曼·林赛（Norman Lindsay）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "漫画家、插画师、画家、蚀刻师、书籍插图师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《孤独之手》上的插图与考拉“比利·蓝戈姆”系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "与兄莱昂内尔、妹鲁比同为布莱迈尔·扬海报公司的短暂合作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "诺曼和莱昂内尔都曾是布莱迈尔·扬于1899年创办于墨尔本的海报公司的短暂合作者，而莱昂内尔和鲁比则都曾为《公报》绘画。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0240",
+       "quote": "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "家族式艺术网络支撑了《公报》系统的图像生产。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "pub-lone-hand-ch31",
+   "title": "《孤独之手》（The Lone Hand）",
+   "description": "视觉上比1920年代以前任何澳大利亚刊物都精细：多位艺术家绘封面，内页以小图片、生动字体、新颖文字排版与照片提升文章、故事与诗歌的吸引力；插画者包括林赛兄妹、兰伯特、索特、马洪与雷斯，多曾为《公报》工作；其特色是诺曼·林赛所绘考拉“比利·蓝戈姆”连环漫画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《孤独之手》（The Lone Hand）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与政治月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起止年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "林赛兄妹、兰伯特、索特、马洪、雷斯等插图；考拉“比利·蓝戈姆”连环漫画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "《孤独之手》有一个与众不同的特点，那就是诺曼·林赛绘制的许多考拉熊“比利·蓝戈姆”（Billy Bluegum），其中一些是以连环漫画的形式出现的。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "文章、故事、诗歌，配小图片、生动字体与照片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "不少艺术家为之绘制了封面，内部的排版试图通过使用小图片、生动的字体、新颖的文字排版和照片来提高文章、故事和诗歌的吸引力。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "版式实验使它在同期刊物中最“现代”。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "pub-sydney-mail-ch31",
+   "title": "《悉尼邮报》（Sydney Mail）",
+   "description": "1860年创办，报纸版式长期枯燥，直至1912年彻底改革版式并全面修订内容；最重要变化是确立每周一次的彩色封面，原以乡村生活、运动与男性活动为题的封面被吉布斯的桉树坚果宝宝、弗莱伊的儿童画与史密斯的优雅女性画像取代，一战期间布朗创作大量宣传性士兵封面。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《悉尼邮报》（Sydney Mail）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年 进行了一次彻底的平面设计改革，并对内容进行了全面修订。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "画报型周报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "最重要的改变是确定了每周出版一次新的彩色封面。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1860年创办；1912年改版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年 进行了一次彻底的平面设计改革，并对内容进行了全面修订。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "梅·吉布斯的桉树坚果宝宝、弗莱伊的儿童、史密斯的女性画像、布朗的战时士兵封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "以往的杂志封面总在人们的意料之中，通常是对乡村生活、运动和一些男性化活动的描绘，如今被梅·吉布斯独特的桉树坚果宝宝封面设计打破了；"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "一战期间大量刊登宣传性封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "在第一次世界大战期间，艺术家G.H.布朗（G.H.Brown，生卒不详）还创作了大量宣传性的封面，展示了以各种戏剧化姿势出现的澳大利亚士兵。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0243",
+       "quote": "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年 进行了一次彻底的平面设计改革，并对内容进行了全面修订。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "彩色封面把报纸从信息载体变为每周可收集的图像。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-smiths-weekly-artists-ch31",
+   "title": "《史密斯周报》的艺术家与女性画师",
+   "description": "为其作画的包括专画士兵的唐恩、擅画马与赛马场的瑞典侨民强森、画运动漫画的米勒、讽刺画家菲内、擅插科打诨的哈利特，以及创造“维吉尔女孩”的蕾莉；与《公报》一样，该刊亦有重要的女性艺术家霍斯曼与莫里森，二人20年代末均就学于悉尼技术学院，前者以线描搞笑漫画见长，后者以淡彩画性感女性。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "其他为《史密斯周报》进行绘画创作的艺 术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "其他为《史密斯周报》进行绘画创作的艺 术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0247",
+       "quote": "其他为《史密斯周报》进行绘画创作的艺 术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "女性画师以“搞笑”与“性感”两类题材进入商业插图。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-aussie-magazines-ch31",
+   "title": "《喜剧澳大利亚人》与《澳洲人》",
+   "description": "早于或同期的刊物包括1911—1913年短暂发行的周刊《喜剧澳大利亚人》，《澳洲人》（1918—1919）初为面向澳大利亚士兵的漫画杂志，1920年为迎合更复杂的男女读者改版为《每月笑料》，1920—1932年间聚集了该国最优秀的作家与漫画家。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "其他早于《史密斯周报》，或与其同时期的出版物包括1911年至1913年间曾短暂发行的周刊幽默杂志《喜剧澳大利亚人》（Comic Australian）；",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "其他早于《史密斯周报》，或与其同时期的出版物包括1911年至1913年间曾短暂发行的周刊幽默杂志《喜剧澳大利亚人》（Comic Australian）；"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "《澳洲人》（Aussie）（1918—1919），该杂志最初是一本专为澳大利亚士兵提供的漫画杂志，1920年为了迎合更为复杂的男性和女性读者而转变为《每月笑料》（Cheerful Monthly），在1920年至1932年该杂志出版期间，一些澳大利亚最优秀的作家和漫画家都曾为其撰稿。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "《澳洲人》（Aussie）（1918—1919），该杂志最初是一本专为澳大利亚士兵提供的漫画杂志，1920年为了迎合更为复杂的男性和女性读者而转变为《每月笑料》（Cheerful Monthly），在1920年至1932年该杂志出版期间，一些澳大利亚最优秀的作家和漫画家都曾为其撰稿。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "其他早于《史密斯周报》，或与其同时期的出版物包括1911年至1913年间曾短暂发行的周刊幽默杂志《喜剧澳大利亚人》（Comic Australian）；"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "士兵读者群是幽默刊物的起点，战后转向大众市场。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "pub-australian-womans-mirror-ch31",
+   "title": "《The Australian Woman's Mirror》",
+   "description": "面向女性读者的画报（本章块首截断，仅存刊名后半），内容含家政学、食谱、园艺、制衣建议与美容技巧，亦有小说与诗歌；版式以文字为主，文章与标题配小插图，长期采用固定报头加刊名的封面结构，左为程式化的现代女性形象（有时取自法国时尚插图），右为介绍内容的文字，30年代后期改用现代发型或帽饰的女性彩色照片。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Australian Woman's Mirror（块首截断，仅存刊名后半）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "Australian Woman's Mirror）。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "女性画报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "它的特色内容包括家政学、食谱、园艺和制作衣服的建议以及美容方面的技巧。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "本章未记起止年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "很长一段时间里，封面上都有一个报头，其下印着杂志的名字。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "家政学、食谱、园艺、制衣建议、美容技巧，以及小说与诗歌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "其中也会有小说和诗歌。"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "封面左侧程式化现代女性形象，右侧内容提要；30年代后期改为女性彩色摄影",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "封面左边总是一个风格固定的现代化女性形象，有时来自法国的时尚插图，右边是一些介绍杂志内容的文字。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "Australian Woman's Mirror）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "封面结构的稳定与后期摄影化，映出女性刊物视觉惯例的更替。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "pub-home-magazine-ch31",
+   "title": "《家》（The Home）",
+   "description": "悉尼·乌尔·史密斯1920年创办、以女性为受众的杂志，随后四年又创办《澳大利亚艺术》，后者在印刷质量与艺术上树立极高标准；《家》部分模仿《时尚》与《时尚芭莎》，以室内装饰、时尚、建筑、艺术文章及诗歌宣扬现代生活方式，其不加掩饰的现代主义更为国际化，读者主要是地位较高的中产家庭主妇。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《家》（The Home）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "悉尼·乌尔·史密斯在1920年创办的《家》，是一本非常特别的，以女性为受众的杂志。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "女性生活方式杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "悉尼·乌尔·史密斯在1920年创办的《家》，是一本非常特别的，以女性为受众的杂志。"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1920年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "悉尼·乌尔·史密斯在1920年创办的《家》，是一本非常特别的，以女性为受众的杂志。"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "悉尼·乌尔·史密斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "随后的4年里，史密斯启动了《澳大利亚艺术》。"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "地位较高的中产家庭主妇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "相比于其他的澳大利亚杂志，它不加掩饰的现代主义更加国际化，并且利用国外建筑、设计和艺术上的最新发展趋势，成功地吸引到了自己的读者——主要是地位较高的中产阶 级家庭主妇。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "室内装饰、时尚、建筑、艺术文章，以及诗歌与文学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "《家》在一定程度上模仿了《时尚》（Vogue）和《时尚芭莎》，它用与室内装饰、时尚、建筑、艺术的相关文章，以及诗歌和文学艺术宣扬了一种现代化的生活方式。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "悉尼·乌尔·史密斯在1920年创办的《家》，是一本非常特别的，以女性为受众的杂志。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "封面长期借用法国时尚插画的爵士时代技法，而非传统插图。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-home-photography-ch31",
+   "title": "1930年代《家》的摄影化",
+   "description": "1930年代《家》的封面与内页照片渐多：艺术家常与画报摄影师卡斯奈合作制作实验性女性时尚肖像，借助古怪小道具、特殊角度与特别照明；杜培的超现实主义摄影有时也成卖点。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "20世纪30年代期间，越来越多的照片开始出现在《家》的封面及内页上。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "20世纪30年代期间，越来越多的照片开始出现在《家》的封面及内页上。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "马克斯·杜培（Max Dupain）的超现实 主义摄影照片，有时也成为了《家》的卖点。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "马克斯·杜培（Max Dupain）的超现实 主义摄影照片，有时也成为了《家》的卖点。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "20世纪30年代期间，越来越多的照片开始出现在《家》的封面及内页上。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "实验摄影进入商业刊物，靠的是艺术家与摄影师的合作。",
+   "questions": "",
+   "batch": "batch-g03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-man-magazine-ch31",
+   "title": "《男人》与《时尚先生》的翻版关系",
+   "description": "1936年创刊的男性杂志《男人》几乎是《时尚先生》的翻版，连小苏丹与吉祥物“爱斯基”形象也照搬；区别在于《时尚先生》编辑金格里奇寻求并出版高质量小说，而《男人》作者薪资低、故事经不起推敲。儿童刊物则须与大量英国少男少女杂志竞争，本土有《朋友》《彗星》《十字路口》，封面皆以动作性视觉主题取胜。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "《男人》（Man）是一本针对男性的杂志，1936年开始出版，几乎是美国杂志《时尚先生》（Esquire）的翻版，甚至照搬了其标志性形象，由辛西姆·坎贝尔（E. Simms Campbell）创作的小苏丹和他的吉祥物爱斯基（Esky），一个小老头，这个图形也成为了《时尚先生》的商标。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "《男人》（Man）是一本针对男性的杂志，1936年开始出版，几乎是美国杂志《时尚先生》（Esquire）的翻版，甚至照搬了其标志性形象，由辛西姆·坎贝尔（E. Simms Campbell）创作的小苏丹和他的吉祥物爱斯基（Esky），一个小老头，这个图形也成为了《时尚先生》的商标。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "澳大利亚的出版物包括《朋友》（Pals）、《彗星》（The Comet）和《十字路口》（Crossroads），其封面都是以动作为主的视觉主题。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "澳大利亚的出版物包括《朋友》（Pals）、《彗星》（The Comet）和《十字路口》（Crossroads），其封面都是以动作为主的视觉主题。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "《男人》（Man）是一本针对男性的杂志，1936年开始出版，几乎是美国杂志《时尚先生》（Esquire）的翻版，甚至照搬了其标志性形象，由辛西姆·坎贝尔（E. Simms Campbell）创作的小苏丹和他的吉祥物爱斯基（Esky），一个小老头，这个图形也成为了《时尚先生》的商标。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "形式可复制，编辑投入与稿酬水准却无法复制。",
+   "questions": "",
+   "batch": "batch-g03"
+  }
+ ]
+}

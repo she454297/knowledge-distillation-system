@@ -1,0 +1,1427 @@
+{
+ "doc_id": "2026-design-history-ch26-scandinavia",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-taito-oy-ch26",
+   "title": "塔伊托·奥伊公司（Taito Oy）",
+   "description": "金属产品领导品牌，由许多工匠、艺术家、工厂主成立于 1918 年；产品从教会用银器到国会大厦大铜门；30 年代初主营照明灯具。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "塔伊托·奥伊（Taito Oy）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "金属产品的领导品牌塔伊托·奥伊是一家由许多工匠、艺术家、工厂主成立于1918年的制造商"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1918 年由许多工匠、艺术家、工厂主成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "金属产品的领导品牌塔伊托·奥伊是一家由许多工匠、艺术家、工厂主成立于1918年的制造商"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "金属制品范围广泛：圣保罗教堂的教会用银器到国会大厦的大铜门；20 世纪 30 年代初期主要经营照明灯具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "公司涉猎生产的金属制品范围广泛，从圣保罗教堂的教会用银器到国会大厦的大铜门"
+      },
+      {
+       "block": "S0116",
+       "quote": "20世纪30年代初期Taito主要经营照明灯具"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "总设计师和灵魂人物：艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）；甘尼尔·尼曼（Gunnel Nyman, 1909—1948）承担部分设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术"
+      },
+      {
+       "block": "S0116",
+       "quote": "另外一些设计工作由甘尼尔·尼曼（Gunnel Nyman, 1909—1948）承担"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其地点",
+     "state": "not_found",
+     "scope": "地点未见于本章",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "金属产品的领导品牌塔伊托·奥伊是一家由许多工匠、艺术家、工厂主成立于1918年的制造商"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰金属制品工业化的领导品牌。",
+   "questions": "本章未记其地点。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-paavo-tynell-ch26",
+   "title": "帕沃·泰内尔（Paavo Tynell）",
+   "description": "艺术家和金属匠（1890—1973），塔伊托·奥伊总设计师与灵魂人物；在中心学校教授金属艺术并为公司招募设计师；参与很多灯具设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paavo Tynell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家和金属匠；塔伊托·奥伊总设计师和灵魂人物；中心学校金属艺术教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "曾在工业艺术中心学校教授金属艺术，在那里为塔伊托·奥伊招募了设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术，在那里他为塔伊托·奥伊招募了设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "主持塔伊托·奥伊金属制品（教会用银器到大铜门）；二战后参与很多灯具设计工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "公司涉猎生产的金属制品范围广泛，从圣保罗教堂的教会用银器到国会大厦的大铜门"
+      },
+      {
+       "block": "S0116",
+       "quote": "二战后这些灯具成为其独家产品，并且泰内尔参与了很多设计工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是芬兰金属与照明设计的核心组织者。",
+   "questions": "本章未记其训练经历。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-gunnel-nyman-ch26",
+   "title": "甘尼尔·尼曼（Gunnel Nyman）",
+   "description": "中心学校出身的 designers（1909—1948），30 年代早期为塔伊托公司工作；亦为波曼公司设计家具、为德利玛基与卡尔胡拉设计玻璃制品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gunnel Nyman",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "另外一些设计工作由甘尼尔·尼曼（Gunnel Nyman, 1909—1948）承担"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1909—1948",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "另外一些设计工作由甘尼尔·尼曼（Gunnel Nyman, 1909—1948）承担"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金属与玻璃设计师；家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "另外一些设计工作由甘尼尔·尼曼（Gunnel Nyman, 1909—1948）承担"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在工业艺术中心学校就读",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "他曾在工业艺术中心学校就读"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塔托公司（Taitoin，30 年代早期）；波曼公司（Boman）；德利玛基公司和卡尔胡拉公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "后于30年代早期为塔托公司（Taitoin）工作"
+      },
+      {
+       "block": "S0116",
+       "quote": "她也为波曼公司（Boman）设计家具，为德利玛基公司和卡尔胡拉公司设计玻璃制品"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为塔伊托承担设计工作；为波曼公司设计家具；为德利玛基公司和卡尔胡拉公司设计玻璃制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "另外一些设计工作由甘尼尔·尼曼（Gunnel Nyman, 1909—1948）承担"
+      },
+      {
+       "block": "S0116",
+       "quote": "她也为波曼公司（Boman）设计家具，为德利玛基公司和卡尔胡拉公司设计玻璃制品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练起止年份（原文代词「他/她」混用，照录）",
+     "state": "not_found",
+     "scope": "训练年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "他曾在工业艺术中心学校就读"
+      },
+      {
+       "block": "S0116",
+       "quote": "她也为波曼公司（Boman）设计家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是本章跨金属、家具、玻璃的多面设计师。",
+   "questions": "本章原文对其代词「他/她」混用，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-finland-furniture-context-ch26",
+   "title": "芬兰家具行业的森林资源与双轨背景",
+   "description": "大片森林使家具生产成为主要行业；脱离俄国前历史主义为主，萨里勒等探索民间传统；战时家具设计师分建筑师与中心学校两类背景。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "因芬兰拥有大片的森林，故家具生产成为其主要的行业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "因芬兰拥有大片的森林，故家具生产成为其主要的行业"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "脱离俄国之前，历史主义风格为主要形式，但是埃列尔·萨里勒（Eliel Saarinen）和其他设计师为发展额外资源开始探索芬兰民间传统设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "脱离俄国之前，历史主义风格为主要形式，但是埃列尔·萨里勒（Eliel Saarinen）和其他设计师为发展额外资源开始探索芬兰民间传统设计"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "在战争年代，家具设计师分为两种背景：一类人是建筑师，另一类人从工业艺术中心学校接受系列项目培训（项目原名「家具构成」，后改「家具工艺」，最后改「家具艺术」）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "在战争年代，家具设计师分为两种背景。一类人是建筑师，另一类人从工业艺术中心学校接受一系列项目的培训，这些项目原来被命名为“家具构成”，后改为“家具工艺”，最后又改为“家具艺术”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各项目课程细节",
+     "state": "not_found",
+     "scope": "课程细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "这些项目原来被命名为“家具构成”，后改为“家具工艺”，最后又改为“家具艺术”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它解释芬兰家具「建筑师 × 中心学校」双轨人才结构。",
+   "questions": "本章未记课程细节。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "retailer",
+   "role": "subject",
+   "id": "institution-stockmann-ch26",
+   "title": "斯多克曼百货公司（Stockmann）",
+   "description": "赫尔辛基主要购物商场；1919 年收购凯拉瓦（Kerava）家具工厂并建立自己的设计工作室；设计室以斯德哥尔摩 NK 设计室为模型。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "斯多克曼百货公司（Stockmann）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "他多年来与赫尔辛基的主要购物商场斯多克曼百货公司（Stockmann）联系紧密"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "于 1919 年收购了凯拉瓦（Kerava）家具工厂，并建立了自己的设计工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "斯多克曼百货公司 于 1919 年收购了凯拉瓦（Kerava）家具工厂，并建立了自己的设计工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "家具（凯拉瓦工厂生产）；室内用品：为赫尔辛基咖啡馆尼森（Nissen）、芬兰国家博物馆、芬兰保险公司以及赫尔辛基酒店托尼（Torni）提供室内用品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "所有的内部家具均在凯拉瓦工厂生产"
+      },
+      {
+       "block": "S0118",
+       "quote": "斯多克曼百货公司设计室还为赫尔辛基咖啡馆尼森（Nissen）、芬兰国家博物馆、芬兰保险公司以及赫尔辛基酒店托尼（Torni）提供室内用品"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "沃纳·韦斯特（Werner West）1924 年起任设计室主任；建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）设计新大楼；利萨·约翰森-佩普（Lisa Johansson-Pape）1937 年加入设计室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "韦斯特于 1924 年开始担任设计室主任"
+      },
+      {
+       "block": "S0117",
+       "quote": "这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手"
+      },
+      {
+       "block": "S0118",
+       "quote": "在她1937年加入设计室前就开始为公司设计家具"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "赫尔辛基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "他多年来与赫尔辛基的主要购物商场斯多克曼百货公司（Stockmann）联系紧密"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份",
+     "state": "not_found",
+     "scope": "创立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "斯多克曼百货公司 于 1919 年收购了凯拉瓦（Kerava）家具工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰「百货公司自营设计室」模式的代表。",
+   "questions": "本章原文「斯多克曼百货公司 于」含空格，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-werner-west-ch26",
+   "title": "沃纳·韦斯特（Werner West）",
+   "description": "中心学校重要人物（1890—1959），芬兰第一批强调设计要为批量化生产服务的设计师之一；1924 年起任斯多克曼设计室主任。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Werner West",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1959",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "中心学校教师；斯多克曼设计室主任",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959），他是芬兰第一批强调设计要为批量化生产服务的设计师之一"
+      },
+      {
+       "block": "S0117",
+       "quote": "韦斯特于 1924 年开始担任设计室主任"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "芬兰第一批强调设计要为批量化生产服务的设计师之一；1929 至 1930 年间主持斯多克曼百货公司新大楼内部设计；自己的家具都很简陋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "他是芬兰第一批强调设计要为批量化生产服务的设计师之一"
+      },
+      {
+       "block": "S0117",
+       "quote": "并在 1929 至 1930 年间主持斯多克曼百货公司新大楼的内部设计工作"
+      },
+      {
+       "block": "S0118",
+       "quote": "韦斯特自己的家具都很简陋"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "他虽然不是一位严格的功能主义者但是一位早期的现实主义者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "他虽然不是一位严格的功能主义者但是一位早期的现实主义者"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "好几个韦斯特在工业艺术中心学校的学生后来都成为斯多克曼百货公司设计室优秀的设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "好几个韦斯特在工业艺术中心学校的学生后来都成为斯多克曼百货公司设计室优秀的设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是芬兰家具批量化设计路线的先行者。",
+   "questions": "本章未记其训练经历。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-west-birch-chair-ch26",
+   "title": "韦斯特桦木框架柳条椅",
+   "description": "凯拉瓦工厂生产的椅子，表现韦斯特风格：简单的桦木框架，座椅使用紧密编织的柳条。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "（韦斯特风格的）椅子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "沃纳·韦斯特（Werner West, 1890—1959）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格，它采用简单的桦木框架，座椅使用紧密编织的柳条"
+      },
+      {
+       "block": "S0117",
+       "quote": "另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959）"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "凯拉瓦（Kerava）家具工厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "简单的桦木框架；座椅使用紧密编织的柳条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "它采用简单的桦木框架，座椅使用紧密编织的柳条"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "表现韦斯特简陋而现实主义的风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "韦斯特自己的家具都很简陋，他虽然不是一位严格的功能主义者但是一位早期的现实主义者"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "在凯拉瓦工厂生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计年份与价格",
+     "state": "not_found",
+     "scope": "年份价格未见于本章",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是韦斯特批量化现实主义家具的图例。",
+   "questions": "本章未给其正式命名。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-sigurd-frosterus-ch26",
+   "title": "西格德·弗罗斯特（Sigurd Frosterus）",
+   "description": "建筑师（1876—1956），斯多克曼百货公司新大楼设计者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sigurd Frosterus",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "设计斯多克曼百货公司新大楼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "并在 1929 至 1930 年间主持斯多克曼百货公司新大楼的内部设计工作，这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其其他作品",
+     "state": "not_found",
+     "scope": "其他作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是本章斯多克曼新大楼的建筑师。",
+   "questions": "本章未记其其他作品。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-lisa-johansson-pape-ch26",
+   "title": "利萨·约翰森-佩普（Lisa Johansson-Pape）",
+   "description": "韦斯特学生（1907—1989）；30 年代早期在 1937 年加入设计室前已为公司设计家具；留任至 1949 年从事家具、纺织、室内和照明；后为独立设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lisa Johansson-Pape",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "利萨·约翰森-佩普（Lisa Johansson-Pape, 1907—1989）在20世纪30年代早期，在她1937年加入设计室前就开始为公司设计家具"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1989",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "利萨·约翰森-佩普（Lisa Johansson-Pape, 1907—1989）在20世纪30年代早期"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具、纺织、室内设计和照明设计师；斯多克曼设计室设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "从事家具、纺织、室内设计和照明工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "斯多克曼百货公司设计室（1937—1949）；后为独立设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "在她1937年加入设计室前就开始为公司设计家具。她保留职位到1949年"
+      },
+      {
+       "block": "S0118",
+       "quote": "随后她继续为斯多克曼百货公司担任独立设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为公司设计家具；从事家具、纺织、室内设计和照明工作；继续为斯多克曼担任独立设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "在她1937年加入设计室前就开始为公司设计家具"
+      },
+      {
+       "block": "S0118",
+       "quote": "从事家具、纺织、室内设计和照明工作"
+      },
+      {
+       "block": "S0118",
+       "quote": "随后她继续为斯多克曼百货公司担任独立设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "利萨·约翰森-佩普（Lisa Johansson-Pape, 1907—1989）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她是斯多克曼设计室的核心女性设计师。",
+   "questions": "本章未记其训练经历。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-runar-engblom-ch26",
+   "title": "儒纳尔·恩格博姆（Runar Engblom）",
+   "description": "韦斯特学生（1908—1965）；二战后返回中心工业艺术学校，成为家具设计上有影响力的老师；同时为阿斯克家具公司担任自由设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Runar Engblom",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "儒纳尔·恩格博姆（Runar Engblom, 1908—1965）在第二次世界大战后返回中心工业艺术学校"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—1965",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "儒纳尔·恩格博姆（Runar Engblom, 1908—1965）在第二次世界大战后返回中心工业艺术学校"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计教师；自由设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "并成为在为家具设计上有影响力的老师"
+      },
+      {
+       "block": "S0119",
+       "quote": "恩格博姆担任自 由设计师"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "第二次世界大战后返回中心工业艺术学校，成为家具设计上有影响力的老师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "在第二次世界大战后返回中心工业艺术学校，并成为在为家具设计上有影响力的老师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "任中心工业艺术学校家具设计教师；为阿斯克家具公司担任自由设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "并成为在为家具设计上有影响力的老师"
+      },
+      {
+       "block": "S0119",
+       "quote": "同时为阿斯克家具公司（Asko）工作。恩格博姆担任自 由设计师"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "中心工业艺术学校；阿斯克家具公司（Asko，自由设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "在第二次世界大战后返回中心工业艺术学校"
+      },
+      {
+       "block": "S0119",
+       "quote": "同时为阿斯克家具公司（Asko）工作。恩格博姆担任自 由设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "儒纳尔·恩格博姆（Runar Engblom, 1908—1965）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是战后芬兰家具设计教育的传承者。",
+   "questions": "本章原文「自 由设计师」含空格，照录。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-maija-heikinheimo-ch26",
+   "title": "玛雅·海金海默（Maija Heikinheimo）",
+   "description": "韦斯特学生（1908—1963）；阿斯克家具公司第一位永久雇员；1932 到 1935 年加盟艺术公司（Arte）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Maija Heikinheimo",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；阿斯克第一位永久雇员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "海金海默成为该公司第一位永久雇员"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "阿斯克家具公司（Asko，第一位永久雇员）；艺术公司（Arte，1932—1935）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "海金海默成为该公司第一位永久雇员"
+      },
+      {
+       "block": "S0119",
+       "quote": "海金海默从1932年到1935年加盟艺术公司（Arte）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "成为阿斯克第一位永久雇员；1932—1935 年加盟艺术公司（Arte）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "海金海默成为该公司第一位永久雇员"
+      },
+      {
+       "block": "S0119",
+       "quote": "海金海默从1932年到1935年加盟艺术公司（Arte）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其训练经历",
+     "state": "not_found",
+     "scope": "训练经历未见于本章",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "玛雅·海金海默（Maija Heikinheimo, 1908—1963）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她连接韦斯特学派、阿斯克与阿尔泰克。",
+   "questions": "本章未记其训练经历。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-asko-ch26",
+   "title": "阿斯克家具有限公司（Asko）",
+   "description": "芬兰第一家大规模生产家具的工厂；生产传统家具组合；海金海默与塔皮瓦拉主张引进现代功能主义生产线。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "阿斯克家具有限公司（Asko）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "阿斯克家具有限公司是芬兰第一家大规模生产家具的工厂"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "芬兰第一家大规模生产家具的工厂；生产传统的家具组合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "阿斯克家具有限公司是芬兰第一家大规模生产家具的工厂。它生产传统的家具组合"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "玛雅·海金海默（Maija Heikinheimo）第一位永久雇员；尔玛利·塔皮瓦拉（Ilmari Tapiovaara, 1914—1999）1937—1940 年任艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "海金海默成为该公司第一位永久雇员"
+      },
+      {
+       "block": "S0120",
+       "quote": "尔玛利·塔皮瓦拉（Ilmari Tapiovaara, 1914—1999）都主张引进一套现代功能主义生产线"
+      },
+      {
+       "block": "S0120",
+       "quote": "他回到芬兰从1937年到1940年担任阿斯克的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与地点",
+     "state": "not_found",
+     "scope": "创立信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "阿斯克家具有限公司是芬兰第一家大规模生产家具的工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰家具大规模生产的开端企业。",
+   "questions": "本章未记创立信息。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-ilmari-tapiovaara-ch26",
+   "title": "尔玛利·塔皮瓦拉（Ilmari Tapiovaara）",
+   "description": "中心学校毕业后工作于阿尔泰克伦敦办公室、巴黎勒·柯布西耶建筑室学徒（1914—1999）；1937—1940 年任阿斯克艺术总监。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ilmari Tapiovaara",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "尔玛利·塔皮瓦拉（Ilmari Tapiovaara, 1914—1999）都主张引进一套现代功能主义生产线"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1914—1999",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "尔玛利·塔皮瓦拉（Ilmari Tapiovaara, 1914—1999）都主张引进一套现代功能主义生产线"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；阿斯克艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他回到芬兰从1937年到1940年担任阿斯克的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "从工业艺术中心学校毕业后，工作于阿尔泰克的伦敦办公室，之后又在巴黎的勒·柯布西耶建筑室当学徒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "从工业艺术中心学校毕业后，塔皮瓦拉工作于阿尔泰克的伦敦办公室，之后又在巴黎的勒·柯布西耶建筑室当学徒"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "阿尔泰克伦敦办公室；勒·柯布西耶建筑室（学徒）；阿斯克（1937—1940 艺术总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "塔皮瓦拉工作于阿尔泰克的伦敦办公室，之后又在巴黎的勒·柯布西耶建筑室当学徒"
+      },
+      {
+       "block": "S0120",
+       "quote": "他回到芬兰从1937年到1940年担任阿斯克的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "任阿斯克艺术总监（1937—1940）；主张引进一套现代功能主义生产线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他回到芬兰从1937年到1940年担任阿斯克的艺术总监"
+      },
+      {
+       "block": "S0120",
+       "quote": "尔玛利·塔皮瓦拉（Ilmari Tapiovaara, 1914—1999）都主张引进一套现代功能主义生产线"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其代表作品",
+     "state": "not_found",
+     "scope": "代表作未见于本章",
+     "evidence": [
+      {
+       "block": "S0120",
+       "quote": "他回到芬兰从1937年到1940年担任阿斯克的艺术总监"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是芬兰家具国际化的桥梁人物。",
+   "questions": "本章未记其代表作。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-arte-ch26",
+   "title": "艺术公司（Arte）",
+   "description": "成立以生产和销售艾诺与阿尔瓦·奥托设计的家具的公司；海金海默 1932—1935 年加盟。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艺术公司（Arte）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "海金海默从1932年到1935年加盟艺术公司（Arte），该公司成立以生产和销售艾诺（Aino）和阿尔瓦·奥托（Alvar Aalto）设计的家具"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "生产和销售艾诺（Aino）和阿尔瓦·奥托（Alvar Aalto）设计的家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "该公司成立以生产和销售艾诺（Aino）和阿尔瓦·奥托（Alvar Aalto）设计的家具"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "玛雅·海金海默（Maija Heikinheimo）：1932—1935 年加盟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "海金海默从1932年到1935年加盟艺术公司（Arte）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与存续",
+     "state": "not_found",
+     "scope": "创立信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "该公司成立以生产和销售艾诺（Aino）和阿尔瓦·奥托（Alvar Aalto）设计的家具"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是阿尔托家具早期商业化公司（区别于阿尔泰克）。",
+   "questions": "本章未记其创立年份。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-pauli-blomstedt-ch26",
+   "title": "保利·布罗姆斯特德（Pauli Blomstedt）",
+   "description": "功能主义建筑师（1900—1935），钢管家具颇有名望；与迈瑞维尔合作设计带轮钢管床、简易桌椅、小嵌套桌与垫长毛绒靠背的安乐椅。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pauli Blomstedt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "功能主义建筑师保利·布罗姆斯特德（Pauli Blomstedt, 1900—1935）在设计此类家具中颇有名望"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1935",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "保利·布罗姆斯特德（Pauli Blomstedt, 1900—1935）在设计此类家具中颇有名望"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "功能主义建筑师；钢管家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "功能主义建筑师保利·布罗姆斯特德（Pauli Blomstedt, 1900—1935）在设计此类家具中颇有名望"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "与迈瑞维尔（Merivaara）合作设计：带轮子的钢管床、简易桌椅、小嵌套桌以及垫有长毛绒靠背的安乐椅（医院酒店两用）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中，他设计出多种产品，如带轮子的钢管床、简易桌椅、小嵌套桌以及垫有长毛绒靠背的安乐椅，既可在医院使用也可在酒店使用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑作品",
+     "state": "not_found",
+     "scope": "建筑作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "功能主义建筑师保利·布罗姆斯特德（Pauli Blomstedt, 1900—1935）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是芬兰钢管公共家具的代表。",
+   "questions": "本章未记其建筑作品。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-merivaara-ch26",
+   "title": "迈瑞维尔（Merivaara）",
+   "description": "领头医院家具生产商，与布罗姆斯特德合作生产钢管床、桌椅等医院酒店两用产品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "迈瑞维尔（Merivaara）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中，他设计出多种产品"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "医院家具：带轮子的钢管床、简易桌椅、小嵌套桌以及垫有长毛绒靠背的安乐椅（医院酒店两用）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "他设计出多种产品，如带轮子的钢管床、简易桌椅、小嵌套桌以及垫有长毛绒靠背的安乐椅，既可在医院使用也可在酒店使用"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "保利·布罗姆斯特德（Pauli Blomstedt）合作设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中，他设计出多种产品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与地点",
+     "state": "not_found",
+     "scope": "创立信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是芬兰医院家具的领头生产商。",
+   "questions": "本章未记创立信息。"
+  }
+ ]
+}

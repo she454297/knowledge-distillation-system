@@ -1,0 +1,3 @@
+{"batch": "batch-01", "title": "示例折叠凳（引文造假测试）", "type": "work", "admission": {"a1": true, "a2": true, "a3": true, "a4": true}, "errors": ["`structure_joint` [S0006] 引文未在块内出现（疑似改写或编造）：该凳采用铸铁框架与皮革坐面…"], "decided": "admit"}
+{"batch": "batch-01", "title": "示例贸易公司（数字造假测试）", "type": "institution", "admission": {"a1": true, "a2": true, "a3": true, "a4": true}, "errors": ["`founded` 值中的数字 1897 未出现在所引原文中"], "decided": "admit"}
+{"batch": "batch-01", "title": "示例城工业博览会（字段越界测试）", "type": "event", "admission": {"a1": true, "a2": true, "a3": true, "a4": true}, "errors": ["字段 `visitor_count` 未在 `event` 契约中登记"], "decided": "admit"}

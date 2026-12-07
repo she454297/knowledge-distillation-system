@@ -1,0 +1,2415 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-14",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-max-dalang-ch24",
+   "title": "麦克斯·达兰",
+   "description": "1882—1965。商人，1916 年以美国式效率创立艺术广告局（Atelier für Künstlerische Reklame），1919 年赴美学习工业生产新技术，接触泰勒科学管理、福特厂的实际应用、汤普森广告公司理念与闵斯特伯格的「广告策划」理论。返苏黎世后把艺术工作室改为基于分工与战略计划的广告代理机构。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Max Dalang",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "作为广告公司创始人的麦克斯·达兰（Max Dalang, 1882—1965）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1882—1965",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "麦克斯·达兰（Max Dalang, 1882—1965）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "商人；广告公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "商人达兰以一种美国式的高效率在1916年创立了艺术广告局（Atelier für Künstlerische Reklame）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "艺术广告局／麦克斯·达兰广告公司（自办，1916 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "在1916年创立了艺术广告局（Atelier für Künstlerische Reklame）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "赴美考察工业生产与广告组织（1919 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "并且在1919年赴美国学习这些技术方法"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "思想来源：泰勒、汤普森、闵斯特伯格（非师承）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "他除了学到弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的科学管理理论"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "把艺术工作室改组为基于分工与战略计划的广告代理机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "他将自己的艺术工作室改为基于分工和战略计划的广告代理机构"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章判定达兰公司为「瑞士构成主义广告的重镇」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "很明显，达兰公司是瑞士构成主义广告的重镇"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其家世、教育背景与政治立场",
+     "state": "not_found",
+     "scope": "家世与教育本章无据",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "商人达兰以一种美国式的高效率"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "达兰把「广告」从个人手艺改造成分工组织，是本章唯一以管理学（而非美学）解释设计变革的人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "actor",
+   "id": "institution-dalang-agency-ch24",
+   "title": "艺术广告局／麦克斯·达兰广告公司",
+   "description": "1916 年由达兰在苏黎世创立，原名艺术广告局（Atelier für Künstlerische Reklame），后改名麦克斯·达兰广告公司（Max Dalang A.G. Reklame）。20 世纪 30 年代初构成主义三大实践者——斯坦科夫斯基、诺伊堡、洛斯均在此工作；并专设部门从主工作室分出制作工业广告。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Max Dalang A.G. Reklame（原名 Atelier für Künstlerische Reklame）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "后来达兰将该机构的名字改为麦克斯·达兰广告公司（Max Dalang A.G. Reklame）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营广告代理机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "他将自己的艺术工作室改为基于分工和战略计划的广告代理机构"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1916 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "商人达兰以一种美国式的高效率在1916年创立了艺术广告局（Atelier für Künstlerische Reklame）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "麦克斯·达兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "商人达兰以一种美国式的高效率在1916年创立了艺术广告局"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "苏黎世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0248",
+       "quote": "回到苏黎世后，他将自己的艺术工作室改为基于分工和战略计划的广告代理机构"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "麦克斯·达兰（创办人）；阿洛伊斯·卡瑞吉；理查德·保罗·洛斯；汉斯·诺伊堡；安东·斯坦科夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1922年到1930年，洛斯继续在达兰公司担任设计师"
+      },
+      {
+       "block": "S0253",
+       "quote": "斯坦科夫斯基、诺伊堡和洛斯都在达兰工作"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "广告代理；工业广告部门（从主工作室分出）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "达兰公司成立了一个专门的部门，从主工作室分离出来专门制作工业广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模、员工数与存续终点",
+     "state": "not_found",
+     "scope": "规模与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "后来达兰将该机构的名字改为麦克斯·达兰广告公司（Max Dalang A.G. Reklame）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这家公司是本章瑞士构成主义广告的实际发生地：三个关键实践者同时在同一屋檐下。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-richard-paul-lohse-ch24",
+   "title": "理查德·保罗·洛斯",
+   "description": "1902—1988。1918 年起在苏黎世应用艺术学校当学徒，1922—1930 年任达兰公司设计师，1931 年与特罗默尔合办「广告图形」工作室（至 1934 年初）。后为进步出版社设计政治性书籍封面，并把构成主义发展为一种艺术手法与设计理论；苏黎世具象艺术家核心成员、安联与独立平面设计师协会的联合创始人。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Richard Paul Lohse",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "理查德·保罗·洛斯（Richard Paul Lohse, 1902—1988）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1988",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "理查德·保罗·洛斯（Richard Paul Lohse, 1902—1988）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "苏黎世应用艺术学校（1918 年起以学徒身份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1918年，保罗·洛斯开始以学徒的身份在苏黎世应用艺术学校进行学习"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "达兰公司（1922—1930）；广告图形工作室（1931 年起合办）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1922年到1930年，洛斯继续在达兰公司担任设计师"
+      },
+      {
+       "block": "S0256",
+       "quote": "洛斯1931年离开达兰公司"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "汉斯·特罗默尔（合办工作室）；里奥·卢比（安联共同创始人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "与平面设计师汉斯·特罗默尔（Hans Trommer, 1904—1989）共同成立了一个工作室"
+      },
+      {
+       "block": "S0259",
+       "quote": "和抽象艺术家里奥·卢比（Leo Leuppi, 1893—1972）一起成为安联（Allianz）的联合创始人"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；构成主义画家；协会组织者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "虽然洛斯最终成了瑞士构成主义设计的领导者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "达兰公司广告；政治书籍封面（让·克里斯托弗、欧罗巴、古腾堡图书协会）；GELD 封面（1938）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "洛斯还开始为政治上的进步出版商设计图书封面"
+      },
+      {
+       "block": "S0261",
+       "quote": "图 24.23：理查德·保罗·洛斯，GELD，封面，1938 年。"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "本章未记其著述，仅记其把构成主义视为艺术手法与设计理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0258",
+       "quote": "洛斯已经开始将构成主义视为一种艺术手法和一种设计理论"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒地与作品总数",
+     "state": "not_found",
+     "scope": "生卒地与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "理查德·保罗·洛斯（Richard Paul Lohse, 1902—1988）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "洛斯是本章唯一「从商业广告走到政治封面、再走到绘画理论」的完整路径，构成主义在他身上是方法而非风格。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-alois-carigiet-ch24",
+   "title": "阿洛伊斯·卡瑞吉",
+   "description": "1902—1985。画家兼图形艺术家，20 世纪 20 年代达兰公司广告设计的主要作者——以说明性广告与海报为特征，代表该公司早期的传统取向。1927 年离公司自办工作室。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alois Carigiet",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "画家兼图形艺术家阿洛伊斯·卡瑞吉（Alois Carigiet, 1902—1985）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1985",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "阿洛伊斯·卡瑞吉（Alois Carigiet, 1902—1985）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "达兰公司（1927 年前）；自办工作室（1927 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1927年卡瑞吉离开了公司，开创了自己的工作室"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；图形艺术家；广告与海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "画家兼图形艺术家阿洛伊斯·卡瑞吉（Alois Carigiet, 1902—1985）的说明性广告和海报"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "达兰公司的说明性广告与海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "其最大特点是该公司的设计师——画家兼图形艺术家阿洛伊斯·卡瑞吉（Alois Carigiet, 1902—1985）的说明性广告和海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与离公司后的作品",
+     "state": "not_found",
+     "scope": "教育与后续作品本章无据",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1927年卡瑞吉离开了公司，开创了自己的工作室"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "卡瑞吉代表达兰公司的「前构成主义」阶段：同一家公司先做说明性广告，后才转向工业广告。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hans-neuburg-ch24",
+   "title": "汉斯·诺伊堡",
+   "description": "1904—1983。1927 年由达兰聘为广告撰稿人，既非艺术家也非设计师，但对「工业广告」理念很有兴趣。后自办工作室，1933—1937 年出版简报《工业广告》并大量讲演写作，传播「工业制图」；与斯坦科夫斯基合作苏尔寿兄弟广告活动，1933—1935 年为李比希作艺术指导。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Neuburg",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "汉斯·诺伊堡（Hans Neuburg, 1904—1983）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1983",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "汉斯·诺伊堡（Hans Neuburg, 1904—1983）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "达兰公司（广告撰稿人）；自办工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "达兰聘请了汉斯·诺伊堡（Hans Neuburg, 1904—1983）担任广告撰稿人"
+      },
+      {
+       "block": "S0253",
+       "quote": "诺伊堡比斯坦科夫斯基更早离开达兰公司，并成立了自己的工作室"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告撰稿人；艺术指导；工业制图的传播者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "虽然斯坦科夫斯基为达兰公司引进了“工业制图”理念，但是诺伊堡广泛传播了这一理念"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "苏尔寿兄弟广告活动（与斯坦科夫斯基）；李比希艺术指导（1933—1935）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动"
+      },
+      {
+       "block": "S0255",
+       "quote": "如在1933到1935年间他为李比希（Liebig）——一家固体肉汤生产商提供的艺术指导"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "简报《工业广告》（1933—1937）及大量讲座与文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "诺伊堡通过他在1933年至1937年间出版的简报《工业广告》"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "本章明言其「既不是艺术家也不是设计师」，其贡献在组织与传播而非作图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "诺伊堡虽然既不是艺术家也不是设计师，但他对“工业广告”（industrial advertising）理念很感兴趣"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与出生地",
+     "state": "not_found",
+     "scope": "教育与出生地本章无据",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "汉斯·诺伊堡（Hans Neuburg, 1904—1983）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "诺伊堡的分工位置说明了工业广告的性质：它首先是一套流程与话术，其次才是图样。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-anton-stankowski-ch24",
+   "title": "安东·斯坦科夫斯基",
+   "description": "1906—1998。伯查斯在埃森福克旺学校的学生，1928 年其学生作品在科隆国际出版展被达兰看到，1929 年入职达兰公司，初为摄影师，1930 年起为 Injecta 压铸厂、Thécla 钢铁厂作摄影广告。将工业部件照片组织成鲜明图形构成，善用蒙太奇摄影与对角线。1934 年因纳粹上台离瑞，在边境小镇化名继续兼职。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Anton Stankowski",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "安东·斯坦科夫斯基（Anton Stankowski, 1906—1998）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1906—1998",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "安东·斯坦科夫斯基（Anton Stankowski, 1906—1998）"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "马克斯·伯查斯（埃森福克旺学校）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "安东·斯坦科夫斯基（Anton Stankowski, 1906—1998）是其杰出学生中的一位"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "埃森福克旺（Folkwang）学校，从伯查斯学摄影与图形艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "伯查斯在埃森（Essen）的福克旺（Folkwang）学校任教，教授摄影和图形艺术"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "达兰公司（1929 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "斯坦科夫斯基于1929年加入达兰公司"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影师；平面设计师；工业广告设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "最初，斯坦科夫斯基的工作职位是摄影师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "Thécla 钢铁厂摄影广告；Injecta 压铸厂广告；达兰公司广告期刊；苏尔寿兄弟广告活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "到了1930年他也为公司的工业客户如Injecta压铸厂和Thécla钢铁厂制作摄影广告"
+      },
+      {
+       "block": "S0252",
+       "quote": "在为“德克拉”（Thécla）钢铁厂制作广告时，斯坦科夫斯基将无趣的注塑工业部件照片组织成鲜明的图形构成"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其广告布局比塞利克斯的摄影海报更具动态感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0252",
+       "quote": "这使他的广告整体布局比沃尔特·塞利克斯的摄影海报更具动态感"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其离瑞后的执业地点与晚年作品",
+     "state": "not_found",
+     "scope": "离瑞后经历本章无据",
+     "evidence": [
+      {
+       "block": "S0253",
+       "quote": "他不得不于1934年离开瑞士"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "斯坦科夫斯基带来的是「工业部件的图形化」：把无趣的零件照片变成构成，是本章对工业广告最具体的技术描述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-industrial-advertising-ch24",
+   "title": "「工业广告」（industrial advertising）",
+   "description": "达兰 1924 年首次使用的术语（或为回应技术与建筑行业客户）。诺伊堡 1927 年入职后对此理念极感兴趣；其理念「首次明晰」见于伯查斯与卡尼斯为德国波希默尔联合公司所作的平面设计。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "industrial advertising",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "但他对“工业广告”（industrial advertising）理念很感兴趣"
+      }
+     ]
+    },
+    {
+     "key": "term_language",
+     "value": "英语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "“工业广告”（industrial advertising）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "工业广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "达兰第一次使用了“工业广告”这一术语"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "面向技术与建筑行业客户的广告类型，以照片的客观性与含文本的整体构成为诉求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0251",
+       "quote": "该部门目标是强调照片的客观性和包括文本在内的整体构成的合理性"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章把它与「工业制图」区分：前者指客户类型与业务，后者指作图方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "虽然斯坦科夫斯基为达兰公司引进了“工业制图”理念"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "达兰第一次使用了“工业广告”这一术语"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "1924 年（达兰首次使用）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "1924年，也许是为了回应技术和建筑行业的客户，达兰第一次使用了“工业广告”这一术语"
+      }
+     ]
+    },
+    {
+     "key": "coined_by",
+     "value": "麦克斯·达兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "达兰第一次使用了“工业广告”这一术语"
+      }
+     ]
+    },
+    {
+     "key": "usage_examples",
+     "value": "伯查斯与卡尼斯为波希默尔联合公司所作平面设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0250",
+       "quote": "“工业广告”理念首次明晰是在马克斯·伯查斯(Max Burchartz)和乔纳斯·卡尼斯(Johannes Canis)为德国莱茵兰的一家大型工业公司——波希默尔联合公司（Bochumer Verein）制作的平面设计中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词在此前是否已有使用",
+     "state": "not_found",
+     "scope": "更早用例本章无据",
+     "evidence": [
+      {
+       "block": "S0249",
+       "quote": "达兰第一次使用了“工业广告”这一术语"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "术语的商业来源（广告公司老板）而非批评来源，是本章一个值得注意的细节：行业先给自己命名，再被写进设计史。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-industrial-graphics-ch24",
+   "title": "「工业制图」（industrial graphics）",
+   "description": "斯坦科夫斯基为达兰公司引进、诺伊堡广泛传播的作图方法：在严格的空间内安排几何元素创作标识，以简单图解描述复杂过程，全套广告素材（标志、报纸广告、海报、价格表）统一改换。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "industrial graphics",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "以及大量讲座和文章来宣传“工业制图”（industrial graphics）"
+      }
+     ]
+    },
+    {
+     "key": "term_language",
+     "value": "英语",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "“工业制图”（industrial graphics）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "工业制图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "来宣传“工业制图”"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "在严格的空间内安排几何元素创作标识，以简单图解描述复杂过程的作图方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "通过在严格的空间内安排几何元素创作标识"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章区分引进者（斯坦科夫斯基）与传播者（诺伊堡）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "虽然斯坦科夫斯基为达兰公司引进了“工业制图”理念，但是诺伊堡广泛传播了这一理念"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "“工业制图”（industrial graphics）"
+      }
+     ]
+    },
+    {
+     "key": "coined_by",
+     "value": "安东·斯坦科夫斯基（引进达兰公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "虽然斯坦科夫斯基为达兰公司引进了“工业制图”理念"
+      }
+     ]
+    },
+    {
+     "key": "usage_examples",
+     "value": "苏尔寿兄弟广告活动：Akzidenz Grotesk 字体＋手绘徽标；燃料锅炉小册子封面以云的图案喻空气调节",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "他们设计出简单的图解来描述复杂的过程，例如在宣传燃料锅炉时，他们采用比喻方式设计标识"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词的首见文本与提出者",
+     "state": "not_found",
+     "scope": "词源本章无据",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "来宣传“工业制图”（industrial graphics）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「以云的图案说明空气调节」是本章给出的唯一具体图解案例，说明这套方法靠比喻而非写实。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "series",
+   "role": "subject",
+   "id": "work-sulzer-campaign-ch24",
+   "title": "苏尔寿兄弟（Sulzer Brothers）广告活动",
+   "description": "诺伊堡与斯坦科夫斯基为温特图尔的工程公司苏尔寿兄弟所作。文本使用诺伊堡最爱的 Akzidenz Grotesk 字体，徽标手绘，用于广告、海报、文具时比例与角度随之调整；并以简单图解描述复杂过程，如燃料锅炉宣传以小册子封面上的云的图案展示空气调节效果。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Sulzer Brothers 广告活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "企业广告活动（含广告、海报、文具、小册子）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "当其用于广告、海报或者文具上时，其比例和角度都会随之调整"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·诺伊堡；安东·斯坦科夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "苏尔寿兄弟（Sulzer Brothers），温特图尔工程公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷品；手绘徽标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "但手绘徽标，当其用于广告、海报或者文具上时，其比例和角度都会随之调整"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以简单图解与比喻描述复杂工业过程，如以云说明空气调节",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "他们设计出简单的图解来描述复杂的过程，例如在宣传燃料锅炉时，他们采用比喻方式设计标识，比如在小册子的封面上印上一朵云的图案以展示空气调节效果"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "Akzidenz Grotesk 字体文本配手绘徽标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "他们使用了诺伊堡最爱的Akzidenz Grotesk字体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述该客户的全部广告素材，不含单件印刷品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "苏尔寿兄弟（Sulzer Brothers）公司的广告活动"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记活动起止年份、件数与投放媒介清单",
+     "state": "not_found",
+     "scope": "年份与件数本章无据",
+     "evidence": [
+      {
+       "block": "S0254",
+       "quote": "苏尔寿兄弟（Sulzer Brothers）公司的广告活动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章「工业制图」唯一被完整描述的落地案例：字体、徽标、图解、比喻四件事同时在场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "series",
+   "role": "subject",
+   "id": "work-liebig-campaign-ch24",
+   "title": "李比希（Liebig）广告活动",
+   "description": "1933—1935 年诺伊堡为固体肉汤生产商李比希所作艺术指导。与苏尔寿不同，此次不用几何形标识，而以流畅的绿色笔迹重绘创立者签名，该笔迹亦用于产品包装、广告与海报；形象上采用微笑的年轻家庭主妇，照片经放大变形以传达产品的满意感。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Liebig 广告活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "如在1933到1935年间他为李比希（Liebig）——一家固体肉汤生产商提供的艺术指导"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "企业广告活动（含包装、广告、海报）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "这一笔迹也被应用于公司产品的包装和广告、海报上"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "汉斯·诺伊堡；安东·斯坦科夫斯基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "这次诺伊堡与斯坦科夫斯基没有采用几何形标识"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "李比希（Liebig），固体肉汤生产商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "一家固体肉汤生产商"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1933—1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "如在1933到1935年间他为李比希（Liebig）——一家固体肉汤生产商提供的艺术指导"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷品；产品包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "这一笔迹也被应用于公司产品的包装和广告、海报上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以流畅绿色笔迹的手写签名替代几何标识，以变形的家庭主妇照片传达满意感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "而是采用流畅的绿色笔迹，重新设计了创立者的签名"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "家庭烹饪者（以微笑的年轻家庭主妇为形象）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "此次广告活动采用的是一个微笑的年轻家庭主妇形象"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述该客户本次广告活动，不含其他 Liebig 时期素材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "如在1933到1935年间他为李比希（Liebig）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记活动投放范围、件数与其他参与者",
+     "state": "not_found",
+     "scope": "投放与件数本章无据",
+     "evidence": [
+      {
+       "block": "S0255",
+       "quote": "此次广告活动采用的是一个微笑的年轻家庭主妇形象"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一对设计师在两大客户上给出两套完全不同的答案：几何标识 vs 手写签名——本章以此说明工业制图并非唯一解。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "actor",
+   "id": "institution-reklame-grafik-ch24",
+   "title": "「广告图形」（Atelier für Reklame-Grafik）工作室",
+   "description": "1931 年洛斯与特罗默尔合办，宣称提供插图与摄影的全方位服务（商标、目录、海报、传单、文具、展台设计）。二人虽与斯坦科夫斯基合作过，却未以工业制图为主业，而融合风格派、俄罗斯构成主义与德绍包豪斯。因 30 年代初经济衰退，只维持到 1934 年初。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Atelier für Reklame-Grafik",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "共同成立了一个工作室——广告图形（Atelier für Reklame-Grafik）工作室"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "两人合伙设计工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "与平面设计师汉斯·特罗默尔（Hans Trommer, 1904—1989）共同成立了一个工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1931 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "洛斯1931年离开达兰公司"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1934 年年初",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "特罗默尔和洛斯的工作室只维持到1934年年初"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "理查德·保罗·洛斯；汉斯·特罗默尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "洛斯1931年离开达兰公司，并与平面设计师汉斯·特罗默尔（Hans Trommer, 1904—1989）共同成立了一个工作室"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "瑞士（本章未记具体城市）",
+     "state": "not_found",
+     "scope": "城市本章无据",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "共同成立了一个工作室"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "插图与摄影；商标、目录、海报、传单、文具、展台设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他们宣称可以提供插图和摄影方面的全方位服务，包括商标、目录、海报、传单、文具和展台设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其客户名单与结业原因细节",
+     "state": "not_found",
+     "scope": "客户名单本章无据",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "由于20世纪30年代初全球经济衰退"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两个工作室（诺伊堡与洛斯—特罗默尔）的分道，是本章解释「瑞士平面设计成为独立行当」的关键节点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hans-trommer-ch24",
+   "title": "汉斯·特罗默尔",
+   "description": "1904—1989。平面设计师，曾在达兰公司短暂任职，1931 年与洛斯合办「广告图形」工作室，1934 年初解散后转向电影制作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Trommer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "汉斯·特罗默尔（Hans Trommer, 1904—1989）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1989",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "汉斯·特罗默尔（Hans Trommer, 1904—1989）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "达兰公司（短暂任职）；广告图形工作室（合办）；电影业（工作室解散后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "特罗默尔也曾在达兰公司短暂任职"
+      },
+      {
+       "block": "S0257",
+       "quote": "特罗默尔开始转向电影制作"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；电影制作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "特罗默尔开始转向电影制作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "广告图形工作室的插图与摄影服务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0256",
+       "quote": "他们宣称可以提供插图和摄影方面的全方位服务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与电影作品",
+     "state": "not_found",
+     "scope": "教育与电影作品本章无据",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "特罗默尔开始转向电影制作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "特罗默尔的转行说明瑞士平面设计行当在 30 年代初尚未稳定：经济衰退直接把合伙人推向另一行业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "series",
+   "role": "subject",
+   "id": "work-lohse-political-covers-ch24",
+   "title": "洛斯政治书籍封面系列",
+   "description": "1934 年后洛斯为进步出版社（让·克里斯托弗出版社、欧罗巴出版社、古腾堡图书协会）设计的图书封面。为应对欧洲恶化的政治局势，他结合照片与文字创造充满政治色彩的封面，做法可比约翰·哈特菲尔德为德国左翼马立克出版社所作。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "政治书籍封面系列（洛斯）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "洛斯还开始为政治上的进步出版商设计图书封面"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "图书封面（照片＋文字构成）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "他结合照片和文字创造出充满政治色彩的封面"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "理查德·保罗·洛斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "他结合照片和文字创造出充满政治色彩的封面"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "让·克里斯托弗出版社；欧罗巴出版社；古腾堡图书协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "例如让·克里斯托弗出版社（Jean Christophe-Verlag）、欧罗巴出版社（Europa Verlag）和古腾堡图书协会（Gutenberg Book Guild）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "照片；印刷文字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "他结合照片和文字创造出充满政治色彩的封面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以照片与文字的拼合直接表达政治立场，回应欧洲恶化的局势",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "为了应对欧洲不断恶化的政治局势，他结合照片和文字创造出充满政治色彩的封面"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "《GELD》封面（1938，图 24.23）为该类之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "图 24.23：理查德·保罗·洛斯，GELD，封面，1938 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述系列，单幅另建卡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "洛斯还开始为政治上的进步出版商设计图书封面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列涉及的书籍种数与单幅尺寸",
+     "state": "not_found",
+     "scope": "种数与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0257",
+       "quote": "例如让·克里斯托弗出版社（Jean Christophe-Verlag）、欧罗巴出版社（Europa Verlag）和古腾堡图书协会（Gutenberg Book Guild）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从商业广告转到政治封面，是洛斯把构成主义「方法化」的第一步：照片不再是素材，而是论点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-konkrete-gestaltung-ch24",
+   "title": "「具象建筑」（konkrete gestaltung）",
+   "description": "比尔 1936 年在苏黎世美术馆现代艺术与雕塑展简介中发表的宣言。主张艺术并非来自自然，而是通过形式与颜色的系统组织产生。本章指其符合更广泛的具象艺术精神（术语源自凡·杜斯伯格），并与斯坦科夫斯基、诺伊堡的工业制图初衷不谋而合。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "艺术不是自然的再现，而是通过形式与颜色的系统组织而产生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "再是艺术的来源。相反，艺术是通过形式和颜色的系统组织而产生的"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "konkrete gestaltung",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "他发表了一个开创性的宣言——“具象建筑”（konkrete gestaltung）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马克斯·比尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "他发表了一个开创性的宣言——“具象建筑”（konkrete gestaltung）"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1936 年，苏黎世美术馆展览简介",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "1936年在苏黎世美术馆（Zurich Kunsthaus）现代艺术和雕塑重要展览简介中"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "具象艺术（源自特奥·凡·杜斯伯格）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "这个术语源自特奥·凡·杜斯伯格"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与斯坦科夫斯基、诺伊堡所提倡的工业制图同时并存",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "这与斯坦科夫斯基和诺伊堡所提倡的工业制图的初衷不谋而合"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "为瑞士构成主义平面设计提供理论表述",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0267",
+       "quote": "比尔的主张绝对符合更广泛的具象艺术精神"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该宣言全文与发表场合的具体规模",
+     "state": "not_found",
+     "scope": "全文与场合本章无据",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "现代艺术和雕塑重要展览简介中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言把「不模仿自然」变成一条可操作的规则，这是瑞士版式后来能成为「国际风格」的理论前提。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bill-negerkunst-poster-ch24",
+   "title": "《黑人艺术》（Negerkunst）海报",
+   "description": "比尔早期委托之一：为苏黎世应用艺术博物馆的南非史前岩石艺术展设计海报与目录册。他摒弃说明性陈腔滥调，在米色背景上展示一个扩张的白色圆形，本章评为「作为早期艺术展览的抽象隐喻的原始感」。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《黑人艺术》（Negerkunst）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "图 24.24：马克斯·比尔，《黑人艺术》（Negerkunst），海报，1931 年。"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "他早期的一 个委托是为苏黎世应用艺术博物馆内的南非史前岩石艺术展设计海报和目录册"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马克斯·比尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "图 24.24：马克斯·比尔，《黑人艺术》（Negerkunst），海报，1931 年。"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "苏黎世应用艺术博物馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "为苏黎世应用艺术博物馆内的南非史前岩石艺术展设计海报和目录册"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931 年（图注）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "海报，1931 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本；米色底",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "而是在米色的背景上展示了一个扩张的白色圆形"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "摒弃说明性陈腔滥调，以一个扩张的白色圆形作展览的抽象隐喻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "比尔摒弃了说明性的陈腔滥调，而是在米色的背景上展示了一个扩张的白色圆形"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "图 24.24（《黑人艺术》，1931 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0265",
+       "quote": "图 24.24：马克斯·比尔，《黑人艺术》（Negerkunst），海报，1931 年。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展海报，不含同期目录册（本章未给目录册图版）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "设计海报和目录册"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸、印量与目录册形制",
+     "state": "not_found",
+     "scope": "尺寸与目录册本章无据",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "展示了一个扩张的白色圆形（图24.24）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个圆形替代了所有「异域」图像，本章称其有「原始感」——抽象在此承担了避免陈腔的功能。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bill-wohnbedarf-identity-ch24",
+   "title": "比尔为 wohnbarfarf 所作企业名片与广告",
+   "description": "家具公司 wohnbarfarf 的创办人聘请比尔创作企业名片并设计宣传广告。标志字体取自拜耶 1925 年「通用」（Universal）字母的富有表现力变体；目标是把所售家具的实用性讲清楚，并将其与日常生活联系，而不止于形式展示。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "wohnbarfarf 企业名片与宣传广告（马克斯·比尔）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "家具公司wohnbarfarf的创始人聘请他为其创造企业名片并设计宣传广告"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "企业标志、名片与宣传广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "为其创造企业名片并设计宣传广告"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马克斯·比尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "家具公司wohnbarfarf的创始人聘请他为其创造企业名片并设计宣传广告"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "wohnbarfarf（家具公司创办人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "家具公司wohnbarfarf的创始人聘请他"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷品；标志字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "他为标志设计所采用的字体是赫伯特·拜耶（Herbert Bayer）1925年的“通用”（Universal）字母富有表现力的变体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "阐明家具的实用性并把产品与日常生活相连，而非仅作形式展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "他的目标是尽可能地阐明该公司所销售家具的实用性，并将其更多地与日常生活相联系而不仅仅对其做形式上的展示"
+      }
+     ]
+    },
+    {
+     "key": "markings",
+     "value": "标志字体为拜耶「通用」字母（1925）的变体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "他为标志设计所采用的字体是赫伯特·拜耶（Herbert Bayer）1925年的“通用”（Universal）字母富有表现力的变体"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡描述该客户的全套企业形象素材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "家具公司wohnbarfarf的创始人聘请他为其创造企业名片并设计宣传广告"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项目的年份与素材件数；原文公司名拼作 wohnbarfarf",
+     "state": "not_found",
+     "scope": "年份与件数本章无据",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "家具公司wohnbarfarf的创始人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "比尔把「通用字母」用于商业标志，是包豪斯字体在瑞士企业形象中的一次具体转用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-information-ch24",
+   "title": "《信息》（Information）",
+   "description": "社会主义杂志，1932 年起由比尔设计，投入数年。用红、白、黑三种构成主义颜色，报头为强烈的红色、形似三角旗；内容限定在框架内，常配醒目的摄影或绘画。在希特勒当选德国总理之前持强烈反纳粹立场，以针锋相对的方式使用纳粹符号（照片、标志、德文尖角字体）。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Information",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "1932年，他开始设计社会主义杂志《信息》（Information）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "社会主义政治杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "他开始设计社会主义杂志《信息》（Information）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1932 年起（本章未记终刊）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "1932年，他开始设计社会主义杂志《信息》（Information）"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "红色三角旗形报头；内容置于框架内，常配醒目摄影或绘画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "他创造了一个强烈的红色报头，形状像一个三角形的旗帜"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "强烈的反纳粹立场，以针锋相对方式使用纳粹符号",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "而在希特勒当选为德国总理之前，《信息》具有强烈的反纳粹立场，以针锋相对的方式使用纳粹符号"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "社会主义政治内容；版面使用红、白、黑三色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "利用红色、白色和黑色这几种构成主义颜色"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记出版方、刊期与终刊年份",
+     "state": "not_found",
+     "scope": "出版方与刊期本章无据",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "他开始设计社会主义杂志《信息》（Information）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《信息》让比尔的构成主义带上明确政治性：几何版式在此不是中立方法，而是对抗性排版。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "building-milan-triennale-swiss-pavilion-ch24",
+   "title": "1936 年米兰三年展瑞士馆",
+   "description": "比尔在 1936 年米兰三年展为瑞士所作的展馆设计：布置一个大型三维空间，展品被纳入他对物体、照片与雕塑形体的创造性安排。意大利杂志 Casabella 的评论家认为其非常精致；该馆获三年展金奖，使瑞士获国际设计界认可。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "米兰三年展瑞士馆（1936）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "博览会国家馆（室内展陈空间）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他为此布置了一个大型三维空间"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "米兰（意大利）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马克斯·比尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "瑞士政府（赞助方）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他参加了由瑞士政府赞助的各种展览会的设计"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1936 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "一个大型三维空间；展品按物体、照片与雕塑形体作统一安排",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "展馆中的展品都被纳入到比尔对物体、照片和雕塑形体的创造性安排中"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记展馆材料与构造",
+     "state": "not_found",
+     "scope": "材料与构造本章无据",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他为此布置了一个大型三维空间"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记展馆面积、结构、拆除时间与获奖名目细节",
+     "state": "not_found",
+     "scope": "面积与结构本章无据",
+     "evidence": [
+      {
+       "block": "S0271",
+       "quote": "他为此布置了一个大型三维空间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是瑞士第一次以「展陈设计」而非展品获得国际奖：奖给的是空间组织能力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-tschichold-ch24",
+   "title": "扬·奇肖尔德",
+   "description": "「新版面」（Neue Typographie）设计的发起者，1933 年为逃离纳粹迫害来到巴塞尔，初为本诺·施瓦贝出版社工作。在瑞士继续以海报与广告推广新版面，但重回书籍设计本业后开始加入传统技巧，如平衡中心轴的文字页面；1935 年《不对称排版》起明显松动。战后坚决反对新版面的僵化，与比尔等人的立场分歧。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jan Tschichold",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0241",
+       "quote": "扬·奇肖尔德也曾在这个学院学习"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；字体排印理论家；书籍设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "奇肖尔德是“新版面”设计的发起者"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "本诺·施瓦贝（Benno Schwabe）出版社；Birkhäuser（1941 年后）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "在巴塞尔，奇肖尔德最初为图书出版商本诺·施瓦贝（Benno Schwabe）工作"
+      },
+      {
+       "block": "S0275",
+       "quote": "特别是1941年后在为巴塞尔出版商Birkhäuser设计时"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴塞尔艺术馆构成主义展海报（1937）；《不对称排版》；《彭罗斯年刊》设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "例如他在1937年设计的欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《不对称排版》（Typographische Gestaltung，1935）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "1935年，奇肖尔德的书《不对称排版》（Typographische Gestaltung"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "考夫曾组织展览展示其前卫作品；战后反对新版面僵化，比尔等人不完全认同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "海报设计师E.麦克纳特·考夫（E. McKnight Kauffer）曾组织了一个展览，展示了奇肖尔德那些前卫的现代主义作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与在巴塞尔之前的执业地点",
+     "state": "not_found",
+     "scope": "生卒与前期经历本章无据",
+     "evidence": [
+      {
+       "block": "S0272",
+       "quote": "奇肖尔德是“新版面”设计的发起者，于1933年为逃离纳粹迫害来到巴塞尔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "奇肖尔德在瑞士的十年是「发起者自我修正」的过程：他先制定规则，再逐条松动，最后反对规则的僵化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-asymmetric-typography-ch24",
+   "title": "《不对称排版》（Typographische Gestaltung / Asymmetric Typography）",
+   "description": "1935 年由奇肖尔德的雇主在保证订阅数的前提下出版。本章判定：该书清楚表明他对新版面不再像八年前第一本书时那样苛刻——改用华丽字体作书名与扉页、承认无衬线不再是最佳选择、允许缩进段落而非逐行左对齐；但仍以抽象艺术（尤其几何形式）为版式源泉。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Typographische Gestaltung（英译 Asymmetric Typography）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "奇肖尔德的书《不对称排版》（Typographische Gestaltung"
+      },
+      {
+       "block": "S0274",
+       "quote": "Typography）由他的雇主在保证订阅数的前提下出版"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "字体排印理论著作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "奇肖尔德的书《不对称排版》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "1935年，奇肖尔德的书《不对称排版》（Typographische Gestaltung"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "扬·奇肖尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0273",
+       "quote": "奇肖尔德的书《不对称排版》"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "奇肖尔德当时的雇主（本诺·施瓦贝），以订阅数为条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "由他的雇主在保证订阅数的前提下出版"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "对「新版面」规则的自我修订：承认无衬线非最佳、允许缩进、吸收传统字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "在他对铅字的讨论中，奇肖尔德承认，无衬线字体不再是最佳选择"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "对严格排版规则的反思，但不准备完全放弃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "从本质上讲，奇肖尔德反思了他以前制定的严格的排版规则，尽管他并不准备完全放弃"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书页数、版次与英译本出版年",
+     "state": "not_found",
+     "scope": "页数与版次本章无据",
+     "evidence": [
+      {
+       "block": "S0274",
+       "quote": "由他的雇主在保证订阅数的前提下出版"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本书的「松动」被本章当作史料：版式主张的退让，写在它自己的字体选择里。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-tschichold-1937-poster-ch24",
+   "title": "奇肖尔德 1937 年巴塞尔艺术馆海报",
+   "description": "为欧洲构成主义艺术家展览会所作。白色背景上由浅棕色圆圈构成，标题与其下方的名字相垂直；令人回想起莫霍利·纳吉 1922 年的电话图像——奇肖尔德曾在《不对称排版》中提及并称其为平面设计师的优秀素材。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "欧洲构成主义艺术家展览会海报（巴塞尔艺术馆）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "例如他在1937年设计的欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "展览宣传海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "这幅海报由白色背景上浅棕色的圆圈构成"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "扬·奇肖尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "例如他在1937年设计的欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "巴塞尔艺术馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1937 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "例如他在1937年设计的欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本；白色底、浅棕色圆圈",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "这幅海报由白色背景上浅棕色的圆圈构成"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以圆圈与垂直排列的文字构成版面，沿用新版面守则并借用莫霍利·纳吉的电话图像思路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "上面的标题与其下方的名字相垂直"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收该展海报，不含同期目录与其他博物馆海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "欧洲构成主义艺术家展览会中巴塞尔艺术馆的海报"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记海报尺寸、印量与存世数量",
+     "state": "not_found",
+     "scope": "尺寸与印量本章无据",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "这幅海报由白色背景上浅棕色的圆圈构成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张 1937 年的海报仍在执行 1920 年代的守则，本章用它证明新版面在瑞士的延续性。",
+   "questions": ""
+  }
+ ]
+}

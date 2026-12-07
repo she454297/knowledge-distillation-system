@@ -1,0 +1,1074 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-coolgardie-safe-ch14",
+   "title": "库尔加迪保冷食柜",
+   "description": "源于当地而非欧洲的冷藏肉食柜，1892年由麦考密克首展于西澳矿业城镇卡尔古利；以木架与防蝇纱网构成，木架下托盘为环绕食柜的湿材料供水，靠蒸发冷却。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "库尔加迪保冷食柜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "另外一种早期的澳大利亚产品是用于冷冻肉类的库尔加迪保冷食柜"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "食品保冷柜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "另外一种早期的澳大利亚产品是用于冷冻肉类的库尔加迪保冷食柜"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "A.P.麦考密克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "它由A.P.麦考密克（A.P.McCormick，生卒年不详）首度展示于1892年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1892年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "它由A.P.麦考密克（A.P.McCormick，生卒年不详）首度展示于1892年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木架；防蝇纱网；供水托盘；潮湿的覆材",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这台初始的保冷食柜由木架和防蝇纱网构成"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以水蒸发冷却穿过食柜的空气，适应西部干旱气候",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "西部气候干旱，水可以从那种材料上迅速蒸发，这样就会冷却穿过食柜的空气"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记初始木架型，不记后来的钢架型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "后来，人们生产出一种钢架食柜"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记构造与冷却原理，不记其产销",
+     "state": "inferred",
+     "basis": "来源只作来源判断",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "它源于当地，而非欧洲"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是本章唯一一件靠\"蒸发冷却\"原理工作的日用品，也是少数明确\"源于当地\"而非欧洲移植的器物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-coolgardie-indigenous-origin-ch14",
+   "title": "保冷食柜的土著来源",
+   "description": "库尔加迪保冷食柜很可能改装自用袋鼠皮缝制的土著肉食柜；这说明殖民地的器物创新可以反向采纳原住民的形制。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "保冷食柜很可能改装自土著用袋鼠皮缝制的肉食柜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "该食柜源于当地而非欧洲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "它源于当地，而非欧洲"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "改装保留了\"湿材料包裹容器\"的冷却思路，只换了框架与纱网",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "在木架下面是一个托盘， 可以为环绕食柜的一种潮湿的材料供水"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一来源推断，不记其他器物的土著渊源",
+     "state": "inferred",
+     "basis": "来源用\"很可能\"，为推测",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "与米歇尔以帆布仿袋鼠皮水袋合看：技术流动并非单向，只是多数时候不被记录。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-james-harrison-ch14",
+   "title": "詹姆斯·哈里森",
+   "description": "澳大利亚发明家，率先发展冷冻技术，使肉类与奶制品可深度冻结远销欧洲；早期实验产生了制冰机，但专利在英国取得并卖给西比兄弟公司。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James Harrison（1816—1893年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家；冷冻技术开发者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "率先发展了冷冻技术"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "制冰机；蒸汽驱动制冰机专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "哈里森早期的冷冻设备实验产生了一种制冰机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其冷冻技术与专利去向，不记其报业经历",
+     "state": "inferred",
+     "basis": "来源只作技术交代",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这位澳大利亚发明家是在英国获得产品专利的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-harrison-ice-machine-ch14",
+   "title": "蒸汽驱动的制冰机",
+   "description": "哈里森早期冷冻实验产生的制冰机，专利在英国取得后卖给西比兄弟公司；该公司在全世界销售此机，它被认为是第一台成功制冷的机械冰箱。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "蒸汽驱动的制冰机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这家公司在全世界销售一种蒸汽驱动的制冰机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "制冷机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "它被认为是第一台成功制冷的机械冰箱"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "詹姆斯·哈里森",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "蒸汽驱动机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这家公司在全世界销售一种蒸汽驱动的制冰机"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以机械制冷实现肉类与奶制品的深度冻结与远销",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "使肉类、奶制品及其他产品可以深度冻结，以至可以远销欧洲"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "西比兄弟公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "而后他又将其卖给西比兄弟公司"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记这一型蒸汽制冰机，不记后来的家用冰箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "它被认为是第一台成功制冷的机械冰箱"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记专利与销售，不记其制冷循环",
+     "state": "inferred",
+     "basis": "来源只作商业交代",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这家公司在全世界销售一种蒸汽驱动的制冰机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "engineer",
+   "role": "subject",
+   "id": "person-wolseley-ch14",
+   "title": "弗里德里克·约克·沃尔斯利",
+   "description": "爱尔兰移民与助手发明机械羊毛剪，1877年申请专利，十年后创业在澳洲生产；1889年把企业迁往英国伯明翰，成立沃尔斯利剪毛机有限公司。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederick York Wolseley（1837—1889年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "一个名叫弗里德里克·约克·沃尔斯利（Frederick York Wolseley, 1837—1889年）的爱尔兰移民"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "发明家；剪毛机制造业主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "并在十年之后创业，在澳大利亚生产羊毛剪"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "机械羊毛剪；沃尔斯利剪毛机有限公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他们发明了一种机械羊毛剪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其发明与企业迁移，不记其牧场经营",
+     "state": "inferred",
+     "basis": "来源只作发明交代",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "沃尔斯利在1877年为其发明申请了专利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-mechanical-shears-ch14",
+   "title": "机械羊毛剪",
+   "description": "沃尔斯利与助手发明的剪毛机械，使工人剪得更快且更贴近羊皮，增加可剪数量并减少时间；1877年取得专利，先在墨尔本车间生产。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "机械羊毛剪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他们发明了一种机械羊毛剪"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "剪毛机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他们发明了一种机械羊毛剪"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗里德里克·约克·沃尔斯利及其助手",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "一个名叫弗里德里克·约克·沃尔斯利（Frederick York Wolseley, 1837—1889年）的爱尔兰移民和几名助手"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1877年申请专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "沃尔斯利在1877年为其发明申请了专利"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记具体材质",
+     "state": "not_found",
+     "scope": "来源只记效能，未记材质",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他们发明了一种机械羊毛剪"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "剪得更快更贴近羊皮，增加可剪数量并减少时间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "使工人能够剪得更快，并且更加贴近羊皮，从而增加了可以剪的数量，减少了所需时间"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "墨尔本车间；沃尔斯利剪毛机有限公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "剪毛机一直是在墨尔本的车间里生产的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记这一型机械剪，不记其后的动力改进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "他们发明了一种机械羊毛剪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记效能与产地迁移，不记其市场分布",
+     "state": "inferred",
+     "basis": "来源只记效能",
+     "evidence": [
+      {
+       "block": "S0084",
+       "quote": "使工人能够剪得更快"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-invention-produced-abroad-ch14",
+   "title": "发明在国内、生产在国外",
+   "description": "把国内培养的发明创造拿到国外生产，妨碍了澳大利亚工业发展；殖民地不缺发明家，缺的是把产品引入国际市场的生产与营销基础设施。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "发明在本地、生产在国外的趋势妨碍了澳大利亚工业发展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "这种将国内培养的发明创造拿到国外进行生产的趋势妨碍了澳大利亚工业的发展"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "各殖民地并不缺少能造高效省力机器的发明家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "澳大利亚各殖民并不缺少发明家，他们能够造出高效省力"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "他们不能培植出生产和营销的基础设施以把产品引入国际市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "但他们不能够培植出生产和营销的基础设施，以切实地将这些产品引入国际市场"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "英国人在建立这类基础设施上做得很好，故能承接这些发明",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0088",
+       "quote": "而英国人在这一点上则做得很好"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一结构性判断，不记各企业的迁移个案",
+     "state": "inferred",
+     "basis": "来源只作结构判断",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "这种将国内培养的发明创造拿到国外进行生产的趋势妨碍了澳大利亚工业的发展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "沃尔斯利迁厂伯明翰、哈里森在英国取专利卖专利，都是这条判断的两个实证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-stump-jump-plough-ch14",
+   "title": "垦荒犁",
+   "description": "史密斯兄弟1876年首次向公众展示的耕犁，有转动受力叶片，遇树根自动上滑越过再落回继续耕地；由布雷布鲁克工具公司生产，在澳大利亚与北美推广。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "垦荒犁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "其他一些提高农业效率的发明包括垦荒犁"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "农业耕犁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "其他一些提高农业效率的发明包括垦荒犁"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "理查德·史密斯；克拉伦斯·史密斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "它由理查德（Richard, 1837—1919年）和克拉伦斯·史密斯（Clarence Smith, 1855—1901年）于1876年首次向公众展示并引入市场"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1876年首次展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "于1876年首次向公众展示并引入市场"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "转动受力叶片；金属犁体",
+     "state": "inferred",
+     "basis": "来源只记构件",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "它有一个转动的受力叶片"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "叶片遇树根自动上滑越过再落回，使农夫能清理大面积边际土地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "会自动上滑，越过土地里的树根，而后落在另一边，继续耕地"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "布雷布鲁克工具公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "这种使农夫能够清理出大面积边际土地的耕犁由布雷布鲁克工具公司生产"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记垦荒犁，不记同期其他耕具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "逐渐在澳大利亚和北美推广使用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记构造与推广，不记其专利",
+     "state": "inferred",
+     "basis": "来源只记构造",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "它有一个转动的受力叶片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-hv-mckay-ch14",
+   "title": "休·维克多·麦凯",
+   "description": "澳大利亚农机制造者，1884年在家人的帮助下造出收割机雏形，后成功推向市场，名为阳光收割机。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hugh Victor McKay（1865—1926年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "休·维克多·麦凯（Hugh Victor McKay, 1865—1926年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "农机发明者；制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "建造出一种收割机的雏形，后来他成功地将其推向市场"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "阳光收割机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "后来他成功地将其推向市场，名为阳光收割机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其收割机，不记其公司经营",
+     "state": "inferred",
+     "basis": "来源只作发明交代",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在其家人的帮助下"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "id": "work-sunshine-harvester-ch14",
+   "title": "阳光收割机",
+   "description": "麦凯1884年造出雏形并成功推向市场的收割机，能剥落小麦并把麦粒与谷壳分离，使耕种更为高效。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "阳光收割机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "后来他成功地将其推向市场，名为阳光收割机"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "收割机械",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "建造出一种收割机的雏形"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "休·维克多·麦凯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "休·维克多·麦凯（Hugh Victor McKay, 1865—1926年）在其家人的帮助下"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1884年造出雏形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "在1884年，休·维克多·麦凯（Hugh Victor McKay, 1865—1926年）在其家人的帮助下"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未记具体材质",
+     "state": "not_found",
+     "scope": "来源只记功能，未记材质",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "建造出一种收割机的雏形"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "剥落小麦并把麦粒与谷壳分离，提高耕种效率",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "它能够剥落小麦，并将麦粒与谷壳分离，这使得耕种变得更为高效了"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记阳光收割机，不记其后的联合收割机",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "后来他成功地将其推向市场，名为阳光收割机"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记雏形与功能，不记其产量",
+     "state": "inferred",
+     "basis": "来源只记功能",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "它能够剥落小麦，并将麦粒与谷壳分离"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "subject",
+   "id": "person-john-furphy-ch14",
+   "title": "约翰·弗菲",
+   "description": "经验丰富的车匠，19世纪80年代发明弗菲水车：木质马车上装钢水箱，可蓄180或250加仑，农用家用兼可，一战期间在澳大利亚、欧洲与中东广泛用于送水。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Furphy（1842—1920 年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "车匠；发明者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "弗菲水车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "弗菲水车是联邦建立之前的那段时期里生产的最为有用的东西之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其水车，不记其铁匠铺的其他产品",
+     "state": "inferred",
+     "basis": "来源只作发明交代",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-furphy-water-cart-ch14",
+   "title": "弗菲水车",
+   "description": "联邦建立前最有用之物之一：木质马车上装钢水箱，蓄水量180或250加仑，农用家用皆可；一战期间在澳大利亚、欧洲与中东广泛用于为部队送水。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "弗菲水车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "弗菲水车是联邦建立之前的那段时期里生产的最为有用的东西之一"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "运水马车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "它是由一个安装在一个木质马车上的钢水箱形成的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约翰·弗菲",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "19世纪80年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "发明于 19 世纪 80 年代"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木质马车；钢水箱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "它是由一个安装在一个木质马车上的钢水箱形成的"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以木车承钢箱，兼顾农用与家用取水",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "可以农用，也可以家用"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记弗菲水车，不记其他运水器具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "水箱的蓄水量可以是 180 加仑或 250 加仑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记形制与用途，不记其产量",
+     "state": "inferred",
+     "basis": "来源只记使用范围",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在一战期间，它在澳大利亚、欧洲和中东都得以广泛使用"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

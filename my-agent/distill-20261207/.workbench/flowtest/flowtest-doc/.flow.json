@@ -1,0 +1,29 @@
+{
+  "doc_id": "flowtest-doc",
+  "attempts": {
+    "batch-01": 2
+  },
+  "resolved": [
+    {
+      "at": "2026-12-06 01:15",
+      "fixed": 2
+    }
+  ],
+  "history": [
+    {
+      "at": "2026-12-06 01:15",
+      "event": "repair",
+      "batch": "batch-01",
+      "attempt": 1,
+      "rejects": 3
+    },
+    {
+      "at": "2026-12-06 01:15",
+      "event": "repair",
+      "batch": "batch-01",
+      "attempt": 2,
+      "rejects": 3
+    }
+  ],
+  "updated": "2026-12-06 01:15"
+}

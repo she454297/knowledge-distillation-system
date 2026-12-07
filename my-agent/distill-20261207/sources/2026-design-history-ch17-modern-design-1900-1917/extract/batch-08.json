@@ -1,0 +1,1358 @@
+{
+ "doc_id": "2026-design-history-ch17-modern-design-1900-1917",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-munich-rooms-1910-salon-ch17",
+   "title": "1910 年沙龙上的慕尼黑工作室 18 个房间",
+   "description": "1910 年一次沙龙上，慕尼黑工作室展示 18 个房间的家具，法式风格遭遇强有力挑战；法国评论界反响强烈，有人震惊于德国人把装饰挪到法国且每个细节都影响整体；参展者含里默斯米德、布鲁诺·保罗、卡尔·贝尔奇奇、奥托·巴尔；批评家弗努尔称\"我们拉丁式的品位永远无法向德国的品位靠拢\"。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "沙龙中的外国工作室集体展",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "在 1910 年的一次沙龙上，法式风格迎来了慕尼黑工作室强有力的挑战"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1910 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "在 1910 年的一次沙龙上"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎（沙龙展场，本章未记具体场馆）",
+     "state": "inferred",
+     "basis": "沙龙具体场馆本章未记",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "法式风格迎来了慕尼黑工作室强有力的挑战"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "理查德·里默斯米德、布鲁诺·保罗、卡尔·贝尔奇奇（1873—1933年）、奥托·巴尔（生卒年不详）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "如理查德·里默斯米德（Richard Riemerschmid）、布鲁诺·保罗（Bruno Paul）、卡尔·贝尔奇奇（Karl Bertsch, 1873—1933 年）和奥托·巴尔（Otto Baur，生卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "慕尼黑工作室以整组室内空间进入法国沙龙",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "慕尼黑工作室展示了 18 个房间的家具"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以 18 个房间的整体陈列展示德国式\"每个细节都对整体产生影响\"的装饰方法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "一些人对于德国人如此高效率地将装饰挪到法国并且每一个细节都对整体产生影响的这种装饰方式感到前所未有的震惊"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "法国设计师分化为\"建设者\"与\"善用色彩者\"两派",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "那些被德国技术的高效性和冷静的管理深深影响的设计师被我们称为“建设者”（constructeur）"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "批评界多有蔑视，弗努尔称拉丁品位无法向德国品位靠拢，但展览仍潜移默化影响法国设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "莫里斯·弗努尔（Maurice Verneuil）说道：“我们拉丁式的品位永远无法向德国的品位靠拢。”"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "秋季沙龙主席邀请这些慕尼黑设计师到巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "秋季沙龙的主席弗朗茨·乔代恩（Frantz Jourdain, 1847—1935年）邀请这些慕尼黑的设计师们来到巴黎"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记沙龙名称、展期与观众反应的具体统计",
+     "state": "inferred",
+     "basis": "沙龙名称与展期本章无据",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "在 1910 年的一次沙龙上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次\"家具入侵\"把德国方法带进巴黎，法国现代室内设计的两条路线由此分化。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-constructeur-colorists-ch17",
+   "title": "法国装饰艺术的两派：\"建设者\"与\"善用色彩者\"",
+   "description": "受德国技术高效性与冷静管理影响的设计师被称为\"建设者\"（constructeur），对德国式强烈明亮色彩保有敬意者被称为善用色彩者；后者在装饰艺术社会圈中位置重要，持续为年度沙龙提供设计和新理念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法国装饰艺术分为重结构与重色彩两派，前者受德国方法影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "那些被德国技术的高效性和冷静的管理深深影响的设计师被我们称为“建设者”（constructeur）"
+      },
+      {
+       "block": "S0166",
+       "quote": "而那些对德国式的强烈明亮色彩保有敬意的设计师被我们称为善用色彩者"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "constructeur（建设者）；善用色彩者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "被我们称为“建设者”（constructeur）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "分野直接源于 1910 年慕尼黑工作室在巴黎的展示",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "在 1910 年的一次沙龙上，法式风格迎来了慕尼黑工作室强有力的挑战"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "弗朗西斯·乔代恩（建设者代表）；立体派宅院的参与者（色彩派代表）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "这位主席的儿子弗朗西斯（Francis）正是一位“建设者”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "善用色彩者持续为年度沙龙提供设计与新理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "善用色彩者在装饰艺术社会圈中其实有着很重要的位置，并持续为年度的沙龙展览提供源源不断的设计和新理念"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "两派与鲁尔曼式\"复古法国风格\"长期竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "持续地与形式更简化的“建设者”思想，和埃米尔·雅克·鲁尔曼（Emile-Jacques Ruhlmann）这种选择采用几个世纪前法国风格的艺术家的艺术风格保持一种竞争"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两派的组织形态与成员名单",
+     "state": "inferred",
+     "basis": "组织形态与成员本章无据",
+     "evidence": [
+      {
+       "block": "S0166",
+       "quote": "被我们称为善用色彩者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "用\"结构 vs 色彩\"给一个国家的装饰艺术分派，是本章最有用的一组分析范畴。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-francis-jourdain-ch17",
+   "title": "弗朗西斯·乔代恩",
+   "description": "1876—1958 年，秋季沙龙主席弗朗茨·乔代恩之子，\"建设者\"与未来家具设计领军人物；1903 年即在秋季沙龙展出作品，持续简化并以很低价格出售；1912 年建立现代工作室（Ateliers Modernes）；是第一个把家具的功能信奉为设计准则的设计师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Francis Jourdain, 1876—1958 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "弗朗西斯·乔代恩（Francis Jourdain, 1876—1958年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1876—1958 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0157",
+       "quote": "弗朗西斯·乔代恩（Francis Jourdain, 1876—1958年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；\"建设者\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "这位主席的儿子弗朗西斯（Francis）正是一位“建设者”，也是未来家具设计的领军人物"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "其父为秋季沙龙主席弗朗茨·乔代恩（1847—1935年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "秋季沙龙的主席弗朗茨·乔代恩（Frantz Jourdain, 1847—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1903 年秋季沙龙展出作品；1912 年建立现代工作室（Ateliers Modernes）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "弗朗西斯其实在1903年秋季沙龙上展出自己的作品了"
+      },
+      {
+       "block": "S0167",
+       "quote": "1912年建立了自己的工作室——现代工作室（Ateliers Modernes）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "第一个把家具的功能信奉为家具设计准则的设计师；既非工艺美术运动成员，也非制造联盟成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "但他的的确确是第一个将家具的功能信奉为家具设计准则的设计师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其具体家具作品与生产量",
+     "state": "inferred",
+     "basis": "具体作品与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "以很低的价格卖出"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"功能作为准则\"这句话在法国由他第一个说出，而他不属于任何一派组织——这是本章的微妙之处。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "actor",
+   "id": "institution-ateliers-modernes-ch17",
+   "title": "现代工作室（Ateliers Modernes）",
+   "description": "弗朗西斯·乔代恩 1912 年建立的工作室；其经营方式是以持续简化作品、以很低价格出售来盈利，在沙龙展出与其他设计师昂贵奢华设计完全不同的简约风格，目标是给客户\"不昂贵但整洁\"的感觉。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Ateliers Modernes（现代工作室）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1912年建立了自己的工作室——现代工作室（Ateliers Modernes）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "乔代恩个人的家具工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "建立了自己的工作室"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "1912年建立了自己的工作室——现代工作室（Ateliers Modernes）"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "弗朗西斯·乔代恩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "弗朗西斯其实在1903年秋季沙龙上展出自己的作品了"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "简化形体的低价家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "只是他通常继续简 化他的作品，然后以很低的价格卖出"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "以\"不昂贵但整洁\"为定位，区别于同场的昂贵奢华设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "他想要给客户一种不昂贵但整洁的感觉"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量、销售渠道与存续时间",
+     "state": "inferred",
+     "basis": "产量、渠道与存续本章无据",
+     "evidence": [
+      {
+       "block": "S0167",
+       "quote": "通过这种盈利方式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "低价而整洁——这条定位把\"现代主义\"从风格问题变成了市场问题。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gaillard-ch17",
+   "title": "欧仁·盖拉德",
+   "description": "萨穆尔·宾新艺术风格工作室成员，后逐渐将唯理主义应用到家具设计；某种程度上是乔代恩追寻极简主义的先驱与引路人；1906 年出版《关于家具》，主张\"单一家具的价值会因为设计的特殊意义和目的而升值\"，强调家具要\"美观且实用\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Eugène Gaillard（本章未记生卒年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "尤金·盖拉德(Eugène Gaillard)"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；设计著作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "但后来逐渐将唯理主义应用到家具设计当中"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "萨穆尔·宾（Samuel Bing）的新艺术风格工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "是萨穆尔·宾(Samuel Bing)的新艺术风格工作室的一员"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《关于家具》（A propos du mobilier，1906）；家具设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "1906年，盖拉德出版了一本名为《关于家具》（A propos du mobilier）的书"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《关于家具》：\"单一家具的价值会因为设计的特殊意义和目的而升值\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "书中写道：“单一家具的价值会因为设计的特殊意义和目的而升值”"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被视为乔代恩极简主义的先驱与引路人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "从某种程度上来说，他是乔代恩追寻极简主义的先驱和引路人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与代表家具作品",
+     "state": "inferred",
+     "basis": "生卒年与具体作品本章无据",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "尤金·盖拉德(Eugène Gaillard)"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "从新艺术阵营内部反出来，他的唯理主义比乔代恩更早一步。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-a-propos-du-mobilier-ch17",
+   "title": "《关于家具》（A propos du mobilier, 1906）",
+   "description": "盖拉德 1906 年出版的家具论著，主张单一家具的价值因设计的特殊意义和目的而升值，强调家具要\"美观且实用\"。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "A propos du mobilier（《关于家具》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一本名为《关于家具》（A propos du mobilier）的书"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "家具设计论著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "盖拉德出版了一本名为《关于家具》（A propos du mobilier）的书"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "欧仁·盖拉德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "盖拉德出版了一本"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1906 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "1906年，盖拉德出版了一本名为《关于家具》（A propos du mobilier）的书"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "主张单一家具的价值由设计的特殊意义和目的决定，强调美观且实用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "书中写道：“单一家具的价值会因为设计的特殊意义和目的而升值”，并且强调家具要“美观且实用”"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "以\"目的\"与\"实用\"为家具价值判据，属唯理主义路线",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "但后来逐渐将唯理主义应用到家具设计当中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出版社、页数与影响范围",
+     "state": "inferred",
+     "basis": "出版社、页数与影响本章无据",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一本名为《关于家具》（A propos du mobilier）的书"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一本 1906 年的小书，把家具评价从\"样式\"转到\"目的\"——法国功能主义的文本起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-folding-bed-ch17",
+   "title": "折叠床（\"囚犯的家具\"，1903）",
+   "description": "1903 年家具设计师皮埃尔（1869—1941年）与托尼·塞勒斯海姆（均曾在新艺术风格工作室工作）联合建筑师查尔斯·普伦米特（1861—1928年）推出的折叠床设计：不用时可放进衣柜；弗朗茨·乔代恩拥护此理念，但该设计被市民与百货公司拒绝。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "可折叠床（兼作衣柜收纳）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "合作推出了一个折叠床的设计理念"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "皮埃尔（Pierre, 1869—1941年）、托尼·塞勒斯海姆（Tony Selmersheim）、查尔斯·普伦米特（Charles Plumet, 1861—1928年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "家具设计师皮埃尔(Pierre, 1869—1941年)和托尼·塞勒斯海姆(Tony Selmersheim)，都曾在新艺术风格工作室工作过，并且和建筑师查尔斯·普伦米特(Charles Plumet, 1861—1928年)合作"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1903 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "然而在1903年，家具设计师皮埃尔(Pierre, 1869—1941年)和托尼·塞勒斯海姆"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料，仅记其收纳方式",
+     "state": "inferred",
+     "basis": "材料与构造本章未记",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这种折叠床在不用的时候就可以放在衣柜里"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以折叠收纳节省居住空间，不用时收入衣柜",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "这种折叠床在不用的时候就可以放在衣柜里"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "被称为\"囚犯的家具\"，遭市民与百货公司拒绝，但获弗朗茨·乔代恩拥护",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "然而这款被称为“囚犯的家具”却遭到市民和百货公司的拒绝"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记其尺寸、存世实物与生产数量",
+     "state": "not_found",
+     "scope": "尺寸、实物与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "一个折叠床的设计理念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其专利与制造方",
+     "state": "inferred",
+     "basis": "专利与制造方本章无据",
+     "evidence": [
+      {
+       "block": "S0168",
+       "quote": "合作推出了一个折叠床的设计理念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"囚犯的家具\"这个绰号说明：功能主义的失败往往不在技术，而在生活想象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-maison-cubiste-1912-ch17",
+   "title": "立体派宅院（Maison Cubiste，1912 年沙龙）",
+   "description": "1912 年沙龙展出的\"立体派宅院\"项目：内部三个房间、全尺寸外观，由 12 位艺术家与立体派艺术家协作完成，设计师安德烈·马尔（1885—1932年）领头；外观由雷蒙德·杜尚－维伦（1876—1918年）设计，基于经典的小平面元素；室内家具、地毯、陶瓷用厚重颜色与粗犷形式，是设计的折中产物。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "沙龙中的建筑与室内整体展示项目",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "那就是在1912年沙龙展出的立体派宅院（Maison Cubiste）"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "在1912年沙龙展出的立体派宅院"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "12 位艺术家与立体派艺术家；安德烈·马尔（领头）、雷蒙德·杜尚－维伦（外观）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "这个项目总共有12位艺术家和立体派艺术家协作完成，并且由设计师安德烈·马尔（André Mare, 1885—1932年）领头"
+      },
+      {
+       "block": "S0169",
+       "quote": "由艺术家雷蒙德·杜尚－维伦（Raymond Duchamp-Villon, 1876—1918年）设计的对称外观"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "善用色彩者持续为年度沙龙提供新理念，立体派绘画语言被引入室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "善用色彩者在装饰艺术社会圈中其实有着很重要的位置"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以全尺寸外观加三个房间的内部陈列，把立体派绘画的平面与体量关系搬进建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "这个项目内部由三个房间组成，并且采用全尺寸的外观"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "外观基于经典的小平面元素，可视为立体派对光滑平面中远景与量感的替代产物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "设计的对称外观基于经典的小平面元素，可以参照立体派艺术家对光滑平面中平面的远景和量的一种替代产物"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "室内三居是折中产物：家具、地毯、陶瓷都用厚重颜色与粗犷形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "但是展示馆中的三居其实是设计的折中产物，家具、地毯和陶瓷都使用厚重的颜色和粗犷的艺术形式"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "其影响延续到 20 世纪 20 年代，与\"建设者\"及鲁尔曼式复古风格竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "这种影响一直持续到20世纪20年代都未停止"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记 12 位艺术家的完整名单与展场位置",
+     "state": "inferred",
+     "basis": "艺术家名单与展场本章无据",
+     "evidence": [
+      {
+       "block": "S0169",
+       "quote": "总共有12位艺术家和立体派艺术家协作完成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把绘画的立体主义\"盖\"成一栋房子，是 1912 年最激进也最折中的一次空间实验。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-le-corbusier-ch17",
+   "title": "勒·柯布西耶（查尔斯·让妮雷）",
+   "description": "1887—1965 年，瑞士建筑师，在法国积极介绍现代建筑与设计原则；1912 年出版《德国的装饰艺术运动》，称法国装饰艺术现状\"不管格拉塞，不管拉斯金，不管莫里斯\"，并称赞德国实用艺术新方向；1917 年定居巴黎，进行建筑实践并建工作室生产现代家具。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Jeanneret，又名 Le Corbusier, 1887—1965 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "瑞士建筑师勒·柯布西耶（Le Corbusier, 1887—1965年）"
+      },
+      {
+       "block": "S0170",
+       "quote": "以瑞士建筑学家查尔斯·让妮雷（Charles Jeanneret）又名勒·柯布西耶为代表"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1887—1965 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "勒·柯布西耶（Le Corbusier, 1887—1965年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；现代设计推广者；家具生产者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "在巴黎，他进行建筑实践并建了工作室生产现代家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《德国的装饰艺术运动》（1912）；巴黎的建筑实践与家具工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur le Mouvement d'Art Décoratif en Allemagne）的书"
+      }
+     ]
+    },
+    {
+     "key": "writings",
+     "value": "《德国的装饰艺术运动》：称法国现状\"不管格拉塞，不管拉斯金，不管莫里斯\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫里斯”"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "与对德国风格保持怀疑的批评家相比，他在法国积极介绍现代建筑与设计原则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "却在法国积极介绍现代建筑和设计原则"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其 1917 年后的具体建筑作品",
+     "state": "inferred",
+     "basis": "1917 年后作品本章无据",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "并在1917年定居巴黎"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"不管拉斯金，不管莫里斯\"——柯布西耶用一本书把法国的工艺美术传统一笔勾销。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-etude-mouvement-art-decoratif-ch17",
+   "title": "《德国的装饰艺术运动》（1912）",
+   "description": "勒·柯布西耶 1912 年出版的著作，称法国装饰艺术现状基本是\"不管格拉塞，不管拉斯金，不管莫里斯\"，并称赞他在德国观察到的实用艺术新方向；通过比较，表达法国所处毫无亮点、无可展示的尴尬境地；争论核心直指法国较其瑞士同胞表现出的更多缺点。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Étude sur le Mouvement d'Art Décoratif en Allemagne",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "《德国的装饰艺术运动》（Étude sur le Mouvement d'Art Décoratif en Allemagne）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "设计调查报告／论著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "勒·柯布西耶在1912年出版了一本"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "勒·柯布西耶（查尔斯·让妮雷）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "以瑞士建筑学家查尔斯·让妮雷（Charles Jeanneret）又名勒·柯布西耶为代表"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1912 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "在1912年出版了一本名为《德国的装饰艺术运动》"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "批评法国装饰艺术现状，称赞德国实用艺术新方向，比较两国优劣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "并且称赞那些他在德国观察到的实用艺术的新方向"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "以\"不管格拉塞，不管拉斯金，不管莫里斯\"否定法国既有传统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "不管格拉塞，不管拉斯金，不管莫里斯"
+      }
+     ]
+    },
+    {
+     "key": "audience",
+     "value": "法国建筑与设计界",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "通过比较，他表达出法国所处的那种毫无亮点，无可展示的尴尬境地"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该书的出版社与法文版发行量",
+     "state": "inferred",
+     "basis": "出版社与发行量本章无据",
+     "evidence": [
+      {
+       "block": "S0170",
+       "quote": "一本名为《德国的装饰艺术运动》（Étude sur le Mouvement d'Art Décoratif en Allemagne）的书"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "由一位瑞士人写书告诉法国人\"你们落后了\"，这本书是法德设计竞争的舆论转折点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-france-germany-gap-ch17",
+   "title": "1900—1914 年法德设计的分野：法国强在艺术，德国强在组织",
+   "description": "1900 年万国博览会至一战之间，法国的文化优势主要来自绘画、雕塑、建筑与时装的革新；新艺术已沦为被商业制造商滥用的装饰图案词汇；法国缺失对多种形式商业活动的理解（从电水壶到船舱内设计再到家具制造，都只限于设计层面）；德国现代艺术远落后于法国，但制造联盟的先进思想使国内市场蓬勃、对国外市场充满野心。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法国胜在艺术革新，德国胜在产业组织与市场野心；法国把设计停留在\"设计\"层面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "法国的文化优势主要来自绘画、雕塑、建筑和时尚的革新运动"
+      },
+      {
+       "block": "S0171",
+       "quote": "但是德意志工艺联盟的先进思想让国内的整个市场都朝气蓬勃，对国外市场充满了野心和抱负"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "法国缺失对多种形式商业活动的理解：从电水壶到船只内舱设计再到家具制造，都只限于设计这一层面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "法国缺失的还有那些对多种形式商业活动的理解，从电水壶到船只的内舱设计，再到家具的制造"
+      },
+      {
+       "block": "S0171",
+       "quote": "可以看出所有的这些还都仅仅只限于设计这一层面"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "新艺术已沦落为装饰图案词汇，被商业制造商不分青红皂白大量应用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "新艺术已沦落为一个装饰图案的词汇，这种装饰图案被商业制造商不分青红皂白地大量应用于产品生产"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "法国批评界的抵触情绪渐渐转为对德国艺术有效性与影响力的认可",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "法国那种强烈的抵触情绪和批评家的反抗也渐渐地转为对德国艺术的有效性和影响力的一种认可"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "双方都力图在国际市场通过实用艺术占领更多份额",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "从而也使双方都能更有力地在国际市场中通过实用艺术占领更多的市场份额"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记份额、产量等量化比较",
+     "state": "inferred",
+     "basis": "量化比较本章无据",
+     "evidence": [
+      {
+       "block": "S0171",
+       "quote": "通过实用艺术占领更多的市场份额"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这是全章的总判断，也是理解 20 世纪设计重心为何从法国转向德国的关键一段。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "patron",
+   "role": "actor",
+   "id": "person-doucet-jacques-ch17",
+   "title": "杰克斯·多塞特",
+   "description": "1853—1929 年，现代艺术与设计的奠基人之一，时装设计师／收藏家；收集非洲艺术品，并购买毕加索的原始立体主义绘画《阿维尼翁的少女们》；波烈曾为其工作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Jacques Doucet, 1853—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "杰克斯·多塞特（Jacques Doucet, 1853—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1853—1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "杰克斯·多塞特（Jacques Doucet, 1853—1929年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "时装设计师；艺术收藏家；赞助人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "现代艺术和设计的奠基人杰克斯·多塞特"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自有时装屋（本章未记名称）",
+     "state": "inferred",
+     "basis": "时装屋名称本章未记",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "曾经为多塞特工作过的波雷特"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "收藏非洲艺术品；购藏毕加索《阿维尼翁的少女们》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "多塞特收集非洲艺术品，并且购买了毕加索的原始立体主义绘画作品《阿维尼翁的少女们》(Demoiselles d'Avignon)"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "被视为法国艺术发展的奠基人之一，对法国艺术发展起到不可磨灭的作用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "都对法国艺术的发展起到了不可磨灭的作用"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其收藏规模与藏品去向",
+     "state": "inferred",
+     "basis": "收藏规模与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "多塞特收集非洲艺术品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "高级时装商兼前卫收藏家——法国现代主义的资金与品味正是从这种双重身份里来的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-french-architects-modern-ch17",
+   "title": "法国建筑师以技术与城市规划推动现代设计",
+   "description": "与家具设计师同期，建筑师亦以同样方式推进：使用钢筋混凝土的先驱奥古斯特·佩雷（1874—1954年）、提出新工业城市方案的托尼·加尼尔（1869—1948年），以及鼓励法国建筑师与设计家投入当代建筑与设计浪潮的勒·柯布西耶（1887—1965年）。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "法国现代设计不只由装饰艺术家推动，建筑师以新材料与城市规划同步推进",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "建筑师们也采用了同样的方式"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "奥古斯特·佩雷（1874—1954年）；托尼·加尼尔（1869—1948年）；勒·柯布西耶（1887—1965年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "如使用钢筋混凝土的先驱奥古斯特·佩雷（Auguste Perret, 1874—1954年）"
+      },
+      {
+       "block": "S0158",
+       "quote": "提出的新的工业城市城市化方案的托尼·加尼尔（Tony Garnier, 1869—1948年）"
+      },
+      {
+       "block": "S0158",
+       "quote": "勒·柯布西耶（Le Corbusier, 1887—1965年）"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "钢筋混凝土；工业城市（cité industrielle）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "使用钢筋混凝土的先驱"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "以材料技术与城市方案进入设计改革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "提出的新的工业城市城市化方案"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "鼓励法国建筑师与设计家投入当代建筑与设计的飞速进步",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "鼓励法国建筑学家和设计家投入到当代建筑和设计飞速进步浪潮中来的瑞士建筑师勒·柯布西耶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记佩雷与加尼尔的具体作品",
+     "state": "inferred",
+     "basis": "具体作品本章无据",
+     "evidence": [
+      {
+       "block": "S0158",
+       "quote": "建筑师们也采用了同样的方式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "装饰艺术在法国从来不是孤立的门类，它与钢筋混凝土和工业城市方案同时发生。",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,2553 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-bauhaus-weimar-ch21",
+   "title": "魏玛包豪斯（Staatliches Bauhaus in Weimar）",
+   "description": "1919 年年初格罗皮乌斯已出任校长；校舍与部分教员沿用凡·德·维尔德为魏玛工艺美术学校所设；仍用工作室授课，但每室配一位“形式导师”与一位“工作室导师”，把艺术家这一角色引入设计过程。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他已是魏玛包豪斯的校长了"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "公立的工艺美术学校（沿用原魏玛工艺美术学校校舍）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1919 年年初格罗皮乌斯已在任",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "魏玛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他已是魏玛包豪斯的校长了"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "沃尔特·格罗皮乌斯（校长）；亨利·凡·德·维尔德（校舍设计者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "承自魏玛工艺美术学校的校舍与部分教员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "按手工业门类设置的工作室教学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "包豪斯与德国的其他工艺美术院校一样继续使用着工作室授课模式"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记建校法令、学生人数与经费来源",
+     "state": "not_found",
+     "scope": "法令与人数本章无据",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他已是魏玛包豪斯的校长了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所借来的校舍、一批留用的教员，和一个新角色：形式导师。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-form-master-double-track-ch21",
+   "title": "形式导师与工作室导师的双轨制",
+   "description": "格罗皮乌斯在每一个工作室同时配备一位艺术家（形式导师）与一位手工艺人（工作室导师）；艺术家由此作为一个全新角色被引入设计过程，而两种背景的差异也造成了持续的紧张。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "每个工作室由艺术家与手工艺人各一人共同主持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "格罗皮乌斯在每一个工作室中都配备了一位艺术家或“形式导师”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "形式导师负责介绍新思想，工作室导师负责技艺",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "其中最为主要的差别就在于形式导师的主要任务是介绍新思想"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃尔特·格罗皮乌斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "格罗皮乌斯在每一个工作室中都配备了一位艺术家或“形式导师”"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "包豪斯仍沿用工艺美术院校的工作室授课模式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "继续使用着工作室授课模式"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "艺术家角色的引入使设计过程包含观念与技艺两端",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "艺术家这个全新的角色就被引入到了设计的过程中来"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "两种背景并存造成紧张氛围，但本章称仍产生成功结果",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "形式导师与工作室导师截然不同的背景则创造出一种紧张的氛围"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这一建制成为包豪斯区别于其他工艺美术学校的主要之处",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "包豪斯的工作室显然与其他工艺美术学校中的有所不同"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记导师薪酬、课时与聘任合同",
+     "state": "not_found",
+     "scope": "聘任细节本章无据",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "配备了一位艺术家或“形式导师”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一间工作室里站着两个人：一个管想法，一个管手艺。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-feininger-ch21",
+   "title": "里奥奈尔·法宁格（Lyonel Feininger）",
+   "description": "1871—1956，包豪斯教员；包豪斯成立宣言封面所绘“社会主义大教堂”木刻版画的作者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lyonel Feininger",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1871—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "包豪斯教员；版画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "由包豪斯教员里奥奈尔·法宁格"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《包豪斯宣言》封面木刻（社会主义大教堂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出生地、师承与其他作品",
+     "state": "not_found",
+     "scope": "生平细节本章无据",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "宣言的第一眼不是文字，是他的木刻。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bauhaus-manifesto-woodcut-ch21",
+   "title": "《包豪斯宣言》封面木刻",
+   "description": "法宁格 1919 年为包豪斯成立宣言所作封面木刻，画面为一座“社会主义大教堂”；图 21.07 所载。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《包豪斯宣言》封面（社会主义大教堂）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "绘有社会主义大教堂的宣言封面"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "宣言封面木刻版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "创作的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "里奥奈尔·法宁格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1919",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "图 21.07：里奥奈尔·法宁格，《包豪斯宣言》，插图，1919 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木刻版（本章未记纸张）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "创作的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "以木刻版画印制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "创作的木刻版画"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以社会主义大教堂图解宣言的乌托邦理想",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他展现了自己的乌托邦理想"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指宣言封面一幅插图，非宣言全文",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "《包豪斯宣言》，插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该木刻的尺寸、印数与版本",
+     "state": "not_found",
+     "scope": "尺寸与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "图 21.07：里奥奈尔·法宁格，《包豪斯宣言》，插图，1919 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个教堂的图像，替一份纲领说了第一句话。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-socialist-cathedral-ch21",
+   "title": "社会主义大教堂",
+   "description": "格罗皮乌斯构想的这座大教堂，由不同手工业门类汇聚而成，是遵循共同目的而建的“伟大建筑奇迹”；它既是宣言的图景，也是包豪斯教学组织的隐喻。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "各手工业门类为共同目的汇聚，才成就伟大的建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "这座遵循着共同目的而建的大教堂，是由不同的手工业门类汇聚到一起后所呈现出来的伟大建筑奇迹"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“社会主义大教堂”命名这一共同体的目标",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "绘有社会主义大教堂的宣言封面"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃尔特·格罗皮乌斯（构想）；里奥奈尔·法宁格（绘图）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "在包豪斯成立宣言中，他展现了自己的乌托邦理想"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "战后德国对共同体与精神重建的想象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "他展现了自己的乌托邦理想"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "共同目的先于分工：先有教堂，再有工种",
+     "state": "inferred",
+     "basis": "由“遵循共同目的而建”与“门类汇聚”推出",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "遵循着共同目的而建的大教堂"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "宣言封面图像；打破艺术与手工艺界限的办学方针",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他试图打破艺术与手工艺之间的界限"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该词是否出自格罗皮乌斯本人笔下的宣言原文",
+     "state": "not_found",
+     "scope": "措辞出处本章无据",
+     "evidence": [
+      {
+       "block": "S0060",
+       "quote": "绘有社会主义大教堂的宣言封面"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "教堂是图，也是组织原则：先有共同目的，才分工种。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-schlemmer-ch21",
+   "title": "奥斯卡·施莱默（Oskar Schlemmer）",
+   "description": "1888—1943，包豪斯教员；1922 年所作环绕校名的人物侧面头像成为包豪斯校徽并沿用至闭校；1923 年接管剧场工作室，此前短暂供职于壁画及雕塑工作室。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Oskar Schlemmer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1943",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "德国的奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "包豪斯教员；剧场工作室主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "在1923年接管学校的剧场工作室之前，施莱默短暂地供职于壁画及雕塑工作室"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "成为教员的艺术家还有德国的奥斯卡·施莱 默"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "包豪斯校徽（1922）；剧场工作室的舞台实验",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽"
+      },
+      {
+       "block": "S0068",
+       "quote": "图 21.08：奥斯卡·施莱默，包豪斯标志，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出生地、师承与著作",
+     "state": "not_found",
+     "scope": "生平细节本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个人像绕着一个校名转——这就是那枚用到底的校徽。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-bauhaus-logo-ch21",
+   "title": "包豪斯校徽",
+   "description": "施莱默 1922 年所作，人物侧面头像环绕学校名称；1922 年起成为包豪斯校徽，并沿用至学校最终闭校。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "包豪斯校徽",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "成为包豪斯的校徽"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "标志（校徽）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "成为包豪斯的校徽"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "奥斯卡·施莱默",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1922",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "图 21.08：奥斯卡·施莱默，包豪斯标志，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以人物侧面头像环绕校名，使名称成为图形的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "环绕着学校名称的人物侧面"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记制作材料与工艺",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0068",
+       "quote": "包豪斯标志，1922 年"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "作为学校标志使用，直至闭校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "并沿用至最终闭校"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指校徽图案本身，不含印刷品上的各种应用版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "成为包豪斯的校徽"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记校徽的尺寸规范与使用手册",
+     "state": "not_found",
+     "scope": "使用规范本章无据",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "并沿用至最终闭校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "校名被人物头像围住，名字就成了图形。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-abolish-titles-ch21",
+   "title": "取消职称以削弱教授光环",
+   "description": "为培养具有创造力的群体、打破艺术与手工艺的界限，格罗皮乌斯取消职称，以削弱教授头上的光环。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "取消职称可削弱教师的身份光环，促成平等共同体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "并通过取消职称来减弱教授头上的光环"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以取消职称作为打破艺术与手工艺界限的制度手段",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他试图打破艺术与手工艺之间的界限，并通过取消职称来减弱教授头上的光环"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "沃尔特·格罗皮乌斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他试图打破艺术与手工艺之间的界限"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "目标是为新世界培养一个具有创造力的群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "为了培养一个具有创造力的群体"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "头衔造成等级，等级妨碍共同创作",
+     "state": "inferred",
+     "basis": "由“取消职称”与“减弱光环”的因果关系推出",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "减弱教授头上的光环"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记取消职称的具体年份与教师反应",
+     "state": "not_found",
+     "scope": "实施年份本章无据",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "通过取消职称来减弱教授头上的光环"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "制度上先拆掉等级，才谈得上“共同目的”。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-vorkurs-ch21",
+   "title": "基础课（Vorkurs）",
+   "description": "包豪斯教程中至为关键的环节，为进入专业工作室打基础；由伊顿主持，以大量练习承载其对比理论，学生据不同纹理雕木板、以羽毛软藤绳子等材料作雕塑、到自然中写生并分析名作构成。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "进入专业工作室之前须先经过统一的感知与材料训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以无数练习构成的课程承载对比理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "贯穿有无数练习的基础课程是伊顿对比理论的中心"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "约翰内斯·伊顿（主持）；沃尔特·格罗皮乌斯（聘请）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "伊顿对孩子们如何表现艺术能力有强烈兴趣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "他对于孩子们如何表现艺术能力有着强烈的兴趣"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "先训练观察与分析，再谈创作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "通过培养学生自觉性、强化观察与分析能力的训练塑造出完人"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "按纹理雕刻木板；以羽毛、软藤、绳子作雕塑；自然写生与名作构成分析",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "并且使用如羽毛、软藤乃至绳子之类的特殊材质进行雕塑创作"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "学生带着“丰富的视觉词汇”进入工作室，能胜任多元材质任务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "最终，带着丰富的视觉词汇进入工作室，并能够胜任多元材质的设计任务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记基础课的周课时与修业年限",
+     "state": "not_found",
+     "scope": "课时与年限本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "基础课是包豪斯教程中至关重要的一个环节"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先练眼睛和手，再进工作室。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "subject",
+   "id": "person-itten-ch21",
+   "title": "约翰内斯·伊顿（Johannes Itten）",
+   "description": "1888—1967，瑞士艺术家，受格罗皮乌斯聘请主持包豪斯基础课；以对比理论为核心，重视培养学生的自觉性与观察分析能力；崇拜拜火教（Mazdaznan），其信仰影响全校，食堂因此仅提供素食。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Johannes Itten",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1967",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "约翰内斯·伊顿（Johannes Itten, 1888—1967）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；基础课主持人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "被格罗皮乌斯聘请来担任这门课程的教学工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "被格罗皮乌斯聘请来担任这门课程的教学工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "包豪斯基础课程体系；对比理论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "贯穿有无数练习的基础课程是伊顿对比理论的中心"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "以自觉性、观察与分析训练塑造“完人”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "通过培养学生自觉性、强化观察与分析能力的训练塑造出完人"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "未在教学中支持格罗皮乌斯的办学理念，终被莫霍利·纳吉取代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "后者并未在教学中展现出对格罗皮乌斯办学理念的支持"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "其拜火教信仰影响全校，食堂因而仅提供素食",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "他对拜火教（Mazdaznan）的精神信仰极为崇拜，并将之灌输给新生们"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出生地、离开包豪斯后的去向",
+     "state": "not_found",
+     "scope": "生平与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个把宗教带进基础课的人，最后被一个工业派取代。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-itten-contrast-theory-ch21",
+   "title": "伊顿的对比理论",
+   "description": "以对比关系为核心的造型理论：纹理、色彩、材质、形状、质感之间的对比与互补，是一切练习的组织原则；1923 年施密特的展览海报被举为该理论“明确的展示”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "造型训练应以对比关系为组织原则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "贯穿有无数练习的基础课程是伊顿对比理论的中心"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "学生按不同纹理雕刻木板，探讨对比色之间的关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "对比色之间的关系"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "约翰内斯·伊顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "伊顿对比理论的中心"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "对比在多种材料上同时展开：纤维、色彩、形状、质感",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "充分地展现了纤维、色彩、形状和质感之间的对比及互补关系"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "奥特的编织地毯；施密特 1923 年展览海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "伊顿的对比关系理论在约斯特·施密特为1923年展览所做的海报中得到了明确的展示"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "成为包豪斯基础课的理论内核，并在展览海报中公开呈现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "这是一种在多种组合元素，如造型、质感、尺寸和色调中追求协调感的理念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该理论的成书与出版情况",
+     "state": "not_found",
+     "scope": "著作本章无据",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "伊顿对比理论的中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "对比不是效果，是课程的组织方式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-otte-ch21",
+   "title": "贝妮塔·奥特（Benita Otte）",
+   "description": "1892—1976，编织工作室学生；所作手工编织地毯以复杂的样式展现纤维、色彩、形状与质感之间的对比及互补关系。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Benita Otte",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "编织工作室中的学生贝妮塔·奥特（Benita Otte, 1892—1976）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1976",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "贝妮塔·奥特（Benita Otte, 1892—1976）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "编织工作室学生；编织设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "编织工作室中的学生贝妮塔·奥特"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯编织工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "编织工作室中的学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "儿童房小地毯（1923）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图 21.09：贝妮塔·奥特，儿童房小地毯，1923 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学年份与毕业后去向",
+     "state": "not_found",
+     "scope": "入学与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "编织工作室中的学生贝妮塔·奥特（Benita Otte, 1892—1976）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "她的地毯被用来证明伊顿的理论确实能落地。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "textile",
+   "role": "subject",
+   "id": "work-otte-rug-ch21",
+   "title": "儿童房小地毯",
+   "description": "贝妮塔·奥特 1923 年所作手工编织地毯，用于儿童房；以复杂样式呈现纤维、色彩、形状与质感之间的对比与互补。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "儿童房小地毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图 21.09：贝妮塔·奥特，儿童房小地毯，1923 年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "手工编织地毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "手工编织地毯"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "贝妮塔·奥特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图 21.09：贝妮塔·奥特"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1923",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "儿童房小地毯，1923 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "纤维（本章未记具体材质与配比）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "充分地展现了纤维、色彩、形状和质感之间的对比及互补关系"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "手工编织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "手工编织地毯"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "儿童房",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "儿童房小地毯"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以对比与互补关系组织纹样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0070",
+       "quote": "样式复杂的手工编织地毯中充分地展现了纤维、色彩、形状和质感之间的对比及互补关系"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指图 21.09 所示一件，非系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "图 21.09：贝妮塔·奥特，儿童房小地毯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、道数与现藏",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "儿童房小地毯，1923 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一块小地毯，被当作理论验证的样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-workshop-tension-ch21",
+   "title": "两种背景造成的紧张",
+   "description": "其他工艺美术学校教学生如何制造家具、陶器、墙毯、彩色玻璃与金属器物；包豪斯的形式导师却以介绍新思想为务。两种背景的差异造成紧张氛围，但本章认为仍产生了成功结果。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "观念与技艺两种背景的差异会在工作室中形成紧张",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "形式导师与工作室导师截然不同的背景则创造出一种紧张的氛围"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "形式导师的任务是介绍新思想，而非传授工序",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "其中最为主要的差别就在于形式导师的主要任务是介绍新思想"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "包豪斯的形式导师与工作室导师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "形式导师与工作室导师截然不同的背景"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "其他工艺美术学校以工序训练为主",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "在其他学校中，学生们学习如何去制造家具、陶器、墙毯、彩色玻璃以及金属器物"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "紧张并非缺陷：它逼出观念与手艺的协商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "可是，即便存在着这样的差异，这里却依然创造出了一些成功的结果"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "马克斯麾下学生的陶器作品被举为成功例证",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "比如那些在表现主义雕塑家格哈德·马克斯（Gerhard Marcks, 1889—1981）麾下工作的学生们完成的陶器作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记冲突的具体事件与调解方式",
+     "state": "not_found",
+     "scope": "冲突事件本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "创造出一种紧张的氛围"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "紧张不是失败，是这所学校的运转方式。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-marcks-ch21",
+   "title": "格哈德·马克斯（Gerhard Marcks）",
+   "description": "1889—1981，表现主义雕塑家，包豪斯陶器工作室的形式导师；其麾下学生完成的陶器作品被视为双导师制“成功的结果”之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gerhard Marcks",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "表现主义雕塑家格哈德·马克斯（Gerhard Marcks, 1889—1981）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1889—1981",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "格哈德·马克斯（Gerhard Marcks, 1889—1981）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "表现主义雕塑家；陶器工作室形式导师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "表现主义雕塑家格哈德·马克斯"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "在表现主义雕塑家格哈德·马克斯（Gerhard Marcks, 1889—1981）麾下工作的学生们"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列其个人作品，仅记其学生的陶器",
+     "state": "not_found",
+     "scope": "个人作品本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "学生们完成的陶器作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任教年限与离开原因",
+     "state": "not_found",
+     "scope": "任教年限本章无据",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "格哈德·马克斯（Gerhard Marcks, 1889—1981）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "雕塑家带陶器工作室，学生做出的是器物不是雕塑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-muche-ch21",
+   "title": "乔格·穆赫（Georg Muche）",
+   "description": "1895 年生，编织工作室形式导师，曾协助伊顿教授基础课；其挂毯设计被认为明显受伊顿影响；霍恩街住宅的设计者。本章两处所记卒年不一致（1986／1987）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Georg Muche",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "乔格·穆赫（Georg Muche, 1895—1986"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1895—1986（本章另一处作 1895—1987）",
+     "state": "disputed",
+     "conflict": "同一人在 S0072 记作 1895—1986，在 S0089 记作 1895—1987；S0072 另有译者注称“作者在后文中标记卒年1987当为正确”",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "乔格·穆赫（Georg Muche, 1895—1986"
+      },
+      {
+       "block": "S0089",
+       "quote": "乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "编织工作室形式导师；基础课协助者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "穆赫是编织工作室的形式导师，他也曾协助过伊顿教授基础课"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "穆赫是编织工作室的形式导师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "霍恩街住宅（设计）；挂毯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其出生地与离开包豪斯后的经历",
+     "state": "not_found",
+     "scope": "生平本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "乔格·穆赫（Georg Muche, 1895—1986"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一本书里，他的卒年有两个。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-klee-ch21",
+   "title": "保罗·克利（Paul Klee）",
+   "description": "1879—1940，瑞士画家，包豪斯教员；所授基础设计课程是对伊顿基础课程的补充；主要教学工作在工作室之外，但其理论仍影响工作室生产。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Paul Klee",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "瑞士画家保罗·克利（Paul Klee, 1879—1940）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1879—1940",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "保罗·克利（Paul Klee, 1879—1940）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；包豪斯教员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "瑞士画家保罗·克利"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "成为教员的艺术家还有"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "基础设计课程，作为伊顿基础课的补充",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他教授的基础设计课程是对伊顿基础课程的补充"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列其作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "瑞士画家保罗·克利（Paul Klee, 1879—1940）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "教学在工作室之外，理论仍对工作室生产有影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "克利和康定斯基主要的教学工作都在工作室之外，然而，他们的理论依然对工作室生产起到了一定的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其课程内容与在包豪斯的年限",
+     "state": "not_found",
+     "scope": "课程内容本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他教授的基础设计课程是对伊顿基础课程的补充"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他的课在工作室之外，影响却在工作室之内。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-kandinsky-ch21",
+   "title": "瓦西里·康定斯基（Wassily Kandinsky）",
+   "description": "1866—1944，俄罗斯艺术家，包豪斯教员；主要教学工作在工作室之外，其理论对工作室生产仍有影响。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wassily Kandinsky",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "俄罗斯艺术家瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；包豪斯教员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "俄罗斯艺术家瓦西里·康定斯基"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "魏玛包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "成为教员的艺术家还有"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列其作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "俄罗斯艺术家瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "理论对工作室生产有一定影响",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "他们的理论依然对工作室生产起到了一定的影响"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其授课科目与在包豪斯的年限",
+     "state": "not_found",
+     "scope": "授课科目本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "同一段里，他和克利被并称“理论影响生产”。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-moholy-industrial-turn-ch21",
+   "title": "包豪斯转向工业产品蓝本",
+   "description": "莫霍利·纳吉是第一位对工业设计产生浓厚兴趣的教员；在他的努力下，包豪斯开始成为工业产品蓝本设计的引领者。这一转向与伊顿的纯艺术家培养路线正相反。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "包豪斯应由手工艺共同体转向工业产品蓝本设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "在他的努力下，包豪斯开始成为工业产品蓝本设计的引领者"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "由第一位关心工业设计的教员推动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "他是第一位对工业设计产生浓厚兴趣的教员"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉兹洛·莫霍利·纳吉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "莫霍利·纳吉接管了伊顿的基础课程，并成为金属工作室的形式导师"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "伊顿倾向培养纯正艺术家，而非从手工艺或应用艺术角度训练学生",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "伊顿更倾向于培养纯正的艺术家而非从手工 艺或应用艺术的角度去训练学生"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "工业蓝本比单件手工艺品更能进入生产",
+     "state": "inferred",
+     "basis": "由“工业产品蓝本”与“引领者”推出，本章未展开论证",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "包豪斯开始成为工业产品蓝本设计的引领者"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "金属工作室的灯具与器皿设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "莫霍利还常常鼓励他的学生们设计照明用具，这令他们得以直接进入工业设计的领域"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其接任基础课的具体年份",
+     "state": "inferred",
+     "basis": "原文以 1923 年为加入教员团队之年，未单记接课年份",
+     "evidence": [
+      {
+       "block": "S0076",
+       "quote": "直到1923年拉兹洛·莫霍利·纳吉加入到教员团队之前"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所工艺学校，被一位教员推向工业蓝本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-brandt-ch21",
+   "title": "玛瑞安·布兰德（Marianne Brandt）",
+   "description": "1893—1983，金属工作室中唯一的女性；与同学一起运用莫霍利结构主义绘画与雕塑中的圆环、半球及相关几何形体设计茶壶、水罐与果盘。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Marianne Brandt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "玛瑞安·布兰德（Marianne Brandt, 1893—1983）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1983",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "玛瑞安·布兰德（Marianne Brandt, 1893—1983）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金属工作室学生；金属器皿设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "工作室内唯一的女性，玛瑞安·布兰德"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯金属工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "与其他学生一起，运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体来设计茶壶、水罐和果盘"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "茶壶、水罐与果盘（金属工作室时期）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "来设计茶壶、水罐和果盘"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学年份与离开后的执业",
+     "state": "not_found",
+     "scope": "入学与执业本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "工作室内唯一的女性，玛瑞安·布兰德（Marianne Brandt, 1893—1983）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“唯一的女性”——本章只用了这五个字交代她的位置。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-brandt-metalware-ch21",
+   "title": "金属工作室的茶壶、水罐与果盘",
+   "description": "布兰德与同学以莫霍利结构主义绘画与雕塑中的圆环、半球及相关几何形体为基础，设计茶壶、水罐和果盘；本章以类别统称，未标单件。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "本章未记单件名称（以茶壶、水罐、果盘统称）",
+     "state": "not_found",
+     "scope": "单件名称本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "来设计茶壶、水罐和果盘"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "金属器皿（茶壶、水罐、果盘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "设计茶壶、水罐和果盘"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "玛瑞安·布兰德与金属工作室同学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "玛瑞安·布兰德（Marianne Brandt, 1893—1983）与其他学生一起"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属（本章未记具体金属种类）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "以圆环、半球等几何形体组合成形",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "把结构主义的几何语汇移入日用品",
+     "state": "inferred",
+     "basis": "由“运用…几何形体来设计”推出",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "运用莫霍利结构主义绘画与雕塑中的圆环、半球"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指金属工作室这一时期的一类器皿，非单件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "来设计茶壶、水罐和果盘"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记件数、尺寸与是否投产",
+     "state": "not_found",
+     "scope": "件数与投产本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "设计茶壶、水罐和果盘"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "绘画里的圆环和半球，落成了桌上的壶。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jucker-ch21",
+   "title": "卡尔·雅各布·尤克尔（Karl Jacob Jucker）",
+   "description": "1902—1997，包豪斯金属工作室学生；试图设计可移动式灯具，与华根菲尔德合作完成台灯。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Karl Jacob Jucker",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1997",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金属工作室学生；灯具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "试图设计出一种可移动式的灯具"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "包豪斯金属工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "卡尔·雅各布·尤克尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "台灯（与华根菲尔德合作，1924）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "图 21.10：卡尔·雅各布·尤克尔和威廉·华根菲尔德，台灯，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "威廉·华根菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其入学与毕业年份",
+     "state": "not_found",
+     "scope": "学籍本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“可移动的灯”——一个学生的问题，变成了一盏经典。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-wagenfeld-ch21",
+   "title": "威廉·华根菲尔德（Wilhelm Wagenfeld）",
+   "description": "金属工作室设计师，与尤克尔合作完成台灯；本章对其生卒年给出两说（原文作 1889—1949，译者注称后文 1900—1990 应为正确）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Wilhelm Wagenfeld",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1990（据译者注；原文正文作 1889—1949）",
+     "state": "disputed",
+     "conflict": "正文括注作 1889—1949，同句译者注称后文标记的 1900—1990 应为正确，原文可能是作者笔误",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949"
+      },
+      {
+       "block": "S0078",
+       "quote": "后文标记他的生卒年为1900—1990应为正确的，此处原文可能是作者的笔误"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "金属工作室设计师；灯具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他与威廉·华根菲尔德"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "台灯（与尤克尔合作，1924）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "卡尔·雅各布·尤克尔和威廉·华根菲尔德，台灯，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "卡尔·雅各布·尤克尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在包豪斯的身份（学生或工坊师傅）",
+     "state": "not_found",
+     "scope": "身份本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他与威廉·华根菲尔德"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个人的生卒年，正文与译者注各说一套。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-wagenfeld-lamp-ch21",
+   "title": "包豪斯台灯",
+   "description": "尤克尔与华根菲尔德 1924 年合作设计的台灯；运用莫霍利在茶具等金属工艺品中使用的几何语言，由环形金属底座、管状灯柱与半球状灯罩组合而成。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "包豪斯台灯（本章未记型号）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "图 21.10：卡尔·雅各布·尤克尔和威廉·华根菲尔德，台灯，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "可移动式灯具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "试图设计出一种可移动式的灯具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卡尔·雅各布·尤克尔；威廉·华根菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "台灯，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属（本章未记具体种类）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "呈现出一个由环形金属底座、管状灯柱以及半球状灯罩组合而成的经典形态"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "环形金属底座＋管状灯柱＋半球状灯罩",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "呈现出一个由环形金属底座、管状灯柱以及半球状灯罩组合而成的经典形态"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "沿用莫霍利在茶具等金属工艺品中使用的几何设计语言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "运用了莫霍利在茶具或其他金属手工艺品制作中使用的几何设计语言"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "可移动照明，直接进入工业设计领域",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这令他们得以直接进入工业设计的领域"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指图 21.10 所示 1924 年台灯一件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "台灯，1924 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该灯的尺寸、功率、产量与现产情况",
+     "state": "not_found",
+     "scope": "规格与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "图 21.10：卡尔·雅各布·尤克尔和威廉·华根菲尔德，台灯，1924 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "底座、灯柱、灯罩——三个几何体，一盏灯。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-moholy-simple-functional-ch21",
+   "title": "金属工作室的简约功能性样式",
+   "description": "莫霍利在金属工作室倡导一种简约且富有功能性的设计样式；这一样式经由圆环、半球等几何形体，被学生用于茶壶、水罐、果盘与灯具。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "日用品应简约且以功能为准",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "在金属工作室倡导一种简约且富有功能性的设计样式"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以几何形体而非装饰纹样组织器物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "拉兹洛·莫霍利·纳吉（倡导）；玛瑞安·布兰德等学生（实践）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "同时也在金属工作室倡导一种简约且富有功能性的设计样式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "莫霍利为包豪斯带来更多具有发展潜力的视觉语言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "莫霍利为包豪斯带来了更多具有发展潜力的视觉语言"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "茶壶、水罐、果盘；台灯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "来设计茶壶、水罐和果盘"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "使包豪斯金属制品成为工业产品蓝本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "包豪斯开始成为工业产品蓝本设计的引领者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记这一样式是否被写成教学大纲",
+     "state": "not_found",
+     "scope": "教学大纲本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "倡导一种简约且富有功能性的设计样式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“简约而功能性”六个字，撑起了包豪斯金属工作室的产出。",
+   "questions": ""
+  }
+ ]
+}

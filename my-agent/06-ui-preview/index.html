@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>my-agent 知识蒸馏系统 · 总览</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; margin: 2rem; max-width: 960px; color: #1a1a1a; }
+  h1 { border-bottom: 2px solid #333; padding-bottom: .4rem; }
+  h2 { margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: .6rem 0; }
+  th, td { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; font-size: .9rem; }
+  th { background: #f0f0f0; }
+  .muted { color: #777; font-size: .85rem; }
+  code { background: #f5f5f5; padding: .1rem .3rem; border-radius: 3px; }
+  ul { line-height: 1.7; }
+</style>
+</head>
+<body>
+<h1>my-agent · 知识蒸馏系统总览</h1>
+<p class="muted">领域：设计史（早期设计史）｜来源：《世界设计史》第 1 卷前三章｜铁律：Agent 做语义，脚本做机械。当前状态以 README 与机械检查结果为准；维护通过不表示语义验收完成。</p>
+
+<h2>知识元（KU）分布</h2>
+<table id="ku-table"><tr><th>类型</th><th>数量</th></tr></table>
+
+<h2>结构层级（Domain → Dimension → Theme → Topic）</h2>
+<ul>
+<li><strong>Domain</strong>：设计史（design-history）</li>
+<li><strong>Dimension</strong>（4）：材料与工艺 · 符号与传播 · 社会与空间 · 概念与史学</li>
+<li><strong>Theme</strong>（5）：生产技术与工具制造 · 早期家具与器物 · 书写与符号系统 · 早期文明的社会与空间 · 设计史的史学与理论</li>
+<li><strong>Topic</strong>（8）：石器与金属工具 · 制陶与陶瓷 · 交通与造船 · 早期家具 · 文字与书写 · 符号权威价值 · 早期城市 · 设计史概念</li>
+</ul>
+
+<h2>关系与证据</h2>
+<ul>
+<li>历史关系 26 条保留在原表；因缺少来源/断言指纹，暂不进入正式派生图谱，详见 <code>04-processing/relation-pending.json</code>。</li>
+<li>证据表登记 185 条记录（9 列，见 <code>evidence.md</code> / <code>evidence-full.md</code>）。记录数量不等于完整陈述覆盖。</li>
+<li>2026-12-05 修复基线：185 张卡尚无完整陈述覆盖证明，保留为 <code>unverified/low</code>。原始知识和引文仍保留，后续真实核验后再晋升。</li>
+</ul>
+
+<h2>工作区</h2>
+<table>
+<tr><th>目录</th><th>内容</th></tr>
+<tr><td><code>01-rules/</code></td><td>6 个契约文件与机器谓词表 predicates.json</td></tr>
+<tr><td><code>02-sources/</code></td><td>来源原文 + registry（前三章已落盘）</td></tr>
+<tr><td><code>03-knowledge/</code></td><td>units + evidence + relations + structure</td></tr>
+<tr><td><code>04-processing/</code></td><td>分类账 + 类型候选池</td></tr>
+<tr><td><code>05-scripts/</code></td><td>格式/证据/状态校验、索引、图谱、collect/dry-run/apply、恢复与回归测试；使用 run.ps1 运行。</td></tr>
+<tr><td><code>06-ui-preview/</code></td><td>本页</td></tr>
+</table>
+
+<script>
+fetch('../03-knowledge/units/_index.json').then(r=>r.json()).then(d=>{
+  const t=document.getElementById('ku-table');
+  const row=(a,b)=>{const tr=document.createElement('tr');for(const value of [a,b]){const td=document.createElement('td');td.textContent=String(value);tr.appendChild(td)}t.appendChild(tr)};
+  for(const [k,v] of Object.entries(d.by_type))row(k,v);
+  row('合计',d.total);
+}).catch(()=>{ const tr=document.createElement('tr');const td=document.createElement('td');td.textContent='无法读取索引。请先运行 run.ps1 rebuild，并通过本地 HTTP 服务打开此页；直接 file:// 打开可能被浏览器阻止。';tr.appendChild(td);document.getElementById('ku-table').appendChild(tr); });
+</script>
+</body>
+</html>

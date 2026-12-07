@@ -1,0 +1,2229 @@
+{
+ "doc_id": "2026-design-history-ch20-soviet-union",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-nep-ch20",
+   "title": "新经济政策（NEP）",
+   "description": "内战结束时俄国经济举步维艰，列宁为促进复苏实行新经济政策，允许资本主义小幅度回归以使经济重新流动。成效最显著的是农业：农民可耕种自己的土地并取得收入；另有一些被称为\"耐普曼\"的小商贩为农民及有消费能力者提供消费品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以有限度的资本主义回归换取经济流动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "为了使经济再次流动，它允许资本主义的小幅度回归"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "允许资本主义小幅度回归，恢复市场与消费品流通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "列宁实行了新经济政策（New Economic Policy，简称NEP）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "列宁（决策者）；布尔什维克领导层",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "列宁实行了新经济政策"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1921—1928 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1921—1928年新经济政策(NEP)"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "新经济政策；耐普曼；小幅度回归",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "内战结束时俄国经济举步维艰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "内战结束时，俄国经济举步维艰"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "先恢复流通与消费，再谈计划与工业化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "为了促进经济复苏"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "农业恢复（农民自耕自收）；小商贩供应消费品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "因为农民可以耕种自己的土地并取得收入"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记党内对该政策的反对意见",
+     "state": "not_found",
+     "scope": "党内反对意见本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "允许资本主义的小幅度回归"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "为其后一段相对开放的形式探索期留出了空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "新经济政策 时期是工业实践的探索时期，在一定程度上也具有开放性"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该政策的废止过程",
+     "state": "not_found",
+     "scope": "废止过程本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "列宁实行了新经济政策（New Economic Policy，简称NEP）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次战略后退——退出来的空间，正好给设计师用了几年。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "professional_role",
+   "role": "subject",
+   "id": "term-nepmen-ch20",
+   "title": "\"耐普曼\"（Nepmen）",
+   "description": "新经济政策时期出现的小商贩，为农民和其他有消费能力的人提供消费品。NEP 名称的派生词，指该政策下被允许存在的私营商业角色。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Nepmen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    },
+    {
+     "key": "term_language",
+     "value": "俄语派生词（本章所给为英译）",
+     "state": "inferred",
+     "basis": "本章以拉丁字母给出，未标语种",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "被称为“耐普曼”（Nepmen）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "\"耐普曼\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "一些被称为“耐普曼”"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "新经济政策下的小商贩，向农民及有消费能力者提供消费品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "为农民和其他可以消费得起的人提供消费品"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "professional_role（商业角色）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "本章限于新经济政策时期的私营零售角色，不含国营销售部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "为农民和其他可以消费得起的人提供消费品"
+      }
+     ]
+    },
+    {
+     "key": "first_attested",
+     "value": "新经济政策时期（1921—1928）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0071",
+       "quote": "1921—1928年新经济政策(NEP)"
+      }
+     ]
+    },
+    {
+     "key": "coined_by",
+     "value": "本章未记该词的铸造者（由 NEP 派生）",
+     "state": "not_found",
+     "scope": "铸造者本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "被称为“耐普曼”（Nepmen）"
+      }
+     ]
+    },
+    {
+     "key": "broader_terms",
+     "value": "私营商业者",
+     "state": "inferred",
+     "basis": "由\"小商贩\"归纳",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    },
+    {
+     "key": "distinctions",
+     "value": "与国营销售部门（如莫塞普罗姆）相对",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0127",
+       "quote": "国营销售部门和其他的国营企业要与私营企业竞争"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其人数与经营规模",
+     "state": "not_found",
+     "scope": "人数与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0072",
+       "quote": "一些被称为“耐普曼”（Nepmen）的小商贩"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个政策缩写加一个后缀，就成了一个社会阶层。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-goelro-ch20",
+   "title": "电气化俄国计划（GOELRO）",
+   "description": "农业恢复快于工业，工业仍在协调与管理问题上挣扎。领导层预想到需要总体规划引导经济，随后为实行普遍电气化而诞生第一个经济计划——电气化俄国（GOELRO）。但直到1928年第一个五年计划启动时，该计划才妥善协调了国内上千个工厂与其他企业的用电问题。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以全国电气化作为第一个总体经济计划的核心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "随后为了实行普遍电气化，第一个经济计划——电气化俄国（GOELRO）诞生了"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "先有总体规划，再谈工业协调",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "领导层预想到需要有一个总体规划来引导经济"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "布尔什维克领导层（本章未记具体主持者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "领导层预想到需要有一个总体规划"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "新经济政策初期（本章未记具体年份）",
+     "state": "not_found",
+     "scope": "起始年份本章无据",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "第一个经济计划——电气化俄国（GOELRO）诞生了"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "电气化；总体规划；GOELRO",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "为了实行普遍电气化"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "农业恢复快，工业在协调与管理上苦苦挣扎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "农业比工业恢复快得多，工业还在协调与管理问题上苦苦挣扎"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "电力是跨厂协调的物理前提，故电气化先于工业化",
+     "state": "inferred",
+     "basis": "由计划名与协调用电的表述推知",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "为了实行普遍电气化"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "协调国内上千个工厂及其他企业的用电",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "该计划才妥善地协调了国内上千个工厂和其他企业的用电问题"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "直到第一个五年计划启动时才真正落实用电协调",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "但是直到1928年第一个五年计划启动时"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该计划的具体指标与完成度",
+     "state": "not_found",
+     "scope": "指标与完成度本章无据",
+     "evidence": [
+      {
+       "block": "S0073",
+       "quote": "第一个经济计划——电气化俄国（GOELRO）诞生了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"共产主义就是苏维埃政权加全国电气化\"——本章只记了后半句怎么落地。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-glavki-ch20",
+   "title": "格拉奇（Glavki）／托拉斯（Trusts）",
+   "description": "新经济政策期间国民经济最高委员会建立的一系列行政机构，用于管理整个工业行业。到1922年共有430个这样的机构成立。本章的评价是双面的：运转需要精密与纪律，而当时这两样都非常缺乏；但设立这些机构确实促进了从汽车制造到婴儿奶嘴行业的工业发展。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "格拉奇（Glavki）；亦称托拉斯（Trusts）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "新经济政策期间；至 1922 年共 430 个",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "到了1922年，共有430个这样的行政机构成立"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "国民经济最高委员会（Vesenkha）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "国民经济最高委员会（Vesenkha）建立了一系列"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "统管各工业行业（从汽车制造到婴儿奶嘴）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "设立这些机构确实促进了从汽车制造到婴儿奶嘴行业的工业发展"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "本章未记人员规模；仅记精密与纪律\"非常缺乏\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "行政系统需要精密和纪律，但是当时这两样都非常缺乏"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "随第一个五年计划与部门制改组而变更（本章未记）",
+     "state": "not_found",
+     "scope": "改组本章无据",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "建立了一系列名为“格拉奇”（Glavki）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各托拉斯的辖区划分与权责",
+     "state": "not_found",
+     "scope": "辖区与权责本章无据",
+     "evidence": [
+      {
+       "block": "S0074",
+       "quote": "来管理整个工业行业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "四百三十个托拉斯管一个国家的工业——协调的成本比生产还高。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-nep-design-limits-ch20",
+   "title": "新经济政策时期设计师的作为与限度",
+   "description": "苏联必须补充沙俄时期曾大量进口、此时无法再得的货物，故新经济政策时期是工业实践的探索期，一定程度上具有开放性。但苏联与西方国家相比消费品仍十分短缺，设计师在这一领域可做的工作非常有限；同时苏联开始第一次生产汽车并设计生产飞机，到1930年代两个项目都取得巨大成功。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "进口替代带来工业探索空间，但消费品短缺限制了设计师的用武之地",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "因此新经济政策 时期是工业实践的探索时期，在一定程度上也具有开放性"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "设计的主要机会在重工业与装备，而不在日用消费品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "但是苏联和西方国家相比，消费品仍然十分短缺，因此在这一领域设计师可做的工作非常有限"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "苏联设计师与工业管理者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "设计师可做的工作非常有限"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "新经济政策时期（本章未记起止年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "新经济政策 时期是工业实践的探索时期"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "进口替代；消费品短缺；工业实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "消费品仍然十分短缺"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "沙俄时期大量进口的货物此时无法获得，必须自造",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "苏联必须补充那些在沙俄时期曾大量进口但现在却无法再获得的货物"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "设计能力的积累发生在生产资料部门，民生设计被压缩",
+     "state": "inferred",
+     "basis": "由\"消费品短缺\"与\"工作有限\"并列推知",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "在这一领域设计师可做的工作非常有限"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "第一次生产汽车；设计生产飞机；到 20 世纪 30 年代两项均获成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "苏联开始第一次生产汽车并设计生产飞机，到了20世纪30年代，两个项目都取得了巨大的成功"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "消费品设计的空缺在此后被长期延续",
+     "state": "inferred",
+     "basis": "本章仅记当时状况，未论后续",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "消费品仍然十分短缺"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记汽车与飞机项目的具体型号与产量",
+     "state": "not_found",
+     "scope": "型号与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "苏联开始第一次生产汽车并设计生产飞机"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计师被叫来造卡车和飞机，没人叫他们造锅——因为锅还没轮到。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-vkhutemas-ch20",
+   "title": "莫斯科高等艺术暨技术学院（Vkhutemas）",
+   "description": "1920年11月29日由列宁签署法令获准建立，为工业行业培养艺术与设计人才的新式学校。其前身为第一和第二自由艺术工作室（SVOMAS），而这两个工作室是1918年由莫斯科绘画雕塑建筑学院与斯特罗加诺夫应用艺术学院合并而成。学校设基础课程与多系，十年间经历多次实质性改变，1930年关闭。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "莫斯科高等艺术暨技术学院（Vkhutemas）；后期改名高等艺术工艺学院（Vkhutein）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "莫斯科高等艺术暨技术学院（Vkhutemas）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1920 年 11 月 29 日（列宁签署法令）；前身 SVOMAS 建于 1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas）"
+      },
+      {
+       "block": "S0077",
+       "quote": "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1930 年关闭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "到 1930 年学校关闭时"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "列宁（签署建校法令）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "教育人民委员部体系（本章未记直接隶属）",
+     "state": "not_found",
+     "scope": "隶属关系本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "允许建立莫斯科高等艺术暨技术学院"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "莫斯科高等艺术暨技术学院（Vkhutemas）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "绘画、雕塑、纺织、陶瓷、印刷字体插画、木工、金工、建筑八系与基础课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些院系包括绘画系，雕塑系，纺织系，陶瓷系，印刷、字体及插画系，木工系，金工系以及建筑系"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "教职工涵盖全苏联各艺术流派的代表人物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "瑞伍德（首任校长）；法沃尔斯基（第二任）；诺维茨基（第三任）；罗德琴科（金工系）；利西茨基与塔特林（木工系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "学校连续三任校长都或多或少的有不同的艺术主张"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1930 年关闭后，部分系成为独立学院（如莫斯科图形学院），其他并入现有艺术机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "到 1930 年学校关闭时"
+      },
+      {
+       "block": "S0091",
+       "quote": "后来学校的几个系成为独立的学院"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记在校人数与完整课程表",
+     "state": "not_found",
+     "scope": "人数与课程表本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "这是一所为工业行业培养艺术和设计大师的新式学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所由列宁签字成立的学校，十年后又被关掉——中间那十年是苏联设计的全部青春期。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-svomas-ch20",
+   "title": "第一与第二自由艺术工作室（SVOMAS）",
+   "description": "1918年在沙皇统治结束后，由两所主要艺术学校——莫斯科绘画雕塑建筑学院与斯特罗加诺夫应用艺术学院——合并而成的两个工作室，是莫斯科高等艺术暨技术学院的直接前身。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "第一和第二自由艺术工作室（SVOMAS）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "第一和第二自由艺术工作室（SVOMAS）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1918 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "由莫斯科绘画雕塑建筑学院与斯特罗加诺夫应用艺术学院合并而成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "由两所主要的艺术学校——莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）和斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "莫斯科绘画雕塑建筑学院"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "成为 1920 年莫斯科高等艺术暨技术学院的基础",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的"
+      },
+      {
+       "block": "S0077",
+       "quote": "1920年11月29日列宁签署了一条国家法令"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两工作室的分工与课程",
+     "state": "not_found",
+     "scope": "分工与课程本章无据",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "第一和第二自由艺术工作室（SVOMAS）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两所老学校被合并、改名、再合并——三年之内换了三次身份。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-vkhutemas-curriculum-ch20",
+   "title": "Vkhutemas 的基础课程与分系制",
+   "description": "课程由一套基础课程与各系单独课程组成：基础课学线条、平面、色彩、体积、空间的基础知识，兼学科学、语言与艺术史；结束后学生在某一系继续学习三年。校内另有工人教员组织\"拉比费克\"（Rabfak），帮助学习高等课程有困难的工人先补课再申请入系。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "先统一基础（线条、平面、色彩、体积、空间），再进系三年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "在基础课程中，学生学习关于线条、平面、色彩、体积和空间的基础知识"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "基础课含造型要素与科学、语言、艺术史；分系后学习三年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "结束基础课程学习后，学生们将会在某一个系继续学习三年"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "Vkhutemas 的构成主义教员群体（尤其影响基础课设置）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "其成立早期，艺术文化学院的构成主义者们有着相当大的影响，尤其体现在基础课程的设置中"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "建校后（本章未记具体年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "基础课程；线条；平面；色彩；体积；空间；拉比费克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "线条、平面、色彩、体积和空间"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "为工业行业培养设计者，需要先统一造型语言再分专业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "这是一所为工业行业培养艺术和设计大师的新式学校"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "共同基础使不同系科共享一套形式语汇，便于跨系迁移",
+     "state": "inferred",
+     "basis": "由基础课＋分系结构推知",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "很多院系单独开设的课程"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "八个系科的课程体系；工人补习组织\"拉比费克\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "学校里有一个工人们的教员组织——“拉比费克”（Rabfak）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "基础课程（先修）后成为现代设计教育的通用结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "结束基础课程学习后，学生们将会在某一个系继续学习三年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记基础课的具体课题与考核方式",
+     "state": "not_found",
+     "scope": "课题与考核本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "一套基础课程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先学线条、平面、色彩、体积、空间——这套顺序后来被全世界的设计学校抄了一遍。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-rabfak-ch20",
+   "title": "\"拉比费克\"（Rabfak）",
+   "description": "Vkhutemas 校内由工人组成的教员组织，帮助学习系里高等课程有困难的工人：工人可先在教员组织中学习，然后申请进入某一系继续学习。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "\"拉比费克\"（Rabfak，工人教员组织）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "学校里有一个工人们的教员组织——“拉比费克”（Rabfak）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年（Vkhutemas 建校后）",
+     "state": "not_found",
+     "scope": "成立年本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "学校里有一个工人们的教员组织"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "学校里有一个工人们的教员组织"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "为工人补习，使其能进入系里学习高等课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "教员们会帮助那些学习系里高等课程有困难的工人"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "由工人组成的教员群体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "学校里有一个工人们的教员组织"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "工人结业后可申请进入系里继续学习",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "这些工人可以先在教员组织中学习，然后申请进入"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其学制与人数",
+     "state": "not_found",
+     "scope": "学制与人数本章无据",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "“拉比费克”（Rabfak）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所先锋派学校，先得给工人补课——革命的平等是这样落实的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-vkhutemas-rectors-ch20",
+   "title": "Vkhutemas 三任校长的路线摇摆",
+   "description": "学校连续三任校长各有不同的艺术主张，因此十年间经历多次实质性改变：首任瑞伍德把重点放在探索与实践；第二任法沃尔斯基是专攻传统技艺的木刻家，让学生追随其保守风格，且对木工系与金工系没有兴趣、甚至试图合并它们，与办学宗旨相悖；第三任诺维茨基是重视设计理念的批评家与社会学家，坚信设计才是学校的中心任务，任内将木工系与金工系合并为\"金木系\"（Dermetfak），培养方向更细化、更重技术，基础课程由两年缩短至一学期，校名改为高等艺术工艺学院（Vkhutein）。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "校长的艺术主张直接改写课程结构与校名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "学校连续三任校长都或多或少的有不同的艺术主张"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "探索实践 → 传统技艺 → 设计中心，三段式转向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "因此学校在它的十年发展历程中也经历了很多实质性改变"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "叶菲姆·瑞伍德；弗拉基米尔·法沃尔斯基；帕维尔·诺维茨基",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在第一任校长叶菲姆·瑞伍德（Efim Ravdel，生卒不详）任职期间"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "学校十年发展历程中（本章未记起止年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "学校在它的十年发展历程中也经历了很多实质性改变"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "探索与实践；传统技艺；设计中心；金木系；高等艺术工艺学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他坚信设计才是学校的中心任务"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "校内并存多元流派，校长立场成为方向选择的杠杆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "教职工在全苏联所有不同的艺术流派中都有代表人物"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "第二任的保守取向与办学宗旨相悖，故被第三任扭转",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这种发展方向与学校的办学宗旨是相悖的"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "木工系与金工系合并为金木系；基础课由两年缩至一学期；校名改为 Vkhutein",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "培养方向更细化、更重技术，直接决定了此后苏联设计教育的工科化取向",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这种新式培养方向更为细化、注重技术"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "十年内三次路线反转，使学生培养缺乏连续性",
+     "state": "inferred",
+     "basis": "由三任校长的分歧推知",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "因此学校在它的十年发展历程中也经历了很多实质性改变"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各任校长的具体任期年份与人事程序",
+     "state": "not_found",
+     "scope": "任期与程序本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "学校连续三任校长都或多或少的有不同的艺术主张"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一所学校的命运，取决于第三任校长相信什么。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-ravdel-ch20",
+   "title": "叶菲姆·瑞伍德（Efim Ravdel，生卒不详）",
+   "description": "Vkhutemas 第一任校长，任内把学校的发展重点放在探索与实践上。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Efim Ravdel",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "叶菲姆·瑞伍德（Efim Ravdel，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒不详（原文如此）",
+     "state": "not_found",
+     "scope": "原文即标生卒不详",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "Efim Ravdel，生卒不详"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "Vkhutemas 首任校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在第一任校长叶菲姆·瑞伍德（Efim Ravdel，生卒不详）任职期间"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在第一任校长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "叶菲姆·瑞伍德（Efim Ravdel，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章以\"探索与实践\"概括其治校方针",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他将学校的发展重点放在了探索与实践上"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任期与后续去向",
+     "state": "not_found",
+     "scope": "任期与去向本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在第一任校长叶菲姆·瑞伍德（Efim Ravdel，生卒不详）任职期间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "只留下一句评语：\"探索与实践\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-favorsky-ch20",
+   "title": "弗拉基米尔·法沃尔斯基（Vladimir Favorsky, 1886—1964）",
+   "description": "木刻家，Vkhutemas 第二任校长。在印刷、活字体及插画系任教，让学生追随其保守风格；对设计类院系（木工系与金工系）没有兴趣，甚至试图合并它们，与办学宗旨相悖，任满后由诺维茨基扭转。另在平面艺术系主导书籍印刷教学，专注木刻插图并结合传统印刷术设计书籍与期刊。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Vladimir Favorsky",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "弗拉基米尔·法沃尔斯基（Vladimir Favorsky, 1886—1964）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1886—1964",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "Vladimir Favorsky, 1886—1964"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "木刻艺术家；教师；Vkhutemas 第二任校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "第二任校长弗拉基米尔·法沃尔斯基"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科高等艺术暨技术学院（印刷、活字体及插画系；平面艺术系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "他在学校的印刷、活字体及插画系任教"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "教授书籍印刷，专注木刻插图，结合传统印刷术设计书籍与期刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他教授书籍印刷，但专注于木刻插图，并结合传统印刷术来设计书籍和期刊"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未列具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "是一位专攻传统技艺的木刻艺术家"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章称其要求保守、对设计系科无兴趣，与办学宗旨相悖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "法沃尔斯基对设计类的院系即木工系和金工系没有兴趣，甚至试图合并它们"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任期年份与具体版画作品",
+     "state": "not_found",
+     "scope": "任期与作品本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "第二任校长弗拉基米尔·法沃尔斯基"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个木刻家管一所工业设计学校——他把学生教回传统，把木工与金工想合并掉。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-novitsky-ch20",
+   "title": "帕维尔·诺维茨基（Pavel Novitsky, 1888—1971）",
+   "description": "批评家与社会学家，重视设计理念，Vkhutemas 第三任校长。坚信设计才是学校的中心任务；任内将木工系与金工系合并为\"金木系\"（Dermetfak），培养方向更细化、更注重技术，基础课程由两年缩短至一学期，校名改为高等艺术工艺学院（Vkhutein）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pavel Novitsky",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "帕维尔·诺维茨基（Pavel Novitsky, 1888—1971）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1888—1971",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "Pavel Novitsky, 1888—1971"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "批评家；社会学家；Vkhutemas 第三任校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "帕维尔·诺维茨基是一位重视设计理念的批评家和社会学家"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在诺维茨基任职期间"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "金木系（Dermetfak）的组建；基础课压缩与校名更改（Vkhutein）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "本章将其定为此前\"相悖方向\"的扭转者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "1888—1971）扭转了这一局面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其任期年份与著作",
+     "state": "not_found",
+     "scope": "任期与著作本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "帕维尔·诺维茨基是一位重视设计理念的批评家和社会学家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个\"重视设计理念\"的社会学家，把学校从艺术院改成了工艺院。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-dermetfak-ch20",
+   "title": "金木系（Dermetfak）",
+   "description": "Vkhutemas 第三任校长诺维茨基任内，由木工系与金工系合并而成的系科。合并后培养方向更细化、更注重技术，导致基础课程学习时间由两年缩短至一个学期。此前两系因实践性强、工业设计职业鲜为人知而少有学生就读：到1927年3名木工系学生被授予艺术工程学位之前，两系尚无毕业生；至1930年学校关闭，约只有20名学生获得设计学位。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "金木系（Dermetfak）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "诺维茨基任内（本章未记具体年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "在诺维茨基任职期间"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "莫斯科高等艺术暨技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "木工系和金工系合并成一个“金木系”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "木工与金工合一的工业设计训练",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这种新式培养方向更为细化、注重技术"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "本章未记教师人数；毕业生极少",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "直到1930年莫斯科高等艺术暨技术学院关闭为止，大概只有20名学生获得了设计学位"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "学校关闭后随各系分流（本章未记年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "其他系则并入了现有的艺术机构"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记合并的具体文件与课程表",
+     "state": "not_found",
+     "scope": "文件与课程表本章无据",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "木工系和金工系合并成一个“金木系”（Dermetfak）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "两系合并、课程压缩、校名改掉——一次彻底的\"去艺术化\"。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-metfak-ch20",
+   "title": "金工系（Metfak）",
+   "description": "Vkhutemas 的金工系，由罗德琴科主管，他同时教授基础课。系内另有一位工程师，负责教授生产技术领域知识并引导学生思考工程问题。罗德琴科把该系当作实验室，力图使学生构思的新物品适应当前实际的工业生产技术条件。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "金工系（Metfak）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "罗德琴科主管“金工系”（Metfak）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "本章未记成立年（建校时设系）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0078",
+       "quote": "木工系，金工系以及建筑系"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "莫斯科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "罗德琴科主管“金工系”"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "工业设计训练；实验家具；可批量生产的日用品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "他的学生设计出来的物品包括一些弹性床、桌椅和储物箱"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "罗德琴科（主管并授基础课）；一位工程师（生产技术）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "在金工系中还有一位工程师，他负责教授生产技术领域的知识和引导学生思考工程方面的问题"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "亚历山大·罗德琴科；扎卡尔·贝科夫（学生）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系学生人数与设备清单",
+     "state": "not_found",
+     "scope": "人数与设备本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "罗德琴科主管“金工系”（Metfak）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"实验室\"是罗德琴科给这个系定的性质——不是教室，是试制车间。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-rodchenko-design-method-ch20",
+   "title": "罗德琴科的设计方法：意图、技巧与材料的结合",
+   "description": "罗德琴科相信恰当的设计问题及其解决方法可以诠释共产主义特色。他不把设计看作美学问题，而强调创作意图、创作技巧与材料的结合；教学生先画精确图纸、再做模型（实验家具尤然），并对具有多种功能的物品格外感兴趣。他设计的苏联第一套工业设计课程，以及学生扎卡尔·贝科夫的折叠书架，都是这套方法的产物。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计是意图、技巧、材料三者的结合，不是美学问题",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他并不把设计看成一个美学问题，而是强调创作意图、创作技巧和材料的结合"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "恰当的设计问题及其解决方法可以诠释共产主义特色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "罗德琴科相信恰当的设计问题及其解决方法可以诠释共产主义特色"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "亚历山大·罗德琴科（及其金工系学生）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "作为甘的构成主义宣言的支持者"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "其主持金工系期间（本章未记年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "罗德琴科主管“金工系”（Metfak）"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "设计问题；创作意图；技巧；材料；多功能物品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他对具有多种功能的物品格外感兴趣"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "构成主义把形式问题转为材料与结构问题，设计因此被纳入生产逻辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "作为甘的构成主义宣言的支持者"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "先精确图纸、再作模型，以保证设计可进入实际生产条件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他教他的学生先画出精确 图纸，再做出模型，对于实验家具更是如此"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "苏联第一套工业设计课程；弹性床、桌椅、储物箱；贝科夫的折叠书架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "他的学生设计出来的物品包括一些弹性床、桌椅和储物箱"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "使金工系成为把新物品对接现有工业生产技术条件的实验场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "力图使自己及自己学生构思的新物品适应当前实际的工业生产技术条件"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章未记对该方法的反对意见",
+     "state": "not_found",
+     "scope": "反对意见本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "他并不把设计看成一个美学问题"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其课程大纲的具体内容",
+     "state": "not_found",
+     "scope": "课程大纲本章无据",
+     "evidence": [
+      {
+       "block": "S0081",
+       "quote": "罗德琴科设计了苏联第一套工业设计课程"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "\"设计不是美学问题\"——他把这句话变成了教材。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-bykov-bookshelf-ch20",
+   "title": "扎卡尔·贝科夫的折叠书架",
+   "description": "Vkhutemas 金工系学生扎卡尔·贝科夫设计的书架，可很容易地拆解后装进盒子里。本章称其为构成主义设计的杰出代表：结构坚固，且有效利用材料、避免冗余元素。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "本章未给原名（仅记\"书架\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "furniture（可拆装书架）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "它可以很容易地拆解然后装进盒子里"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "扎卡尔·贝科夫（Vkhutemas 金工系学生）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "其中最实用的一个是扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "本章未记设计年份",
+     "state": "not_found",
+     "scope": "设计年份本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "本章未记为委托项目（学生作业）",
+     "state": "not_found",
+     "scope": "委托方本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "他的学生设计出来的物品包括一些弹性床、桌椅和储物箱"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "它可以很容易地拆解然后装进盒子里"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "可拆解并装入盒中，结构坚固",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "它可以很容易地拆解然后装进盒子里"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "有效利用材料、避免冗余元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "它不仅结构坚固，而且做到了有效利用材料和避免冗余元素"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "日常储物与搬运",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "其中最实用的一个是扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记是否投产与存世实物",
+     "state": "not_found",
+     "scope": "投产与存世本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "这是构成主义设计的杰出代表"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章只作举例描述，未给图版与尺寸",
+     "state": "not_found",
+     "scope": "图版与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "扎卡尔·贝科夫（Zakhar Bykov）设计的书架"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该设计的后续生产情况",
+     "state": "not_found",
+     "scope": "生产情况本章无据",
+     "evidence": [
+      {
+       "block": "S0082",
+       "quote": "这是构成主义设计的杰出代表"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "能拆、能装、不浪费——这三条就是构成主义的产品说明书。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-rodchenko-workers-club-ch20",
+   "title": "罗德琴科\"工人俱乐部\"模型，1925 年",
+   "description": "罗德琴科为1925年巴黎艺术装饰和现代工业国际博览会苏联展馆设计的工人俱乐部模型，图 20.09。内部为可供成员放松与学习的空间，设游戏区、阅读区、观影区与对话交流区；书桌贯穿整个房间，椅子的弯曲与线性元素形成有节奏的平衡。其朴实风格与法国展馆的奢华形成鲜明对比，被认为传达了共产主义的纪律性——尽管现实中并非总是如此。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "本章未给原名（仅记\"工人俱乐部模型\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "罗德琴科为苏联展馆设计的工人俱乐部模型（图20.09）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "furniture（室内与家具整体设计模型）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "图20.09：亚历山大·罗德琴科，工人俱乐部模型，1925年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亚历山大·罗德琴科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "图20.09：亚历山大·罗德琴科，工人俱乐部模型，1925年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1925 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "1925年巴黎艺术装饰和现代工业国际博览会上"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "苏联展馆（巴黎国际博览会）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "从罗德琴科为苏联展馆设计的工人俱乐部模型（图20.09）中可以明显看出"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记具体材料",
+     "state": "not_found",
+     "scope": "材料本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "工人俱乐部模型，1925年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以基本要素构成空间，用严谨古朴的整体传达纪律性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "这个设计集中了基本要素，并传达了共产主义的纪律性"
+      }
+     ]
+    },
+    {
+     "key": "intended_use",
+     "value": "供俱乐部成员放松与学习：游戏、阅读、观影、对话交流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "俱乐部内部是可供成员放松和学习的空间，设有游戏区、阅读区、观影区和对话交流区"
+      }
+     ]
+    },
+    {
+     "key": "target_user",
+     "value": "苏联工人俱乐部成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "俱乐部内部是可供成员放松和学习的空间"
+      }
+     ]
+    },
+    {
+     "key": "exhibition_history",
+     "value": "1925 年巴黎艺术装饰和现代工业国际博览会苏联展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "1925年巴黎艺术装饰和现代工业国际博览会上"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "本章未记模型现存地（版权属 MoMA 数字图像）",
+     "state": "not_found",
+     "scope": "现存地本章无据",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "Digital image, The Museum of Modern Art, New York"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章记的是展馆内的模型，非建成的俱乐部实体",
+     "state": "inferred",
+     "basis": "原文以\"模型\"指称",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "从罗德琴科为苏联展馆设计的工人俱乐部模型（图20.09）中可以明显看出"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记模型尺寸与制作材料",
+     "state": "not_found",
+     "scope": "尺寸与材料本章无据",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "工人俱乐部模型，1925年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一张长桌贯穿整个房间——纪律被设计成了家具。",
+   "questions": ""
+  }
+ ]
+}

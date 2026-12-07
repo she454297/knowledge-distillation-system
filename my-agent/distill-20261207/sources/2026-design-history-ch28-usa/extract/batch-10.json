@@ -1,0 +1,858 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-10",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-steuben-glass-ch28",
+   "title": "史都本玻璃工厂（Steuben Glass Works）",
+   "description": "1903年由霍克斯和卡德创办，试图制造现代风格玻璃器皿；1918年被康宁玻璃公司收购，后定位为精英玻璃产品。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "史都本玻璃工厂（Steuben Glass Works）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "弗雷德里克·卡德（Frederick Carder, 1863—1963）1903年创办的史都本玻璃工厂（Steuben Glass Works）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "试图制造现代风格的玻璃器皿；1918年被康宁玻璃公司收购成为分公司；提革建议塑造新形象使拥有史都本产品成为身份象征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "试图制造现代风格的玻璃器皿"
+      },
+      {
+       "block": "S0114",
+       "quote": "1918年，史都本公司被更大型的康宁玻璃公司收购，成为它的分公司之一"
+      },
+      {
+       "block": "S0115",
+       "quote": "他建议公司塑造一个新的形象，使拥有史都本玻璃产品成为身份的象征"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "托马斯·霍克斯、弗雷德里克·卡德、沃尔特·道文·提革、西德尼·贝勒·沃",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "托马斯·霍克斯（Thomas Hawkes，生卒不详）和弗雷德里克·卡德（Frederick Carder, 1863—1963）1903年创办"
+      },
+      {
+       "block": "S0116",
+       "quote": "沃一直担任史都本的主设计师，直到1963年去世"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创办资本",
+     "state": "not_found",
+     "scope": "创办资本未见于本章",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "1903年创办的史都本玻璃工厂"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现美国玻璃制造从技术到品牌身份的策略转型。",
+   "questions": "创办资本需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "craftsman",
+   "role": "actor",
+   "id": "person-frederick-carder-ch28",
+   "title": "弗雷德里克·卡德（Frederick Carder）",
+   "description": "史都本玻璃工厂创办人之一，玻璃工艺与色彩造诣深厚，1933年离开后成为康宁玻璃公司设计总监。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederick Carder",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "弗雷德里克·卡德（Frederick Carder, 1863—1963）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "玻璃设计师、工艺师、设计总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "卡德在玻璃工艺和色彩上造诣深厚"
+      },
+      {
+       "block": "S0114",
+       "quote": "1933年他离开这家公司，成为整个康宁玻璃公司的设计总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "一套玻璃把手的刀叉和勺子（卖给英国餐具制造商）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "但他的革新性的作品之一是一套玻璃把手的刀叉和勺子，它们被卖给英国餐具制造商"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "使史都本公司成功与路易斯·康福特·蒂芙尼领导的更著名的玻璃公司形成竞争",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "使史都本公司成功地与路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）领导的更著名的玻璃公司形成竞争"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1863—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "弗雷德里克·卡德（Frederick Carder, 1863—1963）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "卡德放开手脚，继续设计传统样式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是美国艺术玻璃工艺现代化的关键人物。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "subject",
+   "id": "event-teague-steuben-ch28",
+   "title": "提革为史都本玻璃的设计委托",
+   "description": "1932年前后工业设计师提革为史都本设计现代风格玻璃器皿，并提出以精英身份象征重塑品牌形象。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "分公司聘请了工业设计师沃尔特·道文·提革（Walter Dorwin Teague, 1883—1960）设计一批现代风格的玻璃器皿"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1932年前后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1932年前后，当时卡德还在为史都本公司工作"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "设计碗盘、花瓶、摆设及水晶高脚杯，参与广告和公共关系计划及目录制定",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "设计一批现代风格的玻璃器皿，包括碗盘、花瓶、摆设以及各种水晶高脚杯"
+      },
+      {
+       "block": "S0115",
+       "quote": "参与了公司广告和公共关系计划的设计，以及设计目录的制定"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "高脚杯用暗示精英身份的名字如圣托贝、海滨、蓝色帝国及温斯顿；贡献远超传统玻璃设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "他的高脚杯设计都使用了能暗示精英身份的名字，如圣托贝、海滨、蓝色帝国以及温斯顿"
+      },
+      {
+       "block": "S0115",
+       "quote": "提革为史都本公司所做的贡献远远超出了一位传统玻璃设计师所能做的那些"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记委托的具体报酬",
+     "state": "not_found",
+     "scope": "具体报酬未见于本章",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "提革为史都本公司工作了大约一年时间"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示工业设计师参与品牌策略的新型角色。",
+   "questions": "具体报酬需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-sidney-waugh-ch28",
+   "title": "西德尼·贝勒·沃（Sidney Behler Waugh）",
+   "description": "雕塑家，1936年重组史都本分公司并任主设计师至1963年，设计带刻花的水晶碗碟。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Sidney Behler Waugh",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "西德尼·贝 勒·沃（Sidney Behler Waugh, 1904—1963）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "雕塑家、主设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "康宁公司雇佣了雕塑家西德尼·贝 勒·沃（Sidney Behler Waugh, 1904—1963）重组史都本分公司"
+      },
+      {
+       "block": "S0116",
+       "quote": "沃一直担任史都本的主设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "大量带刻花的水晶碗碟，通常为神话人物或动物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "他设计了大量带刻花的水晶碗碟，通常是神话人物或动物"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "产品突出康宁的无彩水晶玻璃；风格类似奥勒福什的瑞典刻花玻璃，体现为精英而非大众生产的定位",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "沃设计的产品突出了康宁的无彩水晶玻璃"
+      },
+      {
+       "block": "S0116",
+       "quote": "这些产品在风格和工艺上类似西蒙·盖特（Simon Gate）和爱德华·华尔德（Edvard Hald）为奥勒福什（Orrefors）设计的瑞典刻花玻璃"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1963",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "西德尼·贝 勒·沃（Sidney Behler Waugh, 1904—1963）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "他设计了大量带刻花的水晶碗碟"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把史都本确立为精英水晶玻璃品牌。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "actor",
+   "id": "institution-libbey-glass-ch28",
+   "title": "利贝玻璃公司（Libbey Glass Company）",
+   "description": "两次大战间开发大批量生产的现代玻璃器皿，率先使用自动制杯机，1935年与欧文斯-伊利诺伊玻璃公司合并。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "利贝玻璃公司（Libbey Glass Company）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "利贝玻璃公司（Libbey Glass Company）也试图在两次世界大战之间时期开发大批量生产的现代玻璃器皿"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "率先使用自动玻璃杯制造机；20年代中期开发“No-Nik安全边缘”珠唇玻璃器皿；销售美国象征的苏打饮料玻璃杯；30年代转向家居产品市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "随后率先使用了自动化制造玻璃的新机器"
+      },
+      {
+       "block": "S0117",
+       "quote": "在玻璃边缘使用珠唇，使玻璃具有较好的抗碎性，这些玻璃器皿销售时使用专利商标“No-Nik安全边缘”"
+      },
+      {
+       "block": "S0117",
+       "quote": "20世纪20年代，利贝公司销售一种苏打饮料玻璃杯，它最终成为一种美国象征"
+      },
+      {
+       "block": "S0118",
+       "quote": "20世纪30年代初期，利贝玻璃公司试图通过设计在国内家居产品市场获得更大份额"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "唐纳德·戴斯凯、沃尔特·道文·提革、埃德温·W.富尔斯特、弗雷达·戴蒙德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0118",
+       "quote": "利贝公司聘请了唐纳德·戴斯凯"
+      },
+      {
+       "block": "S0119",
+       "quote": "埃德温·W.富尔斯特（Edwin W. Fuerst, 1903—1988），1938年担任了设计部的主管"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0117",
+       "quote": "利贝玻璃公司自19世纪90年代就在切割玻璃方面享有国际声誉"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是美国大批量现代玻璃器皿生产的代表。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-edwin-fuerst-ch28",
+   "title": "埃德温·W.富尔斯特（Edwin W. Fuerst）",
+   "description": "曾在托莱多艺术博物馆设计学校学习任教，1938年任利贝公司设计部主管，设计“美国现代风格”玻璃器皿。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edwin W. Fuerst",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "埃德温·W.富尔斯特（Edwin W. Fuerst, 1903—1988）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "玻璃设计师、设计部主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "1938年担任了设计部的主管"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "利贝公司“美国现代风格”玻璃器皿系列；1939年纽约世博会联邦大厦国宴厅刻花高脚杯与大碗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "它们被作为利贝公司的“美国现代风格”产品系列出售，这条产品线1940年推出"
+      },
+      {
+       "block": "S0119",
+       "quote": "在1939年纽约世界博览会上，为联邦大厦中的国宴厅设计了一套刻花高脚杯和大碗"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "玻璃水瓶、玻璃杯等采用透明玻璃安装在坚实方形基座上，让人联想到斯堪的纳维亚设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "他的玻璃水瓶、玻璃杯和其他器皿采用透明玻璃，安装在坚实的方形基座上，让人联想到这一时期的斯堪的纳维亚设计"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1988",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "埃德温·W.富尔斯特（Edwin W. Fuerst, 1903—1988）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0119",
+       "quote": "富尔斯特还和提革合作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把斯堪的纳维亚玻璃语言转译进美国产品线。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-reuben-haley-ch28",
+   "title": "鲁本·黑利（Reuben Haley）",
+   "description": "玻璃、金属和陶瓷器皿设计师，1928年为联合玻璃公司设计“鲁巴·罗比克”系列。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Reuben Haley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "鲁本·黑利（Reuben Haley, 1872—1933）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "玻璃、金属和陶瓷器皿设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "玻璃、金属和陶瓷器皿设计师鲁本·黑利（Reuben Haley, 1872—1933）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "“鲁巴·罗比克”系列（30件不规则霜化玻璃片器皿）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "1928年为联合玻璃公司（Consolidated Glass Company）设计了“鲁巴·罗比克”系列"
+      },
+      {
+       "block": "S0121",
+       "quote": "这30件器皿采用不规则的霜化玻璃片组成的"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "灵感来自拉里科1925年巴黎博览会设计；因视觉功能过于古怪，3年后停止生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "它的灵感来自新艺术运动设计师赫奈·拉里科（René Lalique）1925年在巴黎博览会上展出的设计"
+      },
+      {
+       "block": "S0121",
+       "quote": "但对大众市场而言，无论是视觉上还是功能上都过于古怪，3年后它就停止了生产"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1872—1933",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "鲁本·黑利（Reuben Haley, 1872—1933）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0121",
+       "quote": "鲁本·黑利（Reuben Haley, 1872—1933）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现艺术玻璃在美国大众市场的接受度困境。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "movement",
+   "role": "subject",
+   "id": "culture-american-textile-1930s-ch28",
+   "title": "美国现代纺织品与地毯设计（1930年代）",
+   "description": "1930年起一些美国设计师（多为女性）推出自己的纺织品、地毯和壁纸设计，把艺术技能用于商业目的。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "movement",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "到了1930年，一些美国设计师，主要是女性设计师，开始推出他们自己的设计，用于纺织品、地毯和壁纸上"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "20世纪二三十年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "20世纪二三十年代的纺织品和地毯设计师中，只有少数几位女性设计师受过这些方面的培训"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "熟练的艺术家寻求将艺术技能用于商业目的；设计密集图像组合或几何图案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "她们大多数是熟练的艺术家，寻求将自己的艺术技能用于商业目的的途径"
+      },
+      {
+       "block": "S0123",
+       "quote": "图像的密集组合是她的许多设计的特点，这些设计被用作家具装饰或其他用途，但是露丝也会为相似的用途设计几何图案"
+      }
+     ]
+    },
+    {
+     "key": "key_participants",
+     "value": "露丝·李维斯、伊隆卡·卡拉兹、亨丽埃塔·赖斯、玛格丽特·左拉奇、黑泽尔·伯纳姆·斯劳特、海伦·德莱顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "其他从事现代纺织品和地毯设计的女性还有伊隆卡·卡拉兹；英国设计师亨丽埃塔·赖斯（Henrietta Reiss，1889—?）"
+      },
+      {
+       "block": "S0124",
+       "quote": "玛格丽特·左拉奇（Marguerite Zorach，1887—1968）；黑泽尔·伯纳姆·斯劳特（Hazel Burnham Slaughter, 1888—1979）"
+      },
+      {
+       "block": "S0124",
+       "quote": "以及设计过家居用品和汽车内饰的海伦·德莱顿（Helen Dryden, 1887—1981）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记全部女性纺织设计师",
+     "state": "not_found",
+     "scope": "完整名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0124",
+       "quote": "其他从事现代纺织品和地毯设计的女性还有"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它显示女性设计师在现代纺织品商业设计中的主导地位。",
+   "questions": "完整名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "textile",
+   "role": "subject",
+   "id": "work-manhattan-fabric-ch28",
+   "title": "“曼哈顿”面料",
+   "description": "露丝·李维斯为W & J.斯隆家具商店设计的印花棉质面料，拼贴摩天大楼、桥梁、自由女神像等都市图像。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "印花棉质面料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "这家商店根据她的设计制作了几款印花棉质面料"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "棉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "这家商店根据她的设计制作了几款印花棉质面料"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指李维斯1930年为W & J.斯隆家具商店设计的“曼哈顿”面料",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "1930年，她成为W & J.斯隆家具商店的顾问"
+      },
+      {
+       "block": "S0122",
+       "quote": "其中有一款“曼哈顿”面料"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "上面有摩天大楼、桥梁、办公室、汽车、工人、自由女神像甚至电话接线员的拼贴图像，传达大都会生活气息",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "上面有摩天大楼、桥梁、办公室、汽车、工人、自由女神像甚至电话接线员的拼贴图像，传达了大都会的生活气息"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该面料的生产数量",
+     "state": "not_found",
+     "scope": "生产数量未见于本章",
+     "evidence": [
+      {
+       "block": "S0122",
+       "quote": "这家商店根据她的设计制作了几款印花棉质面料"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把都市现代性图像转译为纺织品图案。",
+   "questions": "生产数量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "commission",
+   "role": "context",
+   "id": "event-steichen-stehli-textile-ch28",
+   "title": "斯坦奇为斯坦利丝绸公司的摄影纺织设计",
+   "description": "1926—1927年摄影家爱德华·斯坦奇为斯坦利丝绸公司设计丝绸衣料，以正前方拍摄的日常物品形成抽象图形。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "commission",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "斯坦利丝绸公司（Stehli Silk Corporation）委托摄影家爱德华·斯坦奇（Edward Steichen, 1879—1973）在1926年到1927年间完成的"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1926年到1927年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "在1926年到1927年间完成的"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "根据斯坦奇的摄影作品完成，主题为火柴、方糖、樟脑丸、地毯钉和眼镜等平常物品，从正前方拍摄以抽象图形呈现",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "主题是一些平常物品，如火柴和火柴盒、方糖、樟脑丸、地毯钉和眼镜"
+      },
+      {
+       "block": "S0125",
+       "quote": "他从正前方拍摄这些物品，使它们以抽象图形的方式呈现出来"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "摄影技巧创造出浓重阴影，成为图案的一部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "这种摄影技巧也能创造出浓重的阴影，这也成为图案的一部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该面料的商业成果",
+     "state": "not_found",
+     "scope": "商业成果未见于本章",
+     "evidence": [
+      {
+       "block": "S0125",
+       "quote": "这款为丝绸衣料所做的设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它体现摄影抽象与商业纺织图案的跨界融合。",
+   "questions": "商业成果需另查。"
+  }
+ ]
+}

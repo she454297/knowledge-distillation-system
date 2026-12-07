@@ -1,0 +1,1045 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-12",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-raffaello-bertieri-ch27",
+   "title": "拉斐尔·贝蒂瑞（Raffaello Bertieri）",
+   "description": "从世纪之交到二战意大利书籍装帧与版式设计最重要的人物，有印刷背景的出版商，创办《图形文艺复兴》，推动字体清晰与合理使用。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Raffaello Bertieri",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "拉斐尔·贝蒂瑞（Raffaello Bertieri, 1875—1945）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1945",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "拉斐尔·贝蒂瑞（Raffaello Bertieri, 1875—1945）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "出版商；版式设计师；字体设计师；教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "他是一位有印刷背景的出版商"
+      },
+      {
+       "block": "S0180",
+       "quote": "1918年，贝蒂瑞担任“书籍学院”（School of the Book）的校长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1902年创办《图形文艺复兴》；贝蒂瑞&凡斯蒂出版社；1928年「帕格尼尼」体；1926年「西尼巴尔迪」体、1930年「伊利亚特」体、1933年「鲁阿诺」体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "这是他在1902年创办的一本印刷杂志（见第17章）"
+      },
+      {
+       "block": "S0178",
+       "quote": "他担任合伙人的贝蒂瑞 & 凡斯蒂（Bertieri & Vansetti）出版社则为书籍印刷制定了高标准"
+      },
+      {
+       "block": "S0184",
+       "quote": "“帕格尼尼”体于1928年正式推出"
+      },
+      {
+       "block": "S0184",
+       "quote": "其他由贝蒂瑞负责，内比奥罗铸字厂铸造的字体还有1926年的“西尼巴尔迪”体（Sinibaldi）、1930年的“伊利亚特”体（Iliade）和1933年的“鲁阿诺”（Ruano）体"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "是一名民族主义者，呼吁将铸字厂、字体设计和平面设计艺术学校联合起来建立意大利印刷局；支持以意大利文艺复兴字体作为现代字体模板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "贝蒂瑞是一名民族主义者，他呼吁将铸字厂、字体设计和平面设计艺术学校联合起来，建立意大利印刷局"
+      },
+      {
+       "block": "S0179",
+       "quote": "贝蒂瑞支持将意大利文艺复兴时期的字体作为现代字体的模板"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整著作目录",
+     "state": "not_found",
+     "scope": "著作目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "拉斐尔·贝蒂瑞（Raffaello Bertieri, 1875—1945）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是意大利传统版式设计与现代字体改革之间的关键人物。",
+   "questions": "著作目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "source_document",
+   "id": "publication-risorgimento-grafico-ch27",
+   "title": "《图形文艺复兴》（The Graphic Renaissance）",
+   "description": "贝蒂瑞 1902 年创办的印刷杂志，是其倡导印刷艺术、字体易读性与现代趋势的主要阵地。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Graphic Renaissance",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "《图形文艺复兴》（The Graphic Renaissance）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "印刷杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "这是他在1902年创办的一本印刷杂志（见第17章）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1902年创办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "这是他在1902年创办的一本印刷杂志（见第17章）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "拉斐尔·贝蒂瑞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "这是他在1902年创办的一本印刷杂志"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "专门撰写关于印刷艺术的文章，强烈倡导字体易读性以及在不同种类书籍上合理使用不同字体；也让期刊适应各种现代主义趋势",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0179",
+       "quote": "在他的杂志上，他专门撰写了关于印刷艺术的文章，强烈倡导字体的易读性以及在不同种类的书籍上合理使用不同字体"
+      },
+      {
+       "block": "S0179",
+       "quote": "他也让这本期刊适应各种现代主义趋势，根据时代改变设计风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其停刊年份",
+     "state": "not_found",
+     "scope": "停刊年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0178",
+       "quote": "这是他在1902年创办的一本印刷杂志"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它记录了意大利印刷艺术从文艺复兴复兴到现代主义的争论。",
+   "questions": "停刊年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-school-of-the-book-ch27",
+   "title": "「书籍学院」（School of the Book）",
+   "description": "1902 年人道主义协会在米兰创办，1918—1925 年由贝蒂瑞任校长，推动书籍装帧艺术复兴并响应平面设计技术需求。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "书籍学院（School of the Book）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "“书籍学院”（School of the Book）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "这是1902年“人道主义协会”在米兰创办的学校"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "米兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "1902年“人道主义协会”在米兰创办的学校"
+      }
+     ]
+    },
+    {
+     "key": "parent_org",
+     "value": "人道主义协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "这是1902年“人道主义协会”在米兰创办的学校"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "拉斐尔·贝蒂瑞（1918—1925任校长）；阿蒂利奥·罗西；卡洛·德莱迪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "1918年，贝蒂瑞担任“书籍学院”（School of the Book）的校长"
+      },
+      {
+       "block": "S0180",
+       "quote": "贝蒂瑞领导“书籍学院”直到1925年"
+      },
+      {
+       "block": "S0194",
+       "quote": "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "推动书籍装帧艺术的复兴；使学校更积极响应平面设计艺术领域的技术需求",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "是要推动书籍装帧艺术的复兴"
+      },
+      {
+       "block": "S0180",
+       "quote": "在这期间，他使这所学校更积极响应了平面设计艺术领域的技术需求"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其解散年份与完整课程",
+     "state": "not_found",
+     "scope": "解散年份与课程未见于本章",
+     "evidence": [
+      {
+       "block": "S0180",
+       "quote": "“书籍学院”（School of the Book）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是《坎普画报》创办人接受结构式书籍设计的教育源头。",
+   "questions": "解散年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-nebiolo-ch27",
+   "title": "内比奥罗铸字厂（Nebiolo foundry）",
+   "description": "都灵铸字厂，与贝蒂瑞合作生产多款印刷字体，并发布「未来」体、「霓虹」体等现代字体。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "内比奥罗铸字厂（Nebiolo foundry）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "贝蒂瑞也和都灵的内比奥罗铸字厂（Nebiolo foundry）联系密切"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "都灵",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "都灵的内比奥罗铸字厂（Nebiolo foundry）"
+      }
+     ]
+    },
+    {
+     "key": "brands",
+     "value": "Inkunabula；帕格尼尼；西尼巴尔迪；伊利亚特；鲁阿诺；未来体；霓虹体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "第一种是“Inkunabula”"
+      },
+      {
+       "block": "S0184",
+       "quote": "“帕格尼尼”体（Paganini）则较为成功"
+      },
+      {
+       "block": "S0185",
+       "quote": "1930年，铸造厂发布了自己的“未来”体（Futura），称之为“简约”体（Simplicity）"
+      },
+      {
+       "block": "S0185",
+       "quote": "另一种更具原创性的现代字体是1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体（Neon）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "亚历山德罗·布蒂（艺术总监）；吉尤里奥·达·米兰诺（字体设计总监）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "贝蒂瑞和比奥罗铸字厂艺术总监亚历山德罗·布蒂（Alessandro Butti, 1893—1959）合作设计的一种字体"
+      },
+      {
+       "block": "S0185",
+       "quote": "达·米兰诺（da Milano）是内比奥罗铸字厂的字体设计总监，后来由亚历山德罗·布蒂接任"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与完整字体目录",
+     "state": "not_found",
+     "scope": "创立年份与完整字体目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "内比奥罗铸字厂（Nebiolo foundry）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利现代字体生产的核心机构。",
+   "questions": "字体目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-paganini-type-ch27",
+   "title": "「帕格尼尼」体（Paganini）",
+   "description": "贝蒂瑞与亚历山德罗·布蒂 1928 年推出的罗马字体，与法国科钦体相似，是贝蒂瑞字体中少见的清晰易认者。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Paganini",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "“帕格尼尼”体（Paganini）则较为成功"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "帕格尼尼体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "“帕格尼尼”体（Paganini）则较为成功"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "style_name",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "是一种与法国科钦体（Cochin）相似的罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "一种与法国科钦体（Cochin）相似的罗马字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "是一种与法国科钦体（Cochin）相似的罗马字体"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "1928年正式推出；由贝蒂瑞和内比奥罗铸字厂艺术总监亚历山德罗·布蒂合作设计；最终因博多尼体复兴而不再流行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "“帕格尼尼”体于1928年正式推出"
+      },
+      {
+       "block": "S0184",
+       "quote": "它是贝蒂瑞和比奥罗铸字厂艺术总监亚历山德罗·布蒂（Alessandro Butti, 1893—1959）合作设计的一种字体"
+      },
+      {
+       "block": "S0184",
+       "quote": "最终实际上因为贝蒂 瑞帮助推广的“博多尼”体（Bodoni）的复兴而不再流行"
+      }
+     ]
+    },
+    {
+     "key": "distinctions",
+     "value": "尽管贝蒂瑞支持字体应该清晰、易于识别，但他负责设计的字体却大多并非如此，只有帕格尼尼体是例外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "只有“帕格尼尼”体是个例外"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未给出该字体的完整字符表",
+     "state": "not_found",
+     "scope": "完整字符表未见于本章",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "“帕格尼尼”体（Paganini）则较为成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是贝蒂瑞「国家字体」理想中唯一功能清晰的成果。",
+   "questions": "字符表需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-hans-mardersteig-ch27",
+   "title": "汉斯·芒德斯提格（Hans Mardersteig / 乔凡尼）",
+   "description": "德国画家、字体设计师与印刷学者，1927 年将「博多尼工作室」从瑞士搬到维罗纳，用 10 年创作 49 卷德·安诺兹奥著作。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Hans Mardersteig",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "汉斯·芒德斯提格（Hans Mardersteig, 1892—1977）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1977",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "汉斯·芒德斯提格（Hans Mardersteig, 1892—1977）"
+      }
+     ]
+    },
+    {
+     "key": "name_variants",
+     "value": "乔凡尼（到维罗纳后改名）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "到了维罗纳，芒德斯提格改名为乔凡尼"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；字体设计师；印刷学者；出版商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "德国画家、字体设计师及印刷学者汉斯·芒德斯提格"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1927年迁「博多尼工作室」至维罗纳；10年创作49卷德·安诺兹奥著作；1935—1936年「芝诺」体；二战后创办瓦德尼戈印刷厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "1927年，德国画家、字体设计师及印刷学者汉斯·芒德斯提格（Hans Mardersteig, 1892—1977）将他的出版社“博多尼工作室”（Officina Rodoni）从瑞士搬到了意大利维罗纳（Verona）"
+      },
+      {
+       "block": "S0186",
+       "quote": "花了10年时间创作了49卷德·安诺兹 奥（d'Annunzio）的著作"
+      },
+      {
+       "block": "S0186",
+       "quote": "由法国刻字师查尔斯·马林在1935年至1936年期间制作完成"
+      },
+      {
+       "block": "S0186",
+       "quote": "在维罗纳创办了一家商业出版社“瓦德尼戈印刷厂”（Stamperia Valdonega）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "这些书用「博多尼」体手工排版，达到了当时最高的设计和印刷水平",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "这些书用“博多尼”体（Bodoni）手工排版，达到了当时最高的设计和印刷水平"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整字体与书籍目录",
+     "state": "not_found",
+     "scope": "完整目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "这段时期芒德斯提格还设计了一些自己的字体"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他代表德国印刷传统移入意大利后的高水平工艺。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "subject",
+   "id": "event-casabella-modernist-turn-ch27",
+   "title": "1930 年《Casabella》现代主义版式转向",
+   "description": "佩西科推动杂志视觉转变，使其成为意大利第一本按「新版式」与包豪斯理性主义设计的杂志，跨栏布局为最重要创新。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "disruption",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "他推动了杂志视觉上的转变"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1930年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "1930年厄多纳多·佩西科与Casabella建立联系后"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "厄多纳多·佩西科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "1930年厄多纳多·佩西科与Casabella建立联系后"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "选择内比奥罗无衬线字体「宁静」体作正文字体；将宽页边距、宽留白和图片结合；最重要创新是跨栏布局即「两页合并为一」；1934年固定为方形格式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "佩西科选择了内比奥罗铸字厂的一种无衬线字体“宁静”体（Serenità）作为正文字体，他将宽页边距、宽留白和图片结合在一起"
+      },
+      {
+       "block": "S0189",
+       "quote": "然而，他最重要的创新是跨栏布局，他构思为一种整体布局或“两页合并为一”"
+      },
+      {
+       "block": "S0189",
+       "quote": "直到1934年才固定为一种或大或小的方形格式"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "几年后这本杂志成为意大利第一本按照「新版式」和包豪斯理性主义设计的杂志；标志意大利平面设计现代主义运动开始",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "这使几年后这本杂志成为了意大利第一本按照“新版式”（New Typography）和包豪斯的理性主义设计的杂志"
+      },
+      {
+       "block": "S0190",
+       "quote": "佩西科实验性的 Casabella 杂志封面和版式标志着意大利平面设计的现代主义运动的开始"
+      }
+     ]
+    },
+    {
+     "key": "later_impact",
+     "value": "在整个20世纪30年代成长为法西斯宣传画沉闷装饰手法的「对手」，反对贝蒂瑞等人的传统版式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "在整个 20 世纪 30 年代成长为法西斯宣传画沉闷的装饰手法的“对手”"
+      },
+      {
+       "block": "S0190",
+       "quote": "它也反对拉斐尔·贝蒂瑞和其他学者在《图形文艺复兴》的页面中所使用的传统版式和布局"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记每期封面的完整图录",
+     "state": "not_found",
+     "scope": "封面图录未见于本章",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "封面为标题、期刊号和一幅图像按照一种正式的排布方式排在白色背景上"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它标志意大利平面设计现代主义运动的开端。",
+   "questions": "封面图录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-italian-modernist-graphic-1933-ch27",
+   "title": "1933 年意大利现代主义平面设计的三项助力事件",
+   "description": "保罗·伦纳在第五届三年展策划「当代德国平面设计展」、《坎普画报》创刊、博哥吉艾瑞工作室创建。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "1933年现代主义平面设计从三个重要事件上得到了助力"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1933年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "1933年现代主义平面设计从三个重要事件上得到了助力"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "保罗·伦纳；阿蒂利奥·罗西；卡洛·德莱迪；安东尼奥·博格瑞",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "保罗·伦纳（Paul Renner）在第5届三年展上为德意志制造联盟策划的“当代德国平面设计展”"
+      },
+      {
+       "block": "S0183",
+       "quote": "奥·罗西（Attilio Rossi, 1909—1994）和卡洛·德莱迪（Carlo Dradi, 1908—1982），两人于1933年创办了《坎普画报》（Campo Grafico）"
+      },
+      {
+       "block": "S0191",
+       "quote": "博哥吉艾瑞工作室（Studio Boggieri）的创建"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "第5届三年展策划当代德国平面设计展；创办意大利第一家致力于现代主义平面设计的杂志《坎普画报》；创建第一家发展德瑞理性主义平面设计的独立事务所博哥吉艾瑞工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "保罗·伦纳（Paul Renner）在第5届三年展上为德意志制造联盟策划的“当代德国平面设计展”"
+      },
+      {
+       "block": "S0191",
+       "quote": "意大利第一家致力于现代主义平面设计的杂志《坎普画报》的创立"
+      },
+      {
+       "block": "S0191",
+       "quote": "第一家致 力于发展在德国和瑞士发展起来的理性主义平面设计的独立设计事务所——博哥吉艾瑞工作室（Studio Boggieri）的创建"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "奥利维蒂的广告项目不断发展也为这一新的设计运动添加了动力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "除了这三个事件，奥利维蒂的广告项目的不断发展也为这一新的设计运动添加了动力"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记三事件的先后月份",
+     "state": "not_found",
+     "scope": "具体月份未见于本章",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "1933年现代主义平面设计从三个重要事件上得到了助力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利现代平面设计体制化的关键年份。",
+   "questions": "具体月份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-campo-grafico-ch27",
+   "title": "《坎普画报》（Campo Grafico）",
+   "description": "罗西与德莱迪 1933 年创办，在意大利宣传现代平面设计风格；每期改变封面、布局、字体，保持实验精神，1939 年因财务问题关闭。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Campo Grafico",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "《坎普画报》（Campo Grafico）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "这本杂志在意大利宣传现代平面设计风格"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1933年创办；1939年关闭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "两人于1933年创办了《坎普画报》（Campo Grafico）"
+      },
+      {
+       "block": "S0195",
+       "quote": "《坎普画报》一直正常出版，直到1939年由于财务问题关闭"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "阿蒂利奥·罗西；卡洛·德莱迪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "奥·罗西（Attilio Rossi, 1909—1994）和卡洛·德莱迪（Carlo Dradi, 1908—1982）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "编辑政策或设计方式都不固定，每期改变封面、布局、字体，保持实验精神；将平面设计定义拓展到火车票、优惠券、商务卡等日常物品；源自包豪斯、勒·柯布西耶和奥赞方的「新精神」以及阿道夫·卢斯的《装饰和罪恶》；最后一期是对未来主义的赞歌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "《坎普画报》的编辑政策或设计方式都不固定，编辑们给每一期都改变封面、布局、字体，保持一种实验精神（图27.21）"
+      },
+      {
+       "block": "S0194",
+       "quote": "他们也将他们对平面设计的定义拓展到了日常生活的平常物品上，如火车票、优惠券、商务卡等"
+      },
+      {
+       "block": "S0195",
+       "quote": "根据罗西所言，他们源自包豪斯，勒·柯布西耶和奥赞方（Ozenfant）的“新精神”以及阿道夫·卢斯的《装饰和罪恶》"
+      },
+      {
+       "block": "S0195",
+       "quote": "最后一期是对未来主义的赞歌，从而将意大利平面设计的现代主义又转向了它最早的来源之一"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "委托巴蒂斯塔·帕拉卫拉、恩里科·凯尼科林、乔凡尼·弗拉斯基尼、安坦塔斯克·索尔达提、路易吉·韦罗内西等设计封面；主要合作者有吉度·莫迪艾诺和布鲁诺·莫那",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "也和巴蒂斯塔·帕拉卫拉（Battista Pallavera，生卒不详）等设计师合作，委托许多艺术家和设计师设计封面"
+      },
+      {
+       "block": "S0194",
+       "quote": "他们主要的合作者包括印刷商、编辑和版式设计师吉度·莫迪艾诺（Guido Modiano, 1899—1943）和设计师布鲁诺·莫那"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其发行量与完整期号",
+     "state": "not_found",
+     "scope": "发行量与期号未见于本章",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "《坎普画报》一直正常出版，直到1939年由于财务问题关闭"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利现代平面设计实验的核心刊物。",
+   "questions": "发行量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-attilio-rossi-ch27",
+   "title": "阿蒂利奥·罗西（Attilio Rossi）",
+   "description": "曾在书籍学院跟随玛乌斯基学习，1933 年与德莱迪创办《坎普画报》，强调包豪斯、新精神与卢斯的来源。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Attilio Rossi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "奥·罗西（Attilio Rossi, 1909—1994）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1909—1994",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "奥·罗西（Attilio Rossi, 1909—1994）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；杂志编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "两人于1933年创办了《坎普画报》（Campo Grafico）"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "在书籍学院跟随艺术家和插画家吉度·玛乌斯基学习，其课程从传统书籍装饰改为结构式书籍设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0194",
+       "quote": "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习，他将他的课程从传统的书籍装饰改为一种结构式的书籍设计方法"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1933年创办《坎普画报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "奥·罗西（Attilio Rossi, 1909—1994）和卡洛·德莱迪（Carlo Dradi, 1908—1982），两人于1933年创办了《坎普画报》（Campo Grafico）"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "根据罗西所言，《坎普画报》源自包豪斯、勒·柯布西耶和奥赞方的「新精神」以及阿道夫·卢斯的《装饰和罪恶》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0195",
+       "quote": "根据罗西所言，他们源自包豪斯，勒·柯布西耶和奥赞方（Ozenfant）的“新精神”以及阿道夫·卢斯的《装饰和罪恶》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品清单",
+     "state": "not_found",
+     "scope": "作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0183",
+       "quote": "奥·罗西（Attilio Rossi, 1909—1994）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是意大利现代平面设计刊物的主要推动者。",
+   "questions": "作品清单需另查。"
+  }
+ ]
+}

@@ -1,0 +1,1872 @@
+{
+ "doc_id": "2026-design-history-ch24-western-southern-europe",
+ "batch": "batch-18",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "context",
+   "id": "institution-spanish-ad-agencies-ch24",
+   "title": "西班牙本土广告公司（赫利奥斯-百讯达、洛斯·蒂罗勒斯、公共盛会）",
+   "description": "20 世纪 20 年代西班牙广告业蓬勃发展中形成的本土公司：赫利奥斯-百讯达与洛斯·蒂罗勒斯在马德里，公共盛会在巴塞罗那。业务为宣传国产化妆品、食品与香烟，以及国外的电影与汽车。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "赫利奥斯-百讯达（Helios-Publicitas）；洛斯·蒂罗勒斯（Los Tiroleses）；公共盛会（Publicidad Gala）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "“赫利奥斯-百讯达”（Helios-Publicitas）和“洛斯·蒂罗勒斯”（Los Tiroleses）是位于马德里的西班牙公司"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "私营广告公司（三家并列）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "而“公共盛会”（Publicidad Gala）则是一家位于巴塞罗那的公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "20 世纪 20 年代（本章未记各公司具体年份）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在20世纪20年代，广告公司在西班牙蓬勃发展"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马德里；巴塞罗那",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "是位于马德里的西班牙公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "国产化妆品、食品、香烟的广告；国外电影与汽车广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "宣传国产商品，如化妆品、食品和香烟，以及来自国外的电影和汽车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记三家公司各自的规模、客户名单与存续时间",
+     "state": "not_found",
+     "scope": "各自规模本章无据",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "在20世纪20年代，广告公司在西班牙蓬勃发展"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "三家公司并列叙述，说明本章关心的是「广告业作为一个行业出现」，而非某一家公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "actor",
+   "id": "institution-seix-barral-ch24",
+   "title": "「塞斯·巴拉尔」（Seix Barral）",
+   "description": "不是严格意义上的广告公司，但聘请了法国阿尔萨斯设计师弗兰茨·史朱沃，后者把许多法国与德国的新概念引入，被塞斯雇佣的年轻西班牙设计师与插画家吸收借鉴。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "「塞斯·巴拉尔」（Seix Barral）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "“塞斯·巴拉尔”（Seix Barral）不是严格意义上的广告公司"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "出版／印制企业（本章明言非严格意义的广告公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "不是严格意义上的广告公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "西班牙（本章未记城市）",
+     "state": "not_found",
+     "scope": "城市本章无据",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "“塞斯·巴拉尔”（Seix Barral）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "弗兰茨·史朱沃（受聘设计师）；米格尔·耐罗、马蒂·巴斯、戈尼伊、莫拉、米拉克莱、米拉莱斯（受聘的年轻作者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "塞斯聘请了来自法国阿尔萨斯的设计师弗兰茨·史朱沃（Franz Schuwer，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "出版与平面设计；新概念的引入与传授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "弗兰茨引入了许多法国和德国的新概念，这些概念被塞斯雇佣的年轻西班牙设计师和插画家们吸收借鉴"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年、规模与存续时间",
+     "state": "not_found",
+     "scope": "创立与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0334",
+       "quote": "“塞斯·巴拉尔”（Seix Barral）不是严格意义上的广告公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个「不是广告公司」的机构却承担了广告教育功能——本章用它说明西班牙的新观念靠雇主传播。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-franz-schuwer-ch24",
+   "title": "弗兰茨·史朱沃",
+   "description": "来自法国阿尔萨斯的设计师，生卒不详。曾在巴黎为法国大型印刷、出版与广告公司「德尔格兄弟」（Draeger Frères）工作；受塞斯·巴拉尔聘请后，把许多法国与德国的新概念引入西班牙，被当地年轻设计师与插画家吸收。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Franz Schuwer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "设计师弗兰茨·史朱沃（Franz Schuwer，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒不详（本章原注）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "弗兰茨·史朱沃（Franz Schuwer，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "法国阿尔萨斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "来自法国阿尔萨斯的设计师弗兰茨·史朱沃"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "德尔格兄弟（Draeger Frères，巴黎）；塞斯·巴拉尔（受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "他在巴黎为法国大型印刷、出版和广告公司“德尔格兄弟”（Draeger Frères）工作"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "来自法国阿尔萨斯的设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在西班牙引入法国与德国的新概念（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "弗兰茨引入了许多法国和德国的新概念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其生卒年与在西班牙的任职年限",
+     "state": "not_found",
+     "scope": "生平本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "弗兰茨·史朱沃（Franz Schuwer，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "史朱沃是本章「技术转移靠个人」的又一例证：一个阿尔萨斯人把巴黎与柏林的做法带到巴塞罗那。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-miguel-narro-ch24",
+   "title": "米格尔·耐罗",
+   "description": "生卒不详。受塞斯·巴拉尔雇佣的年轻西班牙设计师／插画家之一，吸收史朱沃引入的法国与德国新概念。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Miguel Narro",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "米格尔·耐罗（Miguel Narro，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒不详（本章原注）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "米格尔·耐罗（Miguel Narro，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塞斯·巴拉尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "这些概念被塞斯雇佣的年轻西班牙设计师和插画家们吸收借鉴"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "这其中就包括米格尔·耐罗（Miguel Narro，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "米格尔·耐罗（Miguel Narro，生卒不详）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名，未记作品与生平",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "米格尔·耐罗（Miguel Narro，生卒不详）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "耐罗属「被雇佣的一代」，本章以名单方式记录这批人的存在。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-marti-bas-ch24",
+   "title": "马蒂·巴斯",
+   "description": "1910—1966。受塞斯·巴拉尔雇佣的年轻设计师之一；1936 年参与创立「专业设计师联盟」，为内战期间共和党一方的重要海报作者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Martí Bas",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "马蒂·巴斯（Martí Bas, 1910—1966）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1910—1966",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "马蒂·巴斯（Martí Bas, 1910—1966）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塞斯·巴拉尔（受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "马蒂·巴斯（Martí Bas, 1910—1966）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；插画家；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "马蒂·巴斯（Martí Bas, 1910—1966）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战共和党海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "其中包括赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）、马蒂·巴斯、卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）和洛伦佐·戈尼伊"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "专业设计师联盟（1936 年共同创立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”（Sindicat de Dibuixants Profesionals）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "马蒂·巴斯（Martí Bas, 1910—1966）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "巴斯从商业受聘者转为战时宣传者，是本章西班牙设计师群体的典型轨迹。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-lorenzo-goni-ch24",
+   "title": "洛伦佐·戈尼伊",
+   "description": "1911—1992。受塞斯·巴拉尔雇佣的年轻设计师之一；1936 年参与创立「专业设计师联盟」；1938 年设计《「你，你为胜利做了什么？」》，借鉴弗莱格的美国一战征兵海报与摩尔俄国十月革命海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lorenzo Goñi",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1911—1992",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塞斯·巴拉尔（受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "洛伦佐·戈尼伊"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《「你，你为胜利做了什么？」》海报（1938）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "戈尼伊在1938年设计了《“你，你为胜利做了什么？”》（And you, what have you done for victory?）这张海报"
+      }
+     ]
+    },
+    {
+     "key": "partnerships",
+     "value": "专业设计师联盟（1936 年共同创立）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0346",
+       "quote": "他们于1936年创立了“专业设计师联盟”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "戈尼伊的海报同时引用美国征兵与俄国革命两张先例，是本章对「宣传图像跨国流动」最清楚的注脚。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-evarist-mora-ch24",
+   "title": "埃瓦里斯特·莫拉",
+   "description": "1904—1987。受塞斯·巴拉尔雇佣的年轻设计师之一；内战期间为共和党一方设计平版印刷海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Evarist Mora",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1904—1987",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塞斯·巴拉尔（受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "内战平版印刷海报（本章未列具体作品）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0348",
+       "quote": "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莫拉在两处出现（受聘者、内战海报作者），本章以他连接商业与宣传两个阶段。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-giralt-miracle-ch24",
+   "title": "理查德·格拉特·米拉克莱",
+   "description": "1911—1994。受塞斯·巴拉尔雇佣的年轻设计师之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ricard Giralt Miracle",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1911—1994",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塞斯·巴拉尔（受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名，未记作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "米拉克莱是塞斯·巴拉尔名单中最年轻的一批之一，本章以名单标记代际。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-nicolau-miralles-ch24",
+   "title": "尼克劳·米拉莱斯",
+   "description": "受塞斯·巴拉尔雇佣的年轻设计师之一，又名「Lau.」，生卒不详。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nicolau Miralles（又名 Lau.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）"
+      }
+     ]
+    },
+    {
+     "key": "name_variants",
+     "value": "Lau.",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "又名 Lau."
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒不详（本章未记）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "塞斯·巴拉尔（受聘）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "作品本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章仅列名与别号，未记生平",
+     "state": "not_found",
+     "scope": "生平本章无据",
+     "evidence": [
+      {
+       "block": "S0335",
+       "quote": "又名 Lau."
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「又名 Lau.」这一署名细节说明当时的西班牙设计已有笔名化的职业习惯。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "actor",
+   "id": "institution-maga-ch24",
+   "title": "玛嘉（Maga）广告公司",
+   "description": "意大利米兰的广告公司，在马德里开设办事处，向西班牙客户出售由意大利主要广告艺术家所设计海报的使用权。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "玛嘉（Maga）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "米兰的一家广告公司“玛嘉”（Maga）在马德里开设了一个办事处"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "外资广告公司（意大利）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "米兰的一家广告公司“玛嘉”（Maga）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "米兰（总部）；马德里（办事处）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "在马德里开设了一个办事处"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "出售意大利广告艺术家所设计海报的使用权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "向西班牙客户出售由意大利主要广告艺术家所设计海报的使用权"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记办事处设立年份与存续时间",
+     "state": "not_found",
+     "scope": "设立年份本章无据",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "在马德里开设了一个办事处"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「出售海报使用权」是一种版权式输出，与瑞士、德国的代理制不同，本章把它记为外国公司进入西班牙的三种方式之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "actor",
+   "id": "institution-jwt-madrid-ch24",
+   "title": "J.沃特·汤普森公司马德里分公司",
+   "description": "美国 J.Walter Thompson 公司在马德里设立的短暂存在的分公司，专门为其通用汽车客户服务。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "J.Walter Thompson（马德里分公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "美国的J.沃特·汤普森（J.Walter Thompson）公司也设立了一个曾短暂存在的马德里分公司"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "外资广告公司分公司（美国）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "美国的J.沃特·汤普森（J.Walter Thompson）公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马德里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "也设立了一个曾短暂存在的马德里分公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "为通用汽车客户服务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "专门为其通用汽车（General Motors）的客户服务"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记设立与关闭年份、人员规模",
+     "state": "not_found",
+     "scope": "起止年份本章无据",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "曾短暂存在的马德里分公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "单一客户（通用汽车）支撑一个分公司，说明 1930 年代西班牙广告业的国际化程度有限。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "actor",
+   "id": "institution-publicitas-madrid-ch24",
+   "title": "百迅达（Publicitas）",
+   "description": "瑞士的广告公司在马德里开设办事处的外国公司之一。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "百迅达（Publicitas）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "在马德里开设办事处的外国广告公司还有瑞士的“百迅达”（Publicitas）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "外资广告公司（瑞士）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "瑞士的“百迅达”（Publicitas）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "马德里（办事处）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "在马德里开设办事处"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "本章未记其在西班牙的具体业务",
+     "state": "not_found",
+     "scope": "业务范围本章无据",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "瑞士的“百迅达”（Publicitas）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记办事处设立年份与业务内容",
+     "state": "not_found",
+     "scope": "设立年份本章无据",
+     "evidence": [
+      {
+       "block": "S0336",
+       "quote": "瑞士的“百迅达”（Publicitas）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "瑞士广告公司进入西班牙，与本章荷兰、瑞士章节的跨国经营线索相接。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-pere-catala-pic-ch24",
+   "title": "普雷·卡塔拉·匹克",
+   "description": "1899—1971。德国「新摄影」的支持者，以犀利的产品特写为设计特色，常将其融入表现性构图（如「希托尼特里纳」药片广告）。内战期间以一张农民脚踩裂痕纳粹十字标志的照片制成《粉碎法西斯主义》海报，为内战最有影响力的海报之一。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Pere Català Pic",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "普雷·卡塔拉·匹克（Pere Català Pic, 1899—1971）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1971",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "普雷·卡塔拉·匹克（Pere Català Pic, 1899—1971）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影家；广告设计师；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "是德国“新摄影”（New Photography）的支持者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "「希托尼特里纳」药片广告；《粉碎法西斯主义》海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "如他为“希托尼特里纳”（Citronitrina）药片设计的广告"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "其照片制成的海报是内战时期最有影响力的海报之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体的海报是内战时期最有影响力的海报之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "普雷·卡塔拉·匹克（Pere Català Pic, 1899—1971）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "卡塔拉·匹克把「新摄影」的物性特写用于药品广告，又用同一手法做成反法西斯海报——技术中立，用途不中立。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josep-sala-ch24",
+   "title": "何塞普·萨拉",
+   "description": "1896—1962。广告摄影师，制作类似犀利聚焦特写的摄影广告，客户包括珠宝公司「洛卡」与化妆品公司「密露芝亚」。1932 年起任《八方》艺术总监，推动该刊把摄影与封面、内页版式结合。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Josep Sala",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "何塞普·萨拉（Josep Sala, 1896—1962）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1896—1962",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "何塞普·萨拉（Josep Sala, 1896—1962）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《八方》（艺术总监）；客户：洛卡（Roca）、密露芝亚（Myrurgia）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "珠宝公司“洛卡”（Roca）和化妆品公司“密露芝亚”（Myrurgia）是他的客户"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告摄影师；杂志艺术总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "他也是杂志的艺术总监"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "摄影广告；《八方》封面与内页版式（推动摄影入刊）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "这是由广告摄影师何塞普·萨拉（Josep Sala, 1896—1962）推动的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "何塞普·萨拉（Josep Sala, 1896—1962）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "萨拉是本章唯一同时做商业摄影与杂志版式的角色，摄影由此从「插图替代」变成「版面结构」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-da-ci-d-alla-ch24",
+   "title": "《八方》（D'Ací d'Allà）",
+   "description": "在巴塞罗那出版的中产阶级流行杂志，内页插图与封面醒目，是创造性地使用图像的领导者。1932 年起在萨拉推动下把摄影与封面、内页版式结合；波兰设计师阿姆斯特使杂志设计发生很大改变。不同封面使用不同字体，出现创新的折中形式，体现新的装饰风格。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "D'Ací d'Allà",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "《八方》（D'Acii d'Allà）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "中产阶级流行杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "在中产阶级的流行杂志中，装饰风格的插图占主导地位"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1932 年起引入摄影（本章未记创刊年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "1932年，《八方》开始将摄影与其封面和内页版式结合"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "巴塞罗那",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "《八方》在巴塞罗那出版"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "醒目内页插图与封面；后结合摄影；各期封面用不同字体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "具有醒目的内页插图和封面，是创造性地使用图像的领导者"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "中产阶级阅读趣味；装饰风格插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "在中产阶级的流行杂志中，装饰风格的插图占主导地位"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记创刊年、刊期与发行量",
+     "state": "not_found",
+     "scope": "创刊与发行本章无据",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "1932年，《八方》开始将摄影与其封面和内页版式结合"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《八方》是本章西班牙期刊设计的样本：从装饰插图到摄影版式，变化发生在同一本刊物内部。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-will-faber-ch24",
+   "title": "威尔·法伯",
+   "description": "1901—1987。1932 年从德国移民到西班牙的平面设计师，在 30 年代初以清新风格为《八方》绘制了许多封面。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Will Faber",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "威尔·法伯（Will Faber, 1901—1987）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1901—1987",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "威尔·法伯（Will Faber, 1901—1987）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；封面设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "1932年从德国移民到西班牙的平面设计师威尔·法伯（Will Faber, 1901—1987）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《八方》封面（多种）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "以一种清新的风格绘制了许多封面"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "《八方》（封面绘制）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "绘制了许多封面"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与在西班牙的其他作品",
+     "state": "not_found",
+     "scope": "教育与其余作品本章无据",
+     "evidence": [
+      {
+       "block": "S0338",
+       "quote": "1932年从德国移民到西班牙的平面设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "法伯与阿姆斯特同为移民设计师，本章用他们的到来解释西班牙期刊版式在 1932 年前后的突变。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mauricio-amster-ch24",
+   "title": "毛利西奥·阿姆斯特",
+   "description": "1907—1980。波兰设计师，1929 年移民马德里，使《八方》的设计发生很大改变。曾在柏林学习，接触排版、摄影蒙太奇与绘画的新潮流，并应用于后来在西班牙的工作；内战期间制作了许多以壁画形式结合照片与文字的海报（图 24.31）。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mauricio Amster",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "波兰设计师毛利西奥·阿姆斯特（Mauricio Amster, 1907—1980）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1980",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "毛利西奥·阿姆斯特（Mauricio Amster, 1907—1980）"
+      }
+     ]
+    },
+    {
+     "key": "birthplace",
+     "value": "波兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "波兰设计师毛利西奥·阿姆斯特"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "柏林学习，接触排版、摄影蒙太奇与绘画新潮流",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "阿姆斯特曾在柏林学习，在那里他接触到了排版、摄影蒙太奇以及绘画领域的新潮流"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；版式设计者；海报设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "使得杂志在设计方面发生了很大的改变"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《八方》设计改造；内战壁画式照片＋文字海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0350",
+       "quote": "阿姆斯特也制作了很多以壁画形式结合照片和文字的海报（图24.31）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育年限与作品总数",
+     "state": "not_found",
+     "scope": "教育与作品总数本章无据",
+     "evidence": [
+      {
+       "block": "S0339",
+       "quote": "毛利西奥·阿姆斯特（Mauricio Amster, 1907—1980）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "阿姆斯特是本章「柏林—马德里」的通道：摄影蒙太奇与版式观念都经他进入西班牙。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-arte-lleida-ch24",
+   "title": "《艺术》（Arte）",
+   "description": "1934—1935 年由克罗斯-比达尔在莱里达（Lleida）创立并编辑的前卫出版物，以排版知名。刊物上发表关于广告、设计与排版的视觉方面的各种文章。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Arte",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "《艺术》（Arte）这本杂志以排版知名"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "前卫艺术与设计杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "这是一本在1934年至1935年由安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）在莱里达（Lleida）创立和编辑的前卫出版物"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1934—1935 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "在1934年至1935年"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "莱里达（Lleida）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "在莱里达（Lleida）创立和编辑的前卫出版物"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "安瑞科·克罗斯-比达尔（创办兼编辑）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "由安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）在莱里达（Lleida）创立和编辑"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "关于广告、设计与排版的视觉方面的文章",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "并在他的杂志上发表了关于广告、设计和排版的视觉方面的各种文章"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记期数、印量与开本",
+     "state": "not_found",
+     "scope": "期数与开本本章无据",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "《艺术》（Arte）这本杂志以排版知名"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一份只在 1934—1935 年存在的地方刊物，却是本章唯一以「排版」立身的西班牙杂志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-crous-vidal-ch24",
+   "title": "安瑞科·克罗斯-比达尔",
+   "description": "1908—1987。1931 年创立第一个设计工作室，接受各种委托并编辑自己的杂志《艺术》。书法功底好，在杂志上发表广告、设计与排版的视觉文章。1939 年弗兰科上台后移民法国，先从事印刷业，后成为成功字体设计师，并成为「拉丁图形」运动的强大推动者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Enric Crous-Vidal",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—1987",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；书法家；字体设计师；杂志编辑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "他是一个很好的“书法家”"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自办设计工作室（1931 年起）；移民法国后从事印刷与字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "安瑞科 于1931年创立了他的第一个设计工作室，接受各种委托，同时编辑自己的杂志"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《艺术》杂志（1934—1935）；字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "这是一本在1934年至1935年由安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）在莱里达（Lleida）创立和编辑的前卫出版物"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "移民法国后成为「拉丁图形」运动的强大推动者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "并成为“拉丁图形”（grafica latina）运动的强大推动者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与字体作品清单",
+     "state": "not_found",
+     "scope": "教育与字体清单本章无据",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "克罗斯-比达尔的路径是「内战—流亡—字体」，本章以此说明西班牙设计的断裂如何转为法国的收获。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "context",
+   "id": "idea-grafica-latina-ch24",
+   "title": "「拉丁图形」（grafica latina）",
+   "description": "由移民法国的克罗斯-比达尔强力推动的设计运动，反对盎格鲁撒克逊与德国字体的简单直接，追求更委婉、更具装饰性的设计。另一支持者是为西班牙每个地区设计一种字体的门多萨。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "反对盎格鲁撒克逊与德国字体的简单直接，追求更委婉、更具装饰性的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "这是一场反对盎格鲁撒克逊（Anglo-Saxon）和德国字体的简单直接，并追求更委婉、更具装饰性的设计运动"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "grafica latina",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "并成为“拉丁图形”（grafica latina）运动的强大推动者"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "安瑞科·克罗斯-比达尔；吉尔勒莫·门多萨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "这一风格的另一个西班牙支持者是吉尔勒莫·门多萨（Guillermo de Mendoza, 1895—1944）"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1939 年弗兰科上台后，克罗斯-比达尔移民法国并转入字体设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "1939年，弗朗西斯科·弗兰科上台，安瑞科移民到法国"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "门多萨计划为西班牙每个地区设计一种字体，未及完成即去世",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "他原计划为西班牙的每个地区设计一种字体"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该运动的组织、宣言与成员名单",
+     "state": "not_found",
+     "scope": "组织与宣言本章无据",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "并成为“拉丁图形”（grafica latina）运动的强大推动者"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一场在流亡中形成的「反格罗特斯克」主张：把拉丁装饰性作为对现代主义国际化的抵抗。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-guillermo-mendoza-ch24",
+   "title": "吉尔勒莫·门多萨",
+   "description": "1895—1944。工业绘图员出身，后从事排版工作；「拉丁图形」的另一位西班牙支持者。原计划为西班牙每个地区设计一种字体，因英年早逝而未实现。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Guillermo de Mendoza",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "吉尔勒莫·门多萨（Guillermo de Mendoza, 1895—1944）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1895—1944",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "吉尔勒莫·门多萨（Guillermo de Mendoza, 1895—1944）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工业绘图员；排版与字体设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "他是一个工业绘图员，后来从事排版工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为西班牙各地区设计字体的计划（未完成）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "他原计划为西班牙的每个地区设计一种字体"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "计划因其去世而未能实现，本章未记已完成部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "然而他英年早逝，这个计划到他去世时都没有实现"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与已完成作品",
+     "state": "not_found",
+     "scope": "已完成作品本章无据",
+     "evidence": [
+      {
+       "block": "S0340",
+       "quote": "这个计划到他去世时都没有实现"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「为每个地区设计一种字体」是一个把地域政治写进字体的方案——本章只用一句话记录了它的失败。",
+   "questions": ""
+  }
+ ]
+}

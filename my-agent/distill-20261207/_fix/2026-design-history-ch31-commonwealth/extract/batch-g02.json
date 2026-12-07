@@ -1,0 +1,276 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-g02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-burdekin-house-exhibition-ch31",
+   "title": "1929年伯德金之家家具展",
+   "description": "画家兼家具与室内设计师德·马斯特雷为主要组织者，在悉尼伯德金之家举办；古色古香的房间与现代装饰房间并列，后者由六位艺术家、设计师、学者与建筑师设计，含德·马斯特雷、普罗克托、罗伯茨、桑德勒、费特、盖勒特、佩诺与威茨尔，家具由霍登、彼尔德·沃森、格兰特等零售商制作。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "家具与室内设计展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "他是1929年在悉尼伯德金之家（Burdekin House）举办的一场重要的家具展的主要组织者。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1929年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "他是1929年在悉尼伯德金之家（Burdekin House）举办的一场重要的家具展的主要组织者。"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "悉尼伯德金之家（Burdekin House）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "他是1929年在悉尼伯德金之家（Burdekin House）举办的一场重要的家具展的主要组织者。"
+      }
+     ]
+    },
+    {
+     "key": "organizers",
+     "value": "罗伊·德·马斯特雷（主要组织者）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "他是1929年在悉尼伯德金之家（Burdekin House）举办的一场重要的家具展的主要组织者。"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "德·马斯特雷、普罗克托、罗伯茨、桑德勒、费特、盖勒特、佩诺、威茨尔；制作方为霍登父子、彼尔德·沃森、威廉·格兰特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "展览的家具由一些知名零售商制作，例如安东尼·霍登父子公司（Anthony Horden and Son）、彼尔德·沃森公司以及威廉·格兰特公司（William Grant & Company），他们特别希望新风格能够吸引公众。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "古色古香装饰的房间与六位设计师的现代房间并列展出，家具由霍登、彼尔德·沃森、格兰特等零售商制作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "与几间古色古香装饰的大房间并列的是几间现代装饰的房间，它们由6位艺术家、设计师、学者和建筑师设计，其中包括德·马斯特雷本人、西娅·普罗克托和赫拉·罗伯茨（1892—1969）。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "商业影响几乎为零，展品多为同一类型，但装饰艺术风格确已影响部分商业家具设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "不过事与愿违，这次展览几乎没有产生什么商业影响，而且展出的产品大多都是同一类型。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0182",
+       "quote": "他是1929年在悉尼伯德金之家（Burdekin House）举办的一场重要的家具展的主要组织者。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一次“失败”的展览，却是装饰艺术进入零售家具的转折点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "subject",
+   "id": "work-mashman-regal-artware-ch31",
+   "title": "马什曼帝王艺术瓷（Mashman Regal Artware）",
+   "description": "悉尼马什曼兄弟所产家用器皿系列，含造型各异的花瓶与碗，表面施五色水滴状釉；该厂初受英国设计影响，后为吸引本地市场加入饰澳大利亚动植物的民族主义图案。同类厂商另有霍夫曼、总理波特与巴克曼。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "装饰艺术风格家用陶瓷器皿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "马什曼兄弟生产了马什曼帝王艺术瓷（Mashman Regal Artware），这套器皿包括造型各异的花瓶与碗，特色在于其表面均饰以五色纷呈的水滴状的釉色。"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "陶瓷，表面施五色水滴状釉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "马什曼兄弟生产了马什曼帝王艺术瓷（Mashman Regal Artware），这套器皿包括造型各异的花瓶与碗，特色在于其表面均饰以五色纷呈的水滴状的釉色。"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "马什曼兄弟（Mashman Bros.，悉尼）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "一些陶器制造商，例如墨尔本的霍夫曼（Hoffman's）和总理波特（Premier Potteries），以及悉尼的巴克曼（Bakeman's）和马什曼兄弟（Mashman Bros.），生产了一系列采用装饰艺术风格图案的家用器具。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "初期受英国设计影响，后加入饰澳大利亚动植物的民族主义图案以吸引本地市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "马什曼兄弟虽然最初受英国设计的影响，但是后来为了吸引当地市场，加入了装饰有澳大利亚动植物的民族主义图案。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记具体器形清单与存世实物",
+     "state": "not_found",
+     "scope": "本章该产品相关块",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "马什曼兄弟生产了马什曼帝王艺术瓷（Mashman Regal Artware），这套器皿包括造型各异的花瓶与碗，特色在于其表面均饰以五色纷呈的水滴状的釉色。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0186",
+       "quote": "马什曼兄弟生产了马什曼帝王艺术瓷（Mashman Regal Artware），这套器皿包括造型各异的花瓶与碗，特色在于其表面均饰以五色纷呈的水滴状的釉色。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "釉色与纹样并用的“民族装饰”，是关税保护下争夺本地市场的策略。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-frances-burke-ch31",
+   "title": "弗朗西斯·伯克",
+   "description": "纺织艺术家，1937年创作首批织物，次年创办自己的纺织工作室；与开创性教育家德姆罕同为在作品中运用土著图案的艺术家。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "弗朗西斯·伯克（Frances Burke, 1907—1994）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "以及弗朗西斯·伯克（Frances Burke, 1907—1994），她是一位纺织艺术家，她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室（图31.07）。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "纺织艺术家、工作室主理人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "以及弗朗西斯·伯克（Frances Burke, 1907—1994），她是一位纺织艺术家，她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室（图31.07）。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1937年首批织物；次年在自设工作室生产的印花织物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "以及弗朗西斯·伯克（Frances Burke, 1907—1994），她是一位纺织艺术家，她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室（图31.07）。"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "与教育家德姆罕同属运用土著图案的艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "其他在作品中运用土著图案的艺术家还有弗朗西斯·德姆罕（Frances Derham, 1894—1987），一位开创性的教育家；"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "以及弗朗西斯·伯克（Frances Burke, 1907—1994），她是一位纺织艺术家，她曾于1937年创作了自己的首批织物，并在次年创办了自己的纺织工作室（图31.07）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "以工作室规模生产印花织物，是澳大利亚纺织设计的职业化起点之一。",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,1324 @@
+{
+ "doc_id": "2026-design-history-ch23-britain",
+ "batch": "batch-01",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-empire-marketing-board-ch23",
+   "title": "帝国营销管理局",
+   "description": "英国政府于 1926 至 1933 年间设立的殖民贸易推广机构，以报纸广告、橱窗、广播、展览、电影、论坛和户外招贴等全媒介方式推动殖民地食品与原材料消费；其广告活动由局长史蒂芬·塔伦茨领导，海报总量超过 600 幅。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "帝国营销管理局（Empire Marketing Board）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "营销管理局参加一些关于提升食品、原材料和商品的消费活动"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1926 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "的持续年份是1926年至1933年"
+      }
+     ]
+    },
+    {
+     "key": "dissolved",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "的持续年份是1926年至1933年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "营销管理局的海报活动中有早期相关行为的记录"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "史蒂芬·塔伦茨（局长）；威廉·克洛福德；弗兰克·皮克（海报小组委员会负责人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导"
+      },
+      {
+       "block": "S0004",
+       "quote": "顾问团还包括弗兰克·皮克（Frank Pick），他曾经是海报小组委员会（Poster Sub-Committee）的负责人"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "报纸广告、商业橱窗陈列、电台广播、展览、电影、论坛、户外展示牌海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "并利用各种各样的媒介——报纸广告、商业橱窗展示材料、收音机的广播、展览、电影、论坛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该局的预算、人员编制与各媒介投放的份额",
+     "state": "not_found",
+     "scope": "预算与投放份额本章无据",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "广告活动最后结果统计有多于600幅海报"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一个把「帝国」当作商品品牌来经营的全媒介广告机构：海报不是艺术委托，而是贸易政策的执行工具。",
+   "questions": "该局撤销后其宣传职能如何被邮政总局承接？"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-tallents-ch23",
+   "title": "史蒂芬·塔伦茨",
+   "description": "帝国营销管理局局长，统领该局全部媒介活动，被本章称为英国公共关系的创始人；该局 1933 年停运后转任邮政总局公关经理，延续同一套委托专业人士做招贴与拍摄的做法。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Stephen Tallents",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1884—1958",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "公共关系管理者；政府宣传机构负责人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "史蒂芬·塔伦茨在很大程度上被看成英国公共关系的创始人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "帝国营销管理局覆盖 600 余幅海报的全媒介广告活动；创设该局影视部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "广告活动最后结果统计有多于600幅海报"
+      },
+      {
+       "block": "S0003",
+       "quote": "塔伦茨还成立了行销管理局的影视部"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "帝国营销管理局（局长）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与任职前的经历",
+     "state": "not_found",
+     "scope": "教育背景本章无据",
+     "evidence": [
+      {
+       "block": "S0003",
+       "quote": "史蒂芬·塔伦茨在很大程度上被看成英国公共关系的创始人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把「公共关系」确立为一种政府职能：宣传的对象不是产品而是国家形象。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-complementary-economy-ch23",
+   "title": "「互补经济」宣传逻辑",
+   "description": "帝国营销管理局海报的潜在战略：殖民地在原材料方面供给英国，以换取工业产品与食物；图像反复表现殖民地领土把自身原料送往英国。这一逻辑同时强化了既有的民族与种族区分。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "殖民地供给原材料，英国回以工业产品与食物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业产品和食物"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "帝国营销管理局",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "营销管理局海报营销的潜在战略是“互补经济”的表现形式"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "英国对原料的渴求可追溯到 19 世纪向印度输出纺织品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "英国一直努力渴求于此，是因为他们早在19世纪就开始向印度输出纺织品"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "强化老一套民族与种族区分，形成水稻女工、采茶女工、棉花采摘劳工等固定形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "强化了老一套民族与种族的区分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该战略在殖民地一侧的接受情况",
+     "state": "not_found",
+     "scope": "殖民地一侧反应本章无据",
+     "evidence": [
+      {
+       "block": "S0006",
+       "quote": "大概在一定意义上形成了印度水稻女工、锡兰的采茶女工之类的概念"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "广告史里少见的「把贸易结构直接画成图像」的案例：经济互补被叙述为自然秩序。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-empire-marketing-posters-ch23",
+   "title": "帝国营销管理局招贴系列",
+   "description": "该局委托的户外展示牌海报，多由传统绘画家与插图画家绘制，风格上受巴格斯大夫·布拉泽斯平淡色谱影响；除户外张贴外还印制简化版分发到英国与海外学校，不少于 500 个英国小城镇借此发布广告图像。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "招贴海报系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "这些海报也被制作成简化的版本而被分发到英国或者海外的学校里"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "杰拉尔德·普赖斯、胡瑞德·泰勒、弗兰克·纽伯德、查尔斯·皮尔斯、巴纳德·林托特、肯尼思·休史密斯等",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "这些海报艺术家，主要有杰拉尔德·普赖斯（Gerald Spencer Pryse）、胡瑞德·泰勒（Fred Taylor, 1875—1963）、弗兰克·纽伯德（Frank Newbould, 1887—1951）"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收帝国营销管理局委托的海报，不含伦敦地铁与铁路公司招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "营销管理局所雇佣的这些海报艺术家，一般都是传统绘画家和插图画家"
+      }
+     ]
+    },
+    {
+     "key": "distribution",
+     "value": "户外展示牌张贴；简化版分发至英国与海外学校；不少于 500 个英国小城镇使用",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "不少于500个英国小城镇利用贮存物发布广告图像"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记单幅海报的题名、尺寸与印制数量",
+     "state": "not_found",
+     "scope": "单幅题名与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "肯尼思·D.休史密斯（Kenneth D. Shoesmith, 1890—1939）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "国家用广告预算买下的「帝国视觉教材」：同一套图像在街头与课堂两个场所同时流通。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "actor",
+   "id": "person-crawford-william-ch23",
+   "title": "威廉·克洛福德",
+   "description": "英国广告代理商行业的领导者之一，主持过公众委员会工作，并任帝国营销管理局顾问团成员；其公司在零售广告之外主要承接政府部门的公众活动，1931 年主持「英国大采购」活动。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Crawford",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "威廉·克洛福德（William Crawford, 1840—1922）爵士"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1840—1922",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "威廉·克洛福德（William Crawford, 1840—1922）爵士"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "广告代理商；行业组织领导者；政府宣传顾问",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "他是英国广告代理商行业的领导者之一"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "W.S. 克洛福德广告公司；公众委员会主持工作；帝国营销管理局顾问",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "曾经主持过公众委员会（Publicity Committee）的工作"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "W.S. 克洛福德有限责任公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "他是英国广告代理商行业的领导者之一"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其公司创立年份与规模",
+     "state": "not_found",
+     "scope": "创立年份与规模本章无据",
+     "evidence": [
+      {
+       "block": "S0004",
+       "quote": "他是英国广告代理商行业的领导者之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把广告代理业从叫卖技艺推向政府公共政策层面的人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-pevsner-verdict-ch23",
+   "title": "「九成英国工业在艺术品位上存疑」",
+   "description": "佩夫斯纳在 1937 年《英格兰工业设计探索》末章提出的结论：绝大多数英国工业的产品在艺术品位上有问题。他把病因归于实业家对设计价值的迟钝、设计师底薪过低、地方城镇缺乏艺术修养，以及销售部门对设计工作的干涉。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "90% 的英国工业产业在艺术品位上有异议",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "即认为“90%的英国工业产业在艺术品位上是有异议的”"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "尼古拉·佩夫斯纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究成果"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "设计在多数工厂中缺席，产品出自销售商、管理者与店员意愿；设计师底薪低；销售部门干涉设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "英国大多数工厂中的设计通常情况下都是缺席的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "佩夫斯纳 1934 年自德国移民英国，是纯粹的现代主义者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "佩夫斯纳是德国的艺术史学家，1934年他移民英国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "调研聚焦英国中部，其他地区无直接证据，结论被推广到全英",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "尽管佩夫斯纳的调研聚焦于英国中部，但是也没有证据说明英国其他地方是乐观的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这份判决成为整个 1930 年代英国设计改革的动员文本：先证明「落后」，再推销「优良设计」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "scholar",
+   "role": "actor",
+   "id": "person-pevsner-ch23",
+   "title": "尼古拉·佩夫斯纳",
+   "description": "德国出身的艺术史学家，1934 年移民英国；以《现代运动的先驱者》为现代设计建立从水晶宫到法古斯工厂的线索，又以 1937 年《英格兰工业设计探索》对英国工业产品作出严厉批评。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Nikolaus Pevsner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "尼古拉·佩夫斯纳（1902—1983）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1902—1983",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "尼古拉·佩夫斯纳（1902—1983）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术史学家；设计批评家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "佩夫斯纳是德国的艺术史学家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《英格兰工业设计探索》（1937）；《现代运动的先驱者》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "1937年，他出版了关于英国工业商品的批评之作，即《英格兰工业艺术调查》"
+      },
+      {
+       "block": "S0089",
+       "quote": "早期还出版了专著《现代运动的先驱者》"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "英国学术机构（本章未记具体任职单位）",
+     "state": "not_found",
+     "scope": "具体任职单位本章无据",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "1934年他移民英国"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在德国的具体教职与移民原因",
+     "state": "not_found",
+     "scope": "德国教职本章无据",
+     "evidence": [
+      {
+       "block": "S0008",
+       "quote": "佩夫斯纳是德国的艺术史学家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把设计史写成「先驱者—运动」的叙事，同时用同一把尺子丈量当下的英国。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-sia-ch23",
+   "title": "工业艺术协会",
+   "description": "1930 年由八位设计师组建的英国设计师职业团体，目标是通过设计理念与设计的职业化来对抗制造商对设计的漠不关心；它与工业设计协会（DIA）同以反对制造商漠视设计为宗旨。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "工业艺术协会（Society of Industrial Artists, SIA）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "八位设计师组建成立了工业艺术协会（Society of Industrial Artists简称SIA）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1930年，八位设计师组建成立了工业艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他们的目标是通过设计理念与设计的职业化来反对制造商对设计的漠不关心"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "米尔纳·格雷（发起人之一）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997）"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "设计师行业组织",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "八位设计师组建成立了工业艺术协会"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会的会员规模与章程",
+     "state": "not_found",
+     "scope": "会员规模与章程本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他们的目标是通过设计理念与设计的职业化来反对制造商对设计的漠不关心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计师第一次以「职业」而非「艺术家」的名义组织起来，把设计定义为一门需要准入资格的行业。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-milner-gray-ch23",
+   "title": "米尔纳·格雷",
+   "description": "工业艺术协会发起人之一，伦敦第一个多功能设计工作室「巴西特-格雷」的合伙创立人（1921 年）；强调调查研究是设计师必备的资源装备，并为布雷恩 & 梅菲尔设计茶具、为布莱恩斯顿面包商做包装。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Milner Gray",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "米尔纳·格雷（Milner Gray, 1899—1997）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1899—1997",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "米尔纳·格雷（Milner Gray, 1899—1997）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面与工业设计师；设计工作室合伙人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他是长期活跃在工业艺术协会的成员"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "巴西特-格雷工作室（1921）；布雷恩 & 梅菲尔茶具；布莱恩斯顿面包商包装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人，这个工作室成立于1921年"
+      },
+      {
+       "block": "S0010",
+       "quote": "格雷曾为布雷恩 & 梅菲尔公司（E. Brain & Co.'s Mayfair）的茶具做过设计"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "巴西特-格雷；工业设计公司（1935 年起）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1935年，“巴西特-格雷”在“工业设计公司”的名义下进行改革"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其早年训练与师承",
+     "state": "not_found",
+     "scope": "早年训练本章无据",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "他是长期活跃在工业艺术协会的成员"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「调查研究」被引入英国设计工作室：设计从画稿变成先做用户研究再动手的流程。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "studio",
+   "role": "subject",
+   "id": "institution-industrial-design-partnership-ch23",
+   "title": "工业设计公司",
+   "description": "1935 年由「巴西特-格雷」改组而成的英国多功能设计工作室，米沙·布莱克于同期加盟。业务从书籍装帧、插图与广告扩展到包装、纤维与地毯、收音机盒、室内取暖器、商业室内与展示设计，被视为可媲美美国顾问设计师工作室的英国新型机构。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "工业设计公司（Industrial Design Partnership）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "作为英国一种新型的设计工作室，工业设计公司（Industrial Design Partnership）是非常重要的"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1935 年，由巴西特-格雷改组",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "1935年，“巴西特-格雷”在“工业设计公司”的名义下进行改革"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "米尔纳·格雷；米沙·布莱克（改组后加盟）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "一位名叫米沙·布莱克（Misha Black, 1910—1977）的工业设计师加盟了该公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "包装工程、陶瓷、纤维与地毯、收音机盒、室内取暖器、商业室内与展示设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0009",
+       "quote": "不过后来扩展到了包装工程和陶瓷工业"
+      },
+      {
+       "block": "S0010",
+       "quote": "还有出色的工业产业设计，如收音机盒和室内取暖器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司规模、股权与客户名单全貌",
+     "state": "not_found",
+     "scope": "规模与股权本章无据",
+     "evidence": [
+      {
+       "block": "S0010",
+       "quote": "或许唯一可以与其媲美的是美国顾问设计师的多功能设计工作室"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国版的「顾问设计师事务所」：一个机构同时承担包装、产品与室内，把设计当作可拆分出售的服务。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-dia-ch23",
+   "title": "工业设计协会",
+   "description": "以反对英国制造商漠视设计为宗旨的协会，通过经常性的展览与出版物提升设计水平；其出版物中有几本短暂发行的设计杂志，靠个体成员的努力产生很大影响。弗兰克·皮克后任主席，并在广播谈话中反复申说「功能适用性」。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "工业设计协会（Design and Industries Association）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "工业设计协会（Design and Industries Association）也反对英国制造商们对设计的漠视"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "工业设计协会通过经常性的展览和出版物来提升设计水平"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "弗兰克·皮克（后任主席）；戈登·拉塞尔等个体成员",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0045",
+       "quote": "弗兰克·皮克是工业设计协会的主席"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "经常性展览；短期待刊的设计杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "出版物中还包括几本短暂发行的设计杂志"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会成立年份与会员数",
+     "state": "not_found",
+     "scope": "成立年份与会员数本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "工业设计协会通过经常性的展览和出版物来提升设计水平"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "设计促进协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "工业设计协会通过经常性的展览和出版物来提升设计水平"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国「优良设计」话语的组织载体：不靠政府拨款，靠展览、杂志与个别活动家。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gordon-russell-ch23",
+   "title": "戈登·拉塞尔",
+   "description": "工业设计协会成员中最成功的家具设计师，1923 年左右开始设计家具，1929 年成立戈登拉塞尔有限责任公司；灵感来自科兹沃尔德乡村工艺与恩斯特·吉姆森，后逐步简化形式以适应机器生产的限制。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gordon Russell",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "最成功的是戈登·拉塞尔（1892—1980）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1892—1980",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "最成功的是戈登·拉塞尔（1892—1980）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；家具公司创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "1923年左右，他开始设计家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "戈登拉塞尔有限责任公司（1929）；现代书柜与书架系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）"
+      },
+      {
+       "block": "S0012",
+       "quote": "拉塞尔的公司慢慢转向设计现代书柜、书架和其他有着光洁线条和表面的室内家具"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "戈登拉塞尔有限责任公司（创办人）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其学徒经历与战时服务",
+     "state": "not_found",
+     "scope": "学徒经历本章无据",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "他最初的灵感来源于乡村工艺美术的设计形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国家具从工艺美术的乡村语汇出发，却走向机器生产的标准化——这条转化路径比德国更温和。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-gordon-russell-ltd-ch23",
+   "title": "戈登拉塞尔有限责任公司",
+   "description": "1929 年成立的英国家具公司，由乡村工艺形式转向光洁线条与表面的现代家具；像威廉·莫里斯商号一样接受定制合同，但更倾向与建筑师、室内设计师等有现代面貌的设计师合作。其最著名设计是 1930 年 R. D. 拉塞尔为墨菲收音机公司所做的木制收音机盒。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "戈登拉塞尔有限责任公司（Gordon Russell Ltd.）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1929 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "英国科兹沃尔德地区（本章未记具体厂址）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0011",
+       "quote": "比如他一直崇拜科兹沃尔德（Cotswold）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "戈登·拉塞尔（创办人）；R. D. 拉塞尔（收音机盒设计）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这是1930年戈登的哥哥R.D.拉塞尔（1903—1981）为墨菲收音机公司（Murphy Radio Ltd）所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "现代书柜、书架、室内家具、木制收音机盒",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "拉塞尔的公司慢慢转向设计现代书柜、书架和其他有着光洁线条和表面的室内家具"
+      },
+      {
+       "block": "S0016",
+       "quote": "戈登拉塞尔公司中最有名的设计是木质收音机盒"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司产量、雇工与经销渠道",
+     "state": "not_found",
+     "scope": "产量与渠道本章无据",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "这些家具对于那些在过渡时期充斥英国市场的旧家具来说是一种暂时的缓解"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把「定制」与「机器简化」并置的公司模式：既做单件，也做可复制的标准件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-russell-bookcase-ch23",
+   "title": "戈登·拉塞尔书架",
+   "description": "戈登拉塞尔公司 1930 年代的书架，以光洁线条与表面为特征，被视为对当时充斥英国市场的旧式家具的缓解；图 23.01 收录其书架实例，标注为 20 世纪 30 年代、私人收藏。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "书架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "图 23.01：戈登·拉塞尔：书架，20 世纪 30 年代，私人收藏"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木材（本章未记具体树种）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0012",
+       "quote": "和其他有着光洁线条和表面的室内家具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "戈登·拉塞尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "图 23.01：戈登·拉塞尔：书架"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "20 世纪 30 年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "图 23.01：戈登·拉塞尔：书架，20 世纪 30 年代"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收图 23.01 所示书架，不含同公司其他柜类",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "图 23.01：戈登·拉塞尔：书架，20 世纪 30 年代，私人收藏 / 图片"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该件尺寸、结构与收藏者",
+     "state": "not_found",
+     "scope": "尺寸与结构本章无据",
+     "evidence": [
+      {
+       "block": "S0014",
+       "quote": "私人收藏 / 图片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国现代家具的典型样本：几何化但不激进，靠比例与表面处理取胜。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-murphy-radio-cabinet-ch23",
+   "title": "墨菲收音机木盒",
+   "description": "1930 年 R. D. 拉塞尔为墨菲收音机公司设计的木制收音机盒，是戈登拉塞尔公司最著名的设计；表面朴素、外形为几何形状，源自一系列从桌子模型到支柱的形式演化。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "收音机外壳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "戈登拉塞尔公司中最有名的设计是木质收音机盒"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "木材（本章未记树种）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "收音机盒的表面基本上是朴素的外表和几何形状"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "R. D. 拉塞尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "这是1930年戈登的哥哥R.D.拉塞尔（1903—1981）为墨菲收音机公司（Murphy Radio Ltd）所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "墨菲收音机公司（Murphy Radio Ltd）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "为墨菲收音机公司（Murphy Radio Ltd）所做的设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1930 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "图 23.02: R. D. 拉塞尔：墨菲收音机盒，1930 年"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收 1930 年木制收音机盒，不含同厂其他机型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0019",
+       "quote": "图 23.02: R. D. 拉塞尔：墨菲收音机盒，1930 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该机的电路、尺寸与产量",
+     "state": "not_found",
+     "scope": "电路与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0016",
+       "quote": "它们源于一系列桌子模型到支柱的形式设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「适用性」哲学的实物化：外壳不做装饰，只把内部结构包成几何体。",
+   "questions": ""
+  }
+ ]
+}

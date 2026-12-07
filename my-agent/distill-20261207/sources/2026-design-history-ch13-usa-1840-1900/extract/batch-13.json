@@ -1,0 +1,1407 @@
+{
+ "doc_id": "2026-design-history-ch13-usa-1840-1900",
+ "batch": "batch-13",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-james-gordon-bennett-ch13",
+   "title": "詹姆斯·戈登·贝内特",
+   "description": "《纽约先驱报》创办者，第一个将新闻图画作为报道一部分的报纸编辑；以足量木版插画强调\"报道当天任何地点新闻\"的编辑策略，并开启描绘在世人物的先例。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James Gordon Bennett（詹姆斯·戈登·贝内特）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "詹姆斯·戈登·贝内特(James"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "报纸编辑；发行人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "贝内特试图使他的报纸卓尔不群"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《纽约先驱报》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其报纸图像策略，不记其生平",
+     "state": "inferred",
+     "basis": "来源只作编辑策略",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "贝内特试图使他的报纸卓尔不群"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "贝内特是本章\"报纸先于杂志重视图像\"论断的主语。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-new-york-herald-ch13",
+   "title": "《纽约先驱报》",
+   "description": "分币报纸时代由贝内特主持，第一个将新闻图画作为报道的一部分；1845年刊发第一版全页日报图画描绘杰克逊总统葬礼，并开启描绘在世人物先例，约1850年后停止印图。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "New York Herald",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "日报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "《纽约先驱报》（New York Herald）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "詹姆斯·戈登·贝内特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "詹姆斯·戈登·贝内特(James"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "19世纪30年代分币报纸鼎盛期；1845年首版全页图画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "分币报纸在19世纪30年代处于鼎盛时期"
+      },
+      {
+       "block": "S0291",
+       "quote": "并且在1845年刊发了第一版全页日报图画"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "新闻图画；图画故事；在世人物肖像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "报纸发展了“图画故事”"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "木版插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "而且他还以足量的木版插画强调了这种编辑策略。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其图像实践与转折，不记发行量",
+     "state": "inferred",
+     "basis": "来源只作编辑史叙述",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "他不再印图片"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《先驱报》的起落说明报纸图片化并非线性进步，而受广告与版面经济的制约。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-picture-story-newspaper-ch13",
+   "title": "报纸的\"图画故事\"与图片印刷的重启",
+   "description": "报纸发展出\"图画故事\"，1845年首版全页日报图画；1850至80年代首要日报图像很少，把图片新闻让给周刊；80年代普利策《纽约世界报》重启图片印刷以增发行量，公众为之震惊。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "日报在19世纪中期放弃图像，把图片新闻让给周刊，至80年代才重启",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "从1850年至19世纪80年代，全国首要的日报报纸刊载的新闻图像都很少，将图片新闻留给了那些周刊"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "贝内特以版面换新闻与广告；普利策以图片换发行量",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "他不再印图片，因为他倾向于用报纸上的空间刊载更多的新闻和付费广告。"
+      },
+      {
+       "block": "S0291",
+       "quote": "当约瑟夫·普利策（Joseph Pulitzer）的《纽约世界报》（New York World）在80年代重启图片印刷以增加发行量时"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1845年第一版全页日报图画描绘杰克逊总统葬礼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "并且在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "公众对图片印刷的重启感到新奇",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "公众都为之震惊，觉得新奇。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记日报图像使用的起落，不记各报发行数据",
+     "state": "inferred",
+     "basis": "来源只作趋势判断",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "将图片新闻留给了那些周刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条曲线解释了为何本章的图片新闻主体是周刊而非日报。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-ethnic-press-ch13",
+   "title": "美国族群报刊的兴起",
+   "description": "19世纪后期大规模移民潮（欧洲、中国及世界其他地区）催生锁定特定民族群落的出版物；受众还包括1863年随奴隶制终结获得自由的黑人、墨西哥人与波多黎各人。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "移民与解放运动催生锁定特定族群的双语与外语报刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "出版物也会锁定特定的民族群落，它们在19世纪后期开始蓬勃发展"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "移民潮来自欧洲、中国及世界其他地区；黑人、墨西哥人、波多黎各人各有其刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "这是由于大规模的移民潮，他们来自欧洲、中国以及世界其他地区。"
+      },
+      {
+       "block": "S0292",
+       "quote": "还有波多黎各人，很多是在争取从西班牙独立时作为流民生活在纽约的。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "1863年奴隶制终结后黑人获得自由",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "他们在1863年随着奴隶制的终结获得了自由"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "中文、阿拉伯文、乌克兰文、希腊文、犹太文、西班牙文与波多黎各文报刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0379",
+       "quote": "如乌克兰语的《美国》（Ameryka）、希腊语的《新世界》（Neos Kosmos）和犹太语的《犹太每日新闻》（Yiddishe Tageblat）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记族群报刊的成因与语种，不记各刊发行量",
+     "state": "inferred",
+     "basis": "来源只作成因说明",
+     "evidence": [
+      {
+       "block": "S0292",
+       "quote": "出版物也会锁定特定的民族群落"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "族群报刊是本章\"传播分化\"的一面：大众市场之外，还有按语言与身份切分的读者群。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-golden-hills-news-ch13",
+   "title": "《金山新闻》",
+   "description": "50年代早期的中文报纸，文字部分用毛笔书写后以平版印刷复制；后来的中文报纸改用金属活字印刷。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Golden Hills News（《金山新闻》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "中文报纸《金山新闻》（Golden Hills News）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "中文报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "中文报纸《金山新闻》（Golden Hills News）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "50年代早期",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "在50年代早期，中文报纸《金山新闻》（Golden Hills News）的文字部分是用毛笔书写而成的"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以毛笔书写文字，平版印刷复制",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "的文字部分是用毛笔书写而成的，而后以平版印刷复制"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其制作方式与年代，不记其编辑内容",
+     "state": "inferred",
+     "basis": "来源只作技术说明",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "中文报纸《金山新闻》（Golden Hills News）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《金山新闻》说明非拉丁文字报刊必须自行解决字体与制版，这是本章技术条件差异的具体例证。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-kawkab-amrika-ch13",
+   "title": "《美国之星》",
+   "description": "第一份阿拉伯文报纸，1892年出现，以阿拉伯字体印刷；该字体须从奥斯曼苏丹处获得，而苏丹此前已下令禁运这些字体。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Kawkab Amrika（《美国之星》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "第一份阿拉伯文报纸名为《美国之星》（Kawkab Amrika）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "阿拉伯文报纸",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0293",
+       "quote": "第一份阿拉伯文报纸名为《美国之星》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1892年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0379",
+       "quote": "出现在1892年。"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "以阿拉伯字体印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0379",
+       "quote": "这份报纸以阿拉伯字体印刷"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其首创地位与字体来源，不记其编辑方针",
+     "state": "inferred",
+     "basis": "来源只作字体说明",
+     "evidence": [
+      {
+       "block": "S0379",
+       "quote": "出版商们只有从奥斯曼土耳其帝国苏丹阿卜杜勒·哈米德二世（Sultan AbdulHamid II）那里才能弄得到。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-la-voz-de-america-ch13",
+   "title": "《美国之声》",
+   "description": "波多黎各语报刊的重要例子，1865年创建于纽约，主要目的是宣扬独立、摆脱西班牙统治。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "La Voz de America（《美国之声》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "创建于1865年的《美国之声》（La Voz de America）是重要的例子。"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "波多黎各语报刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "在各种波多黎各语的报刊中"
+      }
+     ]
+    },
+    {
+     "key": "place",
+     "value": "纽约",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "在纽约，波多黎各语出版物的主要目的就是宣扬独立"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1865年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "创建于1865年的《美国之声》（La Voz de America）"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "宣扬独立，摆脱西班牙统治",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "在纽约，波多黎各语出版物的主要目的就是宣扬独立，摆脱西班牙统治。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊与政治立场，不记其编者",
+     "state": "inferred",
+     "basis": "来源只作一句",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "创建于1865年的《美国之声》（La Voz de America）是重要的例子。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-frederick-douglass-ch13",
+   "title": "弗雷德里克·道格拉斯",
+   "description": " former slave and 黑人解放代言人，1847年起以《北极星》周报开启一系列出版事业，1858年创办强烈反对奴隶制的《道格拉斯月刊》。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frederick Douglass（1818—1895年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "弗雷德里克·道格拉斯（Frederick Douglass, 1818—1895年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "报纸发行人；废奴运动者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "他以前是奴隶，也是黑人解放的代言人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《北极星》；《道格拉斯月刊》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "他以一份名为《北极星》（North Star）的周报起家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其出版事业，不记其政治活动全貌",
+     "state": "inferred",
+     "basis": "来源只作出版叙述",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "此人开启了一系列始于1847年的出版事业"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "道格拉斯是本章黑人报刊的核心人物，其刊物把废奴政治与新闻业结合。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "subject",
+   "id": "publication-north-star-ch13",
+   "title": "《北极星》",
+   "description": "道格拉斯1847年起的周报，是其一系列出版事业的起点。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "North Star（《北极星》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "他以一份名为《北极星》（North Star）的周报起家"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "周报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "他以一份名为《北极星》（North Star）的周报起家"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "弗雷德里克·道格拉斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "弗雷德里克·道格拉斯（Frederick Douglass, 1818—1895年）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1847年起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "此人开启了一系列始于1847年的出版事业"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "黑人解放与废奴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "也是黑人解放的代言人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其创刊与立场，不记各期内容",
+     "state": "inferred",
+     "basis": "来源只作一句",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "他以一份名为《北极星》（North Star）的周报起家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-colored-american-magazine-ch13",
+   "title": "《有色美国人杂志》",
+   "description": "1900至1909年的带插图月刊，宣扬黑人在艺术与科学方面的成就；艺术总监为J.亚历山大斯基特。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Colored American Magazine",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "《有色美国人杂志》（The Colored American Magazine, 1900—1909年）是一种带插图的月刊"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "带插图月刊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "是一种带插图的月刊"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1900至1909年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "（The Colored American Magazine, 1900—1909年）"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "宣扬黑人在艺术与科学方面的成就，刊登黑人作家写作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "几家“种族”刊物宣扬了黑人在艺术和科学方面的成就，同时也刊登黑人作家的写作。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其性质、年代与内容取向，不记各期目录",
+     "state": "inferred",
+     "basis": "来源只作说明",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "是一种带插图的月刊"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-voice-of-negro-ch13",
+   "title": "《黑人之声》",
+   "description": "1904至1908年间的刊物，刊登黑人艺术家、插画家、卡通画家、散文家与诗人小约翰·亨利·亚当斯的作品，资金由一位白人出版商提供。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Voice of the Negro（《黑人之声》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "《黑人 之声》（Voice of the Negro）是一个出现在1904至1908年之间的刊物"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "文学与政治刊物",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "是一个出现在1904至1908年之间的刊物"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1904至1908年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "是一个出现在1904至1908年之间的刊物"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "刊登黑人艺术家、插画家、卡通画家、散文家与诗人的作品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "它刊登了黑人艺术家、插画家、卡通画家、散文家和诗人小约翰·亨利·亚当斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其年代、作者与资金来源，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作说明",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "尽管其资金是由一位白人出版商提供的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-john-henry-adams-ch13",
+   "title": "小约翰·亨利·亚当斯",
+   "description": "非裔艺术家、插画家、卡通画家、散文家与诗人，为《黑人之声》供稿；在艺术与商业间往来，必要时从纯艺术转至卡通，并力图营造积极的黑人形象以对抗媒体中的消极形象。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Henry Adams Jr.（1880—卒年不详）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "小约翰·亨利·亚当斯（John Henry Adams Jr., 1880-卒年不详）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "插画家；卡通画家；作家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "黑人艺术家、插画家、卡通画家、散文家和诗人"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《黑人之声》的插画与卡通",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "它刊登了黑人艺术家、插画家、卡通画家、散文家和诗人小约翰·亨利·亚当斯"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其画报工作与形象立场，不记其作品全目",
+     "state": "inferred",
+     "basis": "来源只作立场说明",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "亚当斯力图营造一种积极的黑人形象"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "亚当斯的\"积极形象\"策略是本章图像政治的另一面：少数族裔主动争夺自我再现权。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-american-book-design-mediocrity-ch13",
+   "title": "19世纪美国书籍设计的平庸",
+   "description": "英美两国19世纪图书业均显平庸：英国人喜好的卡斯隆字体在美国也成功，大陆字体优化与狄多点到博多尼的改进未对大众书籍设计造成多大冲击；直到90年代凯姆斯科特与英国私人印刷运动到达美国，书籍设计才改变。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "19世纪美国大众书籍设计长期平庸，字体改良影响有限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "总的来说，19世纪的图书业在美国显得十分平庸，在英国也是这样。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "卡斯隆字体主导；大陆字体改良与狄多点到博多尼的改进冲击有限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "英国人喜好卡斯隆字体，而后它在美国也取得了成功"
+      },
+      {
+       "block": "S0382",
+       "quote": "并没有对两国大众读者阅读的书籍的设计造成多大冲击"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "纽约到1850年控制出版业",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "到1850年时控制了出版业"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "90年代凯姆斯科特与私人印刷运动到达美国东西海岸后才改变",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "直到90年代，威廉·莫里斯的凯姆斯科特印刷所和英国私人印刷运动到达美国东西海岸"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记书籍设计的整体水平与转折，不记各社书目",
+     "state": "inferred",
+     "basis": "来源只作判断",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "总的来说，19世纪的图书业在美国显得十分平庸"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "这条判断为后面罗杰斯与阿普迪克的\"超越工艺美术\"叙事提供了起点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-harpers-illuminated-bible-ch13",
+   "title": "《哈珀彩色精装新图版圣经》",
+   "description": "1843至1846年间出版，含1600幅历史版画，其中1,400多幅出自查普曼原创；布局拥挤，但规模、精致华丽的彩色封面与54次印数显示出版雄心。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Harper's Illuminated and New Pictorial Bible",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "《哈珀彩色精装新图版圣经》（Harper's Illuminated and New Pictorial Bible）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "插图版圣经",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "出版于1843至1846年之间的《哈珀彩色精装新图版圣经》"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·A.亚当斯；约翰·加兹比·查普曼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "由画家约瑟夫·A.亚当斯（Joseph A. Adams, 1803—1880年）绘制。"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1843至1846年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "出版于1843至1846年之间"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "彩色封面；版画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "精致华丽的彩色封面"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以规模与插图数量显示出版雄心，布局拥挤",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "尽管书的布局像许多19世纪的书籍一样拥挤"
+      }
+     ]
+    },
+    {
+     "key": "procedures",
+     "value": "1600幅历史版画，1,400多幅为查普曼原创",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "这本书包含1600幅历史版画"
+      },
+      {
+       "block": "S0383",
+       "quote": "其中1,400多幅出自于约翰·加兹比·查普曼（John Gadsby Chapman, 1808—1889年）的原创。"
+      }
+     ]
+    },
+    {
+     "key": "quantity",
+     "value": "54次印数",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "以及54次的印数"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "哈珀公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "哈珀公司注重书籍的外在品质"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本条只记1843至1846年版这一部圣经，不记后续版本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "出版于1843至1846年之间的《哈珀彩色精装新图版圣经》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记规模、插图与印数，不记装帧工艺细节",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0383",
+       "quote": "它在这方面出类拔萃"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-copeland-day-ch13",
+   "title": "科普蓝和戴公司",
+   "description": "波士顿小型文学印刷所，在美国分销《黄面志》与比亚兹莱插图的《莎乐美》，促进美国对西亚兹莱的接纳；早期书籍多由古德休依凯姆斯科特理念设计，整体策略趋于保守。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Copeland & Day（科普蓝和戴公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "如波士顿的科普蓝和戴公司（Copeland & Day）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "来源未记成立年",
+     "state": "not_found",
+     "scope": "来源只记其出版物与设计策略，未记成立年",
+     "evidence": []
+    },
+    {
+     "key": "locations",
+     "value": "波士顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "如波士顿的科普蓝和戴公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "文学作品；《黄面志》与《莎乐美》分销",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "科普蓝和戴公司在美国分销《黄面志》（The Yellow Book）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其分销与设计取向，不记书目全目",
+     "state": "inferred",
+     "basis": "来源只作策略评述",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "然而，该公司的整体设计策略却是趋于保守的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "科普蓝和戴说明美国小型印刷所的\"保守\"：接受英国范本，但少有自己的版式主张。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "publisher",
+   "role": "subject",
+   "id": "institution-stone-kimball-ch13",
+   "title": "斯通和金博尔公司",
+   "description": "90年代早期由波士顿迁至芝加哥的小型印刷所，由斯通与金博尔领导，吸引叶芝、梅特林克、易卜生、坡与桑塔亚纳等作家；出版《小伙子》并委托布拉德利、罗杰斯作书装。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "Stone & Kimball（斯通和金博尔公司）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "芝加哥的斯通和金博尔公司（Stone & Kimball）"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "90年代早期迁至芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "斯通和金博尔公司在90年代早期从波士顿迁至芝加哥"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "波士顿；芝加哥",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "斯通和金博尔公司在90年代早期从波士顿迁至芝加哥"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "赫伯特·斯通；英戈尔斯·金博尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "领导公司的两位年轻人赫伯特·斯通（Herbert Stone）和英戈尔斯·金博尔（Ingalls Kimball）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "文学书籍；《小伙子》杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "也出版了颇为成功的90年代的“小杂志”（little magazine），名为《小伙子》（The Chap Book）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其作者群与出版策略，不记书目",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "全心全意要把书做得很好"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "斯通和金博尔是本章\"小型印刷所提升书籍品质\"的核心案例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-the-chap-book-ch13",
+   "title": "《小伙子》",
+   "description": "斯通和金博尔出版的90年代\"小杂志\"，介绍当时美国与欧洲所有文学与艺术运动，插图包括斯隆、布拉德利、布拉格登的素描版画与比尔博姆的讽刺画。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "The Chap Book（《小伙子》）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "名为《小伙子》（The Chap Book）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "\"小杂志\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "也出版了颇为成功的90年代的“小杂志”（little magazine）"
+      }
+     ]
+    },
+    {
+     "key": "publisher",
+     "value": "斯通和金博尔公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "斯通和金博尔公司也出版了"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "19世纪90年代",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "也出版了颇为成功的90年代的“小杂志”"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "介绍当时美国与欧洲的文学和艺术运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "介绍了当时美国和欧洲所有的文学和艺术运动"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "斯隆、布拉德利、布拉格登的素描与版画；比尔博姆的讽刺画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "《小伙子》还刊登了画家约翰·斯隆（John Sloan, 1871—1951年）、威尔·布拉德利（Will Bradley, 1868—1962年）以及克劳德·费耶特·布拉格登（Claude Fayette Bragdon, 1866—1946年）的素描和版画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其定位、内容与插图作者，不记各期篇目",
+     "state": "inferred",
+     "basis": "来源只作说明",
+     "evidence": [
+      {
+       "block": "S0385",
+       "quote": "名为《小伙子》（The Chap Book）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《小伙子》是美国\"小杂志\"运动的样本：以有限发行量换取版式与内容的自由。",
+   "questions": ""
+  }
+ ]
+}

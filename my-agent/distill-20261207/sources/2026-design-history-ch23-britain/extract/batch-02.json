@@ -1,0 +1,1090 @@
+{
+ "doc_id": "2026-design-history-ch23-britain",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "actor",
+   "id": "person-frank-pick-ch23",
+   "title": "弗兰克·皮克",
+   "description": "两次大战期间对英国设计最有影响力的工业设计协会成员；1909 年起供职伦敦地铁，后任伦敦旅客委员会常务总经理，兼任工业设计协会主席。以招贴赞助、车站细部、车辆内饰与示意图的全系统控制，建立了「为公众服务而设计」的先例。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frank Pick",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "两次世界大战期间，对英国设计最有影响力的工业设计协会成员是弗兰克·皮克（Frank Pick）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "交通系统管理者；设计赞助人与设计政策制定者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "他早期职业生涯是在伦敦地铁系统供职"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "伦敦地铁系统；伦敦旅客委员会（常务总经理）；工业设计协会（主席）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "并成为伦敦旅客委员会的常务总经理"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伦敦地铁招贴体系；车站与车辆标准化；委托亨利·贝克设计地铁示意图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960）"
+      },
+      {
+       "block": "S0032",
+       "quote": "地铁管理系统最富有成就的标志性事件就是亨利·贝克（Henry Beck, 1903—1974）所设计的全新理念的地铁站示意图"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "生卒年本章未记",
+     "state": "not_found",
+     "scope": "生卒年本章无据",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "两次世界大战期间，对英国设计最有影响力的工业设计协会成员是弗兰克·皮克（Frank Pick）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与进入地铁系统前的经历",
+     "state": "not_found",
+     "scope": "教育背景本章无据",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "他早期职业生涯是在伦敦地铁系统供职"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把「设计管理」变成一种公共职务：从海报到垃圾桶，全部由同一套标准控制。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "agency",
+   "role": "subject",
+   "id": "institution-london-passenger-transport-board-ch23",
+   "title": "伦敦旅客委员会",
+   "description": "1933 年成立，负责联接铁路、电车与公交集团的英国交通管理机构；皮克任常务总经理，并在委员会成立后继续维持他为地铁系统建立的高设计标准，包括委托最好的纺织设计师设计车辆内饰。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "伦敦旅客委员会（London Passenger Transport Board）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "在伦敦客运委员会（London Passenger Transport Board）成立之后"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "伦敦旅客委员会成立于1933年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伦敦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "负责联接所有交通系统的企业——铁路、电轨和公交集团"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "弗兰克·皮克（常务总经理）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "并成为伦敦旅客委员会的常务总经理"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "公共交通运输管理机构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "负责联接所有交通系统的企业——铁路、电轨和公交集团"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记委员会的组成与管辖里程",
+     "state": "not_found",
+     "scope": "组成与里程本章无据",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "伦敦旅客委员会成立于1933年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "交通整合带来的不只是运营统一，还有视觉统一——这是英国设计管理最完整的制度样本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-pick-destination-posters-ch23",
+   "title": "伦敦地铁「目的地」招贴系列",
+   "description": "皮克海报策略的核心：以动物园、剧场、公园、音乐厅、周边乡村与奥林匹亚汽车展、英国工业展等事件为题材，由内文森、查尔斯·皮尔斯、多萝西·伯勒斯、雷克斯·惠斯勒、贺拉斯·泰勒等艺术家与插图画家描绘，把出行目的地本身做成商品。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "招贴海报系列",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "他的主要策略是对目的地这一意象的重视"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这些场景主要由艺术家和插画家来描绘"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "C.R.W. 内文森、查尔斯·皮尔斯、多萝西·伯勒斯、雷克斯·惠斯勒、多萝西·佩顿、贺拉斯·泰勒、玛格丽特·詹姆斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "他们主要是C.R.W.内文森（C.R.W.Nevinson,1889—1946）、查尔斯·皮尔斯（CharlesPears,1873—1958）、多萝西·伯勒斯（DorothyBurroughes,1895—1963）"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "伦敦地铁（弗兰克·皮克主持委托）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0017",
+       "quote": "作为招贴艺术家的赞助人，皮克对伦敦地铁海报保持着一种高的标准和要求"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收以出行目的地为题材的地铁招贴，不含同期商业广告招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系列的幅数与印制数量",
+     "state": "not_found",
+     "scope": "幅数与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这些场景主要由艺术家和插画家来描绘"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把「去哪里」变成海报的唯一命题：城市被重新编排为一串可到达的景点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-kauffer-power-poster-ch23",
+   "title": "《动力，伦敦地铁的神经中枢》",
+   "description": "考福尔为伦敦地铁设计的海报，以隐喻而非约定俗成的叙事方法表现「动力」：一只起伏有力的前臂与拳头从高速旋转的磁盘中伸出，紧抓住一道闪电，旁边配以工厂的形式化图形与「动力」一词。其年代在正文与图注中分别记为 1931 年与 1930 年。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "招贴海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "图 23.03：麦克莱特·考福尔：伦敦地铁海报，1930 年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "麦克莱特·考福尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931 年（正文）／1930 年（图注）",
+     "state": "disputed",
+     "conflict": "正文记为 1931 年，图 23.03 图注记为 1930 年",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "1931年，麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》"
+      },
+      {
+       "block": "S0023",
+       "quote": "图 23.03：麦克莱特·考福尔：伦敦地铁海报，1930 年"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "用隐喻代替叙事：手臂与拳头、旋转磁盘与闪电合成「动力」概念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "表明他所使用的是隐喻，而不是约定俗成的叙事方法"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收《动力》一幅，不含考福尔其他地铁招贴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "这里，艺术家强调通过在旁边使用的工厂的形式化表达和“动力”这一单词以强化动力这一理念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报的尺寸与印制数量",
+     "state": "not_found",
+     "scope": "尺寸与印数本章无据",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "图 23.03：麦克莱特·考福尔：伦敦地铁海报，1930 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英国少有的、与欧洲前卫同步的招贴：概念先行，物象被拆成力与能量的符号。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-man-ray-saturn-poster-ch23",
+   "title": "曼·雷伦敦地铁招贴",
+   "description": "曼·雷为伦敦地铁设计的最实验性的一幅招贴：画面以土星照片为主，土星在带有地铁标志三维模型的轨道上旋转。图 23.04 标注其年代为 1939 年。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "招贴海报",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "曼·雷曾经设计过地铁系统最实验性的海报"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本（含摄影图像）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "海报上有行星土星的照片"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "曼·雷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "图 23.04：曼·雷，伦敦地铁海报，1939 年"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1939 年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "图 23.04：曼·雷，伦敦地铁海报，1939 年"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收图 23.04 所示一幅，不含曼·雷其他商业设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "图 23.04：曼·雷，伦敦地铁海报，1939 年"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该海报的题名与委托经过",
+     "state": "not_found",
+     "scope": "题名与委托经过本章无据",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "土星在有着地铁标志三维模型的 轨道上旋转"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "把摄影与三维模型带进公共交通广告：地铁的标志被放进了行星轨道。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-kauffer-ch23",
+   "title": "麦克莱特·考福尔",
+   "description": "美国现代平面设计师，1915 年赴英，此后长期在英工作至 1940 年返美；为伦敦地铁、壳牌、帝国航空、W.S. 克劳福德等客户设计海报、书籍与标志，是英国商业艺术界少有的、真正具备现代主义语汇的人。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "E. McKnight Kauffer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "早在1921年，皮克开始起用美国现代平面设计师麦克莱特·考福尔的作品"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "平面设计师；商业艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "唯一有着现代主义嗜好的是麦克莱特·考福尔（E. McKnight Kauffer, 1890—1954）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伦敦地铁《动力》招贴；壳牌与帝国航空招贴；《当代艺术》封面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "1931年，麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》"
+      },
+      {
+       "block": "S0183",
+       "quote": "图 23.19：考福尔，《当代艺术》，封面，1936 年"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1890—1954",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "麦克莱特·考福尔（E. McKnight Kauffer, 1890—1954）"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "自由设计师（客户含伦敦地铁、壳牌、帝国航空）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0021",
+       "quote": "早在1921年，皮克开始起用美国现代平面设计师麦克莱特·考福尔的作品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在美国的学习经历与返美后的活动",
+     "state": "not_found",
+     "scope": "早年学习经历本章无据",
+     "evidence": [
+      {
+       "block": "S0005",
+       "quote": "唯一有着现代主义嗜好的是麦克莱特·考福尔（E. McKnight Kauffer, 1890—1954）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "英伦岛上最「大陆」的一双眼睛：把立体派与漩涡派的句法搬进地铁与石油公司的广告。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-holden-ch23",
+   "title": "查尔斯·霍顿",
+   "description": "英国建筑设计师，受皮克雇用为伦敦地铁设计新车站；其设计以明洁的砖瓦界面与玻璃点缀为特征，与 18 世纪建筑形式的当代复兴风格针锋相对，1931 年开放的萨德伯里镇站即为北欧新形式的例证。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles Holden",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1960",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "查尔斯·霍顿（Charles Holden, 1875—1960）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伦敦地铁新站系列（含萨德伯里镇站）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "地铁站中的萨德伯里镇（Sudbury Town）这一站对公众开放"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "伦敦地铁系统（受皮克委托）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其事务所与建成车站总数",
+     "state": "not_found",
+     "scope": "车站总数本章无据",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "这些设计与18世纪建筑形式的当代复兴风格是针锋相对的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "地铁站成为现代建筑的公开样本：砖、玻璃与几何体量替代了古典复兴的立面语汇。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-station-total-design-ch23",
+   "title": "地铁车站的整体设计方针",
+   "description": "皮克与霍顿在伦敦地铁新站上执行的原则：车站本身取北欧现代建筑的新形式（明洁砖瓦界面与玻璃点缀），且售票处、公共设施、钟表、垃圾桶与所有指引标志的排列放置均为该站专门设计；此方针在此后数年的地铁建设中一直被坚持。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "车站的所有其他元素都进行特别的设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克命令车站的所有其他元素都进行特别的设计"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "弗兰克·皮克；查尔斯·霍顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960）"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1931 年萨德伯里镇站开放时的实践",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在1931年，地铁站中的萨德伯里镇（Sudbury Town）这一站对公众开放"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "建筑取北欧砖瓦与玻璃的几何形式；站内售票处、钟表、垃圾桶与指引标志全部专门设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "明洁的砖瓦界面和不时点缀的玻璃片"
+      },
+      {
+       "block": "S0029",
+       "quote": "这些元素当然都是车站的一部分——售票处、公共设施、钟表、垃圾桶和所有指引标志的排列和放置"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "皮克与霍顿同访北欧，欣赏其暴露砖瓦结构的几何形式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "皮克和霍顿都去参观过北欧的现代建筑"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "英国由此建立了在细节方面注重设计的公共交通系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "英国建立了前所未有的在细节方面注重设计的公共交通系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该方针成文的规范文本",
+     "state": "not_found",
+     "scope": "规范文本本章无据",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "在未来几年的地铁建设中，他一直坚持这一方针"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "「整体设计」在英国的具体形态：不是统一风格，而是逐件重新设计每个功能构件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-underground-trains-ch23",
+   "title": "伦敦地铁现代化车辆",
+   "description": "皮克 1924 年替换旧车的现代形式车辆：增加十字形座位、扶手、玻璃罩下的舒适光线与减少噪音的特殊设计，并首次采用可滑动的双开门以便上下车；1930 年代客运委员会成立后，车内内饰改由多恩、马克思、纳什、斯特劳布等一流纺织设计师承担。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "地铁客车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "他将原来过时的车辆全部换成了现代形式设计的车辆"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属车体与纺织内饰（本章未记具体材质）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "而这些车辆内饰的设计全部来自当时最好的纺织设计师"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "弗兰克·皮克（主持）；内饰纺织：马里恩·多恩、伊妮德·马克思、保罗·纳什、玛丽安·斯特劳布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "比如马里恩·多恩（Marion Dorn, 1896—1964）、伊妮德·马克思（Enid Marx, 1902—1998）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1924 年起更新",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "1924年，他将原来过时的车辆全部换成了现代形式设计的车辆"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收两次大战间的地铁客车更新，不含巴士与有轨电车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "这些早期的车辆有一个值得注意的特征，那就是设计了新的可以滑动的双开门"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记车辆型号、数量与制造厂",
+     "state": "not_found",
+     "scope": "型号与数量本章无据",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "更多的十字形座位、扶手、玻璃罩下舒适的光线以及为了减少噪音的特殊设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "公共交通的舒适性被当作设计指标：座椅、光线、噪音与开门方式都被量化考虑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "signage",
+   "role": "subject",
+   "id": "work-beck-tube-map-ch23",
+   "title": "贝克伦敦地铁示意图",
+   "description": "亨利·贝克 1931 年开始设计、1933 年公开的伦敦地铁示意图，以两点创新改写地图：淡化站点间真实距离而只保持空间关系相似；用水平线、垂直线与对角线构成方位系统，而非描摹线路本身。1938 年他另作全交通系统综合图，因信息过杂未被发布。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "交通示意图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "地铁管理系统最富有成就的标志性事件就是亨利·贝克（Henry Beck, 1903—1974）所设计的全新理念的地铁站示意图"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "印刷纸本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "1933年，这份新设计的地铁示意图被成功地引荐给公众"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "亨利·贝克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "亨利·贝克所设计的地铁示意图有两点创新"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1931 年着手，1933 年公布",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "1931年，贝克开始了地铁示意图新版本的设计工作"
+      },
+      {
+       "block": "S0032",
+       "quote": "1933年，这份新设计的地铁示意图被成功地引荐给公众"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "站点距离淡化，仅保持空间感相似；改用八方位直线系统表达线路",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他实现地图站点之间的距离淡化，只是让它们之间的空间感相似而已"
+      },
+      {
+       "block": "S0032",
+       "quote": "他利用水平线、垂直线和对角线的方位系统来表达路线"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "仅收地铁示意图及其后续修订版，不含 1938 年未发布的全系统综合图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "1938年，贝克设计了伦敦整个交通系统的综合性图表，不过当时并没有发布出来"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各版次的印制数量与采用范围",
+     "state": "not_found",
+     "scope": "印数与采用范围本章无据",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "不过在后来的几个版本中贝克也陆续地做了一些改进"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "信息设计史上的分水岭：地图第一次不再模拟地理，而是模拟「换乘关系」。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-beck-ch23",
+   "title": "亨利·贝克",
+   "description": "伦敦地铁的工程测绘人员，1931 年起业余着手重绘地铁示意图，1933 年方案被采纳；此后数版持续修订，1938 年所作全交通系统综合图因信息庞杂未被发布。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Henry Beck",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "亨利·贝克（Henry Beck, 1903—1974）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1974",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "亨利·贝克（Henry Beck, 1903—1974）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "工程测绘人员；示意图设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他当时是受雇于地铁系统，不过只是一名工程测绘人员"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "伦敦地铁示意图（1933 年公布）；全交通系统综合图（1938，未发布）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "1933年，这份新设计的地铁示意图被成功地引荐给公众"
+      },
+      {
+       "block": "S0032",
+       "quote": "1938年，贝克设计了伦敦整个交通系统的综合性图表"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "伦敦地铁系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "他当时是受雇于地铁系统"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其教育背景与设计训练",
+     "state": "not_found",
+     "scope": "教育背景本章无据",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "不过只是一名工程测绘人员"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "非设计师做出的最重要设计之一：专业身份并没有限制他对信息结构的判断。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-pick-art-civic-life-ch23",
+   "title": "「艺术是公民生活的一部分」",
+   "description": "皮克所信奉的原则：艺术是公民生活的重要组成部分，如同威廉·莫里斯的早期信仰；他对乘客舒适与服务水平持续关注，既践行了工业设计协会的原则，也建立了「为公众服务而设计」的理念。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "艺术是公民生活的重要组成部分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "弗兰克·皮克（Frank Pick）所信奉的是，艺术是公民生活的重要组成部分"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "弗兰克·皮克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "就像威廉·莫里斯的早期信仰一样"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "皮克深受莫里斯影响，读过其著作并摘抄在日记本中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "皮克深受莫里斯的影响，他读过莫里斯的著作，还将其摘抄在自己的日记本中"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "建立了前所未有的为公众服务而进行设计的理念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "建立了前所未有的为公众服务而进行设计的理念，这是历史上其他人所无法比拟的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该原则在政策文件中的具体表述",
+     "state": "not_found",
+     "scope": "政策文本本章无据",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "不仅在最大意义上践行了工业设计协会的原则"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莫里斯的社会主义审美被翻译成公共服务伦理：好设计不是奢侈品，是市政基础设施。",
+   "questions": ""
+  }
+ ]
+}

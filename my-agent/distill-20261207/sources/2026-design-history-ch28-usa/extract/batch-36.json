@@ -1,0 +1,616 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-36",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-ny-fair-national-pavilions-ch28",
+   "title": "纽约世博会各国展区",
+   "description": "各国在突出位置展示经济、社会或文化成就，包括拉美、巴西、芬兰、意大利、日本与俄国展区。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "exhibition",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1939年至1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0337",
+       "quote": "1939年至1940年在纽约城外的昆斯举办的“纽约世博会”"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "各国都选择突出的位置展示经济、社会或文化成就；泛美联合航空公司展厅中有来自拉丁美洲国家的展览；巴西、芬兰、意大利、日本、俄国设有专门展区；日本当时正在侵略中国并成立伪满傀儡政府，为隐藏帝国野心把展厅设计基于古代神社",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "它们都选择突出的位置展示经济、社会或文化成就"
+      },
+      {
+       "block": "S0366",
+       "quote": "泛美联合航空公司的展厅中有来自拉丁美洲国家的展览"
+      },
+      {
+       "block": "S0366",
+       "quote": "此外，巴西建造了由卢希奥·考斯塔"
+      },
+      {
+       "block": "S0366",
+       "quote": "阿尔瓦和艾诺·阿尔托在他们为政府设计的展厅中"
+      },
+      {
+       "block": "S0366",
+       "quote": "意大利的法西斯政权展出了一栋纪念式建筑"
+      },
+      {
+       "block": "S0366",
+       "quote": "日本那时正在侵略中国，成立了伪满傀儡政府，为了隐藏任何帝国野心，日本展厅的设计基于古代神社"
+      },
+      {
+       "block": "S0366",
+       "quote": "俄国的展厅非常接近他们在1937年巴黎世博会上修建的展厅"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "世博会第二年，斯大林和希特勒签订德国-苏联互不侵犯协议后俄国展厅被拆除",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "但世博会第二年，斯大林和希特勒签订了德国-苏联互不侵犯协议后展厅被拆除"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记全部参展国家名单",
+     "state": "not_found",
+     "scope": "全部参展国家名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是各国以设计展演国家形象的竞技场。",
+   "questions": "参展国家名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "work-brazil-pavilion-ch28",
+   "title": "巴西馆（纽约世博会）",
+   "description": "由卢希奥·考斯塔与奥斯卡·尼迈耶设计的现代建筑，两位后来在20世纪50年代设计新首都巴西利亚。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "巴西馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "巴西建造了由卢希奥·考斯塔（Lucio Costa）和奥斯卡·尼迈耶（Oscar Niemeyer）设计的现代建筑"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "巴西建造了由卢希奥·考斯塔（Lucio Costa）和奥斯卡·尼迈耶（Oscar Niemeyer）设计的现代建筑"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约世博会国家展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卢希奥·考斯塔（Lucio Costa）；奥斯卡·尼迈耶（Oscar Niemeyer）（两位在20世纪50年代曾设计巴西新首都\"巴西利亚\"）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "由卢希奥·考斯塔（Lucio Costa）和奥斯卡·尼迈耶（Oscar Niemeyer）设计的现代建筑"
+      },
+      {
+       "block": "S0366",
+       "quote": "他们两位在20世纪50年代曾设计了巴西的新首都“巴西利亚”"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "现代建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "设计的现代建筑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其展陈内容",
+     "state": "not_found",
+     "scope": "展陈内容未见于本章",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "巴西建造了由卢希奥·考斯塔"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是巴西现代主义建筑在美国的早期亮相。",
+   "questions": "展陈内容需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "work-finnish-pavilion-ch28",
+   "title": "芬兰政府展厅（纽约世博会）",
+   "description": "阿尔瓦与艾诺·阿尔托设计的政府展厅，展示芬兰自然资源及其作为设计资源的潜力。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "芬兰政府展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "阿尔瓦和艾诺·阿尔托在他们为政府设计的展厅中"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "阿尔瓦和艾诺·阿尔托在他们为政府设计的展厅中"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约世博会国家展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "阿尔瓦·阿尔托；艾诺·阿尔托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "阿尔瓦和艾诺·阿尔托在他们为政府设计的展厅中"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "展示芬兰的自然资源和它们作为设计资源的潜力（见第26章）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "展示了芬兰的自然资源和它们作为设计资源的潜力（见第26章）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章此处未记其建筑形式",
+     "state": "not_found",
+     "scope": "建筑形式未见于本章此处",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "在他们为政府设计的展厅中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把自然资源与设计的关联作为国家形象。",
+   "questions": "建筑形式需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "work-italian-pavilion-ch28",
+   "title": "意大利法西斯政权展馆（纽约世博会）",
+   "description": "纪念式建筑，配有巨大的墨索里尼雕像。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "意大利法西斯政权展馆",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "意大利的法西斯政权展出了一栋纪念式建筑"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "意大利的法西斯政权展出了一栋纪念式建筑"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约世博会国家展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "配有巨大的墨索里尼雕像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "配有巨大的墨索里尼雕像"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者",
+     "state": "not_found",
+     "scope": "设计者未见于本章",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "意大利的法西斯政权展出了一栋纪念式建筑"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是法西斯政权以纪念式建筑输出国家形象的一例。",
+   "questions": "设计者需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "work-japanese-pavilion-ch28",
+   "title": "日本展厅（纽约世博会）",
+   "description": "日本当时侵略中国并扶植伪满傀儡政府，为隐藏帝国野心，展厅设计基于古代神社。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "日本展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "日本展厅的设计基于古代神社"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "日本展厅的设计基于古代神社"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约世博会国家展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "设计基于古代神社，以隐藏其帝国野心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "日本那时正在侵略中国，成立了伪满傀儡政府，为了隐藏任何帝国野心，日本展厅的设计基于古代神社"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者",
+     "state": "not_found",
+     "scope": "设计者未见于本章",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "日本展厅的设计基于古代神社"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是以传统建筑语汇掩饰侵略政治的展馆案例。",
+   "questions": "设计者需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "subject",
+   "id": "work-soviet-pavilion-ch28",
+   "title": "俄国展厅（纽约世博会）",
+   "description": "非常接近1937年巴黎世博会苏联馆，世博会第二年因德苏互不侵犯协议签订后被拆除。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "俄国展厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "俄国的展厅非常接近他们在1937年巴黎世博会上修建的展厅"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "exhibition_hall",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "俄国的展厅非常接近他们在1937年巴黎世博会上修建的展厅"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "纽约世博会国家展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "博览会也为其他国家设置了专门的展区"
+      }
+     ]
+    },
+    {
+     "key": "current_state",
+     "value": "世博会第二年，斯大林和希特勒签订德国-苏联互不侵犯协议后展厅被拆除",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "但世博会第二年，斯大林和希特勒签订了德国-苏联互不侵犯协议后展厅被拆除"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其设计者",
+     "state": "not_found",
+     "scope": "设计者未见于本章",
+     "evidence": [
+      {
+       "block": "S0366",
+       "quote": "俄国的展厅非常接近他们在1937年巴黎世博会上修建的展厅"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它的拆除直接反映欧洲外交变局对展览的影响。",
+   "questions": "设计者需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-us-pavilions-sales-strategy-ch28",
+   "title": "美国展厅的销售与市场策略",
+   "description": "与各国展区相比，美国工业设计师设计的展厅非常注重销售和市场策略，但被未来华丽辞藻所掩盖。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "与这些国家的展览相比，美国工业设计师设计的展厅非常注重销售和市场策略，虽然这个事实被掩盖在他们的公司客户可能带来的灿烂未来的华丽辞藻之下",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0369",
+       "quote": "与这些国家的展览相比，美国工业设计师设计的展厅非常注重销售和市场策略，虽然这个事实被掩盖在他们的公司客户可能带来的灿烂未来的华丽辞藻之下"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "和\"世纪进程展\"一样，纽约世博会的目的是提升国家精神，传达对未来的乐观情绪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0369",
+       "quote": "和“世纪进程展”一样，纽约世博会的目的是提升国家精神，传达对未来的乐观情绪"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记各公司展厅的销售数据",
+     "state": "not_found",
+     "scope": "销售数据未见于本章",
+     "evidence": [
+      {
+       "block": "S0369",
+       "quote": "美国工业设计师设计的展厅非常注重销售和市场策略"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它点明本章公司展厅设计的商业本质。",
+   "questions": "销售数据需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-postwar-consumption-shift-ch28",
+   "title": "世博会后的战争生产与战后消费转向",
+   "description": "美国卷入冲突后侧重战争物资生产；战后广告公司重新激发消费冲动，说服大众通过购买获得更美好明天。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "世博会结束不久后美国卷入冲突，迫使罗斯福的管理团队侧重战争物资而不是消费品生产；战后广告公司努力重新激发美国人的消费冲动，在战后大批量制造条件下再次说服大众相信通过购买更美好的明天将属于他们",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0369",
+       "quote": "世博会结束不久后，美国卷入了冲突，迫使罗斯福的管理团队侧重于战争物资而不是消费品的生产"
+      },
+      {
+       "block": "S0369",
+       "quote": "战后，广告公司努力重新激发美国人的消费冲动，在战后大批量制造的条件下，再次说服美国大众相信，通过购买，更美好的明天将属于他们"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "第二年博览会的财务困难和欧洲与亚洲的战争破坏了提升国家精神的目的",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0369",
+       "quote": "然而，第二年博览会的财务困难和欧洲与亚洲的战争破坏了这一目的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体广告战役",
+     "state": "not_found",
+     "scope": "具体广告战役未见于本章",
+     "evidence": [
+      {
+       "block": "S0369",
+       "quote": "战后，广告公司努力重新激发美国人的消费冲动"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把世博会的乐观叙事接续到战后消费社会。",
+   "questions": "具体广告战役需另查。"
+  }
+ ]
+}

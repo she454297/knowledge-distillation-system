@@ -1,0 +1,923 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-17",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-edsel-ford-ch28",
+   "title": "埃德塞尔·福特（Edsel Ford）",
+   "description": "福特汽车公司总裁，主导A型车车身、林肯车豪华化、\"水星\"轿车，并建立福特的造型部门。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edsel Ford",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "他的儿子埃德塞尔（Edsel, 1893—1943）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "福特汽车公司总裁、汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "他将车身设计留给了继任的福特汽车公司总裁，他的儿子埃德塞尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "A型车车身；顶级豪华林肯车；1939年\"水星\"轿车；建立造型部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "埃德塞尔将这款车设计为林肯车的缩小版"
+      },
+      {
+       "block": "S0220",
+       "quote": "1939年，埃德塞尔推出了“水星”轿车"
+      },
+      {
+       "block": "S0220",
+       "quote": "埃德塞尔像通用汽车的阿尔弗雷德·斯隆那样，建立了造型部门"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "非常赞赏欧洲豪华汽车，林肯\"大陆\"车名字来自其欧洲旅行",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "埃德塞尔非常赞赏欧洲的豪华汽车，因此起名为“大陆”，并且他从一趟欧洲旅行中绘制了草图"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1943",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0217",
+       "quote": "他的儿子埃德塞尔（Edsel, 1893—1943）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "埃德塞尔推出了“水星”轿车"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把造型意识引入福特公司的产品战略。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-bob-gregorie-ch28",
+   "title": "E.T.（鲍勃）·格里高利（E.T. Bob Gregorie）",
+   "description": "1932年加入福特、领导造型部门，设计林肯\"和风\"汽车与\"大陆\"车。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "E.T. (Bob) Gregorie",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "E.T.（鲍勃）·格里高利［E.T.（Bob）Gregorie,1908—2002］"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车造型设计师、造型部门领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "由1932年加入福特的E.T.（鲍勃）·格里高利"
+      },
+      {
+       "block": "S0221",
+       "quote": "格里高利设计了福特版的流线型轿车林肯“和风”汽车"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "林肯\"和风\"汽车；林肯\"大陆\"车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "格里高利设计了福特版的流线型轿车林肯“和风”汽车"
+      },
+      {
+       "block": "S0226",
+       "quote": "格里高利也指导了这款车的设计"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "曾在通用汽车亨利·厄尔手下短期工作；将加尔达原型车特点加入\"和风\"，最重要革新是升高引擎罩并用后掠金属格栅支撑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "凭借以往设计的背景以及在通用汽车公司亨利·厄尔手下的短期工作的经验"
+      },
+      {
+       "block": "S0225",
+       "quote": "格里高利最重要的设计革新是升高了引擎罩，用一个后掠的金属格栅支撑起来"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1908—2002",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "E.T.（鲍勃）·格里高利［E.T.（Bob）Gregorie,1908—2002］"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多作品",
+     "state": "not_found",
+     "scope": "更多作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "这款“和风”车获得了成功"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他塑造了福特战前的流线型豪华车形象。",
+   "questions": "更多作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-lincoln-zephyr-ch28",
+   "title": "林肯“和风”汽车（Lincoln Zephyr）",
+   "description": "格里高利1936年推出的流线型轿车，参考加尔达\"梦之车\"，引擎前置、升高引擎罩与后掠格栅，销售成功至1942年。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "格里高利设计了福特版的流线型轿车林肯“和风”汽车（Lincoln Zephyr）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "用一个后掠的金属格栅支撑起来"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1936年上市的林肯\"和风\"汽车（图28.16）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0223",
+       "quote": "图28.16：鲍勃·格里高利，林肯“和风”汽车，1936年"
+      },
+      {
+       "block": "S0221",
+       "quote": "这款车在备受吹捧而销售并不理想的克莱斯勒“气流”轿车上市2年后的1936年上市销售"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "参考加尔达为布里格斯设计的\"梦之车\"；引擎从后挪到前以提高速度降低能耗；升高引擎罩、后掠金属格栅；名字来自1934年芝加哥-伯灵顿-昆西铁路的流线型火车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "“和风”车的设计参考了丹麦设计师约翰·加尔达（John Tjaarda, 1897—1962）为布里格斯制造公司（Briggs）设计的“梦之车”"
+      },
+      {
+       "block": "S0225",
+       "quote": "“和风”车的机械结构上的变化其中之一是发动机从后面挪到前面，从而能速度更快并且能耗更低"
+      },
+      {
+       "block": "S0225",
+       "quote": "这个名字来自1934年芝加哥-伯灵顿-昆西铁路的流线型火车"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其销量",
+     "state": "not_found",
+     "scope": "销量未见于本章",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "这款“和风”车获得了成功，一直销售到1942年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是福特版流线型轿车的成功代表。",
+   "questions": "销量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-john-tjaarda-ch28",
+   "title": "约翰·加尔达（John Tjaarda）",
+   "description": "受航空工程教育的设计师，为布里格斯制造公司设计\"梦之车\"，成为林肯\"和风\"的原型。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "John Tjaarda",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "丹麦设计师约翰·加尔达（John Tjaarda, 1897—1962）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "加尔达曾受过航空工程师的教育，最初在加利福尼亚设计定制车身"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为布里格斯制造公司设计的\"梦之车\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "为布里格斯制造公司（Briggs）设计的“梦之车”"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "\"梦之车\"发动机在后、弧线车身、圆形挡泥板；与保时捷\"克莱恩奥拓\"相似，但不如盖迪斯《地平线》的严格空气动力学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "它的发动机在后面，有着略带弧线的车身以及低矮的车窗，圆形挡泥板遮盖了后轮"
+      },
+      {
+       "block": "S0224",
+       "quote": "但“梦之车”并不是贝尔·盖迪斯出版《地平线》时在汽车模型上投射出的严格的空气动力学的感觉"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1897—1962",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "约翰·加尔达（John Tjaarda, 1897—1962）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计",
+     "state": "not_found",
+     "scope": "更多设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0221",
+       "quote": "布里格斯公司就聘请他负责新建的设计中心"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把航空背景带入美国流线型车身设计。",
+   "questions": "更多设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "id": "work-lincoln-continental-ch28",
+   "title": "林肯“大陆”车",
+   "description": "埃德塞尔1939年限量投产的定制豪华车，以\"和风\"为参考，长而矮、雕塑感车身，成为时尚标志。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "轿车",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "在林肯“大陆”车的开发中起到了同样的参考作用"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未明确材料",
+     "state": "not_found",
+     "scope": "具体材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "它是一款定制车，几乎完全由手工打造"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指1939年作为限量版投产的林肯\"大陆\"车，几乎全手工打造、安装在调整后的\"和风\"底盘上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "1939年作为限量版投产"
+      },
+      {
+       "block": "S0226",
+       "quote": "它是一款定制车，几乎完全由手工打造，尽管它的车身安装在 调整后的“和风”底盘上"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "名字来自埃德塞尔欧洲旅行与对欧洲豪华车的赞赏；比竞争车型长而矮，伸出引擎罩、曲线雕塑感车身、后轮基座别具一格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "埃德塞尔非常赞赏欧洲的豪华汽车，因此起名为“大陆”，并且他从一趟欧洲旅行中绘制了草图"
+      },
+      {
+       "block": "S0226",
+       "quote": "“大陆”车比它的竞争车型长而矮，并且它伸出的引擎罩、曲线形富有雕塑感的车身以及后面的轮胎基座，也别具一格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其产量",
+     "state": "not_found",
+     "scope": "产量未见于本章",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "1939年作为限量版投产"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它成为其他制造商竞相模仿的时尚标志。",
+   "questions": "产量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "context",
+   "id": "person-william-durant-ch28",
+   "title": "威廉·杜兰特（William Durant）",
+   "description": "1908年拥有别克并建立通用汽车，快速收购奥兹莫比尔、凯迪拉克、雪佛兰等，1920年失去控制权。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "William Durant",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "威廉·杜兰特（William Durant, 1861—1947）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "企业家、汽车制造商",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "从1908年拥有别克汽车所有权开始，并建立了通用汽车公司，成为了福特最强劲的对手"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "建立通用汽车；收购奥兹莫比尔、凯迪拉克、埃尔莫尔、奥克兰（庞蒂克）和雪佛兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "包括奥兹莫比尔（Oldsmobile）、凯迪拉克、埃尔莫尔（Elmore）、奥克兰（后来称为庞蒂克）和雪佛兰"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "1920年因累积债务和新车市场反应不佳失去通用汽车控制权",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "1920年，由于累积债务的叠加和新车市场反应不佳，杜兰特失去了通用汽车的控制权"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1861—1947",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "威廉·杜兰特（William Durant, 1861—1947）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其后续事业",
+     "state": "not_found",
+     "scope": "后续事业未见于本章",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "杜兰特失去了通用汽车的控制权"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他通过并购缔造了多品牌汽车集团。",
+   "questions": "后续事业需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "entrepreneur",
+   "role": "subject",
+   "id": "person-alfred-sloan-ch28",
+   "title": "阿尔弗雷德·斯隆（Alfred Sloan）",
+   "description": "1923年成为通用汽车总裁，制定年度换型策略和按价格组织的品牌结构，认识到造型重要性并聘用亨利·厄尔。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Alfred Sloan",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "阿尔弗雷德·斯隆（Alfred Sloan, 1875—1966）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "通用汽车总裁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "1923年，通用汽车过去的副总裁阿尔弗雷德·斯隆（Alfred Sloan, 1875—1966）成为了总裁"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "年度换型策略；按价格组织的品牌结构；聘用亨利·厄尔领导\"艺术与色彩部\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "斯隆为通用汽车制定了一种年度换型策略，并且将通用汽车的各种车型根据价格结构组织生产"
+      },
+      {
+       "block": "S0228",
+       "quote": "1927年他聘用亨利·厄尔（Harley Earl, 1893—1969）领导通用公司新成立的“艺术与色彩部”"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "不是第一家开展年度换型的车企，但把该策略从豪华车拓展到大众市场；斯隆是第一位认识到造型重要性的汽车管理者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "通用汽车不是第一家开展年度换型的车企。一些豪华轿车制造商早在1921年就这么做过"
+      },
+      {
+       "block": "S0227",
+       "quote": "斯隆只是将这种策略拓展到了大众市场"
+      },
+      {
+       "block": "S0228",
+       "quote": "斯隆是第一位认识到造型的重要性的汽车管理者"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1875—1966",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "阿尔弗雷德·斯隆（Alfred Sloan, 1875—1966）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其在其他行业的经营细节",
+     "state": "not_found",
+     "scope": "其他行业经营细节未见于本章",
+     "evidence": [
+      {
+       "block": "S0227",
+       "quote": "经营范围从汽车、公交车到火车头和冰箱"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把造型与年度换型确立为汽车业的核心策略。",
+   "questions": "其他行业细节需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-harley-earl-ch28",
+   "title": "亨利·厄尔（Harley Earl）",
+   "description": "1927年领导通用汽车新成立的\"艺术与色彩部\"，把定制车身方式引入大众市场，开发全比例油泥模型与车身外壳系统。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Harley Earl",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "亨利·厄尔（Harley Earl, 1893—1969）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车造型设计师、部门领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "领导通用公司新成立的“艺术与色彩部”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "\"艺术与色彩部\"（后改名造型部）；A/B/C/D四种基本车身外壳系统",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "1927年他聘用亨利·厄尔（Harley Earl, 1893—1969）领导通用公司新成立的“艺术与色彩部”"
+      },
+      {
+       "block": "S0233",
+       "quote": "所有通用汽车共用四种基本的车身外壳，他称为A、B、C、D"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "加利福尼亚车身制造商出身；开发木质骨架附油泥的全比例模型；把设计师和模型师分组竞赛；培养大批汽车造型设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "厄尔曾是一位加利福尼亚的车身制造商"
+      },
+      {
+       "block": "S0230",
+       "quote": "在通用公司，厄尔的模型师会制作在木质骨架上附油泥的全比例模型"
+      },
+      {
+       "block": "S0232",
+       "quote": "厄尔将设计师和模型师分成若干小组，为设计新款汽车开展竞争"
+      },
+      {
+       "block": "S0231",
+       "quote": "“艺术和色彩部”成为了设计师的培训基地"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1893—1969",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0228",
+       "quote": "亨利·厄尔（Harley Earl, 1893—1969）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多车型设计",
+     "state": "not_found",
+     "scope": "更多车型设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0232",
+       "quote": "通过大胆的造型达到效果"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他奠定了通用汽车造型部门与车身共享系统的基础。",
+   "questions": "更多车型设计需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "method_creed",
+   "role": "subject",
+   "id": "idea-gm-body-shell-system-ch28",
+   "title": "通用汽车的车身外壳系统",
+   "description": "厄尔采纳员工建议，通用汽车共用A/B/C/D四种基本车身外壳，通过不同格栅、引擎盖等元素使标准车身具有不同特征。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "所有通用汽车共用四种基本的车身外壳，他称为A、B、C、D",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "所有通用汽车共用四种基本的车身外壳，他称为A、B、C、D"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "按这些排名添加不同的格栅、挡泥板线条、引擎盖、车灯、轮子、轮毂、仪表盘、内饰和其他元素，使标准车身具有不同特征",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "按照这些排名，添加不同的格栅、挡泥板线条、引擎盖、车灯、轮子、轮毂、仪表盘、内饰和其他元素，使标准的车身具有不同特征"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "为在这么多车型变化中保证差异性，厄尔让一些设计师专门设计单一元素而不是整车，成果成为设计元素储备",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "为了在这么多车型变化中保证差异性，厄尔让一些设计师专门设计单一元素而不是整车"
+      },
+      {
+       "block": "S0234",
+       "quote": "成果成为了设计元素的储备，用于新车型上"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这套车身外壳系统是艺术与色彩部对通用财务成功的主要贡献之一，成为产品策略基础，菲尔·巴顿称之为\"灵活制造\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0234",
+       "quote": "这套车身外壳系统，是“艺术与色彩部”对通用公司的财务上的成功所做的主要贡献之一"
+      },
+      {
+       "block": "S0234",
+       "quote": "菲尔·巴顿称之为“灵活制造”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该系统的专利信息",
+     "state": "not_found",
+     "scope": "专利信息未见于本章",
+     "evidence": [
+      {
+       "block": "S0233",
+       "quote": "1937年改名为“通用汽车造型部”的“艺术与色彩部”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它实现多品牌差异化与制造效率的统一。",
+   "questions": "专利信息需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "context",
+   "id": "person-frank-hershey-ch28",
+   "title": "弗兰克·赫尔希（Frank Hershey）",
+   "description": "曾在加州从事车身定制，1933年为庞蒂亚克车增加银色镀铬条纹，二战后设计福特\"雷鸟\"。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Frank Hershey",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "弗兰克·赫尔希（Frank Hershey, 1907—1997）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "汽车设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "曾经在加利福尼亚从事过车身定制"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1933年庞蒂亚克银色镀铬条纹；二战后福特\"雷鸟\"",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "1933年为“庞蒂亚克”车增加了一条银色的镀铬条纹，成为这款汽车保留多年的特征"
+      },
+      {
+       "block": "S0235",
+       "quote": "二战后，赫尔希继续设计了福特“雷鸟”"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "设计师在工作室中开始建立自己的识别特征；领导维尔基尔·爱克斯内尔创立的\"庞蒂亚克\"工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "设计师在工作室中开始建立自己的识别特征"
+      },
+      {
+       "block": "S0235",
+       "quote": "他领导维尔基尔·爱克斯内尔（Virgil Exner, 1909—1973）创立的“庞蒂亚克”工作室非常成功"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1907—1997",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "弗兰克·赫尔希（Frank Hershey, 1907—1997）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其更多设计",
+     "state": "not_found",
+     "scope": "更多设计未见于本章",
+     "evidence": [
+      {
+       "block": "S0235",
+       "quote": "二战后，赫尔希继续设计了福特“雷鸟”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现设计师个人识别特征在品牌中的沉淀。",
+   "questions": "更多设计需另查。"
+  }
+ ]
+}

@@ -1,0 +1,1185 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-05",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-minoan-ch02",
+      "title": "克里特文明（弥诺斯文明）",
+      "aliases": [
+        "米诺斯文明",
+        "Crete",
+        "Minoan"
+      ],
+      "description": "公元前 3000 年至公元前 1400 年的克里特岛文化，得名于弥诺斯王，宫殿位于克诺索斯；以石材礼器、卡马瑞斯陶罐、硬石印章与线形文字 A 著称。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以宫殿建筑、陶器类型与印章、文字系统界定。",
+          "state": "inferred",
+          "basis": "来源以宫殿位置、陶器类型与文字界定它，未给族属",
+          "evidence": [
+            {
+              "block": "S0075",
+              "quote": "其宫殿位于克诺索斯（Knossos）"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "公元前 3000 年至公元前 1400 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0075",
+              "quote": "克里特（Crete）文明（公元前3000—公元前1400年）"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "克里特岛；与基克拉迪群岛及其他爱琴海岛屿同期并存。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0075",
+              "quote": "包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "徒手制陶与磨制石器；青铜广泛应用；以装饰性石材制礼器；卡马瑞斯陶罐；硬石（碧玉、水晶）印章雕刻；线形文字 A。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "米诺斯文明的雕刻家还用装饰性石材制作礼器"
+            },
+            {
+              "block": "S0076",
+              "quote": "他们采用碧玉和水晶等硬石来制作印章"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "丰收者陶罐（约公元前 1500 年，滑石）；卡马瑞斯陶罐。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "其中约公元前1500年由滑石制成的“丰收者陶罐”"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "得名于弥诺斯王。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0075",
+              "quote": "得名于弥诺斯王（King Minos）"
+            }
+          ]
+        },
+        {
+          "key": "transformation",
+          "value": "公元前 1400 年之后由希腊大陆的迈锡尼文明接续；衰落原因来源归为政治与经济的不稳定（时点在公元前 1200 年）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "到公元前1200年，由于政治和经济的不稳定，爱琴海文明开始衰落"
+            },
+            {
+              "block": "S0075",
+              "quote": "随后是希腊大陆上短命的迈锡尼（Mycenaean）文明（公元前1400—公元前1100年）"
+            }
+          ]
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源把「爱琴海文明」当作一个整体叙述，又分别给出基克拉迪、克里特、迈锡尼的年代；三者是并列还是承接未说明。",
+          "state": "inferred",
+          "basis": "S0075 同段并列三个年代区间，未说明相互关系",
+          "evidence": [
+            {
+              "block": "S0075",
+              "quote": "爱琴海文明时期发源于基克拉迪"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、分布与可指认的工艺特征；宫殿制度、宗教信仰与线形文字 A 的释读不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0075、S0076、S0079 只给年代与器物类型",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "该地区早期的工匠徒手制作陶器"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明爱琴海的设计成就集中在两类小物件上：可持的礼器与可盖印的印章——都是「手上之物」。",
+      "questions": "来源未给克诺索斯宫殿的规模与布局，也未说明弥诺斯王是历史人物还是传说人物。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "ceramic",
+      "role": "subject",
+      "id": "work-harvester-vase-ch02",
+      "title": "丰收者陶罐（the Harvester Vase）",
+      "description": "约公元前 1500 年由滑石制成的蛋状容器，形似「古希腊角状杯」；罐上描绘人们庆祝季节性大事件的游行场景，来源称其表现出雕刻师精湛的技艺。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "the Harvester Vase",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "由滑石制成的“丰收者陶罐”（the Harvester Vase）"
+            }
+          ]
+        },
+        {
+          "key": "object_type",
+          "value": "蛋状容器（石制，形似角状杯）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "这是一个类似于“古希腊角状杯”的蛋状容器"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "滑石。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "约公元前1500年由滑石制成的“丰收者陶罐”"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "约公元前 1500 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "约公元前1500年由滑石制成"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "以雕刻表现人们庆祝季节性大事件（如丰收时喧闹的游行）的场景。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "上面描绘着人们庆祝季节性大事件，比如丰收时喧闹的游行场景"
+            }
+          ]
+        },
+        {
+          "key": "procedures",
+          "value": "石材雕刻（来源只称「雕刻师精湛的技艺」，未给工序）。",
+          "state": "inferred",
+          "basis": "来源只说它是滑石制、由雕刻师完成，未给具体工序",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "该罐表现出了雕刻师精湛的技艺"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述这一件滑石容器；不含尺寸、藏地与出土情况，这些来源均未给出。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "“丰收者陶罐”（the Harvester Vase）就是例证"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记材质、形态与图像主题；浮雕的人物数目、构图与工艺细节不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0076 一句交代材质、年代、形态与主题",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "上面描绘着人们庆祝季节性大事件"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明石材雕刻在这一时期已能承担叙事：容器表面成为连续场景的载体。",
+      "questions": "来源称其为「陶罐」却又说材质是滑石，陶与石在中文表述上冲突；未给尺寸与藏地。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "object_type",
+      "role": "subject",
+      "id": "term-kamares-ware-ch02",
+      "title": "卡马瑞斯陶罐（Kamares Ware）",
+      "aliases": [
+        "Kamares Ware",
+        "卡马瑞斯陶器"
+      ],
+      "description": "克里特的一种新型陶瓷，因发现于同名的卡马瑞斯神圣洞穴而得名；早在公元前 2000 年，其形制样例已展现用色丰富、抽象大胆的设计形式，器形最可能取源于植物和动物。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "Kamares Ware",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "被称为卡马瑞斯陶罐（Kamares Ware）的新型陶瓷"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "卡马瑞斯陶罐",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "卡马瑞斯陶罐（Kamares Ware）"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "克里特的一种新型陶瓷，用色丰富、形式抽象大胆；器形最可能来源于植物和动物；因发现于卡马瑞斯神圣洞穴而得名，类似碎片在克里特岛其他地区也有发现。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "这种陶器形制样例就展现出了用色丰富、抽象大胆的设计形式"
+            },
+            {
+              "block": "S0076",
+              "quote": "这种陶瓶的特定形式最有可能来源于植物和动物"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只给外观取向与得名由来，未给胎土、纹样母题清单与烧成方式；「新型陶瓷」相对于何种旧类型也未说明。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "它被发现于同名的卡马瑞斯神圣洞穴中"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "早在公元前 2000 年已有形制样例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "早在公元前2000年，这种陶器形制样例就展现出了用色丰富"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "object_type",
+          "state": "inferred",
+          "basis": "指一类陶器而非工艺或风格名",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "被称为卡马瑞斯陶罐（Kamares Ware）的新型陶瓷"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该器类的得名、年代与形式倾向；纹样分类与工坊归属不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0076 关于此器只有三句",
+          "evidence": [
+            {
+              "block": "S0076",
+              "quote": "克里特人还因一种被称为卡马瑞斯陶罐"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以它为例说明「抽象大胆」的装饰在青铜时代已出现，不是现代主义的发明。",
+      "questions": "「类似碎片在克里特岛其他地区也有发现」一句未给遗址名，也未说明分布是否等于产地。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-cretan-script-ch02",
+      "title": "克里特线形文字（含线形文字 A、B）",
+      "aliases": [
+        "Cretan script",
+        "线形文字A",
+        "线形文字B"
+      ],
+      "description": "爱琴海文明的文字系统：最早为象形文字，用于印章、后刻于泥板；约公元前 1700 至公元前 1550 年出现线形文字 A，其后版本线形文字 B 约公元前 1450 年出现。来源称该系统至今尚未被破译。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "Cretan script",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "即克里特线形文字（Cretan script）"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "线形文字",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "一种被称作“线形文字A”的连续音节文字"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "爱琴海文明的文字系统：由象形文字起，发展为连续的音节文字（线形文字 A），其后出现线形文字 B；早期用于印章，后刻于泥板。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "最早的文字是象形的，并在公元前2100到公元前1700年间用于克里特岛地区"
+            },
+            {
+              "block": "S0079",
+              "quote": "一种被称作“线形文字A”的连续音节文字投入使用"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源称该系统「至今还没有被破译」，同时又给出线形文字 B 的年代与出土地点，两者关系未加说明。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "但是至今还没有被破译"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "象形文字阶段为公元前 2100 至公元前 1700 年；线形文字 A 约公元前 1700 至公元前 1550 年；线形文字 B 约公元前 1450 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "约公元前1700至公元前1550年"
+            },
+            {
+              "block": "S0079",
+              "quote": "即“线形文字B”于公元前1450年左右出现"
+            },
+            {
+              "block": "S0079",
+              "quote": "最早的文字是象形的，并在公元前2100到公元前1700年间用于克里特岛地区"
+            }
+          ]
+        },
+        {
+          "key": "narrower_terms",
+          "value": "象形阶段、线形文字 A、线形文字 B。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "而其后来的版本"
+            }
+          ]
+        },
+        {
+          "key": "usage_examples",
+          "value": "克诺索斯附近发现有线形文字 B 的泥板，此后在希腊大陆也陆续发现。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "在克里特岛的克诺索斯附近发现有线形文字B的泥板"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一套文字系统，非材料或器物类型",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "爱琴海文明确曾拥有一个文字系统"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记阶段划分、年代与用途；音值与释读经过不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0079 一块给出三阶段与出土地点",
+          "evidence": [
+            {
+              "block": "S0079",
+              "quote": "起初，它被用于印章上，并在之后被刻于泥板上"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把爱琴海的文字放在「印章→泥板」这条使用路径上，与前文苏美尔、埃及的路径形成对照。",
+      "questions": "来源统称该系统未被破译，但线形文字 B 的释读情况在学界另有定论，本卡按来源原样记录、不作改写；读者需另行核对。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "metalware",
+      "role": "subject",
+      "id": "work-mycenaean-dagger-ch02",
+      "title": "迈锡尼竖穴墓匕首（镶嵌狩猎图）",
+      "description": "公元前 1500 年左右发现于迈锡尼竖穴墓的匕首，刃面以金、银、铜片状材料镶嵌出人与动物的复杂图案，包括猎人追踪狮群、猫科动物追逐野禽。来源称这一图像与石器时代洞穴狩猎图像显著分离。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0078；来源只称「迈锡尼竖穴墓发现的匕首」，未给藏品名或编号"
+        },
+        {
+          "key": "object_type",
+          "value": "匕首（刃面镶嵌）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "在迈锡尼竖穴墓发现的匕首上绘制有人类和动物构成的复杂图案"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "金、银、铜的片状材料（镶嵌）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "它由金、银、铜等片状材料镶嵌而成"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "公元前 1500 年左右。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "与此同时，公元前1500年左右"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "以镶嵌方式表现狩猎场面（猎人追踪狮群、猫科动物追逐野禽）；来源认为这种图像来自狩猎本身发展的影响。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "包括猎人追踪狮群以及猫科动物追逐野禽等"
+            },
+            {
+              "block": "S0078",
+              "quote": "它很可能来自狩猎本身发展的影响"
+            }
+          ]
+        },
+        {
+          "key": "procedures",
+          "value": "片状金属镶嵌。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "由金、银、铜等片状材料镶嵌而成"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "迈锡尼竖穴墓出土的这一件（来源未给件数）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "在迈锡尼竖穴墓发现的匕首"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述该墓出土的这件匕首；不含其长度、形制与藏地，也不含镶嵌工艺细节。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "发现的匕首上绘制有人类和动物构成的复杂图案"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记材料组合、图像内容与作者的图像史判断；镶嵌的具体工艺与匕首的实用功能不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0078 一句给图像内容与材料，一句给判断",
+          "evidence": [
+            {
+              "block": "S0078",
+              "quote": "这一图像代表着与石器时代洞穴中描绘的狩猎图像的显著分离"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它标注图像史的转折：同样的狩猎母题，从洞穴壁画走到武器刃面，观看方式变了。",
+      "questions": "「与石器时代狩猎图像显著分离」的具体差别（构图、视角还是用途）来源未展开。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-harappan-ch02",
+      "title": "印度河流域文明（哈拉帕文化）",
+      "aliases": [
+        "Harappan",
+        "印度河流域文明"
+      ],
+      "description": "公元前 2700 年至公元前 1500 年繁荣于印度河流域（今巴基斯坦东部与印度东北部）的早期文明，以摩亨佐达罗、哈拉帕、昌胡达罗等城市、街道路网的规划、小型印模与尚未破译的文字为特征。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以城市布局、印模、陶器与文字系统界定。",
+          "state": "inferred",
+          "basis": "来源以城市、印模与文字界定该文明，未给族属",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "许多工具和陶器来源于早期的哈拉帕（Harappan）文化"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "繁荣于公元前 2700 年至公元前 1500 年；其农耕聚居的出现可上溯至公元前 5000 年左右。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0081",
+              "quote": "印度河流域文明繁荣于公元前2700到公元前1500年间"
+            },
+            {
+              "block": "S0082",
+              "quote": "为公元前5000年左右农耕聚居的出现奠定了基础"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "印度河流域：今巴基斯坦东部与印度东北部；城市有哈拉帕、摩亨佐达罗、昌胡达罗。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0081",
+              "quote": "即今天的巴基斯坦东部和印度东北部地区"
+            },
+            {
+              "block": "S0082",
+              "quote": "即哈拉帕（Harappa）、摩亨佐达罗（Mohenjo-Daro）和昌胡达罗（Chanhu-Daro）"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "街道路网式的城市规划；小型印模（块滑石或皂石）；尚未破译的文字（已确定 400 到 600 个字符）；木轮与公牛拉动的木轮车；陶窑、染料桶、金属与首饰工坊。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "其布局基于街道路网"
+            },
+            {
+              "block": "S0087",
+              "quote": "仅确定了400到600个字符"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "图 2.08 印模；图 2.09 黏土牛车模型。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0085",
+              "quote": "图 2.08：印度河流域印模"
+            }
+          ]
+        },
+        {
+          "key": "naming_history",
+          "value": "以哈拉帕（Harappa）命名；来源同时使用「印度河流域文明」与「哈拉帕文化」，未说明两者是否同指。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "早期的哈拉帕（Harappan）文化"
+            }
+          ]
+        },
+        {
+          "key": "transformation",
+          "value": "延续约 1,200 年，与美索不达米亚或埃及相比极其短暂；衰落原因无一致意见，人们普遍认为环境变化是一个因素。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0092",
+              "quote": "印度河流域的文明延续了大概1,200年"
+            },
+            {
+              "block": "S0092",
+              "quote": "关于其衰落的原因尚没有一致的意见，但人们普遍认为环境变化是一个因素"
+            }
+          ]
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源称其社会层级划分的了解远少于美索不达米亚或埃及；印模的功能也尚未确定（护身符说与商品标识说并存）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0083",
+              "quote": "这些印章的功能尚未确定"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、分布、城市与器物特征；社会制度、宗教信仰与文字释读不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0081–S0088 均为城市、器物与工坊描述",
+          "evidence": [
+            {
+              "block": "S0088",
+              "quote": "虽然我们对印度河流域社会层级划分的了解要比美索不达米亚或埃及少很多"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它列为第三大早期文明，用以说明城市规划并非美索不达米亚的专利：街网式的整体布局在同一时期独立出现。",
+      "questions": "「延续约 1,200 年」与公元前 2700—1500 的区间大体吻合，但来源未说明起算点；衰落原因只给一句「环境变化」。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "graphic",
+      "role": "subject",
+      "id": "work-indus-seal-ch02",
+      "title": "图 2.08 印度河流域印模",
+      "description": "印度河流域城市的小型印模，多以块滑石或皂石雕刻，图案以动物为主，最常见的是一头类似公牛的动物站在可能是祭坛的物体前；功能尚未确定。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0083–S0086；图注只给中文名、出土地与年代"
+        },
+        {
+          "key": "object_type",
+          "value": "印模（方形小印章）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0083",
+              "quote": "首个独一无二的工艺品是小型印模"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "块滑石或更常见的皂石。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0083",
+              "quote": "通常用一种被称为块滑 石的硬质岩石或更常见的皂石雕刻而成"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "图注：公元前 2500—公元前 1700 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0085",
+              "quote": "图 2.08：印度河流域印模，摩亨佐达罗，印度河流域文明，公元前 2500—公元前 1700 年"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "图案以动物为主，最常见为类似公牛者立于可能为祭坛的物体前；另有描绘人物与大象、美洲野牛、犀牛、老虎的场景，以及冥想或参与宗教崇拜的风格化人物。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0083",
+              "quote": "刻在印模上的图案主要是动物，最常见的是一头类似公牛的动物"
+            },
+            {
+              "block": "S0083",
+              "quote": "站在一个可能是祭坛的物体前"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "功能尚未确定：一说为宗教护身符，一说与苏美尔类似、用于辨别商品。",
+          "state": "disputed",
+          "conflict": "同段并列两说，未判定；一说宗教护身符，一说商品标识，来源未给取舍依据。",
+          "evidence": [
+            {
+              "block": "S0083",
+              "quote": "一些学者猜测它们可能是被用作宗教护身符"
+            },
+            {
+              "block": "S0083",
+              "quote": "它们有更实际的用途，如用来辨别商品"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.08：摩亨佐达罗出土的一枚。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0085",
+              "quote": "图 2.08：印度河流域印模，摩亨佐达罗"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述图 2.08 所示这一枚印模；不含印度河流域印模的一般类型，也不含尺寸与背面结构。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0085",
+              "quote": "印度河流域文明，公元前 2500—公元前 1700 年"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记材料、图案母题与功能争议；印模的出土地层、制作工艺与文字符号的对应不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0083 与图注是仅有的两处材料",
+          "evidence": [
+            {
+              "block": "S0083",
+              "quote": "对于印度河流域的城市而言，首个独一无二的工艺品是小型印模"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把印度河印模与苏美尔印章并置：同样的「以图像标记」装置在两个文明独立出现，功能解释却都还悬着。",
+      "questions": "图注称其为「印模」，正文一处又称「印章」，两种称法是否同指未说明；功能争议的两种说法都未附证据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-indus-script-ch02",
+      "title": "印度河流域文字",
+      "aliases": [
+        "印度河文字"
+      ],
+      "description": "许多印章上的标记构成的尚未破译的文字，迄今为止仅确定 400 到 600 个字符；标记主要是象形文字，但也有一些抽象字符。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0087；来源只称「许多印章上的标记」，未给原语言名称"
+        },
+        {
+          "key": "term_zh",
+          "value": "印度河流域文字",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "许多印章上的标记似乎是尚未破译的文字"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "刻于印章上的标记系统，主体为象形文字，兼有抽象字符；已确定 400 到 600 个字符，尚未破译。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "标记主要是象形文字，但也有一些抽象字符"
+            },
+            {
+              "block": "S0087",
+              "quote": "迄今为止，仅确定了400到600个字符"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只给字符数量区间与「未破译」这一状态，未给书写方向、载体范围与语言归属。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "迄今为止，仅确定了400到600个字符"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0087；来源未给该文字的最早用例年代，只给印模的图注年代"
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一套文字符号体系，非材料或器物类型",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "尚未破译的文字"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理字符数量与「未破译」状态；不涉及释读假说，也不与苏美尔或埃及文字作谱系比较。",
+          "state": "inferred",
+          "basis": "S0087 一块仅两句相关",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "许多印章上的标记"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以它为「未破译」的对照项：同一时期有三种文字，两种已被读通，一种仍沉默。",
+      "questions": "400 到 600 个字符是「已确定」的符号数，还是估计总数，来源表述含糊。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "vehicle",
+      "role": "subject",
+      "id": "work-indus-bull-cart-model-ch02",
+      "title": "图 2.09 黏土牛车模型",
+      "description": "摩亨佐达罗出土的黏土牛车模型，约公元前 2400 年；来源称小型赤褐色雕像证明当地人民发明了木轮与由公牛拉动的木轮车，模型分仅有乘客座椅与另有载货空间两类，均以纵横交错的木梁制作挽具。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0087–S0090；图注只给中文名、出土地与年代"
+        },
+        {
+          "key": "object_type",
+          "value": "牛车模型（黏土制）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0090",
+              "quote": "图2.09：黏土牛车模型，摩亨佐达罗"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "黏土（赤褐色）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "小型赤褐色雕像"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "约公元前 2400 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0090",
+              "quote": "约公元前2400年"
+            }
+          ]
+        },
+        {
+          "key": "structure_joint",
+          "value": "挽具用纵横交错的木梁制作。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "所有木轮车类型都含有用纵横交错木梁制作的挽具"
+            }
+          ]
+        },
+        {
+          "key": "variants",
+          "value": "一类只有一个供乘客使用的座椅形车厢，另一类另有运输物品的额外空间。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "一些只有一个为乘客提供的座椅形车箱，而其他类型的则有额外的空间来运输物品"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "作为模型，与木轮、公牛拉动的木轮车一同证明当地已发明轮与畜力车。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "证明印度河流域人民发明了木轮和由公牛拉动的木轮车"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.09：摩亨佐达罗出土的这一件。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0090",
+              "quote": "图2.09：黏土牛车模型，摩亨佐达罗，印度河流域文明"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述图 2.09 所示这一件缩模；不含实用车辆的尺寸与结构，也不含模型与实车的比例关系。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0090",
+              "quote": "黏土牛车模型"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记模型形态与挽具做法；轮径、载重与实车结构来源均未给出。",
+          "state": "inferred",
+          "basis": "S0087 与图注只描述模型类别与挽具",
+          "evidence": [
+            {
+              "block": "S0087",
+              "quote": "此外，还 有小型赤褐色雕像"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用模型作为技术存在的证据：一辆车没留下，车的比例与挽具却留在泥里。",
+      "questions": "来源未说明模型与实车的比例关系，也未给模型的数量与出土情境。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "id": "idea-city-plan-as-design-ch02",
+      "title": "城市总体布局作为设计对象",
+      "description": "本章的判断：摩亨佐达罗的布局基于街道路网，据此确定大量公共建筑、设施、住宅建筑与一个大型市场的位置；因其先进的工程设计与城市规划，该城在巅峰时期成为南亚最发达的城市。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "城市规划本身就是设计对象：摩亨佐达罗以街道路网为骨架，先定路网再定公共建筑、设施、住宅与市场的位置，因此被认为具有先进的工程设计与城市规划。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "其布局基于街道路网，确定了大量公共建筑、设施、住宅建筑以及一个大型市场的位置"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "由于摩亨佐达罗先进的工程设计和城市规划，其巅峰时期成为南亚最发达的城市。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "由于摩亨佐达罗先进的工程设计和城市规划"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "与美索不达米亚、埃及一样，印度河流域的城市也表现出建设方案的雄心；其工坊遗迹包括陶窑、染料桶与金属、首饰工坊。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "与美索不达米亚和埃及一样，摩亨佐达罗见证了建设方案的雄心"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "先有路网，再由路网确定各类建筑与市场位置，说明存在统一的总体安排；工坊成组出现（陶窑、染料桶、金属与首饰）说明功能分区；排水与街道尺度来源未展开。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0088",
+              "quote": "发掘出了手工艺工坊的遗迹，包括陶瓷窑炉、染色用的染料桶"
+            },
+            {
+              "block": "S0088",
+              "quote": "以及金属工、首饰工劳作的遗迹"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "街道路网；城市规划；功能分区",
+          "state": "inferred",
+          "basis": "主张以路网为骨架、以建筑位置为结果",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "其布局基于街道路网"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一规划判断及其证据；不涉及具体的排水系统、建筑模数与度量单位，这些来源均未给出。",
+          "state": "inferred",
+          "basis": "S0082、S0088 只给路网、建筑类别与工坊遗迹",
+          "evidence": [
+            {
+              "block": "S0082",
+              "quote": "其巅峰时期成为南亚最发达的城市"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此把「设计」的尺度推到城市：当路网先于建筑存在，设计就从单件器物变成规则。",
+      "questions": "「先进的工程设计和城市规划」是评价性表述，来源未给街道宽度、排水坡度等可核数据。"
+    }
+  ],
+  "mentions": []
+}

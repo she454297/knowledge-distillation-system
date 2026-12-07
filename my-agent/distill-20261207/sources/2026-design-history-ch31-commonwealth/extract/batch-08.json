@@ -1,0 +1,300 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-advertising-agencies-ch31",
+   "title": "加拿大广告公司的兴起",
+   "description": "报刊杂志是广告主渠道，部分美国广告公司也在加拿大投放；1889年安·麦基姆创立加拿大首家广告公司麦肯公司，二十余年后丰丹创办加拿大广告有限公司。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0089",
+       "quote": "1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "海报与广告牌也被广告商使用。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-electrotype-advertising-ch31",
+   "title": "电铸版与广告统一排版",
+   "description": "早期广告由无设计经验的排字人员编排，文字字体过多版面难看；广告公司坚持单独编排并以电铸版金属板印刷，使同一广告在全国推广，之后又出现纸浆模具浇铸的铅版。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "因此，广告公司开始坚持单独编排广告，并将其以电铸版（electrotype）印刷形式（容纳了整个广告的金属板）发表。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "因此，广告公司开始坚持单独编排广告，并将其以电铸版（electrotype）印刷形式（容纳了整个广告的金属板）发表。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "在电铸版印刷后是铅版（stereotype），它是一种用纸浆模具（papier mâché mold）浇铸的印版。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "在电铸版印刷后是铅版（stereotype），它是一种用纸浆模具（papier mâché mold）浇铸的印版。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "因此，广告公司开始坚持单独编排广告，并将其以电铸版（electrotype）印刷形式（容纳了整个广告的金属板）发表。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "版面不再由各地排字人员各自决定。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-war-poster-service-ch31",
+   "title": "加拿大战争海报服务部门",
+   "description": "一战期间广告公司协助招兵、促进战争债券投资、鼓励生产并提供战争支持指导；因广告质量参差不齐政府建立战争海报服务部门，联邦机构也为不同目的制作海报。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "由于广告质量参差不齐，促使政府建立了战争海报服务部门（the War Poster Service），与此同时，现有的联邦机构也在为不同的目的而制作海报。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "由于广告质量参差不齐，促使政府建立了战争海报服务部门（the War Poster Service），与此同时，现有的联邦机构也在为不同的目的而制作海报。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "广告公司在一战期间十分活跃，它们协助招兵、促进战争债券的投资、鼓励生产，同时为公民提供战争支持给予指导。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "广告公司在一战期间十分活跃，它们协助招兵、促进战争债券的投资、鼓励生产，同时为公民提供战争支持给予指导。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "本章未记事件过程",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "由于广告质量参差不齐，促使政府建立了战争海报服务部门（the War Poster Service），与此同时，现有的联邦机构也在为不同的目的而制作海报。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0091",
+       "quote": "由于广告质量参差不齐，促使政府建立了战争海报服务部门（the War Poster Service），与此同时，现有的联邦机构也在为不同的目的而制作海报。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "商业艺术工作室与印刷工厂制作海报。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-arthur-hider-ch31",
+   "title": "亚瑟·黑德",
+   "description": "19世纪70年代随父母从英格兰来到加拿大，被认为是加拿大最优秀的现实主义画家之一，以布尔战争绘画成名；一战征兵海报尤其招募法裔新兵者虽缺乏整体设计却显示高超绘画技巧。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "另一位一战时期的海报艺术是家亚瑟·黑德（Arthur Hider, 1879—1952），他是在19世纪70年代随其父母从英格兰来到加拿大的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "另一位一战时期的海报艺术是家亚瑟·黑德（Arthur Hider, 1879—1952），他是在19世纪70年代随其父母从英格兰来到加拿大的。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "这是一张征兵海报，描绘了一名加拿大士兵，他正准备用刺刀刺穿一只象征着德国的黑鹰。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "这是一张征兵海报，描绘了一名加拿大士兵，他正准备用刺刀刺穿一只象征着德国的黑鹰。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "另一位一战时期的海报艺术是家亚瑟·黑德（Arthur Hider, 1879—1952），他是在19世纪70年代随其父母从英格兰来到加拿大的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0092",
+       "quote": "另一位一战时期的海报艺术是家亚瑟·黑德（Arthur Hider, 1879—1952），他是在19世纪70年代随其父母从英格兰来到加拿大的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "布尔战争战争画家，一战征兵海报作者。",
+   "questions": "",
+   "batch": "batch-08"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-canada-billboard-1930s-ch31",
+   "title": "两战之间的广告牌与美国影响",
+   "description": "一战后海报在产品广告中运用不多并被广告牌取代；烟草、饼干和啤酒广告牌以产品加包装或瓶身置于传统故事场景，深受美国广告公司影响，博宁则是加拿大首位采用概念方法设计海报的平面设计师。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "一战过后，海报在产品广告领域运用不多，并被广告牌所取代，这也标志着汽车的日益增长。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "一战过后，海报在产品广告领域运用不多，并被广告牌所取代，这也标志着汽车的日益增长。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "美式插画风格的一个罕见例外是拉乌尔·博宁（Raoul Bonin, 1904—1949）的一些设计，他是一名法裔加拿大设计师，曾在20世纪30年代初与卡桑德 尔（A.M.Cassandre）在巴黎合作过一段时间。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "美式插画风格的一个罕见例外是拉乌尔·博宁（Raoul Bonin, 1904—1949）的一些设计，他是一名法裔加拿大设计师，曾在20世纪30年代初与卡桑德 尔（A.M.Cassandre）在巴黎合作过一段时间。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0093",
+       "quote": "一战过后，海报在产品广告领域运用不多，并被广告牌所取代，这也标志着汽车的日益增长。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "莱恩德克将箭领人画成加拿大人。",
+   "questions": "",
+   "batch": "batch-08"
+  }
+ ]
+}

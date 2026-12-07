@@ -1,0 +1,1169 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-01",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-painted-pottery-ch02",
+      "title": "彩陶（奥贝德时期）",
+      "aliases": [
+        "彩陶"
+      ],
+      "description": "奥贝德时期工匠以制陶与上釉两道工序制作的陶器，包括分布在整个美索不达米亚地区、深度各异的碗。卡片只记录来源对其工艺与分布的陈述。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0001–S0018；来源只出现中文「彩陶」，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "彩陶",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "在奥贝德时期，工匠们创造了彩陶"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "奥贝德时期工匠以制陶和上釉两道工序制作的陶器，包括广泛分布在整个地区、深度各异的碗。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "包括广泛分布在整个地区深度各异的碗"
+            },
+            {
+              "block": "S0012",
+              "quote": "制陶和上釉。精于不同工序"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "本卡只记奥贝德时期的彩陶与它的两道工序；来源未给胎土、颜料成分、烧成温度，也未说明彩陶与后世釉陶的技术关系。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "彩陶需要两道工序"
+            },
+            {
+              "block": "S0012",
+              "quote": "精于不同工序的工匠合作完成一项工作"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "object_type",
+          "state": "inferred",
+          "basis": "彩陶是一类器物而非材料名或工艺名：来源把它与碗的具体形制连写，并说它需要工序加工",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "工匠们创造了彩陶，包括广泛分布在整个地区深度各异的碗"
+            }
+          ]
+        },
+        {
+          "key": "usage_examples",
+          "value": "图 2.01 的奥贝德碗，出自叙利亚《Tell Abr》，公元前 4500 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "图 2.01: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理「彩陶」在奥贝德时期的用法、工序与分布；不涉及其他地区或后世同类器物，也不判断其与釉陶的技术谱系。",
+          "state": "inferred",
+          "basis": "本批只有 S0008、S0010、S0012 三块涉及彩陶，且都集中在奥贝德与图 2.01",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "彩陶需要两道工序"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明美索不达米亚最早期的手工行业中已经出现按工序分工的生产方式。",
+      "questions": "来源未说明彩陶的颜料来源与烧成条件，也未给出「深度各异的碗」的尺寸范围。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "decoration",
+      "role": "subject",
+      "id": "procedure-painted-pottery-two-steps-ch02",
+      "title": "彩陶的制陶与上釉两道工序",
+      "description": "奥贝德时期制作彩陶的工序安排：制陶与上釉分作两道，由精于不同工序的工匠合作完成一件作品。卡片只记录来源所述的工序与分工。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "彩陶制作（制陶、上釉）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "彩陶需要两道工序"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "制作彩陶器，供整个地区使用。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "在奥贝德时期，工匠们创造了彩陶"
+            }
+          ]
+        },
+        {
+          "key": "period_developed",
+          "value": "奥贝德时期（来源另记该文化约公元前 5300 年至公元前 4000 年）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "可追溯到约公元前5300年，并一直延续到公元前4000年"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "黏土；来源称美索不达米亚黏土资源非常丰富，石头、木材、金属较稀缺。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "黏土资源在美索不达米亚非常丰富"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "先制陶，再上釉；两道工序分别由精于该工序的工匠完成，合作产出一件器物。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "彩陶需要两道工序"
+            },
+            {
+              "block": "S0012",
+              "quote": "精于不同工序的工匠合作完成一项工作"
+            }
+          ]
+        },
+        {
+          "key": "division_of_labour",
+          "value": "按工序分工：制陶者与上釉者各精一序。来源称美索不达米亚的陶器生产可能是这种劳动分工的先例，并提到后来希腊出现类似情况。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0012",
+              "quote": "美索不达米亚的陶器生产可能是这种劳动分工的先例"
+            },
+            {
+              "block": "S0012",
+              "quote": "后来在希腊出现了类似的情况"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "彩陶碗，深度各异，广泛分布在整个地区。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "包括广泛分布在整个地区深度各异的碗"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记工序与分工两项；不涉及窑炉结构、烧成温度与釉料配方，这些来源均未给出。",
+          "state": "inferred",
+          "basis": "S0008 与 S0012 只交代两道工序与分工，未涉及设备与参数",
+          "evidence": [
+            {
+              "block": "S0012",
+              "quote": "精于不同工序的工匠合作完成一项工作"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "这是本章给出的最早一处「按工序分工」的制器记录，用来说明设计分工在文明初期已经出现。",
+      "questions": "来源未说明两道工序是否在同一作坊内完成，也未说明上釉与烧制的先后关系。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "ceramic",
+      "role": "subject",
+      "id": "work-ubaid-bowl-ch02",
+      "title": "图 2.01 奥贝德碗（Tell Abr 出土）",
+      "description": "图 2.01 所示奥贝德时期的碗，出自叙利亚《Tell Abr》，年代为公元前 4500 年。卡片只记录图注与相邻正文给出的器名、出土地与年代。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0008–S0012；图注只给中文「奥贝德碗」，未给原名或藏品号"
+        },
+        {
+          "key": "object_type",
+          "value": "碗（彩陶，深度各异）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "图 2.01: 奥贝德碗"
+            },
+            {
+              "block": "S0008",
+              "quote": "深度各异的碗"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "公元前 4500 年",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "叙利亚, 公元前 4500 年"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "陶（黏土）",
+          "state": "inferred",
+          "basis": "图注只称其为奥贝德碗，材质由相邻正文将其归入彩陶、并以黏土为原料推得",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "工匠们创造了彩陶，包括广泛分布在整个地区深度各异的碗"
+            }
+          ]
+        },
+        {
+          "key": "procedures",
+          "value": "制陶与上釉两道工序。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "彩陶需要两道工序"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.01 所摄即此件；出自叙利亚《Tell Abr》。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "出自《Tell Abr》, 叙利亚"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡描述的是图 2.01 所示这一件碗，不是奥贝德彩陶碗的一般类型；该件的尺寸、重量与收藏机构来源均未给出。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "图 2.01: 奥贝德碗"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记图注与相邻正文可核的部分：器名、出土地、年代、工序；形制细节与装饰纹样不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批关于此件只有一条图注，正文只泛论奥贝德彩陶",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "奥贝德碗, 出自《Tell Abr》"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用这一件实例给「奥贝德彩陶碗」这一器类提供可核的图版与年代坐标。",
+      "questions": "图注未给该件的尺寸、藏地与藏品号；《Tell Abr》的书名号用法也不确定，疑为遗址名。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-potter-wheel-ch02",
+      "title": "陶轮",
+      "aliases": [
+        "慢轮"
+      ],
+      "description": "在泥条盘筑制壶时用手或脚慢慢转动的圆形装置；来源称一些学者把它看作第一个机械装置。卡片只记录该词在奥贝德语境中的用法。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0013；来源只给中文「陶轮」，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "陶轮",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "奥贝德人可能是最早使用陶轮的人"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "制陶时承托陶泥并可转动的圆形装置；用泥条盘筑制壶时，工匠用手或脚慢慢转动它。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "当用泥条盘筑陶泥制壶时，他们会用手或脚慢慢转动陶轮"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只说奥贝德人「可能」最早使用陶轮，并指出中国与欧洲东南部也可能是起源地，因此「最早」是存疑表述，不是定论。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "中国和欧洲东南部也被认为可能是陶轮的起源地"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "object_type",
+          "state": "inferred",
+          "basis": "陶轮是可转动的装置而非材料或工艺名；来源把它与「机械装置」相提并论",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "一些学者将这看作是第一个机械装置"
+            }
+          ]
+        },
+        {
+          "key": "distinctions",
+          "value": "此处陶轮为手或脚驱动的慢轮，与本章后文「应用变速轮原理的制陶快轮」不是同一装置。",
+          "state": "inferred",
+          "basis": "S0013 描述人力转动，S0017 另有储能释放动能的快轮",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "他们会用手或脚慢慢转动陶轮"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理奥贝德语境下的陶轮及其「是否最早」的争议；快轮另见 term/work 卡，不在此合并。",
+          "state": "inferred",
+          "basis": "本批只有 S0013 一块直接讨论陶轮",
+          "evidence": [
+            {
+              "block": "S0013",
+              "quote": "奥贝德人可能是最早使用陶轮的人"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把「机械」的起点前推到制陶：轮式转动是后来机器原理的最早雏形之一。",
+      "questions": "来源未说明陶轮的具体形制与转速，也未给出「第一个机械装置」一说的出处。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-plow-ch02",
+      "title": "犁（美索不达米亚，动物牵引）",
+      "description": "套在牲口上的木质框架，框架固定的竖直木桩在拉动中耕翻表层土壤；来源称它可能是第一个由动物而非人类驱动的复合工具。卡片只记录来源对结构与用途的陈述。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0014；来源只给中文「犁」，未附原语言词形"
+        },
+        {
+          "key": "object_type",
+          "value": "犁（动物牵引的复合农具）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "犁由套在牲口上的木质框架结构组成"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "木（框架与竖直木桩）；公元前 3000 年起苏美尔人另加青铜刀片。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "到公元前3000年，苏美尔人引进了一种青铜刀片"
+            },
+            {
+              "block": "S0014",
+              "quote": "犁由套在牲口上的木质框架结构组成"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "最早可能追溯至 6,000 年前；来源把它建立在驯化牛的基础上。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "最早的犁可能追溯至6,000年前"
+            }
+          ]
+        },
+        {
+          "key": "designers",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0014；来源只说「奥贝德人甚或之前生活在该地区的居民很可能也发明了犁」，未指认具体设计者"
+        },
+        {
+          "key": "design_rationale",
+          "value": "加快播种；由动物而非人力驱动，因而可能是第一个复合工具。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "犁还可能是第一个由动物而非人类驱动的复合工具"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "农耕时耕翻表层土壤。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "框架所固定的竖直木桩即可耕翻表层土壤"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡记的是犁这一器物类型在其最早阶段的形制，不指某一件出土实物；来源未给任何出土实例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "犁由套在牲口上的木质框架结构组成"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记结构与用途；牵引方式的具体系驾法、犁铧尺寸与耕作效率来源均未给出。",
+          "state": "inferred",
+          "basis": "S0014 是唯一相关块，只描述框架、木桩与青铜刀片",
+          "evidence": [
+            {
+              "block": "S0014",
+              "quote": "框架所固定的竖直木桩即可耕翻表层土壤"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此为「复合工具」的早期例证：把人的动作转交给畜力，是机械化之前最重要的一次动力替换。",
+      "questions": "来源未给出最早犁的出土地点与实物，也未说明「6,000 年前」的推定依据。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-ubaid-ch02",
+      "title": "奥贝德文化（Ubaid）",
+      "aliases": [
+        "奥贝德文明",
+        "Ubaid"
+      ],
+      "description": "美索不达米亚南部早于苏美尔的聚居文化，约公元前 5300 年至公元前 4000 年，以全年性农业、多行业手工业、贸易网络与彩陶为特征。卡片只记录来源的陈述。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以聚落形态、行业构成与陶器组合界定的史前文化。",
+          "state": "inferred",
+          "basis": "来源以定居聚落、行业清单与彩陶器类界定它，未给族属或政体",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "奥贝德人建立了一个聚居社会"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "约公元前 5300 年至公元前 4000 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "可追溯到约公元前5300年，并一直延续到公元前4000年"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "美索不达米亚：今叙利亚与土耳其的一部分以及伊拉克的大部分地区。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "定居聚居社会；全年性稳定农业；纺织、皮革、金属制品、陶器等诸行业；广泛的贸易网络；彩陶；可能是最早使用陶轮者；可能发明犁。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "他们发展了全年性的稳定农业"
+            },
+            {
+              "block": "S0008",
+              "quote": "建立起一个广泛的贸易网络"
+            },
+            {
+              "block": "S0013",
+              "quote": "奥贝德人可能是最早使用陶轮的人"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "彩陶碗，图 2.01 为其中一例。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "在奥贝德时期，工匠们创造了彩陶"
+            }
+          ]
+        },
+        {
+          "key": "relation_to_prior",
+          "value": "来源只把它定位在苏美尔之前，未交代它与更早的定居社会之间的关系。",
+          "state": "inferred",
+          "basis": "S0007 只说「在其之前出现过奥贝德文明」，未给前后承接关系",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "在其之前出现过奥贝德文明（Ubaid）"
+            }
+          ]
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "「奥贝德文明」与「奥贝德文化」两个称法在来源中并存；来源未说明二者是否有别。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0007",
+              "quote": "出现过奥贝德文明（Ubaid）"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、分布、界定特征与代表器物；聚落布局、墓葬制度与族属均不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批涉及奥贝德的只有 S0007、S0008、S0013、S0014 四块，且都是行业与器物层面的陈述",
+          "evidence": [
+            {
+              "block": "S0008",
+              "quote": "奥贝德人建立了一个聚居社会"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它作为美索不达米亚「文明之前」的基线：行业分工、贸易网络与陶轮都已出现，但尚无文字与城邦。",
+      "questions": "来源未给奥贝德遗址的具体地点与数量，也未说明「文明」与「文化」两种称法的取舍标准。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "culture",
+      "sub_type": "archaeological_culture",
+      "role": "context",
+      "id": "culture-uruk-ch02",
+      "title": "乌鲁克文化（Uruk）",
+      "aliases": [
+        "Uruk"
+      ],
+      "description": "约公元前 4000 年至公元前 3100 年的美索不达米亚南部文化，与早期苏美尔文明重叠，以阶层分明的城市、城邦体制与制陶快轮为特征。卡片只记录来源的陈述。",
+      "fields": [
+        {
+          "key": "culture_type",
+          "value": "考古学文化：以城市形态、城邦体制与制陶技术界定的史前晚期文化。",
+          "state": "inferred",
+          "basis": "来源以城市兴起、城邦与快轮界定它与奥贝德之别",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮"
+            }
+          ]
+        },
+        {
+          "key": "period_range",
+          "value": "约公元前 4000 年至公元前 3100 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "约从公元前4000年延续至公元前3100年的乌鲁克文化"
+            }
+          ]
+        },
+        {
+          "key": "geographic_scope",
+          "value": "美索不达米亚南部；来源称其贸易日渐增长。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "由于美索不达米亚南部的贸易日渐增长"
+            }
+          ]
+        },
+        {
+          "key": "defining_traits",
+          "value": "社会阶层分明的城市大量出现；苏美尔文明由约 12 个城邦组成，各有神庙；工匠成为社会特征之一；引入应用变速轮原理的制陶快轮。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "大量社会阶层分明的城市开始出现"
+            },
+            {
+              "block": "S0015",
+              "quote": "苏美尔文明由大约12个城邦组成"
+            },
+            {
+              "block": "S0017",
+              "quote": "应用变速轮原理的制陶快轮"
+            }
+          ]
+        },
+        {
+          "key": "transformation",
+          "value": "来源称其发展为苏美尔确立了城市与政治模式；与早期苏美尔文明有重叠，未给终止原因。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "它们的发展确立了苏美尔的城市和政治模式"
+            }
+          ]
+        },
+        {
+          "key": "key_objects",
+          "value": "未加工的斜沿碗：快轮量产的产物，用途不明，考古学家发现其被大量遗弃。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "这种产品就是一些未加工的碗，边缘呈斜面，其用途至今仍然未知"
+            }
+          ]
+        },
+        {
+          "key": "contested_boundaries",
+          "value": "来源说乌鲁克文化「与早期苏美尔文明有重叠之处」，但未说明两者在年代与地域上如何切分。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "与早期苏美尔文明有重叠之处"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记年代、分布、界定特征与技术变化；城邦内部制度、人口规模与遗址清单不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批涉及乌鲁克的为 S0015、S0017、S0018，均围绕城市、城邦与快轮",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "大量社会阶层分明的城市开始出现"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把快轮的出现当作奥贝德与乌鲁克之间的分水岭，即「机械」开始进入日常生产。",
+      "questions": "来源未给乌鲁克遗址的规模数据，也未说明斜沿碗被大量遗弃的原因。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "tool",
+      "role": "subject",
+      "id": "work-fast-wheel-ch02",
+      "title": "制陶快轮",
+      "description": "应用变速轮原理的制陶装置：在圆形装置上紧发条储存旋转动能，再由陶艺工人释放。来源称从机械过程产生能量的方法为机器发展贡献良多，这也是它与工具的主要区别。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0017–S0018；来源只给中文「制陶快轮」「快轮」，未附原语言词形"
+        },
+        {
+          "key": "object_type",
+          "value": "制陶快轮（储能式旋转装置）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "一个圆形装置上紧发条以储存旋转所引发的动能"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0015–S0018；来源只描述原理与效果，未给任何材质"
+        },
+        {
+          "key": "design_rationale",
+          "value": "以储存并释放旋转动能的方式持续转动，从而在更短时间内制造更多陶器。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "快轮的应用不仅可以在更短时间内制造更多的陶器"
+            }
+          ]
+        },
+        {
+          "key": "production_method",
+          "value": "储能后释放的机械转动；来源强调「从机械过程中产生能量的方法」是机器与工具的主要区别。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "从机械过程中产生能量的方法为机器的发展贡献良多，这也是它和工具之间的主要区别"
+            }
+          ]
+        },
+        {
+          "key": "quantity",
+          "value": "产量显著提高，并使人们建立起产量与高效机器发明之间关系的早期认识。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "能够让人们建立起一种产量与高效机器发明之间关系的早期认识"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "制陶；其量产结果之一是装饰不如之前的斜沿碗。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0018",
+              "quote": "产量增加所导致的结果就是乌鲁克陶瓷的装饰不如之前"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡记的是快轮这一装置类型及其原理，不指某一件出土实物；来源未给任何实物例证。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记原理、产量效应与「机器／工具之别」这一论断；快轮的形制尺寸、驱动方式与出土情况来源均未给出。",
+          "state": "inferred",
+          "basis": "S0017、S0018 两块只谈原理与产量后果",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "一个圆形装置上紧发条以储存旋转所引发的动能"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它给出「机器」与「工具」的分界：工具由人出力，机器先储能再释放。这条区分贯穿本章的器物叙述。",
+      "questions": "来源未说明快轮由谁操作、是否需两人配合，也未给「变速轮」的具体结构。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "id": "idea-craft-specialist-division-ch02",
+      "title": "工匠与大型工程技术专家的角色分化",
+      "description": "本章的判断：苏美尔社会中，生产日常用品的工匠与负责灌溉、房屋建筑与城市规划的技术专家之间出现了角色分化，工匠内部也因专职制造而成为独立的社会角色。卡片只记录这一判断与其阶层语境。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "在苏美尔，生产日常用品的工匠与负责灌溉、房屋建筑和城市规划等大规模项目的技术专家之间，角色差别越来越大；工匠能专职制造，因而成为社会分工中的一类角色。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "工匠与早期大规模灌溉和建筑项目设计者之间出现了分化"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "这标志着生产日常用品的工匠和负责大规模项目设计如灌溉、房屋建筑和城市规划的技术专家之间角色设定的差别越来越大。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "这标志着生产日常用品的工匠和负责大规模项目设计如灌溉、房屋建筑和城市规划的技术专家之间角色设定的差别越来越大"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "苏美尔城邦以国王与祭司为最高阶层，富有的地主、政府官员与商人构成上级阶层，奴隶构成下级阶层，农民与工匠处于二者之间。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "他们都是以国王和祭司为阶级社会的最高阶层"
+            },
+            {
+              "block": "S0016",
+              "quote": "而农民、工匠和涉及设计的其他人则处于二者之间，属于中间阶层"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "工匠「能够将全部时间用来制造满足不同用途的物品」；大型工程由奴隶承担繁重劳动，而设计者与工匠的职能被分开；来源也指出这种体制建立在不平等的权力等级之上。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "他们能够将全部时间用来制造满足不同用途的物品"
+            },
+            {
+              "block": "S0016",
+              "quote": "奴隶被迫做苦力"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "劳动分工；城邦；工匠",
+          "state": "inferred",
+          "basis": "主张以角色分化为核心，落点是工匠这一社会角色",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "这些工匠都能将全部精力集中到物品制 造上"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一角色分化判断及其阶层语境；分化发生的具体时间、工匠的组织形式（是否成行会）不在本卡范围内。",
+          "state": "inferred",
+          "basis": "本批 S0015、S0016 只给阶层描述与角色对比",
+          "evidence": [
+            {
+              "block": "S0016",
+              "quote": "工匠与早期大规模灌溉和建筑项目设计者之间出现了分化"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此解释「设计」为何会在文明初期成为一种专门职能：不是因为技艺变高，而是因为有人不再需要亲自种地。",
+      "questions": "来源未说明工匠是否有组织（作坊、行会），也未给「技术专家」的具体称谓。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "context",
+      "id": "term-city-state-ch02",
+      "title": "城邦（苏美尔）",
+      "description": "苏美尔文明由约 12 个这样的城市单位构成，每座各有神庙，供奉城邦的保护神、祭司与国王。卡片只记录来源对该词在苏美尔语境中的用法。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0015；来源只给中文「城邦」，未附原语言词形"
+        },
+        {
+          "key": "term_zh",
+          "value": "城邦",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "形成了所谓城邦"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "因运河与边界地区贸易增长而兴起的、阶层分化的城市单位；每座各有神庙，供奉城邦的保护神、祭司和国王。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "每个城邦都有各自的神庙，用以供奉城邦的保护神、祭司和国王"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只给苏美尔的情形与「约 12 个」这一数量，未给城邦的人口、疆域与政体细节；同一段也用它解释苏美尔文明的组织形态。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "苏美尔文明由大约12个城邦组成"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "城邦是不可下实物定义的社会政治单位名称，属概念而非器物类型",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "形成了所谓城邦"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该词在苏美尔叙述中的含义与数量；不涉及希腊城邦，也不判断苏美尔各城邦之间的法律关系。",
+          "state": "inferred",
+          "basis": "S0015 是唯一相关块，且只在本章苏美尔段使用该词",
+          "evidence": [
+            {
+              "block": "S0015",
+              "quote": "苏美尔文明由大约12个城邦组成"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把「城市」与「文明」连起来：文明的组织单位不是聚落，而是有神庙与统治者的城邦。",
+      "questions": "「约 12 个」是来源的概数，未给具体名单；城邦与「乌鲁克文化」的年代关系也未说明。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "context",
+      "id": "idea-period-achievements-ch02",
+      "title": "早期文明时期的设计成就清单",
+      "description": "本章对这一时期（公元前 7000—公元前 900）的总体判断：文明发展并不均衡；工匠发明了制陶与青铜、铁制器技艺，手工艺因新材料与新操作法而进步；机械与科学进展有限，主要成就是船只设计与制造、庞大城市居住区、农田水利，以及体现建筑、工程与城市规划进步的建筑物与纪念碑。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "这一时期文明发展不均衡；工匠发明了制陶与青铜、铁制器技艺，手工艺借新材料与新操作法而进步；机械与科学进展不多，主要成就是船只设计与制造、庞大城市居住区、农田水利工程，以及体现建筑、工程与城市规划进步的建筑物与纪念碑。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "尽管在世界各地都出现了定居文明，但这一时期文明的发展并不均衡"
+            },
+            {
+              "block": "S0004",
+              "quote": "这一时期的主要成就包括了各种大小船只的设计和制造"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "通过采用新材料和新的操作方法，手工艺技巧得到了发展。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "通过采用新材料和新的操作方法，手工艺技巧得到了发展"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "与前一章（史前）相接：本章起点为新石器定居生活之后的早期文明，终点到公元前 900 年左右。",
+          "state": "inferred",
+          "basis": "章题括注给出起止年代，正文按地区分述",
+          "evidence": [
+            {
+              "block": "S0002",
+              "quote": "(公元前 7000—公元前 900)"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "以腓尼基人擅长造船为例；城市居住区、农田水利与建筑、工程、城市规划的进步被并列为同一时期的成就。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "而腓尼基人尤其擅长此道"
+            },
+            {
+              "block": "S0004",
+              "quote": "同时也出现了庞大的城市居住区、大范围农田水利工程"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "手艺；船只；城市规划",
+          "state": "inferred",
+          "basis": "成就清单的三类落点：技艺、运输、聚落",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "工匠们发明了制作陶器和其他日常生活用品的工艺"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录本章对这一时期的总判断；不评估「进展有限」这一说法的依据，也不与后世工业化比较。",
+          "state": "inferred",
+          "basis": "S0004 是唯一的总体陈述块",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "虽然机械设备发明或科学进步方面没有太多进展"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "这是全章的提纲：它把「设计成就」限定在器物、运输与聚落三层，而不把科学与机械算进来。",
+      "questions": "「机械设备发明或科学进步方面没有太多进展」是一条否定性判断，来源未给比较对象与标准。"
+    }
+  ],
+  "mentions": []
+}

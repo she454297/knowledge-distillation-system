@@ -1,0 +1,589 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-23",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "culture",
+   "sub_type": "scene",
+   "role": "subject",
+   "id": "culture-portugal-first-republic-magazines-ch27",
+   "title": "葡萄牙第一共和国时期的插画杂志",
+   "description": "共和国建立前后创办的一批杂志，包括ABC、ABC-Zinho、《插图》、《始终安全》、《同期》，吸引第一代现代主义画家为周刊月刊画插图、设计书籍封面与商业海报。",
+   "fields": [
+    {
+     "key": "culture_type",
+     "value": "scene",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "这一时期出版的杂志有普通杂志ABC（图27.40）"
+      }
+     ]
+    },
+    {
+     "key": "period_range",
+     "value": "共和国建立后至20世纪20年代初甚至军事政变前后",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "一些是在共和国建立不久后创办的，而另一些直到20世纪20年代初期，甚至军事政变前后才出现"
+      }
+     ]
+    },
+    {
+     "key": "defining_traits",
+     "value": "以连环画、讽刺周刊、儿童杂志与文学艺术刊物为主；吸引年轻艺术家画插图、设计书籍封面和为商业公司设计海报；许多人是葡萄牙第一代现代主义画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "以及建筑师何塞·帕切科（José Pacheco, 1885—1934）担任文学和艺术总监的《同期》（Contemporaneous）杂志"
+      },
+      {
+       "block": "S0323",
+       "quote": "除了为周刊和月刊绘制插图，这些艺术家也设计书籍封面，为商业公司设计海报"
+      },
+      {
+       "block": "S0323",
+       "quote": "他们中许多人都是葡萄牙第一代现代主义画家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记每种杂志的发行量",
+     "state": "not_found",
+     "scope": "发行量未见于本章",
+     "evidence": [
+      {
+       "block": "S0323",
+       "quote": "这一时期出版的杂志有普通杂志ABC（图27.40）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙现代主义平面设计的人才培养场。",
+   "questions": "发行量需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-antonio-salazar-ch27",
+   "title": "安东尼奥·德·奥利维拉·萨拉查",
+   "description": "1932 年任葡萄牙首相，铁腕统治至 1968 年；经济学家出身，1928 年任财政部长整顿经济，1933 年新宪法后建立「新国家体制」，制定审查镇压计划。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Antônio de Oliveira Salazar",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "安东尼奥·德·奥利维拉·萨拉查（Antônio de Oliveira Salazar）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "本章未记其生卒年",
+     "state": "not_found",
+     "scope": "生卒年未见于本章",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "安东尼奥·德·奥利维拉·萨拉查（Antônio de Oliveira Salazar）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "首相；经济学家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "担任葡萄牙首相，铁腕统治这个国家直至1968年"
+      },
+      {
+       "block": "S0327",
+       "quote": "萨拉查是一名经济学家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1928年任财政部长；1930年将殖民地纳入经济系统；1933年新宪法后建立「新国家体制」；制定审查和镇压计划；培育青年团体、发展教育改革、举办庆典",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "1928年当他被军政府指定为财政部长后，给葡萄牙混乱的经济带来了秩序"
+      },
+      {
+       "block": "S0327",
+       "quote": "1930年，他将葡萄牙的殖民地纳入他复杂的经济系统中"
+      },
+      {
+       "block": "S0327",
+       "quote": "1933年在新宪法获得批准后，继续将这些殖民地纳入一个更大的葡萄牙帝国版图中，建立了“新国家体制”"
+      },
+      {
+       "block": "S0328",
+       "quote": "因而制定了审查和镇压的计划，确保不再有反对之声"
+      },
+      {
+       "block": "S0328",
+       "quote": "他也培育年轻团体，发展教育改革，举办许多庆典"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "并不是大肆毁灭反对者的独裁者，但不惜代价要治理国内秩序和保持稳定；在葡萄牙人民中宣传一个稳定、富饶的帝国的正面形象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "萨拉查并不是大肆毁灭反对者的独裁者，但是他不惜代价要治理国内秩序和保持稳定"
+      },
+      {
+       "block": "S0328",
+       "quote": "在葡萄牙人民中宣传一个稳定、富饶的帝国的正面形象"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整著作",
+     "state": "not_found",
+     "scope": "完整著作未见于本章",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "安东尼奥·德·奥利维拉·萨拉查（Antônio de Oliveira Salazar）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是葡萄牙新国家体制与宣传体系的决策核心。",
+   "questions": "著作需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-portugal-estado-novo-ch27",
+   "title": "葡萄牙「新国家体制」",
+   "description": "萨拉查 1933 年新宪法获批后建立，将殖民地纳入更大葡萄牙帝国版图；以审查镇压维持秩序稳定，宣传稳定富饶帝国的正面形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1933年在新宪法获得批准后，继续将这些殖民地纳入一个更大的葡萄牙帝国版图中，建立了“新国家体制”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "1933年在新宪法获得批准后，继续将这些殖民地纳入一个更大的葡萄牙帝国版图中，建立了“新国家体制”"
+      }
+     ]
+    },
+    {
+     "key": "first_stated",
+     "value": "1933年新宪法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "1933年在新宪法获得批准后"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "安东尼奥·德·奥利维拉·萨拉查",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "萨拉查是一名经济学家"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "制定审查和镇压计划；培育年轻团体、发展教育改革、举办庆典，宣传稳定富饶帝国的正面形象；通过大型展览和海报向公众宣传国家意志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0328",
+       "quote": "因而制定了审查和镇压的计划，确保不再有反对之声"
+      },
+      {
+       "block": "S0328",
+       "quote": "他也培育年轻团体，发展教育改革，举办许多庆典，在葡萄牙人民中宣传一个稳定、富饶的帝国的正面形象"
+      },
+      {
+       "block": "S0330",
+       "quote": "将大型展览作为向公众宣传国家意志的一种工具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记宪法全文",
+     "state": "not_found",
+     "scope": "宪法全文未见于本章",
+     "evidence": [
+      {
+       "block": "S0327",
+       "quote": "建立了“新国家体制”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙宣传设计的政治框架。",
+   "questions": "宪法全文需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "foundation",
+   "role": "subject",
+   "id": "institution-portugal-secretariat-propaganda-ch27",
+   "title": "国家宣传秘书处（后 SNI）",
+   "description": "萨拉查 1933 年建立，任命安东尼奥·费罗主管；1944 年更名为 SNI（信息、流行文化和旅游秘书处），与作家艺术家合作推广现代文化。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "国家宣传秘书处",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1933年他建立了“国家宣传秘书处”"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1933年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1933年他建立了“国家宣传秘书处”"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1944年更名为SNI（信息、流行文化和旅游秘书处）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "因此1944年他担任了“国家宣传秘书处”的领导，这个组织被重新命名为SNI（信息、流行文化和旅游秘书处）"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "安东尼奥·费罗（Antonio Ferro，主管）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "与许多作家和艺术家合作，在葡萄牙推广现代文化；设计展厅、出版物和海报宣传",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "费罗与许多作家和艺术家合作，在葡萄牙推广现代文化"
+      },
+      {
+       "block": "S0335",
+       "quote": "费罗的团队设计了许多项目，包括展厅、出版物和海报宣传"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整编制",
+     "state": "not_found",
+     "scope": "完整编制未见于本章",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "“国家宣传秘书处”"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是葡萄牙现代设计与国家宣传的中枢机构。",
+   "questions": "编制需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "administrator",
+   "role": "subject",
+   "id": "person-antonio-ferro-ch27",
+   "title": "安东尼奥·费罗（Antonio Ferro）",
+   "description": "文化批评家、作家与文化书籍编辑，1933 年起任国家宣传秘书处主管，向意大利法西斯学习把大型展览作为宣传工具，是葡萄牙现代设计的主要提倡者。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Antonio Ferro",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "安东尼奥·费罗（Antonio Ferro, 1895—1956）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1895—1956",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "安东尼奥·费罗（Antonio Ferro, 1895—1956）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "文化批评家；作家；文化书籍编辑；宣传主管",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "任命文化批评家安东尼奥·费罗"
+      },
+      {
+       "block": "S0331",
+       "quote": "作为一名艺术批评家、作家和文化书籍的编辑"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1933年起任国家宣传秘书处主管；1944年领导SNI；1937年出版《葡萄牙流行艺术图像》；推动葡萄牙殖民展、庆祝国家革命展、葡萄牙世界扩张大会展、1940年葡萄牙世界博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "1933年他建立了“国家宣传秘书处”，任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管"
+      },
+      {
+       "block": "S0329",
+       "quote": "因此1944年他担任了“国家宣传秘书处”的领导"
+      },
+      {
+       "block": "S0335",
+       "quote": "1937年，“宣传秘书处”出版《葡萄牙流行艺术图像》并在法国发行"
+      },
+      {
+       "block": "S0338",
+       "quote": "最先开始的展 会是1934年在波尔图举办的“葡萄牙殖民展”，接着是1936年的“庆祝国家革命展”，以及1937年的“葡萄牙世界扩张大会”展"
+      },
+      {
+       "block": "S0338",
+       "quote": "这一系列展会的最高潮是1940年举办的盛大的“葡萄牙世界博览会”"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "开始是文化现代主义者，也是坚定的国家主义者；崇拜墨索里尼，向意大利法西斯学习；没有看出现代主义与萨拉查政权中央集权价值观之间的冲突",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0330",
+       "quote": "虽然费罗开始是一位文化现代主义者，但是他也是一名坚定的国家主义者"
+      },
+      {
+       "block": "S0330",
+       "quote": "费罗崇拜墨索里尼，向意大利法西斯学习"
+      },
+      {
+       "block": "S0331",
+       "quote": "并且他没有看出现代主义与萨拉查政权的中央集权价值观之间存在冲突"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整著作目录",
+     "state": "not_found",
+     "scope": "著作目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0329",
+       "quote": "安东尼奥·费罗（Antonio Ferro, 1895—1956）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是葡萄牙现代主义与独裁宣传之间的关键中介。",
+   "questions": "著作目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-fred-kradolfer-ch27",
+   "title": "弗雷德·克罗多尔夫（Fred Kradolfer）",
+   "description": "瑞士海报艺术家，1924 年来到里斯本，把复杂欧洲海报设计方法带到葡萄牙；1937 年为巴黎国际展葡萄牙展厅创作以非洲妇女头像为主题的海报。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Fred Kradolfer",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "弗雷德·克罗多尔夫（Fred Kradolfer, 1903—1968）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1903—1968",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "弗雷德·克罗多尔夫（Fred Kradolfer, 1903—1968）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家；展示设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "刚移民到葡萄牙的瑞士海报艺术家弗雷德·克罗多尔夫"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "曾在苏黎世、慕尼黑、巴黎和欧洲其他地方学习和工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "克罗多尔夫曾经在苏黎世、慕尼黑、巴黎和欧洲其他地方学习和工作 过，1924年来到里斯本"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1937年巴黎国际展览葡萄牙展厅海报；为ETP广告公司创作从海报到包装的大量广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "这些技巧在他为1937年巴黎国际展览上的葡萄牙展厅创作的海报设计上表现了出来"
+      },
+      {
+       "block": "S0334",
+       "quote": "克罗多尔夫为ETP广告公司工作期间，创作了从海报到包装的大量广告"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "将一种复杂的欧洲海报设计方法带到缺乏设计方法的葡萄牙；作品直接参考法国现代主义者卡桑德尔、科林和卡卢，擅长设计字体；为显示葡萄牙帝国形象选择非洲妇女头像，设计鲜明的大嘴唇、巨大环形耳环和短发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "他将一种复杂的欧洲海报设计方法带到缺乏设计方法的葡萄牙"
+      },
+      {
+       "block": "S0331",
+       "quote": "克罗多尔夫自己的作品可能更直接地参考了法国现代主义者卡桑德尔、科林和卡卢"
+      },
+      {
+       "block": "S0331",
+       "quote": "他就像擅长创作图像那样擅长设计字体"
+      },
+      {
+       "block": "S0331",
+       "quote": "为了显示葡萄牙的帝国形象，克罗多尔夫选择了一名非洲妇女的头像，他为她设计了标识鲜明的大嘴唇、巨大的环形耳环和剪得很短的头发"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品目录",
+     "state": "not_found",
+     "scope": "作品目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0331",
+       "quote": "弗雷德·克罗多尔夫（Fred Kradolfer, 1903—1968）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把法国现代海报方法带入葡萄牙国家宣传。",
+   "questions": "作品目录需另查。"
+  }
+ ]
+}

@@ -1,0 +1,1679 @@
+{
+ "doc_id": "2026-design-history-ch21-weimar-germany",
+ "batch": "batch-14",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-mr10-chair-ch21",
+   "title": "MR10 型悬臂钢管椅",
+   "description": "米斯在魏森霍夫展期间据斯坦的构想发展出的镀铬钢管悬臂椅，1927 年；线条简单，椅面与靠背用黑色皮革或柳条。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "MR10",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "图 21.21：米斯·凡·德·罗，MR10 型悬臂钢管椅，1927 年"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "悬臂钢管椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "MR10型悬臂椅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "米斯·凡·德·罗，MR10 型悬臂钢管椅"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1927",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "MR10 型悬臂钢管椅，1927 年"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "镀铬钢管；黑色皮革或柳条（椅面与靠背）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "生产出了极为精美的镀铬钢管椅版本"
+      },
+      {
+       "block": "S0188",
+       "quote": "在椅面和靠背部分使用了黑色皮革或柳条的MR10型悬臂椅"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "整体钢管框架，无后腿的悬臂结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "他提出了悬臂的构想"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以悬臂取代后腿，使椅子在空间中更轻",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "这就是线条简单，且在椅面和靠背部分使用了黑色皮革或柳条的MR10型悬臂椅"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该型号（图 21.21），非单件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "MR10 型悬臂钢管椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量与在产年限",
+     "state": "not_found",
+     "scope": "尺寸与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0184",
+       "quote": "MR10 型悬臂钢管椅，1927 年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "去掉两条后腿，椅子像浮在地面上。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cantilever-principle-ch21",
+   "title": "悬臂结构",
+   "description": "以钢管整体框架形成悬臂、取消后腿的结构原理；斯坦以弯头煤气管实现，米斯将其发展为镀铬钢管版本。悬臂是这一时期钢管家具最核心的技术构想。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "悬臂可用一根钢管实现，无需后腿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "以钢管制成的整体框架是其实现的基础"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以带有弯头的煤气管构成整体框架",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "斯坦的设计以带有弯头的煤气管构成"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马特·斯坦（首先实现）；米斯·凡·德·罗（发展为镀铬版本）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "他提出了悬臂的构想并生产出了极为精美的镀铬钢管椅版本"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "钢管既是材料也是结构，弯折即可承力",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "以钢管制成的整体框架"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "结构自承重，故可取消后腿并保持稳定",
+     "state": "inferred",
+     "basis": "由“整体框架”与“悬臂”推出，本章未作力学论证",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "仅以钢管制成的座椅具有优雅的潜力"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "MR10；斯坦的悬臂椅；西斯卡椅的部分结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "仅在结构部分使用钢管制成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该结构的专利归属与争议",
+     "state": "not_found",
+     "scope": "专利本章无据",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "以钢管制成的整体框架是其实现的基础"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一根弯管，替掉了两条腿。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-stam-first-cantilever-ch21",
+   "title": "第一把悬臂椅的归属",
+   "description": "本章明确区分两件事：布劳耶创造第一把钢管椅，而第一把悬臂椅的设计者是荷兰建筑师斯坦；斯坦的初始版本“尴尬”，米斯则据其构想做出精美的镀铬版本。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "钢管椅与悬臂椅的“第一”分属两人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "虽然马塞尔·布劳耶可以创造出第一把钢管椅，但荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以“虽然…但…”的句式作区分",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "虽然马塞尔·布劳耶可以创造出第一把钢管椅"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马塞尔·布劳耶；马特·斯坦；米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "斯坦的初始迭代“却是尴尬的”，随后改良",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "斯坦的初始迭代却是尴尬的，随后他对最后的设计模板进行了改良"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "构想与成品可分属不同人：米斯的版本来自斯坦的启发",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "这个模板却是米斯·凡·德·罗在魏森霍夫国际展的策划会议上由斯坦那里得到的灵感"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章对“第一”的归属作了细致区分，未笼统归功于包豪斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "斯坦却是第一把悬臂椅的设计者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记两人的具体交涉与专利记录",
+     "state": "not_found",
+     "scope": "交涉记录本章无据",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "由斯坦那里得到的灵感"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“第一把钢管椅”和“第一把悬臂椅”不是同一件事。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-stam-cantilever-chair-ch21",
+   "title": "斯坦的悬臂椅",
+   "description": "以带有弯头的煤气管构成整体框架的悬臂椅；本章评为“具有优雅的潜力”，但初始迭代尴尬，随后经其本人改良。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "斯坦悬臂椅（本章未记型号）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "斯坦的设计以带有弯头的煤气管构成"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "悬臂椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "第一把悬臂椅的设计者"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马特·斯坦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢管（弯头煤气管）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "以带有弯头的煤气管构成"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "整体钢管框架，悬臂无后腿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "仅以钢管制成的座椅"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "以整根弯管形成自承重结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "以钢管制成的整体框架是其实现的基础"
+      }
+     ]
+    },
+    {
+     "key": "condition",
+     "value": "初始迭代尴尬，后经改良",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "斯坦的初始迭代却是尴尬的"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该椅型，含初始版与改良版",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "随后他对最后的设计模板进行了改良"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量与现藏",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0188",
+       "quote": "以带有弯头的煤气管构成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "第一把悬臂椅，做得并不好看——但它先到。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-cesca-chair-ch21",
+   "title": "西斯卡椅（Cesca chair）",
+   "description": "布劳耶 1928 年设计的悬臂椅，与斯坦、米斯的设计都不同：仅在结构部分使用钢管，靠背与椅面为黑色木材，藤条紧绷于框架上。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Cesca（西斯卡椅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "也就是“西斯卡椅”（the Cesca chair）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "悬臂椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "马塞尔·布劳耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1928",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "钢管（结构）；黑色木材（靠背与椅面）；藤条（张紧绷于框架）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "同时以黑色木材制成靠背及椅面，藤条则是紧绷于框架上的"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "钢管仅用于结构，木制座面与靠背，藤面张紧",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "仅在结构部分使用钢管制成"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "与斯坦、米斯的全钢管方案相区别",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "它与斯坦或米斯的设计都不相同"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该椅型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "“西斯卡椅”（the Cesca chair）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量与命名由来",
+     "state": "not_found",
+     "scope": "尺寸与命名本章无据",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "“西斯卡椅”（the Cesca chair）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "钢管只做骨架，坐的地方仍是木头和藤。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-breyer-no-style-room-ch21",
+   "title": "布劳耶的“无风格”居室",
+   "description": "布劳耶坚信一种“无风格”的现代居室形式，以此避免“用户任何先入为主的观念”；钢管椅与包豪斯金属工作室灯具一起，被展示于格罗皮乌斯在魏森霍夫展设计的两所住宅内。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "居室应无风格，以免限定使用者的观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "它们展示了布劳耶所坚信的“无风格”现代居室形式，以此避免“用户任何先入为主的观念”"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以钢管家具与标准化灯具构成室内",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "布劳耶早期设计的那把也与来自包豪斯金属工作室的灯具一起"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "马塞尔·布劳耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "布劳耶所坚信的“无风格”现代居室形式"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "魏森霍夫展中钢管椅被广泛展示于多个住宅空间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "在魏森霍夫国际展中，钢管椅被广泛地展示于多个住宅空间中"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "不携带历史风格的家具，才可由住户自行定义生活",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "以此避免“用户任何先入为主的观念”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "格罗皮乌斯在魏森霍夫展设计的两所住宅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "展示于沃尔特·格罗皮乌斯在展览中设计的 两所住宅内"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记“无风格”是否有成文表述",
+     "state": "not_found",
+     "scope": "成文表述本章无据",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "“无风格”现代居室形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“无风格”也是一种主张：把定义生活的权利留给住户。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "subject",
+   "id": "idea-mies-anti-cheap-wood-ch21",
+   "title": "米斯对廉价木家具的反感",
+   "description": "在魏森霍夫展的规划中，米斯全然没有隐藏他对廉价木质家具的反感，视之为贫穷的象征，曾说“他建造的是房屋而非锡罐”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "廉价木家具被米斯视为贫穷的标记",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "米斯全然没有隐藏他对于廉价木质家具的反感，在他看来这是贫穷的象征"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "“他建造的是房屋而非锡罐。”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "正如他曾经对一位同事说过，他建造的是房屋而非锡罐"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "米斯全然没有隐藏他对于廉价木质家具的反感"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "同场展览中，克莱默、施内克等人正推广廉价标准木家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0181",
+       "quote": "为工薪阶层设计的廉价标准化木条地板"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "住宅的品质不能以廉价为由降低",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "他建造的是房屋而非锡罐"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "这一立场与迈耶、新法兰克福的社会议程直接冲突",
+     "state": "inferred",
+     "basis": "与本章所述新法兰克福的廉价住宅目标对照推出",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "廉价木质家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该言论的场合与时间",
+     "state": "not_found",
+     "scope": "场合本章无据",
+     "evidence": [
+      {
+       "block": "S0189",
+       "quote": "他曾经对一位同事说过"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "“房屋而非锡罐”——一句话把廉价家具判成了敷衍。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-barcelona-chair-ch21",
+   "title": "巴塞罗那椅",
+   "description": "米斯 1929 年为巴塞罗那国际博览会德国馆设计，镀铬金属条框架、皮革包覆坐垫与靠背，配脚凳与十字金属支架的玻璃咖啡桌。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "巴塞罗那椅（本章未记型号）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "休闲椅（含脚凳）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "还附加了两张以镀铬金属条为框架，并以皮革包覆坐垫及靠背的椅子"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1929",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "1929年，当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "镀铬金属条；皮革（坐垫与靠背）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "以镀铬金属条为框架，并以皮革包覆坐垫及靠背"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "镀铬金属条框架＋皮革包覆垫；配脚凳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "它们还配有脚凳和有着十字金属支架的玻璃咖啡桌"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "为博览会德国馆的礼仪空间配套",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "设计德国馆时，还附加了两张"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指德国馆所用椅（含脚凳），非单件",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "还附加了两张"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸、产量与现藏",
+     "state": "not_found",
+     "scope": "尺寸与收藏本章无据",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "以镀铬金属条为框架"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "为一座国家馆配的椅子，后来成了现代家具的代名词。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-barcelona-table-ch21",
+   "title": "十字支架玻璃咖啡桌",
+   "description": "与巴塞罗那椅配套的玻璃咖啡桌，以十字金属支架承托玻璃台面；1929 年巴塞罗那国际博览会德国馆陈设之一。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "十字支架玻璃咖啡桌（本章未记型号）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着十字金属支架的玻璃咖啡桌"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "咖啡桌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着十字金属支架的玻璃咖啡桌"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1929",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "1929年，当他在巴塞罗那国际博览会上设计德国馆时"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃（台面）；金属（十字支架）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着十字金属支架的玻璃咖啡桌"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "十字金属支架承托玻璃台面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着十字金属支架的玻璃"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该桌型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着十字金属支架的玻璃咖啡桌"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记尺寸与产量",
+     "state": "not_found",
+     "scope": "尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着十字金属支架的玻璃咖啡桌"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "十字架托一块玻璃——结构本身就是装饰。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "furniture",
+   "role": "subject",
+   "id": "work-brno-chair-ch21",
+   "title": "布尔诺椅（Brno chair）",
+   "description": "米斯为捷克斯洛伐克布尔诺市图根德哈特住宅设计的椅子，重新使用悬臂概念；柔软皮革坐垫与靠背“悬浮”于半空，仅以一根镀铬金属扁条框架支撑。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Brno chair（布尔诺椅）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "布尔诺椅（the Brno chair）"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "悬臂椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "巧妙地悬浮在半空中，仅以一根镀铬金属扁条制成的框架为支撑"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "米斯·凡·德·罗",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "米斯重新使用悬臂的概念为捷克斯洛伐克布尔诺市的图根德哈特住宅（the Tugendhat house in Brno）设计椅子"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "图根德哈特住宅（布尔诺）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "为捷克斯洛伐克布尔诺市的图根德哈特住宅"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "镀铬金属扁条；皮革（坐垫与靠背）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "有着柔软皮革坐垫和靠背的布尔诺椅"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "单根镀铬扁条框架＋皮革垫，悬臂无后腿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "仅以一根镀铬金属扁条制成的框架为支撑"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "使座面显得悬浮",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "巧妙地悬浮在半空中"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "指该椅型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "布尔诺椅（the Brno chair）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记设计年份、尺寸与产量",
+     "state": "not_found",
+     "scope": "年份与尺寸本章无据",
+     "evidence": [
+      {
+       "block": "S0190",
+       "quote": "布尔诺椅（the Brno chair）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一根扁钢条，让皮革坐垫浮起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-tonet-ch21",
+   "title": "托尼特（Tonet）",
+   "description": "奥地利家具生产商；从布劳耶“标准家具”公司目录中选中其全部设计，最初推出 19 件产品；自 1932 年起继续生产米斯的部分设计，也生产勒·柯布西耶、吕尔萨等人的钢管椅。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "托尼特（Tonet）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "令奥地利托尼特（Tonet）公司这样的少数家具生产商发现了一个有关于新设计的潜在市场"
+      }
+     ]
+    },
+    {
+     "key": "ownership_form",
+     "value": "工业企业（家具制造）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "奥地利托尼特（Tonet）公司"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "奥地利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "奥地利托尼特（Tonet）公司"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1932 年起生产米斯的部分设计（本章未记创立年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "自1932年开始，托尼特继续生产米斯的部分设计"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "钢管家具；弯木座椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "托尼特生产的第一件钢管椅来自马塞尔·布劳耶"
+      },
+      {
+       "block": "S0193",
+       "quote": "例如使用弯木制作座椅"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "马塞尔·布劳耶；米斯·凡·德·罗；勒·柯布西耶；安德烈·吕尔萨（外部设计师）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "公司还采用了其他建筑师设计的钢管椅，如瑞士的勒·柯布西耶"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "产品被国内外众多家具公司模仿，后停止钢管家具生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "不过，托尼特后来停止了钢管家具的生产"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其创立年份与产量",
+     "state": "not_found",
+     "scope": "创立与产量本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "奥地利托尼特（Tonet）公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是第一家把钢管家具卖给大众市场的公司。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-steel-furniture-market-ch21",
+   "title": "钢管家具的市场化路径",
+   "description": "布劳耶曾把自己早期作品放在“标准家具”公司销售却未成功；托尼特从该目录中选中其全部设计，首推向市场 19 件产品，以标准化生产降低售价，使钢管家具进入大众市场。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "设计先行失败，转由专业厂商量产才成功",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "这位设计师曾将他早期的作品放在自己的“标准家具”公司中销售，却并未获得成功"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "厂商从目录中选品，而非由设计师自营",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "托尼特从“标准家具”的目录中选择了布劳耶所有的设计并于最初向市场推出其中19件不同的产品"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "托尼特；马塞尔·布劳耶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "托尼特生产的第一件钢管椅来自马塞尔·布劳耶"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "钢管家具较廉价木质产品略贵，需靠量产压价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "虽然钢管家具较克莱默、施内克等人的廉价木质产品而言略贵"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "标准化生产是价格下降的前提",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "托尼特公司使用标准化生产方式降低了其市场售价"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "钢管家具由此进入大众市场",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "托尼特是第一家向大众市场介绍钢管家具的商家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记具体售价与销量",
+     "state": "not_found",
+     "scope": "售价与销量本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "降低了其市场售价"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "设计师自己卖不动，厂商接手才卖开。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-tonet-standardization-ch21",
+   "title": "以标准化生产降低钢管家具售价",
+   "description": "钢管家具比克莱默、施内克等人的廉价木质产品略贵，但托尼特以标准化生产方式降低市场售价，使钢管椅从先锋样品转为可购商品。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "标准化生产可把钢管家具的价格压到市场可接受",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "托尼特公司使用标准化生产方式降低了其市场售价"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以量产摊薄单价",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "托尼特公司使用标准化生产方式"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "托尼特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "奥地利托尼特（Tonet）公司"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "同场竞争的还有更廉价的木质标准家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "虽然钢管家具较克莱默、施内克等人的廉价木质产品而言略贵"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "价格差通过工艺标准化而非材料替换来弥补",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "使用标准化生产方式降低了其市场售价"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "布劳耶的 19 件设计；米斯的两件魏森霍夫椅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "其中包括他的两件魏森霍夫椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记降价幅度",
+     "state": "not_found",
+     "scope": "幅度本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "降低了其市场售价"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "钢管不便宜，但量产让它便宜下来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-steel-chair-overflow-ch21",
+   "title": "钢管椅的泛滥与停产",
+   "description": "托尼特在 20 世纪 30 年代晚期委托并生产了数百个设计，在弯木等新材料上也有突破；后因产品被国内外众多公司模仿而停止钢管家具生产。钢管椅最终“如同木制家具一样常见”。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "过度普及使先锋产品失去稀缺性与利润",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "可能是因为它的产品被国内外众多的家具公司所模仿"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "被模仿导致停产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "不过，托尼特后来停止了钢管家具的生产"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "托尼特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "托尼特后来停止了钢管家具的生产"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "30 年代晚期委托并生产数百个设计，并尝试弯木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "在20世纪30年代晚期，公司委托并生产了数百个设计"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "普及＝可替代：形式一旦普遍，价格优势即消失",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "钢管椅成为如同木制家具一样常见的存在"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章判断：若非过于泛滥，本可创造更多经济价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "如果后来不是过于泛滥，它应当还能创造出更多的经济价值"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记停产的确切年份与财务数据",
+     "state": "not_found",
+     "scope": "停产年份本章无据",
+     "evidence": [
+      {
+       "block": "S0193",
+       "quote": "后来停止了钢管家具的生产"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "先锋变成日常，生意就做不下去了。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-lurcat-ch21",
+   "title": "安德烈·吕尔萨（André Lurçat）",
+   "description": "1894—1970，法国建筑师；其钢管椅设计也被托尼特采用生产。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Andre Lurçat",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "法国的安德烈·吕尔萨（Andre Lurçat, 1894—1970）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1894—1970",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "安德烈·吕尔萨（Andre Lurçat, 1894—1970）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "法国的安德烈·吕尔萨"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "钢管椅设计（由托尼特生产）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "公司还采用了其他建筑师设计的钢管椅"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其建筑作品与国籍细节（仅称“法国”）",
+     "state": "not_found",
+     "scope": "建筑作品本章无据",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "法国的安德烈·吕尔萨（Andre Lurçat, 1894—1970）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "名单上的第三国：荷兰、瑞士、法国。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-bewe-fictitious-ch21",
+   "title": "可能是虚构的“贝威”",
+   "description": "托尼特的产品目录中还列有一位法国建筑师“贝威”（Béwé），本章判断这很可能由托尼特虚拟出来；这是设计史上罕见的、由厂商编造作者的情形。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "厂商可能虚构了一个设计师署名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "以及很可能是由托尼特虚拟出来的法国建筑师贝威（Béwé）"
+      }
+     ]
+    },
+    {
+     "key": "original_formulation",
+     "value": "以国别与姓氏构成一个不存在的作者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "法国建筑师贝威（Béwé）"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "托尼特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "很可能是由托尼特虚拟出来的"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "托尼特广泛采用各国建筑师的钢管椅设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0191",
+       "quote": "公司还采用了其他建筑师设计的钢管椅"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "署名在此作为营销标签而非作者身份",
+     "state": "inferred",
+     "basis": "由“虚拟出来”与目录署名制度推出",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "很可能是由托尼特虚拟出来的法国建筑师"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "本章用“很可能”限定，未作定论",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "很可能是由托尼特虚拟出来的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记是否有人查证过此人",
+     "state": "not_found",
+     "scope": "查证情况本章无据",
+     "evidence": [
+      {
+       "block": "S0192",
+       "quote": "很可能是由托尼特虚拟出来的"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "一个可能不存在的人，被写进了产品目录。",
+   "questions": ""
+  }
+ ]
+}

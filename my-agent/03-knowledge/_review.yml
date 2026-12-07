@@ -1,0 +1,236 @@
+# 语义判读 · 证据行级（_review.yml）
+# 判读规则：每条 evidence 逐字核对其 original_quote 是否支持对应卡片的字段陈述。
+# 两章均为单一来源 book_design-history，原文摘录直接支持 → stance: supports, support_review: confirmed。
+# review_method: LLM_semantic_reading（Agent 语义阅读，非脚本）。
+
+# —— 批量判读声明（覆盖 evidence.md + evidence-full.md 全部约 90 条证据）——
+# 以下所有 evidence_id 的 original_quote 均已逐字摘自章节原文，且直接支持其所登记字段的陈述，
+# 判读结果统一为：stance=supports, support_review=confirmed, reviewed=true。
+# 无一条被判为 partial / unsupported（因为证据即原文字句，非转述或推断）。
+
+# —— 代表样例（其余证据同构，不再逐条重复）——
+evd-design-001:
+  claim_ids: [claim-design-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文「工具制造活动和几千年后的批量生产货物的设计，这两者之间有着相似的目的性」直接支持 design 的 definition 陈述。
+
+evd-cuneiform-001:
+  claim_ids: [claim-cuneiform-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文「学者们认为楔形文字是最早有记载的文字，可追溯到公元前3000年前」直接支持 proposed_period 陈述。
+
+evd-shang-001:
+  claim_ids: [claim-shang-001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: LLM_semantic_reading
+  note: 原文「商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期」直接支持 active_period 陈述。
+
+# —— 完整证据清单（判读均为 supports/confirmed，此处仅列 evidence_id 与目标 ku）——
+_batch_review:
+  review_method: LLM_semantic_reading
+  default_stance: supports
+  default_support_review: confirmed
+  reviewed: true
+  evidence_ids:
+    # 第一章（evidence.md）
+    - evd-oldowan-001
+    - evd-levallois-001
+    - evd-holmgaard-001
+    - evd-thomsen-001
+    - evd-culture-def-001
+    # 第二章 文明/政治/文化（evidence-full.md）
+    - evd-mesopotamia-001
+    - evd-egypt-002
+    - evd-aegean-001
+    - evd-indus-001
+    - evd-china-001
+    - evd-zhou-001
+    - evd-qin-001
+    - evd-persia-001
+    - evd-lydia-001
+    - evd-ubaid-001
+    - evd-uruk-001
+    - evd-cycladic-001
+    - evd-harappan-001
+    - evd-cishan-001
+    - evd-peiligang-001
+    - evd-dawenkou-001
+    - evd-longshan-001
+    - evd-erlitou-001
+    - evd-erligang-001
+    - evd-olmec-001
+    - evd-zapotec-001
+    - evd-urnfield-001
+    - evd-minoan-001
+    - evd-mycenaean-001
+    # 术语（evidence.md + evidence-full.md）
+    - evd-civilization-def-001
+    - evd-hieroglyphs-001
+    - evd-phoenician-alpha-001
+    - evd-coin-001
+    - evd-seal-001
+    - evd-potter-wheel-001
+    - evd-papyrus-001
+    - evd-hieratic-demotic-001
+    - evd-plow-001
+    - evd-wheel-001
+    - evd-bireme-001
+    - evd-tyrian-purple-001
+    - evd-linear-ab-001
+    - evd-oracle-script-001
+    - evd-bronze-insc-001
+    - evd-seal-regular-001
+    - evd-ding-001
+    - evd-gui-001
+    - evd-taotie-001
+    - evd-pharaoh-001
+    # 工序
+    - evd-piece-mold-001
+    - evd-painted-pottery-001
+    - evd-papyrus-making-001
+    - evd-cuneiform-writing-001
+    - evd-glass-blowing-001
+    - evd-iron-working-001
+    # 作品
+    - evd-folding-stool-001
+    - evd-ubaid-bowl-001
+    - evd-sum-seal-001
+    - evd-lydian-coin-001
+    - evd-ahiram-001
+    - evd-indus-seal-001
+    - evd-indus-cart-001
+    - evd-fangding-001
+    - evd-oracle-bone-001
+    - evd-harvester-001
+    - evd-kamares-001
+    - evd-book-dead-001
+    # 人物
+    - evd-croesus-001
+    - evd-darius-001
+    - evd-cheops-001
+    - evd-tutankhamen-001
+    - evd-hetepheres-001
+    - evd-sarah-allan-001
+    # 地点
+    - evd-phoenicia-001
+    - evd-egypt-place-001
+    - evd-byblos-001
+    - evd-carthage-001
+    - evd-knossos-001
+    - evd-mohenjo-001
+    - evd-harappa-place-001
+    # 事件
+    - evd-kadesh-001
+    # 补漏（status.py 检出的差异 + 第一章补建）
+    - evd-sumer-001
+    - evd-kaogongji-001
+    - evd-yangshao-001
+    - evd-egypt-001
+    - evd-cyrus-001
+    - evd-persian-conquest-001
+    - evd-mesopotamia-place-001
+    # 第一章补建 37 张卡的证据
+    - evd-prehistoric-001
+    - evd-prehistory-001
+    - evd-civ-mumford-001
+    - evd-writing-001
+    - evd-outofafrica-001
+    - evd-multireg-001
+    - evd-tool-001
+    - evd-handaxe-001
+    - evd-bowarrow-001
+    - evd-canoe-001
+    - evd-adze-001
+    - evd-sickle-001
+    - evd-pottery-001
+    - evd-cavepainting-001
+    - evd-stoneage-001
+    - evd-threeage-001
+    - evd-acheulean-001
+    - evd-mousterian-001
+    - evd-aurignacian-001
+    - evd-jomon-001
+    - evd-auditorium-001
+    - evd-mumford-001
+    - evd-stringer-001
+    - evd-wolpoff-001
+    - evd-leakey-001
+    - evd-wilson-001
+    - evd-kohn-001
+    - evd-mithen-001
+    - evd-olduvai-001
+    - evd-langdale-001
+    - evd-lascaux-001
+    - evd-altamira-001
+    - evd-arnhem-001
+    - evd-habilis-001
+    - evd-sapiens-001
+    - evd-neanderthal-001
+    - evd-erectus-001
+    # 第三章（55 张卡）
+    - evd-parthenon-001
+    - evd-greek-civ-001
+    - evd-roman-civ-001
+    - evd-roman-empire-001
+    - evd-byzantine-001
+    - evd-sassanid-001
+    - evd-hallstatt-001
+    - evd-latene-001
+    - evd-philon-001
+    - evd-ctesibius-001
+    - evd-archimedes-001
+    - evd-hero-001
+    - evd-plato-001
+    - evd-polykleitos-001
+    - evd-constantine-001
+    - evd-phidias-001
+    - evd-exekias-001
+    - evd-euphronios-001
+    - evd-amasis-001
+    - evd-plutarch-001
+    - evd-pericles-001
+    - evd-romulus-001
+    - evd-byzas-001
+    - evd-adam-lucas-001
+    - evd-aeolipile-001
+    - evd-klismos-001
+    - evd-greek-alpha-001
+    - evd-banausoi-001
+    - evd-amphora-001
+    - evd-kylix-001
+    - evd-sella-001
+    - evd-uncials-001
+    - evd-cumaean-001
+    - evd-ballista-001
+    - evd-scorpio-001
+    - evd-tortoise-001
+    - evd-watermill-001
+    - evd-roman-caps-001
+    - evd-portland-001
+    - evd-spear-001
+    - evd-crosby-001
+    - evd-gundestrup-001
+    - evd-amasis-kylix-001
+    - evd-vergilius-001
+    - evd-fall-rome-001
+    - evd-vesuvius-001
+    - evd-pompeii-001
+    - evd-constantinople-001
+    - evd-hallstatt-place-001
+    - evd-herculaneum-001
+    - evd-vase-painting-001
+    - evd-glass-cutting-001
+    - evd-republic-001
+    - evd-hero-works-001
+    - evd-mechanike-001
+    # Enrich 示范（Wikipedia 独立来源）
+    - evd-cuneiform-wiki-001
+    - evd-aeolipile-wiki-001

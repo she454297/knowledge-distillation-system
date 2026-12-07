@@ -1,0 +1,244 @@
+{
+ "doc_id": "2026-design-history-ch29-latin-america-a",
+ "batch": "batch-02",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-cuba-republic-platt-ch29",
+   "title": "古巴共和国与普拉特修正案",
+   "description": "1898年《巴黎条约》承认古巴自主，但美国占领至1902年；普拉特修正案允许美国随时军事干预。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "西班牙和美国于1898年12月签署的《巴黎条约》（The Treaty of Paris），承认了古巴的自主地位，但随后古巴被美国占领，直到1902年，古巴人同意将普拉特修正案（The Platt Amendment）附加到其宪法，美国才离开。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "西班牙和美国于1898年12月签署的《巴黎条约》（The Treaty of Paris），承认了古巴的自主地位，但随后古巴被美国占领，直到1902年，古巴人同意将普拉特修正案（The Platt Amendment）附加到其宪法，美国才离开。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "在古巴独立之前，美国早已深入干预了古巴",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "在古巴独立之前，美国早已深入干预了古巴"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "作为殖民政权，西班牙对培育古巴的工业创新兴趣不大，它宁可直接取代古巴的传统农业和矿业公司。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "作为殖民政权，西班牙对培育古巴的工业创新兴趣不大，它宁可直接取代古巴的传统农业和矿业公司。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "西班牙和美国于1898年12月签署的《巴黎条约》（The Treaty of Paris），承认了古巴的自主地位，但随后古巴被美国占领，直到1902年，古巴人同意将普拉特修正案（The Platt Amendment）附加到其宪法，美国才离开。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "美国干预塑造了古巴的政治与市场环境。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cuba-us-market-saturation-ch29",
+   "title": "古巴市场的美国商品饱和",
+   "description": "数百家美国公司在古巴开设销售点，从锯木设备到家电一应俱全；福特车因价格低廉普及。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "因此，住在古巴的人们能买到最新样式的美国家具、家用电器和新型机械设备。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "因此，住在古巴的人们能买到最新样式的美国家具、家用电器和新型机械设备。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "差不多有数百家美国公司在古巴开设销售点，销售从锯木厂设备、现代浴室和厕所的固定装置到燃气灶具和苏打水机的一切商品。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "差不多有数百家美国公司在古巴开设销售点，销售从锯木厂设备、现代浴室和厕所的固定装置到燃气灶具和苏打水机的一切商品。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "早在 1900 年左右，美国汽车在古巴就很受欢迎了，一些早期汽车制造商在古巴也拥有经销商。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "早在 1900 年左右，美国汽车在古巴就很受欢迎了，一些早期汽车制造商在古巴也拥有经销商。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "因此，住在古巴的人们能买到最新样式的美国家具、家用电器和新型机械设备。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "美国商品主导古巴消费市场。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cuba-tourism-tropical-paradise-ch29",
+   "title": "古巴旅游业与热带天堂形象",
+   "description": "20世纪20年代中期旅游取代糖与烟草成为主要收入来源，旅游经营者塑造热带天堂形象。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "旅游业1915年左右起步时还较慢，但到了20世纪20年代中期，它开始取代糖和烟草成为古巴国民收入的主要来源。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "旅游业1915年左右起步时还较慢，但到了20世纪20年代中期，它开始取代糖和烟草成为古巴国民收入的主要来源。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "推销给游客的热带天堂形象，与岛上的现实生活是格格不入的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "推销给游客的热带天堂形象，与岛上的现实生活是格格不入的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "旅游业1915年左右起步时还较慢，但到了20世纪20年代中期，它开始取代糖和烟草成为古巴国民收入的主要来源。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "旅游形象与岛上社会现实形成反差。",
+   "questions": "",
+   "batch": "batch-02"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-cuba-political-unrest-ch29",
+   "title": "古巴政治动荡与商业艺术抗议",
+   "description": "马查多非法连任引发少数民族集团等抵抗；巴蒂斯塔在美国支持下实际控制古巴至1944年。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1925年，格拉多·马查多（Gerardo Machado）当选总统。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "1925年，格拉多·马查多（Gerardo Machado）当选总统。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1923年，在阿尔弗雷多·萨亚斯（Alfredo Zayas）主政期间，一群学生便曾对政府的不诚实作为进行过抗议，并促成了一个全新的政治组织“古巴行动方阵”（Falange de Acción Cubana）的形成。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "1923年，在阿尔弗雷多·萨亚斯（Alfredo Zayas）主政期间，一群学生便曾对政府的不诚实作为进行过抗议，并促成了一个全新的政治组织“古巴行动方阵”（Falange de Acción Cubana）的形成。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0030",
+       "quote": "1925年，格拉多·马查多（Gerardo Machado）当选总统。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "政治抗争推动了杂志与漫画作为反对声音。",
+   "questions": "",
+   "batch": "batch-02"
+  }
+ ]
+}

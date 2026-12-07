@@ -1,0 +1,332 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-jean-marie-gauvreau-ch31",
+   "title": "让·马利·高夫雷",
+   "description": "魁北克室内设计师，1929年《未来室内》批判装饰艺术现状；首位在巴黎布勒学校学习的加拿大人，1930年创办家具学院。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "经过进一步的研究和工作经验的积累，高夫雷于1926年前往巴黎。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0023",
+       "quote": "经过进一步的研究和工作经验的积累，高夫雷于1926年前往巴黎。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "从法国回来后，高夫雷出版了《未来室内》一书，并将此书作为随后几年在魁北克推广装饰艺术和手工艺品各类活动的宣言。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "从法国回来后，高夫雷出版了《未来室内》一书，并将此书作为随后几年在魁北克推广装饰艺术和手工艺品各类活动的宣言。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0022",
+       "quote": "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "反对美国家具批量化，推崇本地木材原创手工艺。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-gauvreau-french-art-deco-ch31",
+   "title": "法国装饰艺术对魁北克的启发",
+   "description": "高夫雷认为法国装饰艺术可激发魁北克设计师做高质量产品，反对美国批量生产，推崇本地材料的原创手工制作。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "高夫雷认为，法国装饰艺术运动可以激发魁北克的设计师去设计高质量的装饰艺术产品，尤其是家具这一块。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "高夫雷认为，法国装饰艺术运动可以激发魁北克的设计师去设计高质量的装饰艺术产品，尤其是家具这一块。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0024",
+       "quote": "高夫雷认为，法国装饰艺术运动可以激发魁北克的设计师去设计高质量的装饰艺术产品，尤其是家具这一块。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "强调魁北克丰富木材原料。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "inst-ecole-du-meuble-ch31",
+   "title": "家具学院（École du Meuble）",
+   "description": "1930年高夫雷与基歇尔·大卫创办，初为技术学校一个系仅三名学生；宗旨含为国内产品创市场、为工匠提供工作、复兴传统手工艺。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "到 1935 年，家具学院已经逐渐独立，而 1937 年的省级法律则正式确认了这一点。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "到 1935 年，家具学院已经逐渐独立，而 1937 年的省级法律则正式确认了这一点。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0025",
+       "quote": "同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "1935年开室内装潢与应用艺术课，为加拿大唯一。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-meuble-school-masters-ch31",
+   "title": "家具学院的教师与现代风格",
+   "description": "帕利苏1936至45年主持应用艺术课，风格较简化的柯布西耶与马特·史蒂文生；圣雅克用布勒学校工作规程，苏西教木雕。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "1936 年至 1945 年间，由蒙特利尔建筑师马塞尔·帕利苏（Marcel Parizeau）主持该课程，和高夫雷一样，他也有在巴黎学习的经历。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "1936 年至 1945 年间，由蒙特利尔建筑师马塞尔·帕利苏（Marcel Parizeau）主持该课程，和高夫雷一样，他也有在巴黎学习的经历。"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0027",
+       "quote": "二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0026",
+       "quote": "1936 年至 1945 年间，由蒙特利尔建筑师马塞尔·帕利苏（Marcel Parizeau）主持该课程，和高夫雷一样，他也有在巴黎学习的经历。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "博尔多斯1935至37年在此教绘画。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-gauvreau-tradition-ch31",
+   "title": "高夫雷的实木传统与反工业化",
+   "description": "高夫雷重视实木结构，不喜欢标准化制造与工业材料，拒绝包豪斯教学法和美国流线型审美，家具带镶嵌图案与金属部件。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "高夫雷高度重视实木结构的传统技艺。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "高夫雷高度重视实木结构的传统技艺。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0028",
+       "quote": "高夫雷高度重视实木结构的传统技艺。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "作品基于法国样板而不刻板。",
+   "questions": "",
+   "batch": "batch-03"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-paul-beau-ch31",
+   "title": "保罗·博",
+   "description": "魁北克铁匠，反对依赖机器推崇手工，擅长结合黄铜红铜等色彩对比鲜明的金属，承接建筑委员会事务。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "其中最突出的是一位名为保罗·博（Paul Beau, 1871—1949）的铁匠。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最突出的是一位名为保罗·博（Paul Beau, 1871—1949）的铁匠。"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "本章未记执业身份",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最突出的是一位名为保罗·博（Paul Beau, 1871—1949）的铁匠。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记具体作品",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最突出的是一位名为保罗·博（Paul Beau, 1871—1949）的铁匠。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0029",
+       "quote": "其中最突出的是一位名为保罗·博（Paul Beau, 1871—1949）的铁匠。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "作品含希腊几何图案与树叶装饰。",
+   "questions": "",
+   "batch": "batch-03"
+  }
+ ]
+}

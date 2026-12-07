@@ -1,0 +1,1093 @@
+{
+ "doc_id": "2026-design-history-ch27-dictatorships",
+ "batch": "batch-05",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-gruppo-7-ch27",
+   "title": "七人组（Gruppo 7）与意大利理性主义",
+   "description": "一群毕业于米兰理工的青年设计师组成的团体，1926 年末发表文章宣称自己是新精神代言人，既反对「20世纪艺术运动」，也反对未来主义。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "七人组（Gruppo 7）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "展览上展出了“七人组”（Gruppo 7）设计的现代主义建筑的草图"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1926年末发表宣言",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "1926年年末，他们出版了一些文章，宣称自己是一种新精神的代言人"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "卢吉·菲吉尼；基诺·波里尼；居赛普·特拉尼；阿戴尔博托·里贝拉；乔托·弗列特；塞巴斯蒂亚·拉科；卡洛·恩里科·拉瓦",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "七人组的成员包括卢吉·菲吉尼（Luigi Figini, 1904—1943）、基诺·波里尼（Gino Pollini, 1903—1991）、居赛皮·特拉尼（Giuseppe Terragni, 1904—1943）、阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）、乔托·弗列特（Guido Frette, 1901—1984）、塞巴斯蒂亚·拉科（Sebastiano Larco，生卒不详）和卡洛·恩里科·拉瓦（Carlo Enrico Rava, 1903—1986）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "支持欧洲现代主义运动中严格设计的建筑；最推崇勒·柯布西耶、风格派以及俄国先锋派运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他们逐渐被称为“理性主义者”，因为他们支持欧洲现代主义运动中严格设计的建筑"
+      },
+      {
+       "block": "S0075",
+       "quote": "他们最推崇的外国建筑师和设计运动是勒·柯布西耶、风格派以及俄国的先锋派运动"
+      }
+     ]
+    },
+    {
+     "key": "succession",
+     "value": "1927年第三届蒙扎双年展展出其现代主义建筑草图；电气化住宅「电屋」；1936年第六届三年展理性主义胜利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "1927年的第三届蒙扎双年展是一场“20世纪艺术运动”设计师的胜利，但它还因为别的因素意义深远。展览上展出了“七人组”（Gruppo 7）设计的现代主义建筑的草图"
+      },
+      {
+       "block": "S0079",
+       "quote": "在那次三年展上，“七人组”凭借他们设计的电气化住宅——“电屋”，做了一场令人印象深刻的展示"
+      },
+      {
+       "block": "S0094",
+       "quote": "1936年第6届三年展由朱赛佩·帕加诺(Giuseppe Pagano)和厄多纳多·佩西科(Edoardo Persico）负责组织，专注于理性主义建筑和设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其正式解散年份",
+     "state": "not_found",
+     "scope": "解散年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "七人组的成员包括"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利现代主义建筑与设计的核心团体。",
+   "questions": "解散年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-casa-elettrica-ch27",
+   "title": "「电屋」（Casa Elettrica）",
+   "description": "1930 年蒙扎三年展上七人组设计的电气化住宅，由爱迪生公司资助，装满电器，向公众展示现代化生活。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "电屋",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "“七人组”凭借他们设计的电气化住宅——“电屋”，做了一场令人印象深刻的展示"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "residence",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这座别墅由爱迪生公司资助建造，向公众展示现代化生活"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "蒙扎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1930年的三年展还保留在蒙扎"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1930年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "1930年的三年展还保留在蒙扎，1933年才永久搬迁到米兰"
+      },
+      {
+       "block": "S0083",
+       "quote": "图27.08：卢吉·菲吉尼，基诺·波里尼等，“供电的卡萨”别墅，1930年。"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卢吉·菲吉尼；基诺·波里尼；皮耶罗·勃通尼（厨房）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "菲吉尼和波里尼接受了这个委托，并邀请了"
+      },
+      {
+       "block": "S0080",
+       "quote": "两层的起居室以及皮耶罗·勃通尼（Piero Bottoni）设计的厨房"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "爱迪生公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这座别墅由爱迪生公司资助建造"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "由包括一部分玻璃立面和一个平屋顶的直线型表面构成；屋顶阳台强化现代性",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "这座小别墅由包括一部分玻璃立面和一个平屋顶的直线型表面构成"
+      },
+      {
+       "block": "S0080",
+       "quote": "别墅的屋顶阳台强化了它的现代性"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "两层的起居室与厨房基于泰勒提高效率的方法，加入法兰克福厨房特点",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0080",
+       "quote": "两层的起居室以及皮耶罗·勃通尼（Piero Bottoni）设计的厨房，都基于弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的提高效率的方法"
+      },
+      {
+       "block": "S0080",
+       "quote": "它也加入了法国的法兰克福厨房的特点，代表了整个欧洲对现代化生活的追求"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其现存状况与确切地址",
+     "state": "not_found",
+     "scope": "现存状况与地址未见于本章",
+     "evidence": [
+      {
+       "block": "S0079",
+       "quote": "这座别墅由爱迪生公司资助建造"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是意大利理性主义「原型设计」阶段的地标。",
+   "questions": "现存状况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "subject",
+   "id": "building-casa-fascista-ch27",
+   "title": "科莫「法西斯公寓」",
+   "description": "特拉尼 1932 年在科莫 designing、1936 年完工的建筑，基于几何比例在网格化立面上使用正负空间。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "法西斯公寓",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "其中也有一个重要的项目“法西斯公寓”"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "residence",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "于1936年完工"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "科莫小城",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "朱赛普·特拉尼1932年在科莫小城设计的"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "朱赛普·特拉尼；马里奥·拉迪斯（会议室壁画）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "是由七人组中的朱赛普·特拉尼1932年在科莫小城设计的"
+      },
+      {
+       "block": "S0085",
+       "quote": "它是由一名科莫艺术家马里奥·拉迪斯（Mario Radice, 1898—1987）绘制的"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "特拉尼的哥哥，科莫市长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "特拉尼接受了他的哥哥，科莫市长市长的委托"
+      }
+     ]
+    },
+    {
+     "key": "structure_system",
+     "value": "基于几何比例在网格化的立面上使用正负空间的先进的建筑结构",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "提出了一种基于几何比例在网格化的立面上使用正负空间的先进的建 筑结构"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "主会议室有特拉尼设计的弯管椅与马里奥·拉迪斯绘制的几何壁画，壁画上有程式化的墨索里尼肖像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "尤其是主会议室的设计，特拉尼为它设计了弯管椅"
+      },
+      {
+       "block": "S0085",
+       "quote": "作为整个抽象构成中唯一的图像元素，拉迪斯放上了一幅程式化的墨索里尼的肖像（图27.09）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与现存状况",
+     "state": "not_found",
+     "scope": "尺寸与现存状况未见于本章",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "于1936年完工"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是理性主义建筑师极少获得的法西斯官方委托之一。",
+   "questions": "现存状况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-mario-radice-ch27",
+   "title": "马里奥·拉迪斯（Mario Radice）",
+   "description": "科莫艺术家，为特拉尼法西斯公寓主会议室绘制几何壁画，深受雷杰、凡·杜斯堡和蒙德里安影响。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Mario Radice",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "马里奥·拉迪斯（Mario Radice, 1898—1987）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1898—1987",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "马里奥·拉迪斯（Mario Radice, 1898—1987）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；壁画设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "一名科莫艺术家马里奥·拉迪斯"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "科莫法西斯公寓主会议室几何壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "房间的一面墙上是一幅主要为几何图案的壁画。它是由一名科莫艺术家马里奥·拉迪斯（Mario Radice, 1898—1987）绘制的"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "深受雷杰、凡·杜斯堡和蒙德里安影响；在抽象构成中放入程式化的墨索里尼肖像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "他深受雷杰（Léger）、凡·杜斯堡（van Doesburg）和蒙德里安的影响"
+      },
+      {
+       "block": "S0085",
+       "quote": "作为整个抽象构成中唯一的图像元素，拉迪斯放上了一幅程式化的墨索里尼的肖像（图27.09）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其完整作品清单",
+     "state": "not_found",
+     "scope": "作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0085",
+       "quote": "马里奥·拉迪斯（Mario Radice, 1898—1987）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他体现抽象艺术在法西斯官方建筑中的有限容身之处。",
+   "questions": "作品清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "critic",
+   "role": "subject",
+   "id": "person-edoardo-persico-ch27",
+   "title": "厄多纳多·佩西科（Edoardo Persico）",
+   "description": "现代主义批评家、编辑、设计师与展览组织者，1934 年意大利航空展金质奖章大厅与派克笔商店设计者， Casabella 编辑。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edoardo Persico",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "批评家厄多纳多·佩西科（Edoardo Persico, 1900—1936）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1900—1936",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "厄多纳多·佩西科（Edoardo Persico, 1900—1936）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "现代主义批评家；编辑；展览设计师；平面设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "现代主义批评家厄多纳多·佩西科"
+      },
+      {
+       "block": "S0101",
+       "quote": "他作为一名作家、编辑、设计师和组织者"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "ISIA；Casabella；米兰「百万画廊」",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0062",
+       "quote": "批评家厄多纳多·佩西科（Edoardo Persico, 1900—1936）以及建筑师朱赛佩·帕加诺（Giuseppe Pagano, 1896—1945）试图使课程现代化"
+      },
+      {
+       "block": "S0189",
+       "quote": "1930年厄多纳多·佩西科与Casabella建立联系后"
+      },
+      {
+       "block": "S0090",
+       "quote": "他们在厄多纳多·佩西科担任总监的米兰“百万画廊”展出了他们设计的家具"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1934年意大利航空展金质奖章大厅（与尼佐里合作）；派克笔商店；1936年第6届三年展；Casabella 版面改革",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "1934年“意大利航空展”中的“金质奖章大厅”"
+      },
+      {
+       "block": "S0086",
+       "quote": "它由现代主义批评家厄多纳多·佩西科（Edoardo Persico）和画家及海报艺术家，后担任奥利维蒂公司首席设计师的马赛罗·尼佐里（Marcello Nizzoli, 1887—1969）共同设计"
+      },
+      {
+       "block": "S0087",
+       "quote": "佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计"
+      },
+      {
+       "block": "S0094",
+       "quote": "1936年第6届三年展由朱赛佩·帕加诺(Giuseppe Pagano)和厄多纳多·佩西科(Edoardo Persico）负责组织"
+      },
+      {
+       "block": "S0189",
+       "quote": "1930年厄多纳多·佩西科与Casabella建立联系后，他推动了杂志视觉上的转变"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "是反法西斯主义者，可能将理性主义结构和基于信息的平面设计看作破坏情感式宣传的方式；相信理性主义设计在法西斯统治下可以存在并传播",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "佩西科是一个反法西斯主义者，他可能将这个项目中的理性主义结构和基于信息的平面设计看作一种破坏早期“法西斯革命展”上情感式宣传的方式"
+      },
+      {
+       "block": "S0101",
+       "quote": "他相信理性主义设计在法西斯统治下可以存在并得到传播的信念"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章记其于展览开幕时去世，未记具体著述清单",
+     "state": "not_found",
+     "scope": "著述清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0101",
+       "quote": "遗憾的是，佩西科在展览开幕时去世了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他是意大利理性主义在现代平面与展览设计上的理论旗手。",
+   "questions": "著述清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "subject",
+   "id": "work-gold-medal-hall-ch27",
+   "title": "1934 年意大利航空展「金质奖章大厅」",
+   "description": "佩西科与尼佐里设计的展区，采用网格直线型框架，悬挂照片板与文字，讲述 26 名意大利飞行员的一战英勇故事。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "金质奖章大厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "1934年“意大利航空展”中的“金质奖章大厅”"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "exhibition_display",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "两位设计师创作的展区采用了网格直线型框架"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "厄多纳多·佩西科；马赛罗·尼佐里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "它由现代主义批评家厄多纳多·佩西科（Edoardo Persico）和画家及海报艺术家，后担任奥利维蒂公司首席设计师的马赛罗·尼佐里（Marcello Nizzoli, 1887—1969）共同设计"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1934年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "1934年“意大利航空展”中的“金质奖章大厅”"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "网格直线型框架；照片板和文字",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "两位设计师创作的展区采用了网格直线型框架，他们在上面悬挂照片板和文字"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "描述26名意大利飞行员在第一次世界大战中英勇战斗并因其英雄主义获得奖章的故事",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "描述了26名意大利飞行员在第一次世界大战中英勇战斗，并因其英雄主义获得奖章的故事"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "为1934年意大利航空展设计的临时展区",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "1934年“意大利航空展”中的“金质奖章大厅”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与巡展情况",
+     "state": "not_found",
+     "scope": "尺寸与巡展未见于本章",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "两位设计师创作的展区"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是理性主义展示手法进入法西斯主题展览的代表。",
+   "questions": "尺寸与巡展需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "shop",
+   "role": "subject",
+   "id": "building-parker-store-ch27",
+   "title": "米兰「派克笔」商店",
+   "description": "佩西科与尼佐里设计的商业空间，以玻璃为主要材料，配巨大无衬线字母与金属条陈列盒，代表适度的现代主义。",
+   "fields": [
+    {
+     "key": "original_name",
+     "value": "派克笔商店",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计"
+      }
+     ]
+    },
+    {
+     "key": "building_type",
+     "value": "shop",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "“派克笔”公司的室内设计"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "米兰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "厄多纳多·佩西科；马赛罗·尼佐里",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃；窄黑色金属条",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "“派克笔”公司的室内设计选择的主要材料是玻璃"
+      },
+      {
+       "block": "S0087",
+       "quote": "它们垂直挂在里面，优雅地框在窄黑色金属条中"
+      }
+     ]
+    },
+    {
+     "key": "spatial_program",
+     "value": "玻璃充当巨大无衬线字母的背景，在橱窗上拼出公司名字；玻璃组成透明方形盒子陈列钢笔和小商品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0087",
+       "quote": "玻璃充当了巨大无衬线字母的背景，设计师用这些字母在商店橱窗上拼出了公司的名字"
+      },
+      {
+       "block": "S0087",
+       "quote": "玻璃还组成了透明的方形盒子，陈列着钢笔和其他小商品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其现存状况与确切地址",
+     "state": "not_found",
+     "scope": "现存状况与地址未见于本章",
+     "evidence": [
+      {
+       "block": "S0086",
+       "quote": "他和尼佐里为米兰的商业街设计了相似的金属管构成的网格，它作为展示照片的空间被临时安装在那里"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它被视为脱离国家命令之外设计可能性的象征。",
+   "questions": "现存状况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-luigi-figini-ch27",
+   "title": "卢吉·菲吉尼（Luigi Figini）与基诺·波里尼（Gino Pollini）",
+   "description": "七人组成员、理性主义建筑师与设计师；设计电屋、无线留声机原型与迷你书桌，未接受法西斯党委托。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Luigi Figini / Gino Pollini",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "卢吉·菲吉尼（Luigi Figini, 1904—1943）、基诺·波里尼（Gino Pollini, 1903—1991）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "菲吉尼 1904—1943；波里尼 1903—1991",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "卢吉·菲吉尼（Luigi Figini, 1904—1943）、基诺·波里尼（Gino Pollini, 1903—1991）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "理性主义建筑师；家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "他们逐渐被称为“理性主义者”"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1930年电屋；1932年米兰百万画廊家具展；无线留声机原型；第6届三年展迷你书桌",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0083",
+       "quote": "图27.08：卢吉·菲吉尼，基诺·波里尼等，“供电的卡萨”别墅，1930年。"
+      },
+      {
+       "block": "S0079",
+       "quote": "菲吉尼和波里尼接受了这个委托，并邀请了"
+      },
+      {
+       "block": "S0090",
+       "quote": "1932年，他们在厄多纳多·佩西科担任总监的米兰“百万画廊”展出了他们设计的家具"
+      },
+      {
+       "block": "S0090",
+       "quote": "他们赢得了国家留声机公司资助的无线留声机设计比赛"
+      },
+      {
+       "block": "S0090",
+       "quote": "他们在第6届三年展中，凭借一张迷你书桌赢得了另一场家具设计比 赛"
+      }
+     ]
+    },
+    {
+     "key": "attribution_note",
+     "value": "提出家具不得不服从建筑的风格，从属于建筑物同样的规则和评价的感觉；没有接受法西斯党的委托",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "菲吉尼和波里尼提出，家具不得不服从建筑的风格，从属于建筑物同样的规则和评价的感觉"
+      },
+      {
+       "block": "S0090",
+       "quote": "和特拉尼不同，菲吉尼和波里尼并没有接受法西斯党的委托"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未分别列出两人完整作品清单",
+     "state": "not_found",
+     "scope": "完整作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0075",
+       "quote": "七人组的成员包括"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他们是理性主义从建筑延伸到家具与产品设计的代表。",
+   "questions": "完整作品清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "id": "work-radio-gramophone-prototype-ch27",
+   "title": "菲吉尼与波里尼无线留声机原型",
+   "description": "国家留声机公司设计比赛获奖原型：带四个金属腿的朴素方盒子，将电器作为一件现代家具，挑战传统留声机装饰外壳。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "无线留声机原型",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他们赢得了国家留声机公司资助的无线留声机设计比赛"
+      }
+     ]
+    },
+    {
+     "key": "object_type",
+     "value": "product",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "将这件电器作为一件现代家具"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卢吉·菲吉尼；基诺·波里尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他们制作的原型是一个带四个金属腿的朴素的方盒子"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "金属腿；方盒子外壳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他们制作的原型是一个带四个金属腿的朴素的方盒子"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "将这件电器作为一件现代家具，挑战了传统留声机精致的外壳上充满装饰元素的传统样式",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "将这件电器作为一件现代家具，挑战了传统留声机精致的外壳上充满装饰元素的传统样式"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "为国家留声机公司设计比赛的获奖原型，本章未记量产",
+     "state": "not_found",
+     "scope": "量产情况未见于本章",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他们赢得了国家留声机公司资助的无线留声机设计比赛"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其尺寸与存世情况",
+     "state": "not_found",
+     "scope": "尺寸与存世情况未见于本章",
+     "evidence": [
+      {
+       "block": "S0090",
+       "quote": "他们制作的原型是一个带四个金属腿的朴素的方盒子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是理性主义「电器即现代家具」理念的物证。",
+   "questions": "量产情况需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "source_document",
+   "id": "publication-la-casa-bella-ch27",
+   "title": "La Casa Bella / Casa Bella",
+   "description": "马瑞高尼 1928 年创办的家居室内与装饰工业艺术杂志，1936 年更名后在帕加诺与佩西科主持下成为意大利现代主义宣传媒介。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "La Casa Bella",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "马瑞高尼创办La Casa Bella杂志"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "这本杂志关注家居室内设计以及装饰和工业艺术"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1928年创刊；7年后更名Casa Bella",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "1928年，《多姆斯》杂志创刊的同年，马瑞高尼创办La Casa Bella杂志"
+      },
+      {
+       "block": "S0077",
+       "quote": "7年后，这本杂志更名为Casa Bella"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "吉都·马瑞高尼；朱赛佩·帕加诺；厄多纳多·佩西科",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "马瑞高尼创办La Casa Bella杂志"
+      },
+      {
+       "block": "S0077",
+       "quote": "在帕加诺和批评家厄多纳多·佩西科的主持下，它充当意大利现代主义有力的宣传媒介"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "比《多姆斯》采取更折衷主义的编辑政策；后来呼吁「与现代性签订契约」，成为意大利现代主义有力的宣传媒介",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "La Casa Bella比《多姆斯》采取更折衷主义的编辑政策"
+      },
+      {
+       "block": "S0077",
+       "quote": "包括阿尔伯特·塞托里斯（Alberto Sartoris, 1901—1998）和朱赛佩·帕加诺在内的一群建筑师开始呼吁“与现代性签订契约”"
+      },
+      {
+       "block": "S0077",
+       "quote": "它充当意大利现代主义有力的宣传媒介"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其停刊年份",
+     "state": "not_found",
+     "scope": "停刊年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0077",
+       "quote": "这本杂志更名为Casa Bella"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它记录了意大利设计媒体从折衷主义转向现代主义的过程。",
+   "questions": "停刊年份需另查。"
+  }
+ ]
+}

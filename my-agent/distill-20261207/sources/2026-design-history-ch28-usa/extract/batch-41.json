@@ -1,0 +1,826 @@
+{
+ "doc_id": "2026-design-history-ch28-usa",
+ "batch": "batch-41",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-society-of-illustrators-ch28",
+   "title": "插画协会",
+   "description": "1901年成立的宣传插画行业组织，一战期间与政府合作设计宣传海报，1920年公司化并接纳女性为全职会员。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "插画协会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "宣传插画的插画协会成立于1901年"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1901年成立，1920年被公司化",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "宣传插画的插画协会成立于1901年"
+      },
+      {
+       "block": "S0380",
+       "quote": "1920年，协会被公司化，开始接纳女性作为全职会员"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "本章未记创始会员名单",
+     "state": "not_found",
+     "scope": "创始会员名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "很快吸引了这个领域的领袖人物"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记协会的完整活动记录",
+     "state": "not_found",
+     "scope": "完整活动记录未见于本章",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "除了组织社会活动和画廊展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把广告插画师组织化并连接到政府宣传。",
+   "questions": "会员名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-art-directors-club-ch28",
+   "title": "美术总监俱乐部",
+   "description": "1920年成立，由一小群美术总监发起，得到恩斯特·艾莫·卡尔金斯支持，通过年展把美术总监呈现为客户与创意人员之间的中间人。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "美术总监俱乐部",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "一小群美术总监成为了“美术总监俱乐部”的发起人"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1920年成立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "1920年，协会被公司化，开始接纳女性作为全职会员。同一年， 一小群美术总监成为了“美术总监俱乐部”的发起人"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "一小群美术总监；成立得到恩斯特·艾莫·卡尔金斯大力支持",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "一小群美术总监成为了“美术总监俱乐部”的发起人"
+      },
+      {
+       "block": "S0380",
+       "quote": "这个协会的成立得到了恩斯特·艾莫·卡尔金斯的大力支持"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记发起人完整名单",
+     "state": "not_found",
+     "scope": "完整名单未见于本章",
+     "evidence": [
+      {
+       "block": "S0380",
+       "quote": "一小群美术总监成为了“美术总监俱乐部”的发起人"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它通过展览确立美术总监在现代广告中的中介角色。",
+   "questions": "完整名单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-charles-coiner-ch28",
+   "title": "查尔斯·T.科恩",
+   "description": "艾耶父子广告公司美术总监与副总裁，1924年以版式设计师身份加入，1929年升任美术总监，1936年成为副总裁，并直接向欧洲艺术家委托作品。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Charles T. Coiner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "查尔斯·T.科恩（Charles T. Coiner, 1898—1989）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1898—1989",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "查尔斯·T.科恩（Charles T. Coiner, 1898—1989）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "版式设计师、美术总监、副总裁，广告生涯超过40年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "他的广告人生涯超过40年"
+      },
+      {
+       "block": "S0381",
+       "quote": "1924年科恩作为一名版式设计师加入艾耶父子广告公司，1929年升为美术总监，1936年成为副总裁"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1937年委托A.M.卡桑德拉为美国集装箱公司设计12张黑白报纸广告；直接从欧洲委托艺术家创作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "1937年科恩委托法国海报艺术家A.M.卡桑德拉为美国集装箱公司设计的12张黑白报纸广告"
+      },
+      {
+       "block": "S0383",
+       "quote": "科恩直接从欧洲委托艺术家画画和绘制效果图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部广告作品",
+     "state": "not_found",
+     "scope": "全部作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "他的广告人生涯超过40年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把欧洲现代艺术直接引入美国广告公司的创作流程。",
+   "questions": "全部作品需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "subject",
+   "id": "institution-n-w-ayer-advertising-ch28",
+   "title": "艾耶父子广告公司",
+   "description": "美国历史最悠久的广告公司，也是第一家聘请美术总监的广告公司，以德·比尔斯、克莱马克斯钼矿、美国集装箱公司等客户推动现代艺术进入广告。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "艾耶父子广告公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "艾耶父子广告公司，它是美国历史最悠久的广告公司"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "本章未记创办人",
+     "state": "not_found",
+     "scope": "创办人未见于本章",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "它是美国历史最悠久的广告公司"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "查尔斯·T.科恩任美术总监；1936年聘用埃格博特·雅各布森任美国集装箱公司设计总监",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "1929年升为美术总监，1936年成为副总裁"
+      },
+      {
+       "block": "S0382",
+       "quote": "1936年，佩普基聘用埃格博特·雅各布森担任CCA的设计总监"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记公司成立年份",
+     "state": "not_found",
+     "scope": "成立年份未见于本章",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "它是美国历史最悠久的广告公司"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它代表广告公司把现代艺术作为质量与独家性的标志。",
+   "questions": "成立年份需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-modern-art-in-advertising-ch28",
+   "title": "现代艺术作为广告的质量标志",
+   "description": "奢侈品与昂贵服务客户可用现代艺术标示质量与独家经销；美国集装箱公司则用它为平凡商品增加光彩。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "对制造奢侈品或提供昂贵服务的客户，现代艺术可以成为质量和独家经销的标志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "为它们制造奢侈品或提供昂贵的服务，现代艺术可以成为它们的质量和独家经销的标志"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "美国集装箱公司创始人沃尔特·佩普基懂得现代艺术能为平凡商品增加光彩，并高度认可好设计对公司的价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0382",
+       "quote": "这家公司的创始人和主要负责人沃尔特·佩普基（Walter Paepcke）懂得现代艺术能如何为平凡的商品增加光彩"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其他采用现代艺术的广告公司案例细节",
+     "state": "not_found",
+     "scope": "其他案例未见于本章",
+     "evidence": [
+      {
+       "block": "S0381",
+       "quote": "只有少数广告公司积极采用现代艺术形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它说明现代主义在广告中的合法性来自客户类型与商品定位。",
+   "questions": "其他案例需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "graphic",
+   "role": "subject",
+   "id": "work-cca-cassandre-newspaper-ads-ch28",
+   "title": "卡桑德拉为美国集装箱公司设计的报纸广告",
+   "description": "1937年创作的12张黑白报纸广告，以超现实主义图像、去除说明性文案、只用单词和句子为特征。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "报纸广告",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "1937年科恩委托法国海报艺术家A.M.卡桑德拉为美国集装箱公司设计的12张黑白报纸广告"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "A.M.卡桑德拉",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "法国海报艺术家A.M.卡桑德拉"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "采用模棱两可的超现实主义图像，去除说明性文案，只使用单个的单词和句子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "除了卡桑德拉采用了模棱两可的超现实主义图像，这些广告还去除了说明性的文案，只使用单个的单词和句子"
+      }
+     ]
+    },
+    {
+     "key": "instances",
+     "value": "一张广告以三个人物头像封闭在环形造型内凝视纸板箱，环被单词\"Concentration\"环绕",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "一张宣传CCA在纸板箱包装方面的研究的广告，使用了三个人物的头像，封闭在一个环形造型内，凝视着一个纸板箱"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记12张广告的完整目录",
+     "state": "not_found",
+     "scope": "完整目录未见于本章",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "12张黑白报纸广告"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "本章未记材料",
+     "state": "not_found",
+     "scope": "材料未见于本章",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "1937年科恩委托法国海报艺术家A.M.卡桑德拉为美国集装箱公司设计的12张黑白报纸广告"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本章未记型号与实物边界",
+     "state": "not_found",
+     "scope": "型号与实物边界未见于本章",
+     "evidence": [
+      {
+       "block": "S0384",
+       "quote": "1937年科恩委托法国海报艺术家A.M.卡桑德拉为美国集装箱公司设计的12张黑白报纸广告"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它是欧洲海报语言转入美国报纸广告的具体案例。",
+   "questions": "完整目录需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "actor",
+   "id": "person-clarence-white-ch28",
+   "title": "克拉伦斯·H.怀特",
+   "description": "\"摄影-分离派\"创始人之一，1914年在纽约开办摄影学校，发展以设计理论、构成、灯光和印刷为核心的实验教学。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Clarence H. White",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0387",
+       "quote": "克拉伦斯·H.怀特（Clarence H. White, 1871—1925）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1871—1925",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0387",
+       "quote": "克拉伦斯·H.怀特（Clarence H. White, 1871—1925）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "摄影家、摄影教育家，\"摄影-分离派\"创始人之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0387",
+       "quote": "是“摄影-分离派”的创始人之一"
+      },
+      {
+       "block": "S0387",
+       "quote": "也许是第一位认真参与广告制作的著名摄影家"
+      }
+     ]
+    },
+    {
+     "key": "teaching",
+     "value": "1914年开办克拉伦斯·怀特摄影学校，课程侧重正规的设计理论，学生方案依赖构成、灯光和印刷",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0387",
+       "quote": "1914年，他在纽约开办了克拉伦斯·怀特摄影学校"
+      },
+      {
+       "block": "S0387",
+       "quote": "学校的课程侧重正规的设计理论，将它们作为摄影的必要组成部分"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其本人的广告作品清单",
+     "state": "not_found",
+     "scope": "作品清单未见于本章",
+     "evidence": [
+      {
+       "block": "S0387",
+       "quote": "也许是第一位认真参与广告制作的著名摄影家"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "本章未记其具体广告作品",
+     "state": "not_found",
+     "scope": "具体作品未见于本章",
+     "evidence": [
+      {
+       "block": "S0387",
+       "quote": "也许是第一位认真参与广告制作的著名摄影家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把设计理论带进摄影教学，间接塑造了美国广告摄影。",
+   "questions": "作品清单需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-advertising-photography-rise-ch28",
+   "title": "广告摄影对插画的超越",
+   "description": "照片在20世纪20年代逐渐进入广告，1930年代初开始超越插画：1927年7月仅5%的杂志广告使用照片，到1935年达90%，导致广告插图消亡。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "整个20世纪20年代摄影难以断言优于插画，到20世纪30年初摄影开始超越插画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0391",
+       "quote": "在整个20世纪20年代，摄影的翘楚也很难断言摄影优于插画。到了20世纪30年初，摄影开始超越插画"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "广告照片可使商品异常精彩、塑造叙事场景，或从 unusual 角度拍摄模特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0390",
+       "quote": "广告摄影能使一件或一组商品异常精彩"
+      },
+      {
+       "block": "S0390",
+       "quote": "摄影师和插画师一样，也能塑造叙事的场景"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "1927年7月只有5%的杂志广告使用照片，1935年这个数字飞跃到90%，导致广告插图消亡",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0391",
+       "quote": "1927年7月只有5%的杂志广告使用照片，而到了1935年这个数字飞跃到了90%，因而导致了广告插图的消亡"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记彩色照片占比的变化数据",
+     "state": "not_found",
+     "scope": "占比数据未见于本章",
+     "evidence": [
+      {
+       "block": "S0390",
+       "quote": "到了20世纪20年代中期，彩色照片占据主导地位"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它以可核查的比例说明媒介替代的速度。",
+   "questions": "彩色占比数据需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-edward-steichen-ch28",
+   "title": "爱德华·斯坦奇",
+   "description": "名人摄影师，1924至1931年获得智威汤逊广告公司年度合同，并为《名利场》《时尚》担任时尚摄影师。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Edward Steichen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0389",
+       "quote": "爱德华·斯坦奇（Edward Steichen, 1879—1973）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1879—1973",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0389",
+       "quote": "爱德华·斯坦奇（Edward Steichen, 1879—1973）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "名人摄影师、广告摄影师、时尚摄影师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0389",
+       "quote": "他曾作为名人的摄影师获得很高声誉"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "1924至1931年为智威汤逊创作具有强烈构成和色调价值的艺术摄影；1923年起定期为《名利场》和《时尚》拍摄",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0389",
+       "quote": "斯坦奇在1924年到1931年间，获得了智威汤逊广告公司的年度合同"
+      },
+      {
+       "block": "S0389",
+       "quote": "1923年起，他也定期担任《名利场》和《时尚》杂志的时尚摄影师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记其全部商业客户",
+     "state": "not_found",
+     "scope": "全部客户未见于本章",
+     "evidence": [
+      {
+       "block": "S0389",
+       "quote": "为商业界创作了具有强烈构成和色调价值的艺术摄影作品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "他把艺术摄影的构成标准带入商业广告与时装出版。",
+   "questions": "全部客户需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-billboard-advertising-ch28",
+   "title": "户外广告牌的产业化与现代风格",
+   "description": "广告牌由专营公司销售空间，1925年成立美国户外广告联盟；图像主导、文案简化，西海岸公司率先把现代艺术用于户外广告。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "广告牌属于一些公司，这些公司像杂志一样销售广告空间，1925年所有者组成美国户外广告联盟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0392",
+       "quote": "这些广告牌属于一些公司，它们就像杂志一样销售广告空间"
+      },
+      {
+       "block": "S0392",
+       "quote": "1925年，广告牌的所有者组成了一个交易组织“美国户外广告联盟”"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "广告牌以图像为主、减少文案；福斯特和克莱泽公司1917年组建自己的美术部门",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0392",
+       "quote": "广告牌与出版广告不同之处在于，广告牌以图像为主，减少了文案"
+      },
+      {
+       "block": "S0393",
+       "quote": "这家公司1917年组建了自己的美术部门"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "谢巴德为箭牌创造平面人物、强烈色彩与非常规透视的风格；宾德尔与伯恩哈德等欧洲设计师带来简化图像",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0394",
+       "quote": "广告中平面的人物形态、强烈的色彩和不同寻常的透视角度，成为了他的标志"
+      },
+      {
+       "block": "S0394",
+       "quote": "他带来了一种欧洲现代海报风格，特点是强烈、简化的图像"
+      },
+      {
+       "block": "S0395",
+       "quote": "卢西安·伯恩哈德是战前德国的“商品海报”运动中的重要的海报艺术家"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记户外广告联盟的标准文本",
+     "state": "not_found",
+     "scope": "标准文本未见于本章",
+     "evidence": [
+      {
+       "block": "S0392",
+       "quote": "为建立这个产业的规则和标准做了很多工作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把户外广告视为现代平面设计的重要传播场所。",
+   "questions": "标准文本需另查。"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-packaging-as-advertising-ch28",
+   "title": "包装作为广告工具",
+   "description": "广告公司常为客户设计包装；卡尔金斯认为\"美丽\"是新的广告工具，1939年案例研究称改进包装可提升20%到200%的销售额。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "广告公司经常为它们的客户设计包装，诱人的包装能提高产品销售",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0396",
+       "quote": "广告公司经常为它们的客户设计包装"
+      },
+      {
+       "block": "S0396",
+       "quote": "他承认诱人的包装能提高产品销售"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1939年出版的一本包装案例研究著作指出许多公司研究表明改进包装能提升销售额",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0396",
+       "quote": "1939年出版的一本包装案例研究的著作指出：许多公司研究表明，改进包装能提升20%到200%的销售额"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该案例研究著作的书名",
+     "state": "not_found",
+     "scope": "书名未见于本章",
+     "evidence": [
+      {
+       "block": "S0396",
+       "quote": "1939年出版的一本包装案例研究的著作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "它把包装纳入广告与品牌形象的整体策略。",
+   "questions": "书名需另查。"
+  }
+ ]
+}

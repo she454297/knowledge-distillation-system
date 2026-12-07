@@ -1,0 +1,940 @@
+{
+ "doc_id": "2026-design-history-ch14-canada-australia-nz",
+ "batch": "batch-08",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "subject",
+   "id": "idea-mechanics-institutes-ch14",
+   "title": "技工学校是实用美术教育的前身",
+   "description": "19世纪后期澳大利亚各殖民地的实用艺术与设计学校，前身是面向成人（尤重技术）教育的技工学校；其样本取自英国与苏格兰的同类学校。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "实用艺术与设计学校的前身是面向成人的技工学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "19世纪后期，澳大利亚各殖民地建立的实用艺术与设计教育学校的前身是一些技工学校"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这些学校用于成人教育，尤其是技术方面的成人教育",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "这些学校是用于成人教育的，尤其是技术方面的成人教育"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "第一所设在塔斯马尼亚霍巴特，1827年开办，其他在悉尼、墨尔本相继建立",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "澳大利亚第一所这样的学校是在塔斯马尼亚霍巴特开办的，时间是1827年"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "技工学校以英国和苏格兰的学校为样本，而后者也只早建立几年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "澳大利亚的技工学校是以英国和苏格兰的学校为样本建立起来的，而那里的学校也只是早建立了几年而已"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记制度来源与首所，不记各校课程",
+     "state": "inferred",
+     "basis": "来源只作制度沿革",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "前身是一些技工学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-hobart-mechanics-ch14",
+   "title": "霍巴特技工学校",
+   "description": "澳大利亚第一所技工学校，1827年开办于塔斯马尼亚霍巴特，属成人技术教育机构，为后来的实用艺术与设计学校之前身。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "霍巴特技工学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "澳大利亚第一所这样的学校是在塔斯马尼亚霍巴特开办的"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1827年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "时间是1827年"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "塔斯马尼亚霍巴特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "在塔斯马尼亚霍巴特开办的"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "成人技术教育",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "这些学校是用于成人教育的，尤其是技术方面的成人教育"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记开办时间与地点，不记其课程与存续",
+     "state": "inferred",
+     "basis": "来源只作首创交代",
+     "evidence": [
+      {
+       "block": "S0112",
+       "quote": "澳大利亚第一所这样的学校"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-sydney-technical-college-ch14",
+   "title": "悉尼机修技术学院与悉尼技术学院",
+   "description": "悉尼机修技术学院自1883年起在设计学院提供课程；次年悉尼技术学院开始提供一系列理论与实践课程，其工业艺术系学生设计瓷砖、壁纸与铁艺。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "悉尼机修技术学院；悉尼技术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "悉尼机修技术学院自1883年起开始在其设计学院提供课程"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1883年起设设计学院课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "悉尼机修技术学院自1883年起开始在其设计学院提供课程"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "悉尼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "设计课程；理论与实践课程；工业艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "第二年，悉尼技术学 院开始提供一系列理论和实践课程"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记课程设立与产出类型，不记学制与人数",
+     "state": "inferred",
+     "basis": "来源只作课程说明",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "工业艺术系的学生设计的产品有瓷砖、壁纸以及铁艺"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-lucien-henry-ch14",
+   "title": "吕西安·亨利",
+   "description": "法国流亡者，悉尼技术学院工业艺术系教师；曾师从维欧勒·勒·杜克，因巴黎公社活动被判死刑流放加多利，以采用澳洲原生动植物图样的装饰柱式著称。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lucien Henry（1850—1896年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "法国流亡者吕西安·亨利（Lucien Henry, 1850—1896年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教师；装饰艺术家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "学院里一位表现突出的教师是法国流亡者吕西安·亨利"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "建筑师维欧勒·勒·杜克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "他在法国时曾经师从建筑师维欧勒·勒·杜克（Viollet-le-Duc）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "采用澳洲原生动植物图样的装饰柱式；1888年文章《澳大利亚艺术》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "亨利以其别具一格的装饰柱式而著称，这种柱式采用了澳大利亚原生动植物图样"
+      },
+      {
+       "block": "S0113",
+       "quote": "在作于1888年的文章《澳大利亚艺术》（Australian Art）中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其教学与装饰主张，不记其政治活动细节",
+     "state": "inferred",
+     "basis": "来源只作经历交代",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "后来因为是1871年巴黎公社的活跃分子被判处死刑，被流放到了加多利"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "亨利把\"民族装饰\"当作设计问题提出：拒绝希腊罗马范本，改以本土植物为母题。这是全章最明确的一次风格去殖民化主张。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "doctrine",
+   "role": "subject",
+   "id": "idea-henry-native-ornament-ch14",
+   "title": "以本土动植物取代希腊罗马范本",
+   "description": "亨利拒绝希腊罗马式传统，试图创造不委身于欧洲先例的民族艺术；1888年《澳大利亚艺术》一文中，他品鉴本土植物、花卉与灌木，认为它们可取代希腊罗马范例。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "以本土植物花卉取代希腊罗马范例，创造民族装饰艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "他拒绝采用希腊罗马式传统，并试图创造一种不委身于欧洲先例的民族艺术"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "其装饰柱式采用澳大利亚原生动植物图样",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "这种柱式采用了澳大利亚原生动植物图样"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "1888年《澳大利亚艺术》品鉴各种本土植物、花卉和灌木",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "在作于1888年的文章《澳大利亚艺术》（Australian Art）中"
+      },
+      {
+       "block": "S0113",
+       "quote": "亨利品鉴了各种本土植物、花卉和灌木，认为它们可以在澳大利亚民族装饰艺术的创造中取代希腊罗马式范例"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "影响通过学生扩大，毕业生相继成为装饰艺术家或教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "他的影响通过他的学生们得以扩大，他们在毕业后相继成为装饰艺术家或教师"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记这一主张与传播，不记其具体纹样设计",
+     "state": "inferred",
+     "basis": "来源只作主张转述",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "他拒绝采用希腊罗马式传统"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-lucien-dechaineaux-ch14",
+   "title": "吕西安·迪尚尼约",
+   "description": "亨利的学生，任教于塔斯马尼亚朗塞斯顿技术学院，后成为霍巴特技术学院校长。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lucien Dechaineaux（1869—1957年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "吕西安·迪尚尼约（Lucien Dechaineaux, 1869—1957年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教师；技术学院校长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "他任教于塔斯马尼亚的朗塞斯顿技术学院，后又成为霍巴特技术学院的校长"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "朗塞斯顿技术学院与霍巴特技术学院的教学与校务",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "他任教于塔斯马尼亚的朗塞斯顿技术学院"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其教职，不记其作品",
+     "state": "inferred",
+     "basis": "来源只作师承交代",
+     "evidence": [
+      {
+       "block": "S0113",
+       "quote": "其中一个是吕西安·迪尚尼约（Lucien Dechaineaux, 1869—1957年）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-sa-school-of-art-ch14",
+   "title": "南澳艺术学校设计学院",
+   "description": "1861年已在阿德莱德建立设计学院；1882年由南肯辛顿出身的哈里·吉尔任院长，他信奉拉斯金思想并引入陶瓷设计与装饰课程。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "南澳艺术学校设计学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "早在1861年，位于阿德莱德的南澳艺术学校就已建立起一个设计学院"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1861年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "早在1861年，位于阿德莱德的南澳艺术学校就已建立起一个设计学院"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "阿德莱德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "位于阿德莱德的南澳艺术学校"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "哈里·吉尔（1882年任院长）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "1882年，哈里·吉尔（Harry Gill, 1855—1916年）担任院长"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "设计教育；陶瓷设计与装饰课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "他雄心勃勃地引入了一个陶瓷设计和装饰的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与课程，不记学生人数",
+     "state": "inferred",
+     "basis": "来源只作建院交代",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "就已建立起一个设计学院"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-harry-gill-ch14",
+   "title": "哈里·吉尔",
+   "description": "英国人，曾在伦敦南肯辛顿的国家艺术培训学校学习；1882年任南澳艺术学校设计学院院长，信奉拉斯金思想，引入陶瓷设计与装饰课程。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Harry Gill（1855—1916年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "哈里·吉尔（Harry Gill, 1855—1916年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育者；学院院长",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "1882年，哈里·吉尔（Harry Gill, 1855—1916年）担任院长"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "伦敦南肯辛顿的国家艺术培训学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "这个英国人曾经在位于伦敦南肯辛顿的国家艺术培训学校学习"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "南澳艺术学校设计学院的陶瓷设计与装饰课程",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "他雄心勃勃地引入了一个陶瓷设计和装饰的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其教育主张，不记其设计作品",
+     "state": "inferred",
+     "basis": "来源只作思想交代",
+     "evidence": [
+      {
+       "block": "S0114",
+       "quote": "吉尔信奉拉斯金的思想"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-james-linton-ch14",
+   "title": "杰姆斯·W.R.林顿",
+   "description": "画家之子，其父曾是拉斯金与莫里斯的朋友；来澳前在伦敦斯莱德美术学院学习，1901年在珀斯创建林顿艺术学院，专重家具设计。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "James W.R.Linton（1869—1947年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "杰姆斯·W.R.林顿（James W.R.Linton,1869—1947年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "设计教育者；艺术学院创办人",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1901年，他在珀斯创建了林顿艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "伦敦斯莱德美术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "来澳之前曾在伦敦斯莱德美术学院学习"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "林顿艺术学院；家具设计教学",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1901年，他在珀斯创建了林顿艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "reception",
+     "value": "安妮·格雷认为他对实用美术与装饰艺术的影响比任何人都大",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "安妮·格雷（Anne Gray）认为，在这一时期的澳大利亚，林顿对于实用美术和装饰艺术的影响比任何人都要大"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其办学与影响，不记其绘画作品",
+     "state": "inferred",
+     "basis": "来源只作办学交代",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "并鼓励这种教育的发展，尤其是他所擅长的家具设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "林顿的家世（拉斯金与莫里斯之友）说明工艺美术观念在澳大利亚是通过师承网络而非制度移植进来的。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "school",
+   "role": "subject",
+   "id": "institution-linton-art-school-ch14",
+   "title": "林顿艺术学院",
+   "description": "1901年由林顿在珀斯创建，以实用美术教育为宗旨，尤重家具设计；其学生日后成为各领域杰出设计师。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "林顿艺术学院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1901年，他在珀斯创建了林顿艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1901年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1901年，他在珀斯创建了林顿艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "杰姆斯·W.R.林顿",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1901年，他在珀斯创建了林顿艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "珀斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "1901年，他在珀斯创建了林顿艺术学院"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "实用美术教育；家具设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "林顿看到了实用美术教育的匮乏，并鼓励这种教育的发展，尤其是他所擅长的家具设计"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其设立与教学重点，不记课程结构",
+     "state": "inferred",
+     "basis": "来源只作成果评价",
+     "evidence": [
+      {
+       "block": "S0115",
+       "quote": "他培养的学生日后都成为各领域杰出的设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "educator",
+   "role": "subject",
+   "id": "person-joseph-clarke-ch14",
+   "title": "约瑟夫·奥古斯丁·克拉克",
+   "description": "南肯辛顿毕业生，来澳前在印度孟买设计学院授课；1881年任布里斯班技术学院院长，同时是画家、艺术评论家与杂志插画家。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Augustine Clarke（1844—1890年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke, 1844—1890年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术教育家；画家；艺术评论家；杂志插画家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "他在那里不仅是一位艺术教育家，还是一位画家、艺术评论家以及杂志插画家"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "南肯辛顿；曾在印度孟买设计学院授课",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "是南肯辛顿毕业生"
+      },
+      {
+       "block": "S0116",
+       "quote": "克拉克来澳之前曾在印度孟买设计学院授课"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "布里斯班技术学院院长（1881年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在1881年成为布里斯班技术学院的院长"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其教职与身份，不记其具体作品",
+     "state": "inferred",
+     "basis": "来源只作任职交代",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在1881年成为布里斯班技术学院的院长"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-lewis-harvey-ch14",
+   "title": "刘易斯·贾维斯·哈维",
+   "description": "克拉克的学生，后任教于布里斯班技术学院，专长木刻与陶瓷；在家具设计中利用木料、木材纹理与花纹达到特殊效果。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Lewis Jarvis Harvey（1871—1949年）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "刘易斯·贾维斯·哈维（Lewis Jarvis Harvey, 1871—1949年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "木刻师；陶瓷师；设计教师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "专业是木刻和陶瓷"
+      }
+     ]
+    },
+    {
+     "key": "teachers",
+     "value": "约瑟夫·奥古斯丁·克拉克",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "他的一位名叫刘易斯·贾维斯·哈维（Lewis Jarvis Harvey, 1871—1949年）学生"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "家具设计与木料纹理处理",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "在家具设计中，哈维利用木料、木材纹理和花纹以达到特殊的效果"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记其专长与师承，不记其具体作品",
+     "state": "inferred",
+     "basis": "来源只作专长交代",
+     "evidence": [
+      {
+       "block": "S0116",
+       "quote": "专业是木刻和陶瓷"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "",
+   "questions": ""
+  }
+ ]
+}

@@ -1,0 +1,2383 @@
+{
+ "doc_id": "2026-design-history-ch09-exhibition-britain",
+ "batch": "batch-03",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-semper-ch09",
+   "title": "戈特弗里德·森佩尔",
+   "description": "德国建筑师和理论家，1849年被驱离出德国后参与英国设计教育改革。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gottfried Semper",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1803—1879年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "德国建筑师和理论家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "德国建筑师和理论家戈特弗里德·森佩尔"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《科学、工业与艺术》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "苏黎世联邦理工学院建筑学系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其英国时期与主要著述，不记全部建筑作品；来源称建筑师，受控表无对应项，按 designer 承载",
+     "state": "inferred",
+     "basis": "依来源用词归类",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "德国建筑师和理论家"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他是水晶宫时代英国设计理论家中唯一把设计概念延伸到更广领域的人。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-science-industry-art-ch09",
+   "title": "《科学、工业与艺术》",
+   "description": "森佩尔1852年用德语出版的小书，批评水晶宫世博会的风格杂乱混合。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "小书",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔用德语出版了一本小书"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1852年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "1852年，森佩尔用德语出版了一本小书《科学、工业与艺术》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔用德语出版了一本小书"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "他在书中批评了水晶宫世博会中各种风格的杂乱混合",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他在书中批评了水晶宫世博会中各种风格的杂乱混合。"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "其目的在于提供加强技师培训的方法，特别是在提升品位方面",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "其目的在于提供加强技师培训的方法，特别是在提升品位方面。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年、形式与主张，不记各版次",
+     "state": "inferred",
+     "basis": "来源用“可能”限定",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "这本书的最初目标可能源于阿尔伯特亲王的要求"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把其最初目标可能与阿尔伯特亲王的要求联系起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-semper-anti-historicism-ch09",
+   "title": "森佩尔的功能原型论",
+   "description": "来源所述森佩尔主张：风格应由产品功能所需的基本原型演化，而非来自历史。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "主张风格的来源并非历史，而应当由产品功能所需的基本原型演化而来",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "主张风格的来源并非历史，而应当由产品功能所需的基本原型演化 而来。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "基于对历史和应用艺术的深入研究，他用一种发展的观点看待设计形式"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "除功能之外，森佩尔还将时间、产地与当地风俗归入了产品形式的决定要素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "除功能之外，森佩尔还将时间、产地与当地风俗归入了产品形式的决定要素。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "他认为当代优秀设计应把过去的优秀产品视为内在层面的榜样，而不是把它作为外在形式的抄袭对象",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "因此，他认为当代优秀设计应把过去的优秀产品视为内在层面的榜样，而不是把它作为外在形式的抄袭对象。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该主张在来源中的表述，不记其后续理论发展",
+     "state": "inferred",
+     "basis": "来源只作概述",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "他用一种发展的观点看待设计形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它与森佩尔对历史风格应用的反对并列陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-semper-workshop-education-ch09",
+   "title": "森佩尔的车间教育主张",
+   "description": "森佩尔建议设计师的教育扎根于车间。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他建议设计师的教育应当扎根于车间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "同时他建议设计师的教育应当扎根于车间"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔不认为低质量工业产品的成因在于机器的使用"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "他从车厢、武器和乐器等实用物品中引证",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "他从车厢、武器和乐器等实用物品中引证，这些产品都强调实用的属性且没有多余的装饰设计"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "此建议即早前曾遭到英国制造商们的集体反对",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "而此建议即早前曾遭到英国制造商们的集体反对。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该主张与制造商的反对，不记教学实施细节",
+     "state": "inferred",
+     "basis": "来源另段提及改革",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "特别是车间教学的相关改革"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把该主张与英国制造商的集体反对并列陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-semper-museum-taste-ch09",
+   "title": "森佩尔的装饰艺术博物馆主张",
+   "description": "森佩尔提出建立包含各个时期作品的装饰艺术博物馆以提升公众品位。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "森佩尔提出公众品位最有可能通过建立包含各个时期作品的装饰艺术博物馆来提升",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔提出公众品位最有可能通过建立包含各个时期作品的装饰艺术博物馆来提升"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔提出公众品位最有可能通过建立包含各个时期作品的装饰艺术博物馆来提升"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "这很可能是促使亨利·科尔建立产品博物馆和之后南肯辛顿博物馆的原因",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "这很可能是促使亨利·科尔建立产品博物馆（Museum of Manufactures）和之后南肯辛顿博物馆的原因。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的影响推测，不把“很可能”写成确定因果",
+     "state": "inferred",
+     "basis": "来源用“很可能”限定",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "这很可能是促使"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用“很可能”标明这一影响关系为推测。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-semper-nature-template-ch09",
+   "title": "自然为装饰设计提供最好模板",
+   "description": "森佩尔在这本书中强调自然对装饰设计的模板作用。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "森佩尔在这本书中强调自然为装饰设计提供了最好的模板",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "森佩尔在这本书中强调自然为装饰设计提供了最好的模板。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "森佩尔在这本书中强调自然为装饰设计提供了最好的模板。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "与普金和科尔一样，他反对使用无法与产品完美融合的装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "与普金和科尔一样，他反对使用无法与产品完美融合的装饰。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该主张与来源所作的对照，不记自然模仿的具体方法",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0049",
+       "quote": "基于对历史和应用艺术的深入研究"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以普金和科尔为对照说明其装饰立场。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-semper-expelled-1849-ch09",
+   "title": "森佩尔被驱离德国",
+   "description": "森佩尔因参与革命活动于1849年被驱离出德国。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "因参与革命活动被驱离出德国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔因为参与革命活动在1849年被驱离出德国。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1849年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔因为参与革命活动在1849年被驱离出德国。"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔因为参与革命活动在1849年被驱离出德国。"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "参与革命活动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "因为参与革命活动在1849年被驱离出德国"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "森佩尔因为参与革命活动在1849年被驱离出德国",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "森佩尔因为参与革命活动在1849年被驱离出德国。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "在伦敦，他的兴趣从建筑转向应用艺术",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "在伦敦，他的兴趣从建筑转向应用艺术"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记驱离与其伦敦转向，不记革命活动详情",
+     "state": "inferred",
+     "basis": "来源只作结果陈述",
+     "evidence": [
+      {
+       "block": "S0048",
+       "quote": "在伦敦，他的兴趣从建筑转向应用艺术"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用它解释森佩尔转向应用艺术的背景。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-semper-left-britain-1855-ch09",
+   "title": "森佩尔离开英国",
+   "description": "森佩尔1855年离开英国赴苏黎世联邦理工学院任职。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "离开英国赴苏黎世任职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1855年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "并于1855年离开英国"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "森佩尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "森佩尔已经精疲力竭，并于1855年离开英国"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院建筑学系任主任一职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职。"
+      }
+     ]
+    },
+    {
+     "key": "result",
+     "value": "到苏黎世联邦理工学院建筑学系任主任一职",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "到苏黎世联邦理工学院（Zurich Polytechnic）建筑学系任主任一职。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记离英与任职，不记其在苏黎世的工作",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0050",
+       "quote": "他的理论使得他被排除在英国主流设计之外"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他的离开与英国设计教育改革的挫折相连。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-owen-jones-ch09",
+   "title": "欧文·琼斯",
+   "description": "建筑师、设计师和理论家，《装饰法则》作者，科尔圈中好友。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Owen Jones",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "欧文·琼斯（1809—1874年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1809—1874年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "欧文·琼斯（1809—1874年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师、设计师和理论家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "建筑师、设计师和理论家欧文·琼斯（1809—1874年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《装饰法则》；《阿尔汉布拉宫的平面、立面、截面与细节》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他在1856年《装饰法则》（The Grammar of Ornament）"
+      },
+      {
+       "block": "S0052",
+       "quote": "他参与合著过一本重要书籍《阿尔汉布拉宫的平面、立面、截面与细节》"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其身份与两部著作，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作关系说明",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "也是科尔的圈中好友"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他与森佩尔并列为科尔圈中的理论资源。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "subject",
+   "id": "publication-grammar-of-ornament-ch09",
+   "title": "《装饰法则》",
+   "description": "欧文·琼斯1856年出版，收112幅彩页与超过2,400幅装饰案例。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《装饰法则》（The Grammar of Ornament）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "《装饰法则》（The Grammar of Ornament）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他在1856年《装饰法则》（The Grammar of Ornament）中的论述"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1856年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他在1856年《装饰法则》（The Grammar of Ornament）中的论述"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "欧文·琼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "建筑师、设计师和理论家欧文·琼斯"
+      }
+     ]
+    },
+    {
+     "key": "illustrations",
+     "value": "112幅平版印刷的彩页；超过2,400幅装饰设计案例",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "《装饰法则》收纳了112幅平版印刷的彩页"
+      },
+      {
+       "block": "S0053",
+       "quote": "其中有超过2,400幅装饰设计案例"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "37项设计原则，以及选自世界各地的装饰插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "你必须先读完书中的37项设计原则，才能翻到选自世界各地的装饰插图"
+      }
+     ]
+    },
+    {
+     "key": "editorial_stance",
+     "value": "它的目的是为了构建一套装饰应用法则",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "正如书名所写的那样，它的目的是为了构建一套装饰应用法则。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年、规模与编写目的，不记全部图版目录",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "《装饰法则》是从复古主义过渡到现代设计的一本重要著作。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称之为维多利亚时代彩色印刷的奇妙之作。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-alhambra-plans-ch09",
+   "title": "《阿尔汉布拉宫的平面、立面、截面与细节》",
+   "description": "琼斯早期参与合著的十二部分书籍，涵盖摩尔王宫的彩色灰泥板和装饰。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《阿尔汉布拉宫的平面、立面、截面与细节》（Plans, Elevations, Sections and Details of the Alhambra）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "《阿尔汉布拉宫的平面、立面、截面与细节》（Plans, Elevations, Sections and Details of the Alhambra）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他参与合著过一本重要书籍"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1834年到1845年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "在1834年到1845年早期的职业生涯中"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "欧文·琼斯参与合著",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "他参与合著过一本重要书籍"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "书籍共分为十二个部分，也涵盖了西班牙格拉纳达摩尔王宫的精致彩色灰泥板和装饰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "书籍共分为十二个部分，也涵盖了西班牙格拉纳达（Granada）摩尔（Moorish）王宫（译者注：即阿尔汉布拉宫）的精致彩色灰泥板和装饰。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记合著事实与内容范围，不记全部图版",
+     "state": "inferred",
+     "basis": "来源只作时期说明",
+     "evidence": [
+      {
+       "block": "S0052",
+       "quote": "在1834年到1845年早期的职业生涯中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明琼斯的装饰研究经验。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-jones-ornament-principles-ch09",
+   "title": "琼斯的装饰原则",
+   "description": "琼斯主张装饰源自建筑，并须适宜、合乎比例、和谐。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "所有的装饰都应该“适宜、合乎比例、和谐，只有综合这些属性才能达到稳定状态”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "所有的装饰都应该“适宜、合乎比例、和谐，只有综合这些属性才能达到稳定状态”。"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "琼斯的首要观点是装饰源自建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "琼斯的首要观点是装饰源自建筑"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "优美的设计通过满足人的“眼睛、智慧和情感”引发共鸣",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "琼斯认为优美的设计通过满足人的“眼睛、智慧和情感”引 发共鸣"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同，他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该原则在来源中的表述，不记格罗皮乌斯宣言全文",
+     "state": "inferred",
+     "basis": "来源只作赞同陈述",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一原则与森佩尔“装饰品不能脱离被装饰对象而存在”相通。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-jones-geometric-ornament-ch09",
+   "title": "装饰建立在几何结构之上",
+   "description": "琼斯提出所有装饰都应建立在几何结构基础之上。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "所有的装饰都应建立在几何结构基础之上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "同时，他还提出“所有的装饰都应建立在几何结构基础之上”。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "琼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "琼斯精通色彩理论，他的很多主张本质上是讨论色彩应当如何与装饰设计应用结合起来。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "即便是其中绘制的三维元素，它们的形体中也清晰地呈现出平面色块等构成元素",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "即便是其中绘制的三维元素，它们的形体中也清晰地呈现出平面色块等构成元素。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记几何基础主张与来源所述图版表现，不记几何图案分类",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0055",
+       "quote": "琼斯精通色彩理论"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把该主张与书中平面色块的图版表现并列陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-jones-universal-ornament-ch09",
+   "title": "装饰的普世立场",
+   "description": "琼斯把装饰需求视为所有社会共有的属性，拒绝按文化等级分层。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "琼斯站在普世的立场上看待装饰行为，他把装饰需求看作是一种所有社会都具备的属性特征，并拒绝以国家、地区及文化优先等级将装饰设计区分层级关系",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "琼斯站在普世的立场上看待装饰行为，他把装饰需求看作是一种所有社会都具备的属性特征，并拒绝以国家、地区及文化优先等级将装饰设计区分层级关系。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "琼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "琼斯站在普世的立场上看待装饰行为"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "他仍然是第一位从这些设计中发现价值的学者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "然而，他仍然是第一位从这些设计中发现价值的学者。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "如科尔等人一样，他排斥幻想型的装饰，坚持使用朴素的图案",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "如科尔等人一样，他排斥幻想型的装饰，坚持使用朴素的图案"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该立场与来源所作的评价，不记其全部文化观",
+     "state": "inferred",
+     "basis": "来源只作影响推测",
+     "evidence": [
+      {
+       "block": "S0054",
+       "quote": "他的理念无疑受到过首届世博会展现的世界文化全景的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把这一立场与首届世博会展现的世界文化全景联系起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-jones-anti-revival-ch09",
+   "title": "琼斯反对复制古代风格",
+   "description": "琼斯不鼓励复制任何一种古代风格，优秀设计只提供形式和色彩参考。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "他不鼓励复制任何一种古代风格；优秀设计的展示只是为了提供一些形式和色彩方面的基本参考，便于设计师以非复古的方式运用在当代设计中",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "但他不鼓励复制任何一种古代风格。无论是埃及的、伊丽莎白时代的还是洛可可风格，优秀设计的展示只是为了提供一些形式和色彩方面的基本参考，便于设计师以非复古的方式运用在当代设计中。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "琼斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "琼斯与森佩尔等科尔的其他圈中好友一样"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "都对水晶宫折中的设计风格表示不满，他明确表示要与品位低下、不伦不类的复古混搭风格划清界限",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "都对水晶宫折中的设计风格表示不满，他明确表示要与品位低下、不伦不类的复古混搭风格划清界限。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "他在书中植物和花卉图谱部分就提出：最好的装饰总是建立在“对自然界造物法则的观察学习”之上",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "实际上，他在书中植物和花卉图谱部分就提出：最好的装饰总是建立在“对自然界造物法则的观察学习”之上。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该反对立场，不记其对所有古代风格的具体评价",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0056",
+       "quote": "从复古主义过渡到现代设计的一本重要著作"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为《装饰法则》从复古主义过渡到现代设计的理由。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "concept",
+   "role": "context",
+   "id": "term-savage-tribes-ch09",
+   "title": "野蛮部落",
+   "description": "琼斯曾用以称呼太平洋岛屿原住民设计的词，来源标明是其武断的称呼。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Savage Tribes",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "“野蛮部落”（Savage Tribes）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "野蛮部落",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "“野蛮部落”（Savage Tribes）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "琼斯曾经武断地用以称呼太平洋岛屿原住民设计的词",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "包括琼斯曾经武断地称之为“野蛮部落”（Savage Tribes）的太平洋岛屿原住民设计。"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "来源同时指出他是第一位从这些设计中发现价值的学者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "然而，他仍然是第一位从这些设计中发现价值的学者。"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "concept",
+     "state": "inferred",
+     "basis": "依来源所述用法",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "包括琼斯曾经武断地称之为“野蛮部落”（Savage Tribes）的太平洋岛屿原住民设计。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该词在来源中的用法与限定，不为其正名或扩展",
+     "state": "inferred",
+     "basis": "来源只作价值说明",
+     "evidence": [
+      {
+       "block": "S0053",
+       "quote": "他将这种价值归功于孩童般的直觉。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源既记录了这个词，也明确用“武断”限定琼斯的使用。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-dresser-ch09",
+   "title": "克里斯托弗·德雷瑟",
+   "description": "把绘画技艺与植物学结合的艺术产品设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Christopher Dresser",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "克里斯托弗·德雷瑟（1834—1904年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1834—1904年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "克里斯托弗·德雷瑟（1834—1904年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "英国19世纪晚期重要的艺术产品设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "而企业家精神让他成为英国19世纪晚期最重要的一名“艺术产品”设计师。"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "镀镍银茶具；敞口葡萄酒壶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0063",
+       "quote": "图 9.04：克里斯托弗·德雷瑟，镀镍银茶具，1880 年。"
+      },
+      {
+       "block": "S0065",
+       "quote": "他为伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "key": "training",
+     "value": "1847年，13岁的德雷瑟进入伦敦的老艺术学校",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "1847年，13岁的德雷瑟进入伦敦的老艺术学校"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记其身份、训练与代表作品，不记全部设计作品",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "德雷瑟是一位时代标志性的人物"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源称他为设计学校绘画教育少见的成功实践者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-dresser-art-botanist-ch09",
+   "title": "艺术界的植物学家",
+   "description": "来源所述德雷瑟把绘画技艺与植物学结合的做法及其成果。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "把出众的绘画技艺与深厚的植物学结合在一起",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0058",
+       "quote": "他把出众的绘画技艺与深厚的植物学结合在一起"
+      }
+     ]
+    },
+    {
+     "key": "key_terms",
+     "value": "艺术界的植物学家（art-botanist）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "德雷瑟有时被称为是“艺术界的植物学家”（art-botanist）"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "他在设计学校教授植物学图绘课程，为艺术学生出版了两本植物学图书，还为欧文·琼斯的《装饰法则》绘制了一份植物和花卉图谱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "他在设计学校教授植物学图绘课程，为艺术学生出版了两本植物学图书，还为欧文·琼斯的《装饰法则》绘制了一份植物和花卉图谱。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的结合方式与成果，不记其植物学研究成果全貌",
+     "state": "inferred",
+     "basis": "来源只作身份限定",
+     "evidence": [
+      {
+       "block": "S0059",
+       "quote": "虽然他不是接受过专业植物学教育的植物学家，但其学识仍然得到几家大学的认可"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源指出他虽非专业植物学教育出身却获大学认可。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-art-of-decoration-ch09",
+   "title": "《装饰艺术》",
+   "description": "德雷瑟1862年出版的第一本装饰理论书籍。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《装饰艺术》（The Art of Decoration）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "《装饰艺术》（The Art of Decoration）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "装饰理论书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他出版的第一本装饰理论书籍"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1862年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在1862年他出版的第一本装饰理论书籍《装饰艺术》"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "在1862年他出版的第一本装饰理论书籍"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "“少数几种兴盛的装饰风格，如果确实存在的话，也缺乏某些美学特点。”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "“少数几种兴盛的装饰风格，如果确实存在的话，也缺乏某些美学特点。”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年与引文，不记全书章节",
+     "state": "inferred",
+     "basis": "来源只作引文引导",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他这样写道："
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该书引文说明德雷瑟对装饰风格的怀疑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-modern-ornamentation-ch09",
+   "title": "《现代装饰品》",
+   "description": "德雷瑟1886年出版，其中自述受中国人与阿拉伯人等民族影响。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "《现代装饰品》（Modern Ornamentation）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "《现代装饰品》（Modern Ornamentation）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书",
+     "state": "inferred",
+     "basis": "依来源所述出版形式",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "直到1886年，他才将此写于《现代装饰品》"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1886年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "直到1886年，他才将此写于《现代装饰品》（Modern Ornamentation）中。"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "他表示自己确是受到某种特殊的民族风格的启发才取得如今的成就"
+      }
+     ]
+    },
+    {
+     "key": "contents",
+     "value": "“我在多大程度上受到了中国人或者阿拉伯人等民族的影响，我需要向他们学习”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "“我在多大程度上受到了中国人或者阿拉伯人等民族的影响，我需要向他们学习”。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记出版年与自述引文，不记全书内容",
+     "state": "inferred",
+     "basis": "来源用“很可能”限定",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "他对日本艺术、建筑和手工艺的深入研究很可能影响了他后来简洁设计风格的形成"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把该书自述与他的日本研究联系起来。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "context",
+   "id": "idea-dresser-adaptation-ch09",
+   "title": "德雷瑟的顺应性理论",
+   "description": "来源所述德雷瑟从使用功能出发考虑把手角度，并据顺应性理论设计外形。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "产品的外形也是根据他在《装饰艺术》中所提及的顺应性理论设计而成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "产品的外形也是根据他在《装饰艺术》中所提及的顺应性理论设计而成。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "更重要的是德雷瑟从使用功能出发对把手角度做出周全考虑的精神。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "从使用功能出发对把手角度做出周全考虑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "更重要的是德雷瑟从使用功能出发对把手角度做出周全考虑的精神。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记该理论在来源中的表述与应用，不记其完整定义",
+     "state": "inferred",
+     "basis": "来源只作设计说明",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "值得一提的不仅仅是二者结合的简洁外形"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把该理论与茶具把手角度的考虑并列陈述。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "metalware",
+   "role": "subject",
+   "id": "work-dresser-tea-service-1880-ch09",
+   "title": "德雷瑟电镀茶具",
+   "description": "1880年詹姆斯·迪克森公司生产的电镀茶具，由造型圆润的茶壶、奶壶和糖碗组成。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "电镀茶具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1880年，他们生产出一套电镀茶具（图9.04）"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克里斯托弗·德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "德雷瑟还为谢菲尔德的詹姆斯·迪克森公司（James Dixon & Sons）工作过"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "詹姆斯·迪克森公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "德雷瑟还为谢菲尔德的詹姆斯·迪克森公司（James Dixon & Sons）工作过"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1880年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1880年，他们生产出一套电镀茶具（图9.04）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "经过镀银工艺与合金材料生产的电镀金属",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "用来进行镀银工艺和合金材料生产的试验，这种工艺相比银质材料降低了产品价格。"
+      }
+     ]
+    },
+    {
+     "key": "variants",
+     "value": "由造型圆润的茶壶、奶壶和糖碗组成，型号大小不一，且提供不同样式的壶嘴、壶盖和把手以供选择",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "由造型圆润的茶壶、奶壶和糖碗组成，型号大小不一，且提供不同样式的壶嘴、壶盖和把手以供选择。"
+      }
+     ]
+    },
+    {
+     "key": "design_rationale",
+     "value": "从使用功能出发对把手角度做出周全考虑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "更重要的是德雷瑟从使用功能出发对把手角度做出周全考虑的精神。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指1880年这套电镀茶具的设计，不推及该公司其他产品",
+     "state": "inferred",
+     "basis": "来源指单套",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "1880年，他们生产出一套电镀茶具（图9.04）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记生产年、组成、材料与供选部件，不记销售数量",
+     "state": "inferred",
+     "basis": "来源只作成本说明",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这种工艺相比银质材料降低了产品价格。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以它说明玻璃与金属结合之外的简洁外形与功能考虑。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "glass",
+   "role": "context",
+   "id": "work-dresser-wine-jug-ch09",
+   "title": "德雷瑟敞口葡萄酒壶",
+   "description": "1879至1881年为休金和希思公司设计的玻璃与金属结合酒壶。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "敞口葡萄酒壶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克里斯托弗·德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "从1879年到1881年，他为伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "休金和希思公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "从1879年到1881年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "从1879年到1881年，他为伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "玻璃容器、电镀处理的金属壶嘴、手柄托和乌木手柄",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "酒壶将玻璃容器的优雅弧线与电镀处理的金属壶嘴、手柄托和乌木手柄完美结合为一体。"
+      }
+     ]
+    },
+    {
+     "key": "structure_joint",
+     "value": "将玻璃容器的优雅弧线与电镀处理的金属壶嘴、手柄托和乌木手柄完美结合为一体",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "酒壶将玻璃容器的优雅弧线与电镀处理的金属壶嘴、手柄托和乌木手柄完美结合为一体。"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指该酒壶设计，不推及公司其他玻璃器",
+     "state": "inferred",
+     "basis": "来源指单件设计",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、材料与结合方式，不记容量",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "他受此尊称，主要来源于他本人在19世纪七八十年代设计的金属和玻璃制品。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把它作为德雷瑟被誉为现代风格鼻祖的主要依据之一。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-hukin-and-heath-ch09",
+   "title": "休金和希思公司",
+   "description": "伯明翰玻璃制品生产商，德雷瑟1879至1881年为其设计酒壶。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "休金和希思公司（Hukin & Heath）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "休金和希思公司（Hukin & Heath）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "伯明翰",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "伯明翰玻璃制品生产商休金和希思公司"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "玻璃制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "伯明翰玻璃制品生产商"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "克里斯托弗·德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "从1879年到1881年，他为伯明翰玻璃制品生产商休金和希思公司（Hukin & Heath）设计了敞口葡萄酒壶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记地点、品类与德雷瑟的合作，不记公司沿革",
+     "state": "inferred",
+     "basis": "来源只作合作时段",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "从1879年到1881年"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该公司说明德雷瑟的小型制造商客户群。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "firm",
+   "role": "context",
+   "id": "institution-james-dixon-ch09",
+   "title": "詹姆斯·迪克森公司",
+   "description": "谢菲尔德的制造商，设实验室进行镀银工艺与合金材料试验。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "詹姆斯·迪克森公司（James Dixon & Sons）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "詹姆斯·迪克森公司（James Dixon & Sons）"
+      }
+     ]
+    },
+    {
+     "key": "locations",
+     "value": "谢菲尔德",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "德雷瑟还为谢菲尔德的詹姆斯·迪克森公司（James Dixon & Sons）工作过"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "镀银工艺和合金材料生产",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这些公司都设有实验室，用来进行镀银工艺和合金材料生产的试验"
+      }
+     ]
+    },
+    {
+     "key": "key_persons",
+     "value": "克里斯托弗·德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "德雷瑟还为谢菲尔德的詹姆斯·迪克森公司（James Dixon & Sons）工作过"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记地点、试验方向与德雷瑟的合作，不记公司沿革",
+     "state": "inferred",
+     "basis": "来源只作成本说明",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "这种工艺相比银质材料降低了产品价格。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以该公司实验室说明电镀工艺降低成本的条件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-dresser-japanese-influence-ch09",
+   "title": "德雷瑟的跨文化装饰兴趣",
+   "description": "来源所述德雷瑟对日本设计的兴趣及其在器物上的体现。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "德雷瑟在他感兴趣的各种文化类型装饰品中"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "1884年为历史陶器公司设计的“上海”与“波斯”品牌的盘子以及1890年为奥特尔陶器公司设计的彩色花瓶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "例如1884年为历史陶器公司（Old Hall Earthenware Company）设计的“上海”与“波斯”品牌的盘子以及1890年为奥特尔陶器公司（Ault Pottery）设计的彩色花瓶。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "他对日本艺术、建筑和手工艺的深入研究很可能影响了他后来简洁设计风格的形成",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "他对日本艺术、建筑和手工艺的深入研究很可能影响了他后来简洁设计风格的形成"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的兴趣、出访与器物，不把影响写成确定因果",
+     "state": "inferred",
+     "basis": "来源用“很可能”限定",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "很可能影响了"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源用“很可能”限定日本研究对其简洁风格的影响。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-dresser-anti-eclectic-ch09",
+   "title": "德雷瑟反对风格杂糅混合",
+   "description": "德雷瑟反对各种风格杂糅混合的设计，并反对特定时代装饰具有不可超越价值的观念。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德雷瑟反对各种风格杂糅混合的设计，常被誉为现代风格的鼻祖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0065",
+       "quote": "需要强调的是，德雷瑟反对各种风格杂糅混合的设计，常被誉为现代风格的鼻祖。"
+      }
+     ]
+    },
+    {
+     "key": "critiques",
+     "value": "他反对普金甚至约翰·拉斯金的原教旨主义观念——认为特定时代装饰品（如哥特风格）具有不可超越的装饰价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "他反对普金甚至约翰·拉斯金的原教旨主义观念——认为特定时代装饰品（如哥特风格）具有不可超越的装饰价值。"
+      }
+     ]
+    },
+    {
+     "key": "context",
+     "value": "与森佩尔一样，他也把装饰从产品的主体结构中剥离开来，但与森佩尔相比，德雷瑟 肯定了装饰品为人们带来的正面价值",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "与森佩尔一样，他也把装饰从产品的主体结构中剥离开来，但与森佩尔相比，德雷瑟 肯定了装饰品为人们带来的正面价值。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述的反对立场与评价，不记其全部美学主张",
+     "state": "inferred",
+     "basis": "来源只作思想对照",
+     "evidence": [
+      {
+       "block": "S0061",
+       "quote": "这种思想与欧文·琼斯《装饰法则》中的观点不谋而合。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源把他与森佩尔、琼斯并列为肯定装饰价值的一路。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "ceramic",
+   "role": "context",
+   "id": "work-dresser-shanghai-persian-plates-ch09",
+   "title": "“上海”与“波斯”盘子",
+   "description": "德雷瑟1884年为历史陶器公司设计的两个品牌盘子。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "盘子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "设计的“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "key": "title_original",
+     "value": "“上海”与“波斯”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "克里斯托弗·德雷瑟",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "德雷瑟对于不同文化风格装饰的兴趣显而易见"
+      }
+     ]
+    },
+    {
+     "key": "manufacturers",
+     "value": "历史陶器公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "1884年为历史陶器公司（Old Hall Earthenware Company）设计的“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "key": "design_date",
+     "value": "1884年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "1884年为历史陶器公司（Old Hall Earthenware Company）设计的“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段只记品牌与公司",
+     "evidence": []
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡指两个品牌盘子的设计，不推及该公司其他产品",
+     "state": "inferred",
+     "basis": "来源指两个品牌",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "“上海”与“波斯”品牌的盘子"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记年份、品牌与厂商，不记图案细节",
+     "state": "inferred",
+     "basis": "来源只作兴趣说明",
+     "evidence": [
+      {
+       "block": "S0066",
+       "quote": "德雷瑟对于不同文化风格装饰的兴趣显而易见"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以这两个品牌说明德雷瑟对不同文化风格装饰的兴趣。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "theory",
+   "role": "context",
+   "id": "idea-dresser-not-precursor-ch09",
+   "title": "德雷瑟非新风格先驱论",
+   "description": "来源对德雷瑟作品历史位置的判断：联想起现代主义形式，却不是新风格的先驱。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "德雷瑟的葡萄酒壶、水罐和茶具设计让人联想起后来20世纪20年代现代主义运动中兴起的设计形式，但它们并不能算做新设计风格的先驱",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "虽然，德雷瑟的葡萄酒壶、水罐和茶具设计让人联想起后来20世纪20年代现代主义运动中兴起的设计形式，但它们并不能算做新设计风格的先驱。"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "相反，它们是森佩尔和琼斯设计思想的产物，也是德雷瑟自己对产品功能和形式之间关系的思考结晶",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "相反，它们是森佩尔和琼斯设计思想的产物，也是德雷瑟自己对产品功能和形式之间关系的思考结晶"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源的历史位置判断，不另作风格分期",
+     "state": "inferred",
+     "basis": "来源只作补充",
+     "evidence": [
+      {
+       "block": "S0067",
+       "quote": "还受益于对自然界图样和构成法则的探索。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源明确反对把德雷瑟直接算作新设计风格的先驱。",
+   "questions": ""
+  }
+ ]
+}

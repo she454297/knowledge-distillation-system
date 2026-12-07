@@ -1,0 +1,1239 @@
+{
+  "doc_id": "2026-design-history-ch02-early-civilization",
+  "batch": "batch-04",
+  "units": [
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "concept",
+      "role": "subject",
+      "id": "term-hieroglyph-ch02",
+      "title": "埃及象形文字（hieroglyphs）",
+      "aliases": [
+        "hieroglyphs",
+        "象形文字",
+        "圣书体"
+      ],
+      "description": "埃及人设计的象形文字系统，希腊人称之为 hieroglyphs；最早可追溯至公元前 3100 年左右的第一王朝早期，已知最晚雕刻于公元前 394 年。来源强调它没有走向抽象表音，而是保留了大量象形体。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "hieroglyphs",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）"
+            }
+          ]
+        },
+        {
+          "key": "term_language",
+          "value": "希腊语（得名）；书写语言为埃及语。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "来源于“hieros”（神圣的）和“glyphein”（雕刻）"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "象形文字",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "他们设计了一种象形文字系统"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "以描绘生物或物体的象形体为主的文字系统；一部分字符音形一致，其余仍是象形体，未被改造为与口语对应的书写文字。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "即使某一些象形文字音形一致，但其他的都是用以描绘生物或物体的象形体"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源把埃及的选择与苏美尔对照：埃及没有采用楔形文字发展出的抽象音标符号，而是保留了象形系统；作者以「对来世的重视」解释这一取向，属推测性说明。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "埃及人并没有采用楔形文字发展成的抽象音标符号"
+            },
+            {
+              "block": "S0059",
+              "quote": "埃及人对来世的重视可能也有助于解释他们为何会采取不太实际的方法"
+            }
+          ]
+        },
+        {
+          "key": "first_attested",
+          "value": "公元前 3100 年左右的第一王朝早期；已知最晚的雕刻为公元前 394 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "最早的象形文字可以追溯至公元前3100年左右的第一王朝早期"
+            },
+            {
+              "block": "S0059",
+              "quote": "已知最晚的象形文字雕刻于公元前394年"
+            }
+          ]
+        },
+        {
+          "key": "narrower_terms",
+          "value": "祭祀体（hieratic，流线型象形文字）、世俗体（demotic，更易驾驭的书写形式）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "记录员在上面用最早被称为“祭祀体”（hieratic）的流线型象形文字来记录文本"
+            },
+            {
+              "block": "S0060",
+              "quote": "更受欢迎且更容易驾驭的书写形式被希腊人称为“世俗体”（demotic）"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "concept",
+          "state": "inferred",
+          "basis": "指一套文字符号体系，非材料、工艺或器物类型",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "作为一种文字系统"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理该系统的性质、年代与三种书体名称；字符表、释读史与语法不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0059、S0060 只给性质、年代与书体名",
+          "evidence": [
+            {
+              "block": "S0059",
+              "quote": "他们设计了一种象形文字系统"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明文字设计存在分岔：同样的「看图认字」起点，苏美尔走向抽象表音，埃及留在图像一侧。",
+      "questions": "来源称「对来世的重视」导致埃及不走表音路线，这是否为学界共识未加说明；「已知最晚」的判定依据也未给出。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "term",
+      "sub_type": "material",
+      "role": "subject",
+      "id": "term-papyrus-ch02",
+      "title": "纸莎草纸（papyrus）",
+      "aliases": [
+        "papyrus",
+        "纸莎草纸"
+      ],
+      "description": "以纸莎草植物编成的薄条带浸湿、晒干后，借植物胶状汁液黏合而成的柔韧书写材料，用来替代苏美尔人的泥板。来源称这种材料催生了「书」这一保存信息的新事物。",
+      "fields": [
+        {
+          "key": "term_original",
+          "value": "papyrus",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "“纸莎草纸”（papyrus）得名于同名植物"
+            }
+          ]
+        },
+        {
+          "key": "term_zh",
+          "value": "纸莎草纸",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "“纸莎草纸”（papyrus）得名于同名植物"
+            }
+          ]
+        },
+        {
+          "key": "definition",
+          "value": "把纸莎草植物编成薄条带，浸湿后在阳光下晒干，使胶状的植物汁液把条带黏合在一起而成的柔韧书写材料。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "这种材料是将纸莎草植物编制成薄条带，浸湿后在阳光下晒干"
+            },
+            {
+              "block": "S0060",
+              "quote": "以便胶状的植物汁液将纸莎草条带黏合在一起"
+            }
+          ]
+        },
+        {
+          "key": "scope_note",
+          "value": "来源只把它当作泥板的替代材料与「书」的载体来叙述，未给产地、尺寸与制作工具；其过渡形态是埃及卷轴。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "其过渡形式是埃及卷轴"
+            }
+          ]
+        },
+        {
+          "key": "material_properties",
+          "value": "柔韧，可卷；相比泥板更轻便。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "他们创造了一种柔韧的材料来代替苏美尔人笨重的泥板"
+            }
+          ]
+        },
+        {
+          "key": "term_type",
+          "value": "material",
+          "state": "inferred",
+          "basis": "指一种书写载体材料，来源以其原料与制法界定",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "将纸莎草植物编制成薄条带"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只处理材料本身与其替代关系；卷轴的装帧、书写格式与文献内容不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0060 一块交代材料、制法与得名",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "这种材料发展出一种保存信息的新事物：书"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把材料替换写成信息形态变化的前提：正因为可以卷起来，文本才成为「一本书」而不是一块板。",
+      "questions": "来源未说明纸莎草纸与后来纸张的差别，也未给卷轴的长度规格。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "manufacturing",
+      "role": "subject",
+      "id": "procedure-papyrus-making-ch02",
+      "title": "纸莎草纸的制作",
+      "description": "把纸莎草编成薄条带，浸湿后在阳光下晒干，靠植物汁液的胶性把条带黏合成片。来源只给这三步，未给工具与尺寸。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "纸莎草纸制作（编条带—浸湿—日晒黏合）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "将纸莎草植物编制成薄条带，浸湿后在阳光下晒干"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "替代笨重的泥板，作为书写与记录的材料。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "创造了一种柔韧的材料来代替苏美尔人笨重的泥板"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "纸莎草植物。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "将纸莎草植物编制成薄条带"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "① 把纸莎草编成薄条带；② 浸湿；③ 在阳光下晒干，使胶状汁液把条带黏合在一起。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "浸湿后在阳光下晒干，以便胶状的植物汁液将纸莎草条带黏合在一起"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "可书写的柔韧薄片；其过渡形态为埃及卷轴。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "其过渡形式是埃及卷轴"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记编条带、浸湿、日晒三步；不含条带宽度、压合方式与干燥时长，这些来源均未给出。",
+          "state": "inferred",
+          "basis": "S0060 是唯一相关块，仅一句交代三步",
+          "evidence": [
+            {
+              "block": "S0060",
+              "quote": "以便胶状的植物汁液将纸莎草条带黏合在一起"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此说明一种材料的成立全靠「胶」这一自然属性被利用，而不是靠新工具。",
+      "questions": "来源未说明条带是纵横交错还是同向排列，也未说明是否需压平。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "publication",
+      "sub_type": "book",
+      "role": "subject",
+      "id": "publication-book-of-the-dead-ch02",
+      "title": "《死亡之书》（Book of the Dead）",
+      "aliases": [
+        "Book of the Dead"
+      ],
+      "description": "置于死者陵墓中、用来帮助死者在来世渡过难关的咒语集；来源称其为最著名的埃及卷轴，且不止一个版本，富人会委托制作属于自己的抄本。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "Book of the Dead",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0061",
+              "quote": "最著名的埃及卷轴是《死亡之书》（Book of the Dead）"
+            }
+          ]
+        },
+        {
+          "key": "publication_type",
+          "value": "咒语集／随葬卷轴（非刊印出版物，按抄本流传）。",
+          "state": "inferred",
+          "basis": "来源称其为卷轴、有多个版本、由富人委托抄本，未提刊印或出版者",
+          "evidence": [
+            {
+              "block": "S0061",
+              "quote": "《死亡之书》不止有一个版本，因为一些富人委托制作了属于他们自己的抄本"
+            }
+          ]
+        },
+        {
+          "key": "year_range",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0061；来源只述其用途与抄本情况，未给成书年代或版本年代"
+        },
+        {
+          "key": "authors_editors",
+          "value": "抄写员记录象形文字文本，艺术家以有限的几种有色颜料绘制图片，两者共同制作。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0061",
+              "quote": "抄写员记录象形文字文本，艺术家用有限的几种有色颜料绘制图片"
+            }
+          ]
+        },
+        {
+          "key": "contents",
+          "value": "帮助死者在来世渡过难关的咒语；文本与图片组合，图像用以补充较抽象的象形文字符号。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0061",
+              "quote": "用来帮助死者在来世渡过难关的一段咒语"
+            },
+            {
+              "block": "S0061",
+              "quote": "意识到图像可以在叙述时对更抽象的象形文字符号进行补充"
+            }
+          ]
+        },
+        {
+          "key": "audience",
+          "value": "富人委托制作属于自己的抄本。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0061",
+              "quote": "一些富人委托制作了属于他们自己的抄本"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记其性质、用途与制作分工；具体篇章、图像母题与各版本差异不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0061 一块概述性质、用途与抄本制度",
+          "evidence": [
+            {
+              "block": "S0061",
+              "quote": "它是被放置于死者陵墓之中"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它当作「文本＋图像」合编的最早成熟例子：排版问题在这里第一次出现，即图如何补文字的不足。",
+      "questions": "来源未给任何具体抄本的年代与藏地，也未说明「不止一个版本」的版本差异。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "procedure",
+      "sub_type": "forming",
+      "role": "subject",
+      "id": "procedure-egyptian-core-pottery-ch02",
+      "title": "木芯贴敷制陶（陶轮应用之前）",
+      "description": "古王朝应用陶轮之前，埃及工匠把黏土片贴敷于木芯上，晒干后移除木芯；大多数陶器由红棕色黏土制成，壶上雕刻或绘制几何图形与人物、动物、物件的风格化图案。",
+      "fields": [
+        {
+          "key": "action_name",
+          "value": "木芯贴敷成形（core-forming）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "工匠们将黏土片贴敷于木芯上，晒干后移除木芯"
+            }
+          ]
+        },
+        {
+          "key": "purpose",
+          "value": "在无陶轮的条件下制作陶器（来源称古王朝之前如此）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "在古王朝应用陶轮之前"
+            }
+          ]
+        },
+        {
+          "key": "period_developed",
+          "value": "古王朝应用陶轮之前。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "在古王朝应用陶轮之前"
+            }
+          ]
+        },
+        {
+          "key": "inputs",
+          "value": "黏土（多为红棕色黏土）；木芯。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "大多数陶器都由红棕色黏土制成"
+            }
+          ]
+        },
+        {
+          "key": "tools",
+          "value": "木芯（成形内模）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "将黏土片贴敷于木芯上"
+            }
+          ]
+        },
+        {
+          "key": "steps",
+          "value": "① 把黏土片贴敷在木芯上；② 晒干；③ 移除木芯；④ 在壶上雕刻或绘制装饰。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "晒干后移除木芯"
+            },
+            {
+              "block": "S0062",
+              "quote": "在陶壶上，工匠们雕刻或绘制几何图形"
+            }
+          ]
+        },
+        {
+          "key": "outputs",
+          "value": "陶壶等器物，饰有几何图形与人物、动物、物件的风格化图案。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "内容涉及人物、动物、物件的风格化装饰图案"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记成形步骤与装饰方式；烧成、胎土配比与木芯材质来源均未给出。",
+          "state": "inferred",
+          "basis": "S0062 一块交代成形与装饰，未涉及烧制",
+          "evidence": [
+            {
+              "block": "S0062",
+              "quote": "晒干后移除木芯"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此对照前文的陶轮：同样的器物，靠内模而不是靠旋转来获得圆形。",
+      "questions": "来源未说明木芯如何取出（是否可拆），也未说明此法与陶轮法的产品差异。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "institution",
+      "sub_type": "workshop",
+      "role": "context",
+      "id": "institution-royal-glass-workshop-ch02",
+      "title": "埃及皇家玻璃工坊",
+      "description": "雇用了专业玻璃工人、制造受严格限制的玻璃物品的皇家工坊；产品不向普通民众提供，只有包括祭司阶层在内的上层社会才能委托制造。",
+      "fields": [
+        {
+          "key": "official_name",
+          "value": "皇家工坊（来源未给专名）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "玻璃物品的制造被严格限制在雇用了专业玻璃工人的皇家工坊中进行"
+            }
+          ]
+        },
+        {
+          "key": "ownership_form",
+          "value": "宫廷工坊（附属于王室，非独立商号）。",
+          "state": "inferred",
+          "basis": "来源称其为「皇家工坊」，产品只供上层委托",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "只有包括祭司阶层成员在内的埃及上层社会才能委托工坊制造这些物品"
+            }
+          ]
+        },
+        {
+          "key": "founded",
+          "value": "公元前 1500 年左右，新王朝时期开始。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "公元前1500年左右，埃及工匠在新王朝时期开始时发现了一种生产玻璃壶的特殊方法"
+            }
+          ]
+        },
+        {
+          "key": "locations",
+          "value": "埃及（来源未给具体城市）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "埃及也因玻璃制造而闻名"
+            }
+          ]
+        },
+        {
+          "key": "workforce",
+          "value": "专业玻璃工人。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "雇用了专业玻璃工人的皇家工坊"
+            }
+          ]
+        },
+        {
+          "key": "production_lines",
+          "value": "玻璃壶、装香水的小瓶（有鱼形等形状设计，见彩图 2）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "有为富有的客户制造的用于装香水的小瓶子"
+            }
+          ]
+        },
+        {
+          "key": "distribution",
+          "value": "包括祭司阶层成员在内的埃及上层社会；不向普通民众提供。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "并不向普通民众提供"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记该工坊的隶属、人员与产品范围；工坊规模、工序与工资关系不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0063 只给限制条件、人员与产品",
+          "evidence": [
+            {
+              "block": "S0063",
+              "quote": "被严格限制在雇用了专业玻璃工人的皇家工坊中进行"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它说明「稀缺由制度制造」：技术已有，但产品被工坊建制与阶层准入限制住。",
+      "questions": "来源未给工坊的地点与规模，也未说明玻璃工人是否为奴隶或自由民。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "furniture",
+      "role": "subject",
+      "id": "work-hetepheres-furniture-ch02",
+      "title": "赫特弗瑞丝王后的一套家具",
+      "description": "吉萨大金字塔附近出土、属王后赫特弗瑞丝的一套家具碎片，包括镀金扶手椅、轿椅、木制头靠、嵌入踏足板但无床头板的床，以及放梳妆用品与珠宝的储物箱。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0065；来源只称「一套家具」，未给各件名称或藏品号"
+        },
+        {
+          "key": "object_type",
+          "value": "家具组（座椅、头靠、床、储物箱）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "发现的碎片包括一个镀金扶手椅，一个轿子或运输用的椅子，一个木制头靠"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "木为主要材料；扶手椅有镀金饰面。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "一个镀金扶手椅"
+            },
+            {
+              "block": "S0065",
+              "quote": "一张嵌入了踏足板但没有床头板的床"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "赫特弗瑞丝生活于第四王朝（公元前 2686—公元前 2613 年）。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）"
+            }
+          ]
+        },
+        {
+          "key": "client",
+          "value": "王后赫特弗瑞丝，法老基奥普斯（胡夫）之母。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "宫廷起居与出行（含一张轿子或运输用的椅子）；体现最富有者才能享受的奢侈与舒适。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "这些碎片体现了只有最富有的埃及人才能享受到的奢侈和舒适"
+            }
+          ]
+        },
+        {
+          "key": "condition",
+          "value": "以碎片形式发现。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "发现的碎片包括一个镀金扶手椅"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "吉萨大金字塔附近出土的这一套。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "在吉萨大金字塔附近，考古学家发现了"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述这一套出土家具；不含埃及家具的一般类型，也不含各件尺寸、木材种类与修复情况。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "考古学家发现了属于王后赫特弗瑞丝（Hetepheres）"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记构件清单与所属；各件的结构做法、榫接方式与装饰母题不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0065 一块列出构件与所属，未涉结构",
+          "evidence": [
+            {
+              "block": "S0065",
+              "quote": "以及放置梳妆用品和珠宝的储物箱等"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它把「家具」确立为可考的宫廷设计对象：一套家具的构件清单本身就是一份设计任务书。",
+      "questions": "来源未说明这套家具是实用器还是随葬明器，两者在埃及墓中常并存。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "furniture",
+      "role": "subject",
+      "id": "work-tutankhamun-throne-ch02",
+      "title": "图坦卡蒙的木质王座",
+      "description": "图坦卡蒙陵墓出土的木质王座，饰以叙事性绘画（彩图 3），椅背为法老与王后的浮雕象；扶手为镂空眼镜蛇神形象，翼端椭圆内有「上下埃及之王」的象形文字，扶手前端饰狮头与狮腿熊爪。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0066；来源只称「木质王座」，未给藏品名或编号"
+        },
+        {
+          "key": "object_type",
+          "value": "王座（带扶手与靠背的座椅）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "其中值得一提的是他的木质王座"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "木；饰面与雕刻细节来源未给材质。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "他的木质王座，饰以丰富的叙事性绘画"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "图坦卡蒙统治的新王朝，公元前 1333 年至公元前 1323 年；陵墓于 1922 年发现。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333— 公元前1323年）"
+            },
+            {
+              "block": "S0066",
+              "quote": "于1922年发现的图坦卡蒙陵墓中满是家具和其他物品"
+            }
+          ]
+        },
+        {
+          "key": "client",
+          "value": "法老图坦卡蒙。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "其中值得一提的是他的木质王座"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "装饰既有叙事性又含象征性，用以标志国王身份、强调其超越普通人的重要性；这种象征含义为法老的现世与来世而设。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "精致的装饰既有叙事性又包含象征性，暗示着它作为国王身份的标志"
+            },
+            {
+              "block": "S0066",
+              "quote": "这种象征含义是为法老的现世和来世所准备的"
+            }
+          ]
+        },
+        {
+          "key": "markings",
+          "value": "椅背：法老与王后的浮雕象；扶手：镂空雕刻的眼镜蛇神，翼端椭圆内铭刻象形文字「上下埃及之王」；扶手前端：狮头与狮腿熊爪。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "椅靠背装饰着华丽灿烂的法老和王后的浮雕象"
+            },
+            {
+              "block": "S0066",
+              "quote": "象形文字含义为“上下埃及之王”"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图坦卡蒙陵墓出土的这一件；来源以「彩图 3」指称其图像，本转移文件中无该图版。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "饰以丰富的叙事性绘画（彩图3）"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡只描述图坦卡蒙墓中这一件王座；不含其尺寸、木材种类与修复史，也不含图像场景的具体内容。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "他的木质王座"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记构件、装饰位置与象征判断；图像的具体场景内容与工匠归属不在本卡范围内。",
+          "state": "inferred",
+          "basis": "S0066 一块描述装饰位置与含义，未给工匠与尺寸",
+          "evidence": [
+            {
+              "block": "S0066",
+              "quote": "王座扶手为镂空雕刻的眼镜蛇神的形象"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它当作「器物承担政治表述」的典型：椅子的每个构件都在说这个座位属于谁。",
+      "questions": "彩图 3 未随文本提供，无法核对图像细节；来源也未说明王座是否实用器。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "work",
+      "sub_type": "furniture",
+      "role": "subject",
+      "id": "work-egypt-folding-chair-ch02",
+      "title": "图 2.07 埃及木质折椅",
+      "description": "中王朝时期出现的木质折椅，由两个交叉相扣、带弧形支撑面的木质框架组合而成；来源称其为首个可折叠、便于携带的家具，并推测多用作军官的便椅。",
+      "fields": [
+        {
+          "key": "title_original",
+          "value": "（无值）",
+          "state": "not_found",
+          "scope": "本批块 S0067–S0072；来源只给中文「折椅」「折凳」，未附原语言名称"
+        },
+        {
+          "key": "object_type",
+          "value": "折叠椅（X 形交叉框架）",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0067",
+              "quote": "出现了一种有着独特用途的木质折椅"
+            }
+          ]
+        },
+        {
+          "key": "materials",
+          "value": "木（框架）；座面以布或皮包覆在支架上。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0068",
+              "quote": "折椅一般是由布或皮一类的材料包覆在支架上的"
+            }
+          ]
+        },
+        {
+          "key": "design_date",
+          "value": "中王朝时期，具体在公元前 2040 至公元前 1674 年间的某个时间。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0067",
+              "quote": "具体是在公元前2040至公元前1674年的某个时间"
+            }
+          ]
+        },
+        {
+          "key": "design_rationale",
+          "value": "由两个交叉相扣、带弧形支撑面的木质框架组合而成；可折叠、便于携带；弧形支座之间的空间被利用为设计的一部分。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0067",
+              "quote": "由两个交叉相扣的带有弧形支撑面的木质框架组合而成"
+            }
+          ]
+        },
+        {
+          "key": "intended_use",
+          "value": "最有可能用作军官的便椅。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0067",
+              "quote": "折凳最有可能用作军官的便椅"
+            }
+          ]
+        },
+        {
+          "key": "instances",
+          "value": "图 2.07：图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0072",
+              "quote": "图 2.07：图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年"
+            }
+          ]
+        },
+        {
+          "key": "instance_boundary",
+          "value": "本卡记折椅这一器型与它的设计要点；图 2.07 所示实例出自图坦卡蒙墓，年代晚于中王朝的器型起点。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0072",
+              "quote": "图坦卡蒙墓中出土的折叠椅"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记结构、材料与用途推断；折叠机构的连接件做法、尺寸与承重来源均未给出。",
+          "state": "inferred",
+          "basis": "S0067、S0068、S0072 只给结构描述、包覆材料与一条图注",
+          "evidence": [
+            {
+              "block": "S0067",
+              "quote": "其设计的独创性体现在由两个交叉相扣的带有弧形支撑面的木质框架组合而成"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源把它列为埃及家具对设计史的两项贡献：可折叠（便携）与利用零散空间。",
+      "questions": "正文一处称「发现于图坦卡蒙墓中的折叠床」，图注却作「折叠椅」，床与椅不一致，来源未说明；中王朝的器型起点与图例年代相差数百年，也不清楚图例是否同一型制。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "subject",
+      "id": "idea-furniture-status-and-afterlife-ch02",
+      "title": "家具作为身份标志与来世用品",
+      "description": "本章的判断：埃及家具的规格与装饰承担社会地位与王权的表述——仪式性椅子的高度暗示坐者地位，皇室家具的装饰兼具叙事与象征；同时，富人相信物件在死后世界仍然有用，因此奢侈家具随葬。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "在埃及，家具不只满足使用：座椅高度暗示坐者的社会地位，皇室家具的装饰以叙事与象征标志王权；富人因相信物件在死后世界仍有用，而把奢侈品随葬。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0068",
+              "quote": "其高度暗示着所坐人的社会地位"
+            },
+            {
+              "block": "S0070",
+              "quote": "富人相信这些物件在死后世界也会有用"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "尽管埃及工匠为满足大众所需生产日常用品，但是他们还专门为富人制作奢侈品，而这种对奢侈品的兴趣很大程度上是源于富人相信这些物件在死后世界也会有用。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0070",
+              "quote": "他们还专门为富人制作奢侈品"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "埃及家具的普遍性可从大量卷轴、壁画与浅浮雕中见出，说明家具制造在当时是重要行业；具体设计者多不可考。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0069",
+              "quote": "这告诉我们，家具制造在此时是一个重要的行业"
+            },
+            {
+              "block": "S0069",
+              "quote": "具体的设计者尚不明确"
+            },
+            {
+              "block": "S0064",
+              "quote": "但他们首先将家中陈设物的制造转变成一种艺术形式"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "座椅普遍较矮，仪式性椅子例外，高度即地位；桌矮而少见，三腿桌存在；模拟人腿与动物足部的设计普遍，可能是皇室家具残留的动物象征；床只属富裕人家，穷人用稻草或羊毛垫子。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0068",
+              "quote": "以模拟人腿和动物足部的设计比较普遍"
+            },
+            {
+              "block": "S0068",
+              "quote": "床不是普及性的大众产品，只有富裕人家才有"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "社会地位；随葬；奢侈品",
+          "state": "inferred",
+          "basis": "主张的两个支点是地位表述与来世信仰",
+          "evidence": [
+            {
+              "block": "S0067",
+              "quote": "从设计的角度讲，它非常重要"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一功能判断及其器物证据；不涉及埃及丧葬制度的具体仪式，也不判断随葬家具是否实际使用过。",
+          "state": "inferred",
+          "basis": "S0066–S0070 均为器物描述加作者判断，无制度性文献",
+          "evidence": [
+            {
+              "block": "S0070",
+              "quote": "这种对奢侈品的兴趣很大程度上是源于富人相信这些物件在死后世界也会有用"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源用它解释埃及家具为何在形制上高度保守：一旦家具承载身份与来世，改动形制就等于改动礼制。",
+      "questions": "「高度暗示地位」与「动物足部是象征残余」两说都是作者的推断，来源未引具体研究；穷人用垫子一句也无实物例证。"
+    },
+    {
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "theory",
+      "role": "context",
+      "id": "idea-egypt-state-directed-building-ch02",
+      "title": "埃及的建造与工艺由国家主导",
+      "description": "本章的判断：埃及经济由国家控制，统治者为法老；国家扶持民用项目、工艺工坊与记录行政经济事务的官僚机构；大型建筑依赖大量奴隶，建成后又为画师、雕刻师等工匠创造机会。城市多为精英型仪礼中心，且没有苏美尔式的城邦体制。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "埃及的建造与工艺生产由国家主导：法老统治、经济由国家控制，国家扶持民用项目与工坊并以官僚机构记录经济事务；宏伟建筑靠大量奴隶完成，完工后又为画师与雕刻师创造工作机会。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0057",
+              "quote": "埃及经济由国家控制，其统治者是法老"
+            },
+            {
+              "block": "S0057",
+              "quote": "国家还扶持民用项目、工艺工坊和记录行政经济事务的大型官僚机构"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0058",
+              "quote": "如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑"
+            }
+          ]
+        },
+        {
+          "key": "context",
+          "value": "埃及可耕地比苏美尔更有限，人口分布更广；城市倾向于成为精英型仪礼中心，没有类似苏美尔的城邦体制，农村公社经演变凝聚为单一王朝。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0056",
+              "quote": "这些城市倾向于成为精英型的 仪礼中心"
+            },
+            {
+              "block": "S0056",
+              "quote": "埃及也没有类似于苏美尔的城邦体制"
+            }
+          ]
+        },
+        {
+          "key": "arguments",
+          "value": "主要商品为农产品，余粮入大粮仓；大型建造由建筑师与工程师设计神庙、金字塔、陵墓与方尖碑，饰以壁画与铭文；建筑一旦完工即给画师与雕刻师创造机会。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0057",
+              "quote": "剩余的粮食储存在大粮仓中以备未来所需"
+            },
+            {
+              "block": "S0058",
+              "quote": "同时，建筑一旦完工就给各式工匠创造了机会"
+            }
+          ]
+        },
+        {
+          "key": "key_terms",
+          "value": "国家控制；奴隶劳动；仪礼中心",
+          "state": "inferred",
+          "basis": "主张的三个支点是所有制、劳动力与城市性质",
+          "evidence": [
+            {
+              "block": "S0056",
+              "quote": "埃及也没有类似于苏美尔的城邦体制"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "本卡只记录这一国家主导的判断与其证据；不评估奴隶制规模，也不涉及埃及行政机构的具体层级。",
+          "state": "inferred",
+          "basis": "S0056–S0058 三块给出经济、城市与建造三项陈述",
+          "evidence": [
+            {
+              "block": "S0057",
+              "quote": "国家还扶持民用项目、工艺工坊"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "来源以此对照苏美尔：两河流域的设计需求来自城邦竞争，埃及的设计需求来自王权工程。",
+      "questions": "「大量奴隶」的规模来源未给数据；「城市是仪礼中心」也缺人口与面积佐证。"
+    }
+  ],
+  "mentions": []
+}

@@ -1,0 +1,1471 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-12",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-torvald-bindesboll-ch12",
+   "title": "托瓦尔·宾德斯波尔",
+   "description": "创作有着强烈颜色的粗犷旋曲陶器样式、挑战餐具典雅传统的丹麦设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Torvald Bindesbøll",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "托瓦尔·宾德斯波尔（Torvald Bindesbøll, 1846—1908年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1846—1908年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "托瓦尔·宾德斯波尔（Torvald Bindesbøll, 1846—1908年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "陶器设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "创作出有着强烈颜色的粗犷旋曲陶器样式"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "粗犷旋曲陶器样式；先后在乌特斯莱乌沃曼陶器厂与渥尔比科本哈文·莱沃瑞法布里克工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "创作出有着强烈颜色的粗犷旋曲陶器样式，挑战了餐具的典雅传统"
+      },
+      {
+       "block": "S0261",
+       "quote": "他开始是在乌特斯莱乌（Utterslev）的沃曼陶器厂，后来是在渥尔比（Valby）的科本哈文·莱沃瑞法布里克（København Lervarefabrik）工作"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述陶器样式与工作厂，不记全部作品",
+     "state": "inferred",
+     "basis": "来源只作背景",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "民间文化同样是斯堪的纳维亚民族浪漫主义的基础"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为丹麦粗犷陶器的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-georg-jensen-ch12",
+   "title": "乔治·杰森",
+   "description": "以新艺术风格制作首饰、后开办工作室生产银器和餐具的丹麦银匠。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Georg Jensen",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "乔治·杰森（Georg Jensen, 1866—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1935年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "乔治·杰森（Georg Jensen, 1866—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "丹麦银匠",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "丹麦银匠乔治·杰森（Georg Jensen, 1866—1935年）"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "在哥本哈根1904年开办自己的工作室生产银器和餐具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "在哥本哈根1904年开办自己的工作室生产银器和餐具之前，开始用新艺术风格制作首饰"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述银器活动，不记全部产品目录",
+     "state": "inferred",
+     "basis": "来源另记装饰特征",
+     "evidence": [
+      {
+       "block": "S0261",
+       "quote": "杰森的银器广泛运用了雕刻细节做丰富的装饰，其装饰直接根据自然而创造"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为斯堪的纳维亚银器新艺术的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "context",
+   "id": "building-finnish-pavilion-1900-ch12",
+   "title": "1900年巴黎博览会芬兰馆",
+   "description": "格塞利乌斯、林格伦和沙里宁的建筑公司为1900年法国国际博览会设计的芬兰馆中央大厅。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "博览会芬兰馆中央大厅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "的建筑公司为1900年的法国国际博览会所设计的芬兰馆中央大厅中"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "巴黎",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "“民族浪漫主义”风格在巴黎首次展现于国际观众面前"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1900年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "为1900年的法国国际博览会所设计的芬兰馆中央大厅"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "赫曼·格——塞利乌斯、阿勒玛斯·林格伦、埃利尔·沙里宁的建筑公司",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "赫曼·格——塞利乌斯（Herman Gesellius, 1874—1916年）、阿勒玛斯·林格伦（Armas Lindgren, 1874—1929年）和埃利尔·沙里宁（Eliel Saarinen, 1873—1950年）的建筑公司"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述展馆身份与设计者，不记全部室内陈设",
+     "state": "inferred",
+     "basis": "来源另记壁画",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "在这儿，人们可以看到传统教堂的拱形穹顶上有由艺术家阿克塞利·卡伦-卡勒拉（Akseli Gallen-Kallela, 1865—1931年）所画的受芬兰历史和文化所启发的爱国主义壁画"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为芬兰民族浪漫主义的国际首次展现。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "context",
+   "id": "institution-iris-studio-ch12",
+   "title": "鸢尾花工作室",
+   "description": "由斯派尔在芬兰波尔沃成立、运转于1897至1902年、生产简单装饰陶器与家具金属制品的工作室。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "鸢尾花工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "展馆里的鸢尾花屋（Iris Room）是由鸢尾花工作室搭建的"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "运转于1897至1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "运转于1897至1902年的这家工作室"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "肯特·路易斯·斯派尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "该工作室由瑞典人肯特·路易斯·斯派尔（Count Louis Sparre, 1863—1964年）在芬兰东部小城波尔沃（Porvoo）成立"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "仅生产由威利·芬奇设计的简单装饰的陶器以及家具和金属制品",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "仅生产由盎格鲁裔比利时设计师威利·芬奇（Willy Finch, 1854—1930年）设计的简单装饰的陶器以及家具和金属制品"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述创建与产品，不记全部设计委托",
+     "state": "inferred",
+     "basis": "来源另记创办范例",
+     "evidence": [
+      {
+       "block": "S0262",
+       "quote": "之前已经参观过利伯提百货公司和莫里斯红屋的斯派尔把清楚记得的英国装饰艺术运动作为他自己公司的范例"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为芬兰综合艺术的工艺机构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "context",
+   "id": "building-hvitrask-ch12",
+   "title": "维特拉斯科",
+   "description": "格塞利乌斯、林格伦和沙里宁1902年在赫尔辛基城外为自己修建的住所和工作室群。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "住所和工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "被称作“维特拉斯科”（Hvitrask）的复杂住所和工作室中"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "赫尔辛基城外",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "在他们1902年为自己在赫尔辛基城外修建的"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1902年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "在他们1902年为自己在赫尔辛基城外修建的被称作“维特拉斯科”（Hvitrask）的复杂住所和工作室中"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "格塞利乌斯、林格伦和沙里宁",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "可以看到格塞利乌斯、林格伦和沙里宁受到了“艺术与手工艺运动”"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑群与设计取向，不记全部室内设计",
+     "state": "inferred",
+     "basis": "来源另记室内设计",
+     "evidence": [
+      {
+       "block": "S0266",
+       "quote": "他们也设计家具、地毯，以及有一种北欧风格的其他面貌的室内设计"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为艺术与手工艺工作社区理念的建筑实践。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-stile-liberty-ch12",
+   "title": "自由风格／花风格",
+   "description": "意大利新艺术风格的几个名字之一，以经营新英国装饰风格的伦敦商店命名。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Stile Liberty",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "“自由风格”（Stile Liberty）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "自由风格",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "意大利的新艺术风格有几个名字，尤其是“花风格”（Stile Floreale）和“自由风格”（Stile Liberty）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "意大利的新艺术风格的名称之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "意大利的新艺术风格有几个名字"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "以经营19世纪晚期英格兰和国外的新英国装饰风格的伦敦商店而命名；另有“花风格”（Stile Floreale）一名",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "以经营19世纪晚期英格兰和国外的新英国装饰风格的伦敦商店而命名"
+      },
+      {
+       "block": "S0268",
+       "quote": "尤其是“花风格”（Stile Floreale）"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "风格名",
+     "state": "inferred",
+     "basis": "来源以风格命名",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "意大利的新艺术风格"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记名称与命名来源，不记意大利新艺术全部形态",
+     "state": "inferred",
+     "basis": "来源另记发展状况",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "在发展一种能够指引市场所需产品的设计的现代风格方面，意大利几乎没有什么进步"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分意大利新艺术的命名。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "journal",
+   "role": "context",
+   "id": "publication-arte-decorativa-moderna-ch12",
+   "title": "《新装饰艺术》",
+   "description": "恩瑞克·特瓦兹与一群批评家成立、在意大利有着如《工作室》或《青年》地位的杂志。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "l'Arte Decorativa Moderna",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "《新装饰艺术》（l'Arte Decorativa Moderna）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "杂志",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "他与一群志同道合的批评家成立了《新装饰艺术》（l'Arte Decorativa Moderna）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "来源未给刊行年",
+     "state": "not_found",
+     "scope": "来源本段只记创办者、地位与相关展览",
+     "evidence": []
+    },
+    {
+     "key": "authors_editors",
+     "value": "恩瑞克·特瓦兹与一群志同道合的批评家",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "他与一群志同道合的批评家成立了《新装饰艺术》（l'Arte Decorativa Moderna）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记刊名、创办与地位，不记各期目录",
+     "state": "inferred",
+     "basis": "来源另记展览",
+     "evidence": [
+      {
+       "block": "S0268",
+       "quote": "特瓦兹和他的同事们还于1902年在都灵组织了一次重要展览"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为意大利新艺术风格的推广平台。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-carlo-bugatti-ch12",
+   "title": "卡罗·布加迪",
+   "description": "以借鉴日本、伊斯兰、罗马与非洲来源的华丽家具著称的意大利设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Carlo Bugatti",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "卡罗·布加迪（Carlo Bugatti, 1855—1940年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1855—1940年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "卡罗·布加迪（Carlo Bugatti, 1855—1940年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "他精心制作和装饰的华丽家具拥有借鉴了许多来源的原始品质"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "华丽家具；蜗牛屋室内设计；为伊斯坦布尔埃及赫迪夫妈妈的夏宫提供家具",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "他精心制作和装饰的华丽家具拥有借鉴了许多来源的原始品质"
+      },
+      {
+       "block": "S0270",
+       "quote": "布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌"
+      },
+      {
+       "block": "S0270",
+       "quote": "布加迪之前已经在伊斯坦布尔为埃及赫迪夫（Khedive）妈妈的夏宫提供家具"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述家具与室内设计，不记全部作品",
+     "state": "inferred",
+     "basis": "来源另记材料",
+     "evidence": [
+      {
+       "block": "S0269",
+       "quote": "羊皮画、雕绘木材、磨光金属以及将布加迪的家具区别于其他家具的更为严格地遵循历史风格的悬挂流苏"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为意大利新艺术家具的个人化代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "work",
+   "sub_type": "exhibition_display",
+   "role": "context",
+   "id": "work-snail-room-ch12",
+   "title": "蜗牛屋",
+   "description": "布加迪在都灵博览会上赢得金牌的室内设计，结合弧形椅子、循环形状与悬挂流苏。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "object_type",
+     "value": "室内设计",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "卡罗·布加迪",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌"
+      }
+     ]
+    },
+    {
+     "key": "client",
+     "value": "都灵博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "在都灵博览会上，布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌"
+      }
+     ]
+    },
+    {
+     "key": "instance_boundary",
+     "value": "本卡只记都灵博览会上获奖的蜗牛屋室内设计",
+     "state": "inferred",
+     "basis": "来源只记该次展出",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "在都灵博览会上，布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述获奖与形式，不记全部布加迪家具",
+     "state": "inferred",
+     "basis": "来源另记形式",
+     "evidence": [
+      {
+       "block": "S0270",
+       "quote": "它结合了弧形椅子、循环形状和散发着苏丹后宫特色的悬挂流苏（图12.30）"
+      }
+     ]
+    },
+    {
+     "key": "materials",
+     "value": "来源未给材料",
+     "state": "not_found",
+     "scope": "来源本段未记材料",
+     "evidence": []
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为意大利新艺术室内设计的获奖实例。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-adolfo-hohenstein-ch12",
+   "title": "阿道夫·海恩斯坦",
+   "description": "李珂尔蒂绘图工作室艺术指导，为歌剧与社会事件设计大量海报。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adolfo Hohenstein",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "阿道夫·海恩斯坦（Adolfo Hohenstein, 1854—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1854—1928年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "阿道夫·海恩斯坦（Adolfo Hohenstein, 1854—1928年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "李珂尔蒂绘图工作室艺术指导；海报设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "该公司的艺术指导是阿道夫·海恩斯坦（Adolfo Hohenstein, 1854—1928年）"
+      },
+      {
+       "block": "S0275",
+       "quote": "他自己就是一个优秀的海报设计师"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "《托斯卡》《福斯塔夫》《波西米亚人》《蝴蝶夫人》等歌剧海报；杂志封面、书籍插图、乐谱封面和明信片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "为歌剧作品如《托斯卡》（Tosca）、《福斯塔夫》（Falstaf）、《波西米亚人》（La Bohème）、《蝴蝶夫人》（Madam Butterfly）"
+      },
+      {
+       "block": "S0275",
+       "quote": "指导海报、杂志封面、书籍插图、乐谱封面和明信片的生产"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述海报与印刷活动，不记全部舞台设计",
+     "state": "inferred",
+     "basis": "来源另记早期职业",
+     "evidence": [
+      {
+       "block": "S0275",
+       "quote": "霍恩斯坦起初是在拉斯卡拉歌剧院（La Scala）和其他剧院做服装和布景设计师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为意大利商业平面艺术的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "term",
+   "sub_type": "style_name",
+   "role": "subject",
+   "id": "term-modernisme-ch12",
+   "title": "加泰罗尼亚现代主义（Modernisme）",
+   "description": "西班牙新艺术运动在加泰罗尼亚的名称，与对经济与政治力量的主张相联系。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "term_original",
+     "value": "Modernisme",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "这种风格被加泰罗尼亚人称作“现代主义”（Modernisme）"
+      }
+     ]
+    },
+    {
+     "key": "term_zh",
+     "value": "现代主义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "这种风格被加泰罗尼亚人称作“现代主义”（Modernisme）"
+      }
+     ]
+    },
+    {
+     "key": "definition",
+     "value": "新艺术风格的西班牙运动在加泰罗尼亚地区的名称",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "新艺术风格的西班牙运动的所在地是加泰罗尼亚地区（region of Catalonia）"
+      }
+     ]
+    },
+    {
+     "key": "scope_note",
+     "value": "西班牙政府在1867年禁用加泰罗尼亚语导致了被称作“文艺复兴”（La Renaixença）的复兴运动",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "正是西班牙政府在1867年禁用加泰罗尼亚语导致了一场被称作“文艺复兴”（La Renaixença）的复兴运动"
+      }
+     ]
+    },
+    {
+     "key": "term_type",
+     "value": "风格名",
+     "state": "inferred",
+     "basis": "来源以风格叙述",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "对于一种现代风格的动力与对经济与政治力量的主张相联系"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记名称与政治语言背景，不记全部加泰罗尼亚建筑",
+     "state": "inferred",
+     "basis": "来源另记取向",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "尽管“文艺复兴”的动力是为了向加泰罗尼亚的过去回望，但对这个省而言也有兴趣建设一个工业化的未来"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其区分加泰罗尼亚新艺术的社会动力。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-antoni-gaudi-ch12",
+   "title": "安东尼·高迪",
+   "description": "以多产和兼收并蓄想象力著称、设计戈埃尔公园与圣家族大教堂的加泰罗尼亚建筑师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Antoni Gaudí i Cornet",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1852—1926年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "他是建筑师安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）的主要支持者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "戈埃尔公园；卡萨·文森、卡萨·卡尔文特、卡萨·巴特罗；圣家族大教堂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0279",
+       "quote": "一个公共公园——戈埃尔公园（Parc Güell）"
+      },
+      {
+       "block": "S0279",
+       "quote": "包括卡萨·文森（Casa Vicens, 1883—1885 年）、卡萨·卡尔文特（Casa Calvet（1898—1900 年）、卡萨·巴特罗（Casa Batlló, 1904—1906 年）"
+      },
+      {
+       "block": "S0280",
+       "quote": "高迪的典范之作是至今仍未完工的圣家族大教堂（Catedral de la Sagrada Familia）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑与住宅，不记全部家具设计",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0280",
+       "quote": "高迪与他们相区别的是他的多产和兼收并蓄的想象力"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为加泰罗尼亚现代主义的核心建筑师。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-ramon-casas-ch12",
+   "title": "拉蒙·卡萨斯·艾·卡波",
+   "description": "猴子茴香酒海报比赛获奖者、现代主义运动领导者与“四只猫”酒吧联合创办人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Ramon Casas i Carbo",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1866—1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "海报艺术家；现代主义运动领导者之一",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他继续为该公司做了一系列的海报"
+      },
+      {
+       "block": "S0285",
+       "quote": "卡萨斯曾在巴黎学习，像德·瑞克一样，是现代主义运动的领导者之一"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "猴子茴香酒海报比赛获奖及为该公司的系列海报；联合创办“四只猫”酒吧；出资支持《刷子与钢笔》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "组织了一次海报比赛，获奖者为艺术家拉蒙·卡萨斯·艾·卡波（Ramon Casas i Carbo, 1866—1932年），他继续为该公司做了一系列的海报"
+      },
+      {
+       "block": "S0285",
+       "quote": "卡萨斯自己就是巴塞罗那酒吧“四只猫”（El Quatre Gats）的一名联合创办人"
+      },
+      {
+       "block": "S0285",
+       "quote": "他还出资支持了艺术杂志《刷子与钢笔》（Pèl i Ploma）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述海报与出版活动，不记全部绘画作品",
+     "state": "inferred",
+     "basis": "来源另记家族出版",
+     "evidence": [
+      {
+       "block": "S0285",
+       "quote": "他的兄弟联合成立了重要出版公司拉厄温卡（L'Avenç）"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为加泰罗尼亚现代主义平面艺术的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-barcelona-international-exhibition-1888-ch12",
+   "title": "巴塞罗那国际博览会",
+   "description": "1888年举办、展出范例现代主义建筑并促成工匠训练中心的博览会。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "国际博览会",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "1888年，该市举办了一次国际博览会"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1888年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "1888年，该市举办了一次国际博览会"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "现代主义建筑范例在这里展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "现代主义建筑范例在这里展出"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "展览的成果之一是提供给工匠和装饰艺术家的一个训练中心",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "展览的成果之一是提供给工匠和装饰艺术家的一个训练中心"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该次展览与直接成果，不记训练中心全部课程",
+     "state": "inferred",
+     "basis": "来源另记批评",
+     "evidence": [
+      {
+       "block": "S0278",
+       "quote": "但批评家认为该展览缺乏有关于现代工业产品的好例子"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为加泰罗尼亚现代主义建筑的公开节点。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-raimondo-daronco-ch12",
+   "title": "雷蒙德·达让可",
+   "description": "综合运用分离派与东方风格、为1902年都灵博览会设计展厅的意大利建筑师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Raimondo D'Aronco",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "雷蒙德·达让可（Raimondo D'Aronco, 1857—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1857—1932年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "雷蒙德·达让可（Raimondo D'Aronco, 1857—1932年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "意大利建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "的意大利建筑师雷蒙德·达让可"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "为1902年都灵博览会设计展厅；伊尔迪兹住所扩建；皇家艺术与手工艺学院；皇家瓷器厂",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "将要综合运用“分离派”和“东方风格”为1902年都灵博览会设计展厅的意大利建筑师雷蒙德·达让可"
+      },
+      {
+       "block": "S0287",
+       "quote": "如设计苏丹在伊尔迪兹（Yildiz）住所的扩建工程"
+      },
+      {
+       "block": "S0287",
+       "quote": "被要求创建一所新的皇家艺术与手工艺学院（Imperial School of Arts and Crafts）"
+      },
+      {
+       "block": "S0287",
+       "quote": "皇家瓷器厂（Imperial Porcelain Factory, 1894—1895）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述土耳其委托，不记全部建筑作品",
+     "state": "inferred",
+     "basis": "来源另记形式",
+     "evidence": [
+      {
+       "block": "S0287",
+       "quote": "达让可形成了一种融合西方和伊斯兰的混合形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为土耳其新艺术与东方风格融合的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gustave-stickley-ch12",
+   "title": "古斯塔夫·斯迪克里",
+   "description": "创造传教士风格家具、在《工匠》杂志发起新艺术辩论的美国人。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustave Stickley",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "古斯塔夫·斯迪克里（Gustave Stickley）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "家具设计师；《工匠》杂志主办",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "创造了传教士风格（Mission style）的家具"
+      },
+      {
+       "block": "S0290",
+       "quote": "在他的杂志《工匠》（The Craftsman）1903年的一期中"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "传教士风格家具；1903年邀请宾就新艺术辩论作最后陈述",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "创造了传教士风格（Mission style）的家具"
+      },
+      {
+       "block": "S0290",
+       "quote": "在他的杂志《工匠》（The Craftsman）1903年的一期中，斯迪克里邀请宾就之前几期已经发起的关于新艺术的辩论作最后陈述"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述家具与杂志活动，不记全部产品目录",
+     "state": "inferred",
+     "basis": "来源只作定位",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "作为对英国艺术与手工艺运动的美国回应"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为美国对艺术与手工艺运动的回应。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-louis-comfort-tiffany-ch12",
+   "title": "路易斯·康福特·蒂芙尼",
+   "description": "从画家转为室内装饰师、1881年获发光玻璃专利并生产法夫赖尔玻璃的美国设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Louis Comfort Tiffany",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "路易斯·康福特·蒂芙尼（Louis Comfort Tiffany, 1843—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1843—1933年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "路易斯·康福特·蒂芙尼（Louis Comfort Tiffany, 1843—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "装饰艺术企业家；室内装饰师；玻璃与灯具设计者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0290",
+       "quote": "装饰艺术企业家路易斯·康福特·蒂芙尼（Louis Comfort Tiffany, 1843—1933年）"
+      },
+      {
+       "block": "S0291",
+       "quote": "首先是通过他的公司（Louis C. Tiffany）和相关艺术家做一个室内装饰师"
+      }
+     ]
+    },
+    {
+     "key": "patents",
+     "value": "1881年获得一项被称作是发光玻璃的专门技术专利",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "1881年，他获得了一项被称作是发光玻璃的专门技术专利"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "法夫赖尔玻璃；彩绘玻璃；灯和铜件、铁制品、搪瓷、陶瓷和珠宝",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "蒂芙尼开始生产他命名为“法夫赖尔玻璃”（favrile glass）的吹制玻璃产品"
+      },
+      {
+       "block": "S0291",
+       "quote": "蒂芙尼的工作室生产灯和铜件、铁制品、搪瓷、陶瓷和珠宝"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述玻璃与工作室产品，不记全部室内装饰委托",
+     "state": "inferred",
+     "basis": "来源另记产品定位",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "蒂芙尼试图为中产阶级家庭设计制作系列物品"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为美国新艺术玻璃的代表。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-clara-driscoll-ch12",
+   "title": "克拉拉·德里斯科尔",
+   "description": "1887年起为蒂芙尼工作、组织玻璃切割工作室并设计多款铅釉玻璃灯的美国设计师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Clara Driscoll",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "克拉拉·德里斯科尔（Clara Driscoll, 1861—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1861—1944年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "克拉拉·德里斯科尔（Clara Driscoll, 1861—1944年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "蒂芙尼工作室玻璃与灯具设计师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "设计了很多蒂芙尼铅釉玻璃灯"
+      }
+     ]
+    },
+    {
+     "key": "employers",
+     "value": "1887年起开始为蒂芙尼工作",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "1887年起开始为蒂芙尼工作"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "组织玻璃切割工作室，设计很多蒂芙尼铅釉玻璃灯；1900年因蜻蜓灯在巴黎国际博览会获奖",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "组织了一个玻璃切割工作室，设计了很多蒂芙尼铅釉玻璃灯"
+      },
+      {
+       "block": "S0291",
+       "quote": "1900年，她因为蜻蜓灯而在巴黎国际博览会上获奖（图12.32）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述工作室与获奖，不记全部灯罩图案",
+     "state": "inferred",
+     "basis": "来源另记收入地位",
+     "evidence": [
+      {
+       "block": "S0291",
+       "quote": "到1904年，她成为美国收入最高的女工人之一"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为蒂芙尼工作室女性设计者的代表。",
+   "questions": ""
+  }
+ ]
+}

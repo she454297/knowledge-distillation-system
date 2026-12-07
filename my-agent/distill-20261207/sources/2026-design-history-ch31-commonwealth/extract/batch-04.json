@@ -1,0 +1,169 @@
+{
+ "doc_id": "2026-design-history-ch31-commonwealth",
+ "batch": "batch-04",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "subject",
+   "id": "event-quebec-craft-revival-ch31",
+   "title": "魁北克工艺品复兴计划",
+   "description": "1930年省政府启动，1929年研究发现传统技术失传与审美下降；创省家居艺术学院培训妇女生产工艺品，1933年逾2000女性注册。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "家具学校和工艺品复兴计划有着许多共同的宗旨，它们都是提高魁北克经济竞争力这一宏伟目标的一部分。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0032",
+       "quote": "家具学校和工艺品复兴计划有着许多共同的宗旨，它们都是提高魁北克经济竞争力这一宏伟目标的一部分。"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "本章未记事件过程",
+     "state": "not_found",
+     "scope": "本章相关块",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0031",
+       "quote": "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "《风景》杂志倡导农村妇女作为手工艺人角色。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-gauvreau-craft-economics-ch31",
+   "title": "高夫雷的手工艺经济战略",
+   "description": "高夫雷30年代持续呼吁发展手工艺，1929年呼吁艺术家实业家教育者合作如德意志制造联盟；倡导小型工艺企业与陶瓷产业。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "尽管工艺品复兴借鉴的是魁北克的本土工艺 传统，但家具学校仍在巴黎高度发达的美学氛围中寻觅它的设计源泉。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "尽管工艺品复兴借鉴的是魁北克的本土工艺 传统，但家具学校仍在巴黎高度发达的美学氛围中寻觅它的设计源泉。"
+      }
+     ]
+    },
+    {
+     "key": "applications",
+     "value": "第二年，高夫雷出版了另一本书——《魁北克工匠》（Artisans du Quebec），书中展示了一项关于魁北克手工艺的调研，涉及从农村妇女创作的钩针挂毯到独木舟的设计。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0034",
+       "quote": "第二年，高夫雷出版了另一本书——《魁北克工匠》（Artisans du Quebec），书中展示了一项关于魁北克手工艺的调研，涉及从农村妇女创作的钩针挂毯到独木舟的设计。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0033",
+       "quote": "尽管工艺品复兴借鉴的是魁北克的本土工艺 传统，但家具学校仍在巴黎高度发达的美学氛围中寻觅它的设计源泉。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "预想区域专业化作为国民经济战略。",
+   "questions": "",
+   "batch": "batch-04"
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "principle",
+   "role": "subject",
+   "id": "idea-quebec-craft-significance-ch31",
+   "title": "家具学院与工艺品复兴的意义",
+   "description": "家具学院是培训魁北克家具与未来工业设计师的重要基地；20至30年代魁北克依赖法国资源，对美国大规模消费生产无兴趣。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "家具学校是培训魁北克家具设计师和未来工业设计师的重要培训地，而作为手工艺设计的推动者以及将小型产业作为魁北克经济战略的重要组成部分理念的倡导者的高夫雷也是同样重要 的。",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "家具学校是培训魁北克家具设计师和未来工业设计师的重要培训地，而作为手工艺设计的推动者以及将小型产业作为魁北克经济战略的重要组成部分理念的倡导者的高夫雷也是同样重要 的。"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本章未记该项的完整信息",
+     "state": "not_found",
+     "scope": "本章该主题相关块",
+     "evidence": [
+      {
+       "block": "S0035",
+       "quote": "家具学校是培训魁北克家具设计师和未来工业设计师的重要培训地，而作为手工艺设计的推动者以及将小型产业作为魁北克经济战略的重要组成部分理念的倡导者的高夫雷也是同样重要 的。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "庞巴迪雪地车是本地工业特例。",
+   "questions": "",
+   "batch": "batch-04"
+  }
+ ]
+}

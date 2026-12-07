@@ -1,0 +1,1220 @@
+{
+ "doc_id": "2026-design-history-ch12-art-nouveau",
+ "batch": "batch-09",
+ "units": [
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "association",
+   "role": "subject",
+   "id": "institution-vienna-secession-ch12",
+   "title": "维也纳分离派",
+   "description": "1897年起义后组成的新展览组织，格言为“每个时代有它自己的艺术，艺术有它的自由”。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "分离派（Secession）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "并称之为“分离派”（Secession）。"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1897年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "一群艺术家、建筑师和设计师“维也纳美术家协会”（Genossenschaft bildener Künstler Wiens）成员在1897年进行了一次起义"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "古斯塔夫·克里姆特、约瑟夫·玛利亚·奥布里兹、约瑟夫·霍夫曼、卡拉曼·穆萨",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的，该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich），约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "组织国内外艺术、建筑和设计的展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "在1898至1905年间，“分离派”组织了超过20场展览"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记组织身份、成员与展览活动，不记全部成员作品",
+     "state": "inferred",
+     "basis": "来源另记格言",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "它的格言是“每个时代有它自己的艺术，艺术有它的自由”（Der Zeit ihre Kunst-der Kunst ihre Freiheit）。"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳新艺术获得声名的组织。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "disruption",
+   "role": "context",
+   "id": "event-vienna-secession-uprising-1897-ch12",
+   "title": "维也纳分离派起义",
+   "description": "1897年因执行委员会拒绝外国艺术家参展而引发的起义，占领艺术家博物馆。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "起义",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "成员在1897年进行了一次起义"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1897年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "一群艺术家、建筑师和设计师“维也纳美术家协会”（Genossenschaft bildener Künstler Wiens）成员在1897年进行了一次起义"
+      }
+     ]
+    },
+    {
+     "key": "cause",
+     "value": "执行委员会拒绝外国艺术家在该组织的展览中展出",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "尽管这次起义是由于执行委员会拒绝外国艺术家在该组织的展览中展出所引发的"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "占领维也纳唯一的现代艺术展览场所——“艺术家博物馆”（Künstlerhaus）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "占领维也纳唯一的现代艺术展览场所——“艺术家博物馆”（Künstlerhaus）"
+      }
+     ]
+    },
+    {
+     "key": "participants",
+     "value": "古斯塔夫·克里姆特领导",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记起义本身与直接起因，不记后续全部展览",
+     "state": "inferred",
+     "basis": "来源只作象征解释",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "它象征了年青一代艺术家对老一辈的孤立、传统观念的挫败"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为分离派成立的直接事件。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-gustav-klimt-ch12",
+   "title": "古斯塔夫·克里姆特",
+   "description": "领导1897年分离派起义的画家，作第一届分离派展览海报与斯托克雷特宫马赛克壁画。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Gustav Klimt",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1862—1918年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "画家；分离派起义领导者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "第一届分离派展览海报；斯托克雷特宫餐厅马赛克壁画",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报描绘了"
+      },
+      {
+       "block": "S0224",
+       "quote": "但是餐厅里古斯塔夫·克里姆特的马赛克壁画"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述分离派与壁画活动，不记全部绘画作品",
+     "state": "inferred",
+     "basis": "来源另记海报题材",
+     "evidence": [
+      {
+       "block": "S0229",
+       "quote": "特修斯要杀掉米诺陶罗斯，而艺术的保护神雅典娜则旁观"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为分离派的核心人物。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-otto-wagner-ch12",
+   "title": "奥托·瓦格纳",
+   "description": "维也纳美术学院建筑系主任，为城市铁路系统设计车站并著《现代建筑》。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Otto Wagner",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "奥托·瓦格纳（Otto Wagner, 1841—1918）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1841—1918",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "奥托·瓦格纳（Otto Wagner, 1841—1918）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "维也纳美术学院建筑系主任；建筑师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0199",
+       "quote": "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "维也纳城市铁路系统车站；《现代建筑》",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "他为维也纳新的城市铁路系统设计了超过30座车站"
+      },
+      {
+       "block": "S0201",
+       "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑与教学影响，不记全部建筑作品",
+     "state": "inferred",
+     "basis": "来源只作评价",
+     "evidence": [
+      {
+       "block": "S0200",
+       "quote": "瓦格纳或许是第一位从令人倒胃口的历史主义中跳出来的维也纳建筑师"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳现代建筑的理论先驱。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "publication",
+   "sub_type": "book",
+   "role": "context",
+   "id": "publication-moderne-architektur-ch12",
+   "title": "《现代建筑》（Moderne Architektur）",
+   "description": "瓦格纳1895年的书籍，与美术学院教学共同影响随后一代建筑师。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "title_original",
+     "value": "Moderne Architektur",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）"
+      }
+     ]
+    },
+    {
+     "key": "publication_type",
+     "value": "书籍",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）"
+      }
+     ]
+    },
+    {
+     "key": "year_range",
+     "value": "1895年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）"
+      }
+     ]
+    },
+    {
+     "key": "authors_editors",
+     "value": "奥托·瓦格纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记书名、年份与影响，不记全书内容",
+     "state": "inferred",
+     "basis": "来源只作影响说明",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "以及他在美术学院的教学对随后一代建筑师产生了强大的影响"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳新建筑观念的文本。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "subject",
+   "id": "person-josef-hoffmann-ch12",
+   "title": "约瑟夫·霍夫曼",
+   "description": "分离派关键成员、应用艺术学院教授与维也纳工作室艺术指导，设计普科斯多夫疗养院与斯托克雷特宫。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Joseph Hofmann",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1870—1956年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "建筑师；维也纳工作室艺术指导；应用艺术学院教授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich），约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）"
+      },
+      {
+       "block": "S0208",
+       "quote": "在早期时候，霍夫曼和穆萨是艺术指导"
+      },
+      {
+       "block": "S0203",
+       "quote": "到1900年，霍夫曼和穆萨两人被任命为应用艺术学院（Kunstgewerbeschule）的教授"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "普科斯多夫疗养院；斯托克雷特宫；金属片小篮子、托盘和容器；坐的机器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "其中的第一个是普科斯多夫疗养院（Purkersdorf Sanatorium）"
+      },
+      {
+       "block": "S0220",
+       "quote": "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置"
+      },
+      {
+       "block": "S0208",
+       "quote": "能够更容易获得的设计是霍夫曼的用金属片做的小篮子、托盘和容器"
+      },
+      {
+       "block": "S0219",
+       "quote": "包括他的“坐的机器”（Sitzmachine）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑与工作室活动，不记全部官方委托",
+     "state": "inferred",
+     "basis": "来源另记后期委托",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "霍夫曼继续受到官方委托的支持"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳工作室整体艺术的核心。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-koloman-moser-ch12",
+   "title": "卡拉曼·穆萨",
+   "description": "分离派关键成员、应用艺术学院教授与维也纳工作室艺术指导。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Koloman Moser",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1868—1918年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "艺术家；维也纳工作室艺术指导；应用艺术学院教授",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0198",
+       "quote": "以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）"
+      },
+      {
+       "block": "S0208",
+       "quote": "在早期时候，霍夫曼和穆萨是艺术指导"
+      },
+      {
+       "block": "S0203",
+       "quote": "到1900年，霍夫曼和穆萨两人被任命为应用艺术学院（Kunstgewerbeschule）的教授"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "金钟柏扶手椅；赖内·玛利亚·里尔克诗插图",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0216",
+       "quote": "图 12.23: 卡拉曼·穆萨，金钟柏扶手椅，镶嵌椴木和黄铜，1903 年。"
+      },
+      {
+       "block": "S0233",
+       "quote": "图 12.26：卡拉曼·穆萨，赖内·玛利亚·里尔克诗插图"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述职务与作品，不记全部平面作品",
+     "state": "inferred",
+     "basis": "来源另记工作室创建",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳工作室的共同主持者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "exhibition_hall",
+   "role": "context",
+   "id": "building-secession-building-ch12",
+   "title": "分离派展览馆",
+   "description": "奥布里兹设计、1898年开放的分离派专用展览建筑，顶部为巨大金属球。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "分离派展览建筑",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "奥布里奇设计了一座专门用于“分离派”展览的建筑"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "维也纳",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0206",
+       "quote": "图 12.21：约瑟夫·玛利亚·奥布里兹，分离派建筑，维也纳，1898 年。"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1898年开放",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "这座建筑开放于1898年"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·玛利亚·奥布里兹",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0201",
+       "quote": "奥布里奇设计了一座专门用于“分离派”展览的建筑"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑身份与形式，不记全部展览",
+     "state": "inferred",
+     "basis": "来源只作绰号",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "维也纳人开玩笑地把它称作卷心菜"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为分离派展览的物质载体。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "event",
+   "sub_type": "exhibition",
+   "role": "context",
+   "id": "event-eighth-secession-exhibition-1900-ch12",
+   "title": "第八届分离派展览",
+   "description": "1900年秋天举办、以欧洲其他地区新艺术典型作品为特色的展览。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "event_type",
+     "value": "分离派展览",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "最值得纪念的是1900年秋天举办的第八届分离派展览"
+      }
+     ]
+    },
+    {
+     "key": "date_range",
+     "value": "1900年秋天",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "最值得纪念的是1900年秋天举办的第八届分离派展览"
+      }
+     ]
+    },
+    {
+     "key": "process",
+     "value": "以欧洲其他地区新艺术的典型作品为特色",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "这次展览以欧洲其他地区新艺术的典型作品为特色"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "“现代之家”物品；阿什比“英国手工艺协会”物品；凡·德·维尔德作品；格拉斯哥四人“苏格兰屋”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0202",
+       "quote": "这次展品包括来自于麦耶-格拉非以巴黎为基础的商店“现代之家”（La Maison Moderne）的物品；查尔斯·罗伯特·阿什比的“英国手工艺协会”的物品；亨利·凡·德·维尔德的作品；和“格拉斯哥四人”的“苏格兰屋”（Scottish Room）"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记该届展览与展品来源，不记全部二十余场展览",
+     "state": "inferred",
+     "basis": "来源另记访问",
+     "evidence": [
+      {
+       "block": "S0203",
+       "quote": "麦金托什和麦克唐纳访问了维也纳，受到了“分离派”成员的追捧"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为英国艺术与手工艺进入维也纳的渠道。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "institution",
+   "sub_type": "workshop",
+   "role": "subject",
+   "id": "institution-wiener-werkstatte-ch12",
+   "title": "维也纳工作室",
+   "description": "1903年由霍夫曼、穆萨与弗里茨·威尔恩多佛创建的工作室，为富有客户设计优雅家居物品。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "official_name",
+     "value": "维也纳工作室（Wiener Werkstätte）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法"
+      }
+     ]
+    },
+    {
+     "key": "founded",
+     "value": "1903年创建",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建"
+      }
+     ]
+    },
+    {
+     "key": "founders",
+     "value": "霍夫曼、穆萨、弗里茨·威尔恩多佛",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建"
+      }
+     ]
+    },
+    {
+     "key": "workforce",
+     "value": "一度雇用了大约100名工人，其中包括37名大师",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "他们一度雇用了大约100名工人，其中包括37名大师"
+      }
+     ]
+    },
+    {
+     "key": "production_lines",
+     "value": "书籍装帧、纺织品、皮革制品、家具、金属制品、搪瓷、珠宝和服装",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "工作室的产品包括书籍装帧、纺织品、皮革制品、家具、金属制品、搪瓷、珠宝和服装"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述创建、规模与产品，不记全部委托",
+     "state": "inferred",
+     "basis": "来源只作取向比较",
+     "evidence": [
+      {
+       "block": "S0204",
+       "quote": "他们也比英国先行者更少谈及为大众生产美"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳整体艺术的生产机构。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "procedure",
+   "sub_type": "finishing",
+   "role": "context",
+   "id": "procedure-gitterwerk-ch12",
+   "title": "格子架（Gitterwerk）",
+   "description": "在金属片上切割方形形成格子、用于小篮子托盘容器的技术。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "action_name",
+     "value": "格子架（Gitterwerk）",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "他们用于这些物品的技术被称作“格子架”（Gitterwerk）"
+      }
+     ]
+    },
+    {
+     "key": "purpose",
+     "value": "在金属片上形成格子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "这起因于有着因为切割方形金属而形成的格子的金属片（图12.22）"
+      }
+     ]
+    },
+    {
+     "key": "inputs",
+     "value": "金属片",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "能够更容易获得的设计是霍夫曼的用金属片做的小篮子、托盘和容器"
+      }
+     ]
+    },
+    {
+     "key": "steps",
+     "value": "切割方形金属形成格子",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "因为切割方形金属而形成的格子的金属片"
+      }
+     ]
+    },
+    {
+     "key": "outputs",
+     "value": "小篮子、托盘和容器",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "霍夫曼的用金属片做的小篮子、托盘和容器"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述该技术的做法与产品，不记工作室全部工艺",
+     "state": "inferred",
+     "basis": "来源另记图案来源",
+     "evidence": [
+      {
+       "block": "S0208",
+       "quote": "霍夫曼将方块作为一种装饰图案的做法无疑是受麦金托什启发"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其说明方形网格装饰的工艺基础。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "context",
+   "id": "building-purkersdorf-sanatorium-ch12",
+   "title": "普科斯多夫疗养院",
+   "description": "霍夫曼把建筑实践与工作室融合的第一个作品，位于维也纳市郊。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "疗养院",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "一个在维也纳市郊的提供给遭受精神刺激或神经紧张的富有市民的疗养院"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "维也纳市郊",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0213",
+       "quote": "一个在维也纳市郊的提供给遭受精神刺激或神经紧张的富有市民的疗养院"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·霍夫曼",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "包括由霍夫曼设计、“维也纳工作室”生产的家具和照明设备"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑与室内处理，不记疗养院运营史",
+     "state": "inferred",
+     "basis": "来源只作形式描述",
+     "evidence": [
+      {
+       "block": "S0214",
+       "quote": "霍夫曼在对称式长方形连体建筑上的可调节窗户表现出了他对格子的喜好"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为霍夫曼整体艺术实践的开端。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "building",
+   "sub_type": "residence",
+   "role": "context",
+   "id": "building-stoclet-palace-ch12",
+   "title": "斯托克雷特宫",
+   "description": "霍夫曼设计、维也纳工作室于1904至1911年间在布鲁塞尔着手布置的豪华别墅。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "building_type",
+     "value": "豪华别墅",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅"
+      }
+     ]
+    },
+    {
+     "key": "location",
+     "value": "布鲁塞尔",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "位于布鲁塞尔的豪华别墅"
+      }
+     ]
+    },
+    {
+     "key": "design_period",
+     "value": "1904至1911年间",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置"
+      }
+     ]
+    },
+    {
+     "key": "designers",
+     "value": "约瑟夫·霍夫曼；维也纳工作室",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置"
+      }
+     ]
+    },
+    {
+     "key": "clients",
+     "value": "比利时商人阿道夫·斯特克利特",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0220",
+       "quote": "该主顾是一个名叫阿道夫·斯特克利特（Adolphe Stoclet）的比利时商人"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑身份与材料，不记全部室内陈设",
+     "state": "inferred",
+     "basis": "来源另记材料",
+     "evidence": [
+      {
+       "block": "S0224",
+       "quote": "墙是用各类大理石建成的，家具包含着像蔷薇木这样的稀有材料"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为比利时新艺术结束的标志。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "person",
+   "sub_type": "designer",
+   "role": "actor",
+   "id": "person-adolf-loos-ch12",
+   "title": "阿道夫·卢斯",
+   "description": "反对分离派整体艺术观念的维也纳建筑师与记者，主张质朴并借鉴索耐特曲木形式。本卡只记来源所述。",
+   "fields": [
+    {
+     "key": "name_original",
+     "value": "Adolf Loos",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "阿道夫·卢斯（Adolf Loos, 1870—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "birth_death",
+     "value": "1870—1933年",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "阿道夫·卢斯（Adolf Loos, 1870—1933年）"
+      }
+     ]
+    },
+    {
+     "key": "professional_roles",
+     "value": "维也纳建筑师；记者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卢斯是一位维也纳建筑师，在返回奥地利之前曾在美国待过三年"
+      },
+      {
+       "block": "S0225",
+       "quote": "作为一名才华横溢的记者"
+      }
+     ]
+    },
+    {
+     "key": "major_works",
+     "value": "美国酒吧；古德曼与萨拉齐男士用品店；斯坦纳住宅；咖啡博物馆椅；寓言“可怜的小富翁”",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "在为 1907 年的美国酒吧（American Bar）和 1910 年的古德曼与萨拉齐（Goldman & Salatsch）男士用品店所做的室内设计中"
+      },
+      {
+       "block": "S0226",
+       "quote": "在他 1910 年的“斯坦纳住宅”（Steiner House）中"
+      },
+      {
+       "block": "S0226",
+       "quote": "他于 1899 年为咖啡博物馆（Café Museum）设计的椅子"
+      },
+      {
+       "block": "S0225",
+       "quote": "在他的寓言“可怜的小富翁”（The Poor Little Rich Man）中"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本卡只记来源所述建筑、家具与论辩，不记全部著述",
+     "state": "inferred",
+     "basis": "来源另记家具趣味",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "对于家具，卢斯喜欢索耐特椅的线性形式"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其为维也纳反对装饰的批评者。",
+   "questions": ""
+  },
+  {
+   "admission": {
+    "a1": true,
+    "a2": true,
+    "a3": true,
+    "a4": true
+   },
+   "type": "idea",
+   "sub_type": "polemic",
+   "role": "context",
+   "id": "idea-loos-anti-ornament-ch12",
+   "title": "卢斯反对整体艺术与装饰",
+   "description": "来源所述卢斯反对分离派整体性艺术观念、并以“可怜的小富翁”讽刺霍夫曼掌控室内美学的论辩。本条只记来源所述。",
+   "fields": [
+    {
+     "key": "idea_statement",
+     "value": "卢斯不喜欢艺术性的做作，尤其反对“分离派”所信奉的整体性艺术观念",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卢斯不喜欢艺术性的做作，尤其反对“分离派”所信奉的整体性艺术观念"
+      }
+     ]
+    },
+    {
+     "key": "proponents",
+     "value": "阿道夫·卢斯",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "被霍夫曼的对手阿道夫·卢斯（Adolf Loos, 1870—1933年）所讽刺"
+      }
+     ]
+    },
+    {
+     "key": "arguments",
+     "value": "通过描述富人买拖鞋却因与装饰冲突而不被建筑师允许穿，嘲笑霍夫曼掌控室内整个美学氛围的想法",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0225",
+       "quote": "卢斯通过描述一个富人买了一双拖鞋却不被建筑师允许穿，因为它们与他的装饰相冲突，嘲笑了霍夫曼想要掌控室内整个美学氛围的想法"
+      }
+     ]
+    },
+    {
+     "key": "influence",
+     "value": "卢斯反对装饰的论辩为他在国外赢得了比在国内更多的拥护者",
+     "state": "stated",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "最终，卢斯反对装饰的论辩为他在国外赢得了比在国内更多的拥护者"
+      }
+     ]
+    },
+    {
+     "key": "research_boundary",
+     "value": "本条只记来源所述论辩，不与后世“装饰与罪恶”文本混同",
+     "state": "inferred",
+     "basis": "来源另记实践",
+     "evidence": [
+      {
+       "block": "S0226",
+       "quote": "在他 1910 年的“斯坦纳住宅”（Steiner House）中，他试图将质朴的信念应用于实践之中"
+      }
+     ]
+    }
+   ],
+   "relations": [],
+   "significance": "来源以其呈现维也纳内部对整体艺术的批评。",
+   "questions": ""
+  }
+ ]
+}
