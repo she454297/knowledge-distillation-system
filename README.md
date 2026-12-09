@@ -1,5 +1,12 @@
 # 知识蒸馏系统与设计史知识库
 
+## 知识图谱
+
+[在线打开知识图谱](https://she454297.github.io/knowledge-distillation-system/)
+
+[查看图谱HTML源文件](docs/knowledge-panorama-dark.html)。在线入口待GitHub Pages首次启用并部署。
+
+
 2026-12-09同步本地 `D:\知识库\my-agent`，保留文件内容和来源。
 
 ## 两个并列目录
