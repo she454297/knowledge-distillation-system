@@ -1,0 +1,70 @@
+name: Sync latest local folders 2026-12-09
+on:
+  push:
+    paths:
+      - '.github/workflows/sync-20261209.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: local-folder-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply and verify latest folders
+        shell: python
+        run: |
+          import pathlib,json,hashlib,zipfile,shutil
+          root=pathlib.Path.cwd()
+          stage=root/'.sync/20261209'
+          m=json.loads((stage/'sync-manifest.json').read_text(encoding='utf-8'))
+          prefix='my-agent/凯尔姆斯科特书籍设计专题/'
+          def mapped(name):
+              assert name.startswith('my-agent/') and '..' not in pathlib.PurePosixPath(name).parts
+              return '凯尔姆斯科特书籍设计专题/'+name[len(prefix):] if name.startswith(prefix) else name
+          def target(name):
+              path=(root/mapped(name)).resolve()
+              assert path.is_relative_to(root/'my-agent') or path.is_relative_to(root/'凯尔姆斯科特书籍设计专题')
+              return path
+          archive=stage/'delta.zip'
+          with archive.open('wb') as out:
+              for part in m['parts']:
+                  data=(stage/part['file']).read_bytes()
+                  assert len(data)==part['bytes'] and hashlib.sha256(data).hexdigest()==part['sha256'],part['file']
+                  out.write(data)
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==m['archive_sha256']
+          changes={x['path']:x for x in m['changed']}
+          with zipfile.ZipFile(archive) as z:
+              assert set(z.namelist())==set(changes)
+              for item in z.infolist():
+                  data=z.read(item);expected=changes[item.filename]
+                  assert hashlib.sha256(data).hexdigest()==expected['sha256']
+                  path=target(item.filename);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+          for name in m['deleted']:
+              path=target(name)
+              if path.is_file():path.unlink()
+          old_topic=root/'my-agent/凯尔姆斯科特书籍设计专题'
+          assert old_topic.resolve().is_relative_to(root/'my-agent')
+          if old_topic.exists():shutil.rmtree(old_topic)
+          expected={mapped(x['path']):x for x in m['entries']}
+          actual={x.relative_to(root).as_posix() for folder in [root/'my-agent',root/'凯尔姆斯科特书籍设计专题'] for x in folder.rglob('*') if x.is_file()}
+          assert actual==set(expected),{'missing':list(set(expected)-actual)[:10],'extra':list(actual-set(expected))[:10]}
+          for name,item in expected.items():
+              data=(root/name).read_bytes()
+              assert len(data)==item['bytes'] and hashlib.sha256(data).hexdigest()==item['sha256'],name
+          summary={'date':'2026-12-09','source':m['source'],'files':m['files'],'updated_files':len(m['changed']),'deleted_files':len(m['deleted']),'topic_at_root':True,'verification':'all files SHA256 match local snapshot','entries':[dict(x,source_path=x['path'],path=mapped(x['path'])) for x in m['entries']]}
+          (root/'SYNC-MANIFEST-20261209.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
+          shutil.rmtree(stage)
+          print(f"Verified {len(expected)} files; topic placed at repository root")
+      - name: Commit verified folder sync
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all -- my-agent 凯尔姆斯科特书籍设计专题 .sync SYNC-MANIFEST-20261209.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync latest system and place Kelmscott topic at repository root"
+            git push origin HEAD:main
+          fi
