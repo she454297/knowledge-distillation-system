@@ -1,6 +1,6 @@
 # 源文覆盖报告 · 2026-design-history-ch35-asia-china-siam
 
-> 生成于 2026-12-07 20:34 ｜ 由 `tools/pipeline.py audit` 生成
+> 生成于 2026-12-09 17:22 ｜ 由 `tools/pipeline.py audit` 生成
 
 **这张表回答的问题不是「做了多少张卡」，而是「原文有多少内容被卡片承接了」。**
 
@@ -10,14 +10,14 @@
 | 其中图版载体块（图片引用/版权署名，不计入分母） | 13 |
 | 其中书目块（参考文献列表，不计入分母） | 61 |
 | 计入覆盖率的块（≥20 字，且非图版） | 141 |
-| 被至少一张卡引用的块 | 115 |
-| 未覆盖块 | 26 |
-| 未覆盖率 | 18% |
+| 被至少一张卡引用的块 | 121 |
+| 未覆盖块 | 20 |
+| 未覆盖率 | 14% |
 | 未覆盖块中无判定记录 | 0 |
-| 卡片数 | 37 |
-| 逐字引文总数 | 162 |
+| 卡片数 | 43 |
+| 逐字引文总数 | 185 |
 | 引文核验失败 | 0 |
-| 前言证据（location + original_quote） | 核对 36 条，不在标注块内 0 条 |
+| 前言证据（location + original_quote） | 核对 42 条，不在标注块内 0 条 |
 | 以本文档为第二来源的并卡 | 0 张 |
 
 ## 各卡引用情况
@@ -37,19 +37,23 @@
 | `idea-shanghai-ad-agencies-ch35` | idea | 5 | 4 | source_backed |
 | `idea-siam-exhibitions-ch35` | idea | 5 | 4 | source_backed |
 | `idea-siam-literature-magazines-ch35` | idea | 5 | 4 | source_backed |
+| `idea-woodcut-creation-bibliography-ch35` | idea | 5 | 1 | source_backed |
 | `idea-zheng-mantuo-style-ch35` | idea | 5 | 4 | source_backed |
 | `person-cai-yuanpei-ch35` | person | 5 | 4 | partially_verified |
 | `person-chen-zhifo-qian-juntao-ch35` | person | 5 | 4 | partially_verified |
 | `person-hang-zhiying-ch35` | person | 5 | 4 | partially_verified |
 | `pub-liangyou-huabao-ch35` | publication | 5 | 4 | partially_verified |
+| `idea-beardsley-ye-lingfeng-lu-xun-ch35` | idea | 4 | 1 | source_backed |
 | `idea-china-art-education-ch35` | idea | 4 | 3 | source_backed |
 | `idea-china-industrialization-ch35` | idea | 4 | 3 | source_backed |
 | `idea-china-modern-art-schools-ch35` | idea | 4 | 3 | source_backed |
 | `idea-china-rickshaw-transport-ch35` | idea | 4 | 3 | source_backed |
 | `idea-china-treaty-port-industry-ch35` | idea | 4 | 3 | source_backed |
+| `idea-liangyou-pictorial-nationalism-ch35` | idea | 4 | 1 | source_backed |
 | `idea-luxun-book-design-ch35` | idea | 4 | 3 | source_backed |
 | `idea-shanghai-comic-magazines-ch35` | idea | 4 | 3 | source_backed |
 | `idea-shanghai-department-stores-ch35` | idea | 4 | 3 | source_backed |
+| `idea-shanghai-four-department-stores-ch35` | idea | 4 | 1 | source_backed |
 | `idea-shanghai-modern-center-ch35` | idea | 4 | 3 | source_backed |
 | `idea-siam-modernization-ch35` | idea | 4 | 3 | source_backed |
 | `idea-tobacco-advertising-competition-ch35` | idea | 4 | 3 | source_backed |
@@ -58,7 +62,9 @@
 | `idea-chinese-typefaces-ch35` | idea | 3 | 2 | source_backed |
 | `idea-commercial-press-calendars-ch35` | idea | 3 | 2 | source_backed |
 | `idea-national-products-exhibition-ch35` | idea | 3 | 2 | source_backed |
+| `idea-shanghai-western-dress-qipao-ch35` | idea | 3 | 1 | source_backed |
 | `idea-siam-graphic-design-ch35` | idea | 3 | 2 | source_backed |
+| `idea-southeast-asia-colonialism-siam-ch35` | idea | 3 | 1 | source_backed |
 | `idea-artdeco-china-graphic-ch35` | idea | 2 | 1 | source_backed |
 | `idea-shanghai-publishing-ch35` | idea | 2 | 1 | source_backed |
 
@@ -73,13 +79,7 @@
 | S0167 | 374–374 | 663 | 文献综述 | 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang |
 | S0172 | 384–384 | 558 | 文献综述 | 有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（ |
 | S0171 | 382–382 | 460 | 文献综述 | 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art |
-| S0107 | 242–242 | 427 | 期刊杂志 | 《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画 |
 | S0169 | 378–378 | 415 | 文献综述 | 在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月 |
-| S0044 | 98–98 | 357 | 摩登上海 | 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的 |
-| S0012 | 25–25 | 281 | 简介 | 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民 |
-| S0117 | 262–262 | 264 | 出版业和五四运动 | 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beards |
-| S0070 | 156–156 | 70 | 广告 | 在20世纪20年代，许多上海女性都烫发、着礼服、穿高跟鞋，除了这种西化的服饰以外 |
-| S0153 | 341–346 | 67 | 手工艺与经济 | 我創作木刻的經過……劉著 我學習木刻的經過……陳煙搖 我是怎樣刻木刻的……胡其蕙 |
 | S0154 | 348–348 | 51 | 手工艺与经济 | 图35.12：唐英伟，《木刻界》封面，1936年，中央美术学院图书馆收藏，周波（ |
 | S0102 | 231–231 | 50 | 期刊杂志 | 图 35.09：高奇峰，《真相画报》封面，1912 年。上海图书馆藏，Zhang |
 | S0072 | 162–162 | 41 | 广告 | 图 35.06: 郑曼陀，“天津益昌洋行经理永保水火保险公司”月份牌，高建中收藏 |
@@ -97,9 +97,9 @@
 
 ## 前言证据与正文引文是两条通道
 
-核对 36 条（每条卡的 `sources[].location` 指向的块范围内，是否真有 `original_quote` 那句话），全部相符。
+核对 42 条（每条卡的 `sources[].location` 指向的块范围内，是否真有 `original_quote` 那句话），全部相符。
 
 ## 未覆盖块是否逐条判定过
 
-全部 26 个未覆盖块都有判定记录（`manifest.coverage_notes`），结论可回查。
+全部 20 个未覆盖块都有判定记录（`manifest.coverage_notes`），结论可回查。
 

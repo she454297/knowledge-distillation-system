@@ -1,0 +1,59 @@
+{
+  "record_date": "2026-12-08",
+  "status": "阶段性校勘记录；全书逐字人工终校尚未完成",
+  "scope": {
+    "1902_pdf_pages": 92,
+    "1898_pdf_pages": 80,
+    "user_confirmed_scope": "1902合集全文及其中对应A Note与1898初版对校"
+  },
+  "modern_transcriber_changes_total": 20,
+  "breakdown": {
+    "a_note": 15,
+    "ideal_book": 1,
+    "essay_on_printing": 4
+  },
+  "errata": [
+    {
+      "id": "E01",
+      "printed_1902": "June 26, 1893",
+      "errata_1902": "June 26, 1896",
+      "witness_1898": "June 26, 1896",
+      "classification": "版本/见本读法差异"
+    },
+    {
+      "id": "E02",
+      "correction": "8vo.后补Golden type",
+      "classification": "1902卷末勘误"
+    },
+    {
+      "id": "E03",
+      "correction": "补10 on vellum at ten guineas",
+      "witness_1898": "该馆藏本手写插入",
+      "classification": "非铅印"
+    },
+    {
+      "id": "E04",
+      "printed": "eight leaflets",
+      "correction": "nine or ten leaflets",
+      "witness_1898": "eight leaflets",
+      "classification": "原印与勘误"
+    },
+    {
+      "id": "E05",
+      "printed": "Lady Macbeth",
+      "correction": "删Lady",
+      "witness_1898": "Lady Macbeth",
+      "classification": "原印与勘误"
+    }
+  ],
+  "limitations": [
+    "全书逐行逐字人工终校未完成",
+    "单一1898馆藏本特征不可推广至所有印本",
+    "OCR仅作定位，不替代页图证据"
+  ],
+  "sources": [
+    "https://archive.org/details/ANoteByWilliamMorrisOnHisAimsInFoundingTheKelmscottPressTogether",
+    "https://morrisarchive.lib.uiowa.edu/items/show/3209",
+    "https://www.gutenberg.org/ebooks/31596"
+  ]
+}

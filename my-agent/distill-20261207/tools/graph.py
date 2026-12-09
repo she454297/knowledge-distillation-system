@@ -636,11 +636,15 @@ def selftest() -> int:
     html_text = render(data)
     assert "__GRAPH_DATA__" not in html_text and '"nodes"' in html_text
     ok += 1
-    # 模板契约：两套布局与力导向函数都得在，别哪天改坏只剩网格
+    # 模板契约：三套布局（专题星云为默认）与力导向函数都得在，别哪天改坏只剩网格
     tpl = TPL.read_text(encoding="utf-8")
-    for key in ('data-layout="force"', 'data-layout="group"', "function physics(",
+    for key in ('data-layout="nebula"', 'data-layout="force"', 'data-layout="group"',
+                "function computeNebula(", "function physics(",
                 "function deoverlap(", "function wrapText(", "const CHARGE = {"):
         assert key in tpl, f"模板缺少 {key}"
+    # 星云必须是默认布局：起始即 computeNebula，且默认变量指向 nebula
+    assert 'let layout = "nebula"' in tpl, "默认布局不是专题星云"
+    assert tpl.count('data-layout="nebula" class="on"') == 1, "星云按钮未默认点亮"
     ok += 1
     # 章节必须与来源一一对应、码唯一，且章名与书目表逐字相同（图不许自己拟章名）
     chapters = data["meta"]["chapters"]

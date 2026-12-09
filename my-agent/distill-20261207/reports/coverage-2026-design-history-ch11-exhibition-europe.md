@@ -1,6 +1,6 @@
 # 源文覆盖报告 · 2026-design-history-ch11-exhibition-europe
 
-> 生成于 2026-12-07 20:23 ｜ 由 `tools/pipeline.py audit` 生成
+> 生成于 2026-12-09 17:12 ｜ 由 `tools/pipeline.py audit` 生成
 
 **这张表回答的问题不是「做了多少张卡」，而是「原文有多少内容被卡片承接了」。**
 

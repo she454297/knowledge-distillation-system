@@ -1,0 +1,17 @@
+{
+  "method": "针对本次网页转录L2—L53的非空正文段落；只统计候选主张的引文所在段，不等于语义完整覆盖",
+  "body_paragraphs": 49,
+  "paragraphs_with_selected_quotes": 8,
+  "other_paragraphs": 41,
+  "covered_web_lines": [
+    4,
+    18,
+    19,
+    36,
+    37,
+    42,
+    46,
+    52
+  ],
+  "engine_limitation": "原系统把多段英文正文误判为bibliography，故原audit覆盖分母不适用于本来源；原代码未改。引文字符核验仍独立有效。"
+}

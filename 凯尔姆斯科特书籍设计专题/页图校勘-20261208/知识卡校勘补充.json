@@ -1,0 +1,132 @@
+{
+  "mode": "仅追加校勘覆盖层，不改旧原文、卡片、抽取JSON与索引；不得将本文件当作已执行的卡片合并",
+  "changes": [
+    {
+      "finding": "E01",
+      "cards": [
+        "publication-kp-40"
+      ],
+      "statement": "保留原印值与改正值两层，不将原印1893当作另一种发行事实。",
+      "page_evidence": [
+        40,
+        81
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "E02",
+      "cards": [
+        "publication-kp-9"
+      ],
+      "statement": "新增校勘补充：该条按本版勘误补Golden type；不静默改写原文。",
+      "page_evidence": [
+        29,
+        81
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "E03",
+      "cards": [
+        "publication-kp-51"
+      ],
+      "statement": "新增校勘补充：按本版勘误登记羊皮纸本10册、价格10几尼；不将该勘误误套到同页其他书籍。",
+      "page_evidence": [
+        49,
+        81
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "E04",
+      "cards": [
+        "publication-kp-53"
+      ],
+      "statement": "以“九或十份”为本版校勘后的不确定数量，不能擅自定为9或10。",
+      "page_evidence": [
+        50,
+        81
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "E05",
+      "cards": [
+        "publication-kp-53"
+      ],
+      "statement": "注为“Macbeth试印页”，并说明原印作Lady Macbeth；不根据此处推断具体试印场景。",
+      "page_evidence": [
+        54,
+        81
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "T01",
+      "cards": [
+        "publication-kp-53"
+      ],
+      "statement": "这是转录者声明过的修正，不能将article称为逐字照录原印。",
+      "page_evidence": [
+        15
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "T02",
+      "cards": [
+        "publication-kp-31"
+      ],
+      "statement": "保留原印与校订形式；姓名消歧不能以此单处印错首字母另建人物。",
+      "page_evidence": [
+        36
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "T03",
+      "cards": [
+        "idea-plain-beauty"
+      ],
+      "statement": "作为现代转录校订，不冒充原印字面。",
+      "page_evidence": [
+        57
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "T04",
+      "cards": [
+        "idea-legibility"
+      ],
+      "statement": "保留原印与现代校订，不作两个字体名称。",
+      "page_evidence": [
+        71
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "T05",
+      "cards": [
+        "idea-commercial"
+      ],
+      "statement": "转录字符比对通过不等于原印字符完全一致。",
+      "page_evidence": [
+        72
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    },
+    {
+      "finding": "T06",
+      "cards": [
+        "publication-kp-53"
+      ],
+      "statement": "引用时区分原印回指与编辑者校订；PDF页序和各部分印刷页码另列，不混用。",
+      "page_evidence": [
+        50
+      ],
+      "status": "页图支持的校勘补充；未写回旧卡"
+    }
+  ],
+  "blanket_status_upgrade": false
+}

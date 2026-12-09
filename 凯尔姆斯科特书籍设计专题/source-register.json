@@ -1,0 +1,213 @@
+{
+  "read_fulltext": [
+    {
+      "id": "pg-31596-printing-1902",
+      "url": "https://www.gutenberg.org/files/31596/31596-h/31596-h.htm",
+      "edition": 1902,
+      "independence_group": "Morris-Cockerell-Walker-primary-compilation"
+    }
+  ],
+  "comparison_transcription": "早先Marxists Internet Archive《理想的书》转录仅用于差异核对，不计独立历史来源",
+  "bibliographic_only": [
+    {
+      "title": "William S. Peterson, The Kelmscott Press (1991)",
+      "status": "未获取全文，不纳入全文提取统计"
+    }
+  ],
+  "updated": "2026-12-09",
+  "sources": [
+    {
+      "id": "pg-31596-printing-1902",
+      "title": "1902年《印刷的艺术与工艺》电子转录",
+      "kind": "primary_transcription",
+      "local_path": "sources/pg-31596-printing-1902/raw.md",
+      "read_scope": "既有全文粗蒸馏；《理想的书》15正文段落精细蒸馏",
+      "independence_group": "Morris-Cockerell-Walker-primary-compilation"
+    },
+    {
+      "id": "scan-1898-complete",
+      "title": "1898年《创办宗旨》完整扫描",
+      "kind": "scan_witness",
+      "local_path": "页图校勘-20261208/1898年初版完整扫描-IA.pdf",
+      "read_scope": "整册页图巡查及选点对校；非全文逐字终校",
+      "independence_group": "Morris-Cockerell-Walker-primary-compilation",
+      "sha256": "81e871a939297d30534a4aa5828b365bd1d8483b3cb03ebdba32a58f0220a9db"
+    },
+    {
+      "id": "scan-1902",
+      "title": "1902年合集扫描",
+      "kind": "scan_witness",
+      "local_path": "页图校勘-20261208/1902年版扫描.pdf",
+      "read_scope": "整册巡查及部分异文页核对；非全书终校",
+      "independence_group": "Morris-Cockerell-Walker-primary-compilation",
+      "sha256": "15a228c68cf7f9cba23121c5bd7e19f9690c5b8d619ec3180aa0fcb2c9d23ef0"
+    },
+    {
+      "id": "BPL-SCAN",
+      "title": "1896年乔叟作品集，波士顿公共图书馆藏本",
+      "url": "https://archive.org/details/worksofgeoffreyc00chau_0",
+      "local_file": "sources/39999063785610.pdf",
+      "pdf_pages": 568,
+      "sha256": "50e08edf5155dfe6134f1c75654db802b13da59e211868613cc54ef50981a7ac",
+      "read_scope": "仅精读所选9页，不宣称整册逐字终校",
+      "independence_group": "1896-chaucer-bpl-witness",
+      "kind": "source_record",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/sources/39999063785610.pdf"
+    },
+    {
+      "id": "BPL-PDF-12",
+      "title": "书名页（无印刷页码）",
+      "parent": "BPL-SCAN",
+      "pdf_page": 12,
+      "printed_page": null,
+      "image": "页图/page-012.jpg",
+      "sha256": "22caca3823863dbd5a586da0a027822d41bd92cfab01b0dd5a75a15aed99fc78",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-012.jpg"
+    },
+    {
+      "id": "BPL-PDF-13",
+      "title": "开篇页（未见印刷页码，按后续页序定位为第1页）",
+      "parent": "BPL-SCAN",
+      "pdf_page": 13,
+      "printed_page": 1,
+      "image": "页图/page-013.jpg",
+      "sha256": "0ed636a434036da4f98e4556abf8f3510e8a0199eb56f8e33123dd5570242ab7",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-013.jpg"
+    },
+    {
+      "id": "BPL-PDF-14",
+      "title": "印刷页2",
+      "parent": "BPL-SCAN",
+      "pdf_page": 14,
+      "printed_page": 2,
+      "image": "页图/page-014.jpg",
+      "sha256": "68a9ecf1f38dcbb38c128a14d161a582f885674fcb04e0ace07993d50b6a0ade",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-014.jpg"
+    },
+    {
+      "id": "BPL-PDF-15",
+      "title": "印刷页3",
+      "parent": "BPL-SCAN",
+      "pdf_page": 15,
+      "printed_page": 3,
+      "image": "页图/page-015.jpg",
+      "sha256": "e2856864d17238db4000a82af1eb7aedbc250d9d5ced82a4d484247e2f7ed3bd",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-015.jpg"
+    },
+    {
+      "id": "BPL-PDF-20",
+      "title": "印刷页8",
+      "parent": "BPL-SCAN",
+      "pdf_page": 20,
+      "printed_page": 8,
+      "image": "页图/page-020.jpg",
+      "sha256": "2ace2e5d30df7e606a21c2c88f56498304ed809c10f85f4f8847915dec5bfc68",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-020.jpg"
+    },
+    {
+      "id": "BPL-PDF-21",
+      "title": "印刷页9",
+      "parent": "BPL-SCAN",
+      "pdf_page": 21,
+      "printed_page": 9,
+      "image": "页图/page-021.jpg",
+      "sha256": "40f36640c9efcdd2bf7bb9fe8120a3ea4a4138686b6f1c86ae3e50029f3b0576",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-021.jpg"
+    },
+    {
+      "id": "BPL-PDF-26",
+      "title": "印刷页14",
+      "parent": "BPL-SCAN",
+      "pdf_page": 26,
+      "printed_page": 14,
+      "image": "页图/page-026.jpg",
+      "sha256": "81828a9c952ccf9e07dd532373d1e82c844a773e619f97de155ca911361d5550",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-026.jpg"
+    },
+    {
+      "id": "BPL-PDF-27",
+      "title": "印刷页15",
+      "parent": "BPL-SCAN",
+      "pdf_page": 27,
+      "printed_page": 15,
+      "image": "页图/page-027.jpg",
+      "sha256": "a12c82c7fb0364660a959ae6faadc0cd1d85f1d2e85aa03eb18f0188db18ef8d",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-027.jpg"
+    },
+    {
+      "id": "BPL-PDF-566",
+      "title": "印刷页554",
+      "parent": "BPL-SCAN",
+      "pdf_page": 566,
+      "printed_page": 554,
+      "image": "页图/page-566.jpg",
+      "sha256": "9f191189dff4a6f51ea1d159372c461ff05d5ca99d96717338dee086ab3a5d65",
+      "kind": "page_evidence",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/页图/page-566.jpg"
+    },
+    {
+      "id": "PUL-2008",
+      "url": "https://www.princeton.edu/~graphicarts/2008/06/the_kelmscott_chaucer.html",
+      "read_scope": "2008年馆藏介绍全文，不使用评论区作事实依据",
+      "independence_group": "institutional-description-princeton",
+      "kind": "institutional_description"
+    },
+    {
+      "id": "WMG-K20",
+      "url": "https://wmgallery.org.uk/object/the-works-of-geoffrey-chaucer/",
+      "read_scope": "K20馆藏说明，不把其图像当作BPL同一副本",
+      "independence_group": "institutional-description-wmg",
+      "kind": "institutional_description"
+    },
+    {
+      "id": "IA-METADATA",
+      "url": "https://archive.org/metadata/worksofgeoffreyc00chau_0",
+      "local_file": "sources/metadata.json",
+      "read_scope": "馆藏来源及装订元数据，不作独立史料互证",
+      "kind": "source_record",
+      "local_path": "乔叟作品集-案例蒸馏-20261209/sources/metadata.json"
+    },
+    {
+      "id": "TOPIC-P0119",
+      "title": "专题1902年转录书目条目40",
+      "path": "../sources/pg-31596-printing-1902/raw.md",
+      "paragraph": "P0119",
+      "read_scope": "既有来源中的书目记录",
+      "kind": "source_record",
+      "local_path": "sources/pg-31596-printing-1902/raw.md"
+    }
+  ],
+  "source_counting_note": "页证据、元数据、同文转录和不同版本不直接相加为独立知识源；Peterson仍仅书目。",
+  "reading_records": [
+    {
+      "title": "理想的书精读",
+      "source_id": "pg-31596-printing-1902",
+      "paragraphs": "P0394标题，P0395—P0409正文",
+      "fine_claims": 34
+    },
+    {
+      "title": "乔叟案例选页",
+      "source_id": "BPL-SCAN",
+      "pdf_pages": [
+        12,
+        13,
+        14,
+        15,
+        20,
+        21,
+        26,
+        27,
+        566
+      ],
+      "case_records": 24
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+# 证据语法契约 evidence-grammar.yaml
+# 版本 1  日期 2026-12-03
+#
+# 为什么要有这一层：
+#   第一步只要求「证据列有个可回访定位」，但定位可以是「某书第 3 页」这种无法核验的字符串。
+#   第二步要自动化，就必须让证据变成机器能判真伪的东西：
+#     [块号]「逐字引文」——块号指向 sources/ 下切好的块，引文必须是该块原文的连续子串。
+#   这样「编造」不再是态度问题，而是一个 substring 判定。
+#
+# 本文件只定义「证据长什么样、怎样算通过」，不含任何史实。
+
+version: 1
+
+meta:
+  principle: 证据不是说明，是定位；定位不是编号，是能被机器回查的原文。
+  rule_1: 任何 verified / stated / inferred / disputed 值，必须至少一条 [块号]「引文」。
+  rule_2: 引文必须是所引块原文的连续子串；改写、拼接、翻译、概括一律不算。
+  rule_3: 值里出现的数字必须能在所引原文中找到，否则视为凭空生成。
+  rule_4: 块号只在显式写了 # 前缀时跨文档；省略时取卡片 sources 的第一条。
+
+# ── 块号 ──────────────────────────────────────────────────────
+block:
+  id_pattern: '^S\d{4}$'
+  id_note: 摄入时按出现顺序编号，S0001 起；块号一经生成不再变动，重切须新建 doc_id。
+  min_chars: 1
+  default_max_chars: 1200
+  id_prefix: S
+
+# ── 引文语法 ──────────────────────────────────────────────────
+cite:
+  syntax: '[块号]「逐字引文」'
+  regex: '\[(?:([A-Za-z0-9_\-]+)#)?(S\d{4})\]\s*[「『]([^」』]{1,400})[」』]'
+  separator: '；'
+  min_chars: 6
+  max_chars: 200
+  forbid_in_quote:
+    - '……'
+    - '...'
+    - '（略）'
+    - '[…]'
+
+# ── 引文比对 ──────────────────────────────────────────────────
+match:
+  normalize:
+    - nfkc                    # 全角/半角归一
+    - strip_all_whitespace    # 去掉全部空白（含换行、全角空格）
+    - unify_quotes            # “”‘’ 归一
+    - unify_dashes            # —–－ 归一为 -
+  on_block_missing: error
+  on_quote_missing: error
+  message_block: 所引块号在该文档的 blocks.jsonl 中不存在
+  message_quote: 引文未在块内出现——可能被改写、拼接或凭空生成
+
+# ── 数字一致性 ────────────────────────────────────────────────
+numeric:
+  min_digits: 3
+  scope: concatenated_quotes
+  on_missing: error
+  message: 值中的数字未出现在所引原文中（凭空生成的头号信号）
+
+# ── 各状态最少引文条数 ────────────────────────────────────────
+min_cites:
+  verified: 1
+  stated: 1
+  inferred: 1      # 推定的依据本身也要能指回原文
+  disputed: 2      # 有争议必须两边都有出处
+  not_found: 0
+  not_applicable: 0
+  pending: 0
+
+# ── 覆盖审计阈值 ──────────────────────────────────────────────
+coverage:
+  warn_uncited_ratio: 0.25   # 未被任何卡引用的块占比超过此值，报告必须显式警告
+  min_block_chars: 20        # 短于此的块（标题、单句）不计入覆盖率分母
+  report_top_uncited: 40

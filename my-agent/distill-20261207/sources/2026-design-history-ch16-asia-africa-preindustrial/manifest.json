@@ -1,44 +1,58 @@
 {
- "doc_id": "2026-design-history-ch16-asia-africa-preindustrial",
- "doc_type": "book-chapter",
- "title": "第十六章 亚非地区及前工业化国家（1750—1900）",
- "citation": "维克多·马格林. 《世界设计史》第 1 卷：史前时代至一战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 第 16 章.",
- "citation_status": "partial",
- "citation_note": "章页未核：本次上传的是章节文本（MinerU 转出），未含印刷页码；书目表第一卷只登记到第 2 章（031–040、041–060）。书目串先记到章，页码待补。",
- "source_file": "16.md",
- "source_batch": "2026-12-04 upload F/12",
- "raw_sha1": "39d8ac8154f4",
- "chars": 30264,
- "blocks": 170,
- "ingested": "2026-12-04",
- "coverage_notes": [
-  {
-   "block": "S0002",
-   "note": "章题行（第十六章 亚非地区及前工业化国家 1750—1900），仅作分章标识，不含知识元"
-  },
-  {
-   "block": "S0015",
-   "note": "图注：约瑟夫·纳什博览会印度会场（1854）的图版说明，该会场与纳什已由 event-crystal-palace-india-court-ch16 承接，图注本身无独立断言"
-  },
-  {
-   "block": "S0023",
-   "note": "图版英文题名 Railways of the Indian Empire，为图16.02双层三等车厢插图的版头；对象已由 work-double-deck-carriage-ch16 承接，题名本身不构成独立知识元"
-  },
-  {
-   "block": "S0047",
-   "note": "图注：在地毯织机工作的印度织工（殖民文化与印度文明展会，伦敦，1886年7月）的图版说明；该展会已由 event-colonial-india-exhibition-ch16 承接，其织工现场演示由该卡 process 字段记入，图注本身无独立断言"
-  },
-  {
-   "block": "S0132",
-   "note": "文献综述：本章所列世界博览会研究文献的提要（关注主要工业国家以外参与者的作用），属研究述评，不立知识元"
-  },
-  {
-   "block": "S0133",
-   "note": "文献综述：对 Mathur《印度的设计：殖民历史和文化展示》一书的提要，属研究述评，不立知识元"
-  },
-  {
-   "block": "S0134",
-   "note": "文献综述：对印度政策与发展类研究（Policy and Development of India, 1848—19…）的提要，属研究述评，不立知识元"
-  }
- ]
+  "doc_id": "2026-design-history-ch16-asia-africa-preindustrial",
+  "doc_type": "book-chapter",
+  "title": "第十六章 亚非地区及前工业化国家（1750—1900）",
+  "citation": "维克多·马格林. 《世界设计史》第 1 卷：史前时代至一战. 王树良等译. 南京: 江苏凤凰美术出版社, 2020: 第 16 章.",
+  "citation_status": "partial",
+  "citation_note": "章页未核：本次上传的是章节文本（MinerU 转出），未含印刷页码；书目表第一卷只登记到第 2 章（031–040、041–060）。书目串先记到章，页码待补。",
+  "source_file": "16.md",
+  "source_batch": "2026-12-04 upload F/12",
+  "raw_sha1": "39d8ac8154f4",
+  "chars": 30264,
+  "blocks": 170,
+  "ingested": "2026-12-04",
+  "coverage_notes": [
+    {
+      "block": "S0002",
+      "note": "章题行（第十六章 亚非地区及前工业化国家 1750—1900），仅作分章标识，不含知识元",
+      "decision": "不建卡",
+      "reason": "章题行（第十六章 亚非地区及前工业化国家 1750—1900），仅作分章标识，不含知识元"
+    },
+    {
+      "block": "S0015",
+      "note": "图注：约瑟夫·纳什博览会印度会场（1854）的图版说明，该会场与纳什已由 event-crystal-palace-india-court-ch16 承接，图注本身无独立断言",
+      "decision": "不建卡",
+      "reason": "图注：约瑟夫·纳什博览会印度会场（1854）的图版说明，该会场与纳什已由 event-crystal-palace-india-court-ch16 承接，图注本身无独立断言"
+    },
+    {
+      "block": "S0023",
+      "note": "图版英文题名 Railways of the Indian Empire，为图16.02双层三等车厢插图的版头；对象已由 work-double-deck-carriage-ch16 承接，题名本身不构成独立知识元",
+      "decision": "不建卡",
+      "reason": "图版英文题名 Railways of the Indian Empire，为图16.02双层三等车厢插图的版头；对象已由 work-double-deck-carriage-ch16 承接，题名本身不构成独立知识元"
+    },
+    {
+      "block": "S0047",
+      "note": "图注：在地毯织机工作的印度织工（殖民文化与印度文明展会，伦敦，1886年7月）的图版说明；该展会已由 event-colonial-india-exhibition-ch16 承接，其织工现场演示由该卡 process 字段记入，图注本身无独立断言",
+      "decision": "不建卡",
+      "reason": "图注：在地毯织机工作的印度织工（殖民文化与印度文明展会，伦敦，1886年7月）的图版说明；该展会已由 event-colonial-india-exhibition-ch16 承接，其织工现场演示由该卡 process 字段记入，图注本身无独立断言"
+    },
+    {
+      "block": "S0132",
+      "note": "文献综述：本章所列世界博览会研究文献的提要（关注主要工业国家以外参与者的作用），属研究述评，不立知识元",
+      "decision": "不建卡",
+      "reason": "文献综述：本章所列世界博览会研究文献的提要（关注主要工业国家以外参与者的作用），属研究述评，不立知识元"
+    },
+    {
+      "block": "S0133",
+      "note": "文献综述：对 Mathur《印度的设计：殖民历史和文化展示》一书的提要，属研究述评，不立知识元",
+      "decision": "不建卡",
+      "reason": "文献综述：对 Mathur《印度的设计：殖民历史和文化展示》一书的提要，属研究述评，不立知识元"
+    },
+    {
+      "block": "S0134",
+      "note": "文献综述：对印度政策与发展类研究（Policy and Development of India, 1848—19…）的提要，属研究述评，不立知识元",
+      "decision": "不建卡",
+      "reason": "文献综述：对印度政策与发展类研究（Policy and Development of India, 1848—19…）的提要，属研究述评，不立知识元"
+    }
+  ]
 }

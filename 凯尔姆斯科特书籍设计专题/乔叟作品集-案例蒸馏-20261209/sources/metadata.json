@@ -1,0 +1,415 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn721607.ca.archive.org",
+        "dir": "/0/items/worksofgeoffreyc00chau_0"
+      },
+      {
+        "server": "dn760108.eu.archive.org",
+        "dir": "/0/items/worksofgeoffreyc00chau_0"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn721607.ca.archive.org",
+        "dir": "/0/items/worksofgeoffreyc00chau_0"
+      },
+      {
+        "server": "dn760108.eu.archive.org",
+        "dir": "/0/items/worksofgeoffreyc00chau_0"
+      }
+    ]
+  },
+  "created": 1796788850,
+  "d1": "ia601909.us.archive.org",
+  "d2": "ia801909.us.archive.org",
+  "dir": "/24/items/worksofgeoffreyc00chau_0",
+  "files": [
+    {
+      "name": "39999063785610.epub",
+      "source": "derivative",
+      "original": "39999063785610_abbyy.gz",
+      "mtime": "1705500085",
+      "size": "81209212",
+      "md5": "27640692adbc5e09f4ba85c385140ce5",
+      "crc32": "32c40ee3",
+      "sha1": "55b35ae0a77b9fe9dcc0d4d2f3e62fb49c3ac87b",
+      "format": "EPUB"
+    },
+    {
+      "name": "39999063785610.gif",
+      "source": "derivative",
+      "format": "Animated GIF",
+      "original": "39999063785610_jp2.zip",
+      "mtime": "1370542599",
+      "size": "320230",
+      "md5": "e1e7261fdb83f709cfa82e4600dd5362",
+      "crc32": "0781a52e",
+      "sha1": "c13f0db522f59d2188f33e508dbec29cfb7cb58a"
+    },
+    {
+      "name": "39999063785610.pdf",
+      "source": "derivative",
+      "pdf_module_version": "0.0.25",
+      "pdf_degraded": "invalid-jp2-headers",
+      "format": "Text PDF",
+      "original": "39999063785610_page_numbers.json",
+      "mtime": "1720819274",
+      "size": "52676835",
+      "md5": "fd014bc1d6061535c9abb3479a259f0d",
+      "crc32": "a3baa62c",
+      "sha1": "57d924b6d7b83e4bd19a08fe55c4def3def6de94"
+    },
+    {
+      "name": "39999063785610_abbyy.gz",
+      "source": "derivative",
+      "format": "Abbyy GZ",
+      "original": "39999063785610_jp2.zip",
+      "mtime": "1370553233",
+      "size": "36567989",
+      "md5": "55b6e24b1f2169cf77e16056d7f4c2da",
+      "crc32": "f8a7dd91",
+      "sha1": "9de615ea0c8a9fcd96e07c428d8e31ee80aeb713"
+    },
+    {
+      "name": "39999063785610_chocr.html.gz",
+      "source": "derivative",
+      "ocr_module_version": "0.0.14",
+      "ocr_converted": "abbyy-to-hocr 1.1.11",
+      "format": "chOCR",
+      "original": "39999063785610_abbyy.gz",
+      "mtime": "1638800289",
+      "size": "29403725",
+      "md5": "f35f81652f81576c07b16cf1caf0830e",
+      "crc32": "7f4e2848",
+      "sha1": "51b8e4096f53c71522e1ae2b612aa18b19f04d21"
+    },
+    {
+      "name": "39999063785610_cloth_detection.log",
+      "source": "derivative",
+      "format": "Cloth Cover Detection Log",
+      "original": "39999063785610_scandata.xml",
+      "mtime": "1720814617",
+      "size": "521",
+      "md5": "0d227beee8ecd153fd07bfd405afc7e7",
+      "crc32": "4fc0cf2c",
+      "sha1": "da4cbdf4e1a586e0ed18fd82b8f4766910601f3e"
+    },
+    {
+      "name": "39999063785610_daisy.zip",
+      "source": "derivative",
+      "hocr_epub_module_version": "0.0.1",
+      "hocr_epub_hocr_version": "1.1.66",
+      "format": "Daisy",
+      "original": "39999063785610_hocr.html",
+      "mtime": "1756758950",
+      "size": "1283153",
+      "md5": "7dd3efb8be3aa9a19ec456b13f6c4338",
+      "crc32": "c947083e",
+      "sha1": "44f3c7aceb3a66ed261eb0dbafb14b84ad51e705",
+      "filecount": "9"
+    },
+    {
+      "name": "39999063785610_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "39999063785610_djvu.xml",
+      "mtime": "1720813899",
+      "size": "2707348",
+      "md5": "79cd0fa9438280cff829b89030e72e59",
+      "crc32": "e0c37552",
+      "sha1": "2712523f883f6bd12f135a2ab3e7e12a7ece8549"
+    },
+    {
+      "name": "39999063785610_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "39999063785610_hocr.html",
+      "mtime": "1720813886",
+      "size": "33374114",
+      "md5": "d24c7b33a71481f757105b366b1c0c12",
+      "crc32": "dce03364",
+      "sha1": "55a3925ad6ed024ec267415a20a0cb48ee15c36e"
+    },
+    {
+      "name": "39999063785610_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.0.0",
+      "hocr_char_to_word_hocr_version": "1.1.2",
+      "ocr_module_version": "0.0.14",
+      "ocr_converted": "abbyy-to-hocr 1.1.11",
+      "format": "hOCR",
+      "original": "39999063785610_chocr.html.gz",
+      "mtime": "1638800552",
+      "size": "64531379",
+      "md5": "088cb797e014976770cf5115d5509ba5",
+      "crc32": "4018436e",
+      "sha1": "56c6a0ebcd93fc5cca84af6a0602a7a398318977"
+    },
+    {
+      "name": "39999063785610_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.0.0",
+      "hocr_pageindex_hocr_version": "1.1.0",
+      "format": "OCR Page Index",
+      "original": "39999063785610_hocr.html",
+      "mtime": "1638800711",
+      "size": "7127",
+      "md5": "300209f497e7816d818a76e440d3fc9b",
+      "crc32": "d231edac",
+      "sha1": "223ef28e986e36dd4e25b7075eae246001327a15"
+    },
+    {
+      "name": "39999063785610_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.1.0",
+      "hocr_fts_text_hocr_version": "1.1.0",
+      "word_conf_0_10": "155648",
+      "word_conf_11_20": "134387",
+      "word_conf_21_30": "73954",
+      "word_conf_31_40": "35807",
+      "word_conf_41_50": "16093",
+      "word_conf_51_60": "5181",
+      "word_conf_61_70": "1691",
+      "word_conf_71_80": "463",
+      "word_conf_81_90": "194",
+      "word_conf_91_100": "565",
+      "format": "OCR Search Text",
+      "original": "39999063785610_hocr.html",
+      "mtime": "1638800760",
+      "size": "976610",
+      "md5": "a3f160e730c7578043cad6ced8828a46",
+      "crc32": "8d2d5b3e",
+      "sha1": "24589e14eb53b25e1be633a46d627aeac3588649"
+    },
+    {
+      "name": "39999063785610_images.zip",
+      "source": "original",
+      "format": "Generic Raw Book Zip",
+      "mtime": "1370542068",
+      "size": "1027267975",
+      "md5": "713bcf18e7e5d4080ae88517dcddd26b",
+      "crc32": "2ab352f7",
+      "sha1": "67d0ec7f42d2e1222dfeb9bbcc1ee7e3794a36ba",
+      "filecount": "1136"
+    },
+    {
+      "name": "39999063785610_jp2.zip",
+      "source": "derivative",
+      "format": "Single Page Processed JP2 ZIP",
+      "original": "39999063785610_images.zip",
+      "mtime": "1370542537",
+      "size": "353979621",
+      "md5": "688e897b33756355913cd0853331e3fa",
+      "crc32": "607d6d90",
+      "sha1": "03c53ec574bdccd3eb06666ece9b70a558748965",
+      "filecount": "568"
+    },
+    {
+      "name": "39999063785610_page_numbers.json",
+      "source": "derivative",
+      "hocr_pagenumber_module_version": "1.0.5",
+      "hocr_pagenumber_hocr_version": "1.1.54",
+      "hocr_pagenumber_confidence": "98",
+      "format": "Page Numbers JSON",
+      "original": "39999063785610_hocr.html",
+      "mtime": "1720814593",
+      "size": "97001",
+      "md5": "de7eb5f3dccc896c655d46bb176f48f2",
+      "crc32": "24bae576",
+      "sha1": "80414a84c3d9d1fa02578f900af18accc8ad0ef7"
+    },
+    {
+      "name": "39999063785610_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "39999063785610_djvu.xml",
+      "mtime": "1720814593",
+      "size": "189797",
+      "md5": "ec6c488a2092ece7342672d51b25be06",
+      "crc32": "e1d11428",
+      "sha1": "fa03f387636b7b3880f604650b03881396e83d47"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1705500089",
+      "size": "5290",
+      "md5": "a27adadfd6eb28ed855c88649c2891be",
+      "crc32": "b7908b03",
+      "sha1": "a3875c5d9358d832e0aee69e34f0bdb32f740c1f",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_archive.torrent",
+      "source": "metadata",
+      "btih": "da2df4dfc3297854b65cdb72f8785c3773f655bd",
+      "mtime": "1756759110",
+      "size": "37534",
+      "md5": "60eeec3969f8edb04b21152752e09965",
+      "crc32": "edcef633",
+      "sha1": "4c023d2d288525060ab777d9d2636d439af2c94d",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_dc.xml",
+      "source": "original",
+      "format": "Dublin Core",
+      "mtime": "1649216560",
+      "size": "1910",
+      "md5": "5ae034116341e77e334b5b457546ab01",
+      "crc32": "d4714fe6",
+      "sha1": "396c8107d7c10be358747ad9f68dfd09a09677e8"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "cb8e61e67481c30c617e9f4cb448652a",
+      "summation": "md5"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_marc.xml",
+      "source": "original",
+      "format": "MARC",
+      "mtime": "1370021404",
+      "size": "5933",
+      "md5": "9e475146680c1a8eb1109df93c1ac8dd",
+      "crc32": "d0a253cb",
+      "sha1": "c9833b936cdb43ffb3cd498c55f3a194a390608a"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_meta.mrc",
+      "source": "original",
+      "format": "MARC Binary",
+      "mtime": "1370021404",
+      "size": "2226",
+      "md5": "b1bd612d8774c674319d658de8e97574",
+      "crc32": "266e2cae",
+      "sha1": "dfffef3cb2b3f2cd9d9420f63941b2643bd49990"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_meta.sqlite",
+      "source": "original",
+      "mtime": "1467402022",
+      "size": "6144",
+      "format": "Metadata",
+      "md5": "4ab23408bdcfd5e891407f0935eab31c",
+      "crc32": "8d72b798",
+      "sha1": "794e05d5a86a3b48f9e1a86b21a5d12d41d64d07"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_meta.xml",
+      "source": "original",
+      "format": "Metadata",
+      "mtime": "1756759097",
+      "size": "3284",
+      "md5": "914a21205fb5dd4340d8c30e992b60db",
+      "crc32": "ddbbab0d",
+      "sha1": "5fe08269980840a306cea5b6cb4483f233688033"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_metasource.xml",
+      "source": "original",
+      "format": "MARC Source",
+      "mtime": "1370021404",
+      "size": "322",
+      "md5": "9b0be18a9a05e53ba886353db45ceb48",
+      "crc32": "081bacf3",
+      "sha1": "dbbdb112eda8882037462b0feb851fdf3a5a1cdd"
+    },
+    {
+      "name": "worksofgeoffreyc00chau_0_reviews.xml",
+      "source": "original",
+      "mtime": "1412649836",
+      "size": "481",
+      "md5": "b7ff18862f5148560ffb245b8f73f16a",
+      "crc32": "19bef1a1",
+      "sha1": "f854d6e620f7a79f9e426203c9cc6d0bc0c854e7",
+      "format": "Metadata"
+    }
+  ],
+  "files_count": 26,
+  "item_last_updated": 1756759110,
+  "item_size": 1684655761,
+  "metadata": {
+    "language": "eng",
+    "scanningcenter": "boston",
+    "sponsor": "Boston Public Library",
+    "contributor": "Boston Public Library",
+    "date": "1896",
+    "title": "The works of Geoffrey Chaucer : now newly imprinted. [Colophon: Here ends the Book of the Works of Geoffrey Chaucer",
+    "creator": [
+      "Chaucer, Geoffrey, d. 1400",
+      "Burne-Jones, Edward Coley, 1833-1898, ill",
+      "Lombardi, Celine, binder",
+      "Kelmscott Press"
+    ],
+    "lccn": "02018643",
+    "collection": [
+      "bostonpubliclibrary",
+      "americana"
+    ],
+    "shiptracking": "BPLSC002",
+    "publisher": "Upper Mall, Hammersmith, in the county of Middlesex : Printed by me William Morris at the Kelmscott Press",
+    "description": [
+      "Side notes and headings in red",
+      "\"Besides Burne-Jones eighty-seven pictures, it contains a full-page woodcut title, fourteen large borders, eighteen borders or frames for the pictures, and twenty-six large initial words. All of these, besides the ornamental initial letters large and small, were designed by Morris himself.\"--The life of William Morris by J.W. Mackail, v. 2, p. 326",
+      "Edition of 425 copies",
+      "\"The hearty thanks of the editor and printer are due to the Reverend Professor Skeat for kindly allowing the use of his emendations to the Ellesmere mss. of the Canterbury tales, and also of his emended texts of Chaucer's other writings.\"",
+      "Bound by Celine Lombardi",
+      "Issued in box",
+      "Peterson, W.S. Kelmscott Press"
+    ],
+    "call_number": "PR1850 1896",
+    "mediatype": "texts",
+    "repub_state": "4",
+    "page-progression": "lr",
+    "publicdate": "2013-05-31 16:33:23",
+    "updatedate": "2013-05-31 17:30:04",
+    "updater": "associate-nicholas-delancey@archive.org",
+    "identifier": "worksofgeoffreyc00chau_0",
+    "uploader": "associate-nicholas-delancey@archive.org",
+    "addeddate": "2013-05-31 17:30:06",
+    "identifier-access": "http://archive.org/details/worksofgeoffreyc00chau_0",
+    "identifier-ark": "ark:/13960/t0001rd0n",
+    "ocr": "ABBYY FineReader 8.0",
+    "imagecount": "568",
+    "scanfee": "100",
+    "invoice": "8",
+    "backup_location": "ia905701_20",
+    "external-identifier": "urn:oclc:record:1102333328",
+    "openlibrary_work": "OL24996444W",
+    "openlibrary_edition": "OL33227446M",
+    "ocr_module_version": "0.0.14",
+    "ocr_converted": "abbyy-to-hocr 1.1.11",
+    "page_number_confidence": "98",
+    "oclc-id": [
+      "3918567",
+      "647676"
+    ],
+    "references": "Peterson, W.S. Kelmscott Press A40",
+    "associated-names": "Burne-Jones, Edward Coley, 1833-1898, ill; Lombardi, Celine, binder; Kelmscott Press",
+    "page_number_module_version": "1.0.5",
+    "pdf_degraded": "invalid-jp2-headers",
+    "pdf_module_version": "0.0.25"
+  },
+  "reviews": [
+    {
+      "reviewbody": "This is a spectacular book. Stunningly done!",
+      "reviewtitle": "Amazing work!!",
+      "reviewer": "prose",
+      "reviewdate": "2014-10-07 02:43:55",
+      "createdate": "2014-10-07 02:43:55",
+      "stars": "5"
+    }
+  ],
+  "server": "ia801909.us.archive.org",
+  "uniq": 270496736,
+  "workable_servers": [
+    "ia801909.us.archive.org",
+    "ia601909.us.archive.org"
+  ]
+}

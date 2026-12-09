@@ -1,0 +1,228 @@
+{
+  "scan_pages": 92,
+  "visually_surveyed_pages": 92,
+  "explicit_checkpoints": 27,
+  "original_errata": 5,
+  "editorial_variants_recorded": 6,
+  "edition": "1902汇编扫描",
+  "full_character_proofread_complete": false,
+  "all_87_cards_verified": false,
+  "human_reviewed": 0,
+  "prior_topic_files_changed": 0,
+  "limits": [
+    "未核1898初版和1893初刊",
+    "未完成全书逐字终校、每条引文逐字回填",
+    "现代转录者附注不属于扫描书正文",
+    "校勘与史实的外部独立验证是不同工作"
+  ],
+  "findings": [
+    {
+      "id": "E01",
+      "kind": "原书自附勘误",
+      "pages": [
+        40,
+        81
+      ],
+      "printed": "宗旨/书目部分p.30；末尾无页码勘误页",
+      "paragraphs": [
+        "P0119",
+        "P0435"
+      ],
+      "subject": "《乔叟作品集》发行年",
+      "scan": "书目条目40印June 26, 1893；勘误页改为June 26, 1896。",
+      "transcription": "原错字与勘误均被保留；新专题year_range此前已采用1896。",
+      "action": "保留原印值与改正值两层，不将原印1893当作另一种发行事实。",
+      "related_cards": [
+        "publication-kp-40"
+      ]
+    },
+    {
+      "id": "E02",
+      "kind": "原书自附勘误",
+      "pages": [
+        29,
+        81
+      ],
+      "printed": "宗旨/书目部分p.19及末尾勘误页",
+      "paragraphs": [
+        "P0054",
+        "P0434"
+      ],
+      "subject": "Biblia Innocentium字体",
+      "scan": "条目9的8vo.后未列Golden type；勘误要求补入。",
+      "transcription": "原目录未补，末尾有勘误。",
+      "action": "新增校勘补充：该条按本版勘误补Golden type；不静默改写原文。",
+      "related_cards": [
+        "publication-kp-9"
+      ]
+    },
+    {
+      "id": "E03",
+      "kind": "原书自附勘误",
+      "pages": [
+        49,
+        81
+      ],
+      "printed": "宗旨/书目部分p.39及末尾勘误页",
+      "paragraphs": [
+        "P0154",
+        "P0436"
+      ],
+      "subject": "The Sundering Flood羊皮纸本记录",
+      "scan": "条目51纸本价格后直接接日期；勘误要求在guineas后补ten on vellum at ten guineas。",
+      "transcription": "原目录仍缺此句，末尾勘误保留。",
+      "action": "新增校勘补充：按本版勘误登记羊皮纸本10册、价格10几尼；不将该勘误误套到同页其他书籍。",
+      "related_cards": [
+        "publication-kp-51"
+      ]
+    },
+    {
+      "id": "E04",
+      "kind": "原书自附勘误",
+      "pages": [
+        50,
+        81
+      ],
+      "printed": "宗旨/书目部分p.40及末尾勘误页",
+      "paragraphs": [
+        "P0161",
+        "P0437"
+      ],
+      "subject": "宣传单数量",
+      "scan": "正文eight leaflets；勘误改nine or ten leaflets。",
+      "transcription": "两者均保留。",
+      "action": "以“九或十份”为本版校勘后的不确定数量，不能擅自定为9或10。",
+      "related_cards": [
+        "publication-kp-53"
+      ]
+    },
+    {
+      "id": "E05",
+      "kind": "原书自附勘误",
+      "pages": [
+        54,
+        81
+      ],
+      "printed": "宗旨/书目部分p.44及末尾勘误页",
+      "paragraphs": [
+        "P0393",
+        "P0438"
+      ],
+      "subject": "Macbeth试印页提法",
+      "scan": "正文a trial page from Lady Macbeth；勘误要求删Lady。",
+      "transcription": "正文仍保留Lady，末尾有删字说明。",
+      "action": "注为“Macbeth试印页”，并说明原印作Lady Macbeth；不根据此处推断具体试印场景。",
+      "related_cards": [
+        "publication-kp-53"
+      ]
+    },
+    {
+      "id": "T01",
+      "kind": "现代转录编辑性修正",
+      "pages": [
+        15
+      ],
+      "printed": "宗旨/书目部分p.5",
+      "paragraphs": [
+        "P0019"
+      ],
+      "subject": "article拼写",
+      "scan": "原印artitcle，放大页图可辨。",
+      "transcription": "已改article，并在转录附注说明。",
+      "action": "这是转录者声明过的修正，不能将article称为逐字照录原印。",
+      "related_cards": [
+        "publication-kp-53"
+      ]
+    },
+    {
+      "id": "T02",
+      "kind": "现代转录编辑性修正",
+      "pages": [
+        36
+      ],
+      "printed": "宗旨/书目部分p.26",
+      "paragraphs": [
+        "P0099"
+      ],
+      "subject": "Hooper姓名首字母",
+      "scan": "原印H. W. Hooper。",
+      "transcription": "改作W. H. Hooper，转录附注已说明。",
+      "action": "保留原印与校订形式；姓名消歧不能以此单处印错首字母另建人物。",
+      "related_cards": [
+        "publication-kp-31"
+      ]
+    },
+    {
+      "id": "T03",
+      "kind": "现代转录编辑性修正",
+      "pages": [
+        57
+      ],
+      "printed": "《理想的书》部分p.1",
+      "paragraphs": [
+        "P0396"
+      ],
+      "subject": "determination拼写",
+      "scan": "原印determation。",
+      "transcription": "改determination，并有转录说明。",
+      "action": "作为现代转录校订，不冒充原印字面。",
+      "related_cards": [
+        "idea-plain-beauty"
+      ]
+    },
+    {
+      "id": "T04",
+      "kind": "现代转录编辑性修正",
+      "pages": [
+        71
+      ],
+      "printed": "印刷论述部分p.15",
+      "paragraphs": [
+        "P0418"
+      ],
+      "subject": "Caslon拼写",
+      "scan": "原印Calson type。",
+      "transcription": "改Caslon type，并有转录说明。",
+      "action": "保留原印与现代校订，不作两个字体名称。",
+      "related_cards": [
+        "idea-legibility"
+      ]
+    },
+    {
+      "id": "T05",
+      "kind": "现代转录编辑性修正",
+      "pages": [
+        72
+      ],
+      "printed": "印刷论述部分p.16",
+      "paragraphs": [
+        "P0420"
+      ],
+      "subject": "without拼写",
+      "scan": "原印witout。",
+      "transcription": "改without，并有转录说明。",
+      "action": "转录字符比对通过不等于原印字符完全一致。",
+      "related_cards": [
+        "idea-commercial"
+      ]
+    },
+    {
+      "id": "T06",
+      "kind": "现代转录交叉页码修正",
+      "pages": [
+        50
+      ],
+      "printed": "宗旨/书目部分p.40",
+      "paragraphs": [
+        "P0159"
+      ],
+      "subject": "文内回指页码",
+      "scan": "本书前插图回指page 7、三项装饰page 9、木版去向page 17。",
+      "transcription": "分别校为page 5、page 7、page 12；转录附注说明。",
+      "action": "引用时区分原印回指与编辑者校订；PDF页序和各部分印刷页码另列，不混用。",
+      "related_cards": [
+        "publication-kp-53"
+      ]
+    }
+  ]
+}

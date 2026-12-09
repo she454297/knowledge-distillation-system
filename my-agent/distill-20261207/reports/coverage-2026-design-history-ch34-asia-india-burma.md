@@ -1,6 +1,6 @@
 # 源文覆盖报告 · 2026-design-history-ch34-asia-india-burma
 
-> 生成于 2026-12-07 20:33 ｜ 由 `tools/pipeline.py audit` 生成
+> 生成于 2026-12-09 17:22 ｜ 由 `tools/pipeline.py audit` 生成
 
 **这张表回答的问题不是「做了多少张卡」，而是「原文有多少内容被卡片承接了」。**
 
@@ -10,14 +10,14 @@
 | 其中图版载体块（图片引用/版权署名，不计入分母） | 15 |
 | 其中书目块（参考文献列表，不计入分母） | 68 |
 | 计入覆盖率的块（≥20 字，且非图版） | 112 |
-| 被至少一张卡引用的块 | 86 |
-| 未覆盖块 | 26 |
-| 未覆盖率 | 23% |
+| 被至少一张卡引用的块 | 90 |
+| 未覆盖块 | 22 |
+| 未覆盖率 | 20% |
 | 未覆盖块中无判定记录 | 0 |
-| 卡片数 | 30 |
-| 逐字引文总数 | 117 |
+| 卡片数 | 34 |
+| 逐字引文总数 | 130 |
 | 引文核验失败 | 0 |
-| 前言证据（location + original_quote） | 核对 29 条，不在标注块内 0 条 |
+| 前言证据（location + original_quote） | 核对 33 条，不在标注块内 0 条 |
 | 以本文档为第二来源的并卡 | 0 张 |
 
 ## 各卡引用情况
@@ -42,13 +42,17 @@
 | `idea-india-film-poster-art-deco-ch34` | idea | 4 | 3 | source_backed |
 | `idea-india-film-posters-ch34` | idea | 4 | 3 | source_backed |
 | `idea-india-workshop-stages-ch34` | idea | 4 | 3 | source_backed |
+| `idea-indian-sewing-machine-industry-ch34` | idea | 4 | 1 | source_backed |
 | `idea-burma-tiger-balm-ch34` | idea | 3 | 2 | source_backed |
 | `idea-hong-kong-graphic-design-ch34` | idea | 3 | 2 | source_backed |
 | `idea-hong-kong-medicine-packaging-ch34` | idea | 3 | 2 | source_backed |
 | `idea-india-kodak-railway-ads-ch34` | idea | 3 | 2 | source_backed |
+| `idea-indian-advertising-religion-politics-ch34` | idea | 3 | 1 | source_backed |
+| `idea-indian-consumer-market-foreign-firms-ch34` | idea | 3 | 1 | source_backed |
 | `idea-indian-entrepreneurs-1940s-ch34` | idea | 3 | 2 | source_backed |
 | `idea-kali-cigarette-calendar-ch34` | idea | 3 | 2 | source_backed |
 | `idea-khadi-symbolism-ch34` | idea | 3 | 2 | source_backed |
+| `idea-muthesius-prince-vehicles-ch34` | idea | 3 | 1 | source_backed |
 | `idea-swadeshi-products-ch34` | idea | 3 | 2 | source_backed |
 | `idea-hong-kong-flashlight-ch34` | idea | 2 | 1 | source_backed |
 | `idea-hong-kong-manufacturing-ch34` | idea | 2 | 1 | source_backed |
@@ -65,13 +69,9 @@
 | S0146 | 306–306 | 939 | 文献综述 | 印度这个时期的艺术论著中也包含商业印刷文化的相关内容：塔帕蒂·古哈-塔库塔（Ta |
 | S0145 | 306–306 | 793 | 文献综述 | 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher |
 | S0143 | 302–302 | 745 | 文献综述 | 有关E.B.哈弗尔及阿南达·库马拉斯瓦米的信息可在以下资料中寻获：德巴什希·班纳 |
-| S0075 | 155–155 | 410 | 工业化：印度的回应 | 由于受到“抵制英国货运动”的影响，孟加拉省出现了大量中小型企业。虽然缝纫机在印度 |
-| S0091 | 187–187 | 250 | 广告 | 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或 |
 | S0147 | 308–308 | 220 | 文献综述 | 展览图册《香港制造：香港出口设计的历史，1900—1960》（Made in H |
-| S0045 | 93–93 | 213 | 国外设计师和印度消费者 | 在宫殿旁，穆特修斯还为王公设计了一节火车车厢、一辆狩猎篷车、飞机的内部装饰以及一 |
 | S0065 | 135–135 | 192 | 工业化：英国政策 | 1912年，他在马德拉斯出版了一本名为《印度工业进化》（Industrial E |
 | S0148 | 310–310 | 162 | 文献综述 | Packaging）在药品包装设计方面提供了有用的资料；舍曼·科克伦（Sherm |
-| S0088 | 181–181 | 134 | 广告 | 用以区分印度公众是否广泛参与印刷文化的标志，是这些图像有没有体现出根深蒂固的宗教 |
 | S0093 | 191–191 | 134 | 广告 | (1) কার্ত কলী (শিগারো) আরত উপুয়া যংশ এক |
 | S0144 | 304–304 | 97 | 文献综述 | Wood）等人编著的维多利亚及阿尔伯特博物馆装饰艺术运动展目录《装饰艺术运动19 |
 | S0123 | 260–260 | 42 | 印度的电影海报 | 图 34.08: 巴伯拉·佩因特，《卡利安的珍宝》，海报，1924年。广告档案供 |
@@ -90,9 +90,9 @@
 
 ## 前言证据与正文引文是两条通道
 
-核对 29 条（每条卡的 `sources[].location` 指向的块范围内，是否真有 `original_quote` 那句话），全部相符。
+核对 33 条（每条卡的 `sources[].location` 指向的块范围内，是否真有 `original_quote` 那句话），全部相符。
 
 ## 未覆盖块是否逐条判定过
 
-全部 26 个未覆盖块都有判定记录（`manifest.coverage_notes`），结论可回查。
+全部 22 个未覆盖块都有判定记录（`manifest.coverage_notes`），结论可回查。
 

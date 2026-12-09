@@ -1,0 +1,431 @@
+{
+  "doc_id": "web-2026-morris-ideal-book",
+  "batch": "batch-01",
+  "units": [
+    {
+      "id": "idea-morris-ideal-book-opening",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：跨页是书籍设计的基本单元",
+      "description": "以相对的两页组成的跨页，而非孤立单页，作为版面组织单位。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "以相对的两页组成的跨页，而非孤立单页，作为版面组织单位。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "the two pages making an opening are really the unit of the book"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "the two pages making an opening are really the unit of the book",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "the two pages making an opening are really the unit of the book"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "the two pages making an opening are really the unit of the book"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-margins",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：页边距具有相对比例",
+      "description": "莫里斯主张内侧留白最小，其次为上、外、下侧；这是他的设计主张，不作为普遍规范。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "莫里斯主张内侧留白最小，其次为上、外、下侧；这是他的设计主张，不作为普遍规范。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "the head margin must be larger than this, the fore larger still, and the tail largest of all"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "the head margin must be larger than this, the fore larger still, and the tail largest of all",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "the head margin must be larger than this, the fore larger still, and the tail largest of all"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0017",
+              "quote": "the head margin must be larger than this, the fore larger still, and the tail largest of all"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-spacing",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：词间距服务于阅读和版面",
+      "description": "词间留白应足以区分词语，过大的空白会妨碍阅读并破坏页面效果。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "词间留白应足以区分词语，过大的空白会妨碍阅读并破坏页面效果。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "No more white should be used between the words than just clearly cuts them of from one another"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "No more white should be used between the words than just clearly cuts them of from one another",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "No more white should be used between the words than just clearly cuts them of from one another"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0009",
+              "quote": "No more white should be used between the words than just clearly cuts them of from one another"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-unornamented",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：无装饰书籍也可具有艺术价值",
+      "description": "良好的字体和整体编排能够使缺少装饰的书籍成为艺术作品。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "良好的字体和整体编排能够使缺少装饰的书籍成为艺术作品。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "it can still be a work of art, if the type be good and attention be paid to its general arrangement"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "it can still be a work of art, if the type be good and attention be paid to its general arrangement",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "it can still be a work of art, if the type be good and attention be paid to its general arrangement"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0004",
+              "quote": "it can still be a work of art, if the type be good and attention be paid to its general arrangement"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-paper",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：纸张厚度需适应书籍尺寸",
+      "description": "小开本不宜使用过厚纸张，材料选择应考虑翻阅和摊开的便利。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "小开本不宜使用过厚纸张，材料选择应考虑翻阅和摊开的便利。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "A small book should not be printed on thick paper, however good it may be"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "A small book should not be printed on thick paper, however good it may be",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "A small book should not be printed on thick paper, however good it may be"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0021",
+              "quote": "A small book should not be printed on thick paper, however good it may be"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-ornament",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：装饰必须融入页面组织",
+      "description": "装饰与字体同为页面构成，应服从整体编排，不能因为印在书中就自动成为合适的书籍装饰。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "装饰与字体同为页面构成，应服从整体编排，不能因为印在书中就自动成为合适的书籍装饰。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "The ornament must form as much a part of the page as the type itself"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "The ornament must form as much a part of the page as the type itself",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "The ornament must form as much a part of the page as the type itself"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0023",
+              "quote": "The ornament must form as much a part of the page as the type itself"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-contrast",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：纸墨对比关系影响阅读",
+      "description": "莫里斯将纸色和墨色的对比作为阅读清晰度的条件之一。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "莫里斯将纸色和墨色的对比作为阅读清晰度的条件之一。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "the white should be white and the black black"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "the white should be white and the black black",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "the white should be white and the black black"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0010",
+              "quote": "the white should be white and the black black"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    },
+    {
+      "id": "idea-morris-ideal-book-edition",
+      "admission": {
+        "a1": true,
+        "a2": true,
+        "a3": true,
+        "a4": true
+      },
+      "type": "idea",
+      "sub_type": "principle",
+      "role": "subject",
+      "title": "莫里斯《理想的书》：不同纸张尺寸需要重新考虑版面",
+      "description": "把原版直接放到大纸张上，可能使原先合适的页边距比例失调。本卡仅记这篇论述中的设计主张，不将其视为所有出版物已经落实的事实。",
+      "fields": [
+        {
+          "key": "idea_statement",
+          "value": "把原版直接放到大纸张上，可能使原先合适的页边距比例失调。",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "If the margins are right for the smaller book, they must be wrong for the larger"
+            }
+          ]
+        },
+        {
+          "key": "original_formulation",
+          "value": "If the margins are right for the smaller book, they must be wrong for the larger",
+          "state": "stated",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "If the margins are right for the smaller book, they must be wrong for the larger"
+            }
+          ]
+        },
+        {
+          "key": "research_boundary",
+          "value": "仅讨论《理想的书》中的这项设计原则，不等同单词术语，也不据此推定所有出版物均遵循该原则。",
+          "state": "inferred",
+          "basis": "依据所引原文对设计安排的规范性论述，将对象限定为该项原则。",
+          "evidence": [
+            {
+              "block": "S0019",
+              "quote": "If the margins are right for the smaller book, they must be wrong for the larger"
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "significance": "",
+      "questions": "须对照原刊与具体版本实物核验；AI对照转录不等于用户人工核验。"
+    }
+  ],
+  "mentions": []
+}

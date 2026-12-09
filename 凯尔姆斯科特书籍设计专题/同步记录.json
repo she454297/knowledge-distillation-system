@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-09",
+  "backup": "D:\\知识库\\my-agent\\凯尔姆斯科特书籍设计专题\\同步备份\\20261209-170026",
+  "status": "同步完成",
+  "records": {
+    "base_cards": 87,
+    "refined_claims": 34,
+    "case_records": 24,
+    "indexed_total": 145
+  },
+  "relations": {
+    "registered": 31,
+    "analysis": 99,
+    "total": 130
+  },
+  "changed": [
+    {
+      "path": "index.json",
+      "existed_before": true,
+      "old_sha256": "4684cfee73c251648598029ab7a6c13334c8a2de972f18d0c6c1963b6c4d71f5",
+      "new_sha256": "397044300f5429fa11fac03798e2c8d765375d0857fc34002bb956c6f4ff7e4b"
+    },
+    {
+      "path": "source-register.json",
+      "existed_before": true,
+      "old_sha256": "6f241e997764de0d9334b962a9e6e1b967ab36ad91a03f20b0a41af7b757ce49",
+      "new_sha256": "8b5d5b43020cf76ef1b45686ebec5ce8ca3dce78147ed6f42312f85562d837dc"
+    },
+    {
+      "path": "analysis-relations.json",
+      "existed_before": false,
+      "old_sha256": null,
+      "new_sha256": "af3d1d6bdf7b7aa5cd26357fbaa2b4d655a7eb136e904de2bf3e5cbc2fae2e1b"
+    },
+    {
+      "path": "relation-index.json",
+      "existed_before": false,
+      "old_sha256": null,
+      "new_sha256": "8ea3bf837f832b55e7885348d4ee3eea43ec8c62d7fece8d3eb713b9c87bfcdf"
+    },
+    {
+      "path": "result.json",
+      "existed_before": true,
+      "old_sha256": "62695f3037ecd9ffa1b344c224e0407841c8b85ca2600b5acad50e3b49a25180",
+      "new_sha256": "722f33ba4e973aa2ef70a2d08c87b8d1cbc1450ffd60fb0419ec1cad81d8a6d5"
+    },
+    {
+      "path": "graph/graph.json",
+      "existed_before": false,
+      "old_sha256": null,
+      "new_sha256": "3a4b175ae3181e1ea527d1e0c3fae124ee94d3d0282ebd2e0314ead0a0b09164"
+    },
+    {
+      "path": "graph/knowledge-graph.html",
+      "existed_before": false,
+      "old_sha256": null,
+      "new_sha256": "512a71bb53c61169b2f37cb04787c31739b7c83b5fd75bed811517984bd065d2"
+    },
+    {
+      "path": "专题入口.html",
+      "existed_before": true,
+      "old_sha256": "84127dc40c50ddb720c13fa7659032eab04ce13944011ecd7c4336d165fb297b",
+      "new_sha256": "d4e8058497d0587d99b377ec6bd5c9614646d1302fcde7109a78b87d44a2be8b"
+    },
+    {
+      "path": "说明.txt",
+      "existed_before": true,
+      "old_sha256": "bc3c57d248e1718b4ca17bf8da44563b9a2e726ffa2127cb277566c8f724d8ed",
+      "new_sha256": "1c43761cc1dfbb99a6e85b97415529d979e80ec99aa83d15792af1cf39be58de"
+    }
+  ],
+  "validation": {
+    "unique_ids": true,
+    "indexed_files_exist": true,
+    "relation_endpoints_exist": true,
+    "local_sources_exist": true,
+    "whole_book_proofreading_complete": false,
+    "browser_visual_check": false,
+    "all_index_records_in_graph": true,
+    "entry_local_links_checked": 169,
+    "entry_broken_links": 0
+  },
+  "source_counting": "来源记录包括同一文献的页证据和元数据，不以登记行数代表独立来源数量",
+  "unexpected_prior_changes": []
+}

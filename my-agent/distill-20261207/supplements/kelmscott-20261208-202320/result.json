@@ -1,0 +1,81 @@
+{
+  "target": "D:\\知识库\\my-agent\\distill-20261207\\supplements\\kelmscott-20261208-202320",
+  "source_fulltexts": 1,
+  "bibliographic_only": 2,
+  "existing_source": 1,
+  "cards_generated": 8,
+  "formal_relation_rows": 0,
+  "relation_candidates": 8,
+  "human_reviewed": 0,
+  "audit_exit_code": 0,
+  "original_files_checked": 8769,
+  "original_files_changed": 0,
+  "cards": [
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-contrast.md",
+      "id": "idea-morris-ideal-book-contrast",
+      "type": "idea",
+      "sha256": "df3e6fcd307d32fa31f8fbd51902b89adc7869cf5b32b436ee94271958f10750"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-edition.md",
+      "id": "idea-morris-ideal-book-edition",
+      "type": "idea",
+      "sha256": "4a7909813c28a1f169f00e04d27f5e7d46889f450cbed5111b5de628e4a0e4b9"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-margins.md",
+      "id": "idea-morris-ideal-book-margins",
+      "type": "idea",
+      "sha256": "a00984842b41134deb1aa0ad55907a7f0237f1f56187712ffb708ef74074dbbe"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-opening.md",
+      "id": "idea-morris-ideal-book-opening",
+      "type": "idea",
+      "sha256": "2e7ac2aa12c959c0627c8f3923368da620eb2a893cb3ebaf6ffd6a1e4bc8ff61"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-ornament.md",
+      "id": "idea-morris-ideal-book-ornament",
+      "type": "idea",
+      "sha256": "f564190a55b887c35978370baa1ed9e77f9019809a59b3bbdac305557cdb4a93"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-paper.md",
+      "id": "idea-morris-ideal-book-paper",
+      "type": "idea",
+      "sha256": "1c1d32140fbbf39b5bd6ae5a5f2c1dd5291430372e0414b25b3aa961838f2960"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-spacing.md",
+      "id": "idea-morris-ideal-book-spacing",
+      "type": "idea",
+      "sha256": "6a480b6dc1a3e64f91e05b0a6d0687fbbad8193bfdabadc67fd315c8d077b1e8"
+    },
+    {
+      "file": "cards\\idea\\idea-morris-ideal-book-unornamented.md",
+      "id": "idea-morris-ideal-book-unornamented",
+      "type": "idea",
+      "sha256": "a9dc6257435a701a3b6e1669164c30a5bbccaa11f79d9dcbd2af827ffd1a1aa8"
+    }
+  ],
+  "card_check_exit_code": 0,
+  "coverage_supplement": {
+    "method": "针对本次网页转录L2—L53的非空正文段落；只统计候选主张的引文所在段，不等于语义完整覆盖",
+    "body_paragraphs": 49,
+    "paragraphs_with_selected_quotes": 8,
+    "other_paragraphs": 41,
+    "covered_web_lines": [
+      4,
+      18,
+      19,
+      36,
+      37,
+      42,
+      46,
+      52
+    ],
+    "engine_limitation": "原系统把多段英文正文误判为bibliography，故原audit覆盖分母不适用于本来源；原代码未改。引文字符核验仍独立有效。"
+  }
+}

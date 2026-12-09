@@ -1,0 +1,43 @@
+[
+  {
+    "issue": "《乔叟作品集》发行年份",
+    "original": "1893",
+    "corrected": "1896",
+    "basis_paragraphs": [
+      "P0119",
+      "P0435"
+    ],
+    "action": "新库year_range采用勘误，contents保留原印文本，旧卡未改"
+  },
+  {
+    "issue": "作品数量和目录编号",
+    "finding": "简史称五十二部作品、六十六卷，另有Froissart两页试印；注释目录编号到53并含字母分卷。编号项、作品、卷数不能混计。",
+    "basis_paragraphs": [
+      "P0034",
+      "P0143",
+      "P0158"
+    ],
+    "action": "版本卡数量仅作为本专题建模产物，不宣称等于历史出版总量"
+  },
+  {
+    "issue": "Troy和Chaucer关系",
+    "finding": "简史称二者仅字号不同；新库分为两款字体对象，未将Chaucer概括为未经限定的简化版。",
+    "basis_paragraphs": [
+      "P0025"
+    ],
+    "action": "只在新专题记录，不改旧库"
+  },
+  {
+    "issue": "合作与合伙",
+    "finding": "沃克拒绝财务合伙邀请但持续提供技术建议，不据此创建法律合伙关系。",
+    "basis_paragraphs": [
+      "P0022"
+    ],
+    "action": "不建立partner_of关系"
+  },
+  {
+    "issue": "原转录差异",
+    "finding": "旧MIA转录有maker与本汇编matter等措辞差异；页边文字和装饰page/book用词也有异文。",
+    "action": "以本次完整汇编的可追溯文本为提取底本；不将两个转录网站计为独立史料印证"
+  }
+]

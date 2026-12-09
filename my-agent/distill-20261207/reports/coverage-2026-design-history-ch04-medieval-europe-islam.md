@@ -1,6 +1,6 @@
 # 源文覆盖报告 · 2026-design-history-ch04-medieval-europe-islam
 
-> 生成于 2026-12-07 20:20 ｜ 由 `tools/pipeline.py audit` 生成
+> 生成于 2026-12-09 17:09 ｜ 由 `tools/pipeline.py audit` 生成
 
 **这张表回答的问题不是「做了多少张卡」，而是「原文有多少内容被卡片承接了」。**
 
@@ -10,14 +10,14 @@
 | 其中图版载体块（图片引用/版权署名，不计入分母） | 15 |
 | 其中书目块（参考文献列表，不计入分母） | 18 |
 | 计入覆盖率的块（≥20 字，且非图版） | 80 |
-| 被至少一张卡引用的块 | 66 |
-| 未覆盖块 | 14 |
-| 未覆盖率 | 18% |
+| 被至少一张卡引用的块 | 75 |
+| 未覆盖块 | 5 |
+| 未覆盖率 | 6% |
 | 未覆盖块中无判定记录 | 0 |
-| 卡片数 | 53 |
-| 逐字引文总数 | 319 |
+| 卡片数 | 62 |
+| 逐字引文总数 | 346 |
 | 引文核验失败 | 0 |
-| 前言证据（location + original_quote） | 核对 53 条，不在标注块内 0 条 |
+| 前言证据（location + original_quote） | 核对 62 条，不在标注块内 0 条 |
 | 以本文档为第二来源的并卡 | 0 张 |
 
 ## 各卡引用情况
@@ -75,6 +75,15 @@
 | `person-jean-gimpel-ch04` | person | 4 | 3 | partially_verified |
 | `person-kamal-behzad-ch04` | person | 4 | 2 | source_backed |
 | `person-konrad-keyser-ch04` | person | 4 | 1 | source_backed |
+| `idea-anonymous-inventors-ch04` | idea | 3 | 1 | source_backed |
+| `idea-banu-musa-instruments-ch04` | idea | 3 | 1 | source_backed |
+| `idea-banu-musa-water-devices-ch04` | idea | 3 | 1 | source_backed |
+| `idea-cathedral-team-ch04` | idea | 3 | 1 | source_backed |
+| `idea-guild-quality-ch04` | idea | 3 | 1 | source_backed |
+| `idea-guilds-market-ch04` | idea | 3 | 1 | source_backed |
+| `idea-london-pollution-law-ch04` | idea | 3 | 1 | source_backed |
+| `idea-medieval-global-view-ch04` | idea | 3 | 1 | source_backed |
+| `idea-metalware-family-ch04` | idea | 3 | 1 | source_backed |
 | `idea-guild-conservatism-ch04` | idea | 2 | 2 | source_backed |
 | `institution-cistercian-order-ch04` | institution | 2 | 1 | source_backed |
 
@@ -84,16 +93,7 @@
 
 | 块 | 行 | 字数 | 章节 | 开头 |
 |---|---|---:|---|---|
-| S0004 | 8–8 | 297 | 简介 | 近些年，新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系。公元前 |
-| S0042 | 87–87 | 212 | 手工艺与科技 | 据佩尔所述，伦敦是世界上第一个遭受人为大气污染的城市，污染源主要是来自石灰窑中的 |
-| S0087 | 185–185 | 205 | 伊斯兰手工艺品 | 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族 |
 | S0098 | 207–207 | 204 | 伊斯兰的工程建造 | # القَدْ بِمْزَرْخَدْ شَرْيَّة سَاعَابًا |
-| S0050 | 103–103 | 202 | 艺术集大成之作——大教堂 | Morris) 和沃尔特·格罗皮乌斯 (Walter Gropius) 等带来灵 |
-| S0036 | 74–74 | 183 | 手工艺与科技 | 同重型轮式耕犁和其他农用工具一样，我们也无从知晓新型省力农具的制造者。他们并非出 |
-| S0027 | 55–55 | 133 | 手工艺与科技 | 虽然中世纪的手工艺人并未关注新产品制作方法，但他们极为关注工作质量，而且行会对原 |
-| S0097 | 205–205 | 124 | 伊斯兰的工程建造 | 巴努·穆萨兄弟还构思了一些乐器：一种是水力驱动的风琴，通过升起的针脚在不同气缸间 |
-| S0025 | 51–51 | 114 | 手工艺与科技 | 行会严格的规章制度表明，中世纪的经济生活同社会和宗教活动密不可分。因此，市场经济 |
-| S0102 | 217–217 | 54 | 伊斯兰的工程建造 | 下抓取物体的设备，就是今天托捞网的雏形，可以分别流出热水和凉水，一个出水口控制凉 |
 | S0002 | 4–4 | 30 | — | # 第 4 章 中世纪欧洲和伊斯兰世界 (800—1200) |
 | S0030 | 63–63 | 28 | 手工艺与科技 | 图 4.02：橡木床头柜，英国，1200—1300 年。 |
 | S0065 | 139–139 | 24 | 泥金手抄本 | 图 4.06：卡洛林王朝手抄本细节，11 世纪。 |
@@ -101,9 +101,9 @@
 
 ## 前言证据与正文引文是两条通道
 
-核对 53 条（每条卡的 `sources[].location` 指向的块范围内，是否真有 `original_quote` 那句话），全部相符。
+核对 62 条（每条卡的 `sources[].location` 指向的块范围内，是否真有 `original_quote` 那句话），全部相符。
 
 ## 未覆盖块是否逐条判定过
 
-全部 14 个未覆盖块都有判定记录（`manifest.coverage_notes`），结论可回查。
+全部 5 个未覆盖块都有判定记录（`manifest.coverage_notes`），结论可回查。
 

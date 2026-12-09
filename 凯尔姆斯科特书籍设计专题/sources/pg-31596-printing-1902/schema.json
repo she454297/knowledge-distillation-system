@@ -1,0 +1,626 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "my-agent 知识元提取批次",
+  "type": "object",
+  "required": [
+    "doc_id",
+    "batch",
+    "units"
+  ],
+  "properties": {
+    "doc_id": {
+      "type": "string"
+    },
+    "batch": {
+      "type": "string"
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/unit"
+      }
+    },
+    "mentions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/mention"
+      }
+    }
+  },
+  "definitions": {
+    "unit": {
+      "type": "object",
+      "required": [
+        "admission",
+        "type",
+        "sub_type",
+        "role",
+        "title",
+        "description",
+        "fields",
+        "relations"
+      ],
+      "properties": {
+        "admission": {
+          "type": "object",
+          "required": [
+            "a1",
+            "a2",
+            "a3",
+            "a4"
+          ],
+          "properties": {
+            "a1": {
+              "type": "boolean"
+            },
+            "a2": {
+              "type": "boolean"
+            },
+            "a3": {
+              "type": "boolean"
+            },
+            "a4": {
+              "type": "boolean"
+            }
+          }
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "person",
+            "family",
+            "institution",
+            "culture",
+            "place",
+            "building",
+            "work",
+            "publication",
+            "archive",
+            "term",
+            "idea",
+            "event",
+            "procedure"
+          ]
+        },
+        "sub_type": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "subject",
+            "actor",
+            "context",
+            "source_document"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{2,60}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": {
+          "type": "string",
+          "minLength": 10
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/field"
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/relation"
+          }
+        },
+        "significance": {
+          "type": "string"
+        },
+        "questions": {
+          "type": "string"
+        },
+        "verification": {
+          "type": "string"
+        },
+        "anchor_quote": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "person"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "designer",
+                  "craftsman",
+                  "engineer",
+                  "entrepreneur",
+                  "merchant",
+                  "educator",
+                  "scholar",
+                  "critic",
+                  "administrator",
+                  "patron",
+                  "anonymous"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "family"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "craft_lineage",
+                  "family_firm",
+                  "dynasty"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "institution"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "firm",
+                  "studio",
+                  "workshop",
+                  "school",
+                  "museum",
+                  "association",
+                  "publisher",
+                  "retailer",
+                  "agency",
+                  "research_institute",
+                  "foundation",
+                  "exhibition_body"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "culture"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "movement",
+                  "style",
+                  "revival",
+                  "tradition",
+                  "scene",
+                  "archaeological_culture"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "place"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "city",
+                  "town",
+                  "region",
+                  "country",
+                  "district",
+                  "site"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "building"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "factory",
+                  "workshop_building",
+                  "school_building",
+                  "exhibition_hall",
+                  "shop",
+                  "office",
+                  "residence",
+                  "interior"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "work"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "product",
+                  "prototype",
+                  "series",
+                  "furniture",
+                  "ceramic",
+                  "glass",
+                  "metalware",
+                  "textile",
+                  "graphic",
+                  "typeface",
+                  "packaging",
+                  "signage",
+                  "exhibition_display",
+                  "vehicle",
+                  "tool",
+                  "toy"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "publication"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "journal",
+                  "trade_catalog",
+                  "pattern_book",
+                  "book",
+                  "manual",
+                  "exhibition_catalogue",
+                  "textbook",
+                  "annual"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "archive"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "drawing",
+                  "patent",
+                  "contract",
+                  "correspondence",
+                  "ledger",
+                  "photograph",
+                  "sample_book",
+                  "technical_report",
+                  "manuscript"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "term"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "material",
+                  "technique_name",
+                  "object_type",
+                  "style_name",
+                  "professional_role",
+                  "concept"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "idea"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "principle",
+                  "theory",
+                  "doctrine",
+                  "polemic",
+                  "method_creed"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "event"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "exhibition",
+                  "fair",
+                  "competition",
+                  "commission",
+                  "award",
+                  "merger",
+                  "dispute",
+                  "disruption",
+                  "lecture_series"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "procedure"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "sub_type": {
+                "enum": [
+                  "manufacturing",
+                  "assembly",
+                  "forming",
+                  "finishing",
+                  "printing",
+                  "decoration",
+                  "quality_control",
+                  "drafting"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "field": {
+      "type": "object",
+      "required": [
+        "key",
+        "state"
+      ],
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "stated",
+            "inferred",
+            "disputed",
+            "not_found",
+            "not_applicable",
+            "pending"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/cite"
+          }
+        },
+        "basis": {
+          "type": "string"
+        },
+        "conflict": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "trigger": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "cite": {
+      "type": "object",
+      "required": [
+        "block",
+        "quote"
+      ],
+      "properties": {
+        "block": {
+          "type": "string",
+          "pattern": "^S\\d{4}$"
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 6
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": [
+        "predicate",
+        "scope",
+        "evidence"
+      ],
+      "properties": {
+        "predicate": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "target_title": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/cite"
+          }
+        }
+      }
+    },
+    "mention": {
+      "type": "object",
+      "required": [
+        "surface",
+        "block",
+        "reason"
+      ],
+      "properties": {
+        "surface": {
+          "type": "string"
+        },
+        "block": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

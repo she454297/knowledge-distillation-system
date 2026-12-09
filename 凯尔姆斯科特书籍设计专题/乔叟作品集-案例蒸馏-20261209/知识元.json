@@ -1,0 +1,565 @@
+[
+  {
+    "id": "chaucer-case-01",
+    "title": "书名页的文字与植物纹样共构",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "书名文字与密集植物纹样共同占据内框区域，外层以植物边饰围合；文字本身参与页面视觉组织。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-12"
+    ],
+    "pdf_pages": [
+      12
+    ],
+    "boundary": "不把书名页装饰字直接当作正文活字样本。",
+    "theory_ids": [
+      "ideal-fine-32",
+      "ideal-fine-33"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-02",
+    "title": "开篇页的图文层级",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "顶部篇题、上部有框图像、下部双栏正文与大型装饰首字母共同嵌入外围边框。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-13"
+    ],
+    "pdf_pages": [
+      13
+    ],
+    "boundary": "这里只描述该页，不推广为全书统一布局。",
+    "theory_ids": [
+      "ideal-fine-07",
+      "ideal-fine-32",
+      "ideal-fine-33"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-03",
+    "title": "正文跨页的双栏骨架",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "印刷第2—3页左右各排两栏，正文占据连续纵向区域；两页均保留可见外缘与下缘空白。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15"
+    ],
+    "pdf_pages": [
+      14,
+      15
+    ],
+    "boundary": "不是未经裁切的原始纸幅测量。",
+    "theory_ids": [
+      "ideal-fine-07",
+      "ideal-fine-22"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-04",
+    "title": "普通正文页保留装饰首字母",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "第2—3页没有大型叙事插图和整页边框，但仍有装饰首字母。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15"
+    ],
+    "pdf_pages": [
+      14,
+      15
+    ],
+    "boundary": "因此不能把这组正文页称作完全无装饰书页。",
+    "theory_ids": [
+      "ideal-fine-04",
+      "ideal-fine-32"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-05",
+    "title": "红色边注与黑色正文分层",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "所选正文页可见红色边注，与黑色正文分开；第8页右栏末行另以红色标示段落结束。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15",
+      "BPL-PDF-20",
+      "BPL-PDF-26"
+    ],
+    "pdf_pages": [
+      14,
+      15,
+      20,
+      26
+    ],
+    "boundary": "扫描色彩可见，不等于墨料成分或印次已获检验。",
+    "theory_ids": [
+      "ideal-fine-07"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-06",
+    "title": "首字母兼具分节与文字容纳作用",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "装饰首字母嵌在各段开端，邻接文字绕其排列；不同段落位置形成变化。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15",
+      "BPL-PDF-20"
+    ],
+    "pdf_pages": [
+      14,
+      15,
+      20
+    ],
+    "boundary": "不推定所有首字母的木版尺寸或设计先后。",
+    "theory_ids": [
+      "ideal-fine-32",
+      "ideal-fine-33"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-07",
+    "title": "第8—9页装饰密度不对称",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "左页是双栏正文，右页有大型图像、外围边框和大首字母；同一展开中两页装饰密度显著不同。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-20",
+      "BPL-PDF-21"
+    ],
+    "pdf_pages": [
+      20,
+      21
+    ],
+    "boundary": "跨页整体不意味着左右完全相同或完全对称。",
+    "theory_ids": [
+      "ideal-fine-22",
+      "ideal-fine-32"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-08",
+    "title": "骑士故事开篇页的整合",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "可读篇题标示骑士故事；图像位于上方，下方延续双栏文字，左栏开端由大型装饰字块占据。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-21"
+    ],
+    "pdf_pages": [
+      21
+    ],
+    "boundary": "不凭人物外貌补造图像人物身份。",
+    "theory_ids": [
+      "ideal-fine-07",
+      "ideal-fine-32",
+      "ideal-fine-33"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-09",
+    "title": "插图框与正文共同受外框约束",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "第9页与第15页的图像各有内框，图像和下方双栏正文又共同位于外围边饰内。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-21",
+      "BPL-PDF-27"
+    ],
+    "pdf_pages": [
+      21,
+      27
+    ],
+    "boundary": "构图对应是分析依据，不证明作者动机或制作顺序。",
+    "theory_ids": [
+      "ideal-fine-32",
+      "ideal-fine-33"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-10",
+    "title": "同类插图页存在内部变化",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "第15页的图像下面直接接双栏正文和较小首字母，与第9页下方巨型首字母的布局不同。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-21",
+      "BPL-PDF-27"
+    ],
+    "pdf_pages": [
+      21,
+      27
+    ],
+    "boundary": "只比较所选两页，不统计全书图式频率。",
+    "theory_ids": [
+      "ideal-fine-07",
+      "ideal-fine-32"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-11",
+    "title": "第14—15页构成另一组密度对照",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "第14页为双栏连续正文，第15页有上部图像和边框；这组相邻页再次呈现正文与装饰页并置。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-26",
+      "BPL-PDF-27"
+    ],
+    "pdf_pages": [
+      26,
+      27
+    ],
+    "boundary": "不是两页同一照片；按同一PDF页序重建对照。",
+    "theory_ids": [
+      "ideal-fine-22",
+      "ideal-fine-32"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-12",
+    "title": "正文黑体的直接可见特征",
+    "type": "work",
+    "sub_type": "case_observation",
+    "claim": "所选正文页字形呈黑体特征，行列排列紧密，并与白纸形成清楚反差。",
+    "value_state": "stated",
+    "evidence_category": "图像观察",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15",
+      "BPL-PDF-26"
+    ],
+    "pdf_pages": [
+      14,
+      15,
+      26
+    ],
+    "boundary": "图像不足以判定精确字号、铅空尺寸或普遍阅读绩效。",
+    "theory_ids": [
+      "ideal-fine-07",
+      "ideal-fine-19"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-13",
+    "title": "刊记明确编辑者",
+    "type": "publication",
+    "sub_type": "case_observation",
+    "claim": "印刷第554页刊记将编辑署名为F. S. Ellis。",
+    "value_state": "stated",
+    "evidence_category": "原版刊记",
+    "sources": [
+      "BPL-PDF-566"
+    ],
+    "pdf_pages": [
+      566
+    ],
+    "boundary": "不将编辑工作与字体或插图设计混同。",
+    "theory_ids": [],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-14",
+    "title": "刊记明确图像设计与雕版分工",
+    "type": "publication",
+    "sub_type": "case_observation",
+    "claim": "刊记将图像设计署于Edward Burne-Jones，木刻署于W. H. Hooper。",
+    "value_state": "stated",
+    "evidence_category": "原版刊记",
+    "sources": [
+      "BPL-PDF-566"
+    ],
+    "pdf_pages": [
+      566
+    ],
+    "boundary": "不是莫里斯独自设计并雕刻全部插图。",
+    "theory_ids": [],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-15",
+    "title": "刊记明确印制地点和完工日期",
+    "type": "publication",
+    "sub_type": "case_observation",
+    "claim": "刊记记载由William Morris在Hammersmith Upper Mall的Kelmscott Press印制，完成于1896年5月8日。",
+    "value_state": "stated",
+    "evidence_category": "原版刊记",
+    "sources": [
+      "BPL-PDF-566"
+    ],
+    "pdf_pages": [
+      566
+    ],
+    "boundary": "完工日期不等于发行日期。",
+    "theory_ids": [],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-16",
+    "title": "图像设计分工的馆藏说明",
+    "type": "publication",
+    "sub_type": "document_statement",
+    "claim": "普林斯顿馆藏说明将编辑、插图设计、雕版与莫里斯的书名页、边框和首字母设计分列。",
+    "value_state": "stated",
+    "evidence_category": "馆藏陈述",
+    "sources": [
+      "PUL-2008"
+    ],
+    "pdf_pages": [],
+    "boundary": "机构说明与原版刊记可以交叉对照，但不是所有细节都有两个独立来源。",
+    "theory_ids": [],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-17",
+    "title": "正文采用乔叟字体的文献依据",
+    "type": "work",
+    "sub_type": "document_statement",
+    "claim": "1902年专题书目条目40记载双栏、乔叟字体与长诗标题使用特洛伊字体。",
+    "value_state": "stated",
+    "evidence_category": "专题既有书目陈述",
+    "sources": [
+      "TOPIC-P0119"
+    ],
+    "pdf_pages": [],
+    "boundary": "本批次不把所有所选页的标题都认定为特洛伊字体。",
+    "theory_ids": [
+      "ideal-fine-19"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-18",
+    "title": "纸本与羊皮纸本的版本区分",
+    "type": "publication",
+    "sub_type": "document_statement",
+    "claim": "莫里斯美术馆说明全书有425册手工纸本与13册羊皮纸本。",
+    "value_state": "stated",
+    "evidence_category": "馆藏陈述",
+    "sources": [
+      "WMG-K20"
+    ],
+    "pdf_pages": [],
+    "boundary": "本次页图不能独立识别纤维、克重或验证全部印数。",
+    "theory_ids": [
+      "ideal-fine-28"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-19",
+    "title": "所检扫描的馆藏与装订层级",
+    "type": "archive",
+    "sub_type": "document_statement",
+    "claim": "Internet Archive元数据将扫描贡献机构列为波士顿公共图书馆，并记有Celine Lombardi装订。",
+    "value_state": "stated",
+    "evidence_category": "扫描元数据",
+    "sources": [
+      "IA-METADATA"
+    ],
+    "pdf_pages": [],
+    "boundary": "不能把这一藏本的装帧与美术馆K20或国会图书馆副本混用。",
+    "theory_ids": [
+      "ideal-fine-23",
+      "ideal-fine-25"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-20",
+    "title": "书籍整体设计的案例性对应",
+    "type": "idea",
+    "sub_type": "case_observation",
+    "claim": "所选页显示文字、首字母、图像和边框在共同页面范围内相互配置，可与《理想的书》的装饰整体性主张作分析对应。",
+    "value_state": "inferred",
+    "evidence_category": "研究分析",
+    "sources": [
+      "BPL-PDF-12",
+      "BPL-PDF-13",
+      "BPL-PDF-21",
+      "BPL-PDF-27"
+    ],
+    "pdf_pages": [
+      12,
+      13,
+      21,
+      27
+    ],
+    "boundary": "这是可见布局与文本主张的对应，不是因果影响已证实。",
+    "theory_ids": [
+      "ideal-fine-31",
+      "ideal-fine-32",
+      "ideal-fine-33"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-21",
+    "title": "跨页原则允许视觉差异",
+    "type": "idea",
+    "sub_type": "case_observation",
+    "claim": "相邻页既有稳定双栏骨架，也有图文密度差异；可将其作为跨页单元不等于镜像对称的案例。",
+    "value_state": "inferred",
+    "evidence_category": "研究分析",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15",
+      "BPL-PDF-20",
+      "BPL-PDF-21",
+      "BPL-PDF-26",
+      "BPL-PDF-27"
+    ],
+    "pdf_pages": [
+      14,
+      15,
+      20,
+      21,
+      26,
+      27
+    ],
+    "boundary": "不替作者宣称这一对照就是其明确设计意图。",
+    "theory_ids": [
+      "ideal-fine-22"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-22",
+    "title": "版面可见不等于阅读性能证明",
+    "type": "idea",
+    "sub_type": "case_observation",
+    "claim": "页图可以观察字形、分栏与留白，但不能仅凭这些图像证明读者觉得易读、纸张舒适或大开本摊阅稳定。",
+    "value_state": "inferred",
+    "evidence_category": "研究分析",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15",
+      "BPL-PDF-26"
+    ],
+    "pdf_pages": [
+      14,
+      15,
+      26
+    ],
+    "boundary": "字号下限、纸厚适配和身体体验仍需实物或实验材料。",
+    "theory_ids": [
+      "ideal-fine-07",
+      "ideal-fine-18",
+      "ideal-fine-29",
+      "ideal-fine-30"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-23",
+    "title": "正文页不能当作无装饰命题的完全实例",
+    "type": "idea",
+    "sub_type": "case_observation",
+    "claim": "普通正文页仍有装饰首字母，所以只能讨论装饰程度变化，不能作为莫里斯“完全无装饰也美”的直接完整验证。",
+    "value_state": "inferred",
+    "evidence_category": "研究分析",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15"
+    ],
+    "pdf_pages": [
+      14,
+      15
+    ],
+    "boundary": "保留不完全对应，避免为了连图谱而强行证明理论。",
+    "theory_ids": [
+      "ideal-fine-04",
+      "ideal-fine-06"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  },
+  {
+    "id": "chaucer-case-24",
+    "title": "边距原则的证据边界",
+    "type": "idea",
+    "sub_type": "case_observation",
+    "claim": "本扫描可见下缘留白，但页面曲面、拍摄透视和藏本装订影响边缘判读，不能据此给出1896原始页边距比例。",
+    "value_state": "inferred",
+    "evidence_category": "研究分析",
+    "sources": [
+      "BPL-PDF-14",
+      "BPL-PDF-15",
+      "BPL-PDF-26",
+      "BPL-PDF-27"
+    ],
+    "pdf_pages": [
+      14,
+      15,
+      26,
+      27
+    ],
+    "boundary": "本轮不计算毫米或黄金比例，也不将重装后的状态视作出厂状态。",
+    "theory_ids": [
+      "ideal-fine-23",
+      "ideal-fine-25"
+    ],
+    "review_method": "AI查看渲染页图或逐条对照馆藏文本",
+    "human_reviewed": false
+  }
+]

@@ -1,0 +1,518 @@
+# 知识元类型注册表 ku-types.yaml
+# 领域：设计史（design history）
+# 版本：0.3.0  建立日期：2026-12-03（0.1.0 → 0.2.0 person 增 scholar；0.2.0 → 0.3.0 culture 增 archaeological_culture。见 meta.changelog）
+#
+# 设计说明（为什么这样定，而不是照抄）：
+# 1. 骨架取「15 类 + 判定顺序 + 受控子类 + 角色 + 准入四问」，因为它是现有多套里判定规则最完整的一套
+#    （8 类版缺 family/archive 的表达，9 类版缺 publication 的刊行身份）。
+# 2. 按设计史的实际对象分布做三处裁剪，凡裁剪都写明理由与恢复条件：
+#    - polity / civilization 降为 dormant：设计史几乎不把「可立法征税的统治实体」本身当研究对象，
+#      相关材料通常落在 institution（官署、国营工厂）；一旦出现，按 active_if 条件激活。
+#    - culture 升为活跃：风格、流派、复兴运动是设计史的第一等对象，且无固定组织边界，
+#      不能塞进 institution，也不能只当一个 term。
+#    - work 的型号/实物、publication 的厂目录、archive 的图纸与专利，是设计史最容易混淆的三处，
+#      因此给出专门子类与边界规则（见 work.boundary_rules）。
+# 3. 本文件只定义「是什么」，不含任何史实断言。
+
+meta:
+  system: my-agent
+  domain: 设计史
+  version: 0.3.0
+  date: "2026-12-03"
+  status: draft-for-review
+  note: 子类未列出即非法；新增子类须在本文件登记，不得在卡片里临时造词。
+  changelog:
+    - version: 0.3.0
+      date: "2026-12-03"
+      change: >-
+        culture 新增受控子类 archaeological_culture（考古学文化：以陶器组合、聚落形态与分布范围界定）。
+      reason: >-
+        第二章《早期文明》一出现就带来 10 个同类对象：奥贝德、乌鲁克、哈拉帕、绳文、瓮棺、仰韶、大汶口、
+        龙山、二里头、二里岗。它们既不是 movement/style（不指艺术主张），也不是 tradition（有明确年代区间与
+        分布范围，不是弥散惯习），更不是 place（不指一处遗址）或 term（不是一个可下定义的词）。
+        原表 5 个子类全部不贴合，属「勉强归入」，累计 10 例，远超新子类阈值 3，故在动卡之前先补子类。
+      migration: >-
+        纯新增，未删改任何旧 key，已落盘卡片全部不受影响。
+        判据：有命名（多依首次发现地）、有年代区间、有分布范围、以器物组合与聚落形态界定、族属不明。
+      migration_note_20261203: >-
+        子类落地后回补第一章：Oldowan、Acheulean、Aurignacian 三卡由 term 迁入本子类，
+        原件留档于 .workbench/type-migration-backup/，台账已同步。Mousterian 因四条判据只有「器物组合」一条成立
+        （本章未给命名来源、年代区间、分布范围），仍按 term(object_type) 建档，理由写在卡内 research_boundary。
+        逐卡判据比对见 reports/type-migration-ch01.md。此变动不改任何 key，故不升版本号。
+    - version: 0.2.0
+      date: "2026-12-03"
+      change: >-
+        person 新增受控子类 scholar（学者／研究者）；critic 的 zh 由「评论家／史家」收窄为「评论家／批评家」。
+      reason: >-
+        第一章三张人物卡（路易斯·利基、托姆森、丹尼尔·威尔逊）在来源里都是考古学家或古物学者，
+        原表无对应项，只能塞进 critic。这属于「勉强归入」而不是「被闸门拦下」，
+        boundary discover 只把被拦下的记录当证据，因此数不到它，只能人工登记。
+        勉强归入比被拦更危险：它不报警，却静默污染分类。
+      migration: >-
+        子类 key 未删除也未改名，旧卡不会因此失效；原用 critic 承载「史学／考古学研究者」含义的卡，
+        改归 scholar。本次已迁移 person-louis-leakey-ch01、person-thomsen-ch01、person-daniel-wilson-ch01 三张。
+        迁移走 extract JSON + compose --update，不手改卡片，以保持生成台账的 sha1 一致。
+
+# ── 判定顺序：知识种类优先于对象种类 ────────────────────────────
+decision_order:
+  - step: 1
+    ask: 一个词可下定义，指向具体词形？
+    then: term
+  - step: 2
+    ask: 需一个以上术语才能说清的思想整体（主张、原则、纲领）？
+    then: idea
+  - step: 3
+    ask: 可重复、有角色与步骤的操作？
+    then: procedure
+  - step: 4
+    ask: 一次性、有起止时间与参与者？
+    then: event
+  - step: 5
+    ask: 是一个集体？
+    branches:
+      - 亲缘/婚姻维系: family
+      - 章程/职务/雇佣维系: institution
+      - 行使立法征税司法等公共权力: polity
+      - 已进入国家阶段的最大社会文化单位: civilization
+      - 弥散共享、无固定组织边界的实践或形态: culture
+  - step: 6
+    ask: 可说「在……之内」的地理实体？
+    then: place
+  - step: 7
+    ask: 被建造、不可移动、可进入？
+    then: building
+  - step: 8
+    ask: 被制作、可移动、可观看或可触摸？
+    then: work
+  - step: 9
+    ask: 文本形态？
+    branches:
+      - 经刊行、具书目身份: publication
+      - 未刊、单件原始记录: archive
+  - step: 10
+    ask: 单个自然人？
+    then: person
+
+# ── 认识论角色：与类型独立，回答「它在研究中扮演什么」────────────
+roles:
+  admittable:
+    - key: subject
+      zh: 研究对象
+      meaning: 本研究要解释的对象本身。
+    - key: actor
+      zh: 行动者
+      meaning: 作出行为、产生后果的主体。
+    - key: context
+      zh: 背景
+      meaning: 提供条件、环境或制度背景。
+    - key: source_document
+      zh: 证据文献
+      meaning: 作为证据被引用的文本或档案。
+  non_admittable:
+    - key: mention_only
+      zh: 仅提及
+      meaning: 只在行文中出现，来源无实质陈述 → 记 mention，不建卡。
+    - key: subject_matter
+      zh: 作品题材
+      meaning: 被描绘、被表现的内容，不是被研究的对象 → 不建卡。
+    - key: apparatus
+      zh: 学术装置
+      meaning: 致谢者、丛书编者、书目作者等 → 不建卡。
+
+# ── 准入四问：建卡前必须逐条回答，任一为否即不得建卡 ──────────────
+admission:
+  questions:
+    - key: a1
+      zh: 断言问
+      ask: 来源是否作出了超出「名字」的实质陈述？
+    - key: a2
+      zh: 端点问
+      ask: 它是否是某条正式关系不可替代的端点？
+    - key: a3
+      zh: 区分问
+      ask: 它与既有知识元是否可明确区分？
+    - key: a4
+      zh: 角色问
+      ask: 它的角色是否属于可建卡角色？
+  outcomes:
+    admit: 四问皆真 → 建卡
+    pending: 有断言或端点，但身份/范围未定 → 不建卡，记 mentions.csv
+    reject: 角色不可建卡，或断言与端点皆无 → 记 mentions.csv
+  cautions:
+    - 出现频率高不是断言
+    - 是名家不是断言
+    - 以后可能用到不是断言
+    - 「很重要」「影响深远」若无对象与证据，不是断言
+
+# ── 类型定义 ────────────────────────────────────────────────
+types:
+
+  - key: person
+    zh: 人物
+    question: 这个人是谁，做过什么？
+    test: 可指认到单个自然人，且来源对其有超出姓名的实质陈述。
+    tier: A
+    status: active
+    dir: cards/person
+    sub_types:
+      - {key: designer, zh: 设计师}
+      - {key: craftsman, zh: 工匠／技师}
+      - {key: engineer, zh: 工程师}
+      - {key: entrepreneur, zh: 企业家／厂主}
+      - {key: merchant, zh: 商人／经销商}
+      - {key: educator, zh: 教育者}
+      - {key: scholar, zh: 学者／研究者（考古学家、古物学家、艺术史家）}
+      - {key: critic, zh: 评论家／批评家}
+      - {key: administrator, zh: 管理者／官员}
+      - {key: patron, zh: 赞助人／委托方}
+      - {key: anonymous, zh: 佚名（有据的集体署名）}
+    excludes:
+      - 作坊、事务所、公司 → institution
+      - 仅出现在致谢或书目中的作者 → apparatus
+    boundary_rules:
+      - 厂内设计、集体署名不可强行归到某一名下；用 anonymous 或记在 institution 的 products 字段。
+      - 同一人兼任设计师与厂主时，用两个 sub_type 还是拆卡，取决于来源是否分别陈述两种活动；不拆时在 practice_scope 说明。
+      - scholar 与 critic 的分界在「研究」与「评议」：以分类、编年、著录、提出学理为业者归 scholar；
+        以评议当代设计实践、品评优劣为业者归 critic。historical 身份不确定时按来源用词判，
+        来源明说「考古学家／古物学家／博物馆馆长」即 scholar，明说「评论家／批评家」即 critic；
+        两者皆无、只有「著书立说」时归 scholar，并在 research_boundary 注明身份措辞。
+
+  - key: family
+    zh: 家族
+    question: 这个亲缘群体是谁？
+    test: 成员资格由血缘、婚姻或收养决定，且该群体本身被来源当作一个单位陈述。
+    tier: B
+    status: active
+    dir: cards/family
+    sub_types:
+      - {key: craft_lineage, zh: 匠作世家}
+      - {key: family_firm, zh: 家族企业（以家族为叙事单位时）}
+      - {key: dynasty, zh: 世代相继的经营/技艺谱系}
+    excludes:
+      - 有独立章程与职务的公司 → institution（家族所有只作为 ownership_form 字段）
+      - 单纯的师徒链 → 用 person 的 trained_under 关系，不建家族
+    boundary_rules:
+      - 同姓不证明同族；联姻不合并两个家族。
+      - 家族企业优先建 institution，家族卡只在来源以亲缘为单位叙述时建立，两者用 owned_by 连接。
+
+  - key: institution
+    zh: 机构
+    question: 这个组织是什么？
+    test: 成员资格由章程、职务、雇佣或加入程序决定，且不行使公共权力。
+    tier: A
+    status: active
+    dir: cards/institution
+    sub_types:
+      - {key: firm, zh: 企业／制造商}
+      - {key: studio, zh: 设计事务所／工作室}
+      - {key: workshop, zh: 作坊／工场}
+      - {key: school, zh: 学校／教学机构}
+      - {key: museum, zh: 博物馆／收藏机构}
+      - {key: association, zh: 协会／联盟}
+      - {key: publisher, zh: 出版机构}
+      - {key: retailer, zh: 零售／百货}
+      - {key: agency, zh: 政府署局（不行使统治权时）}
+      - {key: research_institute, zh: 研究机构}
+      - {key: foundation, zh: 基金会}
+      - {key: exhibition_body, zh: 展览组织方／组委会}
+    excludes:
+      - 可立法征税司法的统治实体 → polity
+      - 风格、流派、运动 → culture
+      - 厂区建筑与厂房 → building
+    boundary_rules:
+      - 品牌与商标不是机构本身；一个机构可有多个品牌，记入 brands 字段。
+      - 合并、改名、国有化不新建卡，记沿革；只有法人主体真正更替且来源分别陈述时才拆卡并用 succeeded_by 连接。
+      - 厂址是 place，不是机构属性里的自由文本；用 located_at 关系，地址写 location_note。
+
+  - key: polity
+    zh: 政治主体
+    question: 这个统治实体如何统治？
+    test: 可立法、征税、司法、外交或行政强制。
+    tier: C
+    status: dormant
+    active_if: 设计史中出现以立法/征税/关税/专利制度本身为研究对象的统实体时激活。
+    dir: cards/polity
+    sub_types:
+      - {key: state, zh: 国家}
+      - {key: ministry, zh: 部会}
+      - {key: municipality, zh: 市政}
+      - {key: colonial_administration, zh: 殖民管理机构}
+    excludes:
+      - 不行使统治权的官署、国营工厂 → institution
+    boundary_rules:
+      - 作为委托方的政府，若来源只陈述其委托行为，按 institution 处理即可；不因「政府」二字升级为 polity。
+
+  - key: civilization
+    zh: 文明
+    question: 这个文明综合体是什么？
+    test: 已进入国家阶段的最大社会文化单位。
+    tier: C
+    status: dormant
+    active_if: 研究对象跨数个国家且以文明单位作为分析尺度时激活。
+    dir: cards/civilization
+    sub_types:
+      - {key: civilization, zh: 文明}
+    excludes:
+      - 跨国风格运动 → culture
+      - 单一国家 → polity
+
+  - key: culture
+    zh: 文化
+    question: 这种文化形态是什么？
+    test: 弥散共享的实践、形态、传统或运动，无固定组织边界，不能由成员名册界定。
+    tier: A
+    status: active
+    dir: cards/culture
+    sub_types:
+      - {key: movement, zh: 运动}
+      - {key: style, zh: 风格}
+      - {key: revival, zh: 复兴}
+      - {key: tradition, zh: 传统／行业惯习}
+      - {key: scene, zh: 圈子／场景}
+      - {key: archaeological_culture, zh: 考古学文化（以陶器组合与聚落形态界定）}
+    excludes:
+      - 有校舍、课程、名册的学校 → institution（风格层面的「包豪斯」才用 culture，且须消歧）
+      - 可下定义的单个词 → term
+      - 明确的主张体系 → idea
+    boundary_rules:
+      - 同名机构与同名风格必须消歧：机构卡记组织史，文化卡记形态特征与扩散；两者用 associated_with 连接，不互相复制内容。
+      - 风格的起止年代只能是「有据的使用区间」，不得写成机构的存续期。
+      - archaeological_culture 的四条判据必须同时满足：有命名（多依首次发现地）、有年代区间、有分布范围、
+        以器物组合与聚落形态界定。缺一条就不要用子类，改用 term（可下定义者）或 place（只指一处遗址者）。
+      - 考古学文化的名字来自首次发现地，不等于族属，也不等于政权。来源未给族属时，不得据文化名推断「某民族」。
+      - 同一地区的先后两期文化（如仰韶与龙山）各自建卡，用 succeeded_by 连接，不合并成一张「中国新石器文化」大卡。
+
+  - key: place
+    zh: 地点
+    question: 这个地理实体在哪？
+    test: 可说「在……之内」，且不是被建造的构筑物。
+    tier: A
+    status: active
+    dir: cards/place
+    sub_types:
+      - {key: city, zh: 城市}
+      - {key: town, zh: 城镇}
+      - {key: region, zh: 区域}
+      - {key: country, zh: 国家／政区}
+      - {key: district, zh: 街区／厂区地块}
+      - {key: site, zh: 场地／遗址}
+    excludes:
+      - 厂房、展馆等被建造物 → building
+      - 行政区划名称作为制度 → term
+    boundary_rules:
+      - 历史地名与今名分列，不互相覆盖；行政归属按时期记录。
+      - 区域与线路不强行给单点坐标。
+
+  - key: building
+    zh: 建筑
+    question: 这栋建筑是什么？
+    test: 被建造、不可移动、可进入。
+    tier: A
+    status: active
+    dir: cards/building
+    sub_types:
+      - {key: factory, zh: 厂房}
+      - {key: workshop_building, zh: 工场建筑}
+      - {key: school_building, zh: 校舍}
+      - {key: exhibition_hall, zh: 展馆／陈列馆}
+      - {key: shop, zh: 店铺／陈列室}
+      - {key: office, zh: 办公楼}
+      - {key: residence, zh: 住宅}
+      - {key: interior, zh: 固定室内装修}
+    excludes:
+      - 可拆卸的展陈装置 → work（sub_type exhibition_display）
+      - 城市与地块 → place
+    boundary_rules:
+      - 建筑是「被设计的对象」也是「地点」，本系统只建一张 building 卡承载空间与营建，
+        设计行为通过 designed_by 连到 person/institution，不另建 work 卡重复同一批事实。
+      - 固定装修（楼梯、壁炉、固定家具）随建筑；可移动家具 → work。
+
+  - key: work
+    zh: 作品
+    question: 这件东西是什么？
+    test: 被制作、可移动、可观看或可触摸的设计造物。
+    tier: A
+    status: active
+    dir: cards/work
+    sub_types:
+      - {key: product, zh: 产品（批量生产物）}
+      - {key: prototype, zh: 原型／样机}
+      - {key: series, zh: 系列（作为一个设计方案）}
+      - {key: furniture, zh: 家具}
+      - {key: ceramic, zh: 陶瓷器}
+      - {key: glass, zh: 玻璃器}
+      - {key: metalware, zh: 金属器}
+      - {key: textile, zh: 织物／面料}
+      - {key: graphic, zh: 平面作品（海报、封面、广告）}
+      - {key: typeface, zh: 字体}
+      - {key: packaging, zh: 包装}
+      - {key: signage, zh: 标识系统}
+      - {key: exhibition_display, zh: 展陈／可拆装装置}
+      - {key: vehicle, zh: 交通工具}
+      - {key: tool, zh: 工具／器具}
+      - {key: toy, zh: 玩具}
+    excludes:
+      - 不可移动的建筑与固定装修 → building
+      - 图纸、专利、样本册 → archive
+      - 刊行的图录 → publication
+    boundary_rules:
+      - 型号与实物分开：一张 work 卡描述「设计对象」（型号/方案/系列）；具体实物只在有独立流传史、
+        改造、收藏或真伪问题时，才作为 instance 记录（instances 字段），不轻易为每件实物建卡。
+      - 授权生产、再版、仿制不新建「新作品」，用 reissue_of / licensed_to / counterfeit_of 关系表达。
+      - 批量产品不写「唯一原件」；单件手作不写「产量」；两者冲突时以来源陈述为准并标注 disputed。
+      - 尺寸须写明测量对象（整体/单体/画面）与单位；系列不给单一尺寸。
+
+  - key: publication
+    zh: 出版物
+    question: 这部出版物是什么？
+    test: 经刊行、具书目身份（有刊名/书名、出版者、发行事实）。
+    tier: A
+    status: active
+    dir: cards/publication
+    sub_types:
+      - {key: journal, zh: 期刊}
+      - {key: trade_catalog, zh: 厂商目录／样本册（刊行流通者）}
+      - {key: pattern_book, zh: 图样集}
+      - {key: book, zh: 专著／图录}
+      - {key: manual, zh: 手册／规范}
+      - {key: exhibition_catalogue, zh: 展览图录}
+      - {key: textbook, zh: 教材}
+      - {key: annual, zh: 年鉴／年度报告（刊行者）}
+    excludes:
+      - 单件手稿、厂内未刊样本、图纸 → archive
+      - 出版机构本身 → institution
+    boundary_rules:
+      - 厂目录若确经刊行流通，用 publication(trade_catalog)；某一馆藏本的索书号、残缺、批注写在 archive
+        或该卡的 holding 字段，不因此另建 archive 卡重复书目。
+      - 期刊与其中单篇文章分开：文章不建 publication 卡，记入该期的 contents 或 archive。
+      - 连续出版物给起止期与总期数，不把馆藏覆盖期写成刊行期。
+
+  - key: archive
+    zh: 档案
+    question: 这份文献是什么？
+    test: 未刊的文献形态（手稿、图纸、专利文件、合同、账册、信函、照片、技术报告）。
+    tier: A
+    status: active
+    dir: cards/archive
+    sub_types:
+      - {key: drawing, zh: 图纸／制图}
+      - {key: patent, zh: 专利文件}
+      - {key: contract, zh: 合同／委托书}
+      - {key: correspondence, zh: 信函}
+      - {key: ledger, zh: 账册／生产记录}
+      - {key: photograph, zh: 照片}
+      - {key: sample_book, zh: 未刊样本册／材料样本}
+      - {key: technical_report, zh: 技术报告／检验记录}
+      - {key: manuscript, zh: 手稿}
+    excludes:
+      - 已刊行的图录与期刊 → publication
+      - 二次文献（研究著作）→ publication(book) 或按角色 apparatus 不入库
+    boundary_rules:
+      - 读刊本不等于读手稿；转引不算读过原件，须在 access_note 说明实际读到的载体。
+      - 同一份图纸的多个复制件不各建卡；用 instances 或 holdings 说明。
+
+  - key: term
+    zh: 术语
+    question: 这个词是什么意思？
+    test: 可下定义，指向一个具体词或词形（含材料名、工艺名、器物类型名）。
+    tier: A
+    status: active
+    dir: cards/term
+    sub_types:
+      - {key: material, zh: 材料名}
+      - {key: technique_name, zh: 工艺名}
+      - {key: object_type, zh: 器物类型名}
+      - {key: style_name, zh: 风格名（作为词时）}
+      - {key: professional_role, zh: 职业/职务名}
+      - {key: concept, zh: 一般概念}
+    excludes:
+      - 需多个术语构成的主张 → idea
+      - 以形态与扩散为研究对象的整体 → culture
+    boundary_rules:
+      - 材料名用 term(material)，并在 materials 属性组里给可得性、成本、加工限制；
+        当材料数量与属性复杂度增长到无法用字段表达时，才提出升为独立类型（见 upgrade_rules）。
+      - 风格名（term）与风格实体（culture）不同：前者解释词义与译名，后者描述形态、扩散与分期。
+
+  - key: idea
+    zh: 观念
+    question: 这个观念主张什么？
+    test: 需一个以上术语才能说清的思想整体（设计原则、理论、纲领、论战主张）。
+    tier: A
+    status: active
+    dir: cards/idea
+    sub_types:
+      - {key: principle, zh: 设计原则}
+      - {key: theory, zh: 理论}
+      - {key: doctrine, zh: 纲领／教义}
+      - {key: polemic, zh: 论战主张}
+      - {key: method_creed, zh: 方法论信条}
+    excludes:
+      - 单词可定义者 → term
+      - 有组织与成员的团体 → institution
+    boundary_rules:
+      - 观念的提出者、首次表述、后续挪用分开记录；不把后世归纳写成当时主张。
+      - 观念与口号不同：口号可作 term，须有来源标明其为口号。
+
+  - key: event
+    zh: 事件
+    question: 发生了什么？
+    test: 一次性发生，有起止时间与参与者。
+    tier: A
+    status: active
+    dir: cards/event
+    sub_types:
+      - {key: exhibition, zh: 展览}
+      - {key: fair, zh: 博览会}
+      - {key: competition, zh: 竞赛}
+      - {key: commission, zh: 单次委托}
+      - {key: award, zh: 评奖／授奖}
+      - {key: merger, zh: 合并／重组}
+      - {key: dispute, zh: 诉讼／纠纷}
+      - {key: disruption, zh: 停产／火灾／罢工等中断}
+      - {key: lecture_series, zh: 讲座／课程系列}
+    excludes:
+      - 反复发生的惯例 → procedure
+      - 长期存在的机构 → institution
+    boundary_rules:
+      - 「委托」作为单次发生用 event(commission)；委托的一般做法用 procedure。
+      - 计划、举办、取消、延期分别记录；未举办者不得写成已举办。
+
+  - key: procedure
+    zh: 工序
+    question: 一般怎么做？
+    test: 可重复、有角色与步骤的操作或制造方法。
+    tier: A
+    status: active
+    dir: cards/procedure
+    sub_types:
+      - {key: manufacturing, zh: 制造工艺}
+      - {key: assembly, zh: 装配／连接}
+      - {key: forming, zh: 成型（弯曲、冲压、浇铸等）}
+      - {key: finishing, zh: 表面处理／涂饰}
+      - {key: printing, zh: 印刷／复制}
+      - {key: decoration, zh: 装饰工艺}
+      - {key: quality_control, zh: 检验／品控}
+      - {key: drafting, zh: 制图／打样}
+    excludes:
+      - 单次实施 → event
+      - 材料本身 → term(material)
+    boundary_rules:
+      - 工序表达一般做法，事件表达一次发生；同一材料在不同厂的参数差异写 constraints，不各建工序卡。
+      - 步骤顺序只在来源支持时列出；不得由成品外观反推工序序列。
+
+# ── 类型升级规则：什么情况下才允许动类型体系 ────────────────────
+upgrade_rules:
+  principle: 新类型必须由真实的建模失败触发，不能因为「看起来该有」而新增。
+  thresholds:
+    - 至少 5 个对象无法归入现有类型而不损失其核心属性
+    - 或至少 2 个成熟结构节点长期横跨多类型且无法解释
+  process:
+    - 记录在 registry/_type-proposals.md（待建），写清建模失败的实例与旧类型为何不够
+    - 先在 cards 内用 sub_type 试运行，观察是否真的需要独立字段组
+    - 通过后升级版本号并保留旧值映射，不静默改写既有卡
+  current_candidates:
+    - key: material
+      from: term(material)
+      status: watch
+      note: 弯曲木、胶合板、电木、铝等在设计史中同时涉及可得性、成本、专利、加工与失效模式；
+            若材料卡普遍出现 10 个以上专属字段且互不可通约，再评估升为独立类型。

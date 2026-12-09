@@ -46,8 +46,7 @@
     padding:2px 8px;display:none}
 
   main{flex:1;display:flex;min-height:0}
-  .canvas-wrap{position:relative;flex:1;min-width:0;overflow:hidden;background:
-    radial-gradient(circle at 50% 40%,#fdfefe 0%,#f5f8fc 70%,#eef3f9 100%)}
+  .canvas-wrap{position:relative;flex:1;min-width:0;overflow:hidden;background:#fff}
   canvas{display:block;width:100%;height:100%;cursor:grab}
   canvas.dragging{cursor:grabbing}
 
@@ -142,7 +141,8 @@
     <span class="hit" id="hit"></span>
     <span class="sep"></span>
     <div class="seg" id="layoutseg">
-      <button data-layout="force" class="on">力导向</button>
+      <button data-layout="nebula" class="on">专题星云</button>
+      <button data-layout="force">力导向</button>
       <button data-layout="group">分组网格</button>
     </div>
     <button class="btn" id="reset">重置视图</button>
@@ -183,14 +183,15 @@
   const NODES = DATA.nodes, LINKS = DATA.links, META = DATA.meta, RULES = DATA.rules;
   const TYPE_ZH = {term:"术语",idea:"观念",culture:"文化",work:"作品",procedure:"工序",person:"人物",
                    publication:"出版物",institution:"机构",event:"事件",place:"地点",building:"建筑",archive:"档案"};
-  const TYPE_COLOR = {term:"#3f7f9c",idea:"#7c63a8",culture:"#b07a3c",work:"#b9585b",
-                      procedure:"#4b8a6b",person:"#a06a8a",publication:"#5a7590",institution:"#6b7b8c"};
+  const TYPE_COLOR = {term:"#3f8fc0",idea:"#8b6cc4",culture:"#d08f3c",work:"#e06a6e",
+                      procedure:"#43a072",person:"#c0789c",publication:"#6b88b0",institution:"#7f93a8",
+                      event:"#4fa8a8",place:"#9b8fc4",building:"#c47f5c",archive:"#8896a8",family:"#a8a0c0"};
   const byId = {};
-  NODES.forEach(n=>{ byId[n.id]=n; n.r = n.kind==="ku"?5.2:(n.kind==="topic"?0:0); });
+  NODES.forEach(n=>{ byId[n.id]=n; n.r = n.kind==="ku"?6.2:(n.kind==="topic"?0:0); });
 
   const kus = NODES.filter(n=>n.kind==="ku");
   const FF = ()=>getComputedStyle(document.body).fontFamily;
-  let layout = "force";
+  let layout = "nebula";
 
   // 标签盒：力导向的碰撞按实际字宽算，字才不会叠在一起
   function measureLabels(){
@@ -284,6 +285,92 @@
     });
     const program = NODES.find(n=>n.kind==="program");
     program.x = 0; program.y = -84;
+  }
+
+  // ── 布局 A2：专题星云（每个专题是一团星云的核，卡片绕核聚成云盘） ──
+  // 与力导向的区别：力导向是「书—章—主题—卡」四层放射，章节撑起骨架；
+  // 星云把专题放到第一视觉层——每团就是一个专题，卡片是绕着它的星点，
+  // 云团之间靠斥力散开、不重叠，章只作为专题核外的一圈淡标注。
+  // 一切从 hash(id) 与成员序号推出，无随机数：同一份卡片每次画出同一片星云。
+  const GOLDEN = 2.399963229728653;   // 黄金角，孙氏螺旋排布，天然均匀不叠
+  const nebulaR = {};
+  function computeNebula(){
+    const topics = NODES.filter(n=>n.kind==="topic");
+    const byTopic = {};
+    topics.forEach(t=>byTopic[t.id]=[]);
+    NODES.filter(n=>n.kind==="ku" && n.primary).forEach(n=>{
+      if(byTopic[n.primary]) byTopic[n.primary].push(n);
+    });
+    // 云盘半径随成员数开方增长：题大则云大，但不会压垮相邻的题。
+    topics.forEach((t,i)=>{
+      const m = byTopic[t.id].length;
+      nebulaR[t.id] = 34 + Math.sqrt(m)*24;
+      // 云色按章渐变、章内用 id 微扰：同章相近、跨章有序，不再是 615 团随机撞色。
+      t._nebHue = 196 + ((t.chapter_no||1)-1)*2.35 + ((hash(t.id)%13)-6)*0.9;
+      const a = i*GOLDEN + (hash(t.id)%360)*Math.PI/180;   // 相位按 id 定，重排不跳
+      const r = 40*Math.sqrt(i+1);
+      t.x = Math.cos(a)*r; t.y = Math.sin(a)*r;
+    });
+    // 云团中心斥力松弛：只推专题核，不推卡片。三层力度——
+    // ① 硬碰撞：云盘保底间距（半径和 + 呼吸量），保证不互相盖住；
+    // ② 软斥力：近邻之间还有一圈温和推力，让云团铺得开、中心不堆；
+    // ③ 降温收敛：步子由大变小，大云团让位少、小云团让位多，布局稳定不振荡。
+    const NEB_STEPS = 220;
+    for(let step=0; step<NEB_STEPS; step++){
+      const cool = 1 - step/(NEB_STEPS+1);
+      const gain = 0.34*cool;
+      const dxs=new Float64Array(topics.length), dys=new Float64Array(topics.length);
+      for(let i=0;i<topics.length;i++){
+        for(let j=i+1;j<topics.length;j++){
+          const A=topics[i], B=topics[j];
+          let dx=A.x-B.x, dy=A.y-B.y, d2=dx*dx+dy*dy;
+          if(d2<0.01){ dx=(hash(A.id)%17-8)*0.3+0.1; dy=(hash(B.id)%17-8)*0.3+0.1; d2=dx*dx+dy*dy; }
+          const d=Math.sqrt(d2);
+          const need=(nebulaR[A.id]+nebulaR[B.id])*1.05 + 48;
+          let push=0;
+          if(d < need) push=(need-d)/d*0.5;                       // ① 硬碰撞
+          const soft=need*1.5;
+          if(d < soft) push += (soft-d)/soft*0.022*cool;          // ② 软斥力，随降温退场
+          if(push){ dxs[i]+=dx*push; dys[i]+=dy*push; dxs[j]-=dx*push; dys[j]-=dy*push; }
+        }
+      }
+      for(let i=0;i<topics.length;i++){
+        const t=topics[i];
+        const w = 1/(1+nebulaR[t.id]/90);   // ③ 大云稳、小云让位
+        t.x += dxs[i]*gain*w; t.y += dys[i]*gain*w;
+      }
+    }
+    // 成员落位：黄金角螺旋铺成「环带」——中心留白给核，卡片围成一圈同心点环。
+    // 角度按卡片 id 定相位，同一份卡片每次画出同一组环。
+    topics.forEach(t=>{
+      const ms=byTopic[t.id];
+      const R=nebulaR[t.id];
+      ms.forEach((n,i)=>{
+        const a=i*GOLDEN + (hash(t.id)%97)*0.1;
+        // 环带内沿 0.58R、外沿 R，按面积均匀铺点，中心空出放浅色核。
+        const f=(i+0.5)/Math.max(1,ms.length);
+        const rr=R*(0.58 + 0.42*Math.sqrt(f));
+        n.x=t.x+Math.cos(a)*rr; n.y=t.y+Math.sin(a)*rr;
+      });
+    });
+    // 章：立在本章所有专题核的质心外一圈，只作淡标注，不进云盘。
+    NODES.filter(n=>n.kind==="chapter").forEach(ch=>{
+      const ts=topics.filter(t=>t.chapter===ch.id);
+      if(ts.length){
+        let cx=0,cy=0; ts.forEach(t=>{cx+=t.x;cy+=t.y;}); cx/=ts.length; cy/=ts.length;
+        const a=Math.atan2(cy,cx)||0, ext=90;
+        ch.x=cx+Math.cos(a)*ext; ch.y=cy+Math.sin(a)*ext;
+      }
+    });
+    // 未挂载：不进任何云团，散在最外圈。
+    const unm=NODES.filter(n=>n.kind==="ku" && !n.mounted);
+    let maxR=0; topics.forEach(t=>{const d=Math.hypot(t.x,t.y)+nebulaR[t.id]; if(d>maxR)maxR=d;});
+    unm.forEach((n,i)=>{
+      const a=i*GOLDEN, rr=maxR+70+18*Math.sqrt(i+1);
+      n.x=Math.cos(a)*rr; n.y=Math.sin(a)*rr;
+    });
+    const program=NODES.find(n=>n.kind==="program");
+    if(program){ program.x=0; program.y=0; }
   }
 
   // ── 布局 B：力导向（弹簧 + 平方反比斥力 + 标签碰撞 + 降温） ──
@@ -539,7 +626,19 @@
     layout = mode;
     document.querySelectorAll("[data-layout]").forEach(b=>b.classList.toggle("on", b.getAttribute("data-layout")===mode));
     for(const k in pinned) delete pinned[k];
-    if(mode==="group"){
+    document.getElementById("lg-layout").textContent =
+      mode==="nebula" ? "专题星云：每个专题是一团云核，位置只表归属不表章节"
+      : (mode==="group" ? "分组网格：按章分带、带内按主题分列"
+      : "力导向：位置只表邻近，不表章节");
+    if(mode==="nebula"){
+      const from=NODES.map(n=>[n.x,n.y]);
+      computeNebula();
+      const to=NODES.map(n=>[n.x,n.y]);
+      if(animate){
+        NODES.forEach((n,i)=>{ n.x=from[i][0]; n.y=from[i][1]; });
+        tweenTo(to, ()=>fit(true));
+      } else fit(false);
+    } else if(mode==="group"){
       const from = NODES.map(n=>[n.x,n.y]);          // 先备份当前位置
       computeGrid();                                  // 再把目标写进 n.x/n.y
       const to = NODES.map(n=>[n.x,n.y]);
@@ -647,7 +746,7 @@
     ctx.clearRect(0,0,W,H);
     ctx.restore();
 
-    // 章节带（仅分组网格；力导向下坐标只表达邻近，不表达章节）
+    // 章节带（仅分组网格；力导向与星云下坐标不表达章节先后）
     ctx.save();
     if(layout==="group") rows.forEach(r=>{
       let x0=1e9,x1=-1e9;
@@ -667,6 +766,8 @@
     // 边
     LINKS.forEach(l=>{
       if(!visible(l)) return;
+      // 星云下章与纲领不画节点，连到它们的骨架边也就成了纯放射线，一并隐去。
+      if(layout==="nebula" && (l.kind==="chapter"||l.kind==="book")) return;
       const a=byId[l.source], b=byId[l.target];
       if(!a||!b) return;
       const dim = selected ? (l.source===selected||l.target===selected?1:0.12) : (query?0.35:1);
@@ -680,7 +781,11 @@
       else if(l.kind==="cocite"){ color="#d3dbe4"; width=0.9; dash=[1,3]; }
       else { color="#3a4a5a"; width=1.5; }
       ctx.save();
-      ctx.globalAlpha = dim * (l.kind==="cocite"?0.8:0.9);
+      // 星云里主/辅归属线收敛成云内细丝，避免云盘被线糊住；书章骨架线也压淡。
+      const nebFade = layout==="nebula"
+        ? (l.kind==="primary"?0.14:(l.kind==="book"||l.kind==="chapter"?0.18:(l.kind==="cocite"||l.kind==="division"?0.28:0.5)))
+        : 1;
+      ctx.globalAlpha = dim * (l.kind==="cocite"?0.8:0.9) * nebFade;
       ctx.strokeStyle=color; ctx.lineWidth=width/cam.k; ctx.setLineDash(dash.map(d=>d/cam.k));
       ctx.beginPath();
       ctx.moveTo(a.x,a.y);
@@ -700,6 +805,14 @@
       ctx.save();
       ctx.globalAlpha = dim;
       if(n.kind==="program"){
+        if(layout==="nebula"){
+          // 纲领退到背景：一个小圆点即可，中心让给云团。
+          ctx.beginPath(); ctx.arc(n.x,n.y,Math.min(22,Math.max(6,16/cam.k)),0,7);
+          ctx.fillStyle="rgba(23,51,79,.22)"; ctx.fill();
+          ctx.beginPath(); ctx.arc(n.x,n.y,Math.min(9,Math.max(3,7/cam.k)),0,7);
+          ctx.fillStyle="#17334f"; ctx.fill();
+          return;
+        }
         const w=208,h=46;
         ctx.fillStyle="#17334f"; roundRect(n.x-w/2,n.y-h/2,w,h,9); ctx.fill();
         if(selected===n.id){ ctx.strokeStyle="rgba(47,93,140,.85)"; ctx.lineWidth=2/cam.k; ctx.stroke(); }
@@ -709,6 +822,10 @@
         ctx.fillStyle="#a6bccf"; ctx.font='9.5px '+getComputedStyle(document.body).fontFamily;
         ctx.fillText(clip(n.sub_label, 190, ctx), n.x, n.y+13);
       } else if(n.kind==="chapter"){
+        if(layout==="nebula"){
+          // 星云以专题为核心：章退到背景，不画节点，章名在放大后的专题副标题与右侧列表里。
+          return;
+        }
         const w=Math.max(58, n._lw||58), h=24;
         const st=n.status;                                  // distilled / ingested / missing
         ctx.beginPath(); roundRect(n.x-w/2,n.y-h/2,w,h,12);
@@ -737,6 +854,35 @@
                   : (st==="ingested" ? "待蒸馏" : "缺正文");
         ctx.fillText(sub, n.x, n.y+h/2+5);
       } else if(n.kind==="topic"){
+        if(layout==="nebula"){
+          // 专题核：外圈亮环 + 实心核 + 辉光，像星云中心的那颗亮星。
+          const kids=n.primary_count||0;
+          const hue=n._nebHue ?? (198+(hash(n.id)%76));
+          const nr=5.5+Math.min(6,Math.sqrt(kids)*0.7);   // 浅色小核，嵌在环心
+          const hot=selected===n.id||hovered===n.id;
+          // 参考图式核：淡灰白圆盘 + 一圈描边 + 中心小点，不用彩色辉光。
+          ctx.beginPath(); ctx.arc(n.x,n.y,nr,0,7);
+          ctx.fillStyle=hot?"rgba(226,236,246,.98)":"rgba(238,243,249,.95)"; ctx.fill();
+          ctx.lineWidth=1.2/cam.k; ctx.strokeStyle=hot?"rgba(47,93,140,.85)":"rgba(150,172,196,.7)"; ctx.stroke();
+          ctx.beginPath(); ctx.arc(n.x,n.y,Math.max(1.4/cam.k,nr*0.22),0,7);
+          ctx.fillStyle=`hsla(${hue},48%,58%,.9)`; ctx.fill();
+          // 参考图式深蓝黑标签，压在环心上方；615 题全显会糊，故分层：全图显大专题、放大显全部。
+          const showLabel = hot || cam.k>=0.42 || (cam.k<0.42 && kids>=36);
+          if(showLabel){
+            // 世界坐标下用字号 fs/cam.k，屏幕上恒为 fs 像素——全图是清晰小字，放大也不变大。
+            const fs=12, wfs=fs/cam.k;
+            ctx.fillStyle=hot?"#12283f":"#1d3550";
+            ctx.font=(hot?'600 ':'500 ')+wfs+'px '+getComputedStyle(document.body).fontFamily;
+            ctx.textAlign="center"; ctx.textBaseline="bottom";
+            ctx.fillText(clip(n.label, 170/cam.k, ctx), n.x, n.y-nr-6/cam.k);
+            if(cam.k>=0.5 || hot){
+              ctx.fillStyle="rgba(45,80,115,.72)"; ctx.font=(10/cam.k)+'px '+getComputedStyle(document.body).fontFamily;
+              ctx.textBaseline="top";
+              ctx.fillText(kids+" 张 · "+(n.chapter_no?("第 "+n.chapter_no+" 章"):n.chapter_name), n.x, n.y+nr+6/cam.k);
+            }
+          }
+          return;
+        }
         const w=Math.max(96, layout==="group" ? (n._gw||120) : (n._lw||120)), h=32;
         if(selected===n.id){
           ctx.save(); ctx.shadowColor="rgba(47,93,140,.45)"; ctx.shadowBlur=16;
@@ -753,6 +899,34 @@
         ctx.fillText(n.primary_count+" 张 · "+(n.chapter_no?("第 "+n.chapter_no+" 章"):n.chapter_name), n.x, n.y+h/2+12);
       } else {
         const c = TYPE_COLOR[n.type] || "#6b7b8c";
+        if(layout==="nebula"){
+          // 云点：无白描边、半透明，靠密集与着色成云；命中时再单独点亮。
+          const hot=selected===n.id||hovered===n.id;
+          const hitQ=query&&matches&&matches.has(n.id)&&selected!==n.id;
+          if(hot){
+            ctx.beginPath(); ctx.arc(n.x,n.y,n.r*2.2,0,7); ctx.fillStyle=c; ctx.globalAlpha=dim*0.22; ctx.fill(); ctx.globalAlpha=dim;
+          }
+          if(hitQ){
+            ctx.beginPath(); ctx.arc(n.x,n.y,n.r+3,0,7);
+            ctx.lineWidth=1.8/cam.k; ctx.strokeStyle="rgba(47,93,140,.6)"; ctx.stroke();
+          }
+          // 点半径按屏幕像素兜底：全图 k≈0.18 时也看得清是一颗颗彩点，不糊成雾。
+          const pr=Math.max(n.r*0.9, Math.min(6/cam.k, 3.2/cam.k));
+          ctx.beginPath(); ctx.arc(n.x,n.y,hot?pr*1.3:pr,0,7);
+          ctx.fillStyle=c; ctx.globalAlpha=dim*(hot?1:0.95); ctx.fill();
+          ctx.globalAlpha=dim;
+          if(n.mounted===false){
+            ctx.beginPath(); ctx.arc(n.x,n.y,n.r+2.6,0,7);
+            ctx.setLineDash([2/cam.k,2/cam.k]); ctx.lineWidth=1/cam.k;
+            ctx.strokeStyle="rgba(120,140,160,.8)"; ctx.stroke(); ctx.setLineDash([]);
+          }
+          if(hot || hitQ){
+            ctx.fillStyle="#17334f"; ctx.font=(hot?'600 ':'')+'11px '+getComputedStyle(document.body).fontFamily;
+            ctx.textAlign="center"; ctx.textBaseline="top";
+            wrapText(n.label,92,ctx,2).forEach((ln,i)=>ctx.fillText(ln,n.x,n.y+8+i*12));
+          }
+          return;
+        }
         if(selected===n.id || hovered===n.id){
           ctx.beginPath(); ctx.arc(n.x,n.y,9,0,7); ctx.fillStyle=c; ctx.globalAlpha=dim*0.18; ctx.fill(); ctx.globalAlpha=dim;
         }
@@ -825,13 +999,20 @@
     NODES.forEach(n=>{
       const p = toScreen(n.x,n.y);
       const tw = layout==="group" ? (n._gw||120) : (n._lw||120);
+      if(layout==="nebula" && n.kind==="chapter") return;   // 星云里章不绘制也不命中
+      const nebTopic = layout==="nebula" && n.kind==="topic";
       let r = n.kind==="ku" ? Math.max(9, 7*cam.k)
             : (n.kind==="program"?58 : (n.kind==="chapter"?Math.max(16,(n._lw||58)*cam.k/2):Math.max(20,tw*cam.k/2)));
       let d;
-      if(n.kind==="ku") d = Math.hypot(p[0]-sx,p[1]-sy);
+      if(n.kind==="ku" || nebTopic) d = Math.hypot(p[0]-sx,p[1]-sy);
       else {
         const h = n.kind==="program"?24:(n.kind==="chapter"?14:18);
         d = (Math.abs(p[0]-sx)<r && Math.abs(p[1]-sy)<h*cam.k+8) ? Math.hypot(p[0]-sx,p[1]-sy) : 1e9;
+      }
+      if(nebTopic){
+        const kids=n.primary_count||0;
+        const nr=6+Math.min(9,Math.sqrt(kids)*0.9);
+        r=Math.max(16, nr*cam.k+8);
       }
       if(d<r && d<bd){ bd=d; best=n; }
     });
@@ -862,9 +1043,11 @@
     }).join("");
     panel.innerHTML = `
       <h2>选择一个节点</h2>
-      <p class="lead">${layout==="force"
+      <p class="lead">${layout==="nebula"
+        ? `专题星云：${META.topics} 个研究主题各是一团云核，${META.cards} 个知识元按主归属绕着各自的核聚成云盘；云团大小随题量增长，位置只表归属、不表章节先后。点亮的核就是专题，点它可看这一云团的全部卡片。滚轮缩放、拖空白处平移。`
+        : (layout==="force"
         ? `这张图是《${esc(META.book.title)}》的骨架：书在中心，${META.book.chapters} 章沿环散开（深色＝已蒸馏，虚线圈＝待蒸馏，空心＝缺正文），${META.topics} 个主题挂在各自的章上，${META.cards} 个知识元再挂在主题上。距离只表示连接强弱，不表示章节先后。可拖节点钉住、滚轮缩放。`
-        : `分组网格：书在上，${META.book.chapters} 章各自成带，带内按研究主题分列。`}虚线层是派生关系，与正式关系分开计。</p>
+        : `分组网格：书在上，${META.book.chapters} 章各自成带，带内按研究主题分列。`)}虚线层是派生关系，与正式关系分开计。</p>
       <div class="sect">本图口径</div>
       <p class="rule"><b>主题</b>＝原书小节：${RULES.topic}</p>
       <p class="rule"><b>主归属</b>＝${RULES.primary}</p>
@@ -1082,7 +1265,9 @@
     document.getElementById("hit").style.display="none";
     showDefault();
     for(const k in pinned) delete pinned[k];
-    if(layout==="force"){ alpha = 0.9; runSim(460, ()=>fit(true)); } else fit(true);
+    if(layout==="nebula"){ computeNebula(); fit(true); }
+    else if(layout==="force"){ alpha = 0.9; runSim(460, ()=>fit(true)); }
+    else fit(true);
   };
   document.querySelectorAll("[data-layout]").forEach(b=>{
     b.addEventListener("click", ()=>{
@@ -1147,7 +1332,7 @@
   window.__G = {NODES, LINKS, rows, cam:c=>cam, kus, setLayout, physics, wrapText, clip,
                 layout:()=>layout, alpha:()=>alpha, pinned, settle, fit};
   resize(); measureLabels(); computeGrid();
-  seed(); alpha = 1; settle(SIM_STEPS); showDefault(); fit(false); draw();
+  computeNebula(); showDefault(); fit(false); draw();
 })();
 </script>
 </body>

@@ -1,0 +1,2352 @@
+{
+  "doc_id": "pg-31596-printing-1902",
+  "doc_type": "primary-source-edition",
+  "title": "The Art and Craft of Printing",
+  "citation": "Morris, William, with Emery Walker and S. C. Cockerell. The Art and Craft of Printing. Elston Press, 1902. Project Gutenberg eBook 31596. https://www.gutenberg.org/files/31596/31596-h/31596-h.htm (accessed 2026-12-08).",
+  "edition_note": "1902年汇编的电子转录，不能冒充1898年原版扫描。收录创办宗旨、简史、注释书目、《理想的书》、印刷论述及勘误；同一汇编不算多项独立印证。",
+  "capture_sha256": "4ad80e89b9bf8f4abcaa4131167ae6cf96409c3c8f4df21d658c4bfc58c1e850",
+  "raw_sha256": "f2adfd5bb16a77544986ee2b09331325dcfc1bc210da4e981dd6ac86766909d6",
+  "normalization": "HTML实体解码、移除页码span、空白归一、按HTML段落与表格单元生成P编号；无译写。所有原HTML仍保留。P编号不是印刷页码。Gutenberg许可与页眉保留于完整capture.html，不作为史论知识。",
+  "review_method": "AI对照全文转录进行语义核验与字符核验；未核原版页图，未有人类复核。",
+  "raw_sha1": "83ae422d8d2d",
+  "chars": 132908,
+  "blocks": 933,
+  "ingested": "2026-12-08",
+  "coverage_notes": [
+    {
+      "block": "S0001",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0002",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0004",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0006",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0008",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0010",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0012",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0014",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0016",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0018",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0020",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0022",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0024",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0026",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0028",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0030",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0032",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0034",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0036",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0038",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0040",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0042",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0044",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0046",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0048",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0050",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0052",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0054",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0056",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0058",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0060",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0062",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0064",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0066",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0068",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0070",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0072",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0074",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0076",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0078",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0080",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0082",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0084",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0086",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0088",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0090",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0092",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0094",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0096",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0098",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0100",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0102",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0104",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0106",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0108",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0110",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0112",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0114",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0116",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0118",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0120",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0122",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0124",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0126",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0128",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0130",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0132",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0134",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0136",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0138",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0140",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0142",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0144",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0146",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0148",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0150",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0152",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0154",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0156",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0158",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0160",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0162",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0164",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0166",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0168",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0170",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0172",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0174",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0176",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0178",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0180",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0182",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0184",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0186",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0188",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0190",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0192",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0194",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0196",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0198",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0200",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0202",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0204",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0206",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0208",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0210",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0212",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0214",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0216",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0218",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0220",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0222",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0224",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0226",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0228",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0230",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0232",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0234",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0236",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0238",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0240",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0242",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0244",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0246",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0248",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0250",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0252",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0254",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0256",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0258",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0260",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0262",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0264",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0266",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0268",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0270",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0272",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0274",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0276",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0278",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0280",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0282",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0284",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0286",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0288",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0290",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0292",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0294",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0296",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0298",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0300",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0302",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0304",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0306",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0308",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0310",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0312",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0314",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0316",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0318",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0320",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0322",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0324",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0326",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0328",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0330",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0332",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0334",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0336",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0338",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0340",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0342",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0344",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0346",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0348",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0350",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0352",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0354",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0356",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0358",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0360",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0362",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0364",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0366",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0368",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0370",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0372",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0374",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0376",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0378",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0380",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0382",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0384",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0386",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0388",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0390",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0392",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0394",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0396",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0398",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0400",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0402",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0404",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0406",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0408",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0410",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0412",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0414",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0416",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0418",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0420",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0422",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0424",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0426",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0428",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0430",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0432",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0434",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0436",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0438",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0440",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0442",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0444",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0446",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0448",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0450",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0452",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0454",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0456",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0458",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0460",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0462",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0464",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0466",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0468",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0470",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0472",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0474",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0476",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0478",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0480",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0482",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0484",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0486",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0488",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0490",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0492",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0494",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0496",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0498",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0500",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0502",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0504",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0506",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0508",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0510",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0512",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0514",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0516",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0518",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0520",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0522",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0524",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0526",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0528",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0530",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0532",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0534",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0536",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0538",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0540",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0542",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0544",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0546",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0548",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0550",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0552",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0554",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0556",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0558",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0560",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0562",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0564",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0566",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0568",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0570",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0572",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0574",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0576",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0578",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0580",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0582",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0584",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0586",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0588",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0590",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0592",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0594",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0596",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0598",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0600",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0602",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0604",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0606",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0608",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0610",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0612",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0614",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0616",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0618",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0620",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0622",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0624",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0626",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0628",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0630",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0632",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0634",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0636",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0638",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0640",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0642",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0644",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0646",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0648",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0650",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0652",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0654",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0656",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0658",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0660",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0662",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0664",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0666",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0668",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0670",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0672",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0674",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0676",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0678",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0680",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0682",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0684",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0686",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0688",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0690",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0692",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0694",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0696",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0698",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0700",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0702",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0704",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0706",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0708",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0710",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0712",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0714",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0716",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0718",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0720",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0722",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0724",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0726",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0728",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0730",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0732",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0734",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0736",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0738",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0740",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0742",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0744",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0746",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0748",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0750",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0752",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0754",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0756",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0758",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0760",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0762",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0764",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0766",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0768",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0770",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0772",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0774",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0776",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0778",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0780",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0782",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0784",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0786",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0788",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0790",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0792",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0794",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0796",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0798",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0800",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0802",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0804",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0806",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0808",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0810",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0812",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0814",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0816",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0818",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0820",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0822",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0824",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0826",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0828",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0830",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0832",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0834",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0836",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0838",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0840",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0842",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0844",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0846",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0848",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0850",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0852",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0854",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0856",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0858",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0860",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0862",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0864",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0866",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0868",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0870",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0872",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0874",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0876",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0878",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0880",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0882",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0884",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0886",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0888",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0890",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0892",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0894",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0896",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0898",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0900",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0902",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0904",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0906",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0908",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0910",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0912",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0914",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0916",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0918",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0920",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0922",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0924",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0926",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0928",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0930",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    },
+    {
+      "block": "S0932",
+      "decision": "不建卡",
+      "reason": "章节/P段定位结构，不作为独立知识元"
+    }
+  ]
+}
